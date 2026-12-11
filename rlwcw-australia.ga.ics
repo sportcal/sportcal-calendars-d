@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Australia · CORN DOMHANDA SRAITH RUGBAÍ NA MBAN
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:rlwcw-20261016-australia-samoa-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:AUSTRALIA | CORN DOMHANDA SRAITH RUGBAÍ NA MBAN | B1 | 🏟️ | S
+ amoa
+DESCRIPTION:Tús an chluiche: 11:05 (Europe/Madrid) · Corn Domhanda Sraith
+  Rugbaí na mBan\nStaid: Western Sydney Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261016-australia-samoa@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261016T090500Z
+DTEND:20261016T105000Z
+SUMMARY:Australia - Samoa
+DESCRIPTION:Corn Domhanda Sraith Rugbaí na mBan
+LOCATION:Western Sydney Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261024-australia-england-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:AUSTRALIA | CORN DOMHANDA SRAITH RUGBAÍ NA MBAN | B2 | 🏟️ | E
+ ngland
+DESCRIPTION:Tús an chluiche: 11:05 (Europe/Madrid) · Corn Domhanda Sraith
+  Rugbaí na mBan\nStaid: Perth Rectangular Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261024-australia-england@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261024T090500Z
+DTEND:20261024T105000Z
+SUMMARY:Australia - England
+DESCRIPTION:Corn Domhanda Sraith Rugbaí na mBan
+LOCATION:Perth Rectangular Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261101-australia-wales-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:AUSTRALIA | CORN DOMHANDA SRAITH RUGBAÍ NA MBAN | B3 | 🏟️ | W
+ ales
+DESCRIPTION:Tús an chluiche: 05:45 (Europe/Madrid) · Corn Domhanda Sraith
+  Rugbaí na mBan\nStaid: Western Sydney Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261101-australia-wales@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261101T044500Z
+DTEND:20261101T063000Z
+SUMMARY:Australia - Wales
+DESCRIPTION:Corn Domhanda Sraith Rugbaí na mBan
+LOCATION:Western Sydney Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261108-australia-fiji-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:AUSTRALIA | CORN DOMHANDA SRAITH RUGBAÍ NA MBAN | B4 | 🏟️ | F
+ iji
+DESCRIPTION:Tús an chluiche: 07:55 (Europe/Madrid) · Corn Domhanda Sraith
+  Rugbaí na mBan\nStaid: Sydney Football Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261108-australia-fiji@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261108T065500Z
+DTEND:20261108T084000Z
+SUMMARY:Australia - Fiji
+DESCRIPTION:Corn Domhanda Sraith Rugbaí na mBan
+LOCATION:Sydney Football Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261115-australia-new-zealand-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:AUSTRALIA | CORN DOMHANDA SRAITH RUGBAÍ NA MBAN | B5 | 🏟️ | N
+ ew Zealand
+DESCRIPTION:Tús an chluiche: 06:15 (Europe/Madrid) · Corn Domhanda Sraith
+  Rugbaí na mBan\nStaid: Lang Park\, Brisbane
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261115-australia-new-zealand@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261115T051500Z
+DTEND:20261115T070000Z
+SUMMARY:Australia - New Zealand
+DESCRIPTION:Corn Domhanda Sraith Rugbaí na mBan
+LOCATION:Lang Park\, Brisbane
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sheffield United · Deildarbikarinn
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20260809-mansfield-town-sheffield-united-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:SHEFFIELD UTD | Deildarbikarinn | Fyrsta umferð - Norðurhluti | 
+ ✈️ | Mansfield Town 🇬🇧
+DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Deildarbikarinn\nLeikvan
+ gur: Field Mill\, Mansfield
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260809-mansfield-town-sheffield-united@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260809T150000Z
+DTEND:20260809T164500Z
+SUMMARY:Mansfield Town 0-3 Sheffield United
+DESCRIPTION:Deildarbikarinn
+LOCATION:Field Mill\, Mansfield
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-blackburn-rovers-sheffield-united-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:SHEFFIELD UTD | Deildarbikarinn | Önnur umferð - Norðurhluti | 
+ ✈️ | Blackburn Rovers 🇬🇧
+DESCRIPTION:Upphaf leiks: 20:45 (Europe/Madrid) · Deildarbikarinn\nLeikvan
+ gur: Ewood Park\, Blackburn
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-blackburn-rovers-sheffield-united@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T184500Z
+DTEND:20260825T203000Z
+SUMMARY:Blackburn Rovers 1-2 Sheffield United
+DESCRIPTION:Deildarbikarinn
+LOCATION:Ewood Park\, Blackburn
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260916-fleetwood-town-sheffield-united-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:SHEFFIELD UTD | Deildarbikarinn | Þriðja umferð | ✈️ | Fleet
+ wood Town 🇬🇧
+DESCRIPTION:Upphaf leiks: 20:45 (Europe/Madrid) · Deildarbikarinn\nLeikvan
+ gur: Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260916-fleetwood-town-sheffield-united@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260916T184500Z
+DTEND:20260916T203000Z
+SUMMARY:Fleetwood Town 1-0 Sheffield United
+DESCRIPTION:Deildarbikarinn
+LOCATION:Highbury Stadium\, Fleetwood
+END:VEVENT
+END:VCALENDAR

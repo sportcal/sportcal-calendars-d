@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tromsø · Norveški kup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260822-ulfstind-troms-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:TROMSØ | Norveški kup | Prvo kolo | ✈️ | Ulfstind 🇳🇴
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Norveški kup\nStadion: Tøn
+ snes kunstgressbane\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260822-ulfstind-troms@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260822T140000Z
+DTEND:20260822T154500Z
+SUMMARY:Ulfstind 0-5 Tromsø
+DESCRIPTION:Norveški kup
+LOCATION:Tønsnes kunstgressbane\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-alta-troms-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:TROMSØ | Norveški kup | Drugo kolo | ✈️ | Alta 🇳🇴
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: Finn
+ markshallen\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-alta-troms@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260916T160000Z
+DTEND:20260916T174500Z
+SUMMARY:Alta 1-2 Tromsø
+DESCRIPTION:Norveški kup
+LOCATION:Finnmarkshallen\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-troms-haugesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:TROMSØ | Norveški kup | Treće kolo | 🏟️ | Haugesund 🇳
+ 🇴
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · Norveški kup\nStadion: Roms
+ sa Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-troms-haugesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261028T180000Z
+DTEND:20261028T194500Z
+SUMMARY:Tromsø 3-2 Haugesund
+DESCRIPTION:Norveški kup
+LOCATION:Romssa Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-lyn-troms-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:TROMSØ | Norveški kup | Četvrto kolo | ✈️ | Lyn 🇳🇴
+DESCRIPTION:Vreme početka čeka potvrdu · Norveški kup
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-lyn-troms@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Lyn - Tromsø · TBD
+DESCRIPTION:Čeka se potvrda: vreme početka još nije zvanično. · Norve
+ ški kup
+END:VEVENT
+END:VCALENDAR

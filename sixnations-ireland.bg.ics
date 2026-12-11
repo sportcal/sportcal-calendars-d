@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ireland · Турнир на шестте нации
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sixnations-20270205-ireland-england-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:IRELAND | Турнир на шестте нации | К1 | 🏟️
+  | England
+DESCRIPTION:Начало: 21:10 (Europe/Madrid) · Турнир на шес
+ тте нации\nСтадион: Aviva Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:sixnations-20270205-ireland-england@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270205T201000Z
+DTEND:20270205T215500Z
+SUMMARY:Ireland - England
+DESCRIPTION:Турнир на шестте нации
+LOCATION:Aviva Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:sixnations-20270213-italy-ireland-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:IRELAND | Турнир на шестте нации | К2 | ✈️ 
+ | Italy
+DESCRIPTION:Начало: 15:10 (Europe/Madrid) · Турнир на шес
+ тте нации\nСтадион: Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:sixnations-20270213-italy-ireland@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270213T141000Z
+DTEND:20270213T155500Z
+SUMMARY:Italy - Ireland
+DESCRIPTION:Турнир на шестте нации
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:sixnations-20270220-wales-ireland-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:IRELAND | Турнир на шестте нации | К3 | ✈️ 
+ | Wales
+DESCRIPTION:Начало: 15:10 (Europe/Madrid) · Турнир на шес
+ тте нации\nСтадион: Millennium Stadium\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:sixnations-20270220-wales-ireland@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270220T141000Z
+DTEND:20270220T155500Z
+SUMMARY:Wales - Ireland
+DESCRIPTION:Турнир на шестте нации
+LOCATION:Millennium Stadium\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:sixnations-20270305-scotland-ireland-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:IRELAND | Турнир на шестте нации | К4 | ✈️ 
+ | Scotland
+DESCRIPTION:Начало: 21:10 (Europe/Madrid) · Турнир на шес
+ тте нации\nСтадион: Murrayfield Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:sixnations-20270305-scotland-ireland@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270305T201000Z
+DTEND:20270305T215500Z
+SUMMARY:Scotland - Ireland
+DESCRIPTION:Турнир на шестте нации
+LOCATION:Murrayfield Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:sixnations-20270313-ireland-france-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:IRELAND | Турнир на шестте нации | К5 | 🏟️
+  | France
+DESCRIPTION:Начало: 21:10 (Europe/Madrid) · Турнир на шес
+ тте нации\nСтадион: Aviva Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:sixnations-20270313-ireland-france@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270313T201000Z
+DTEND:20270313T215500Z
+SUMMARY:Ireland - France
+DESCRIPTION:Турнир на шестте нации
+LOCATION:Aviva Stadium\, Dublin
+END:VEVENT
+END:VCALENDAR

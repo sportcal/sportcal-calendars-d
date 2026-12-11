@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ross County · Liga-kup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scotleaguecup-20260815-dunfermline-athletic-ross-county-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:ROSS COUNTY | Liga-kup | Drugo kolo | ✈️ | Dunfermline Athletic
+  🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Škotski liga-kup\nStadion: 
+ East End Park\, Dunfermline
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20260815-dunfermline-athletic-ross-county@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260815T140000Z
+DTEND:20260815T154500Z
+SUMMARY:Dunfermline Athletic 1-2 Ross County
+DESCRIPTION:Škotski liga-kup
+LOCATION:East End Park\, Dunfermline
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20260912-ross-county-hibernian-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:ROSS COUNTY | Liga-kup | Četvrtfinala | 🏟️ | Hibernian 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Škotski liga-kup\nStadion: 
+ Victoria Park\, Dingwall
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20260912-ross-county-hibernian@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260912T140000Z
+DTEND:20260912T154500Z
+SUMMARY:Ross County 0-3 Hibernian
+DESCRIPTION:Škotski liga-kup
+LOCATION:Victoria Park\, Dingwall
+END:VEVENT
+END:VCALENDAR

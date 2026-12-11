@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PAOK · Grčki kup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20260902-paok-ofi-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:PAOK | Grčki kup | Ligaška faza | 🏟️ | OFI 🇬🇷
+DESCRIPTION:Početak: 21:15 (Europe/Madrid) · Grčki kup\nStadion: Toumba 
+ Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20260902-paok-ofi@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260902T191500Z
+DTEND:20260902T210000Z
+SUMMARY:PAOK 0-0 OFI
+DESCRIPTION:Grčki kup
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20260916-atromitos-paok-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:PAOK | Grčki kup | Ligaška faza | ✈️ | Atromitos 🇬🇷
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · Grčki kup\nStadion: Periste
+ ri Stadium\, Peristeri
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20260916-atromitos-paok@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260916T170000Z
+DTEND:20260916T184500Z
+SUMMARY:Atromitos 0-1 PAOK
+DESCRIPTION:Grčki kup
+LOCATION:Peristeri Stadium\, Peristeri
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20261028-paok-aek-athens-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:PAOK | Grčki kup | Ligaška faza | 🏟️ | AEK Athens 🇬🇷
+DESCRIPTION:Početak: 19:30 (Europe/Madrid) · Grčki kup\nStadion: Toumba 
+ Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20261028-paok-aek-athens@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261028T183000Z
+DTEND:20261028T201500Z
+SUMMARY:PAOK 3-1 AEK Athens
+DESCRIPTION:Grčki kup
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20261202-kalamata-paok-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:PAOK | Grčki kup | Ligaška faza | ✈️ | Kalamata 🇬🇷
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Grčki kup\nStadion: Neapoli
+  Stadium\, Nikaia\, Attica
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20261202-kalamata-paok@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261202T170000Z
+DTEND:20261202T184500Z
+SUMMARY:Kalamata 2-2 PAOK
+DESCRIPTION:Grčki kup
+LOCATION:Neapoli Stadium\, Nikaia\, Attica
+END:VEVENT
+END:VCALENDAR

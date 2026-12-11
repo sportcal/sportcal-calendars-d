@@ -1,0 +1,106 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New Zealand · SIEVIEŠU REGBIJA LĪGAS PASAULES KAUSS
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:rlwcw-20261018-new-zealand-fiji-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:NEW ZEALAND | SIEVIEŠU REGBIJA LĪGAS PASAULES KAUSS | K1 | 🏟
+ ️ | Fiji
+DESCRIPTION:Spēles sākums: 04:50 (Europe/Madrid) · Sieviešu regbija lī
+ gas Pasaules kauss\nStadions: Newcastle International Sports Centre\, Newc
+ astle
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261018-new-zealand-fiji@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261018T025000Z
+DTEND:20261018T043500Z
+SUMMARY:New Zealand - Fiji
+DESCRIPTION:Sieviešu regbija līgas Pasaules kauss
+LOCATION:Newcastle International Sports Centre\, Newcastle
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261025-new-zealand-france-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:NEW ZEALAND | SIEVIEŠU REGBIJA LĪGAS PASAULES KAUSS | K2 | 🏟
+ ️ | France
+DESCRIPTION:Spēles sākums: 03:50 (Europe/Madrid) · Sieviešu regbija lī
+ gas Pasaules kauss\nStadions: Te Kaha Stadium\, Christchurch
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261025-new-zealand-france@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261025T025000Z
+DTEND:20261025T043500Z
+SUMMARY:New Zealand - France
+DESCRIPTION:Sieviešu regbija līgas Pasaules kauss
+LOCATION:Te Kaha Stadium\, Christchurch
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261031-new-zealand-papua-new-guinea-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:NEW ZEALAND | SIEVIEŠU REGBIJA LĪGAS PASAULES KAUSS | K3 | 🏟
+ ️ | Papua New Guinea
+DESCRIPTION:Spēles sākums: 07:55 (Europe/Madrid) · Sieviešu regbija lī
+ gas Pasaules kauss\nStadions: Robina Stadium\, Gold Coast
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261031-new-zealand-papua-new-guinea@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261031T065500Z
+DTEND:20261031T084000Z
+SUMMARY:New Zealand - Papua New Guinea
+DESCRIPTION:Sieviešu regbija līgas Pasaules kauss
+LOCATION:Robina Stadium\, Gold Coast
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261107-new-zealand-samoa-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:NEW ZEALAND | SIEVIEŠU REGBIJA LĪGAS PASAULES KAUSS | K4 | 🏟
+ ️ | Samoa
+DESCRIPTION:Spēles sākums: 07:55 (Europe/Madrid) · Sieviešu regbija lī
+ gas Pasaules kauss\nStadions: Newcastle International Sports Centre\, Newc
+ astle
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261107-new-zealand-samoa@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261107T065500Z
+DTEND:20261107T084000Z
+SUMMARY:New Zealand - Samoa
+DESCRIPTION:Sieviešu regbija līgas Pasaules kauss
+LOCATION:Newcastle International Sports Centre\, Newcastle
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261115-australia-new-zealand-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:NEW ZEALAND | SIEVIEŠU REGBIJA LĪGAS PASAULES KAUSS | K5 | ✈️
+  | Australia
+DESCRIPTION:Spēles sākums: 06:15 (Europe/Madrid) · Sieviešu regbija lī
+ gas Pasaules kauss\nStadions: Lang Park\, Brisbane
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261115-australia-new-zealand@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261115T051500Z
+DTEND:20261115T070000Z
+SUMMARY:Australia - New Zealand
+DESCRIPTION:Sieviešu regbija līgas Pasaules kauss
+LOCATION:Lang Park\, Brisbane
+END:VEVENT
+END:VCALENDAR

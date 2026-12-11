@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Heart of Midlothian · Ligovski pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scotleaguecup-20260816-heart-of-midlothian-inverness-caledonian-thistle
+ -dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260817
+SUMMARY:HEARTS | Ligovski pokal | Drugi krog | 🏟️ | Inverness Caledoni
+ an Thistle 🇬🇧
+DESCRIPTION:Začetek: 15:00 (Europe/Madrid) · Škotski ligovski pokal\nSta
+ dion: Tynecastle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20260816-heart-of-midlothian-inverness-caledonian-thistle
+ @sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260816T130000Z
+DTEND:20260816T144500Z
+SUMMARY:Heart of Midlothian 6-2 Inverness Caledonian Thistle
+DESCRIPTION:Škotski ligovski pokal
+LOCATION:Tynecastle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20260911-stenhousemuir-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:HEARTS | Ligovski pokal | Četrtfinala | ✈️ | Stenhousemuir 
+ 🇬🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Škotski ligovski pokal\nSta
+ dion: Ochilview Park\, Stenhousemuir
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20260911-stenhousemuir-heart-of-midlothian@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260911T184500Z
+DTEND:20260911T203000Z
+SUMMARY:Stenhousemuir 0-3 Heart of Midlothian
+DESCRIPTION:Škotski ligovski pokal
+LOCATION:Ochilview Park\, Stenhousemuir
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20261101-heart-of-midlothian-hibernian-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:HEARTS | Ligovski pokal | Polfinala | 🏟️ | Hibernian 🇬🇧
+DESCRIPTION:Začetek: 16:00 (Europe/Madrid) · Škotski ligovski pokal\nSta
+ dion: Hampden Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20261101-heart-of-midlothian-hibernian@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261101T150000Z
+DTEND:20261101T164500Z
+SUMMARY:Heart of Midlothian 1-2 Hibernian
+DESCRIPTION:Škotski ligovski pokal
+LOCATION:Hampden Park\, Glasgow
+END:VEVENT
+END:VCALENDAR

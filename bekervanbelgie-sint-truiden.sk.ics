@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sint-Truiden · Belgický pohár
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20261018-sint-truiden-lommel-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:STVV | Belgický pohár | Siedme kolo | 🏟️ | Lommel 🇧🇪
+DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Belgický pohár\nŠtadión
+ : Stayen\, Sint-Truiden
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261018-sint-truiden-lommel@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261018T163000Z
+DTEND:20261018T181500Z
+SUMMARY:Sint-Truiden 4-1 Lommel
+DESCRIPTION:Belgický pohár
+LOCATION:Stayen\, Sint-Truiden
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-charleroi-sint-truiden-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:STVV | Belgický pohár | Ôsme kolo | ✈️ | Charleroi 🇧🇪
+DESCRIPTION:Začiatok: 17:30 (Europe/Madrid) · Belgický pohár\nŠtadión
+ : Stade du Pays de Charleroi\, Charleroi
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-charleroi-sint-truiden@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261205T163000Z
+DTEND:20261205T181500Z
+SUMMARY:Charleroi 2-1 Sint-Truiden
+DESCRIPTION:Belgický pohár
+LOCATION:Stade du Pays de Charleroi\, Charleroi
+END:VEVENT
+END:VCALENDAR

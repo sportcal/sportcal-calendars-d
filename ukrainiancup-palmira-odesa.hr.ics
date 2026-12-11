@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Palmira Odesa · Ukrajinski kup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ukrainiancup-20260811-inhul-pervozvanivka-palmira-odesa-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260811
+DTEND;VALUE=DATE:20260812
+SUMMARY:PALMIRA ODESA | Ukrajinski kup | Kvalifikacijsko kolo | ✈️ | In
+ hul Pervozvanivka 🇺🇦
+DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Ukrajinski kup\nStadion: Zir
+ ka imeni Berezkina\, Kropyvnytskyi
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20260811-inhul-pervozvanivka-palmira-odesa@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260811T110000Z
+DTEND:20260811T124500Z
+SUMMARY:Inhul Pervozvanivka 1-3 Palmira Odesa
+DESCRIPTION:Ukrajinski kup
+LOCATION:Zirka imeni Berezkina\, Kropyvnytskyi
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20260823-palmira-odesa-kulykiv-bilka-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:PALMIRA ODESA | Ukrajinski kup | 1/32 finala | 🏟️ | Kulykiv-Bi
+ lka 🇺🇦
+DESCRIPTION:Početak: 11:00 (Europe/Madrid) · Ukrajinski kup\nStadion: Iva
+ n\, Odesa
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20260823-palmira-odesa-kulykiv-bilka@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260823T090000Z
+DTEND:20260823T104500Z
+SUMMARY:Palmira Odesa 1-2 Kulykiv-Bilka
+DESCRIPTION:Ukrajinski kup
+LOCATION:Ivan\, Odesa
+END:VEVENT
+END:VCALENDAR

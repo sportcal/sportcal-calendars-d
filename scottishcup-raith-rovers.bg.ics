@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Raith Rovers · Купа на Шотландия
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scottishcup-20261128-troon-raith-rovers-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:RAITH | Купа на Шотландия | Трети кръг | 
+ ✈️ | Troon 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Portland Park\, Troon
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261128-troon-raith-rovers@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20261128T150000Z
+DTEND:20261128T164500Z
+SUMMARY:Troon 0-3 Raith Rovers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Portland Park\, Troon
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20270116-raith-rovers-stenhousemuir-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:RAITH | Купа на Шотландия | Четвърти кръ
+ г | 🏟️ | Stenhousemuir 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Stark's Park\, Kirkcaldy
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20270116-raith-rovers-stenhousemuir@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20270116T150000Z
+DTEND:20270116T164500Z
+SUMMARY:Raith Rovers - Stenhousemuir
+DESCRIPTION:Купа на Шотландия
+LOCATION:Stark's Park\, Kirkcaldy
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:England · Световно първенство по ръгб
+ и лига
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:rlwc-20261017-england-tonga-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:ENGLAND | Световно първенство по ръгби л
+ ига | К1 | 🏟️ | Tonga
+DESCRIPTION:Начало: 11:05 (Europe/Madrid) · Световно пър
+ венство по ръгби лига\nСтадион: Perth Rectangular
+  Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261017-england-tonga@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261017T090500Z
+DTEND:20261017T105000Z
+SUMMARY:England - Tonga
+DESCRIPTION:Световно първенство по ръгби лига
+LOCATION:Perth Rectangular Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261024-england-france-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:ENGLAND | Световно първенство по ръгби л
+ ига | К2 | 🏟️ | France
+DESCRIPTION:Начало: 08:35 (Europe/Madrid) · Световно пър
+ венство по ръгби лига\nСтадион: Perth Rectangular
+  Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261024-england-france@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261024T063500Z
+DTEND:20261024T082000Z
+SUMMARY:England - France
+DESCRIPTION:Световно първенство по ръгби лига
+LOCATION:Perth Rectangular Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261030-england-papua-new-guinea-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:ENGLAND | Световно първенство по ръгби л
+ ига | К3 | 🏟️ | Papua New Guinea
+DESCRIPTION:Начало: 10:05 (Europe/Madrid) · Световно пър
+ венство по ръгби лига\nСтадион: Wollongong Showgr
+ ound\, Wollongong
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261030-england-papua-new-guinea@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261030T090500Z
+DTEND:20261030T105000Z
+SUMMARY:England - Papua New Guinea
+DESCRIPTION:Световно първенство по ръгби лига
+LOCATION:Wollongong Showground\, Wollongong
+END:VEVENT
+END:VCALENDAR

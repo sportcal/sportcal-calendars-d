@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ridabu · Corn na hIorua
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260821-ridabu-raufoss-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:RIDABU | Corn na hIorua | Céad babhta | 🏟️ | Raufoss 🇳🇴
+DESCRIPTION:Tús an chluiche: 19:00 (Europe/Madrid) · Corn na hIorua\nStai
+ d: Black River Park\, Ridabu
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260821-ridabu-raufoss@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260821T170000Z
+DTEND:20260821T184500Z
+SUMMARY:Ridabu 0-4 Raufoss
+DESCRIPTION:Corn na hIorua
+LOCATION:Black River Park\, Ridabu
+END:VEVENT
+END:VCALENDAR

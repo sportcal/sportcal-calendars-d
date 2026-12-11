@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Akademik Svishtov · Bugarski kup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bulgariancup-20261004-benkovski-isperih-akademik-svishtov-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:SVISHTOV | Bugarski kup | Preliminarno kolo | ✈️ | Benkovski Is
+ perih 🇧🇬
+DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Bugarski kup\nStadion: Grads
+ ki stadion\, Isperih
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261004-benkovski-isperih-akademik-svishtov@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261004T120000Z
+DTEND:20261004T134500Z
+SUMMARY:Benkovski Isperih 0-3 Akademik Svishtov
+DESCRIPTION:Bugarski kup
+LOCATION:Gradski stadion\, Isperih
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261017-akademik-svishtov-slavia-sofia-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:SVISHTOV | Bugarski kup | Šesnaestina finala | 🏟️ | Slavia So
+ fia 🇧🇬
+DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Bugarski kup\nStadion: Stadi
+ on Akademik\, Svishtov
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261017-akademik-svishtov-slavia-sofia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261017T120000Z
+DTEND:20261017T134500Z
+SUMMARY:Akademik Svishtov 0-3 Slavia Sofia
+DESCRIPTION:Bugarski kup
+LOCATION:Stadion Akademik\, Svishtov
+END:VEVENT
+END:VCALENDAR

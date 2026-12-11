@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Arbroath · Skotlandsbikarinn
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scottishcup-20261128-cumnock-juniors-arbroath-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:ARBROATH | Skotlandsbikarinn | Þriðja umferð | ✈️ | Cumnock 
+ Juniors 🇬🇧
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Townhead Park\, Cumnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261128-cumnock-juniors-arbroath@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20261128T150000Z
+DTEND:20261128T164500Z
+SUMMARY:Cumnock Juniors 1-3 Arbroath
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Townhead Park\, Cumnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20270116-arbroath-ayr-united-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:ARBROATH | Skotlandsbikarinn | Fjórða umferð | 🏟️ | Ayr Uni
+ ted 🇬🇧
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Gayfield Park\, Arbroath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20270116-arbroath-ayr-united@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20270116T150000Z
+DTEND:20270116T164500Z
+SUMMARY:Arbroath - Ayr United
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Gayfield Park\, Arbroath
+END:VEVENT
+END:VCALENDAR

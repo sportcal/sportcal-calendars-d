@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Roltek Dob · Corn na Slóivéine
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260826-sentjernej-roltek-dob-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:DOB | Corn na Slóivéine | Céad babhta | ✈️ | Šentjernej 
+ 🇸🇮
+DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Corn na Slóivéine\
+ nStaid: Igrišče O.Š. Šentjernej\, Šentjernej
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260826-sentjernej-roltek-dob@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260826T150000Z
+DTEND:20260826T164500Z
+SUMMARY:Šentjernej 2-5 Roltek Dob
+DESCRIPTION:Corn na Slóivéine
+LOCATION:Igrišče O.Š. Šentjernej\, Šentjernej
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260909-roltek-dob-slovan-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:DOB | Corn na Slóivéine | Dara babhta | 🏟️ | Slovan 🇸🇮
+DESCRIPTION:Tús an chluiche: 16:30 (Europe/Madrid) · Corn na Slóivéine\
+ nStaid: Športni park Dob\, Domžale
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260909-roltek-dob-slovan@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260909T143000Z
+DTEND:20260909T161500Z
+SUMMARY:Roltek Dob 5-0 Slovan
+DESCRIPTION:Corn na Slóivéine
+LOCATION:Športni park Dob\, Domžale
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261024-turnisce-roltek-dob-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:DOB | Corn na Slóivéine | Babhta na 32 | ✈️ | Turnišče 🇸
+ 🇮
+DESCRIPTION:Corn na Slóivéine
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261024-turnisce-roltek-dob@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:Turnišče 1-4 Roltek Dob
+DESCRIPTION:Corn na Slóivéine
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261119-roltek-dob-bistrica-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:DOB | Corn na Slóivéine | Babhta na 16 | 🏟️ | Bistrica 🇸
+ 🇮
+DESCRIPTION:Corn na Slóivéine
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261119-roltek-dob-bistrica@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Roltek Dob 1-1 Bistrica
+DESCRIPTION:Corn na Slóivéine\nRoltek Dob won 4–3 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-roltek-dob-sencur-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:DOB | Corn na Slóivéine | Cluichí ceathrú ceannais | 🏟️ | 
+ Šenčur 🇸🇮
+DESCRIPTION:Am le deimhniú · Corn na Slóivéine
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-roltek-dob-sencur@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Roltek Dob - Šenčur · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · Corn na Slóivéine
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Blackpool · Lygos taurė
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20260808-grimsby-town-blackpool-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:BLACKPOOL | Lygos taurė | Pirmasis etapas - Šiaurės sekcija | 
+ ✈️ | Grimsby Town 🇬🇧
+DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Lygos taurė\nSta
+ dionas: Blundell Park\, Cleethorpes
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-grimsby-town-blackpool@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Grimsby Town 1-3 Blackpool
+DESCRIPTION:Lygos taurė
+LOCATION:Blundell Park\, Cleethorpes
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-blackpool-lincoln-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:BLACKPOOL | Lygos taurė | Antrasis etapas - Šiaurės sekcija | 
+ 🏟️ | Lincoln City 🇬🇧
+DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · Lygos taurė\nSta
+ dionas: Bloomfield Road\, Blackpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-blackpool-lincoln-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T184500Z
+DTEND:20260825T203000Z
+SUMMARY:Blackpool 1-4 Lincoln City
+DESCRIPTION:Lygos taurė
+LOCATION:Bloomfield Road\, Blackpool
+END:VEVENT
+END:VCALENDAR

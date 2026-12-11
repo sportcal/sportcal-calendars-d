@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wales · MOTERŲ REGBIO LYGOS PASAULIO ČEMPIONATAS
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:rlwcw-20261017-england-wales-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:WALES | MOTERŲ REGBIO LYGOS PASAULIO ČEMPIONATAS | T1 | ✈️ | 
+ England
+DESCRIPTION:Rungtynių pradžia: 08:35 (Europe/Madrid) · Moterų regbio ly
+ gos pasaulio čempionatas\nStadionas: Perth Rectangular Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261017-england-wales@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261017T063500Z
+DTEND:20261017T082000Z
+SUMMARY:England - Wales
+DESCRIPTION:Moterų regbio lygos pasaulio čempionatas
+LOCATION:Perth Rectangular Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261023-samoa-wales-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:WALES | MOTERŲ REGBIO LYGOS PASAULIO ČEMPIONATAS | T2 | ✈️ | 
+ Samoa
+DESCRIPTION:Rungtynių pradžia: 08:50 (Europe/Madrid) · Moterų regbio ly
+ gos pasaulio čempionatas\nStadionas: Western Sydney Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261023-samoa-wales@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261023T065000Z
+DTEND:20261023T083500Z
+SUMMARY:Samoa - Wales
+DESCRIPTION:Moterų regbio lygos pasaulio čempionatas
+LOCATION:Western Sydney Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261101-australia-wales-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:WALES | MOTERŲ REGBIO LYGOS PASAULIO ČEMPIONATAS | T3 | ✈️ | 
+ Australia
+DESCRIPTION:Rungtynių pradžia: 05:45 (Europe/Madrid) · Moterų regbio ly
+ gos pasaulio čempionatas\nStadionas: Western Sydney Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261101-australia-wales@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261101T044500Z
+DTEND:20261101T063000Z
+SUMMARY:Australia - Wales
+DESCRIPTION:Moterų regbio lygos pasaulio čempionatas
+LOCATION:Western Sydney Stadium\, Sydney
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Strathspey Thistle · Corn na hAlban
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scottishcup-20261003-strathspey-thistle-dalbeattie-star-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:STRATHSPEY | Corn na hAlban | Céad babhta | 🏟️ | Dalbeattie S
+ tar 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Seafield Park\, Grantown-on-Spey
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261003-strathspey-thistle-dalbeattie-star@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20261003T140000Z
+DTEND:20261003T154500Z
+SUMMARY:Strathspey Thistle 3-2 Dalbeattie Star
+DESCRIPTION:Corn na hAlban
+LOCATION:Seafield Park\, Grantown-on-Spey
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261024-brechin-city-strathspey-thistle-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:STRATHSPEY | Corn na hAlban | Dara babhta | ✈️ | Brechin City 
+ 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Glebe Park\, Brechin
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261024-brechin-city-strathspey-thistle@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20261024T140000Z
+DTEND:20261024T154500Z
+SUMMARY:Brechin City 2-2 Strathspey Thistle
+DESCRIPTION:Corn na hAlban\nBrechin City won 6–5 on penalties.
+LOCATION:Glebe Park\, Brechin
+END:VEVENT
+END:VCALENDAR

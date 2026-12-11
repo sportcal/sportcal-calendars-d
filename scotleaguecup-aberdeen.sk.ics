@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aberdeen · Ligový pohár
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scotleaguecup-20260815-aberdeen-dundee-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:ABERDEEN | Ligový pohár | Druhé kolo | 🏟️ | Dundee 🇬🇧
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Škótsky ligový pohár\n
+ Štadión: Pittodrie Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20260815-aberdeen-dundee@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260815T140000Z
+DTEND:20260815T154500Z
+SUMMARY:Aberdeen 3-0 Dundee
+DESCRIPTION:Škótsky ligový pohár
+LOCATION:Pittodrie Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20260912-kilmarnock-aberdeen-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:ABERDEEN | Ligový pohár | Štvrťfinále | ✈️ | Kilmarnock 
+ 🇬🇧
+DESCRIPTION:Začiatok: 18:45 (Europe/Madrid) · Škótsky ligový pohár\n
+ Štadión: Rugby Park\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20260912-kilmarnock-aberdeen@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260912T164500Z
+DTEND:20260912T183000Z
+SUMMARY:Kilmarnock 1-1 Aberdeen
+DESCRIPTION:Škótsky ligový pohár
+LOCATION:Rugby Park\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20261031-rangers-aberdeen-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:ABERDEEN | Ligový pohár | Semifinále | ✈️ | Rangers 🇬🇧
+DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Škótsky ligový pohár\n
+ Štadión: Hampden Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20261031-rangers-aberdeen@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261031T173000Z
+DTEND:20261031T191500Z
+SUMMARY:Rangers 1-0 Aberdeen
+DESCRIPTION:Škótsky ligový pohár
+LOCATION:Hampden Park\, Glasgow
+END:VEVENT
+END:VCALENDAR

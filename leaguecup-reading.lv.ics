@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Reading · Līgas kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20260808-bromley-reading-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:READING | Līgas kauss | Pirmā kārta - Dienvidu sekcija | ✈️ 
+ | Bromley 🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Līgas kauss\nStadion
+ s: Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-bromley-reading@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Bromley 1-1 Reading
+DESCRIPTION:Līgas kauss
+LOCATION:Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-stevenage-reading-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:READING | Līgas kauss | Otrā kārta - Dienvidu sekcija | ✈️ |
+  Stevenage 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Līgas kauss\nStadion
+ s: Broadhall Way\, Stevenage
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-stevenage-reading@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T184500Z
+DTEND:20260825T203000Z
+SUMMARY:Stevenage 0-3 Reading
+DESCRIPTION:Līgas kauss
+LOCATION:Broadhall Way\, Stevenage
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260915-reading-brentford-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:READING | Līgas kauss | Trešā kārta | 🏟️ | Brentford 🇬
+ 🇧
+DESCRIPTION:Spēles sākums: 21:00 (Europe/Madrid) · Līgas kauss\nStadion
+ s: Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260915-reading-brentford@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260915T190000Z
+DTEND:20260915T204500Z
+SUMMARY:Reading 1-2 Brentford
+DESCRIPTION:Līgas kauss
+LOCATION:Madejski Stadium\, Reading
+END:VEVENT
+END:VCALENDAR

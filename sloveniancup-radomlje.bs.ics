@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Radomlje · Slovenski kup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260826-radomlje-smartno-infostyle-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:RADOMLJE | Slovenski kup | Prvo kolo | 🏟️ | Šmartno Infostyle
+  🇸🇮
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Slovenski kup\nStadion: Špo
+ rtni park Domžale\, Domžale
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260826-radomlje-smartno-infostyle@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260826T150000Z
+DTEND:20260826T164500Z
+SUMMARY:Radomlje 11-0 Šmartno Infostyle
+DESCRIPTION:Slovenski kup
+LOCATION:Športni park Domžale\, Domžale
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260909-rudar-trbovlje-radomlje-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:RADOMLJE | Slovenski kup | Drugo kolo | ✈️ | Rudar Trbovlje 
+ 🇸🇮
+DESCRIPTION:Početak: 16:30 (Europe/Madrid) · Slovenski kup\nStadion: Špo
+ rtni park Rudar Trbovlje\, Trbovlje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260909-rudar-trbovlje-radomlje@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260909T143000Z
+DTEND:20260909T161500Z
+SUMMARY:Rudar Trbovlje 0-2 Radomlje
+DESCRIPTION:Slovenski kup
+LOCATION:Športni park Rudar Trbovlje\, Trbovlje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261024-podvinci-radomlje-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:RADOMLJE | Slovenski kup | Šesnaestina finala | ✈️ | Podvinci 
+ 🇸🇮
+DESCRIPTION:Slovenski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261024-podvinci-radomlje@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:Podvinci 0-1 Radomlje
+DESCRIPTION:Slovenski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261118-race-radomlje-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:RADOMLJE | Slovenski kup | Osmina finala | ✈️ | Rače 🇸🇮
+DESCRIPTION:Slovenski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261118-race-radomlje@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Rače 1-2 Radomlje
+DESCRIPTION:Slovenski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-radomlje-celje-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:RADOMLJE | Slovenski kup | Četvrtfinala | 🏟️ | Celje 🇸🇮
+DESCRIPTION:Vrijeme početka čeka potvrdu · Slovenski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-radomlje-celje@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Radomlje - Celje · TBD
+DESCRIPTION:Čeka se potvrda: vrijeme početka još nije zvanično. · Slov
+ enski kup
+END:VEVENT
+END:VCALENDAR

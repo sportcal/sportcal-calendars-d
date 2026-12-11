@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pogoń Grodzisk Mazowiecki · Купа на Полша
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:pucharpolski-20260901-podhale-nowy-targ-pogon-grodzisk-mazowiecki-dia@s
+ portcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:POGOŃ GRODZISK MAZOWIECKI | Купа на Полша | Първи 
+ кръг | ✈️ | Podhale Nowy Targ 🇵🇱
+DESCRIPTION:Начало: 15:30 (Europe/Madrid) · Купа на Полша
+ \nСтадион: Stadion Miejski\, Nowy Targ
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20260901-podhale-nowy-targ-pogon-grodzisk-mazowiecki@sport
+ cal
+DTSTAMP:20261211T112022Z
+DTSTART:20260901T133000Z
+DTEND:20260901T151500Z
+SUMMARY:Podhale Nowy Targ 3-1 Pogoń Grodzisk Mazowiecki
+DESCRIPTION:Купа на Полша
+LOCATION:Stadion Miejski\, Nowy Targ
+END:VEVENT
+END:VCALENDAR

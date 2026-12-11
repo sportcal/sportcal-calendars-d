@@ -1,0 +1,584 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pafos · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Conference League\, First Division\, C
+ ypriot Cup.
+X-SPORTCAL-COMBINED:conference,cyfirstdiv,cypriotcup
+BEGIN:VEVENT
+UID:cyfirstdiv-20260830-karmiotissa-pano-polemidia-pafos-dia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:PAFOS | Kipro Pirmasis divizionas | T1 | ✈️ | Karmiotissa Pano 
+ Polemidia 🇨🇾
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20260830-karmiotissa-pano-polemidia-pafos@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:Karmiotissa Pano Polemidia 0-3 Pafos
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20260907-pafos-olympiakos-nicosia-dia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:PAFOS | Kipro Pirmasis divizionas | T2 | 🏟️ | Olympiakos Nicos
+ ia 🇨🇾
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20260907-pafos-olympiakos-nicosia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:Pafos 0-0 Olympiakos Nicosia
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20260913-aek-larnaca-pafos-dia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:PAFOS | Kipro Pirmasis divizionas | T3 | ✈️ | AEK Larnaca 🇨
+ 🇾
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20260913-aek-larnaca-pafos@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:AEK Larnaca 0-1 Pafos
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20260918-pafos-ael-limassol-dia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:PAFOS | Kipro Pirmasis divizionas | T4 | 🏟️ | AEL Limassol 
+ 🇨🇾
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20260918-pafos-ael-limassol@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:Pafos 0-2 AEL Limassol
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20261011-anorthosis-famagusta-pafos-dia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:PAFOS | Kipro Pirmasis divizionas | T5 | ✈️ | Anorthosis Famagu
+ sta 🇨🇾
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20261011-anorthosis-famagusta-pafos@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:Anorthosis Famagusta 1-3 Pafos
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261015-atalanta-pafos-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:PAFOS | Konferencijų lyga | T1 | ✈️ | Atalanta 🇮🇹
+DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · UEFA Konferencij
+ ų lyga
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261015-atalanta-pafos@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20261015T190000Z
+DTEND:20261015T204500Z
+SUMMARY:Atalanta 3-1 Pafos
+DESCRIPTION:UEFA Konferencijų lyga
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20261019-pafos-apoel-dia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:PAFOS | Kipro Pirmasis divizionas | T6 | 🏟️ | APOEL 🇨🇾
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20261019-pafos-apoel@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:Pafos 0-0 APOEL
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261022-pafos-riga-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:PAFOS | Konferencijų lyga | T2 | 🏟️ | Riga 🇱🇻
+DESCRIPTION:Rungtynių pradžia: 18:45 (Europe/Madrid) · UEFA Konferencij
+ ų lyga
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261022-pafos-riga@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20261022T164500Z
+DTEND:20261022T183000Z
+SUMMARY:Pafos 1-1 Riga
+DESCRIPTION:UEFA Konferencijų lyga
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20261026-nea-salamis-famagusta-pafos-dia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:PAFOS | Kipro Pirmasis divizionas | T7 | ✈️ | Nea Salamis Famag
+ usta 🇨🇾
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20261026-nea-salamis-famagusta-pafos@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:Nea Salamis Famagusta 0-0 Pafos
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20261031-apollon-limassol-pafos-dia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:PAFOS | Kipro Pirmasis divizionas | T8 | ✈️ | Apollon Limassol 
+ 🇨🇾
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20261031-apollon-limassol-pafos@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:Apollon Limassol 2-2 Pafos
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261105-fc-twente-pafos-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:PAFOS | Konferencijų lyga | T3 | ✈️ | FC Twente 🇳🇱
+DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · UEFA Konferencij
+ ų lyga
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261105-fc-twente-pafos@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20261105T200000Z
+DTEND:20261105T214500Z
+SUMMARY:FC Twente 3-1 Pafos
+DESCRIPTION:UEFA Konferencijų lyga
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20261108-pafos-omonia-29m-dia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:PAFOS | Kipro Pirmasis divizionas | T9 | 🏟️ | Omonia 29M 🇨
+ 🇾
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20261108-pafos-omonia-29m@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Pafos 4-2 Omonia 29M
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20261121-omonia-aradippou-pafos-dia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:PAFOS | Kipro Pirmasis divizionas | T10 | ✈️ | Omonia Aradippou
+  🇨🇾
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20261121-omonia-aradippou-pafos@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Omonia Aradippou 1-2 Pafos
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261126-pafos-fc-midtjylland-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:PAFOS | Konferencijų lyga | T4 | 🏟️ | FC Midtjylland 🇩🇰
+DESCRIPTION:Rungtynių pradžia: 18:45 (Europe/Madrid) · UEFA Konferencij
+ ų lyga
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261126-pafos-fc-midtjylland@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20261126T174500Z
+DTEND:20261126T193000Z
+SUMMARY:Pafos 0-2 FC Midtjylland
+DESCRIPTION:UEFA Konferencijų lyga
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20261129-pafos-aris-limassol-dia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:PAFOS | Kipro Pirmasis divizionas | T11 | 🏟️ | Aris Limassol 
+ 🇨🇾
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20261129-pafos-aris-limassol@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Pafos 0-1 Aris Limassol
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20261203-omonia-nicosia-pafos-dia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:PAFOS | Kipro Pirmasis divizionas | T12 | ✈️ | Omonia Nicosia 
+ 🇨🇾
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20261203-omonia-nicosia-pafos@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Omonia Nicosia 0-0 Pafos
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20261206-pafos-krasava-eny-ypsonas-dia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:PAFOS | Kipro Pirmasis divizionas | T13 | 🏟️ | Krasava ENY Yps
+ onas 🇨🇾
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20261206-pafos-krasava-eny-ypsonas@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Pafos 2-0 Krasava ENY Ypsonas
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261210-mjallby-pafos-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:PAFOS | Konferencijų lyga | T5 | ✈️ | Mjällby 🇸🇪
+DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · UEFA Konferencij
+ ų lyga
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261210-mjallby-pafos@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20261210T200000Z
+DTEND:20261210T214500Z
+SUMMARY:Mjällby 0-1 Pafos
+DESCRIPTION:UEFA Konferencijų lyga
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20261214-pafos-karmiotissa-pano-polemidia-dia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:PAFOS | Kipro Pirmasis divizionas | T14 | 🏟️ | Karmiotissa Pan
+ o Polemidia 🇨🇾
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Kipro Pirmasis di
+ vizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20261214-pafos-karmiotissa-pano-polemidia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART:20261214T170000Z
+DTEND:20261214T184500Z
+SUMMARY:Pafos - Karmiotissa Pano Polemidia
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261217-pafos-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:PAFOS | Konferencijų lyga | T6 | 🏟️ | Heart of Midlothian 
+ 🇬🇧
+DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · UEFA Konferencij
+ ų lyga
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261217-pafos-heart-of-midlothian@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20261217T200000Z
+DTEND:20261217T214500Z
+SUMMARY:Pafos - Heart of Midlothian
+DESCRIPTION:UEFA Konferencijų lyga
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20261221-olympiakos-nicosia-pafos-dia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:PAFOS | Kipro Pirmasis divizionas | T15 | ✈️ | Olympiakos Nicos
+ ia 🇨🇾
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Kipro Pirmasis di
+ vizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20261221-olympiakos-nicosia-pafos@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART:20261221T170000Z
+DTEND:20261221T184500Z
+SUMMARY:Olympiakos Nicosia - Pafos
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20270102-pafos-aek-larnaca-dia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:PAFOS | Kipro Pirmasis divizionas | T16 | 🏟️ | AEK Larnaca 
+ 🇨🇾
+DESCRIPTION:Rungtynių pradžia: 17:00 (Europe/Madrid) · Kipro Pirmasis di
+ vizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20270102-pafos-aek-larnaca@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART:20270102T160000Z
+DTEND:20270102T174500Z
+SUMMARY:Pafos - AEK Larnaca
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20270108-ael-limassol-pafos-dia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:PAFOS | Kipro Pirmasis divizionas | T17 | ✈️ | AEL Limassol 
+ 🇨🇾
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Kipro Pirmasis di
+ vizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20270108-ael-limassol-pafos@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART:20270108T170000Z
+DTEND:20270108T184500Z
+SUMMARY:AEL Limassol - Pafos
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20270112-pafos-anorthosis-famagusta-dia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:PAFOS | Kipro Pirmasis divizionas | T18 | 🏟️ | Anorthosis Fama
+ gusta 🇨🇾
+DESCRIPTION:Rungtynių pradžia: 17:00 (Europe/Madrid) · Kipro Pirmasis di
+ vizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20270112-pafos-anorthosis-famagusta@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART:20270112T160000Z
+DTEND:20270112T174500Z
+SUMMARY:Pafos - Anorthosis Famagusta
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20270117-apoel-pafos-dia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:PAFOS | Kipro Pirmasis divizionas | T19 | ✈️ | APOEL 🇨🇾
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Kipro Pirmasis di
+ vizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20270117-apoel-pafos@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART:20270117T170000Z
+DTEND:20270117T184500Z
+SUMMARY:APOEL - Pafos
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20270123-pafos-nea-salamis-famagusta-dia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:PAFOS | Kipro Pirmasis divizionas | T20 | 🏟️ | Nea Salamis Fam
+ agusta 🇨🇾
+DESCRIPTION:Rungtynių pradžia: 15:00 (Europe/Madrid) · Kipro Pirmasis di
+ vizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20270123-pafos-nea-salamis-famagusta@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART:20270123T140000Z
+DTEND:20270123T154500Z
+SUMMARY:Pafos - Nea Salamis Famagusta
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20270127-nea-salamis-famagusta-pafos-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:PAFOS | Kipro taurė | Antrasis etapas | ✈️ | Nea Salamis Famag
+ usta 🇨🇾
+DESCRIPTION:Laikas laukia patvirtinimo · Kipro taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20270127-nea-salamis-famagusta-pafos@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Nea Salamis Famagusta - Pafos · TBD
+DESCRIPTION:Laukiama patvirtinimo: pradžios laikas dar nėra oficialus. ·
+  Kipro taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20270131-pafos-apollon-limassol-dia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:PAFOS | Kipro Pirmasis divizionas | T21 | 🏟️ | Apollon Limasso
+ l 🇨🇾
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Kipro Pirmasis di
+ vizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20270131-pafos-apollon-limassol@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART:20270131T170000Z
+DTEND:20270131T184500Z
+SUMMARY:Pafos - Apollon Limassol
+DESCRIPTION:Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20270205-omonia-29m-pafos-dia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:PAFOS | Kipro Pirmasis divizionas | T22 | ✈️ | Omonia 29M 🇨
+ 🇾
+DESCRIPTION:Laikas laukia patvirtinimo · Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20270205-omonia-29m-pafos@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Omonia 29M - Pafos · TBD
+DESCRIPTION:Laukiama patvirtinimo: pradžios laikas dar nėra oficialus. ·
+  Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20270212-pafos-omonia-aradippou-dia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:PAFOS | Kipro Pirmasis divizionas | T23 | 🏟️ | Omonia Aradippo
+ u 🇨🇾
+DESCRIPTION:Laikas laukia patvirtinimo · Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20270212-pafos-omonia-aradippou@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Pafos - Omonia Aradippou · TBD
+DESCRIPTION:Laukiama patvirtinimo: pradžios laikas dar nėra oficialus. ·
+  Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20270219-aris-limassol-pafos-dia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:PAFOS | Kipro Pirmasis divizionas | T24 | ✈️ | Aris Limassol 
+ 🇨🇾
+DESCRIPTION:Laikas laukia patvirtinimo · Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20270219-aris-limassol-pafos@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Aris Limassol - Pafos · TBD
+DESCRIPTION:Laukiama patvirtinimo: pradžios laikas dar nėra oficialus. ·
+  Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20270226-pafos-omonia-nicosia-dia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:PAFOS | Kipro Pirmasis divizionas | T25 | 🏟️ | Omonia Nicosia 
+ 🇨🇾
+DESCRIPTION:Laikas laukia patvirtinimo · Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20270226-pafos-omonia-nicosia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Pafos - Omonia Nicosia · TBD
+DESCRIPTION:Laukiama patvirtinimo: pradžios laikas dar nėra oficialus. ·
+  Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20270305-krasava-eny-ypsonas-pafos-dia@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:PAFOS | Kipro Pirmasis divizionas | T26 | ✈️ | Krasava ENY Ypso
+ nas 🇨🇾
+DESCRIPTION:Laikas laukia patvirtinimo · Kipro Pirmasis divizionas
+END:VEVENT
+BEGIN:VEVENT
+UID:cyfirstdiv-20270305-krasava-eny-ypsonas-pafos@sportcal
+DTSTAMP:20261211T193858Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Krasava ENY Ypsonas - Pafos · TBD
+DESCRIPTION:Laukiama patvirtinimo: pradžios laikas dar nėra oficialus. ·
+  Kipro Pirmasis divizionas
+END:VEVENT
+END:VCALENDAR

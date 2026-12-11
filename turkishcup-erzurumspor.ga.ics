@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Erzurumspor · Corn na Tuirce
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261202-kahramanmaras-istiklalspor-erzurumspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:ERZURUMSPOR | Corn na Tuirce | Ceathrú babhta | ✈️ | Kahramanm
+ araş İstiklalspor 🇹🇷
+DESCRIPTION:Tús an chluiche: 11:00 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Kahramanmaraş Merkez\, Kahramanmaras
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261202-kahramanmaras-istiklalspor-erzurumspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261202T100000Z
+DTEND:20261202T114500Z
+SUMMARY:Kahramanmaraş İstiklalspor 1-3 Erzurumspor
+DESCRIPTION:Corn na Tuirce
+LOCATION:Kahramanmaraş Merkez\, Kahramanmaras
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261223-erzurumspor-antalyaspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:ERZURUMSPOR | Corn na Tuirce | Cúigiú babhta | 🏟️ | Antalyas
+ por 🇹🇷
+DESCRIPTION:Tús an chluiche: 14:00 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Erzurum Kazım Karabekir\, Erzurum
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261223-erzurumspor-antalyaspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261223T130000Z
+DTEND:20261223T144500Z
+SUMMARY:Erzurumspor - Antalyaspor
+DESCRIPTION:Corn na Tuirce
+LOCATION:Erzurum Kazım Karabekir\, Erzurum
+END:VEVENT
+END:VCALENDAR

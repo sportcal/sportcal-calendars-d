@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lokeren · Belgijski pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20260926-lokeren-houtvenne-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:LOKEREN | Belgijski pokal | Šesti krog | 🏟️ | Houtvenne 🇧
+ 🇪
+DESCRIPTION:Začetek: 20:00 (Europe/Madrid) · Belgijski pokal\nStadion: Da
+ knamstadion\, Lokeren
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20260926-lokeren-houtvenne@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260926T180000Z
+DTEND:20260926T194500Z
+SUMMARY:Lokeren 5-0 Houtvenne
+DESCRIPTION:Belgijski pokal
+LOCATION:Daknamstadion\, Lokeren
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261017-club-brugge-lokeren-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:LOKEREN | Belgijski pokal | Sedmi krog | ✈️ | Club Brugge 🇧
+ 🇪
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Belgijski pokal\nStadion: Ja
+ n Breydel Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261017-club-brugge-lokeren@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261017T184500Z
+DTEND:20261017T203000Z
+SUMMARY:Club Brugge 1-0 Lokeren
+DESCRIPTION:Belgijski pokal
+LOCATION:Jan Breydel Stadium\, Bruges
+END:VEVENT
+END:VCALENDAR

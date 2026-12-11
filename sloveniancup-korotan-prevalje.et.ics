@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Korotan Prevalje · Sloveenia karikas
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260901-radlje-korotan-prevalje-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:KOROTAN | Sloveenia karikas | Esimene ring | ✈️ | Radlje 🇸
+ 🇮
+DESCRIPTION:Mängu algus: 19:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Športni stadion Radlje\, Radlje ob Dravi
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260901-radlje-korotan-prevalje@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260901T170000Z
+DTEND:20260901T184500Z
+SUMMARY:Radlje 1-3 Korotan Prevalje
+DESCRIPTION:Sloveenia karikas
+LOCATION:Športni stadion Radlje\, Radlje ob Dravi
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260916-korotan-prevalje-maribor-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:KOROTAN | Sloveenia karikas | Teine ring | 🏟️ | Maribor 🇸
+ 🇮
+DESCRIPTION:Mängu algus: 19:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Športni park Ugasle peči\, Prevalje\, Prevalje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260916-korotan-prevalje-maribor@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260916T170000Z
+DTEND:20260916T184500Z
+SUMMARY:Korotan Prevalje 2-1 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Športni park Ugasle peči\, Prevalje\, Prevalje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261025-korotan-prevalje-celje-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:KOROTAN | Sloveenia karikas | Kuueteistkümnendikfinaal | 🏟️ |
+  Celje 🇸🇮
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261025-korotan-prevalje-celje@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:Korotan Prevalje 0-2 Celje
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+END:VCALENDAR

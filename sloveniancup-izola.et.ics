@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Izola · Sloveenia karikas
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260826-izola-bistrc-irbis-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:IZOLA | Sloveenia karikas | Esimene ring | 🏟️ | Bistrc Irbis 
+ 🇸🇮
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Mestni stadion Izola\, Izola
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260826-izola-bistrc-irbis@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260826T150000Z
+DTEND:20260826T164500Z
+SUMMARY:Izola 6-0 Bistrc Irbis
+DESCRIPTION:Sloveenia karikas
+LOCATION:Mestni stadion Izola\, Izola
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260908-izola-tabor-sezana-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:IZOLA | Sloveenia karikas | Teine ring | 🏟️ | Tabor Sežana 
+ 🇸🇮
+DESCRIPTION:Mängu algus: 17:30 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Mestni stadion Izola\, Izola
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260908-izola-tabor-sezana@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260908T153000Z
+DTEND:20260908T171500Z
+SUMMARY:Izola 0-3 Tabor Sežana
+DESCRIPTION:Sloveenia karikas
+LOCATION:Mestni stadion Izola\, Izola
+END:VEVENT
+END:VCALENDAR

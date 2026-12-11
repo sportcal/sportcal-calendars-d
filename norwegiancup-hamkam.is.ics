@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HamKam · Noregsbikarinn
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260823-trysil-hamkam-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:HAMKAM | Noregsbikarinn | Fyrsta umferð | ✈️ | Trysil 🇳🇴
+DESCRIPTION:Upphaf leiks: 15:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Trysil idrettsplass\, Innbygda
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260823-trysil-hamkam@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260823T130000Z
+DTEND:20260823T144500Z
+SUMMARY:Trysil 0-5 HamKam
+DESCRIPTION:Noregsbikarinn
+LOCATION:Trysil idrettsplass\, Innbygda
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-kjelsas-hamkam-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:HAMKAM | Noregsbikarinn | Önnur umferð | ✈️ | Kjelsås 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Grefsen Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-kjelsas-hamkam@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260916T160000Z
+DTEND:20260916T174500Z
+SUMMARY:Kjelsås 0-2 HamKam
+DESCRIPTION:Noregsbikarinn
+LOCATION:Grefsen Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-rosenborg-hamkam-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:HAMKAM | Noregsbikarinn | Þriðja umferð | ✈️ | Rosenborg 
+ 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-rosenborg-hamkam@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261028T170000Z
+DTEND:20261028T184500Z
+SUMMARY:Rosenborg 1-2 HamKam
+DESCRIPTION:Noregsbikarinn
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-hamkam-aalesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:HAMKAM | Noregsbikarinn | Fjórða umferð | 🏟️ | Aalesund 
+ 🇳🇴
+DESCRIPTION:Tími óstaðfestur · Noregsbikarinn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-hamkam-aalesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:HamKam - Aalesund · TBD
+DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · No
+ regsbikarinn
+END:VEVENT
+END:VCALENDAR

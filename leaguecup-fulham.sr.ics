@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fulham · Liga kup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20260827-fulham-afc-wimbledon-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:FULHAM | Liga kup | Drugo kolo - Južna sekcija | 🏟️ | AFC Wim
+ bledon 🇬🇧
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Liga kup\nStadion: Craven Co
+ ttage\, Fulham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260827-fulham-afc-wimbledon@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260827T190000Z
+DTEND:20260827T204500Z
+SUMMARY:Fulham 3-0 AFC Wimbledon
+DESCRIPTION:Liga kup
+LOCATION:Craven Cottage\, Fulham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260915-west-ham-united-fulham-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:FULHAM | Liga kup | Treće kolo | ✈️ | West Ham United 🇬🇧
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Liga kup\nStadion: London St
+ adium\, Stratford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260915-west-ham-united-fulham@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260915T184500Z
+DTEND:20260915T203000Z
+SUMMARY:West Ham United 2-3 Fulham
+DESCRIPTION:Liga kup
+LOCATION:London Stadium\, Stratford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261028-fulham-crystal-palace-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:FULHAM | Liga kup | Četvrto kolo | 🏟️ | Crystal Palace 🇬
+ 🇧
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Liga kup\nStadion: Craven Co
+ ttage\, Fulham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261028-fulham-crystal-palace@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261028T194500Z
+DTEND:20261028T213000Z
+SUMMARY:Fulham 0-1 Crystal Palace
+DESCRIPTION:Liga kup
+LOCATION:Craven Cottage\, Fulham
+END:VEVENT
+END:VCALENDAR

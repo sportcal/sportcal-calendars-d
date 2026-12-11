@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Livingston · Skotijas kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scottishcup-20261128-clydebank-livingston-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:LIVINGSTON | Skotijas kauss | Trešā kārta | ✈️ | Clydebank 
+ 🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Holm Park\, Clydebank
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261128-clydebank-livingston@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20261128T150000Z
+DTEND:20261128T164500Z
+SUMMARY:Clydebank 0-4 Livingston
+DESCRIPTION:Skotijas kauss
+LOCATION:Holm Park\, Clydebank
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20270116-east-kilbride-livingston-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:LIVINGSTON | Skotijas kauss | Ceturtā kārta | ✈️ | East Kilbr
+ ide 🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: K-Park Training Academy\, East Kilbride
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20270116-east-kilbride-livingston@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20270116T150000Z
+DTEND:20270116T164500Z
+SUMMARY:East Kilbride - Livingston
+DESCRIPTION:Skotijas kauss
+LOCATION:K-Park Training Academy\, East Kilbride
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:England · HEIMSMEISTARAKEPPNI KVENNA Í RUGBY LEAGUE
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:rlwcw-20261017-england-wales-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:ENGLAND | HEIMSMEISTARAKEPPNI KVENNA Í RUGBY LEAGUE | U1 | 🏟️
+  | Wales
+DESCRIPTION:Upphaf leiks: 08:35 (Europe/Madrid) · Heimsmeistarakeppni kven
+ na í rugby league\nLeikvangur: Perth Rectangular Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261017-england-wales@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261017T063500Z
+DTEND:20261017T082000Z
+SUMMARY:England - Wales
+DESCRIPTION:Heimsmeistarakeppni kvenna í rugby league
+LOCATION:Perth Rectangular Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261024-australia-england-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:ENGLAND | HEIMSMEISTARAKEPPNI KVENNA Í RUGBY LEAGUE | U2 | ✈️ 
+ | Australia
+DESCRIPTION:Upphaf leiks: 11:05 (Europe/Madrid) · Heimsmeistarakeppni kven
+ na í rugby league\nLeikvangur: Perth Rectangular Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261024-australia-england@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261024T090500Z
+DTEND:20261024T105000Z
+SUMMARY:Australia - England
+DESCRIPTION:Heimsmeistarakeppni kvenna í rugby league
+LOCATION:Perth Rectangular Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261030-england-samoa-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:ENGLAND | HEIMSMEISTARAKEPPNI KVENNA Í RUGBY LEAGUE | U3 | 🏟️
+  | Samoa
+DESCRIPTION:Upphaf leiks: 07:50 (Europe/Madrid) · Heimsmeistarakeppni kven
+ na í rugby league\nLeikvangur: Wollongong Showground\, Wollongong
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261030-england-samoa@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261030T065000Z
+DTEND:20261030T083500Z
+SUMMARY:England - Samoa
+DESCRIPTION:Heimsmeistarakeppni kvenna í rugby league
+LOCATION:Wollongong Showground\, Wollongong
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ireland · Pokal šestih narodov
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:wsixnations-20270410-scotland-ireland-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:IRELAND | Pokal šestih narodov | K1 | ✈️ | Scotland
+DESCRIPTION:Začetek: 18:00 (Europe/Madrid) · Ženski Pokal šestih narodo
+ v\nStadion: Murrayfield Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270410-scotland-ireland@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270410T160000Z
+DTEND:20270410T174500Z
+SUMMARY:Scotland - Ireland
+DESCRIPTION:Ženski Pokal šestih narodov
+LOCATION:Murrayfield Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270417-ireland-france-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:IRELAND | Pokal šestih narodov | K2 | 🏟️ | France
+DESCRIPTION:Začetek: 15:30 (Europe/Madrid) · Ženski Pokal šestih narodo
+ v\nStadion: Dexcom Stadium\, Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270417-ireland-france@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270417T133000Z
+DTEND:20270417T151500Z
+SUMMARY:Ireland - France
+DESCRIPTION:Ženski Pokal šestih narodov
+LOCATION:Dexcom Stadium\, Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270424-wales-ireland-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:IRELAND | Pokal šestih narodov | K3 | ✈️ | Wales
+DESCRIPTION:Začetek: 13:30 (Europe/Madrid) · Ženski Pokal šestih narodo
+ v\nStadion: Cardiff Arms Park\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270424-wales-ireland@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270424T113000Z
+DTEND:20270424T131500Z
+SUMMARY:Wales - Ireland
+DESCRIPTION:Ženski Pokal šestih narodov
+LOCATION:Cardiff Arms Park\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270508-ireland-england-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:IRELAND | Pokal šestih narodov | K4 | 🏟️ | England
+DESCRIPTION:Začetek: 15:45 (Europe/Madrid) · Ženski Pokal šestih narodo
+ v\nStadion: Aviva Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270508-ireland-england@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270508T134500Z
+DTEND:20270508T153000Z
+SUMMARY:Ireland - England
+DESCRIPTION:Ženski Pokal šestih narodov
+LOCATION:Aviva Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270515-italy-ireland-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:IRELAND | Pokal šestih narodov | K5 | ✈️ | Italy
+DESCRIPTION:Začetek: 13:15 (Europe/Madrid) · Ženski Pokal šestih narodo
+ v
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270515-italy-ireland@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270515T111500Z
+DTEND:20270515T130000Z
+SUMMARY:Italy - Ireland
+DESCRIPTION:Ženski Pokal šestih narodov
+END:VEVENT
+END:VCALENDAR

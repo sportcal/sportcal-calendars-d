@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Luton Town · Ligový pohár
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20260808-gillingham-luton-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:LUTON | Ligový pohár | Prvé kolo - Južná sekcia | ✈️ | Gil
+ lingham 🇬🇧
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Ligový pohár\nŠtadión: 
+ Priestfield Stadium\, Gillingham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-gillingham-luton-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Gillingham 0-3 Luton Town
+DESCRIPTION:Ligový pohár
+LOCATION:Priestfield Stadium\, Gillingham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260827-chelsea-luton-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:LUTON | Ligový pohár | Druhé kolo - Južná sekcia | ✈️ | Ch
+ elsea 🇬🇧
+DESCRIPTION:Začiatok: 20:30 (Europe/Madrid) · Ligový pohár\nŠtadión: 
+ Stamford Bridge\, Fulham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260827-chelsea-luton-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260827T183000Z
+DTEND:20260827T201500Z
+SUMMARY:Chelsea 2-0 Luton Town
+DESCRIPTION:Ligový pohár
+LOCATION:Stamford Bridge\, Fulham
+END:VEVENT
+END:VCALENDAR

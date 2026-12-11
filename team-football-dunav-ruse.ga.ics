@@ -1,0 +1,497 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dunav Ruse · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Bulgarian Cup\, First League.
+X-SPORTCAL-COMBINED:bulgariancup,firstleaguebg
+BEGIN:VEVENT
+UID:firstleaguebg-20260717-pfc-levski-sofia-dunav-ruse-dia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+SUMMARY:DUNAV RUSE | An Chéad Sraith na Bulgáire | B1 | ✈️ | PFC Levs
+ ki Sofia 🇧🇬
+DESCRIPTION:Tús an chluiche: 20:15 (Europe/Madrid) · An Chéad Sraith na 
+ Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20260717-pfc-levski-sofia-dunav-ruse@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART:20260717T181500Z
+DTEND:20260717T200000Z
+SUMMARY:PFC Levski Sofia 2-1 Dunav Ruse
+DESCRIPTION:An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20260727-dunav-ruse-ludogorets-dia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20260727
+DTEND;VALUE=DATE:20260728
+SUMMARY:DUNAV RUSE | An Chéad Sraith na Bulgáire | B2 | 🏟️ | Ludogor
+ ets 🇧🇬
+DESCRIPTION:Tús an chluiche: 18:00 (Europe/Madrid) · An Chéad Sraith na 
+ Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20260727-dunav-ruse-ludogorets@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART:20260727T160000Z
+DTEND:20260727T174500Z
+SUMMARY:Dunav Ruse 0-2 Ludogorets
+DESCRIPTION:An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20260802-cska-sofia-dunav-ruse-dia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:DUNAV RUSE | An Chéad Sraith na Bulgáire | B3 | ✈️ | CSKA Sof
+ ia 🇧🇬
+DESCRIPTION:Tús an chluiche: 20:15 (Europe/Madrid) · An Chéad Sraith na 
+ Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20260802-cska-sofia-dunav-ruse@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART:20260802T181500Z
+DTEND:20260802T200000Z
+SUMMARY:CSKA Sofia 2-1 Dunav Ruse
+DESCRIPTION:An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20260808-dunav-ruse-arda-dia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:DUNAV RUSE | An Chéad Sraith na Bulgáire | B4 | 🏟️ | Arda 
+ 🇧🇬
+DESCRIPTION:Tús an chluiche: 20:15 (Europe/Madrid) · An Chéad Sraith na 
+ Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20260808-dunav-ruse-arda@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART:20260808T181500Z
+DTEND:20260808T200000Z
+SUMMARY:Dunav Ruse 0-2 Arda
+DESCRIPTION:An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20260816-lokomotiv-plovdiv-dunav-ruse-dia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260817
+SUMMARY:DUNAV RUSE | An Chéad Sraith na Bulgáire | B5 | ✈️ | Lokomoti
+ v Plovdiv 🇧🇬
+DESCRIPTION:Tús an chluiche: 20:15 (Europe/Madrid) · An Chéad Sraith na 
+ Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20260816-lokomotiv-plovdiv-dunav-ruse@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART:20260816T181500Z
+DTEND:20260816T200000Z
+SUMMARY:Lokomotiv Plovdiv 1-2 Dunav Ruse
+DESCRIPTION:An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20260821-cherno-more-dunav-ruse-dia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:DUNAV RUSE | An Chéad Sraith na Bulgáire | B6 | ✈️ | Cherno M
+ ore 🇧🇬
+DESCRIPTION:Tús an chluiche: 20:15 (Europe/Madrid) · An Chéad Sraith na 
+ Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20260821-cherno-more-dunav-ruse@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART:20260821T181500Z
+DTEND:20260821T200000Z
+SUMMARY:Cherno More 3-1 Dunav Ruse
+DESCRIPTION:An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20260831-dunav-ruse-lokomotiv-sofia-dia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:DUNAV RUSE | An Chéad Sraith na Bulgáire | B7 | 🏟️ | Lokomot
+ iv Sofia 🇧🇬
+DESCRIPTION:Tús an chluiche: 18:00 (Europe/Madrid) · An Chéad Sraith na 
+ Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20260831-dunav-ruse-lokomotiv-sofia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART:20260831T160000Z
+DTEND:20260831T174500Z
+SUMMARY:Dunav Ruse 2-2 Lokomotiv Sofia
+DESCRIPTION:An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20260907-dunav-ruse-slavia-sofia-dia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:DUNAV RUSE | An Chéad Sraith na Bulgáire | B8 | 🏟️ | Slavia 
+ Sofia 🇧🇬
+DESCRIPTION:Tús an chluiche: 19:30 (Europe/Madrid) · An Chéad Sraith na 
+ Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20260907-dunav-ruse-slavia-sofia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART:20260907T173000Z
+DTEND:20260907T191500Z
+SUMMARY:Dunav Ruse 0-1 Slavia Sofia
+DESCRIPTION:An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20260912-cska-1948-dunav-ruse-dia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:DUNAV RUSE | An Chéad Sraith na Bulgáire | B9 | ✈️ | CSKA 194
+ 8 🇧🇬
+DESCRIPTION:Tús an chluiche: 18:00 (Europe/Madrid) · An Chéad Sraith na 
+ Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20260912-cska-1948-dunav-ruse@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART:20260912T160000Z
+DTEND:20260912T174500Z
+SUMMARY:CSKA 1948 2-1 Dunav Ruse
+DESCRIPTION:An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20260919-dunav-ruse-botev-vratsa-dia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:DUNAV RUSE | An Chéad Sraith na Bulgáire | B10 | 🏟️ | Botev 
+ Vratsa 🇧🇬
+DESCRIPTION:Tús an chluiche: 13:00 (Europe/Madrid) · An Chéad Sraith na 
+ Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20260919-dunav-ruse-botev-vratsa@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART:20260919T110000Z
+DTEND:20260919T124500Z
+SUMMARY:Dunav Ruse 2-2 Botev Vratsa
+DESCRIPTION:An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20261011-septemvri-sofia-dunav-ruse-dia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:DUNAV RUSE | An Chéad Sraith na Bulgáire | B11 | ✈️ | Septemv
+ ri Sofia 🇧🇬
+DESCRIPTION:Tús an chluiche: 14:00 (Europe/Madrid) · An Chéad Sraith na 
+ Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20261011-septemvri-sofia-dunav-ruse@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART:20261011T120000Z
+DTEND:20261011T134500Z
+SUMMARY:Septemvri Sofia 2-3 Dunav Ruse
+DESCRIPTION:An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261017-rilski-sportist-dunav-ruse-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:DUNAV RUSE | Corn na Bulgáire | Babhta na 32 | ✈️ | Rilski Spo
+ rtist 🇧🇬
+DESCRIPTION:Tús an chluiche: 14:00 (Europe/Madrid) · Corn na Bulgáire\nS
+ taid: Stadion Iskar\, Samokov
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261017-rilski-sportist-dunav-ruse@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261017T120000Z
+DTEND:20261017T134500Z
+SUMMARY:Rilski Sportist 2-3 Dunav Ruse
+DESCRIPTION:Corn na Bulgáire
+LOCATION:Stadion Iskar\, Samokov
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20261024-dunav-ruse-spartak-varna-dia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:DUNAV RUSE | An Chéad Sraith na Bulgáire | B12 | 🏟️ | Sparta
+ k Varna 🇧🇬
+DESCRIPTION:Tús an chluiche: 13:00 (Europe/Madrid) · An Chéad Sraith na 
+ Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20261024-dunav-ruse-spartak-varna@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART:20261024T110000Z
+DTEND:20261024T124500Z
+SUMMARY:Dunav Ruse 2-0 Spartak Varna
+DESCRIPTION:An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20261031-dunav-ruse-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:DUNAV RUSE | An Chéad Sraith na Bulgáire | B14 | 🏟️ | PFC Le
+ vski Sofia 🇧🇬
+DESCRIPTION:Tús an chluiche: 15:30 (Europe/Madrid) · An Chéad Sraith na 
+ Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20261031-dunav-ruse-pfc-levski-sofia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART:20261031T143000Z
+DTEND:20261031T161500Z
+SUMMARY:Dunav Ruse 0-1 PFC Levski Sofia
+DESCRIPTION:An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20261106-botev-plovdiv-dunav-ruse-dia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:DUNAV RUSE | An Chéad Sraith na Bulgáire | B13 | ✈️ | Botev P
+ lovdiv 🇧🇬
+DESCRIPTION:Tús an chluiche: 18:15 (Europe/Madrid) · An Chéad Sraith na 
+ Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20261106-botev-plovdiv-dunav-ruse@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART:20261106T171500Z
+DTEND:20261106T190000Z
+SUMMARY:Botev Plovdiv 1-1 Dunav Ruse
+DESCRIPTION:An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20261123-ludogorets-dunav-ruse-dia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:DUNAV RUSE | An Chéad Sraith na Bulgáire | B15 | ✈️ | Ludogor
+ ets 🇧🇬
+DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · An Chéad Sraith na 
+ Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20261123-ludogorets-dunav-ruse@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART:20261123T160000Z
+DTEND:20261123T174500Z
+SUMMARY:Ludogorets 1-0 Dunav Ruse
+DESCRIPTION:An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20261206-arda-dunav-ruse-dia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:DUNAV RUSE | An Chéad Sraith na Bulgáire | B17 | ✈️ | Arda 
+ 🇧🇬
+DESCRIPTION:Tús an chluiche: 11:45 (Europe/Madrid) · An Chéad Sraith na 
+ Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20261206-arda-dunav-ruse@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART:20261206T104500Z
+DTEND:20261206T123000Z
+SUMMARY:Arda 0-1 Dunav Ruse
+DESCRIPTION:An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261212-dunav-ruse-lokomotiv-sofia-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:DUNAV RUSE | Corn na Bulgáire | Babhta na 16 | 🏟️ | Lokomotiv
+  Sofia 🇧🇬
+DESCRIPTION:Tús an chluiche: 12:30 (Europe/Madrid) · Corn na Bulgáire\nS
+ taid: Gradski stadion\, Ruse
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261212-dunav-ruse-lokomotiv-sofia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261212T113000Z
+DTEND:20261212T131500Z
+SUMMARY:Dunav Ruse - Lokomotiv Sofia
+DESCRIPTION:Corn na Bulgáire
+LOCATION:Gradski stadion\, Ruse
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20270213-dunav-ruse-lokomotiv-plovdiv-dia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:DUNAV RUSE | An Chéad Sraith na Bulgáire | B18 | 🏟️ | Lokomo
+ tiv Plovdiv 🇧🇬
+DESCRIPTION:Am le deimhniú · An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20270213-dunav-ruse-lokomotiv-plovdiv@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Dunav Ruse - Lokomotiv Plovdiv · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20270220-dunav-ruse-cherno-more-dia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:DUNAV RUSE | An Chéad Sraith na Bulgáire | B19 | 🏟️ | Cherno
+  More 🇧🇬
+DESCRIPTION:Am le deimhniú · An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20270220-dunav-ruse-cherno-more@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Dunav Ruse - Cherno More · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20270227-lokomotiv-sofia-dunav-ruse-dia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:DUNAV RUSE | An Chéad Sraith na Bulgáire | B20 | ✈️ | Lokomot
+ iv Sofia 🇧🇬
+DESCRIPTION:Am le deimhniú · An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20270227-lokomotiv-sofia-dunav-ruse@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Lokomotiv Sofia - Dunav Ruse · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20270306-slavia-sofia-dunav-ruse-dia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:DUNAV RUSE | An Chéad Sraith na Bulgáire | B21 | ✈️ | Slavia 
+ Sofia 🇧🇬
+DESCRIPTION:Am le deimhniú · An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20270306-slavia-sofia-dunav-ruse@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Slavia Sofia - Dunav Ruse · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20270313-dunav-ruse-cska-1948-dia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:DUNAV RUSE | An Chéad Sraith na Bulgáire | B22 | 🏟️ | CSKA 1
+ 948 🇧🇬
+DESCRIPTION:Am le deimhniú · An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20270313-dunav-ruse-cska-1948@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Dunav Ruse - CSKA 1948 · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20270320-botev-vratsa-dunav-ruse-dia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:DUNAV RUSE | An Chéad Sraith na Bulgáire | B23 | ✈️ | Botev V
+ ratsa 🇧🇬
+DESCRIPTION:Am le deimhniú · An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20270320-botev-vratsa-dunav-ruse@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Botev Vratsa - Dunav Ruse · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20270403-dunav-ruse-septemvri-sofia-dia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:DUNAV RUSE | An Chéad Sraith na Bulgáire | B24 | 🏟️ | Septem
+ vri Sofia 🇧🇬
+DESCRIPTION:Am le deimhniú · An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20270403-dunav-ruse-septemvri-sofia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Dunav Ruse - Septemvri Sofia · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20270410-spartak-varna-dunav-ruse-dia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:DUNAV RUSE | An Chéad Sraith na Bulgáire | B25 | ✈️ | Spartak
+  Varna 🇧🇬
+DESCRIPTION:Am le deimhniú · An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20270410-spartak-varna-dunav-ruse@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Spartak Varna - Dunav Ruse · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20270417-dunav-ruse-botev-plovdiv-dia@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:DUNAV RUSE | An Chéad Sraith na Bulgáire | B26 | 🏟️ | Botev 
+ Plovdiv 🇧🇬
+DESCRIPTION:Am le deimhniú · An Chéad Sraith na Bulgáire
+END:VEVENT
+BEGIN:VEVENT
+UID:firstleaguebg-20270417-dunav-ruse-botev-plovdiv@sportcal
+DTSTAMP:20261211T195151Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Dunav Ruse - Botev Plovdiv · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · An Chéad Sraith na Bulgáire
+END:VEVENT
+END:VCALENDAR

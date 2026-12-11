@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Walsall · Līgas kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20260806-bristol-city-walsall-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260806
+DTEND;VALUE=DATE:20260807
+SUMMARY:WALSALL | Līgas kauss | Pirmā kārta - Dienvidu sekcija | ✈️ 
+ | Bristol City 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Līgas kauss\nStadion
+ s: Ashton Gate\, Bristol
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260806-bristol-city-walsall@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260806T184500Z
+DTEND:20260806T203000Z
+SUMMARY:Bristol City 0-1 Walsall
+DESCRIPTION:Līgas kauss
+LOCATION:Ashton Gate\, Bristol
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-walsall-leyton-orient-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:WALSALL | Līgas kauss | Otrā kārta - Dienvidu sekcija | 🏟️ 
+ | Leyton Orient 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Līgas kauss\nStadion
+ s: Bescot Stadium\, Walsall
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-walsall-leyton-orient@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T184500Z
+DTEND:20260825T203000Z
+SUMMARY:Walsall 0-0 Leyton Orient
+DESCRIPTION:Līgas kauss
+LOCATION:Bescot Stadium\, Walsall
+END:VEVENT
+END:VCALENDAR

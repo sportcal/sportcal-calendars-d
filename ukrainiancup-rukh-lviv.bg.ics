@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rukh Lviv · Купа на Украйна
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ukrainiancup-20260822-nyva-vinnytsia-rukh-lviv-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:RUKH LVIV | Купа на Украйна | 1/32 финал | ✈️
+  | Nyva Vinnytsia 🇺🇦
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа на Украй
+ на\nСтадион: Nyva training base\, Vinnytsia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20260822-nyva-vinnytsia-rukh-lviv@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260822T130000Z
+DTEND:20260822T144500Z
+SUMMARY:Nyva Vinnytsia 2-2 Rukh Lviv
+DESCRIPTION:Купа на Украйна\nNyva Vinnytsia won 4–3 on penal
+ ties.
+LOCATION:Nyva training base\, Vinnytsia
+END:VEVENT
+END:VCALENDAR

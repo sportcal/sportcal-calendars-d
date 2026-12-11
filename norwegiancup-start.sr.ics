@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Start · Norveški kup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260822-flekkefjord-start-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:START | Norveški kup | Prvo kolo | ✈️ | Flekkefjord 🇳🇴
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Norveški kup\nStadion: Uene
+ s stadion\, Flekkefjord
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260822-flekkefjord-start@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260822T140000Z
+DTEND:20260822T154500Z
+SUMMARY:Flekkefjord 1-2 Start
+DESCRIPTION:Norveški kup
+LOCATION:Uenes stadion\, Flekkefjord
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-vindbjart-start-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:START | Norveški kup | Drugo kolo | ✈️ | Vindbjart 🇳🇴
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: Spar
+ ebanken Norge-banen Vennesla\, Vennesla
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-vindbjart-start@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260916T160000Z
+DTEND:20260916T174500Z
+SUMMARY:Vindbjart 2-3 Start
+DESCRIPTION:Norveški kup
+LOCATION:Sparebanken Norge-banen Vennesla\, Vennesla
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261006-raufoss-start-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:START | Norveški kup | Treće kolo | ✈️ | Raufoss 🇳🇴
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: Namm
+ o Stadion\, Raufoss
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261006-raufoss-start@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261006T160000Z
+DTEND:20261006T174500Z
+SUMMARY:Raufoss 1-5 Start
+DESCRIPTION:Norveški kup
+LOCATION:Nammo Stadion\, Raufoss
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-sarpsborg-08-start-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:START | Norveški kup | Četvrto kolo | ✈️ | Sarpsborg 08 🇳
+ 🇴
+DESCRIPTION:Vreme početka čeka potvrdu · Norveški kup
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-sarpsborg-08-start@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Sarpsborg 08 - Start · TBD
+DESCRIPTION:Čeka se potvrda: vreme početka još nije zvanično. · Norve
+ ški kup
+END:VEVENT
+END:VCALENDAR

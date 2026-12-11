@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Houtvenne · Belgijos taurė
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20260926-lokeren-houtvenne-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:HOUTVENNE | Belgijos taurė | Šeštasis etapas | ✈️ | Lokeren 
+ 🇧🇪
+DESCRIPTION:Rungtynių pradžia: 20:00 (Europe/Madrid) · Belgijos taurė\n
+ Stadionas: Daknamstadion\, Lokeren
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20260926-lokeren-houtvenne@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260926T180000Z
+DTEND:20260926T194500Z
+SUMMARY:Lokeren 5-0 Houtvenne
+DESCRIPTION:Belgijos taurė
+LOCATION:Daknamstadion\, Lokeren
+END:VEVENT
+END:VCALENDAR

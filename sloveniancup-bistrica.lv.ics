@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bistrica · Slovēnijas kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260827-malibu-panonija-ga-ka-bistrica-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:BISTRICA | Slovēnijas kauss | Pirmā kārta | ✈️ | Malibu Pano
+ nija GA-KA 🇸🇮
+DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Slovēnijas kauss\nSt
+ adions: Igrišče Kapca\, Lendava
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260827-malibu-panonija-ga-ka-bistrica@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260827T150000Z
+DTEND:20260827T164500Z
+SUMMARY:Malibu Panonija GA-KA 0-5 Bistrica
+DESCRIPTION:Slovēnijas kauss
+LOCATION:Igrišče Kapca\, Lendava
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260909-bistrica-odranci-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:BISTRICA | Slovēnijas kauss | Otrā kārta | 🏟️ | Odranci 
+ 🇸🇮
+DESCRIPTION:Spēles sākums: 16:30 (Europe/Madrid) · Slovēnijas kauss\nSt
+ adions: Igrišče Bistrica\, Bistrica ob Sotli
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260909-bistrica-odranci@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260909T143000Z
+DTEND:20260909T161500Z
+SUMMARY:Bistrica 1-6 Odranci
+DESCRIPTION:Slovēnijas kauss
+LOCATION:Igrišče Bistrica\, Bistrica ob Sotli
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261023-bistrica-bilje-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:BISTRICA | Slovēnijas kauss | Sešpadsmitdaļfināls | 🏟️ | B
+ ilje 🇸🇮
+DESCRIPTION:Slovēnijas kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261023-bistrica-bilje@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Bistrica 4-3 Bilje
+DESCRIPTION:Slovēnijas kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261119-roltek-dob-bistrica-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:BISTRICA | Slovēnijas kauss | Astotdaļfināls | ✈️ | Roltek D
+ ob 🇸🇮
+DESCRIPTION:Slovēnijas kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261119-roltek-dob-bistrica@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Roltek Dob 1-1 Bistrica
+DESCRIPTION:Slovēnijas kauss\nRoltek Dob won 4–3 on penalties.
+END:VEVENT
+END:VCALENDAR

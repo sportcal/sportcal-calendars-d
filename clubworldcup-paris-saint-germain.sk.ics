@@ -1,0 +1,141 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Paris Saint-Germain · Majstrovstvá sveta klubov
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20250615-paris-saint-germain-atletico-madrid-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250615
+DTEND;VALUE=DATE:20250616
+SUMMARY:PSG | Majstrovstvá sveta klubov | Skupina B | 🏟️ | Atlético 
+ de Madrid 🇪🇸
+DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Majstrovstvá sveta klubov 
+ FIFA\nŠtadión: Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250615-paris-saint-germain-atletico-madrid@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250615T190000Z
+DTEND:20250615T204500Z
+SUMMARY:Paris Saint-Germain 4-0 Atlético de Madrid
+DESCRIPTION:Majstrovstvá sveta klubov FIFA
+LOCATION:Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250620-paris-saint-germain-botafogo-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250620
+DTEND;VALUE=DATE:20250621
+SUMMARY:PSG | Majstrovstvá sveta klubov | Skupina B | 🏟️ | Botafogo
+DESCRIPTION:Začiatok: 03:00 (Europe/Madrid) · Majstrovstvá sveta klubov 
+ FIFA\nŠtadión: Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250620-paris-saint-germain-botafogo@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250620T010000Z
+DTEND:20250620T024500Z
+SUMMARY:Paris Saint-Germain 0-1 Botafogo
+DESCRIPTION:Majstrovstvá sveta klubov FIFA
+LOCATION:Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250623-seattle-sounders-fc-paris-saint-germain-dia@sport
+ cal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250623
+DTEND;VALUE=DATE:20250624
+SUMMARY:PSG | Majstrovstvá sveta klubov | Skupina B | ✈️ | Seattle Sou
+ nders FC
+DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Majstrovstvá sveta klubov 
+ FIFA\nŠtadión: Lumen Field\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250623-seattle-sounders-fc-paris-saint-germain@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250623T190000Z
+DTEND:20250623T204500Z
+SUMMARY:Seattle Sounders FC 0-2 Paris Saint-Germain
+DESCRIPTION:Majstrovstvá sveta klubov FIFA
+LOCATION:Lumen Field\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250629-paris-saint-germain-inter-miami-cf-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250629
+DTEND;VALUE=DATE:20250630
+SUMMARY:PSG | Majstrovstvá sveta klubov | Osemfinále | 🏟️ | Inter Mi
+ ami CF
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Majstrovstvá sveta klubov 
+ FIFA\nŠtadión: Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250629-paris-saint-germain-inter-miami-cf@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250629T160000Z
+DTEND:20250629T174500Z
+SUMMARY:Paris Saint-Germain 4-0 Inter Miami CF
+DESCRIPTION:Majstrovstvá sveta klubov FIFA
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250705-paris-saint-germain-bayern-munich-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250705
+DTEND;VALUE=DATE:20250706
+SUMMARY:PSG | Majstrovstvá sveta klubov | Štvrťfinále | 🏟️ | Bayer
+ n Munich 🇩🇪
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Majstrovstvá sveta klubov 
+ FIFA\nŠtadión: Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250705-paris-saint-germain-bayern-munich@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250705T160000Z
+DTEND:20250705T174500Z
+SUMMARY:Paris Saint-Germain 2-0 Bayern Munich
+DESCRIPTION:Majstrovstvá sveta klubov FIFA
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250709-paris-saint-germain-real-madrid-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250709
+DTEND;VALUE=DATE:20250710
+SUMMARY:PSG | Majstrovstvá sveta klubov | Semifinále | 🏟️ | Real Mad
+ rid 🇪🇸
+DESCRIPTION:Začiatok: 21:10 (Europe/Madrid) · Majstrovstvá sveta klubov 
+ FIFA\nŠtadión: MetLife Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250709-paris-saint-germain-real-madrid@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250709T191000Z
+DTEND:20250709T205500Z
+SUMMARY:Paris Saint-Germain 4-0 Real Madrid
+DESCRIPTION:Majstrovstvá sveta klubov FIFA
+LOCATION:MetLife Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250713-chelsea-paris-saint-germain-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250713
+DTEND;VALUE=DATE:20250714
+SUMMARY:PSG | Majstrovstvá sveta klubov | Finále | ✈️ | Chelsea
+DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Majstrovstvá sveta klubov 
+ FIFA\nŠtadión: MetLife Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250713-chelsea-paris-saint-germain@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250713T190000Z
+DTEND:20250713T204500Z
+SUMMARY:Chelsea 3-0 Paris Saint-Germain
+DESCRIPTION:Majstrovstvá sveta klubov FIFA
+LOCATION:MetLife Stadium\, East Rutherford
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Blackpool · Ligovski pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20260808-grimsby-town-blackpool-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:BLACKPOOL | Ligovski pokal | Prvi krog - Severna sekcija | ✈️ |
+  Grimsby Town 🇬🇧
+DESCRIPTION:Začetek: 16:00 (Europe/Madrid) · Ligovski pokal\nStadion: Blu
+ ndell Park\, Cleethorpes
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-grimsby-town-blackpool@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Grimsby Town 1-3 Blackpool
+DESCRIPTION:Ligovski pokal
+LOCATION:Blundell Park\, Cleethorpes
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-blackpool-lincoln-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:BLACKPOOL | Ligovski pokal | Drugi krog - Severna sekcija | 🏟️
+  | Lincoln City 🇬🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Ligovski pokal\nStadion: Blo
+ omfield Road\, Blackpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-blackpool-lincoln-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T184500Z
+DTEND:20260825T203000Z
+SUMMARY:Blackpool 1-4 Lincoln City
+DESCRIPTION:Ligovski pokal
+LOCATION:Bloomfield Road\, Blackpool
+END:VEVENT
+END:VCALENDAR

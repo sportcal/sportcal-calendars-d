@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Erzurumspor · Turski kup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261202-kahramanmaras-istiklalspor-erzurumspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:ERZURUMSPOR | Turski kup | Četvrto kolo | ✈️ | Kahramanmaraş 
+ İstiklalspor 🇹🇷
+DESCRIPTION:Početak: 11:00 (Europe/Madrid) · Turski kup\nStadion: Kahrama
+ nmaraş Merkez\, Kahramanmaras
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261202-kahramanmaras-istiklalspor-erzurumspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261202T100000Z
+DTEND:20261202T114500Z
+SUMMARY:Kahramanmaraş İstiklalspor 1-3 Erzurumspor
+DESCRIPTION:Turski kup
+LOCATION:Kahramanmaraş Merkez\, Kahramanmaras
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261223-erzurumspor-antalyaspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:ERZURUMSPOR | Turski kup | Peto kolo | 🏟️ | Antalyaspor 🇹
+ 🇷
+DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Turski kup\nStadion: Erzurum
+  Kazım Karabekir\, Erzurum
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261223-erzurumspor-antalyaspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261223T130000Z
+DTEND:20261223T144500Z
+SUMMARY:Erzurumspor - Antalyaspor
+DESCRIPTION:Turski kup
+LOCATION:Erzurum Kazım Karabekir\, Erzurum
+END:VEVENT
+END:VCALENDAR

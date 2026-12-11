@@ -1,0 +1,115 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Australia · Световно първенство по ръг
+ би лига за жени
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:rlwcw-20261016-australia-samoa-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:AUSTRALIA | Световно първенство по ръгби 
+ лига за жени | К1 | 🏟️ | Samoa
+DESCRIPTION:Начало: 11:05 (Europe/Madrid) · Световно пър
+ венство по ръгби лига за жени\nСтадион: Wes
+ tern Sydney Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261016-australia-samoa@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261016T090500Z
+DTEND:20261016T105000Z
+SUMMARY:Australia - Samoa
+DESCRIPTION:Световно първенство по ръгби лига 
+ за жени
+LOCATION:Western Sydney Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261024-australia-england-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:AUSTRALIA | Световно първенство по ръгби 
+ лига за жени | К2 | 🏟️ | England
+DESCRIPTION:Начало: 11:05 (Europe/Madrid) · Световно пър
+ венство по ръгби лига за жени\nСтадион: Per
+ th Rectangular Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261024-australia-england@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261024T090500Z
+DTEND:20261024T105000Z
+SUMMARY:Australia - England
+DESCRIPTION:Световно първенство по ръгби лига 
+ за жени
+LOCATION:Perth Rectangular Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261101-australia-wales-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:AUSTRALIA | Световно първенство по ръгби 
+ лига за жени | К3 | 🏟️ | Wales
+DESCRIPTION:Начало: 05:45 (Europe/Madrid) · Световно пър
+ венство по ръгби лига за жени\nСтадион: Wes
+ tern Sydney Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261101-australia-wales@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261101T044500Z
+DTEND:20261101T063000Z
+SUMMARY:Australia - Wales
+DESCRIPTION:Световно първенство по ръгби лига 
+ за жени
+LOCATION:Western Sydney Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261108-australia-fiji-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:AUSTRALIA | Световно първенство по ръгби 
+ лига за жени | К4 | 🏟️ | Fiji
+DESCRIPTION:Начало: 07:55 (Europe/Madrid) · Световно пър
+ венство по ръгби лига за жени\nСтадион: Syd
+ ney Football Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261108-australia-fiji@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261108T065500Z
+DTEND:20261108T084000Z
+SUMMARY:Australia - Fiji
+DESCRIPTION:Световно първенство по ръгби лига 
+ за жени
+LOCATION:Sydney Football Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261115-australia-new-zealand-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:AUSTRALIA | Световно първенство по ръгби 
+ лига за жени | К5 | 🏟️ | New Zealand
+DESCRIPTION:Начало: 06:15 (Europe/Madrid) · Световно пър
+ венство по ръгби лига за жени\nСтадион: Lan
+ g Park\, Brisbane
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261115-australia-new-zealand@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261115T051500Z
+DTEND:20261115T070000Z
+SUMMARY:Australia - New Zealand
+DESCRIPTION:Световно първенство по ръгби лига 
+ за жени
+LOCATION:Lang Park\, Brisbane
+END:VEVENT
+END:VCALENDAR

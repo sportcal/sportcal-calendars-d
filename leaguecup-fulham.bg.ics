@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fulham · Купа на лигата
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20260827-fulham-afc-wimbledon-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:FULHAM | Купа на лигата | Втори кръг - Южн
+ а секция | 🏟️ | AFC Wimbledon 🇬🇧
+DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Купа на лигат
+ а\nСтадион: Craven Cottage\, Fulham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260827-fulham-afc-wimbledon@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260827T190000Z
+DTEND:20260827T204500Z
+SUMMARY:Fulham 3-0 AFC Wimbledon
+DESCRIPTION:Купа на лигата
+LOCATION:Craven Cottage\, Fulham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260915-west-ham-united-fulham-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:FULHAM | Купа на лигата | Трети кръг | ✈️ 
+ | West Ham United 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Купа на лигат
+ а\nСтадион: London Stadium\, Stratford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260915-west-ham-united-fulham@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260915T184500Z
+DTEND:20260915T203000Z
+SUMMARY:West Ham United 2-3 Fulham
+DESCRIPTION:Купа на лигата
+LOCATION:London Stadium\, Stratford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261028-fulham-crystal-palace-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:FULHAM | Купа на лигата | Четвърти кръг | 
+ 🏟️ | Crystal Palace 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Купа на лигат
+ а\nСтадион: Craven Cottage\, Fulham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261028-fulham-crystal-palace@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261028T194500Z
+DTEND:20261028T213000Z
+SUMMARY:Fulham 0-1 Crystal Palace
+DESCRIPTION:Купа на лигата
+LOCATION:Craven Cottage\, Fulham
+END:VEVENT
+END:VCALENDAR

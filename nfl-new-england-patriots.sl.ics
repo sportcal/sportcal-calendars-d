@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New England Patriots · NFL
+BEGIN:VEVENT
+UID:nfl-20261211-new-england-patriots-minnesota-vikings-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:NEW ENGLAND PATRIOTS | NFL | K14 | 🏟️ | Minnesota Vikings 🇺
+ 🇸
+DESCRIPTION:Začetek: 02:15 (Europe/Madrid) · NFL\nStadion: Gillette Stadi
+ um
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261211-new-england-patriots-minnesota-vikings@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261211T011500Z
+DTEND:20261211T030000Z
+SUMMARY:New England Patriots - Minnesota Vikings
+DESCRIPTION:NFL
+LOCATION:Gillette Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261222-kansas-city-chiefs-new-england-patriots-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:NEW ENGLAND PATRIOTS | NFL | K15 | ✈️ | Kansas City Chiefs 🇺
+ 🇸
+DESCRIPTION:Začetek: 02:15 (Europe/Madrid) · NFL\nStadion: Arrowhead Stad
+ ium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261222-kansas-city-chiefs-new-england-patriots@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261222T011500Z
+DTEND:20261222T030000Z
+SUMMARY:Kansas City Chiefs - New England Patriots
+DESCRIPTION:NFL
+LOCATION:Arrowhead Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261227-new-york-jets-new-england-patriots-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:NEW ENGLAND PATRIOTS | NFL | K16 | ✈️ | New York Jets 🇺🇸
+DESCRIPTION:Začetek: 19:00 (Europe/Madrid) · NFL\nStadion: MetLife Stadiu
+ m
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261227-new-york-jets-new-england-patriots@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261227T180000Z
+DTEND:20261227T194500Z
+SUMMARY:New York Jets - New England Patriots
+DESCRIPTION:NFL
+LOCATION:MetLife Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270103-new-england-patriots-denver-broncos-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:NEW ENGLAND PATRIOTS | NFL | K17 | 🏟️ | Denver Broncos 🇺
+ 🇸
+DESCRIPTION:Čas začetka čaka potrditev · NFL
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270103-new-england-patriots-denver-broncos@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:New England Patriots - Denver Broncos · TBD
+DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · NFL
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270110-new-england-patriots-miami-dolphins-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:NEW ENGLAND PATRIOTS | NFL | K18 | 🏟️ | Miami Dolphins 🇺
+ 🇸
+DESCRIPTION:Čas začetka čaka potrditev · NFL
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270110-new-england-patriots-miami-dolphins@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:New England Patriots - Miami Dolphins · TBD
+DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · NFL
+END:VEVENT
+END:VCALENDAR

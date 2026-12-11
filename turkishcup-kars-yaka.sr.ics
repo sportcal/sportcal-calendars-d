@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Karşıyaka · Turski kup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261006-kars-yaka-1923-afyonkarahisar-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:KARŞIYAKA | Turski kup | Drugo kolo | 🏟️ | 1923 Afyonkarahisa
+ r 🇹🇷
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Turski kup\nStadion: Alsanca
+ k Mustafa Denizli\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261006-kars-yaka-1923-afyonkarahisar@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261006T160000Z
+DTEND:20261006T174500Z
+SUMMARY:Karşıyaka 3-1 1923 Afyonkarahisar
+DESCRIPTION:Turski kup
+LOCATION:Alsancak Mustafa Denizli\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261027-boluspor-kars-yaka-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:KARŞIYAKA | Turski kup | Treće kolo | ✈️ | Boluspor 🇹🇷
+DESCRIPTION:Početak: 13:30 (Europe/Madrid) · Turski kup\nStadion: Bolu At
+ atürk\, Bolu
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261027-boluspor-kars-yaka@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261027T123000Z
+DTEND:20261027T141500Z
+SUMMARY:Boluspor 1-3 Karşıyaka
+DESCRIPTION:Turski kup
+LOCATION:Bolu Atatürk\, Bolu
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261202-amedspor-kars-yaka-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:KARŞIYAKA | Turski kup | Četvrto kolo | ✈️ | Amedspor 🇹
+ 🇷
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Turski kup\nStadion: Diyarba
+ kır\, Diyarbakir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261202-amedspor-kars-yaka@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261202T173000Z
+DTEND:20261202T191500Z
+SUMMARY:Amedspor 3-0 Karşıyaka
+DESCRIPTION:Turski kup
+LOCATION:Diyarbakır\, Diyarbakir
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wales · Svetovno prvenstvo v rugby league žensk
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:rlwcw-20261017-england-wales-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:WALES | Svetovno prvenstvo v rugby league žensk | K1 | ✈️ | En
+ gland
+DESCRIPTION:Začetek: 08:35 (Europe/Madrid) · Žensko svetovno prvenstvo v
+  rugby league\nStadion: Perth Rectangular Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261017-england-wales@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261017T063500Z
+DTEND:20261017T082000Z
+SUMMARY:England - Wales
+DESCRIPTION:Žensko svetovno prvenstvo v rugby league
+LOCATION:Perth Rectangular Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261023-samoa-wales-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:WALES | Svetovno prvenstvo v rugby league žensk | K2 | ✈️ | Sa
+ moa
+DESCRIPTION:Začetek: 08:50 (Europe/Madrid) · Žensko svetovno prvenstvo v
+  rugby league\nStadion: Western Sydney Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261023-samoa-wales@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261023T065000Z
+DTEND:20261023T083500Z
+SUMMARY:Samoa - Wales
+DESCRIPTION:Žensko svetovno prvenstvo v rugby league
+LOCATION:Western Sydney Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261101-australia-wales-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:WALES | Svetovno prvenstvo v rugby league žensk | K3 | ✈️ | Au
+ stralia
+DESCRIPTION:Začetek: 05:45 (Europe/Madrid) · Žensko svetovno prvenstvo v
+  rugby league\nStadion: Western Sydney Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261101-australia-wales@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261101T044500Z
+DTEND:20261101T063000Z
+SUMMARY:Australia - Wales
+DESCRIPTION:Žensko svetovno prvenstvo v rugby league
+LOCATION:Western Sydney Stadium\, Sydney
+END:VEVENT
+END:VCALENDAR

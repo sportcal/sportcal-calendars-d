@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ayr United · Šotimaa karikas
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scottishcup-20261127-largs-thistle-ayr-united-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:AYR | Šotimaa karikas | Kolmas ring | ✈️ | Largs Thistle 🇬
+ 🇧
+DESCRIPTION:Mängu algus: 20:30 (Europe/Madrid) · Šotimaa karikas\nStaadi
+ on: Barrfields Park\, Largs
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261127-largs-thistle-ayr-united@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20261127T193000Z
+DTEND:20261127T211500Z
+SUMMARY:Largs Thistle 0-3 Ayr United
+DESCRIPTION:Šotimaa karikas
+LOCATION:Barrfields Park\, Largs
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20270116-arbroath-ayr-united-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:AYR | Šotimaa karikas | Neljas ring | ✈️ | Arbroath 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Šotimaa karikas\nStaadi
+ on: Gayfield Park\, Arbroath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20270116-arbroath-ayr-united@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20270116T150000Z
+DTEND:20270116T164500Z
+SUMMARY:Arbroath - Ayr United
+DESCRIPTION:Šotimaa karikas
+LOCATION:Gayfield Park\, Arbroath
+END:VEVENT
+END:VCALENDAR

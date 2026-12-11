@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Trostianets · Corn na hÚcráine
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ukrainiancup-20260822-kolos-polonne-fc-trostianets-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:TROSTIANETS | Corn na hÚcráine | Babhta na 64 | ✈️ | Kolos Po
+ lonne 🇺🇦
+DESCRIPTION:Tús an chluiche: 12:00 (Europe/Madrid) · Corn na hÚcráine\n
+ Staid: Avanhard\, Zviahel\, Zhytomyr Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20260822-kolos-polonne-fc-trostianets@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260822T100000Z
+DTEND:20260822T114500Z
+SUMMARY:Kolos Polonne 1-2 FC Trostianets
+DESCRIPTION:Corn na hÚcráine
+LOCATION:Avanhard\, Zviahel\, Zhytomyr Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20261006-fc-trostianets-fc-chernihiv-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:TROSTIANETS | Corn na hÚcráine | Babhta na 32 | 🏟️ | FC Cher
+ nihiv 🇺🇦
+DESCRIPTION:Tús an chluiche: 10:00 (Europe/Madrid) · Corn na hÚcráine\n
+ Staid: imeni Kutsa\, Trostyanets
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20261006-fc-trostianets-fc-chernihiv@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20261006T080000Z
+DTEND:20261006T094500Z
+SUMMARY:FC Trostianets 2-4 FC Chernihiv
+DESCRIPTION:Corn na hÚcráine
+LOCATION:imeni Kutsa\, Trostyanets
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tottenham Hotspur · Купа на лигата
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20260826-tottenham-hotspur-charlton-athletic-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:SPURS | Купа на лигата | Втори кръг - Южна
+  секция | 🏟️ | Charlton Athletic 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Купа на лигат
+ а\nСтадион: Tottenham Hotspur Stadium\, Tottenham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260826-tottenham-hotspur-charlton-athletic@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260826T184500Z
+DTEND:20260826T203000Z
+SUMMARY:Tottenham Hotspur 5-1 Charlton Athletic
+DESCRIPTION:Купа на лигата
+LOCATION:Tottenham Hotspur Stadium\, Tottenham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260915-liverpool-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:SPURS | Купа на лигата | Трети кръг | ✈️ |
+  Liverpool 🇬🇧
+DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Купа на лигат
+ а\nСтадион: Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260915-liverpool-tottenham-hotspur@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260915T190000Z
+DTEND:20260915T204500Z
+SUMMARY:Liverpool 3-1 Tottenham Hotspur
+DESCRIPTION:Купа на лигата
+LOCATION:Anfield\, Liverpool
+END:VEVENT
+END:VCALENDAR

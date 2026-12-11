@@ -1,0 +1,103 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shanghai Port · FA Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20260619-shanghai-second-shanghai-port-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260620
+SUMMARY:SHANGHAI PORT | FA Cup | Ketvirtasis etapas | ✈️ | Shanghai Sec
+ ond 🇨🇳
+DESCRIPTION:Rungtynių pradžia: 09:30 (Europe/Madrid) · Kinijos FA taurė
+ \nStadionas: Lingang Football Complex Sports Center\, Shanghai
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20260619-shanghai-second-shanghai-port@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260619T073000Z
+DTEND:20260619T091500Z
+SUMMARY:Shanghai Second 1-2 Shanghai Port
+DESCRIPTION:Kinijos FA taurė
+LOCATION:Lingang Football Complex Sports Center\, Shanghai
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20260721-shanghai-port-shenzhen-peng-city-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260721
+DTEND;VALUE=DATE:20260722
+SUMMARY:SHANGHAI PORT | FA Cup | Penktasis etapas | 🏟️ | Shenzhen Peng
+  City 🇨🇳
+DESCRIPTION:Rungtynių pradžia: 13:00 (Europe/Madrid) · Kinijos FA taurė
+ \nStadionas: Pudong Football Stadium\, Shanghai
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20260721-shanghai-port-shenzhen-peng-city@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260721T110000Z
+DTEND:20260721T124500Z
+SUMMARY:Shanghai Port 1-1 Shenzhen Peng City
+DESCRIPTION:Kinijos FA taurė
+LOCATION:Pudong Football Stadium\, Shanghai
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20260901-shandong-taishan-shanghai-port-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:SHANGHAI PORT | FA Cup | Ketvirtfinaliai | ✈️ | Shandong Taisha
+ n 🇨🇳
+DESCRIPTION:Rungtynių pradžia: 13:35 (Europe/Madrid) · Kinijos FA taurė
+ \nStadionas: Jinan Olympic Sports Center Stadium\, Jinan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20260901-shandong-taishan-shanghai-port@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260901T113500Z
+DTEND:20260901T132000Z
+SUMMARY:Shandong Taishan 0-3 Shanghai Port
+DESCRIPTION:Kinijos FA taurė
+LOCATION:Jinan Olympic Sports Center Stadium\, Jinan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20261120-beijing-guoan-shanghai-port-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:SHANGHAI PORT | FA Cup | Pusfinaliai | ✈️ | Beijing Guoan 🇨
+ 🇳
+DESCRIPTION:Rungtynių pradžia: 12:35 (Europe/Madrid) · Kinijos FA taurė
+ \nStadionas: Workers' Stadium\, Beijing
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20261120-beijing-guoan-shanghai-port@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261120T113500Z
+DTEND:20261120T132000Z
+SUMMARY:Beijing Guoan 0-2 Shanghai Port
+DESCRIPTION:Kinijos FA taurė
+LOCATION:Workers' Stadium\, Beijing
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20261206-shanghai-port-yunnan-yukun-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:SHANGHAI PORT | FA Cup | Finalas | 🏟️ | Yunnan Yukun 🇨🇳
+DESCRIPTION:Rungtynių pradžia: 12:00 (Europe/Madrid) · Kinijos FA taurė
+ \nStadionas: Suzhou Olympic Sports Centre\, Suzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20261206-shanghai-port-yunnan-yukun@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261206T110000Z
+DTEND:20261206T124500Z
+SUMMARY:Shanghai Port 5-1 Yunnan Yukun
+DESCRIPTION:Kinijos FA taurė
+LOCATION:Suzhou Olympic Sports Centre\, Suzhou
+END:VEVENT
+END:VCALENDAR

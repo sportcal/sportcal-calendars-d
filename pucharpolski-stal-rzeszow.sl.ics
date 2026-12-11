@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stal Rzeszów · Poljski pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:pucharpolski-20260901-stal-rzeszow-podbeskidzie-bielsko-bia-a-dia@sport
+ cal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:STAL RZESZÓW | Poljski pokal | Prvi krog | 🏟️ | Podbeskidzie 
+ Bielsko-Biała 🇵🇱
+DESCRIPTION:Začetek: 19:00 (Europe/Madrid) · Poljski pokal\nStadion: Stad
+ ion Miejski\, Rzeszów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20260901-stal-rzeszow-podbeskidzie-bielsko-bia-a@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260901T170000Z
+DTEND:20260901T184500Z
+SUMMARY:Stal Rzeszów 3-0 Podbeskidzie Bielsko-Biała
+DESCRIPTION:Poljski pokal
+LOCATION:Stadion Miejski\, Rzeszów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20261029-arka-gdynia-stal-rzeszow-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:STAL RZESZÓW | Poljski pokal | Šestnajstina finala | ✈️ | Ark
+ a Gdynia 🇵🇱
+DESCRIPTION:Začetek: 19:00 (Europe/Madrid) · Poljski pokal\nStadion: Stad
+ ion GOSiR\, Gdynia
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20261029-arka-gdynia-stal-rzeszow@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261029T180000Z
+DTEND:20261029T194500Z
+SUMMARY:Arka Gdynia 1-2 Stal Rzeszów
+DESCRIPTION:Poljski pokal
+LOCATION:Stadion GOSiR\, Gdynia
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20261209-siarka-tarnobrzeg-stal-rzeszow-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:STAL RZESZÓW | Poljski pokal | Osmina finala | ✈️ | Siarka Tar
+ nobrzeg 🇵🇱
+DESCRIPTION:Začetek: 12:00 (Europe/Madrid) · Poljski pokal\nStadion: Stad
+ ion Miejski\, Tarnobrzeg
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20261209-siarka-tarnobrzeg-stal-rzeszow@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261209T110000Z
+DTEND:20261209T124500Z
+SUMMARY:Siarka Tarnobrzeg 3-0 Stal Rzeszów
+DESCRIPTION:Poljski pokal
+LOCATION:Stadion Miejski\, Tarnobrzeg
+END:VEVENT
+END:VCALENDAR

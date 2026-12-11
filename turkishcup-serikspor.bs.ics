@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Serikspor · Turski kup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261008-denizli-idman-yurdu-1959-serikspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:SERIKSPOR | Turski kup | Drugo kolo | ✈️ | Denizli İdman Yurdu
+  1959 🇹🇷
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Turski kup\nStadion: Denizli
+  Atatürk\, Denizli
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261008-denizli-idman-yurdu-1959-serikspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261008T140000Z
+DTEND:20261008T154500Z
+SUMMARY:Denizli İdman Yurdu 1959 0-1 Serikspor
+DESCRIPTION:Turski kup
+LOCATION:Denizli Atatürk\, Denizli
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261028-serikspor-hakkari-zapspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:SERIKSPOR | Turski kup | Treće kolo | 🏟️ | Hakkari Zapspor 
+ 🇹🇷
+DESCRIPTION:Početak: 11:30 (Europe/Madrid) · Turski kup\nStadion: Serik 
+ İsmail Ogan\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261028-serikspor-hakkari-zapspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261028T103000Z
+DTEND:20261028T121500Z
+SUMMARY:Serikspor 1-1 Hakkari Zapspor
+DESCRIPTION:Turski kup
+LOCATION:Serik İsmail Ogan\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261202-kocaelispor-serikspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:SERIKSPOR | Turski kup | Četvrto kolo | ✈️ | Kocaelispor 🇹
+ 🇷
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Turski kup\nStadion: Kocaeli
+ \, Kocaeli
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261202-kocaelispor-serikspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261202T150000Z
+DTEND:20261202T164500Z
+SUMMARY:Kocaelispor 5-0 Serikspor
+DESCRIPTION:Turski kup
+LOCATION:Kocaeli\, Kocaeli
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ankaraspor · Turcijas kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261028-ankaraspor-k-rklarelispor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:ANKARASPOR | Turcijas kauss | Trešā kārta | 🏟️ | Kırklarel
+ ispor 🇹🇷
+DESCRIPTION:Spēles sākums: 11:30 (Europe/Madrid) · Turcijas kauss\nStadi
+ ons: Sincan 15 Temmuz Milli Birlik\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261028-ankaraspor-k-rklarelispor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261028T103000Z
+DTEND:20261028T121500Z
+SUMMARY:Ankaraspor 3-2 Kırklarelispor
+DESCRIPTION:Turcijas kauss
+LOCATION:Sincan 15 Temmuz Milli Birlik\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261201-band-rmaspor-ankaraspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:ANKARASPOR | Turcijas kauss | Ceturtā kārta | ✈️ | Bandırmas
+ por 🇹🇷
+DESCRIPTION:Spēles sākums: 11:30 (Europe/Madrid) · Turcijas kauss\nStadi
+ ons: Bandırma 17 Eylül\, Balikesir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261201-band-rmaspor-ankaraspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261201T103000Z
+DTEND:20261201T121500Z
+SUMMARY:Bandırmaspor 2-0 Ankaraspor
+DESCRIPTION:Turcijas kauss
+LOCATION:Bandırma 17 Eylül\, Balikesir
+END:VEVENT
+END:VCALENDAR

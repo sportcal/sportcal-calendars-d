@@ -1,0 +1,95 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jacksonville Jaguars · NFL
+BEGIN:VEVENT
+UID:nfl-20261215-jacksonville-jaguars-pittsburgh-steelers-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:JACKSONVILLE JAGUARS | NFL | K14 | 🏟️ | Pittsburgh Steelers 
+ 🇺🇸
+DESCRIPTION:Početak: 02:15 (Europe/Madrid) · NFL\nStadion: EverBank Stadi
+ um
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261215-jacksonville-jaguars-pittsburgh-steelers@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261215T011500Z
+DTEND:20261215T030000Z
+SUMMARY:Jacksonville Jaguars - Pittsburgh Steelers
+DESCRIPTION:NFL
+LOCATION:EverBank Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261220-houston-texans-jacksonville-jaguars-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:JACKSONVILLE JAGUARS | NFL | K15 | ✈️ | Houston Texans 🇺🇸
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · NFL\nStadion: Reliant Stadiu
+ m
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261220-houston-texans-jacksonville-jaguars@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261220T180000Z
+DTEND:20261220T194500Z
+SUMMARY:Houston Texans - Jacksonville Jaguars
+DESCRIPTION:NFL
+LOCATION:Reliant Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261228-dallas-cowboys-jacksonville-jaguars-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:JACKSONVILLE JAGUARS | NFL | K16 | ✈️ | Dallas Cowboys 🇺🇸
+DESCRIPTION:Početak: 02:20 (Europe/Madrid) · NFL\nStadion: AT&T Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261228-dallas-cowboys-jacksonville-jaguars@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261228T012000Z
+DTEND:20261228T030500Z
+SUMMARY:Dallas Cowboys - Jacksonville Jaguars
+DESCRIPTION:NFL
+LOCATION:AT&T Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270103-jacksonville-jaguars-washington-commanders-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:JACKSONVILLE JAGUARS | NFL | K17 | 🏟️ | Washington Commanders 
+ 🇺🇸
+DESCRIPTION:Vrijeme početka čeka potvrdu · NFL
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270103-jacksonville-jaguars-washington-commanders@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Jacksonville Jaguars - Washington Commanders · TBD
+DESCRIPTION:Čeka se potvrda: vrijeme početka još nije službeno. · NFL
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270110-indianapolis-colts-jacksonville-jaguars-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:JACKSONVILLE JAGUARS | NFL | K18 | ✈️ | Indianapolis Colts 🇺
+ 🇸
+DESCRIPTION:Vrijeme početka čeka potvrdu · NFL
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270110-indianapolis-colts-jacksonville-jaguars@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Indianapolis Colts - Jacksonville Jaguars · TBD
+DESCRIPTION:Čeka se potvrda: vrijeme početka još nije službeno. · NFL
+END:VEVENT
+END:VCALENDAR

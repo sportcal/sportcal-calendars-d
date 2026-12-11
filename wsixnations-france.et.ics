@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:France · Kuue rahvuse turniir
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:wsixnations-20270410-italy-france-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:FRANCE | Kuue rahvuse turniir | V1 | ✈️ | Italy
+DESCRIPTION:Mängu algus: 13:30 (Europe/Madrid) · Naiste kuue rahvuse turn
+ iir
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270410-italy-france@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270410T113000Z
+DTEND:20270410T131500Z
+SUMMARY:Italy - France
+DESCRIPTION:Naiste kuue rahvuse turniir
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270417-ireland-france-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:FRANCE | Kuue rahvuse turniir | V2 | ✈️ | Ireland
+DESCRIPTION:Mängu algus: 15:30 (Europe/Madrid) · Naiste kuue rahvuse turn
+ iir\nStaadion: Dexcom Stadium\, Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270417-ireland-france@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270417T133000Z
+DTEND:20270417T151500Z
+SUMMARY:Ireland - France
+DESCRIPTION:Naiste kuue rahvuse turniir
+LOCATION:Dexcom Stadium\, Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270424-france-scotland-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:FRANCE | Kuue rahvuse turniir | V3 | 🏟️ | Scotland
+DESCRIPTION:Mängu algus: 15:45 (Europe/Madrid) · Naiste kuue rahvuse turn
+ iir\nStaadion: Stade de l'Abbé-Deschamps\, Auxerre
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270424-france-scotland@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270424T134500Z
+DTEND:20270424T153000Z
+SUMMARY:France - Scotland
+DESCRIPTION:Naiste kuue rahvuse turniir
+LOCATION:Stade de l'Abbé-Deschamps\, Auxerre
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270508-france-wales-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:FRANCE | Kuue rahvuse turniir | V4 | 🏟️ | Wales
+DESCRIPTION:Mängu algus: 13:30 (Europe/Madrid) · Naiste kuue rahvuse turn
+ iir\nStaadion: Stade Saint-Symphorien\, Metz
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270508-france-wales@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270508T113000Z
+DTEND:20270508T131500Z
+SUMMARY:France - Wales
+DESCRIPTION:Naiste kuue rahvuse turniir
+LOCATION:Stade Saint-Symphorien\, Metz
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270515-england-france-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:FRANCE | Kuue rahvuse turniir | V5 | ✈️ | England
+DESCRIPTION:Mängu algus: 17:45 (Europe/Madrid) · Naiste kuue rahvuse turn
+ iir\nStaadion: Twickenham Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270515-england-france@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270515T154500Z
+DTEND:20270515T173000Z
+SUMMARY:England - France
+DESCRIPTION:Naiste kuue rahvuse turniir
+LOCATION:Twickenham Stadium\, London
+END:VEVENT
+END:VCALENDAR

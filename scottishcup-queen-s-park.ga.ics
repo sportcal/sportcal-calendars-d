@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Queen's Park · Corn na hAlban
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scottishcup-20261128-queen-s-park-the-spartans-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:QUEEN'S PARK | Corn na hAlban | Tríú babhta | 🏟️ | The Spart
+ ans 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Lesser Hampden\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261128-queen-s-park-the-spartans@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20261128T150000Z
+DTEND:20261128T164500Z
+SUMMARY:Queen's Park 4-1 The Spartans
+DESCRIPTION:Corn na hAlban
+LOCATION:Lesser Hampden\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20270116-kilmarnock-queen-s-park-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:QUEEN'S PARK | Corn na hAlban | Ceathrú babhta | ✈️ | Kilmarno
+ ck 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Rugby Park\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20270116-kilmarnock-queen-s-park@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20270116T150000Z
+DTEND:20270116T164500Z
+SUMMARY:Kilmarnock - Queen's Park
+DESCRIPTION:Corn na hAlban
+LOCATION:Rugby Park\, Kilmarnock
+END:VEVENT
+END:VCALENDAR

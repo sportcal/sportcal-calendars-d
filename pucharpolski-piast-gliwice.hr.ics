@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Piast Gliwice · Poljski kup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:pucharpolski-20260901-chemik-bydgoszcz-piast-gliwice-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:PIAST GLIWICE | Poljski kup | Prvo kolo | ✈️ | Chemik Bydgoszcz
+  🇵🇱
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Poljski kup\nStadion: Czesł
+ aw Kobus Stadium\, Bydgoszcz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20260901-chemik-bydgoszcz-piast-gliwice@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260901T140000Z
+DTEND:20260901T154500Z
+SUMMARY:Chemik Bydgoszcz 0-3 Piast Gliwice
+DESCRIPTION:Poljski kup
+LOCATION:Czesław Kobus Stadium\, Bydgoszcz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20261027-piast-gliwice-gornik-zabrze-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:PIAST GLIWICE | Poljski kup | Šesnaestina finala | 🏟️ | Górn
+ ik Zabrze 🇵🇱
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Miejski im. Piotra Wieczorka\, Gliwice
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20261027-piast-gliwice-gornik-zabrze@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261027T193000Z
+DTEND:20261027T211500Z
+SUMMARY:Piast Gliwice 0-0 Górnik Zabrze
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Miejski im. Piotra Wieczorka\, Gliwice
+END:VEVENT
+END:VCALENDAR

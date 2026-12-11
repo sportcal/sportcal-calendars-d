@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Heart of Midlothian · Deildarbikarinn
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scotleaguecup-20260816-heart-of-midlothian-inverness-caledonian-thistle
+ -dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260817
+SUMMARY:HEARTS | Deildarbikarinn | Önnur umferð | 🏟️ | Inverness Cal
+ edonian Thistle 🇬🇧
+DESCRIPTION:Upphaf leiks: 15:00 (Europe/Madrid) · Deildarbikar Skotlands\n
+ Leikvangur: Tynecastle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20260816-heart-of-midlothian-inverness-caledonian-thistle
+ @sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260816T130000Z
+DTEND:20260816T144500Z
+SUMMARY:Heart of Midlothian 6-2 Inverness Caledonian Thistle
+DESCRIPTION:Deildarbikar Skotlands
+LOCATION:Tynecastle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20260911-stenhousemuir-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:HEARTS | Deildarbikarinn | Fjórðungsúrslit | ✈️ | Stenhousem
+ uir 🇬🇧
+DESCRIPTION:Upphaf leiks: 20:45 (Europe/Madrid) · Deildarbikar Skotlands\n
+ Leikvangur: Ochilview Park\, Stenhousemuir
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20260911-stenhousemuir-heart-of-midlothian@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260911T184500Z
+DTEND:20260911T203000Z
+SUMMARY:Stenhousemuir 0-3 Heart of Midlothian
+DESCRIPTION:Deildarbikar Skotlands
+LOCATION:Ochilview Park\, Stenhousemuir
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20261101-heart-of-midlothian-hibernian-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:HEARTS | Deildarbikarinn | Undanúrslit | 🏟️ | Hibernian 🇬
+ 🇧
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Deildarbikar Skotlands\n
+ Leikvangur: Hampden Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20261101-heart-of-midlothian-hibernian@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261101T150000Z
+DTEND:20261101T164500Z
+SUMMARY:Heart of Midlothian 1-2 Hibernian
+DESCRIPTION:Deildarbikar Skotlands
+LOCATION:Hampden Park\, Glasgow
+END:VEVENT
+END:VCALENDAR

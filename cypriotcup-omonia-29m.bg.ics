@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Omonia 29M · Купа на Кипър
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cypriotcup-20261105-omonia-29m-aep-polemidion-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:OMONIA 29M | Купа на Кипър | Първи кръг | 🏟
+ ️ | AEP Polemidion 🇨🇾
+DESCRIPTION:Купа на Кипър
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20261105-omonia-29m-aep-polemidion@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Omonia 29M 6-2 AEP Polemidion
+DESCRIPTION:Купа на Кипър
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20270127-omonia-aradippou-omonia-29m-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:OMONIA 29M | Купа на Кипър | Втори кръг | ✈
+ ️ | Omonia Aradippou 🇨🇾
+DESCRIPTION:Начален час в очакване на потвържд
+ ение · Купа на Кипър
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20270127-omonia-aradippou-omonia-29m@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Omonia Aradippou - Omonia 29M · TBD
+DESCRIPTION:Очаква се потвърждение: началният 
+ час все още не е официален. · Купа на Кипъ
+ р
+END:VEVENT
+END:VCALENDAR

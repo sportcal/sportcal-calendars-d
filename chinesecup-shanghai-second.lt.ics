@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shanghai Second · FA Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20260313-huzhou-changxing-a-shanghai-second-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260313
+DTEND;VALUE=DATE:20260314
+SUMMARY:SHANGHAI SECOND | FA Cup | Pirmasis etapas | ✈️ | Huzhou Changx
+ ing (A) 🇨🇳
+DESCRIPTION:Rungtynių pradžia: 12:35 (Europe/Madrid) · Kinijos FA taurė
+ \nStadionas: Huzhou Olympic Sports Center Stadium\, Huzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20260313-huzhou-changxing-a-shanghai-second@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260313T113500Z
+DTEND:20260313T132000Z
+SUMMARY:Huzhou Changxing (A) 1-4 Shanghai Second
+DESCRIPTION:Kinijos FA taurė
+LOCATION:Huzhou Olympic Sports Center Stadium\, Huzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20260419-shanghai-second-guangdong-mingtu-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260419
+DTEND;VALUE=DATE:20260420
+SUMMARY:SHANGHAI SECOND | FA Cup | Antrasis etapas | 🏟️ | Guangdong Mi
+ ngtu 🇨🇳
+DESCRIPTION:Rungtynių pradžia: 09:30 (Europe/Madrid) · Kinijos FA taurė
+ \nStadionas: Lingang Football Complex Sports Center\, Shanghai
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20260419-shanghai-second-guangdong-mingtu@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260419T073000Z
+DTEND:20260419T091500Z
+SUMMARY:Shanghai Second 1-0 Guangdong Mingtu
+DESCRIPTION:Kinijos FA taurė
+LOCATION:Lingang Football Complex Sports Center\, Shanghai
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20260516-shanghai-second-yanbian-longding-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260517
+SUMMARY:SHANGHAI SECOND | FA Cup | Trečiasis etapas | 🏟️ | Yanbian Lo
+ ngding 🇨🇳
+DESCRIPTION:Rungtynių pradžia: 09:30 (Europe/Madrid) · Kinijos FA taurė
+ \nStadionas: Lingang Football Complex Sports Center\, Shanghai
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20260516-shanghai-second-yanbian-longding@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260516T073000Z
+DTEND:20260516T091500Z
+SUMMARY:Shanghai Second 1-0 Yanbian Longding
+DESCRIPTION:Kinijos FA taurė
+LOCATION:Lingang Football Complex Sports Center\, Shanghai
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20260619-shanghai-second-shanghai-port-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260620
+SUMMARY:SHANGHAI SECOND | FA Cup | Ketvirtasis etapas | 🏟️ | Shanghai 
+ Port 🇨🇳
+DESCRIPTION:Rungtynių pradžia: 09:30 (Europe/Madrid) · Kinijos FA taurė
+ \nStadionas: Lingang Football Complex Sports Center\, Shanghai
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20260619-shanghai-second-shanghai-port@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260619T073000Z
+DTEND:20260619T091500Z
+SUMMARY:Shanghai Second 1-2 Shanghai Port
+DESCRIPTION:Kinijos FA taurė
+LOCATION:Lingang Football Complex Sports Center\, Shanghai
+END:VEVENT
+END:VCALENDAR

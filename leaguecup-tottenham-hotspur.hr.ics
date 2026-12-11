@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tottenham Hotspur · Liga-kup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20260826-tottenham-hotspur-charlton-athletic-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:SPURS | Liga-kup | Drugo kolo - Južna sekcija | 🏟️ | Charlton
+  Athletic 🇬🇧
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Liga-kup\nStadion: Tottenham
+  Hotspur Stadium\, Tottenham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260826-tottenham-hotspur-charlton-athletic@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260826T184500Z
+DTEND:20260826T203000Z
+SUMMARY:Tottenham Hotspur 5-1 Charlton Athletic
+DESCRIPTION:Liga-kup
+LOCATION:Tottenham Hotspur Stadium\, Tottenham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260915-liverpool-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:SPURS | Liga-kup | Treće kolo | ✈️ | Liverpool 🇬🇧
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Liga-kup\nStadion: Anfield\,
+  Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260915-liverpool-tottenham-hotspur@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260915T190000Z
+DTEND:20260915T204500Z
+SUMMARY:Liverpool 3-1 Tottenham Hotspur
+DESCRIPTION:Liga-kup
+LOCATION:Anfield\, Liverpool
+END:VEVENT
+END:VCALENDAR

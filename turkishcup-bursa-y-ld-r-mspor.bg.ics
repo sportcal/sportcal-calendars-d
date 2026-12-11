@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bursa Yıldırımspor · Купа на Турция
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261007-bursa-y-ld-r-mspor-amasyaspor-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:YILDIRIMSPOR | Купа на Турция | Втори кръг | 
+ 🏟️ | Amasyaspor 🇹🇷
+DESCRIPTION:Начало: 13:30 (Europe/Madrid) · Купа на Турци
+ я\nСтадион: Minareli Çavuş\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261007-bursa-y-ld-r-mspor-amasyaspor@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261007T113000Z
+DTEND:20261007T131500Z
+SUMMARY:Bursa Yıldırımspor 2-0 Amasyaspor
+DESCRIPTION:Купа на Турция
+LOCATION:Minareli Çavuş\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261028-sakaryaspor-bursa-y-ld-r-mspor-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:YILDIRIMSPOR | Купа на Турция | Трети кръг | 
+ ✈️ | Sakaryaspor 🇹🇷
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Турци
+ я\nСтадион: Yeni Sakarya Atatürk\, Sakarya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261028-sakaryaspor-bursa-y-ld-r-mspor@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261028T150000Z
+DTEND:20261028T164500Z
+SUMMARY:Sakaryaspor 2-3 Bursa Yıldırımspor
+DESCRIPTION:Купа на Турция
+LOCATION:Yeni Sakarya Atatürk\, Sakarya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261202-antalyaspor-bursa-y-ld-r-mspor-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:YILDIRIMSPOR | Купа на Турция | Четвърти кръ
+ г | ✈️ | Antalyaspor 🇹🇷
+DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Купа на Турци
+ я\nСтадион: Antalya\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261202-antalyaspor-bursa-y-ld-r-mspor@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261202T120000Z
+DTEND:20261202T134500Z
+SUMMARY:Antalyaspor 3-2 Bursa Yıldırımspor
+DESCRIPTION:Купа на Турция
+LOCATION:Antalya\, Antalya
+END:VEVENT
+END:VCALENDAR

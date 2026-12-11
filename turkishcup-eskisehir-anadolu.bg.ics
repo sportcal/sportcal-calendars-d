@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Eskişehir Anadolu · Купа на Турция
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20260916-osmaneli-eskisehir-anadolu-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:ANADOLU | Купа на Турция | Първи кръг | ✈️
+  | Osmaneli 🇹🇷
+DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Купа на Турци
+ я\nСтадион: Osmaneli İlçe\, Bilecik
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260916-osmaneli-eskisehir-anadolu@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20260916T110000Z
+DTEND:20260916T124500Z
+SUMMARY:Osmaneli 0-1 Eskişehir Anadolu
+DESCRIPTION:Купа на Турция
+LOCATION:Osmaneli İlçe\, Bilecik
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261007-eskisehir-anadolu-kepezspor-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:ANADOLU | Купа на Турция | Втори кръг | 🏟
+ ️ | Kepezspor 🇹🇷
+DESCRIPTION:Начало: 13:30 (Europe/Madrid) · Купа на Турци
+ я\nСтадион: Osmangazi Üniversitesi\, Eskisehir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261007-eskisehir-anadolu-kepezspor@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261007T113000Z
+DTEND:20261007T131500Z
+SUMMARY:Eskişehir Anadolu 4-2 Kepezspor
+DESCRIPTION:Купа на Турция
+LOCATION:Osmangazi Üniversitesi\, Eskisehir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261028-eskisehir-anadolu-68-aksaray-belediyespor-dia@sport
+ cal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:ANADOLU | Купа на Турция | Трети кръг | 🏟
+ ️ | 68 Aksaray Belediyespor 🇹🇷
+DESCRIPTION:Начало: 11:30 (Europe/Madrid) · Купа на Турци
+ я\nСтадион: Osmangazi Üniversitesi\, Eskisehir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261028-eskisehir-anadolu-68-aksaray-belediyespor@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261028T103000Z
+DTEND:20261028T121500Z
+SUMMARY:Eskişehir Anadolu 3-1 68 Aksaray Belediyespor
+DESCRIPTION:Купа на Турция
+LOCATION:Osmangazi Üniversitesi\, Eskisehir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261202-eskisehir-anadolu-samsunspor-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:ANADOLU | Купа на Турция | Четвърти кръг | 
+ 🏟️ | Samsunspor 🇹🇷
+DESCRIPTION:Начало: 12:00 (Europe/Madrid) · Купа на Турци
+ я\nСтадион: Osmangazi Üniversitesi\, Eskisehir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261202-eskisehir-anadolu-samsunspor@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261202T110000Z
+DTEND:20261202T124500Z
+SUMMARY:Eskişehir Anadolu 0-3 Samsunspor
+DESCRIPTION:Купа на Турция
+LOCATION:Osmangazi Üniversitesi\, Eskisehir
+END:VEVENT
+END:VCALENDAR

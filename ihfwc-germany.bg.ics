@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Germany · Световно първенство
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ihfwc-20270113-germany-tunisia-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:GERMANY | Световно първенство | Grup preliminar A
+  | 🏟️ | Tunisia
+DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Световно пър
+ венство на ИХФ\nСтадион: SAP Garden\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:ihfwc-20270113-germany-tunisia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270113T193000Z
+DTEND:20270113T211500Z
+SUMMARY:Germany - Tunisia
+DESCRIPTION:Световно първенство на ИХФ
+LOCATION:SAP Garden\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:ihfwc-20270115-uruguay-germany-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:GERMANY | Световно първенство | Grup preliminar A
+  | ✈️ | Uruguay
+DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Световно пър
+ венство на ИХФ\nСтадион: SAP Garden\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:ihfwc-20270115-uruguay-germany@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270115T193000Z
+DTEND:20270115T211500Z
+SUMMARY:Uruguay - Germany
+DESCRIPTION:Световно първенство на ИХФ
+LOCATION:SAP Garden\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:ihfwc-20270117-germany-serbia-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:GERMANY | Световно първенство | Grup preliminar A
+  | 🏟️ | Serbia
+DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Световно пър
+ венство на ИХФ\nСтадион: SAP Garden\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:ihfwc-20270117-germany-serbia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270117T193000Z
+DTEND:20270117T211500Z
+SUMMARY:Germany - Serbia
+DESCRIPTION:Световно първенство на ИХФ
+LOCATION:SAP Garden\, Munich
+END:VEVENT
+END:VCALENDAR

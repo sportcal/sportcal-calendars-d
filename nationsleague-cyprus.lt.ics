@@ -1,0 +1,153 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cyprus · Tautų lyga
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:nationsleague-20260925-montenegro-cyprus-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:CYPRUS | Tautų lyga | Lliga C – Jornada 1 | ✈️ | Montenegro
+DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · UEFA Tautų lyga\
+ nStadionas: Podgorica City Stadium\, Podgorica
+END:VEVENT
+BEGIN:VEVENT
+UID:nationsleague-20260925-montenegro-cyprus@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20260925T184500Z
+DTEND:20260925T203000Z
+SUMMARY:Montenegro 2-1 Cyprus
+DESCRIPTION:UEFA Tautų lyga
+LOCATION:Podgorica City Stadium\, Podgorica
+END:VEVENT
+BEGIN:VEVENT
+UID:nationsleague-20260928-latvia-cyprus-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:CYPRUS | Tautų lyga | Lliga C – Jornada 2 | ✈️ | Latvia
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · UEFA Tautų lyga\
+ nStadionas: Skonto Stadium\, Riga
+END:VEVENT
+BEGIN:VEVENT
+UID:nationsleague-20260928-latvia-cyprus@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20260928T160000Z
+DTEND:20260928T174500Z
+SUMMARY:Latvia 0-0 Cyprus
+DESCRIPTION:UEFA Tautų lyga
+LOCATION:Skonto Stadium\, Riga
+END:VEVENT
+BEGIN:VEVENT
+UID:nationsleague-20261002-cyprus-armenia-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:CYPRUS | Tautų lyga | Lliga C – Jornada 3 | 🏟️ | Armenia
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · UEFA Tautų lyga\
+ nStadionas: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:nationsleague-20261002-cyprus-armenia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20261002T160000Z
+DTEND:20261002T174500Z
+SUMMARY:Cyprus 2-0 Armenia
+DESCRIPTION:UEFA Tautų lyga
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:nationsleague-20261005-cyprus-latvia-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+SUMMARY:CYPRUS | Tautų lyga | Lliga C – Jornada 4 | 🏟️ | Latvia
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · UEFA Tautų lyga\
+ nStadionas: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:nationsleague-20261005-cyprus-latvia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20261005T160000Z
+DTEND:20261005T174500Z
+SUMMARY:Cyprus 2-1 Latvia
+DESCRIPTION:UEFA Tautų lyga
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:nationsleague-20261112-armenia-cyprus-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:CYPRUS | Tautų lyga | Lliga C – Jornada 5 | ✈️ | Armenia
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · UEFA Tautų lyga\
+ nStadionas: Vazgen Sargsyan Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:nationsleague-20261112-armenia-cyprus@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20261112T170000Z
+DTEND:20261112T184500Z
+SUMMARY:Armenia 1-1 Cyprus
+DESCRIPTION:UEFA Tautų lyga
+LOCATION:Vazgen Sargsyan Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:nationsleague-20261115-cyprus-montenegro-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:CYPRUS | Tautų lyga | Lliga C – Jornada 6 | 🏟️ | Montenegro
+DESCRIPTION:Rungtynių pradžia: 15:00 (Europe/Madrid) · UEFA Tautų lyga\
+ nStadionas: Alphamega Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:nationsleague-20261115-cyprus-montenegro@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20261115T140000Z
+DTEND:20261115T154500Z
+SUMMARY:Cyprus 1-4 Montenegro
+DESCRIPTION:UEFA Tautų lyga
+LOCATION:Alphamega Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:nationsleague-20270325-cyprus-north-macedonia-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:CYPRUS | Tautų lyga | Pereinamosios rungtynės | 🏟️ | North M
+ acedonia
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · UEFA Tautų lyga
+END:VEVENT
+BEGIN:VEVENT
+UID:nationsleague-20270325-cyprus-north-macedonia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20270325T170000Z
+DTEND:20270325T184500Z
+SUMMARY:Cyprus - North Macedonia
+DESCRIPTION:UEFA Tautų lyga
+END:VEVENT
+BEGIN:VEVENT
+UID:nationsleague-20270328-north-macedonia-cyprus-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:CYPRUS | Tautų lyga | Pereinamosios rungtynės | ✈️ | North Ma
+ cedonia
+DESCRIPTION:Rungtynių pradžia: 15:00 (Europe/Madrid) · UEFA Tautų lyga\
+ nStadionas: Toše Proeski Arena\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:nationsleague-20270328-north-macedonia-cyprus@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20270328T130000Z
+DTEND:20270328T144500Z
+SUMMARY:North Macedonia - Cyprus
+DESCRIPTION:UEFA Tautų lyga
+LOCATION:Toše Proeski Arena\, Skopje
+END:VEVENT
+END:VCALENDAR

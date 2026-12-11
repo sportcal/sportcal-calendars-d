@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dundonald Bluebell · Купа на Шотландия
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scottishcup-20260822-rutherglen-glencairn-dundonald-bluebell-dia@sportc
+ al
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:DUNDONALD | Купа на Шотландия | Втори пред
+ варителен кръг | ✈️ | Rutherglen Glencairn 🇬🇧
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: The Hamish B Allan Stadium\, Rutherglen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20260822-rutherglen-glencairn-dundonald-bluebell@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20260822T130000Z
+DTEND:20260822T144500Z
+SUMMARY:Rutherglen Glencairn 2-0 Dundonald Bluebell
+DESCRIPTION:Купа на Шотландия
+LOCATION:The Hamish B Allan Stadium\, Rutherglen
+END:VEVENT
+END:VCALENDAR

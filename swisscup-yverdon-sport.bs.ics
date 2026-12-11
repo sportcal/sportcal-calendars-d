@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Yverdon-Sport · Švicarski kup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:swisscup-20261017-old-boys-2i-yverdon-sport-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:YVERDON | Švicarski kup | Drugo kolo | ✈️ | Old Boys (2I) 🇨
+ 🇭
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Švicarski kup\nStadion: Sch
+ ützenmatte\, Basel
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20261017-old-boys-2i-yverdon-sport@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261017T150000Z
+DTEND:20261017T164500Z
+SUMMARY:Old Boys (2I) 1-2 Yverdon-Sport
+DESCRIPTION:Švicarski kup
+LOCATION:Schützenmatte\, Basel
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20261202-yverdon-sport-thun-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:YVERDON | Švicarski kup | Treće kolo | 🏟️ | Thun 🇨🇭
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · Švicarski kup\nStadion: Sta
+ de Municipal\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20261202-yverdon-sport-thun@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261202T180000Z
+DTEND:20261202T194500Z
+SUMMARY:Yverdon-Sport 2-3 Thun
+DESCRIPTION:Švicarski kup
+LOCATION:Stade Municipal\, Yverdon-les-Bains
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Šenčur · Corn na Slóivéine
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20261024-sencur-krsko-posavje-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:ŠENČUR | Corn na Slóivéine | Babhta na 32 | 🏟️ | Krško Po
+ savje 🇸🇮
+DESCRIPTION:Corn na Slóivéine
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261024-sencur-krsko-posavje@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:Šenčur 3-2 Krško Posavje
+DESCRIPTION:Corn na Slóivéine\nTar éis am breise.
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261121-svoboda-ljubljana-sencur-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:ŠENČUR | Corn na Slóivéine | Babhta na 16 | ✈️ | Svoboda Lj
+ ubljana 🇸🇮
+DESCRIPTION:Corn na Slóivéine
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261121-svoboda-ljubljana-sencur@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Svoboda Ljubljana 0-1 Šenčur
+DESCRIPTION:Corn na Slóivéine
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-roltek-dob-sencur-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:ŠENČUR | Corn na Slóivéine | Cluichí ceathrú ceannais | ✈
+ ️ | Roltek Dob 🇸🇮
+DESCRIPTION:Am le deimhniú · Corn na Slóivéine
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-roltek-dob-sencur@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Roltek Dob - Šenčur · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · Corn na Slóivéine
+END:VEVENT
+END:VCALENDAR

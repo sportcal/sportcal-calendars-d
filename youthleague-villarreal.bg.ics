@@ -1,0 +1,126 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Villarreal · Младежка лига
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20260908-borussia-dortmund-villarreal-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:VILLARREAL | Младежка лига | Jornada 1 | ✈️ | Borus
+ sia Dortmund 🇩🇪
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Младежка лиг
+ а на УЕФА\nСтадион: Dortmund Brackel Training Ground\, Dortm
+ und
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20260908-borussia-dortmund-villarreal@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20260908T140000Z
+DTEND:20260908T154500Z
+SUMMARY:Borussia Dortmund 2-3 Villarreal
+DESCRIPTION:Младежка лига на УЕФА
+LOCATION:Dortmund Brackel Training Ground\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20261013-villarreal-napoli-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:VILLARREAL | Младежка лига | Jornada 2 | 🏟️ | Napo
+ li 🇮🇹
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Младежка лиг
+ а на УЕФА\nСтадион: Mini Estadi\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20261013-villarreal-napoli@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20261013T140000Z
+DTEND:20261013T154500Z
+SUMMARY:Villarreal 5-0 Napoli
+DESCRIPTION:Младежка лига на УЕФА
+LOCATION:Mini Estadi\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20261020-liverpool-villarreal-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:VILLARREAL | Младежка лига | Jornada 3 | ✈️ | Liver
+ pool 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Младежка лиг
+ а на УЕФА\nСтадион: Liverpool Training Centre\, Kirkby
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20261020-liverpool-villarreal@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20261020T140000Z
+DTEND:20261020T154500Z
+SUMMARY:Liverpool 0-0 Villarreal
+DESCRIPTION:Младежка лига на УЕФА
+LOCATION:Liverpool Training Centre\, Kirkby
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20261103-villarreal-paris-saint-germain-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:VILLARREAL | Младежка лига | Jornada 4 | 🏟️ | Pari
+ s Saint-Germain 🇫🇷
+DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Младежка лиг
+ а на УЕФА\nСтадион: Ciudad Deportiva Villarreal CF\, Villarr
+ eal
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20261103-villarreal-paris-saint-germain@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20261103T120000Z
+DTEND:20261103T134500Z
+SUMMARY:Villarreal 3-0 Paris Saint-Germain
+DESCRIPTION:Младежка лига на УЕФА
+LOCATION:Ciudad Deportiva Villarreal CF\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20261125-slavia-prague-villarreal-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:VILLARREAL | Младежка лига | Jornada 5 | ✈️ | Slavi
+ a Prague
+DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Младежка лиг
+ а на УЕФА\nСтадион: Sports Centre Radotin\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20261125-slavia-prague-villarreal@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20261125T120000Z
+DTEND:20261125T134500Z
+SUMMARY:Slavia Prague 1-2 Villarreal
+DESCRIPTION:Младежка лига на УЕФА
+LOCATION:Sports Centre Radotin\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20261208-villarreal-sabah-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:VILLARREAL | Младежка лига | Jornada 6 | 🏟️ | Saba
+ h 🇦🇿
+DESCRIPTION:Начало: 12:00 (Europe/Madrid) · Младежка лиг
+ а на УЕФА\nСтадион: Mini Estadi de la Ciudad Deportiva del V
+ illarreal\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20261208-villarreal-sabah@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20261208T110000Z
+DTEND:20261208T124500Z
+SUMMARY:Villarreal 6-1 Sabah
+DESCRIPTION:Младежка лига на УЕФА
+LOCATION:Mini Estadi de la Ciudad Deportiva del Villarreal\, Villarreal
+END:VEVENT
+END:VCALENDAR

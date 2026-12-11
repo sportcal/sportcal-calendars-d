@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Anorthosis Famagusta · Cyperský pohár
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cypriotcup-20270120-aek-larnaca-anorthosis-famagusta-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:ANORTHOSIS | Cyperský pohár | Druhé kolo | ✈️ | AEK Larnaca 
+ 🇨🇾
+DESCRIPTION:Čas začiatku čaká na potvrdenie · Cyperský pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20270120-aek-larnaca-anorthosis-famagusta@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:AEK Larnaca - Anorthosis Famagusta · TBD
+DESCRIPTION:Čaká sa na potvrdenie: čas začiatku ešte nie je oficiálny
+ . · Cyperský pohár
+END:VEVENT
+END:VCALENDAR

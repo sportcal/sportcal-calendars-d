@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cameroon · Afrički kup nacija
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:afcon-20251224-cameroon-gabon-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20251224
+DTEND;VALUE=DATE:20251225
+SUMMARY:CAMEROON | Afrički kup nacija | Grupa F | 🏟️ | Gabon
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Afrički kup nacija\nStadion
+ : Adrar Stadium\, Agadir
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251224-cameroon-gabon@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20251224T200000Z
+DTEND:20251224T214500Z
+SUMMARY:Cameroon 1-0 Gabon
+DESCRIPTION:Afrički kup nacija
+LOCATION:Adrar Stadium\, Agadir
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251228-ivory-coast-cameroon-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20251228
+DTEND;VALUE=DATE:20251229
+SUMMARY:CAMEROON | Afrički kup nacija | Grupa F | ✈️ | Ivory Coast
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Afrički kup nacija\nStadion
+ : Marrakesh Stadium\, Marrakesh
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251228-ivory-coast-cameroon@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20251228T200000Z
+DTEND:20251228T214500Z
+SUMMARY:Ivory Coast 1-1 Cameroon
+DESCRIPTION:Afrički kup nacija
+LOCATION:Marrakesh Stadium\, Marrakesh
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251231-mozambique-cameroon-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20251231
+DTEND;VALUE=DATE:20260101
+SUMMARY:CAMEROON | Afrički kup nacija | Grupa F | ✈️ | Mozambique
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Afrički kup nacija\nStadion
+ : Adrar Stadium\, Agadir
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251231-mozambique-cameroon@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20251231T190000Z
+DTEND:20251231T204500Z
+SUMMARY:Mozambique 1-2 Cameroon
+DESCRIPTION:Afrički kup nacija
+LOCATION:Adrar Stadium\, Agadir
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20260104-south-africa-cameroon-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260105
+SUMMARY:CAMEROON | Afrički kup nacija | Osmina finala | ✈️ | South Afr
+ ica
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Afrički kup nacija\nStadion
+ : Al Medina Stadium\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20260104-south-africa-cameroon@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260104T190000Z
+DTEND:20260104T204500Z
+SUMMARY:South Africa 1-2 Cameroon
+DESCRIPTION:Afrički kup nacija
+LOCATION:Al Medina Stadium\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20260109-cameroon-morocco-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260109
+DTEND;VALUE=DATE:20260110
+SUMMARY:CAMEROON | Afrički kup nacija | Četvrtfinala | 🏟️ | Morocco
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Afrički kup nacija\nStadion
+ : Prince Moulay Abdellah Stadium\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20260109-cameroon-morocco@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260109T190000Z
+DTEND:20260109T204500Z
+SUMMARY:Cameroon 0-2 Morocco
+DESCRIPTION:Afrički kup nacija
+LOCATION:Prince Moulay Abdellah Stadium\, Rabat
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kirkintilloch Rob Roy · Škótsky pohár
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scottishcup-20260822-kirkintilloch-rob-roy-tynecastle-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:KIRKINTILLOCH | Škótsky pohár | Druhé predkolo | 🏟️ | Tyne
+ castle 🇬🇧
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Škótsky pohár\nŠtadión
+ : Kirkintilloch Community Sports Complex\, Kirkintilloch
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20260822-kirkintilloch-rob-roy-tynecastle@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20260822T140000Z
+DTEND:20260822T154500Z
+SUMMARY:Kirkintilloch Rob Roy 4-0 Tynecastle
+DESCRIPTION:Škótsky pohár
+LOCATION:Kirkintilloch Community Sports Complex\, Kirkintilloch
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20260912-kirkintilloch-rob-roy-rutherglen-glencairn-dia@spo
+ rtcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:KIRKINTILLOCH | Škótsky pohár | Tretie predkolo | 🏟️ | Ruth
+ erglen Glencairn 🇬🇧
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Škótsky pohár\nŠtadión
+ : Kirkintilloch Community Sports Complex\, Kirkintilloch
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20260912-kirkintilloch-rob-roy-rutherglen-glencairn@sportca
+ l
+DTSTAMP:20261211T190318Z
+DTSTART:20260912T140000Z
+DTEND:20260912T154500Z
+SUMMARY:Kirkintilloch Rob Roy 2-1 Rutherglen Glencairn
+DESCRIPTION:Škótsky pohár
+LOCATION:Kirkintilloch Community Sports Complex\, Kirkintilloch
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261003-kirkintilloch-rob-roy-banks-o-dee-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:KIRKINTILLOCH | Škótsky pohár | Prvé kolo | 🏟️ | Banks o' 
+ Dee 🇬🇧
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Škótsky pohár\nŠtadión
+ : Kirkintilloch Community Sports Complex\, Kirkintilloch
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261003-kirkintilloch-rob-roy-banks-o-dee@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20261003T140000Z
+DTEND:20261003T154500Z
+SUMMARY:Kirkintilloch Rob Roy 1-1 Banks o' Dee
+DESCRIPTION:Škótsky pohár\nBanks o' Dee won 9–8 on penalties.
+LOCATION:Kirkintilloch Community Sports Complex\, Kirkintilloch
+END:VEVENT
+END:VCALENDAR

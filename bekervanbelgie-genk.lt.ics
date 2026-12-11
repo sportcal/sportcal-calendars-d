@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Genk · Belgijos taurė
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20261017-virton-genk-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:GENK | Belgijos taurė | Septintasis etapas | ✈️ | Virton 🇧
+ 🇪
+DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · Belgijos taurė\n
+ Stadionas: Stade Yvan Georges\, Virton
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261017-virton-genk@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261017T184500Z
+DTEND:20261017T203000Z
+SUMMARY:Virton 0-2 Genk
+DESCRIPTION:Belgijos taurė
+LOCATION:Stade Yvan Georges\, Virton
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-beerschot-genk-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:GENK | Belgijos taurė | Aštuntasis etapas | ✈️ | Beerschot 
+ 🇧🇪
+DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · Belgijos taurė\n
+ Stadionas: Olympisch Stadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-beerschot-genk@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261205T194500Z
+DTEND:20261205T213000Z
+SUMMARY:Beerschot 0-4 Genk
+DESCRIPTION:Belgijos taurė
+LOCATION:Olympisch Stadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20270204-charleroi-genk-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:GENK | Belgijos taurė | Ketvirtfinaliai | ✈️ | Charleroi 🇧
+ 🇪
+DESCRIPTION:Laikas laukia patvirtinimo · Belgijos taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20270204-charleroi-genk@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Charleroi - Genk · TBD
+DESCRIPTION:Laukiama patvirtinimo: pradžios laikas dar nėra oficialus. ·
+  Belgijos taurė
+END:VEVENT
+END:VCALENDAR
