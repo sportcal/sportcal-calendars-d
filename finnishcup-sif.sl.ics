@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SIF · Pokal Finska
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260301-k-pallo-sif-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+SUMMARY:SIF | Pokal Finska | Group 9 (Ostrobothnia\, South Ostrobothnia\, C
+ entral Ostrobothnia) | ✈️ | K-Pallo 🇫🇮
+DESCRIPTION:Začetek: 10:00 (Europe/Madrid) · Pokal Finska\nStadion: LKI A
+ rena TN\, Bennäs
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260301-k-pallo-sif@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260301T090000Z
+DTEND:20260301T104500Z
+SUMMARY:K-Pallo 1-10 SIF
+DESCRIPTION:Pokal Finska
+LOCATION:LKI Arena TN\, Bennäs
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260327-vifk-sif-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260328
+SUMMARY:SIF | Pokal Finska | 2. krog - Grup 6 | ✈️ | VIFK 🇫🇮
+DESCRIPTION:Začetek: 17:00 (Europe/Madrid) · Pokal Finska\nStadion: Kamra
+ tvallen TN\, Vaasa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260327-vifk-sif@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260327T160000Z
+DTEND:20260327T174500Z
+SUMMARY:VIFK 3-2 SIF
+DESCRIPTION:Pokal Finska
+LOCATION:Kamratvallen TN\, Vaasa
+END:VEVENT
+END:VCALENDAR

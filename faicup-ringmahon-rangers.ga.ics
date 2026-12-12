@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ringmahon Rangers · Corn Éire
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20260516-liffey-wanderers-ringmahon-rangers-dia@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260517
+SUMMARY:RINGMAHON RANGERS | Corn Éire | Céad babhta | ✈️ | Liffey Wan
+ derers 🇮🇪
+DESCRIPTION:Tús an chluiche: 14:00 (Europe/Madrid) · Corn Éire\nStaid: I
+ rishtown Stadium\, Ringsend\, Dublin 4
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260516-liffey-wanderers-ringmahon-rangers@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART:20260516T120000Z
+DTEND:20260516T134500Z
+SUMMARY:Liffey Wanderers 1-1 Ringmahon Rangers
+DESCRIPTION:Corn Éire\nRingmahon Rangers won 4–3 on penalties.
+LOCATION:Irishtown Stadium\, Ringsend\, Dublin 4
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260719-ringmahon-rangers-bohemians-dia@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:RINGMAHON RANGERS | Corn Éire | Dara babhta | 🏟️ | Bohemians 
+ 🇮🇪
+DESCRIPTION:Am le deimhniú · Corn Éire
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260719-ringmahon-rangers-bohemians@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:Ringmahon Rangers - Bohemians · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · Corn Éire
+LOCATION:N/A\, N/A
+END:VEVENT
+END:VCALENDAR

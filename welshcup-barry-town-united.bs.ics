@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Barry Town United · Kup Wales
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:welshcup-20261017-barry-town-united-tredegar-town-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:BARRY TOWN | Kup Wales | Drugo kolo | 🏟️ | Tredegar Town 🇬
+ 🇧
+DESCRIPTION:Kup Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261017-barry-town-united-tredegar-town@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:Barry Town United 2-0 Tredegar Town
+DESCRIPTION:Kup Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261113-baglan-dragons-barry-town-united-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:BARRY TOWN | Kup Wales | Treće kolo | ✈️ | Baglan Dragons 🇬
+ 🇧
+DESCRIPTION:Kup Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261113-baglan-dragons-barry-town-united@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:Baglan Dragons 1-1 Barry Town United
+DESCRIPTION:Kup Wales\nBarry Town United won 3–2 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261212-barry-town-united-connah-s-quay-nomads-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:BARRY TOWN | Kup Wales | Četvrto kolo | 🏟️ | Connah's Quay No
+ mads 🇬🇧
+DESCRIPTION:Vrijeme početka čeka potvrdu · Kup Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261212-barry-town-united-connah-s-quay-nomads@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Barry Town United - Connah's Quay Nomads · TBD
+DESCRIPTION:Čeka se potvrda: vrijeme početka još nije zvanično. · Kup 
+ Wales
+END:VEVENT
+END:VCALENDAR

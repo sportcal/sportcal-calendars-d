@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Famos Vojkovići · Kup Bosna i Hercegovina
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261028-famos-vojkovici-leotar-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:FAMOS VOJKOVIĆI | Kup Bosna i Hercegovina | Šesnaestina finala | 
+ 🏟️ | Leotar 🇧🇦
+DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Kup Bosna i Hercegovina\nSta
+ dion: SRC Istočna Ilidža
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261028-famos-vojkovici-leotar@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261028T120000Z
+DTEND:20261028T134500Z
+SUMMARY:Famos Vojkovići 1-0 Leotar
+DESCRIPTION:Kup Bosna i Hercegovina
+LOCATION:SRC Istočna Ilidža
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-famos-vojkovici-posusje-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:FAMOS VOJKOVIĆI | Kup Bosna i Hercegovina | Osmina finala | 🏟
+ ️ | Posušje 🇧🇦
+DESCRIPTION:Vrijeme početka čeka potvrdu · Kup Bosna i Hercegovina
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-famos-vojkovici-posusje@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Famos Vojkovići - Posušje · TBD
+DESCRIPTION:Čeka se potvrda: vrijeme početka još nije službeno. · Kup 
+ Bosna i Hercegovina
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sheriff Tiraspol · Moldova karikas
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:moldovancup-20261028-sheriff-tiraspol-congaz-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:SHERIFF | Moldova karikas | Kaheksandikfinaal | 🏟️ | Congaz 
+ 🇲🇩
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Moldova karikas\nStaadio
+ n: Sheriff small Arena\, Tiraspol
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20261028-sheriff-tiraspol-congaz@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART:20261028T140000Z
+DTEND:20261028T154500Z
+SUMMARY:Sheriff Tiraspol 11-0 Congaz
+DESCRIPTION:Moldova karikas
+LOCATION:Sheriff small Arena\, Tiraspol
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270319-sheriff-tiraspol-milsami-orhei-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:SHERIFF | Moldova karikas | Veerandfinaalid | 🏟️ | Milsami Orh
+ ei 🇲🇩
+DESCRIPTION:Aeg kinnitamata · Moldova karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270319-sheriff-tiraspol-milsami-orhei@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Sheriff Tiraspol - Milsami Orhei · TBD
+DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · Moldova k
+ arikas
+LOCATION:Sheriff Arena\, Tiraspol
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270414-milsami-orhei-sheriff-tiraspol-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:SHERIFF | Moldova karikas | Veerandfinaalid | ✈️ | Milsami Orhe
+ i 🇲🇩
+DESCRIPTION:Aeg kinnitamata · Moldova karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270414-milsami-orhei-sheriff-tiraspol@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Milsami Orhei - Sheriff Tiraspol · TBD
+DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · Moldova k
+ arikas
+LOCATION:Orhei Stadium\, Orhei
+END:VEVENT
+END:VCALENDAR

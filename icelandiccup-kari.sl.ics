@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kári · Pokal Islandija
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20260319-sr-kari-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260319
+DTEND;VALUE=DATE:20260320
+SUMMARY:KÁRI | Pokal Islandija | Predkrog | ✈️ | SR 🇮🇸
+DESCRIPTION:Začetek: 20:00 (Europe/Madrid) · Pokal Islandija\nStadion: Þ
+ róttheimar
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260319-sr-kari@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260319T190000Z
+DTEND:20260319T204500Z
+SUMMARY:SR 2-8 Kári
+DESCRIPTION:Pokal Islandija
+LOCATION:Þróttheimar
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260330-alftanes-kari-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260330
+DTEND;VALUE=DATE:20260331
+SUMMARY:KÁRI | Pokal Islandija | 1/32 finala | ✈️ | Álftanes 🇮🇸
+DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Pokal Islandija\nStadion: HT
+ H völlurinn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260330-alftanes-kari@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260330T190000Z
+DTEND:20260330T204500Z
+SUMMARY:Álftanes 5-1 Kári
+DESCRIPTION:Pokal Islandija
+LOCATION:HTH völlurinn
+END:VEVENT
+END:VCALENDAR

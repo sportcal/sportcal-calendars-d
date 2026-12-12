@@ -1,0 +1,389 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Struga · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Macedonian Cup\, 1. MFL.
+X-SPORTCAL-COMBINED:kupmk,prvamflmk
+BEGIN:VEVENT
+UID:prvamflmk-20260725-struga-shkendija-77-dia@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:STRUGA | ПЪРВА ЛИГА СЕВЕРНА МАКЕДОНИЯ | К
+ 1 | 🏟️ | Shkëndija 77 🇲🇰
+DESCRIPTION:Начало: 17:30 (Europe/Madrid) · Първа лига Се
+ верна Македония\nСтадион: Струга
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20260725-struga-shkendija-77@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART:20260725T153000Z
+DTEND:20260725T171500Z
+SUMMARY:Struga 3-0 Shkëndija 77
+DESCRIPTION:Първа лига Северна Македония
+LOCATION:Струга
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20260809-skopje-struga-dia@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:STRUGA | ПЪРВА ЛИГА СЕВЕРНА МАКЕДОНИЯ | К
+ 2 | ✈️ | Skopje 🇲🇰
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Първа лига Се
+ верна Македония\nСтадион: Скопје
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20260809-skopje-struga@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART:20260809T150000Z
+DTEND:20260809T164500Z
+SUMMARY:Skopje 1-1 Struga
+DESCRIPTION:Първа лига Северна Македония
+LOCATION:Скопје
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20260816-struga-vardar-dia@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260817
+SUMMARY:STRUGA | ПЪРВА ЛИГА СЕВЕРНА МАКЕДОНИЯ | К
+ 3 | 🏟️ | Vardar 🇲🇰
+DESCRIPTION:Начало: 16:30 (Europe/Madrid) · Първа лига Се
+ верна Македония\nСтадион: Струга
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20260816-struga-vardar@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART:20260816T143000Z
+DTEND:20260816T161500Z
+SUMMARY:Struga 1-0 Vardar
+DESCRIPTION:Първа лига Северна Македония
+LOCATION:Струга
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20260824-shkendija-struga-dia@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260825
+SUMMARY:STRUGA | ПЪРВА ЛИГА СЕВЕРНА МАКЕДОНИЯ | К
+ 4 | ✈️ | Shkëndija 🇲🇰
+DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Първа лига Се
+ верна Македония\nСтадион: Скопје
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20260824-shkendija-struga@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART:20260824T170000Z
+DTEND:20260824T184500Z
+SUMMARY:Shkëndija 2-1 Struga
+DESCRIPTION:Първа лига Северна Македония
+LOCATION:Скопје
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20260828-struga-bregalnica-stip-dia@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:STRUGA | ПЪРВА ЛИГА СЕВЕРНА МАКЕДОНИЯ | К
+ 5 | 🏟️ | Bregalnica Štip 🇲🇰
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Първа лига Се
+ верна Македония\nСтадион: Струга
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20260828-struga-bregalnica-stip@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART:20260828T150000Z
+DTEND:20260828T164500Z
+SUMMARY:Struga 4-0 Bregalnica Štip
+DESCRIPTION:Първа лига Северна Македония
+LOCATION:Струга
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20260902-pobeda-valandovo-struga-dia@sportcal
+DTSTAMP:20261212T025321Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:STRUGA | Купа Северна Македония | Първи к
+ ръг | ✈️ | Pobeda Valandovo 🇲🇰
+DESCRIPTION:Начало: 16:30 (Europe/Madrid) · Купа Северна 
+ Македония\nСтадион: Gradska Plazha\, Struga
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20260902-pobeda-valandovo-struga@sportcal
+DTSTAMP:20261212T025321Z
+DTSTART:20260902T143000Z
+DTEND:20260902T161500Z
+SUMMARY:Pobeda Valandovo 1-10 Struga
+DESCRIPTION:Купа Северна Македония
+LOCATION:Gradska Plazha\, Struga
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20260907-struga-sileks-dia@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:STRUGA | ПЪРВА ЛИГА СЕВЕРНА МАКЕДОНИЯ | К
+ 6 | 🏟️ | Sileks 🇲🇰
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Първа лига Се
+ верна Македония\nСтадион: Струга
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20260907-struga-sileks@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART:20260907T140000Z
+DTEND:20260907T154500Z
+SUMMARY:Struga 1-0 Sileks
+DESCRIPTION:Първа лига Северна Македония
+LOCATION:Струга
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20260911-tikvesh-struga-dia@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:STRUGA | ПЪРВА ЛИГА СЕВЕРНА МАКЕДОНИЯ | К
+ 7 | ✈️ | Tikvesh 🇲🇰
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Първа лига Се
+ верна Македония\nСтадион: Кавадарци
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20260911-tikvesh-struga@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART:20260911T140000Z
+DTEND:20260911T154500Z
+SUMMARY:Tikvesh 2-2 Struga
+DESCRIPTION:Първа лига Северна Македония
+LOCATION:Кавадарци
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20260921-struga-arsimi-dia@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+SUMMARY:STRUGA | ПЪРВА ЛИГА СЕВЕРНА МАКЕДОНИЯ | К
+ 8 | 🏟️ | Arsimi 🇲🇰
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Първа лига Се
+ верна Македония\nСтадион: Струга
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20260921-struga-arsimi@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART:20260921T140000Z
+DTEND:20260921T154500Z
+SUMMARY:Struga 6-0 Arsimi
+DESCRIPTION:Първа лига Северна Македония
+LOCATION:Струга
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20261012-bashkimi-1947-struga-dia@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:STRUGA | ПЪРВА ЛИГА СЕВЕРНА МАКЕДОНИЯ | К
+ 9 | ✈️ | Bashkimi 1947 🇲🇰
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Първа лига Се
+ верна Македония\nСтадион: Куманово
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20261012-bashkimi-1947-struga@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART:20261012T130000Z
+DTEND:20261012T144500Z
+SUMMARY:Bashkimi 1947 2-1 Struga
+DESCRIPTION:Първа лига Северна Македония
+LOCATION:Куманово
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20261017-shkendija-77-struga-dia@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:STRUGA | ПЪРВА ЛИГА СЕВЕРНА МАКЕДОНИЯ | К
+ 10 | ✈️ | Shkëndija 77 🇲🇰
+DESCRIPTION:Начало: 12:00 (Europe/Madrid) · Първа лига Се
+ верна Македония\nСтадион: Скопје
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20261017-shkendija-77-struga@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART:20261017T100000Z
+DTEND:20261017T114500Z
+SUMMARY:Shkëndija 77 0-2 Struga
+DESCRIPTION:Първа лига Северна Македония
+LOCATION:Скопје
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20261024-struga-skopje-dia@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:STRUGA | ПЪРВА ЛИГА СЕВЕРНА МАКЕДОНИЯ | К
+ 11 | 🏟️ | Skopje 🇲🇰
+DESCRIPTION:Начало: 12:00 (Europe/Madrid) · Първа лига Се
+ верна Македония\nСтадион: Струга
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20261024-struga-skopje@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART:20261024T100000Z
+DTEND:20261024T114500Z
+SUMMARY:Struga 4-0 Skopje
+DESCRIPTION:Първа лига Северна Македония
+LOCATION:Струга
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20261028-struga-belasica-dia@sportcal
+DTSTAMP:20261212T025321Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:STRUGA | Купа Северна Македония | Втори к
+ ръг | 🏟️ | Belasica 🇲🇰
+DESCRIPTION:Начало: 13:30 (Europe/Madrid) · Купа Северна 
+ Македония\nСтадион: Gradska Plazha\, Struga
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20261028-struga-belasica@sportcal
+DTSTAMP:20261212T025321Z
+DTSTART:20261028T123000Z
+DTEND:20261028T141500Z
+SUMMARY:Struga 2-0 Belasica
+DESCRIPTION:Купа Северна Македония
+LOCATION:Gradska Plazha\, Struga
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20261102-vardar-struga-dia@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:STRUGA | ПЪРВА ЛИГА СЕВЕРНА МАКЕДОНИЯ | К
+ 12 | ✈️ | Vardar 🇲🇰
+DESCRIPTION:Начало: 14:00 (Europe/Madrid) · Първа лига Се
+ верна Македония\nСтадион: Скопје
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20261102-vardar-struga@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART:20261102T130000Z
+DTEND:20261102T144500Z
+SUMMARY:Vardar 0-1 Struga
+DESCRIPTION:Първа лига Северна Македония
+LOCATION:Скопје
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20261107-struga-shkendija-dia@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:STRUGA | ПЪРВА ЛИГА СЕВЕРНА МАКЕДОНИЯ | К
+ 13 | 🏟️ | Shkëndija 🇲🇰
+DESCRIPTION:Начало: 12:00 (Europe/Madrid) · Първа лига Се
+ верна Македония\nСтадион: Струга
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20261107-struga-shkendija@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART:20261107T110000Z
+DTEND:20261107T124500Z
+SUMMARY:Struga 1-0 Shkëndija
+DESCRIPTION:Първа лига Северна Македония
+LOCATION:Струга
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20261122-bregalnica-stip-struga-dia@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:STRUGA | ПЪРВА ЛИГА СЕВЕРНА МАКЕДОНИЯ | К
+ 14 | ✈️ | Bregalnica Štip 🇲🇰
+DESCRIPTION:Начало: 12:00 (Europe/Madrid) · Първа лига Се
+ верна Македония\nСтадион: Штип
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20261122-bregalnica-stip-struga@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART:20261122T110000Z
+DTEND:20261122T124500Z
+SUMMARY:Bregalnica Štip 1-2 Struga
+DESCRIPTION:Първа лига Северна Македония
+LOCATION:Штип
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20261128-sileks-struga-dia@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:STRUGA | ПЪРВА ЛИГА СЕВЕРНА МАКЕДОНИЯ | К
+ 15 | ✈️ | Sileks 🇲🇰
+DESCRIPTION:Начало: 12:00 (Europe/Madrid) · Първа лига Се
+ верна Македония\nСтадион: Кратово
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20261128-sileks-struga@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART:20261128T110000Z
+DTEND:20261128T124500Z
+SUMMARY:Sileks 1-0 Struga
+DESCRIPTION:Първа лига Северна Македония
+LOCATION:Кратово
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20261202-struga-tikvesh-dia@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:STRUGA | ПЪРВА ЛИГА СЕВЕРНА МАКЕДОНИЯ | К
+ 16 | 🏟️ | Tikvesh 🇲🇰
+DESCRIPTION:Начало: 12:00 (Europe/Madrid) · Първа лига Се
+ верна Македония\nСтадион: Струга
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20261202-struga-tikvesh@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART:20261202T110000Z
+DTEND:20261202T124500Z
+SUMMARY:Struga 1-0 Tikvesh
+DESCRIPTION:Първа лига Северна Македония
+LOCATION:Струга
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20261206-arsimi-struga-dia@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:STRUGA | ПЪРВА ЛИГА СЕВЕРНА МАКЕДОНИЯ | К
+ 17 | ✈️ | Arsimi 🇲🇰
+DESCRIPTION:Начало: 12:00 (Europe/Madrid) · Първа лига Се
+ верна Македония\nСтадион: Гостивар
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20261206-arsimi-struga@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART:20261206T110000Z
+DTEND:20261206T124500Z
+SUMMARY:Arsimi 1-3 Struga
+DESCRIPTION:Първа лига Северна Македония
+LOCATION:Гостивар
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20261212-struga-bashkimi-1947-dia@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:STRUGA | ПЪРВА ЛИГА СЕВЕРНА МАКЕДОНИЯ | К
+ 18 | 🏟️ | Bashkimi 1947 🇲🇰
+DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Първа лига Се
+ верна Македония\nСтадион: Струга
+END:VEVENT
+BEGIN:VEVENT
+UID:prvamflmk-20261212-struga-bashkimi-1947@sportcal
+DTSTAMP:20261212T025319Z
+DTSTART:20261212T120000Z
+DTEND:20261212T134500Z
+SUMMARY:Struga - Bashkimi 1947
+DESCRIPTION:Първа лига Северна Македония
+LOCATION:Струга
+END:VEVENT
+END:VCALENDAR

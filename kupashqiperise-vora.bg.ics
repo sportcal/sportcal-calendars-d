@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vora · Купа Албания
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-vora-flamurtari-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:VORA | Купа Албания | Осминафинал | 🏟️ |
+  Flamurtari 🇦🇱
+DESCRIPTION:Начален час в очакване на потвържд
+ ение · Купа Албания
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-vora-flamurtari@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Vora - Flamurtari · TBD
+DESCRIPTION:Очаква се потвърждение: началният 
+ час все още не е официален. · Купа Албани
+ я
+LOCATION:Vora Stadium\, Vorë
+END:VEVENT
+END:VCALENDAR

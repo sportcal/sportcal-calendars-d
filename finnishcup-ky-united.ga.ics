@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KY United · Corn an Fhionlainn
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260314-hoogee-23-ky-united-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20260315
+SUMMARY:KY UNITED | Corn an Fhionlainn | Group 2 (Capital region) | ✈️ 
+ | HooGee/23 🇫🇮
+DESCRIPTION:Tús an chluiche: 18:30 (Europe/Madrid) · Corn an Fhionlainn\n
+ Staid: Matinkylä 1 TN\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260314-hoogee-23-ky-united@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260314T173000Z
+DTEND:20260314T191500Z
+SUMMARY:HooGee/23 1-2 KY United
+DESCRIPTION:Corn an Fhionlainn
+LOCATION:Matinkylä 1 TN\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260329-gilla-fc-ky-united-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+SUMMARY:KY UNITED | Corn an Fhionlainn | Babhta 2 - Grup 1 | ✈️ | Gilla
+  FC 🇫🇮
+DESCRIPTION:Tús an chluiche: 18:30 (Europe/Madrid) · Corn an Fhionlainn\n
+ Staid: Tikkurila TN\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260329-gilla-fc-ky-united@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260329T163000Z
+DTEND:20260329T181500Z
+SUMMARY:Gilla FC 5-1 KY United
+DESCRIPTION:Corn an Fhionlainn
+LOCATION:Tikkurila TN\, Vantaa
+END:VEVENT
+END:VCALENDAR

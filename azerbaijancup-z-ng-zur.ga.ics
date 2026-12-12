@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zəngəzur · Corn an Asarbaiseáin
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20261008-difai-z-ng-zur-dia@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:ZƏNGƏZUR | Corn an Asarbaiseáin | Céad babhta | ✈️ | Difai 
+ 🇦🇿
+DESCRIPTION:Tús an chluiche: 12:00 (Europe/Madrid) · Corn an Asarbaiseái
+ n\nStaid: Neftçi Arena Fouth Pitch\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261008-difai-z-ng-zur@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART:20261008T100000Z
+DTEND:20261008T114500Z
+SUMMARY:Difai 1-3 Zəngəzur
+DESCRIPTION:Corn an Asarbaiseáin
+LOCATION:Neftçi Arena Fouth Pitch\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261029-z-ng-zur-karvan-dia@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:ZƏNGƏZUR | Corn an Asarbaiseáin | Dara babhta | 🏟️ | Karvan
+  🇦🇿
+DESCRIPTION:Tús an chluiche: 11:00 (Europe/Madrid) · Corn an Asarbaiseái
+ n\nStaid: Bine Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261029-z-ng-zur-karvan@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART:20261029T100000Z
+DTEND:20261029T114500Z
+SUMMARY:Zəngəzur 1-4 Karvan
+DESCRIPTION:Corn an Asarbaiseáin
+LOCATION:Bine Stadium\, Baku
+END:VEVENT
+END:VCALENDAR

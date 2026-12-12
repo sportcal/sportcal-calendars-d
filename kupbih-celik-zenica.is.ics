@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Čelik Zenica · Bikar Bosnía og Hersegóvína
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261028-proleter-dvorovi-celik-zenica-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:ČELIK | Bikar Bosnía og Hersegóvína | 32-liða úrslit | ✈️
+  | Proleter Dvorovi 🇧🇦
+DESCRIPTION:Upphaf leiks: 13:00 (Europe/Madrid) · Bikar Bosnía og Herseg
+ óvína\nLeikvangur: Andrija Aco Ostojić\, Dvorovi
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261028-proleter-dvorovi-celik-zenica@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261028T120000Z
+DTEND:20261028T134500Z
+SUMMARY:Proleter Dvorovi 1-1 Čelik Zenica
+DESCRIPTION:Bikar Bosnía og Hersegóvína\nČelik Zenica won 4–1 on pena
+ lties.
+LOCATION:Andrija Aco Ostojić\, Dvorovi
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-zvijezda-gradacac-celik-zenica-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:ČELIK | Bikar Bosnía og Hersegóvína | 16-liða úrslit | ✈️
+  | Zvijezda Gradačac 🇧🇦
+DESCRIPTION:Tími óstaðfestur · Bikar Bosnía og Hersegóvína
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-zvijezda-gradacac-celik-zenica@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Zvijezda Gradačac - Čelik Zenica · TBD
+DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · Bi
+ kar Bosnía og Hersegóvína
+END:VEVENT
+END:VCALENDAR

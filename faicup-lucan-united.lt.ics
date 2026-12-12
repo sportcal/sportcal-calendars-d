@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lucan United · Airija taurė
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20260517-lucan-united-ucc-dia@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20260518
+SUMMARY:LUCAN UNITED | Airija taurė | Pirmasis etapas | 🏟️ | UCC 🇮
+ 🇪
+DESCRIPTION:Rungtynių pradžia: 15:00 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Westmanstown Sports Centre\, Westmanstown\, Dublin 15
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260517-lucan-united-ucc@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART:20260517T130000Z
+DTEND:20260517T144500Z
+SUMMARY:Lucan United 5-2 UCC
+DESCRIPTION:Airija taurė
+LOCATION:Westmanstown Sports Centre\, Westmanstown\, Dublin 15
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260717-drogheda-united-lucan-united-dia@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+SUMMARY:LUCAN UNITED | Airija taurė | Antrasis etapas | ✈️ | Drogheda 
+ United 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Sullivan & Lambe Park\, Drogheda\, County Louth
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260717-drogheda-united-lucan-united@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART:20260717T184500Z
+DTEND:20260717T203000Z
+SUMMARY:Drogheda United 4-0 Lucan United
+DESCRIPTION:Airija taurė
+LOCATION:Sullivan & Lambe Park\, Drogheda\, County Louth
+END:VEVENT
+END:VCALENDAR

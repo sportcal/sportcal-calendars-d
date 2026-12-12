@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VJS/Akatemia · Bikar Finnland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260308-sexypoxyt-vjs-akatemia-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:VJS/AKATEMIA | Bikar Finnland | Group 2 (Capital region) | ✈️ |
+  SexyPöxyt 🇫🇮
+DESCRIPTION:Upphaf leiks: 18:05 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Laaksolahti TN\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260308-sexypoxyt-vjs-akatemia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260308T170500Z
+DTEND:20260308T185000Z
+SUMMARY:SexyPöxyt 1-4 VJS/Akatemia
+DESCRIPTION:Bikar Finnland
+LOCATION:Laaksolahti TN\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260322-ponnistus-vjs-akatemia-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260322
+DTEND;VALUE=DATE:20260323
+SUMMARY:VJS/AKATEMIA | Bikar Finnland | 2. umferð - Grup 1 | ✈️ | Ponn
+ istus 🇫🇮
+DESCRIPTION:Upphaf leiks: 09:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Töölö PK 1 TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260322-ponnistus-vjs-akatemia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260322T080000Z
+DTEND:20260322T094500Z
+SUMMARY:Ponnistus 2-7 VJS/Akatemia
+DESCRIPTION:Bikar Finnland
+LOCATION:Töölö PK 1 TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260410-vjs-akatemia-lopa-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:VJS/AKATEMIA | Bikar Finnland | 3. umferð - Grup 1 | 🏟️ | LoP
+ a 🇫🇮
+DESCRIPTION:Upphaf leiks: 18:30 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Jalkapallostadion TN\, Myyrmäki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260410-vjs-akatemia-lopa@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260410T163000Z
+DTEND:20260410T181500Z
+SUMMARY:VJS/Akatemia 4-1 LoPa
+DESCRIPTION:Bikar Finnland
+LOCATION:Jalkapallostadion TN\, Myyrmäki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260428-vjs-akatemia-kapa-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY:VJS/AKATEMIA | Bikar Finnland | 4. umferð - Grup 1 | 🏟️ | Kä
+ Pa 🇫🇮
+DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Jalkapallostadion TN\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260428-vjs-akatemia-kapa@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260428T170000Z
+DTEND:20260428T184500Z
+SUMMARY:VJS/Akatemia 1-3 KäPa
+DESCRIPTION:Bikar Finnland
+LOCATION:Jalkapallostadion TN\, Vantaa
+END:VEVENT
+END:VCALENDAR

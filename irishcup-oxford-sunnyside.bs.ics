@@ -1,0 +1,95 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oxford Sunnyside · Kup Northern Ireland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:irishcup-20260912-shamrock-oxford-sunnyside-dia@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:OXFORD SUNNYSIDE | Kup Northern Ireland | Drugo kolo | ✈️ | Sha
+ mrock 🇬🇧
+DESCRIPTION:Kup Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260912-shamrock-oxford-sunnyside@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:Shamrock 2-5 Oxford Sunnyside
+DESCRIPTION:Kup Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20261024-rosario-yc-oxford-sunnyside-dia@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:OXFORD SUNNYSIDE | Kup Northern Ireland | Treće kolo | ✈️ | Ro
+ sario YC 🇬🇧
+DESCRIPTION:Kup Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20261024-rosario-yc-oxford-sunnyside@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:Rosario YC 0-2 Oxford Sunnyside
+DESCRIPTION:Kup Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20261121-oxford-sunnyside-maiden-city-dia@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:OXFORD SUNNYSIDE | Kup Northern Ireland | Četvrto kolo | 🏟️ |
+  Maiden City 🇬🇧
+DESCRIPTION:Kup Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20261121-oxford-sunnyside-maiden-city@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Oxford Sunnyside 4-1 Maiden City
+DESCRIPTION:Kup Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20261205-oxford-sunnyside-aquinas-dia@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:OXFORD SUNNYSIDE | Kup Northern Ireland | Peto kolo | 🏟️ | Aqu
+ inas 🇬🇧
+DESCRIPTION:Kup Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20261205-oxford-sunnyside-aquinas@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Oxford Sunnyside 4-1 Aquinas
+DESCRIPTION:Kup Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20270109-warrenpoint-town-oxford-sunnyside-dia@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:OXFORD SUNNYSIDE | Kup Northern Ireland | Šesto kolo | ✈️ | Wa
+ rrenpoint Town 🇬🇧
+DESCRIPTION:Vrijeme početka čeka potvrdu · Kup Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20270109-warrenpoint-town-oxford-sunnyside@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Warrenpoint Town - Oxford Sunnyside · TBD
+DESCRIPTION:Čeka se potvrda: vrijeme početka još nije zvanično. · Kup 
+ Northern Ireland
+END:VEVENT
+END:VCALENDAR

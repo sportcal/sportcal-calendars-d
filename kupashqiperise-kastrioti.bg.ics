@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kastrioti · Купа Албания
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupashqiperise-20261007-kastrioti-luzi-2008-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:KASTRIOTI | Купа Албания | 1/32 финал | 🏟️ | L
+ uzi 2008 🇦🇱
+DESCRIPTION:Начало: 13:30 (Europe/Madrid) · Купа Албания\
+ nСтадион: Fusha e Sportit Ahmetaq\, Ahmetaq
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261007-kastrioti-luzi-2008@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART:20261007T113000Z
+DTEND:20261007T131500Z
+SUMMARY:Kastrioti 3-1 Luzi 2008
+DESCRIPTION:Купа Албания
+LOCATION:Fusha e Sportit Ahmetaq\, Ahmetaq
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261118-kastrioti-eagle-fa-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:KASTRIOTI | Купа Албания | 1/16 финал | 🏟️ | E
+ agle FA 🇦🇱
+DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Купа Албания\
+ nСтадион: Fusha e Sportit Ahmetaq\, Ahmetaq
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261118-kastrioti-eagle-fa@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART:20261118T120000Z
+DTEND:20261118T134500Z
+SUMMARY:Kastrioti 5-2 Eagle FA
+DESCRIPTION:Купа Албания
+LOCATION:Fusha e Sportit Ahmetaq\, Ahmetaq
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-egnatia-kastrioti-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:KASTRIOTI | Купа Албания | Осминафинал | ✈
+ ️ | Egnatia 🇦🇱
+DESCRIPTION:Начален час в очакване на потвържд
+ ение · Купа Албания
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-egnatia-kastrioti@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Egnatia - Kastrioti · TBD
+DESCRIPTION:Очаква се потвърждение: началният 
+ час все още не е официален. · Купа Албани
+ я
+LOCATION:Egnatia Arena\, Rrogozhinë
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Caspiy · Kup Kazahstan
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kazcup-20260409-batyr-caspiy-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260409
+DTEND;VALUE=DATE:20260410
+SUMMARY:CASPIY | Kup Kazahstan | Prvo kolo | ✈️ | Batyr 🇰🇿
+DESCRIPTION:Početak: 12:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Shak
+ hter Stadium\, Ekıbastūz
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260409-batyr-caspiy@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260409T100000Z
+DTEND:20260409T114500Z
+SUMMARY:Batyr 0-4 Caspiy
+DESCRIPTION:Kup Kazahstan
+LOCATION:Shakhter Stadium\, Ekıbastūz
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260430-ordabasy-caspiy-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
+SUMMARY:CASPIY | Kup Kazahstan | Drugo kolo | ✈️ | Ordabasy 🇰🇿
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Kazh
+ ymukan Munaitpasov Stadium\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260430-ordabasy-caspiy@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260430T150000Z
+DTEND:20260430T164500Z
+SUMMARY:Ordabasy 3-0 Caspiy
+DESCRIPTION:Kup Kazahstan
+LOCATION:Kazhymukan Munaitpasov Stadium\, Shymkent
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tywyn Bryncrug · Купа Wales
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:welshcup-20260725-tywyn-bryncrug-greenfield-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:TYWYN BRYNCRUG | Купа Wales | Първи квалификаци
+ онен кръг | 🏟️ | Greenfield 🇬🇧
+DESCRIPTION:Начален час в очакване на потвържд
+ ение · Купа Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20260725-tywyn-bryncrug-greenfield@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:Tywyn Bryncrug - Greenfield · TBD
+DESCRIPTION:Очаква се потвърждение: началният 
+ час все още не е официален. · Купа Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20260822-tywyn-bryncrug-prestatyn-town-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:TYWYN BRYNCRUG | Купа Wales | Втори квалификаци
+ онен кръг | 🏟️ | Prestatyn Town 🇬🇧
+DESCRIPTION:Купа Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20260822-tywyn-bryncrug-prestatyn-town@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:Tywyn Bryncrug 0-1 Prestatyn Town
+DESCRIPTION:Купа Wales
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rēzekne · Kup Latvija
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:latviancup-20260530-fk-kekava-auda-rezekne-dia@sportcal
+DTSTAMP:20261212T025224Z
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20260531
+SUMMARY:RĒZEKNE | Kup Latvija | 1/32 finala | ✈️ | FK Ķekava / Auda 
+ 🇱🇻
+DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Kup Latvija\nStadion: Audas 
+ stadions
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20260530-fk-kekava-auda-rezekne@sportcal
+DTSTAMP:20261212T025224Z
+DTSTART:20260530T110000Z
+DTEND:20260530T124500Z
+SUMMARY:FK Ķekava / Auda 2-1 Rēzekne
+DESCRIPTION:Kup Latvija
+LOCATION:Audas stadions
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Alytaus Dainava · Купа Литва
+X-WR-CALDESC:Data from Wikipedia (lt.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:lithuaniancup-20260410-kedainiu-nevezis-alytaus-dainava-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:ALYTAUS DAINAVA | Купа Литва | Първи кръг | ✈
+ ️ | Kėdainių Nevėžis 🇱🇹
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Купа Литва\nС
+ тадион: Kėdainių miesto stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260410-kedainiu-nevezis-alytaus-dainava@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260410T150000Z
+DTEND:20260410T164500Z
+SUMMARY:Kėdainių Nevėžis 0-0 Alytaus Dainava
+DESCRIPTION:Купа Литва
+LOCATION:Kėdainių miesto stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260428-vilniaus-viltis-alytaus-dainava-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY:ALYTAUS DAINAVA | Купа Литва | 1/16 финал | ✈️ | 
+ Vilniaus Viltis 🇱🇹
+DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Купа Литва\nС
+ тадион: RATO futbolo arena\, Kalinas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260428-vilniaus-viltis-alytaus-dainava@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260428T180000Z
+DTEND:20260428T194500Z
+SUMMARY:Vilniaus Viltis 1-7 Alytaus Dainava
+DESCRIPTION:Купа Литва
+LOCATION:RATO futbolo arena\, Kalinas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260519-klaipedos-fm-alytaus-dainava-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260519
+DTEND;VALUE=DATE:20260520
+SUMMARY:ALYTAUS DAINAVA | Купа Литва | Осминафинал | 
+ ✈️ | Klaipėdos FM 🇱🇹
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Купа Литва\nС
+ тадион: Klaipėdos FM stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260519-klaipedos-fm-alytaus-dainava@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260519T150000Z
+DTEND:20260519T164500Z
+SUMMARY:Klaipėdos FM 0-2 Alytaus Dainava
+DESCRIPTION:Купа Литва
+LOCATION:Klaipėdos FM stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260901-minija-alytaus-dainava-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:ALYTAUS DAINAVA | Купа Литва | Полуфинали | ✈
+ ️ | Minija 🇱🇹
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Купа Литва\nС
+ тадион: Kretingos šaulių stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260901-minija-alytaus-dainava@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260901T150000Z
+DTEND:20260901T164500Z
+SUMMARY:Minija 3-2 Alytaus Dainava
+DESCRIPTION:Купа Литва
+LOCATION:Kretingos šaulių stadionas
+END:VEVENT
+END:VCALENDAR

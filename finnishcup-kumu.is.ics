@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kumu · Bikar Finnland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260311-fc-lahti-3-kumu-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260311
+DTEND;VALUE=DATE:20260312
+SUMMARY:KUMU | Bikar Finnland | Group 6 (Lahti\, Kymenlaakso\, South Kareli
+ a) | ✈️ | FC Lahti/3 🇫🇮
+DESCRIPTION:Upphaf leiks: 20:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Mukkula Halli TN\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260311-fc-lahti-3-kumu@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260311T190000Z
+DTEND:20260311T204500Z
+SUMMARY:FC Lahti/3 1-3 Kumu
+DESCRIPTION:Bikar Finnland
+LOCATION:Mukkula Halli TN\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260329-popo-kumu-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+SUMMARY:KUMU | Bikar Finnland | 2. umferð - Grup 4 | ✈️ | PoPo 🇫
+ 🇮
+DESCRIPTION:Upphaf leiks: 16:45 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Keskuskenttä TN\, Karhula
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260329-popo-kumu@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260329T144500Z
+DTEND:20260329T163000Z
+SUMMARY:PoPo 4-0 Kumu
+DESCRIPTION:Bikar Finnland
+LOCATION:Keskuskenttä TN\, Karhula
+END:VEVENT
+END:VCALENDAR

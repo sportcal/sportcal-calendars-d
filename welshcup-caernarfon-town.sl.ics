@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Caernarfon Town · Pokal Wales
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:welshcup-20261017-flint-town-united-caernarfon-town-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:CAERNARFON | Pokal Wales | Drugi krog | ✈️ | Flint Town United 
+ 🇬🇧
+DESCRIPTION:Pokal Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261017-flint-town-united-caernarfon-town@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:Flint Town United 1-3 Caernarfon Town
+DESCRIPTION:Pokal Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261113-caernarfon-town-holywell-town-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:CAERNARFON | Pokal Wales | Tretji krog | 🏟️ | Holywell Town 
+ 🇬🇧
+DESCRIPTION:Pokal Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261113-caernarfon-town-holywell-town@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:Caernarfon Town 4-0 Holywell Town
+DESCRIPTION:Pokal Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261212-caernarfon-town-cambrian-united-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:CAERNARFON | Pokal Wales | Četrti krog | 🏟️ | Cambrian United
+  🇬🇧
+DESCRIPTION:Čas začetka čaka potrditev · Pokal Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261212-caernarfon-town-cambrian-united@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Caernarfon Town - Cambrian United · TBD
+DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · Pokal Wales
+END:VEVENT
+END:VCALENDAR

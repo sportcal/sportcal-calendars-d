@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shchuchyn · Kup Bjelorusija
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20260503-shchuchyn-neman-belkard-grodno-dia@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART;VALUE=DATE:20260503
+DTEND;VALUE=DATE:20260504
+SUMMARY:SHCHUCHYN | Kup Bjelorusija | Drugo kolo - Grodno Region | 🏟️ 
+ | Neman-Belkard Grodno 🇧🇾
+DESCRIPTION:Početak: 03:00 (Europe/Madrid) · Kup Bjelorusija\nStadion: Ol
+ imp Stadium\, Shchuchyn
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260503-shchuchyn-neman-belkard-grodno@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART:20260503T010000Z
+DTEND:20260503T024500Z
+SUMMARY:Shchuchyn 3-1 Neman-Belkard Grodno
+DESCRIPTION:Kup Bjelorusija
+LOCATION:Olimp Stadium\, Shchuchyn
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260527-shchuchyn-lida-dia@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:SHCHUCHYN | Kup Bjelorusija | Treće kolo | 🏟️ | Lida 🇧🇾
+DESCRIPTION:Početak: 05:00 (Europe/Madrid) · Kup Bjelorusija\nStadion: Ol
+ imp Stadium\, Shchuchyn
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260527-shchuchyn-lida@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART:20260527T030000Z
+DTEND:20260527T044500Z
+SUMMARY:Shchuchyn 3-4 Lida
+DESCRIPTION:Kup Bjelorusija
+LOCATION:Olimp Stadium\, Shchuchyn
+END:VEVENT
+END:VCALENDAR

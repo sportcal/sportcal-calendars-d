@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HJK/Kantsu · Corn an Fhionlainn
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260315-gilla-fc-26-hjk-kantsu-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260315
+DTEND;VALUE=DATE:20260316
+SUMMARY:HJK/KANTSU | Corn an Fhionlainn | Group 1 (Capital region) | ✈️
+  | Gilla FC/26 🇫🇮
+DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Corn an Fhionlainn\n
+ Staid: Bolt Arena\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260315-gilla-fc-26-hjk-kantsu@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260315T160000Z
+DTEND:20260315T174500Z
+SUMMARY:Gilla FC/26 0-3 HJK/Kantsu
+DESCRIPTION:Corn an Fhionlainn
+LOCATION:Bolt Arena\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260329-hjk-kantsu-tups-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+SUMMARY:HJK/KANTSU | Corn an Fhionlainn | Babhta 2 - Grup 1 | 🏟️ | TuP
+ S 🇫🇮
+DESCRIPTION:Tús an chluiche: 15:15 (Europe/Madrid) · Corn an Fhionlainn\n
+ Staid: Töölö PK 5 TN (Sahara)\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260329-hjk-kantsu-tups@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260329T131500Z
+DTEND:20260329T150000Z
+SUMMARY:HJK/Kantsu 1-4 TuPS
+DESCRIPTION:Corn an Fhionlainn
+LOCATION:Töölö PK 5 TN (Sahara)\, Helsinki
+END:VEVENT
+END:VCALENDAR

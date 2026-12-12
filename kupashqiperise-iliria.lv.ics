@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Iliria · Albānija kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupashqiperise-20261007-iliria-veleciku-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:ILIRIA | Albānija kauss | 1/32 fināls | 🏟️ | Veleçiku 🇦
+ 🇱
+DESCRIPTION:Spēles sākums: 13:30 (Europe/Madrid) · Albānija kauss\nStad
+ ions: Tofik Jashari Stadium\, Shijak
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261007-iliria-veleciku@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART:20261007T113000Z
+DTEND:20261007T131500Z
+SUMMARY:Iliria 4-3 Veleçiku
+DESCRIPTION:Albānija kauss
+LOCATION:Tofik Jashari Stadium\, Shijak
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261118-iliria-luftetari-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:ILIRIA | Albānija kauss | Sešpadsmitdaļfināls | 🏟️ | Luft
+ ëtari 🇦🇱
+DESCRIPTION:Spēles sākums: 13:00 (Europe/Madrid) · Albānija kauss\nStad
+ ions: Internacional Complex\, Pezë Helmës
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261118-iliria-luftetari@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART:20261118T120000Z
+DTEND:20261118T134500Z
+SUMMARY:Iliria 5-0 Luftëtari
+DESCRIPTION:Albānija kauss
+LOCATION:Internacional Complex\, Pezë Helmës
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-vllaznia-iliria-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:ILIRIA | Albānija kauss | Astotdaļfināls | ✈️ | Vllaznia 
+ 🇦🇱
+DESCRIPTION:Laiks gaida apstiprinājumu · Albānija kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-vllaznia-iliria@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Vllaznia - Iliria · TBD
+DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Alb
+ ānija kauss
+LOCATION:Loro Boriçi Stadium\, Shkodër
+END:VEVENT
+END:VCALENDAR

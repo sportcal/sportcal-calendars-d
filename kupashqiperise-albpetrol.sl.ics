@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Albpetrol · Pokal Albanija
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupashqiperise-20260916-albpetrol-memaliaj-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:ALBPETROL | Pokal Albanija | Predkrog | 🏟️ | Memaliaj 🇦🇱
+DESCRIPTION:Začetek: 15:00 (Europe/Madrid) · Pokal Albanija\nStadion: Alu
+ sh Noga Stadium\, Patos
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20260916-albpetrol-memaliaj@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART:20260916T130000Z
+DTEND:20260916T144500Z
+SUMMARY:Albpetrol 3-0 Memaliaj
+DESCRIPTION:Pokal Albanija
+LOCATION:Alush Noga Stadium\, Patos
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261007-bylis-albpetrol-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:ALBPETROL | Pokal Albanija | 1/32 finala | ✈️ | Bylis 🇦🇱
+DESCRIPTION:Začetek: 13:30 (Europe/Madrid) · Pokal Albanija\nStadion: Adu
+ sh Muçaj Stadium\, Ballsh
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261007-bylis-albpetrol@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART:20261007T113000Z
+DTEND:20261007T131500Z
+SUMMARY:Bylis 4-1 Albpetrol
+DESCRIPTION:Pokal Albanija
+LOCATION:Adush Muçaj Stadium\, Ballsh
+END:VEVENT
+END:VCALENDAR

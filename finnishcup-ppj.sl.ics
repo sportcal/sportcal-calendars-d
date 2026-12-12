@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PPJ · Pokal Finska
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260413-gilla-fc-ppj-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260414
+SUMMARY:PPJ | Pokal Finska | 3. krog - Grup 1 | ✈️ | Gilla FC 🇫🇮
+DESCRIPTION:Začetek: 19:15 (Europe/Madrid) · Pokal Finska\nStadion: Jalka
+ pallostadion TN\, Myyrmäki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260413-gilla-fc-ppj@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260413T171500Z
+DTEND:20260413T190000Z
+SUMMARY:Gilla FC 2-5 PPJ
+DESCRIPTION:Pokal Finska
+LOCATION:Jalkapallostadion TN\, Myyrmäki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260429-ppj-hjs-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:PPJ | Pokal Finska | 4. krog - Grup 1 | 🏟️ | HJS 🇫🇮
+DESCRIPTION:Začetek: 18:00 (Europe/Madrid) · Pokal Finska\nStadion: Jätk
+ äsaari TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260429-ppj-hjs@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260429T160000Z
+DTEND:20260429T174500Z
+SUMMARY:PPJ 0-1 HJS
+DESCRIPTION:Pokal Finska
+LOCATION:Jätkäsaari TN\, Helsinki
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Samgurali · Bikar Georgía
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:georgiancup-20260726-wit-georgia-samgurali-dia@sportcal
+DTSTAMP:20261212T025246Z
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+SUMMARY:SAMGURALI | Bikar Georgía | Þriðja umferð | ✈️ | WIT Georgi
+ a 🇬🇪
+DESCRIPTION:Bikar Georgía
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20260726-wit-georgia-samgurali@sportcal
+DTSTAMP:20261212T025246Z
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+SUMMARY:WIT Georgia 2-2 Samgurali
+DESCRIPTION:Bikar Georgía\nSamgurali won 7–6 on penalties. After extra t
+ ime.
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20260801-samgurali-meshakhte-dia@sportcal
+DTSTAMP:20261212T025246Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:SAMGURALI | Bikar Georgía | 16-liða úrslit | 🏟️ | Meshakhte
+  🇬🇪
+DESCRIPTION:Bikar Georgía
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20260801-samgurali-meshakhte@sportcal
+DTSTAMP:20261212T025246Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:Samgurali 1-0 Meshakhte
+DESCRIPTION:Bikar Georgía\nEftir framlengingu.
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20260826-dila-gori-samgurali-dia@sportcal
+DTSTAMP:20261212T025246Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:SAMGURALI | Bikar Georgía | Fjórðungsúrslit | ✈️ | Dila Gor
+ i 🇬🇪
+DESCRIPTION:Bikar Georgía
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20260826-dila-gori-samgurali@sportcal
+DTSTAMP:20261212T025246Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:Dila Gori 2-1 Samgurali
+DESCRIPTION:Bikar Georgía\nEftir framlengingu.
+END:VEVENT
+END:VCALENDAR

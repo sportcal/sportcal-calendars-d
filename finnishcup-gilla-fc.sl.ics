@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gilla FC · Pokal Finska
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260319-fc-honka-leopardit-gilla-fc-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260319
+DTEND;VALUE=DATE:20260320
+SUMMARY:GILLA FC | Pokal Finska | Group 2 (Capital region) | ✈️ | FC Ho
+ nka/Leopardit 🇫🇮
+DESCRIPTION:Začetek: 19:00 (Europe/Madrid) · Pokal Finska\nStadion: Matin
+ kylä 1 TN\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260319-fc-honka-leopardit-gilla-fc@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260319T180000Z
+DTEND:20260319T194500Z
+SUMMARY:FC Honka/Leopardit 1-7 Gilla FC
+DESCRIPTION:Pokal Finska
+LOCATION:Matinkylä 1 TN\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260329-gilla-fc-ky-united-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+SUMMARY:GILLA FC | Pokal Finska | 2. krog - Grup 1 | 🏟️ | KY United 
+ 🇫🇮
+DESCRIPTION:Začetek: 18:30 (Europe/Madrid) · Pokal Finska\nStadion: Tikku
+ rila TN\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260329-gilla-fc-ky-united@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260329T163000Z
+DTEND:20260329T181500Z
+SUMMARY:Gilla FC 5-1 KY United
+DESCRIPTION:Pokal Finska
+LOCATION:Tikkurila TN\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260413-gilla-fc-ppj-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260414
+SUMMARY:GILLA FC | Pokal Finska | 3. krog - Grup 1 | 🏟️ | PPJ 🇫🇮
+DESCRIPTION:Začetek: 19:15 (Europe/Madrid) · Pokal Finska\nStadion: Jalka
+ pallostadion TN\, Myyrmäki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260413-gilla-fc-ppj@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260413T171500Z
+DTEND:20260413T190000Z
+SUMMARY:Gilla FC 2-5 PPJ
+DESCRIPTION:Pokal Finska
+LOCATION:Jalkapallostadion TN\, Myyrmäki
+END:VEVENT
+END:VCALENDAR

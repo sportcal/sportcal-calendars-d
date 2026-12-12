@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bray Wanderers · Pohár Írsko
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20260717-finn-harps-bray-wanderers-dia@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+SUMMARY:BRAY WANDERERS | Pohár Írsko | Druhé kolo | ✈️ | Finn Harps 
+ 🇮🇪
+DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Pohár Írsko\nŠtadión: F
+ inn Park\, Ballybofey\, County Donegal
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260717-finn-harps-bray-wanderers@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART:20260717T184500Z
+DTEND:20260717T203000Z
+SUMMARY:Finn Harps 0-1 Bray Wanderers
+DESCRIPTION:Pohár Írsko
+LOCATION:Finn Park\, Ballybofey\, County Donegal
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260814-galway-united-bray-wanderers-dia@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+SUMMARY:BRAY WANDERERS | Pohár Írsko | Tretie kolo | ✈️ | Galway Unit
+ ed 🇮🇪
+DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Pohár Írsko\nŠtadión: E
+ amonn Deacy Park\, Galway\, County Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260814-galway-united-bray-wanderers@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART:20260814T184500Z
+DTEND:20260814T203000Z
+SUMMARY:Galway United 1-1 Bray Wanderers
+DESCRIPTION:Pohár Írsko\nGalway United won 5–3 on penalties.
+LOCATION:Eamonn Deacy Park\, Galway\, County Galway
+END:VEVENT
+END:VCALENDAR

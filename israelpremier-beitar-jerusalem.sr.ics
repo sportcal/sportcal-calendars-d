@@ -3,7 +3,8 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Beitar Jerusalem · Premier League
+X-WR-CALNAME:Beitar Jerusalem · Премијер лига Белоруси
+ ја
 X-WR-CALDESC:Data from Wikipedia (he.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
@@ -11,7 +12,8 @@ UID:israelpremier-20260829-beitar-jerusalem-maccabi-netanya-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
-SUMMARY:BEITAR | Premier League | K2 | 🏟️ | Maccabi Netanya 🇮🇱
+SUMMARY:BEITAR | Премијер лига Белорусија | K2 | 🏟
+ ️ | Maccabi Netanya 🇮🇱
 DESCRIPTION:Početak: 19:30 (Europe/Madrid) · Izraelska Premier League\nSt
  adion: Bloomfield Stadium\, Tel Aviv
 END:VEVENT
@@ -29,7 +31,8 @@ UID:israelpremier-20260903-hapoel-tel-aviv-beitar-jerusalem-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
-SUMMARY:BEITAR | Premier League | K1 | ✈️ | Hapoel Tel Aviv 🇮🇱
+SUMMARY:BEITAR | Премијер лига Белорусија | K1 | ✈
+ ️ | Hapoel Tel Aviv 🇮🇱
 DESCRIPTION:Početak: 19:30 (Europe/Madrid) · Izraelska Premier League\nSt
  adion: Bloomfield Stadium\, Tel Aviv
 END:VEVENT
@@ -47,7 +50,8 @@ UID:israelpremier-20260907-bnei-sakhnin-beitar-jerusalem-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
-SUMMARY:BEITAR | Premier League | K3 | ✈️ | Bnei Sakhnin 🇮🇱
+SUMMARY:BEITAR | Премијер лига Белорусија | K3 | ✈
+ ️ | Bnei Sakhnin 🇮🇱
 DESCRIPTION:Početak: 19:15 (Europe/Madrid) · Izraelska Premier League\nSt
  adion: Doha Stadium\, Sakhnin
 END:VEVENT
@@ -66,8 +70,8 @@ UID:israelpremier-20260915-beitar-jerusalem-maccabi-petah-tikva-dia@sportca
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
-SUMMARY:BEITAR | Premier League | K4 | 🏟️ | Maccabi Petah Tikva 🇮
- 🇱
+SUMMARY:BEITAR | Премијер лига Белорусија | K4 | 🏟
+ ️ | Maccabi Petah Tikva 🇮🇱
 DESCRIPTION:Početak: 19:00 (Europe/Madrid) · Izraelska Premier League\nSt
  adion: Bloomfield Stadium\, Tel Aviv
 END:VEVENT
@@ -85,7 +89,8 @@ UID:israelpremier-20260919-beitar-jerusalem-hapoel-haifa-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
-SUMMARY:BEITAR | Premier League | K5 | 🏟️ | Hapoel Haifa 🇮🇱
+SUMMARY:BEITAR | Премијер лига Белорусија | K5 | 🏟
+ ️ | Hapoel Haifa 🇮🇱
 DESCRIPTION:Početak: 19:30 (Europe/Madrid) · Izraelska Premier League\nSt
  adion: Bloomfield Stadium\, Tel Aviv
 END:VEVENT
@@ -103,7 +108,8 @@ UID:israelpremier-20261011-hapoel-ramat-gan-beitar-jerusalem-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
-SUMMARY:BEITAR | Premier League | K6 | ✈️ | Hapoel Ramat Gan 🇮🇱
+SUMMARY:BEITAR | Премијер лига Белорусија | K6 | ✈
+ ️ | Hapoel Ramat Gan 🇮🇱
 DESCRIPTION:Početak: 19:15 (Europe/Madrid) · Izraelska Premier League\nSt
  adion: Rehovot Stadium\, Rehovot
 END:VEVENT
@@ -121,7 +127,8 @@ UID:israelpremier-20261019-beitar-jerusalem-maccabi-tel-aviv-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
-SUMMARY:BEITAR | Premier League | K7 | 🏟️ | Maccabi Tel Aviv 🇮🇱
+SUMMARY:BEITAR | Премијер лига Белорусија | K7 | 🏟
+ ️ | Maccabi Tel Aviv 🇮🇱
 DESCRIPTION:Početak: 19:30 (Europe/Madrid) · Izraelska Premier League\nSt
  adion: Teddy Stadium\, Jerusalem
 END:VEVENT
@@ -139,7 +146,8 @@ UID:israelpremier-20261025-hapoel-petah-tikva-beitar-jerusalem-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
-SUMMARY:BEITAR | Premier League | K8 | ✈️ | Hapoel Petah Tikva 🇮🇱
+SUMMARY:BEITAR | Премијер лига Белорусија | K8 | ✈
+ ️ | Hapoel Petah Tikva 🇮🇱
 DESCRIPTION:Početak: 19:15 (Europe/Madrid) · Izraelska Premier League\nSt
  adion: HaMoshava Stadium\, Petah Tikva
 END:VEVENT
@@ -158,8 +166,8 @@ UID:israelpremier-20261031-beitar-jerusalem-ironi-kiryat-shmona-dia@sportca
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:BEITAR | Premier League | K9 | 🏟️ | Ironi Kiryat Shmona 🇮
- 🇱
+SUMMARY:BEITAR | Премијер лига Белорусија | K9 | 🏟
+ ️ | Ironi Kiryat Shmona 🇮🇱
 DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Izraelska Premier League\nSt
  adion: Teddy Stadium\, Jerusalem
 END:VEVENT
@@ -177,7 +185,8 @@ UID:israelpremier-20261107-ironi-tiberias-beitar-jerusalem-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:BEITAR | Premier League | K10 | ✈️ | Ironi Tiberias 🇮🇱
+SUMMARY:BEITAR | Премијер лига Белорусија | K10 | ✈
+ ️ | Ironi Tiberias 🇮🇱
 DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Izraelska Premier League\nSt
  adion: Barel Stadium\, Nof HaGalil
 END:VEVENT
@@ -195,7 +204,8 @@ UID:israelpremier-20261128-beitar-jerusalem-hapoel-jerusalem-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:BEITAR | Premier League | K11 | 🏟️ | Hapoel Jerusalem 🇮🇱
+SUMMARY:BEITAR | Премијер лига Белорусија | K11 | 
+ 🏟️ | Hapoel Jerusalem 🇮🇱
 DESCRIPTION:Početak: 19:15 (Europe/Madrid) · Izraelska Premier League\nSt
  adion: Teddy Stadium\, Jerusalem
 END:VEVENT
@@ -213,7 +223,8 @@ UID:israelpremier-20261202-maccabi-haifa-beitar-jerusalem-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:BEITAR | Premier League | K12 | ✈️ | Maccabi Haifa 🇮🇱
+SUMMARY:BEITAR | Премијер лига Белорусија | K12 | ✈
+ ️ | Maccabi Haifa 🇮🇱
 DESCRIPTION:Početak: 19:30 (Europe/Madrid) · Izraelska Premier League\nSt
  adion: Sammy Ofer Stadium\, Haifa
 END:VEVENT
@@ -231,8 +242,8 @@ UID:israelpremier-20261206-beitar-jerusalem-hapoel-be-er-sheva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:BEITAR | Premier League | K13 | 🏟️ | Hapoel Be'er Sheva 🇮
- 🇱
+SUMMARY:BEITAR | Премијер лига Белорусија | K13 | 
+ 🏟️ | Hapoel Be'er Sheva 🇮🇱
 DESCRIPTION:Početak: 19:30 (Europe/Madrid) · Izraelska Premier League\nSt
  adion: Teddy Stadium\, Jerusalem
 END:VEVENT
@@ -250,7 +261,8 @@ UID:israelpremier-20261214-beitar-jerusalem-hapoel-tel-aviv-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-SUMMARY:BEITAR | Premier League | K14 | 🏟️ | Hapoel Tel Aviv 🇮🇱
+SUMMARY:BEITAR | Премијер лига Белорусија | K14 | 
+ 🏟️ | Hapoel Tel Aviv 🇮🇱
 DESCRIPTION:Početak: 19:30 (Europe/Madrid) · Izraelska Premier League\nSt
  adion: Teddy Stadium\, Jerusalem
 END:VEVENT
@@ -268,7 +280,8 @@ UID:israelpremier-20261219-maccabi-netanya-beitar-jerusalem-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:BEITAR | Premier League | K15 | ✈️ | Maccabi Netanya 🇮🇱
+SUMMARY:BEITAR | Премијер лига Белорусија | K15 | ✈
+ ️ | Maccabi Netanya 🇮🇱
 DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Izraelska Premier League\nSt
  adion: Miriam Stadium\, Netanya
 END:VEVENT
@@ -286,7 +299,8 @@ UID:israelpremier-20261229-beitar-jerusalem-bnei-sakhnin-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:BEITAR | Premier League | K16 | 🏟️ | Bnei Sakhnin 🇮🇱
+SUMMARY:BEITAR | Премијер лига Белорусија | K16 | 
+ 🏟️ | Bnei Sakhnin 🇮🇱
 DESCRIPTION:Početak: 19:00 (Europe/Madrid) · Izraelska Premier League\nSt
  adion: Teddy Stadium\, Jerusalem
 END:VEVENT
@@ -305,8 +319,8 @@ UID:israelpremier-20270102-maccabi-petah-tikva-beitar-jerusalem-dia@sportca
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:BEITAR | Premier League | K17 | ✈️ | Maccabi Petah Tikva 🇮
- 🇱
+SUMMARY:BEITAR | Премијер лига Белорусија | K17 | ✈
+ ️ | Maccabi Petah Tikva 🇮🇱
 DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Izraelska Premier League\nSt
  adion: HaMoshava Stadium\, Petah Tikva
 END:VEVENT
@@ -324,7 +338,8 @@ UID:israelpremier-20270109-hapoel-haifa-beitar-jerusalem-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-SUMMARY:BEITAR | Premier League | K18 | ✈️ | Hapoel Haifa 🇮🇱
+SUMMARY:BEITAR | Премијер лига Белорусија | K18 | ✈
+ ️ | Hapoel Haifa 🇮🇱
 DESCRIPTION:Vreme početka čeka potvrdu · Izraelska Premier League
 END:VEVENT
 BEGIN:VEVENT
@@ -341,7 +356,8 @@ UID:israelpremier-20270116-beitar-jerusalem-hapoel-ramat-gan-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:BEITAR | Premier League | K19 | 🏟️ | Hapoel Ramat Gan 🇮🇱
+SUMMARY:BEITAR | Премијер лига Белорусија | K19 | 
+ 🏟️ | Hapoel Ramat Gan 🇮🇱
 DESCRIPTION:Vreme početka čeka potvrdu · Izraelska Premier League
 END:VEVENT
 BEGIN:VEVENT
@@ -358,7 +374,8 @@ UID:israelpremier-20270123-maccabi-tel-aviv-beitar-jerusalem-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:BEITAR | Premier League | K20 | ✈️ | Maccabi Tel Aviv 🇮🇱
+SUMMARY:BEITAR | Премијер лига Белорусија | K20 | ✈
+ ️ | Maccabi Tel Aviv 🇮🇱
 DESCRIPTION:Vreme početka čeka potvrdu · Izraelska Premier League
 END:VEVENT
 BEGIN:VEVENT
@@ -375,8 +392,8 @@ UID:israelpremier-20270130-beitar-jerusalem-hapoel-petah-tikva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:BEITAR | Premier League | K21 | 🏟️ | Hapoel Petah Tikva 🇮
- 🇱
+SUMMARY:BEITAR | Премијер лига Белорусија | K21 | 
+ 🏟️ | Hapoel Petah Tikva 🇮🇱
 DESCRIPTION:Vreme početka čeka potvrdu · Izraelska Premier League
 END:VEVENT
 BEGIN:VEVENT
@@ -394,8 +411,8 @@ UID:israelpremier-20270206-ironi-kiryat-shmona-beitar-jerusalem-dia@sportca
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:BEITAR | Premier League | K22 | ✈️ | Ironi Kiryat Shmona 🇮
- 🇱
+SUMMARY:BEITAR | Премијер лига Белорусија | K22 | ✈
+ ️ | Ironi Kiryat Shmona 🇮🇱
 DESCRIPTION:Vreme početka čeka potvrdu · Izraelska Premier League
 END:VEVENT
 BEGIN:VEVENT
@@ -412,7 +429,8 @@ UID:israelpremier-20270213-beitar-jerusalem-ironi-tiberias-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-SUMMARY:BEITAR | Premier League | K23 | 🏟️ | Ironi Tiberias 🇮🇱
+SUMMARY:BEITAR | Премијер лига Белорусија | K23 | 
+ 🏟️ | Ironi Tiberias 🇮🇱
 DESCRIPTION:Vreme početka čeka potvrdu · Izraelska Premier League
 END:VEVENT
 BEGIN:VEVENT
@@ -429,7 +447,8 @@ UID:israelpremier-20270220-hapoel-jerusalem-beitar-jerusalem-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:BEITAR | Premier League | K24 | ✈️ | Hapoel Jerusalem 🇮🇱
+SUMMARY:BEITAR | Премијер лига Белорусија | K24 | ✈
+ ️ | Hapoel Jerusalem 🇮🇱
 DESCRIPTION:Vreme početka čeka potvrdu · Izraelska Premier League
 END:VEVENT
 BEGIN:VEVENT
@@ -446,7 +465,8 @@ UID:israelpremier-20270227-beitar-jerusalem-maccabi-haifa-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:BEITAR | Premier League | K25 | 🏟️ | Maccabi Haifa 🇮🇱
+SUMMARY:BEITAR | Премијер лига Белорусија | K25 | 
+ 🏟️ | Maccabi Haifa 🇮🇱
 DESCRIPTION:Vreme početka čeka potvrdu · Izraelska Premier League
 END:VEVENT
 BEGIN:VEVENT
@@ -463,8 +483,8 @@ UID:israelpremier-20270306-hapoel-be-er-sheva-beitar-jerusalem-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
-SUMMARY:BEITAR | Premier League | K26 | ✈️ | Hapoel Be'er Sheva 🇮
- 🇱
+SUMMARY:BEITAR | Премијер лига Белорусија | K26 | ✈
+ ️ | Hapoel Be'er Sheva 🇮🇱
 DESCRIPTION:Vreme početka čeka potvrdu · Izraelska Premier League
 END:VEVENT
 BEGIN:VEVENT

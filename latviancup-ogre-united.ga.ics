@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ogre United · Corn an Laitvia
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:latviancup-20260712-valmiera-fc-ogre-united-dia@sportcal
+DTSTAMP:20261212T025224Z
+DTSTART;VALUE=DATE:20260712
+DTEND;VALUE=DATE:20260713
+SUMMARY:OGRE | Corn an Laitvia | Babhta na 16 | ✈️ | Valmiera FC 🇱
+ 🇻
+DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Corn an Laitvia\nSta
+ id: Jāņa Daliņa stadions
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20260712-valmiera-fc-ogre-united@sportcal
+DTSTAMP:20261212T025224Z
+DTSTART:20260712T150000Z
+DTEND:20260712T164500Z
+SUMMARY:Valmiera FC 2-4 Ogre United
+DESCRIPTION:Corn an Laitvia
+LOCATION:Jāņa Daliņa stadions
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20260814-bfc-daugavpils-ogre-united-dia@sportcal
+DTSTAMP:20261212T025224Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+SUMMARY:OGRE | Corn an Laitvia | Cluichí ceathrú ceannais | ✈️ | BFC 
+ Daugavpils 🇱🇻
+DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Corn an Laitvia\nSta
+ id: Stadions "Esplanāde"\, mākslīgais laukums
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20260814-bfc-daugavpils-ogre-united@sportcal
+DTSTAMP:20261212T025224Z
+DTSTART:20260814T150000Z
+DTEND:20260814T164500Z
+SUMMARY:BFC Daugavpils 3-1 Ogre United
+DESCRIPTION:Corn an Laitvia
+LOCATION:Stadions "Esplanāde"\, mākslīgais laukums
+END:VEVENT
+END:VCALENDAR

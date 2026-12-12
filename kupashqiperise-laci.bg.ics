@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laçi · Купа Албания
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupashqiperise-20261007-laci-kelcyra-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:LAÇI | Купа Албания | 1/32 финал | 🏟️ | Këlc
+ yra 🇦🇱
+DESCRIPTION:Начало: 13:30 (Europe/Madrid) · Купа Албания\
+ nСтадион: National Sports Centre\, Kamëz
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261007-laci-kelcyra@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART:20261007T113000Z
+DTEND:20261007T131500Z
+SUMMARY:Laçi 8-2 Këlcyra
+DESCRIPTION:Купа Албания
+LOCATION:National Sports Centre\, Kamëz
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261117-laci-shiroka-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:LAÇI | Купа Албания | 1/16 финал | 🏟️ | Shiro
+ ka 🇦🇱
+DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Купа Албания\
+ nСтадион: Laçi Stadium\, Laç
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261117-laci-shiroka@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART:20261117T120000Z
+DTEND:20261117T134500Z
+SUMMARY:Laçi 3-0 Shiroka
+DESCRIPTION:Купа Албания
+LOCATION:Laçi Stadium\, Laç
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-tirana-laci-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:LAÇI | Купа Албания | Осминафинал | ✈️ |
+  Tirana 🇦🇱
+DESCRIPTION:Начален час в очакване на потвържд
+ ение · Купа Албания
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-tirana-laci@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Tirana - Laçi · TBD
+DESCRIPTION:Очаква се потвърждение: началният 
+ час все още не е официален. · Купа Албани
+ я
+LOCATION:Selman Stërmasi Stadium\, Tirana
+END:VEVENT
+END:VCALENDAR

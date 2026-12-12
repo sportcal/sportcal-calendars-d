@@ -1,0 +1,654 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shelbourne · Úrvalsdeild Írland
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:irelandprem-20260206-waterford-shelbourne-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260206
+DTEND;VALUE=DATE:20260207
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U1 | ✈️ | Waterford 🇮
+ 🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Regional Sports Centre
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260206-waterford-shelbourne@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260206
+DTEND;VALUE=DATE:20260207
+SUMMARY:Waterford 1-1 Shelbourne
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Regional Sports Centre
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260220-shelbourne-galway-united-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260221
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U2 | 🏟️ | Galway United 
+ 🇮🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260220-shelbourne-galway-united@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260221
+SUMMARY:Shelbourne 1-1 Galway United
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260227-drogheda-united-shelbourne-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260227
+DTEND;VALUE=DATE:20260228
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U4 | ✈️ | Drogheda United 
+ 🇮🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Weavers Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260227-drogheda-united-shelbourne@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260227
+DTEND;VALUE=DATE:20260228
+SUMMARY:Drogheda United 1-2 Shelbourne
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Weavers Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260306-shelbourne-st-patrick-s-athletic-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260306
+DTEND;VALUE=DATE:20260307
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U5 | 🏟️ | St Patrick's Ath
+ letic 🇮🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260306-shelbourne-st-patrick-s-athletic@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260306
+DTEND;VALUE=DATE:20260307
+SUMMARY:Shelbourne 2-3 St Patrick's Athletic
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260309-shelbourne-shamrock-rovers-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260309
+DTEND;VALUE=DATE:20260310
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U3 | 🏟️ | Shamrock Rovers 
+ 🇮🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260309-shelbourne-shamrock-rovers@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260309
+DTEND;VALUE=DATE:20260310
+SUMMARY:Shelbourne 2-2 Shamrock Rovers
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260313-derry-city-shelbourne-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260313
+DTEND;VALUE=DATE:20260314
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U6 | ✈️ | Derry City 🇮
+ 🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Ryan McBride Brandywell
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260313-derry-city-shelbourne@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260313
+DTEND;VALUE=DATE:20260314
+SUMMARY:Derry City 1-2 Shelbourne
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Ryan McBride Brandywell
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260316-shelbourne-bohemians-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260316
+DTEND;VALUE=DATE:20260317
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U7 | 🏟️ | Bohemians 🇮
+ 🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260316-shelbourne-bohemians@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260316
+DTEND;VALUE=DATE:20260317
+SUMMARY:Shelbourne 0-0 Bohemians
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260321-sligo-rovers-shelbourne-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U8 | ✈️ | Sligo Rovers 🇮
+ 🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: The Showgrounds
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260321-sligo-rovers-shelbourne@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:Sligo Rovers 0-1 Shelbourne
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:The Showgrounds
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260403-shelbourne-dundalk-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U9 | 🏟️ | Dundalk 🇮🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260403-shelbourne-dundalk@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Shelbourne 2-3 Dundalk
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260406-shamrock-rovers-shelbourne-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U10 | ✈️ | Shamrock Rovers 
+ 🇮🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Tallaght Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260406-shamrock-rovers-shelbourne@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:Shamrock Rovers 3-2 Shelbourne
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Tallaght Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260417-shelbourne-derry-city-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U12 | 🏟️ | Derry City 🇮
+ 🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260417-shelbourne-derry-city@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+SUMMARY:Shelbourne 1-2 Derry City
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260424-shelbourne-drogheda-united-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260425
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U11 | 🏟️ | Drogheda United
+  🇮🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260424-shelbourne-drogheda-united@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260425
+SUMMARY:Shelbourne 3-4 Drogheda United
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260501-dundalk-shelbourne-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U14 | ✈️ | Dundalk 🇮🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Oriel Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260501-dundalk-shelbourne@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Dundalk 1-2 Shelbourne
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Oriel Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260504-bohemians-shelbourne-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260504
+DTEND;VALUE=DATE:20260505
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U15 | ✈️ | Bohemians 🇮
+ 🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Dalymount Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260504-bohemians-shelbourne@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260504
+DTEND;VALUE=DATE:20260505
+SUMMARY:Bohemians 2-2 Shelbourne
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Dalymount Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260508-shelbourne-sligo-rovers-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U16 | 🏟️ | Sligo Rovers 
+ 🇮🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260508-shelbourne-sligo-rovers@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:Shelbourne 0-0 Sligo Rovers
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260515-st-patrick-s-athletic-shelbourne-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U17 | ✈️ | St Patrick's Ath
+ letic 🇮🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Richmond Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260515-st-patrick-s-athletic-shelbourne@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:St Patrick's Athletic 0-1 Shelbourne
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Richmond Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260522-shelbourne-waterford-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260523
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U18 | 🏟️ | Waterford 🇮
+ 🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260522-shelbourne-waterford@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260523
+SUMMARY:Shelbourne 2-1 Waterford
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260525-derry-city-shelbourne-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260525
+DTEND;VALUE=DATE:20260526
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U19 | ✈️ | Derry City 🇮
+ 🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Ryan McBride Brandywell
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260525-derry-city-shelbourne@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260525
+DTEND;VALUE=DATE:20260526
+SUMMARY:Derry City 0-0 Shelbourne
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Ryan McBride Brandywell
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260529-shelbourne-galway-united-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260530
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U13 | 🏟️ | Galway United 
+ 🇮🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260529-shelbourne-galway-united@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260530
+SUMMARY:Shelbourne 1-1 Galway United
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260612-shelbourne-shamrock-rovers-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260613
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U21 | 🏟️ | Shamrock Rovers
+  🇮🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260612-shelbourne-shamrock-rovers@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260613
+SUMMARY:Shelbourne 2-1 Shamrock Rovers
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260619-drogheda-united-shelbourne-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260620
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U20 | ✈️ | Drogheda United 
+ 🇮🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Weavers Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260619-drogheda-united-shelbourne@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260620
+SUMMARY:Drogheda United 2-2 Shelbourne
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Weavers Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260622-shelbourne-bohemians-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260623
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U23 | 🏟️ | Bohemians 🇮
+ 🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260622-shelbourne-bohemians@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260623
+SUMMARY:Shelbourne 0-3 Bohemians
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260627-sligo-rovers-shelbourne-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260627
+DTEND;VALUE=DATE:20260628
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U22 | ✈️ | Sligo Rovers 
+ 🇮🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: The Showgrounds
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260627-sligo-rovers-shelbourne@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260627
+DTEND;VALUE=DATE:20260628
+SUMMARY:Sligo Rovers 2-2 Shelbourne
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:The Showgrounds
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260703-shelbourne-dundalk-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260704
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U24 | 🏟️ | Dundalk 🇮
+ 🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260703-shelbourne-dundalk@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260704
+SUMMARY:Shelbourne 2-1 Dundalk
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260802-waterford-shelbourne-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U27 | ✈️ | Waterford 🇮
+ 🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Regional Sports Centre
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260802-waterford-shelbourne@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:Waterford 1-0 Shelbourne
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Regional Sports Centre
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260809-shelbourne-st-patrick-s-athletic-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U28 | 🏟️ | St Patrick's At
+ hletic 🇮🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260809-shelbourne-st-patrick-s-athletic@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:Shelbourne 1-2 St Patrick's Athletic
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260828-galway-united-shelbourne-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U25 | ✈️ | Galway United 
+ 🇮🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Eamonn Deacy Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260828-galway-united-shelbourne@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:Galway United 1-1 Shelbourne
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Eamonn Deacy Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260904-shamrock-rovers-shelbourne-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U26 | ✈️ | Shamrock Rovers 
+ 🇮🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Tallaght Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260904-shamrock-rovers-shelbourne@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:Shamrock Rovers 0-0 Shelbourne
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Tallaght Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260911-shelbourne-derry-city-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U30 | 🏟️ | Derry City 🇮
+ 🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260911-shelbourne-derry-city@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:Shelbourne 0-1 Derry City
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260914-shelbourne-drogheda-united-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U31 | 🏟️ | Drogheda United
+  🇮🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260914-shelbourne-drogheda-united@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:Shelbourne 1-2 Drogheda United
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260918-dundalk-shelbourne-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U32 | ✈️ | Dundalk 🇮🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Oriel Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260918-dundalk-shelbourne@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:Dundalk 2-3 Shelbourne
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Oriel Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260925-galway-united-shelbourne-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U29 | ✈️ | Galway United 
+ 🇮🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Eamonn Deacy Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20260925-galway-united-shelbourne@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:Galway United 1-1 Shelbourne
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Eamonn Deacy Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20261009-shelbourne-sligo-rovers-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U33 | 🏟️ | Sligo Rovers 
+ 🇮🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20261009-shelbourne-sligo-rovers@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:Shelbourne 5-1 Sligo Rovers
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20261016-st-patrick-s-athletic-shelbourne-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U34 | ✈️ | St Patrick's Ath
+ letic 🇮🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Richmond Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20261016-st-patrick-s-athletic-shelbourne@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:St Patrick's Athletic 1-2 Shelbourne
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Richmond Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20261023-bohemians-shelbourne-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U35 | ✈️ | Bohemians 🇮
+ 🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Dalymount Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20261023-bohemians-shelbourne@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Bohemians 0-1 Shelbourne
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Dalymount Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20261030-shelbourne-waterford-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:SHELBOURNE | Úrvalsdeild Írland | U36 | 🏟️ | Waterford 🇮
+ 🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20261030-shelbourne-waterford@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:Shelbourne 2-3 Waterford
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Tolka Park
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sloga Doboj · Bikar Bosnía og Hersegóvína
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261028-romanija-pale-sloga-doboj-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:SLOGA DOBOJ | Bikar Bosnía og Hersegóvína | 32-liða úrslit | 
+ ✈️ | Romanija Pale 🇧🇦
+DESCRIPTION:Upphaf leiks: 13:00 (Europe/Madrid) · Bikar Bosnía og Herseg
+ óvína\nLeikvangur: SRC Vlajko Petrović\, Pale
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261028-romanija-pale-sloga-doboj@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261028T120000Z
+DTEND:20261028T134500Z
+SUMMARY:Romanija Pale 0-4 Sloga Doboj
+DESCRIPTION:Bikar Bosnía og Hersegóvína
+LOCATION:SRC Vlajko Petrović\, Pale
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-sloga-doboj-bsk-banja-luka-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:SLOGA DOBOJ | Bikar Bosnía og Hersegóvína | 16-liða úrslit | 
+ 🏟️ | BSK Banja Luka 🇧🇦
+DESCRIPTION:Tími óstaðfestur · Bikar Bosnía og Hersegóvína
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-sloga-doboj-bsk-banja-luka@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Sloga Doboj - BSK Banja Luka · TBD
+DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · Bi
+ kar Bosnía og Hersegóvína
+END:VEVENT
+END:VCALENDAR

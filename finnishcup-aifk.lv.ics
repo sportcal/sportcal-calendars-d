@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ÅIFK · Somija kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260411-vakp-aifk-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+SUMMARY:ÅIFK | Somija kauss | 3. kārta - Grup 2 | ✈️ | VaKP 🇫🇮
+DESCRIPTION:Spēles sākums: 13:00 (Europe/Madrid) · Somija kauss\nStadion
+ s: Sahara TN\, Valkeakoski
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260411-vakp-aifk@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260411T110000Z
+DTEND:20260411T124500Z
+SUMMARY:VaKP 0-6 ÅIFK
+DESCRIPTION:Somija kauss
+LOCATION:Sahara TN\, Valkeakoski
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260429-masku-aifk-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:ÅIFK | Somija kauss | 4. kārta - Grup 2 | ✈️ | Masku 🇫🇮
+DESCRIPTION:Spēles sākums: 18:45 (Europe/Madrid) · Somija kauss\nStadion
+ s: Taponketo TN\, Masku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260429-masku-aifk@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260429T164500Z
+DTEND:20260429T183000Z
+SUMMARY:Masku 0-1 ÅIFK
+DESCRIPTION:Somija kauss
+LOCATION:Taponketo TN\, Masku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260513-vps-aifk-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:ÅIFK | Somija kauss | 5. kārta | ✈️ | VPS 🇫🇮
+DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Somija kauss\nStadion
+ s: Lemonsoft Stadion\, Vaasa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260513-vps-aifk@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260513T150000Z
+DTEND:20260513T164500Z
+SUMMARY:VPS 7-0 ÅIFK
+DESCRIPTION:Somija kauss
+LOCATION:Lemonsoft Stadion\, Vaasa
+END:VEVENT
+END:VCALENDAR

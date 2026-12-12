@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UCD · Totes les competicions
+X-WR-CALDESC:Totes les competicions: FAI Cup\, LOI Premier.
+X-SPORTCAL-COMBINED:faicup,irelandprem
+BEGIN:VEVENT
+UID:faicup-20260717-treaty-united-ucd-dia@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+SUMMARY:UCD | Bikar Írland | Önnur umferð | ✈️ | Treaty United 🇮
+ 🇪
+DESCRIPTION:Upphaf leiks: 20:45 (Europe/Madrid) · Bikar Írland\nLeikvangu
+ r: Markets Field\, Garryowen\, County Limerick
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260717-treaty-united-ucd@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART:20260717T184500Z
+DTEND:20260717T203000Z
+SUMMARY:Treaty United 1-2 UCD
+DESCRIPTION:Bikar Írland
+LOCATION:Markets Field\, Garryowen\, County Limerick
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260814-ucd-derry-city-dia@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+SUMMARY:UCD | Bikar Írland | Þriðja umferð | 🏟️ | Derry City 🇮
+ 🇪
+DESCRIPTION:Upphaf leiks: 20:45 (Europe/Madrid) · Bikar Írland\nLeikvangu
+ r: UCD Bowl\, Belfield\, Dublin 4
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260814-ucd-derry-city@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART:20260814T184500Z
+DTEND:20260814T203000Z
+SUMMARY:UCD 1-2 Derry City
+DESCRIPTION:Bikar Írland
+LOCATION:UCD Bowl\, Belfield\, Dublin 4
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20261107-drogheda-united-ucd-dia@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:UCD | Úrvalsdeild Írland | U37 | ✈️ | Drogheda United 🇮
+ 🇪
+DESCRIPTION:Úrvalsdeild Írland\nLeikvangur: Tallaght Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:irelandprem-20261107-drogheda-united-ucd@sportcal
+DTSTAMP:20261212T025208Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:Drogheda United 1-2 UCD
+DESCRIPTION:Úrvalsdeild Írland
+LOCATION:Tallaght Stadium
+END:VEVENT
+END:VCALENDAR

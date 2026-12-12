@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JBK · Soome karikas
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260416-fc-ylivieska-jbk-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:JBK | Soome karikas | 3. ring - Grup 4 | ✈️ | FC Ylivieska 🇫
+ 🇮
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  Safari TN\, Ylivieska
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260416-fc-ylivieska-jbk@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260416T150000Z
+DTEND:20260416T164500Z
+SUMMARY:FC Ylivieska 1-1 JBK
+DESCRIPTION:Soome karikas\nFC Ylivieska won 4–3 on penalties.
+LOCATION:Safari TN\, Ylivieska
+END:VEVENT
+END:VCALENDAR

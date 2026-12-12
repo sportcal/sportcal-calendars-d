@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Heinäpään Hanhet · Купа Финландия
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260221-heinapaan-hanhet-haupa-2-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260221
+DTEND;VALUE=DATE:20260222
+SUMMARY:HEINÄPÄÄN HANHET | Купа Финландия | Group 10 (North
+  Ostrobothnia\, Lapland\, Kemi) | 🏟️ | HauPa/2 🇫🇮
+DESCRIPTION:Начало: 13:15 (Europe/Madrid) · Купа Финланд
+ ия\nСтадион: Heinäpää PH TN\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260221-heinapaan-hanhet-haupa-2@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260221T121500Z
+DTEND:20260221T140000Z
+SUMMARY:Heinäpään Hanhet 5-1 HauPa/2
+DESCRIPTION:Купа Финландия
+LOCATION:Heinäpää PH TN\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260329-ktu-heinapaan-hanhet-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+SUMMARY:HEINÄPÄÄN HANHET | Купа Финландия | Кръг 2 - Gr
+ up 7 | ✈️ | KTU 🇫🇮
+DESCRIPTION:Начало: 11:00 (Europe/Madrid) · Купа Финланд
+ ия\nСтадион: Heinäpää PH TN\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260329-ktu-heinapaan-hanhet@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260329T090000Z
+DTEND:20260329T104500Z
+SUMMARY:KTU 2-2 Heinäpään Hanhet
+DESCRIPTION:Купа Финландия\nHeinäpään Hanhet won 5–4 on p
+ enalties.
+LOCATION:Heinäpää PH TN\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260412-heinapaan-hanhet-hercules-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+SUMMARY:HEINÄPÄÄN HANHET | Купа Финландия | Кръг 3 - Gr
+ up 4 | 🏟️ | Hercules 🇫🇮
+DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Купа Финланд
+ ия\nСтадион: Castren TN\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260412-heinapaan-hanhet-hercules@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260412T110000Z
+DTEND:20260412T124500Z
+SUMMARY:Heinäpään Hanhet 0-10 Hercules
+DESCRIPTION:Купа Финландия
+LOCATION:Castren TN\, Oulu
+END:VEVENT
+END:VCALENDAR

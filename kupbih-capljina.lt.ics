@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Čapljina · Bosnija ir Hercegovina taurė
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261028-slavija-sarajevo-capljina-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:ČAPLJINA | Bosnija ir Hercegovina taurė | Šešioliktfinalis | 
+ ✈️ | Slavija Sarajevo 🇧🇦
+DESCRIPTION:Rungtynių pradžia: 13:00 (Europe/Madrid) · Bosnija ir Herceg
+ ovina taurė\nStadionas: Gradski stadion Slavija\, Istočno Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261028-slavija-sarajevo-capljina@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261028T120000Z
+DTEND:20261028T134500Z
+SUMMARY:Slavija Sarajevo 0-1 Čapljina
+DESCRIPTION:Bosnija ir Hercegovina taurė
+LOCATION:Gradski stadion Slavija\, Istočno Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-capljina-bosna-visoko-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:ČAPLJINA | Bosnija ir Hercegovina taurė | Aštuntfinalis | 🏟
+ ️ | Bosna Visoko 🇧🇦
+DESCRIPTION:Laikas laukia patvirtinimo · Bosnija ir Hercegovina taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-capljina-bosna-visoko@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Čapljina - Bosna Visoko · TBD
+DESCRIPTION:Laukiama patvirtinimo: pradžios laikas dar nėra oficialus. ·
+  Bosnija ir Hercegovina taurė
+END:VEVENT
+END:VCALENDAR

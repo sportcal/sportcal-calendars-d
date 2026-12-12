@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Neman Grodno · Corn an Bhealarúis
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20260719-shakhtyor-soligorsk-neman-grodno-dia@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:NEMAN | Corn an Bhealarúis | Babhta na 32 | ✈️ | Shakhtyor Sol
+ igorsk 🇧🇾
+DESCRIPTION:Tús an chluiche: 02:00 (Europe/Madrid) · Corn an Bhealarúis\
+ nStaid: Stroitel Stadium\, Salihorsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260719-shakhtyor-soligorsk-neman-grodno@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART:20260719T000000Z
+DTEND:20260719T014500Z
+SUMMARY:Shakhtyor Soligorsk 1-2 Neman Grodno
+DESCRIPTION:Corn an Bhealarúis
+LOCATION:Stroitel Stadium\, Salihorsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260726-arsenal-dzerzhinsk-neman-grodno-dia@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+SUMMARY:NEMAN | Corn an Bhealarúis | Babhta na 16 | ✈️ | Arsenal Dzerz
+ hinsk 🇧🇾
+DESCRIPTION:Tús an chluiche: 05:00 (Europe/Madrid) · Corn an Bhealarúis\
+ nStaid: Haradski Stadium\, Barysaw
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260726-arsenal-dzerzhinsk-neman-grodno@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART:20260726T030000Z
+DTEND:20260726T044500Z
+SUMMARY:Arsenal Dzerzhinsk 2-3 Neman Grodno
+DESCRIPTION:Corn an Bhealarúis
+LOCATION:Haradski Stadium\, Barysaw
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HIFK · Купа Финландия
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260411-mando-united-hifk-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+SUMMARY:HIFK | Купа Финландия | Кръг 3 - Grup 1 | ✈️ |
+  Mando United 🇫🇮
+DESCRIPTION:Начало: 10:00 (Europe/Madrid) · Купа Финланд
+ ия\nСтадион: Tapuli TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260411-mando-united-hifk@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260411T080000Z
+DTEND:20260411T094500Z
+SUMMARY:Mando United 0-16 HIFK
+DESCRIPTION:Купа Финландия
+LOCATION:Tapuli TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260428-jokerit-fc-hifk-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY:HIFK | Купа Финландия | Кръг 4 - Grup 1 | ✈️ |
+  Jokerit FC 🇫🇮
+DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Купа Финланд
+ ия\nСтадион: Markku.fi Areena\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260428-jokerit-fc-hifk@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260428T180000Z
+DTEND:20260428T194500Z
+SUMMARY:Jokerit FC 0-5 HIFK
+DESCRIPTION:Купа Финландия
+LOCATION:Markku.fi Areena\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260513-hifk-japs-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:HIFK | Купа Финландия | Кръг 5 | 🏟️ | JäPS 
+ 🇫🇮
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Купа Финланд
+ ия\nСтадион: Töölö PK 1 TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260513-hifk-japs@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260513T150000Z
+DTEND:20260513T164500Z
+SUMMARY:HIFK 1-3 JäPS
+DESCRIPTION:Купа Финландия
+LOCATION:Töölö PK 1 TN\, Helsinki
+END:VEVENT
+END:VCALENDAR

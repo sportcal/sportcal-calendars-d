@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bosna Visoko · Pohár Bosna a Hercegovina
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261028-bosna-visoko-majevica-lopare-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:BOSNA VISOKO | Pohár Bosna a Hercegovina | Šestnásťfinále | 
+ 🏟️ | Majevica Lopare 🇧🇦
+DESCRIPTION:Začiatok: 13:00 (Europe/Madrid) · Pohár Bosna a Hercegovina\
+ nŠtadión: Stadion Luke\, Visoko
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261028-bosna-visoko-majevica-lopare@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261028T120000Z
+DTEND:20261028T134500Z
+SUMMARY:Bosna Visoko 5-2 Majevica Lopare
+DESCRIPTION:Pohár Bosna a Hercegovina
+LOCATION:Stadion Luke\, Visoko
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-capljina-bosna-visoko-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:BOSNA VISOKO | Pohár Bosna a Hercegovina | Osemfinále | ✈️ | 
+ Čapljina 🇧🇦
+DESCRIPTION:Čas začiatku čaká na potvrdenie · Pohár Bosna a Hercegovi
+ na
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-capljina-bosna-visoko@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Čapljina - Bosna Visoko · TBD
+DESCRIPTION:Čaká sa na potvrdenie: čas začiatku ešte nie je oficiálny
+ . · Pohár Bosna a Hercegovina
+END:VEVENT
+END:VCALENDAR

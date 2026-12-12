@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Afturelding · Pokal Islandija
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20260329-ir-afturelding-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+SUMMARY:AFTURELDING | Pokal Islandija | 1/32 finala | ✈️ | ÍR 🇮🇸
+DESCRIPTION:Začetek: 22:00 (Europe/Madrid) · Pokal Islandija\nStadion: Eg
+ ilshöll
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260329-ir-afturelding@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260329T200000Z
+DTEND:20260329T214500Z
+SUMMARY:ÍR 2-3 Afturelding
+DESCRIPTION:Pokal Islandija
+LOCATION:Egilshöll
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260403-afturelding-ymir-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:AFTURELDING | Pokal Islandija | Šestnajstina finala | 🏟️ | Ý
+ mir 🇮🇸
+DESCRIPTION:Začetek: 15:00 (Europe/Madrid) · Pokal Islandija\nStadion: Ma
+ lbikstöðin að Varmá
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260403-afturelding-ymir@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260403T130000Z
+DTEND:20260403T144500Z
+SUMMARY:Afturelding 6-1 Ýmir
+DESCRIPTION:Pokal Islandija
+LOCATION:Malbikstöðin að Varmá
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260513-afturelding-njar-vik-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:AFTURELDING | Pokal Islandija | Osmina finala | 🏟️ | Njarðví
+ k 🇮🇸
+DESCRIPTION:Začetek: 21:15 (Europe/Madrid) · Pokal Islandija\nStadion: Ma
+ lbikstöðin að Varmá
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260513-afturelding-njar-vik@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260513T191500Z
+DTEND:20260513T210000Z
+SUMMARY:Afturelding 5-2 Njarðvík
+DESCRIPTION:Pokal Islandija
+LOCATION:Malbikstöðin að Varmá
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260610-afturelding-stjarnan-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260610
+DTEND;VALUE=DATE:20260611
+SUMMARY:AFTURELDING | Pokal Islandija | Četrtfinala | 🏟️ | Stjarnan 
+ 🇮🇸
+DESCRIPTION:Začetek: 21:30 (Europe/Madrid) · Pokal Islandija\nStadion: Ma
+ lbikstöðin að Varmá
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260610-afturelding-stjarnan@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260610T193000Z
+DTEND:20260610T211500Z
+SUMMARY:Afturelding 3-1 Stjarnan
+DESCRIPTION:Pokal Islandija
+LOCATION:Malbikstöðin að Varmá
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260721-fylkir-afturelding-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260721
+DTEND;VALUE=DATE:20260722
+SUMMARY:AFTURELDING | Pokal Islandija | Polfinala | ✈️ | Fylkir 🇮
+ 🇸
+DESCRIPTION:Začetek: 21:30 (Europe/Madrid) · Pokal Islandija\nStadion: te
+ kk VÖLLURINN
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260721-fylkir-afturelding@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260721T193000Z
+DTEND:20260721T211500Z
+SUMMARY:Fylkir 1-1 Afturelding
+DESCRIPTION:Pokal Islandija
+LOCATION:tekk VÖLLURINN
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260911-afturelding-brei-ablik-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:AFTURELDING | Pokal Islandija | Finale | 🏟️ | Breiðablik 🇮
+ 🇸
+DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Pokal Islandija\nStadion: La
+ ugardalsvöllur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260911-afturelding-brei-ablik@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260911T190000Z
+DTEND:20260911T204500Z
+SUMMARY:Afturelding 1-2 Breiðablik
+DESCRIPTION:Pokal Islandija
+LOCATION:Laugardalsvöllur
+END:VEVENT
+END:VCALENDAR

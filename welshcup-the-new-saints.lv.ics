@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The New Saints · Wales kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:welshcup-20261016-airbus-uk-broughton-the-new-saints-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:TNS | Wales kauss | Otrā kārta | ✈️ | Airbus UK Broughton 
+ 🇬🇧
+DESCRIPTION:Wales kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261016-airbus-uk-broughton-the-new-saints@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:Airbus UK Broughton 1-2 The New Saints
+DESCRIPTION:Wales kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261113-the-new-saints-briton-ferry-llansawel-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:TNS | Wales kauss | Trešā kārta | 🏟️ | Briton Ferry Llansaw
+ el 🇬🇧
+DESCRIPTION:Wales kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261113-the-new-saints-briton-ferry-llansawel@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:The New Saints 5-0 Briton Ferry Llansawel
+DESCRIPTION:Wales kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261212-haverfordwest-county-the-new-saints-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:TNS | Wales kauss | Ceturtā kārta | ✈️ | Haverfordwest County
+  🇬🇧
+DESCRIPTION:Laiks gaida apstiprinājumu · Wales kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261212-haverfordwest-county-the-new-saints@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Haverfordwest County - The New Saints · TBD
+DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Wal
+ es kauss
+END:VEVENT
+END:VCALENDAR

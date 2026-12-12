@@ -1,0 +1,622 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Noah · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Armenian Cup\, Armenian Supercup\, Pre
+ mier League.
+X-SPORTCAL-COMBINED:armeniancup,armeniansupercup,premierleagueam
+BEGIN:VEVENT
+UID:armeniansupercup-20260312-noah-fc-ararat-armenia-dia@sportcal
+DTSTAMP:20261212T025253Z
+DTSTART;VALUE=DATE:20260312
+DTEND;VALUE=DATE:20260313
+SUMMARY:NOAH | Sárchorn an Airméin | Cluiche ceannais | 🏟️ | FC Arar
+ at-Armenia 🇦🇲
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Sárchorn an Airméi
+ n\nStaid: Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniansupercup-20260312-noah-fc-ararat-armenia@sportcal
+DTSTAMP:20261212T025253Z
+DTSTART:20260312T150000Z
+DTEND:20260312T164500Z
+SUMMARY:Noah 1-1 FC Ararat-Armenia
+DESCRIPTION:Sárchorn an Airméin\nNoah won 4–2 on penalties.
+LOCATION:Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260802-noah-syunik-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B1 | 🏟️ | Syunik 🇦
+ 🇲
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260802-noah-syunik@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:Noah 3-0 Syunik
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260809-shirak-noah-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B2 | ✈️ | Shirak 🇦
+ 🇲
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260809-shirak-noah@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:Shirak 3-4 Noah
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260817-noah-alashkert-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260818
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B3 | 🏟️ | Alashkert 
+ 🇦🇲
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260817-noah-alashkert@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260818
+SUMMARY:Noah 1-0 Alashkert
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260823-bkma-yerevan-noah-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B4 | ✈️ | BKMA Yerevan 
+ 🇦🇲
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260823-bkma-yerevan-noah@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:BKMA Yerevan 0-1 Noah
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260830-noah-ararat-yerevan-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B5 | 🏟️ | Ararat Yereva
+ n 🇦🇲
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260830-noah-ararat-yerevan@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:Noah 4-0 Ararat Yerevan
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260904-noah-gandzasar-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B6 | 🏟️ | Gandzasar 
+ 🇦🇲
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260904-noah-gandzasar@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:Noah 3-2 Gandzasar
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260912-urartu-noah-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B7 | ✈️ | Urartu 🇦
+ 🇲
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260912-urartu-noah@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:Urartu 0-3 Noah
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260918-noah-van-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B8 | 🏟️ | Van 🇦🇲
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260918-noah-van@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:Noah 2-0 Van
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261011-sardarapat-noah-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B9 | ✈️ | Sardarapat 
+ 🇦🇲
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261011-sardarapat-noah@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:Sardarapat 1-5 Noah
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261018-noah-pyunik-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B10 | 🏟️ | Pyunik 🇦
+ 🇲
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261018-noah-pyunik@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:Noah 1-1 Pyunik
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261026-fc-ararat-armenia-noah-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B11 | ✈️ | FC Ararat-Arm
+ enia 🇦🇲
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261026-fc-ararat-armenia-noah@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:FC Ararat-Armenia 2-1 Noah
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20261029-noah-syunik-dia@sportcal
+DTSTAMP:20261212T025252Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:NOAH | Corn an Airméin | Babhta na 16 | 🏟️ | Syunik 🇦🇲
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn an Airméin\nSt
+ aid: Vahagn Tumasyan Stadium\, Abovyan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20261029-noah-syunik@sportcal
+DTSTAMP:20261212T025252Z
+DTSTART:20261029T150000Z
+DTEND:20261029T164500Z
+SUMMARY:Noah 4-3 Syunik
+DESCRIPTION:Corn an Airméin
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261101-syunik-noah-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B12 | ✈️ | Syunik 🇦
+ 🇲
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261101-syunik-noah@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Syunik 1-3 Noah
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261107-noah-shirak-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B13 | 🏟️ | Shirak 🇦
+ 🇲
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261107-noah-shirak@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:Noah 1-0 Shirak
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261122-alashkert-noah-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B14 | ✈️ | Alashkert 
+ 🇦🇲
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261122-alashkert-noah@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Alashkert 0-1 Noah
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261128-noah-bkma-yerevan-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B15 | 🏟️ | BKMA Yerevan
+  🇦🇲
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261128-noah-bkma-yerevan@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Noah 4-0 BKMA Yerevan
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261206-ararat-yerevan-noah-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B16 | ✈️ | Ararat Yereva
+ n 🇦🇲
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261206-ararat-yerevan-noah@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Ararat Yerevan 0-2 Noah
+DESCRIPTION:Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261213-gandzasar-noah-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B17 | ✈️ | Gandzasar 
+ 🇦🇲
+DESCRIPTION:Am le deimhniú · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261213-gandzasar-noah@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Gandzasar - Noah · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270220-noah-urartu-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B18 | 🏟️ | Urartu 🇦
+ 🇲
+DESCRIPTION:Am le deimhniú · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270220-noah-urartu@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Noah - Urartu · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270227-van-noah-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B19 | ✈️ | Van 🇦🇲
+DESCRIPTION:Am le deimhniú · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270227-van-noah@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Van - Noah · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270305-noah-sardarapat-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B20 | 🏟️ | Sardarapat 
+ 🇦🇲
+DESCRIPTION:Am le deimhniú · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270305-noah-sardarapat@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Noah - Sardarapat · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270311-pyunik-noah-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B21 | ✈️ | Pyunik 🇦
+ 🇲
+DESCRIPTION:Am le deimhniú · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270311-pyunik-noah@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Pyunik - Noah · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270319-noah-fc-ararat-armenia-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B22 | 🏟️ | FC Ararat-Ar
+ menia 🇦🇲
+DESCRIPTION:Am le deimhniú · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270319-noah-fc-ararat-armenia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Noah - FC Ararat-Armenia · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270402-noah-syunik-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B23 | 🏟️ | Syunik 🇦
+ 🇲
+DESCRIPTION:Am le deimhniú · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270402-noah-syunik@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Noah - Syunik · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270408-shirak-noah-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B24 | ✈️ | Shirak 🇦
+ 🇲
+DESCRIPTION:Am le deimhniú · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270408-shirak-noah@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Shirak - Noah · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270416-noah-alashkert-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B25 | 🏟️ | Alashkert 
+ 🇦🇲
+DESCRIPTION:Am le deimhniú · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270416-noah-alashkert@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Noah - Alashkert · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270421-bkma-yerevan-noah-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B26 | ✈️ | BKMA Yerevan 
+ 🇦🇲
+DESCRIPTION:Am le deimhniú · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270421-bkma-yerevan-noah@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:BKMA Yerevan - Noah · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270426-noah-ararat-yerevan-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B27 | 🏟️ | Ararat Yerev
+ an 🇦🇲
+DESCRIPTION:Am le deimhniú · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270426-noah-ararat-yerevan@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Noah - Ararat Yerevan · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270501-noah-gandzasar-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B28 | 🏟️ | Gandzasar 
+ 🇦🇲
+DESCRIPTION:Am le deimhniú · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270501-noah-gandzasar@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Noah - Gandzasar · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270506-urartu-noah-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B29 | ✈️ | Urartu 🇦
+ 🇲
+DESCRIPTION:Am le deimhniú · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270506-urartu-noah@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Urartu - Noah · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270513-noah-van-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B30 | 🏟️ | Van 🇦🇲
+DESCRIPTION:Am le deimhniú · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270513-noah-van@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Noah - Van · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270518-sardarapat-noah-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B31 | ✈️ | Sardarapat 
+ 🇦🇲
+DESCRIPTION:Am le deimhniú · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270518-sardarapat-noah@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Sardarapat - Noah · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270523-noah-pyunik-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B32 | 🏟️ | Pyunik 🇦
+ 🇲
+DESCRIPTION:Am le deimhniú · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270523-noah-pyunik@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Noah - Pyunik · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270528-fc-ararat-armenia-noah-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:NOAH | Príomhshraith an Bhealarúis | B33 | ✈️ | FC Ararat-Arm
+ enia 🇦🇲
+DESCRIPTION:Am le deimhniú · Príomhshraith an Airméin
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270528-fc-ararat-armenia-noah@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:FC Ararat-Armenia - Noah · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · Príomhshraith an Airméin
+END:VEVENT
+END:VCALENDAR

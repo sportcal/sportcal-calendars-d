@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Belval Belvaux · Liuksemburgas taurė
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-moutfort-medingen-the-belval-belvaux-dia@sportca
+ l
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:THE BELVAL BELVAUX | Liuksemburgas taurė | Antrasis etapas | ✈
+ ️ | Moutfort-Medingen 🇱🇺
+DESCRIPTION:Liuksemburgas taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-moutfort-medingen-the-belval-belvaux@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:Moutfort-Medingen 1-4 The Belval Belvaux
+DESCRIPTION:Liuksemburgas taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261108-the-belval-belvaux-etzella-ettelbruck-dia@sportc
+ al
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:THE BELVAL BELVAUX | Liuksemburgas taurė | Šešioliktfinalis | 
+ 🏟️ | Etzella Ettelbruck 🇱🇺
+DESCRIPTION:Liuksemburgas taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261108-the-belval-belvaux-etzella-ettelbruck@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:The Belval Belvaux 4-4 Etzella Ettelbruck
+DESCRIPTION:Liuksemburgas taurė\nThe Belval Belvaux won 4–3 on penalties
+ . After extra time.
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261213-the-belval-belvaux-differdange-03-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:THE BELVAL BELVAUX | Liuksemburgas taurė | Aštuntfinalis | 🏟
+ ️ | Differdange 03 🇱🇺
+DESCRIPTION:Laikas laukia patvirtinimo · Liuksemburgas taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261213-the-belval-belvaux-differdange-03@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:The Belval Belvaux - Differdange 03 · TBD
+DESCRIPTION:Laukiama patvirtinimo: pradžios laikas dar nėra oficialus. ·
+  Liuksemburgas taurė
+END:VEVENT
+END:VCALENDAR

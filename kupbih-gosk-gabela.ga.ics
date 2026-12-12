@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GOŠK Gabela · Corn an Bhoisnia agus an Heirseagaivéin
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261028-gosk-gabela-siroki-brijeg-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:GOŠK GABELA | Corn an Bhoisnia agus an Heirseagaivéin | Babhta na
+  32 | 🏟️ | Široki Brijeg 🇧🇦
+DESCRIPTION:Tús an chluiche: 20:30 (Europe/Madrid) · Corn an Bhoisnia agu
+ s an Heirseagaivéin\nStaid: Stadion Perica Pero Pavlović Gabela
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261028-gosk-gabela-siroki-brijeg@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261028T193000Z
+DTEND:20261028T211500Z
+SUMMARY:GOŠK Gabela 1-1 Široki Brijeg
+DESCRIPTION:Corn an Bhoisnia agus an Heirseagaivéin\nGOŠK Gabela won 4–
+ 3 on penalties.
+LOCATION:Stadion Perica Pero Pavlović Gabela
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-gosk-gabela-borac-banja-luka-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:GOŠK GABELA | Corn an Bhoisnia agus an Heirseagaivéin | Babhta na
+  16 | 🏟️ | Borac Banja Luka 🇧🇦
+DESCRIPTION:Am le deimhniú · Corn an Bhoisnia agus an Heirseagaivéin
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-gosk-gabela-borac-banja-luka@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:GOŠK Gabela - Borac Banja Luka · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · Corn an Bhoisnia agus an Heirseagaivéin
+END:VEVENT
+END:VCALENDAR

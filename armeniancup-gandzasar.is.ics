@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gandzasar · Bikar Armenía
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:armeniancup-20261026-van-gandzasar-dia@sportcal
+DTSTAMP:20261212T025252Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:GANDZASAR | Bikar Armenía | 16-liða úrslit | ✈️ | Van 🇦
+ 🇲
+DESCRIPTION:Upphaf leiks: 12:00 (Europe/Madrid) · Bikar Armenía\nLeikvang
+ ur: City Stadium\, Charentsavan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20261026-van-gandzasar@sportcal
+DTSTAMP:20261212T025252Z
+DTSTART:20261026T110000Z
+DTEND:20261026T124500Z
+SUMMARY:Van 2-1 Gandzasar
+DESCRIPTION:Bikar Armenía
+LOCATION:City Stadium\, Charentsavan
+END:VEVENT
+END:VCALENDAR

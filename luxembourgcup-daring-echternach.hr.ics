@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Daring Echternach · Kup Luksemburg
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:luxembourgcup-20260904-daring-echternach-bourscheid-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:DARING ECHTERNACH | Kup Luksemburg | Prvo kolo | 🏟️ | Boursche
+ id 🇱🇺
+DESCRIPTION:Kup Luksemburg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260904-daring-echternach-bourscheid@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:Daring Echternach 3-1 Bourscheid
+DESCRIPTION:Kup Luksemburg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-daring-echternach-swift-hesperange-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:DARING ECHTERNACH | Kup Luksemburg | Drugo kolo | 🏟️ | Swift H
+ esperange 🇱🇺
+DESCRIPTION:Kup Luksemburg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-daring-echternach-swift-hesperange@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:Daring Echternach 2-1 Swift Hesperange
+DESCRIPTION:Kup Luksemburg\nNakon produžetaka.
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261108-daring-echternach-grevenmacher-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:DARING ECHTERNACH | Kup Luksemburg | Šesnaestina finala | 🏟️ 
+ | Grevenmacher 🇱🇺
+DESCRIPTION:Kup Luksemburg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261108-daring-echternach-grevenmacher@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Daring Echternach 2-2 Grevenmacher
+DESCRIPTION:Kup Luksemburg\nDaring Echternach won 4–1 on penalties. After
+  extra time.
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261213-daring-echternach-rodange-91-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:DARING ECHTERNACH | Kup Luksemburg | Osmina finala | 🏟️ | Roda
+ nge 91 🇱🇺
+DESCRIPTION:Vrijeme početka čeka potvrdu · Kup Luksemburg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261213-daring-echternach-rodange-91@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Daring Echternach - Rodange 91 · TBD
+DESCRIPTION:Čeka se potvrda: vrijeme početka još nije službeno. · Kup 
+ Luksemburg
+END:VEVENT
+END:VCALENDAR

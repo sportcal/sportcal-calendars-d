@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Veleçiku · Купа Албания
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupashqiperise-20261007-iliria-veleciku-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:VELEÇIKU | Купа Албания | 1/32 финал | ✈️ | Il
+ iria 🇦🇱
+DESCRIPTION:Начало: 13:30 (Europe/Madrid) · Купа Албания\
+ nСтадион: Tofik Jashari Stadium\, Shijak
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261007-iliria-veleciku@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART:20261007T113000Z
+DTEND:20261007T131500Z
+SUMMARY:Iliria 4-3 Veleçiku
+DESCRIPTION:Купа Албания
+LOCATION:Tofik Jashari Stadium\, Shijak
+END:VEVENT
+END:VCALENDAR

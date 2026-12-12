@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BVK Konjare · Bikar Norður-Makedónía
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupmk-20260909-bvk-konjare-bashkimi-dia@sportcal
+DTSTAMP:20261212T025321Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:BVK KONJARE | Bikar Norður-Makedónía | Fyrsta umferð | 🏟️ 
+ | Bashkimi 🇲🇰
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Bikar Norður-Makedóní
+ a\nLeikvangur: Stadion Petrovec\, Petrovec
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20260909-bvk-konjare-bashkimi@sportcal
+DTSTAMP:20261212T025321Z
+DTSTART:20260909T140000Z
+DTEND:20260909T154500Z
+SUMMARY:BVK Konjare 0-5 Bashkimi
+DESCRIPTION:Bikar Norður-Makedónía
+LOCATION:Stadion Petrovec\, Petrovec
+END:VEVENT
+END:VCALENDAR

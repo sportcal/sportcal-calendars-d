@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zvijezda Gradačac · Kup Bosna i Hercegovina
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261028-zvijezda-gradacac-velez-mostar-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:ZVIJEZDA GRADAČAC | Kup Bosna i Hercegovina | Šesnaestina finala 
+ | 🏟️ | Velež Mostar 🇧🇦
+DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Kup Bosna i Hercegovina\nSta
+ dion: Gradski stadion Srebrenik
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261028-zvijezda-gradacac-velez-mostar@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261028T120000Z
+DTEND:20261028T134500Z
+SUMMARY:Zvijezda Gradačac 2-1 Velež Mostar
+DESCRIPTION:Kup Bosna i Hercegovina
+LOCATION:Gradski stadion Srebrenik
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-zvijezda-gradacac-celik-zenica-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:ZVIJEZDA GRADAČAC | Kup Bosna i Hercegovina | Osmina finala | 🏟
+ ️ | Čelik Zenica 🇧🇦
+DESCRIPTION:Vrijeme početka čeka potvrdu · Kup Bosna i Hercegovina
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-zvijezda-gradacac-celik-zenica@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Zvijezda Gradačac - Čelik Zenica · TBD
+DESCRIPTION:Čeka se potvrda: vrijeme početka još nije zvanično. · Kup 
+ Bosna i Hercegovina
+END:VEVENT
+END:VCALENDAR

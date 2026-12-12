@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laçi · Kup Albanija
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupashqiperise-20261007-laci-kelcyra-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:LAÇI | Kup Albanija | 1/32 finala | 🏟️ | Këlcyra 🇦🇱
+DESCRIPTION:Početak: 13:30 (Europe/Madrid) · Kup Albanija\nStadion: Natio
+ nal Sports Centre\, Kamëz
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261007-laci-kelcyra@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART:20261007T113000Z
+DTEND:20261007T131500Z
+SUMMARY:Laçi 8-2 Këlcyra
+DESCRIPTION:Kup Albanija
+LOCATION:National Sports Centre\, Kamëz
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261117-laci-shiroka-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:LAÇI | Kup Albanija | Šesnaestina finala | 🏟️ | Shiroka 🇦
+ 🇱
+DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Kup Albanija\nStadion: Laçi
+  Stadium\, Laç
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261117-laci-shiroka@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART:20261117T120000Z
+DTEND:20261117T134500Z
+SUMMARY:Laçi 3-0 Shiroka
+DESCRIPTION:Kup Albanija
+LOCATION:Laçi Stadium\, Laç
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-tirana-laci-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:LAÇI | Kup Albanija | Osmina finala | ✈️ | Tirana 🇦🇱
+DESCRIPTION:Vrijeme početka čeka potvrdu · Kup Albanija
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-tirana-laci@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Tirana - Laçi · TBD
+DESCRIPTION:Čeka se potvrda: vrijeme početka još nije zvanično. · Kup 
+ Albanija
+LOCATION:Selman Stërmasi Stadium\, Tirana
+END:VEVENT
+END:VCALENDAR

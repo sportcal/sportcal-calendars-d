@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Masku · Somija kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260228-ltu-masku-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+SUMMARY:MASKU | Somija kauss | Group 3 (Turku\, Åland\, Raseborg\, Salo) |
+  ✈️ | LTU 🇫🇮
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Somija kauss\nStadion
+ s: Reunakivi-areena TN\, Kaarina
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260228-ltu-masku@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260228T150000Z
+DTEND:20260228T164500Z
+SUMMARY:LTU 0-1 Masku
+DESCRIPTION:Somija kauss
+LOCATION:Reunakivi-areena TN\, Kaarina
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260327-acf-masku-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260328
+SUMMARY:MASKU | Somija kauss | 2. kārta - Grup 2 | ✈️ | ÅCF 🇫🇮
+DESCRIPTION:Spēles sākums: 19:15 (Europe/Madrid) · Somija kauss\nStadion
+ s: Karvetti TN\, Naantali
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260327-acf-masku@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260327T181500Z
+DTEND:20260327T200000Z
+SUMMARY:ÅCF 0-4 Masku
+DESCRIPTION:Somija kauss
+LOCATION:Karvetti TN\, Naantali
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260408-tps-2-masku-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY:MASKU | Somija kauss | 3. kārta - Grup 2 | ✈️ | TPS 2 🇫🇮
+DESCRIPTION:Spēles sākums: 19:15 (Europe/Madrid) · Somija kauss\nStadion
+ s: Taponketo TN\, Maku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260408-tps-2-masku@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260408T171500Z
+DTEND:20260408T190000Z
+SUMMARY:TPS 2 1-4 Masku
+DESCRIPTION:Somija kauss
+LOCATION:Taponketo TN\, Maku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260429-masku-aifk-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:MASKU | Somija kauss | 4. kārta - Grup 2 | 🏟️ | ÅIFK 🇫
+ 🇮
+DESCRIPTION:Spēles sākums: 18:45 (Europe/Madrid) · Somija kauss\nStadion
+ s: Taponketo TN\, Masku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260429-masku-aifk@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260429T164500Z
+DTEND:20260429T183000Z
+SUMMARY:Masku 0-1 ÅIFK
+DESCRIPTION:Somija kauss
+LOCATION:Taponketo TN\, Masku
+END:VEVENT
+END:VCALENDAR

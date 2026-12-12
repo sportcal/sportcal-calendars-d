@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nantyglo · Kup Wales
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:welshcup-20260725-cwmbach-royal-stars-sc-nantyglo-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:NANTYGLO | Kup Wales | Prvo kvalifikacijsko kolo | ✈️ | Cwmbach
+  Royal Stars SC 🇬🇧
+DESCRIPTION:Kup Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20260725-cwmbach-royal-stars-sc-nantyglo@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:Cwmbach Royal Stars SC 4-1 Nantyglo
+DESCRIPTION:Kup Wales
+END:VEVENT
+END:VCALENDAR

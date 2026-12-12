@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mando United · Bikar Finnland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260329-afg-united-mando-united-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+SUMMARY:MANDO UNITED | Bikar Finnland | 2. umferð - Grup 1 | ✈️ | AFG 
+ united 🇫🇮
+DESCRIPTION:Upphaf leiks: 14:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Rajakylä TN\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260329-afg-united-mando-united@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260329T120000Z
+DTEND:20260329T134500Z
+SUMMARY:AFG united 2-3 Mando United
+DESCRIPTION:Bikar Finnland
+LOCATION:Rajakylä TN\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260411-mando-united-hifk-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+SUMMARY:MANDO UNITED | Bikar Finnland | 3. umferð - Grup 1 | 🏟️ | HIF
+ K 🇫🇮
+DESCRIPTION:Upphaf leiks: 10:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Tapuli TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260411-mando-united-hifk@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260411T080000Z
+DTEND:20260411T094500Z
+SUMMARY:Mando United 0-16 HIFK
+DESCRIPTION:Bikar Finnland
+LOCATION:Tapuli TN\, Helsinki
+END:VEVENT
+END:VCALENDAR

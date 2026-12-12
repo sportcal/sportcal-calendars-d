@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sibbo-Vargarna · Somija kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260321-fc-kulmakikka-sibbo-vargarna-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:SIBBO-VARGARNA | Somija kauss | Group 5 (Uusimaa) | ✈️ | FC Kul
+ makikka 🇫🇮
+DESCRIPTION:Spēles sākums: 13:00 (Europe/Madrid) · Somija kauss\nStadion
+ s: Monitoimihalli TN\, Järvenpää
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260321-fc-kulmakikka-sibbo-vargarna@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260321T120000Z
+DTEND:20260321T134500Z
+SUMMARY:FC Kulmakikka 2-3 Sibbo-Vargarna
+DESCRIPTION:Somija kauss
+LOCATION:Monitoimihalli TN\, Järvenpää
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260331-tips-u21-sibbo-vargarna-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260331
+DTEND;VALUE=DATE:20260401
+SUMMARY:SIBBO-VARGARNA | Somija kauss | 2. kārta - Grup 1 | ✈️ | TiPS/
+ U21 🇫🇮
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Somija kauss\nStadion
+ s: Tikkurila TN\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260331-tips-u21-sibbo-vargarna@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260331T160000Z
+DTEND:20260331T174500Z
+SUMMARY:TiPS/U21 3-0 Sibbo-Vargarna
+DESCRIPTION:Somija kauss
+LOCATION:Tikkurila TN\, Vantaa
+END:VEVENT
+END:VCALENDAR

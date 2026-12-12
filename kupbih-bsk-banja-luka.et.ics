@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BSK Banja Luka · Bosnia ja Hertsegoviina karikas
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261027-igman-konjic-bsk-banja-luka-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:BSK BANJA LUKA | Bosnia ja Hertsegoviina karikas | Kuueteistkümnen
+ dikfinaal | ✈️ | Igman Konjic 🇧🇦
+DESCRIPTION:Mängu algus: 13:00 (Europe/Madrid) · Bosnia ja Hertsegoviina 
+ karikas\nStaadion: Gradski stadion Konjic
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261027-igman-konjic-bsk-banja-luka@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261027T120000Z
+DTEND:20261027T134500Z
+SUMMARY:Igman Konjic 0-3 BSK Banja Luka
+DESCRIPTION:Bosnia ja Hertsegoviina karikas\nAwarded. Penalties 3–5.
+LOCATION:Gradski stadion Konjic
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-sloga-doboj-bsk-banja-luka-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:BSK BANJA LUKA | Bosnia ja Hertsegoviina karikas | Kaheksandikfinaa
+ l | ✈️ | Sloga Doboj 🇧🇦
+DESCRIPTION:Aeg kinnitamata · Bosnia ja Hertsegoviina karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-sloga-doboj-bsk-banja-luka@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Sloga Doboj - BSK Banja Luka · TBD
+DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · Bosnia ja
+  Hertsegoviina karikas
+END:VEVENT
+END:VCALENDAR

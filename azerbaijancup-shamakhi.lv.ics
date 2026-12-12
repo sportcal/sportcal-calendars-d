@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shamakhi · Azerbaidžāna kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20261028-hypers-shamakhi-dia@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:SHAMAKHI | Azerbaidžāna kauss | Otrā kārta | ✈️ | Hypers 
+ 🇦🇿
+DESCRIPTION:Spēles sākums: 11:00 (Europe/Madrid) · Azerbaidžāna kauss\
+ nStadions: City Stadium\, Shamakhi
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261028-hypers-shamakhi@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART:20261028T100000Z
+DTEND:20261028T114500Z
+SUMMARY:Hypers 1-5 Shamakhi
+DESCRIPTION:Azerbaidžāna kauss
+LOCATION:City Stadium\, Shamakhi
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261202-ganjabasar-shamakhi-dia@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:SHAMAKHI | Azerbaidžāna kauss | Last 16 | ✈️ | Ganjabasar 
+ 🇦🇿
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Azerbaidžāna kauss\
+ nStadions: City Stadium\, Ganja
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261202-ganjabasar-shamakhi@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART:20261202T150000Z
+DTEND:20261202T164500Z
+SUMMARY:Ganjabasar 1-3 Shamakhi
+DESCRIPTION:Azerbaidžāna kauss
+LOCATION:City Stadium\, Ganja
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20270202-shamakhi-neftci-dia@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:SHAMAKHI | Azerbaidžāna kauss | Ceturtdaļfināli | 🏟️ | Nef
+ tçi 🇦🇿
+DESCRIPTION:Laiks gaida apstiprinājumu · Azerbaidžāna kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20270202-shamakhi-neftci@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Shamakhi - Neftçi · TBD
+DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Aze
+ rbaidžāna kauss
+END:VEVENT
+END:VCALENDAR

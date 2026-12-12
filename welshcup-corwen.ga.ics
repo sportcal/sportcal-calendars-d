@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Corwen · Corn Wales
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:welshcup-20260725-nantlle-vale-corwen-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:CORWEN | Corn Wales | Céad babhta cáilithe | ✈️ | Nantlle Val
+ e 🇬🇧
+DESCRIPTION:Am le deimhniú · Corn Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20260725-nantlle-vale-corwen@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:Nantlle Vale - Corwen · TBD
+DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
+  · Corn Wales
+END:VEVENT
+END:VCALENDAR

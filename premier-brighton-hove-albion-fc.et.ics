@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Brighton & Hove Albion FC · Premier League
+X-WR-CALNAME:Brighton & Hove Albion FC · Valgevene Premium liiga
 X-WR-CALDESC:Històric: Viquipèdia (CC BY-SA 4.0). Temporada actual: fonts
   del projecte.
 BEGIN:VEVENT
@@ -11,8 +11,9 @@ UID:premier-hist-20260823-brighton-hove-albion-fc-aston-villa-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
-SUMMARY:BRIGHTON | Premier League | V1 | 🏟️ | Aston Villa 🇬🇧
-DESCRIPTION:Tulemus: 4 – 0 · Premier League
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V1 | 🏟️ | Aston Villa 
+ 🇬🇧
+DESCRIPTION:Tulemus: 4 – 0 · Valgevene Premium liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260823-brighton-hove-albion-fc-aston-villa@sportcal
@@ -20,7 +21,7 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:Brighton & Hove Albion FC 4-0 Aston Villa
-DESCRIPTION:Tulemus: 4 – 0 · Premier League
+DESCRIPTION:Tulemus: 4 – 0 · Valgevene Premium liiga
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -28,8 +29,8 @@ UID:premier-hist-20260830-chelsea-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
-SUMMARY:BRIGHTON | Premier League | V2 | ✈️ | Chelsea 🇬🇧
-DESCRIPTION:Tulemus: 4 – 3 · Premier League
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V2 | ✈️ | Chelsea 🇬🇧
+DESCRIPTION:Tulemus: 4 – 3 · Valgevene Premium liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260830-chelsea-brighton-hove-albion-fc@sportcal
@@ -37,7 +38,7 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Chelsea 4-3 Brighton & Hove Albion FC
-DESCRIPTION:Tulemus: 4 – 3 · Premier League
+DESCRIPTION:Tulemus: 4 – 3 · Valgevene Premium liiga
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -45,8 +46,9 @@ UID:premier-hist-20260905-brighton-hove-albion-fc-leeds-united-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
-SUMMARY:BRIGHTON | Premier League | V3 | 🏟️ | Leeds United 🇬🇧
-DESCRIPTION:Tulemus: 1 – 1 · Premier League
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V3 | 🏟️ | Leeds United 
+ 🇬🇧
+DESCRIPTION:Tulemus: 1 – 1 · Valgevene Premium liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-brighton-hove-albion-fc-leeds-united@sportcal
@@ -54,7 +56,7 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Brighton & Hove Albion FC 1-1 Leeds United
-DESCRIPTION:Tulemus: 1 – 1 · Premier League
+DESCRIPTION:Tulemus: 1 – 1 · Valgevene Premium liiga
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -63,8 +65,9 @@ UID:premier-hist-20260913-coventry-city-brighton-hove-albion-fc-dia@sportca
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
-SUMMARY:BRIGHTON | Premier League | V4 | ✈️ | Coventry City 🇬🇧
-DESCRIPTION:Tulemus: 0 – 5 · Premier League
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V4 | ✈️ | Coventry City 
+ 🇬🇧
+DESCRIPTION:Tulemus: 0 – 5 · Valgevene Premium liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260913-coventry-city-brighton-hove-albion-fc@sportcal
@@ -72,7 +75,7 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Coventry City 0-5 Brighton & Hove Albion FC
-DESCRIPTION:Tulemus: 0 – 5 · Premier League
+DESCRIPTION:Tulemus: 0 – 5 · Valgevene Premium liiga
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -80,8 +83,9 @@ UID:premier-hist-20260919-brighton-hove-albion-fc-arsenal-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
-SUMMARY:BRIGHTON | Premier League | V5 | 🏟️ | Arsenal 🇬🇧
-DESCRIPTION:Tulemus: 3 – 0 · Premier League
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V5 | 🏟️ | Arsenal 🇬
+ 🇧
+DESCRIPTION:Tulemus: 3 – 0 · Valgevene Premium liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-brighton-hove-albion-fc-arsenal@sportcal
@@ -89,7 +93,7 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Brighton & Hove Albion FC 3-0 Arsenal
-DESCRIPTION:Tulemus: 3 – 0 · Premier League
+DESCRIPTION:Tulemus: 3 – 0 · Valgevene Premium liiga
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -97,9 +101,10 @@ UID:premier-hist-20261010-sunderland-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
-SUMMARY:BRIGHTON | Premier League | V6 | ✈️ | Sunderland 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Stadium of Light
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V6 | ✈️ | Sunderland 🇬
+ 🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-sunderland-brighton-hove-albion-fc@sportcal
@@ -107,8 +112,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261010T140000Z
 DTEND:20261010T154500Z
 SUMMARY:Sunderland 0-2 Brighton & Hove Albion FC
-DESCRIPTION:Tulemus: 0 – 2 · Staadion: Stadium of Light · Premier Leagu
- e
+DESCRIPTION:Tulemus: 0 – 2 · Staadion: Stadium of Light · Valgevene Pre
+ mium liiga
 LOCATION:Stadium of Light
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -118,9 +123,10 @@ UID:premier-hist-20261018-brighton-hove-albion-fc-crystal-palace-dia@sportc
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-SUMMARY:BRIGHTON | Premier League | V7 | 🏟️ | Crystal Palace 🇬🇧
-DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Premier League\nStaadion
- : Falmer Stadium
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V7 | 🏟️ | Crystal Palace 
+ 🇬🇧
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Falmer Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261018-brighton-hove-albion-fc-crystal-palace@sportcal
@@ -128,7 +134,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261018T130000Z
 DTEND:20261018T144500Z
 SUMMARY:Brighton & Hove Albion FC 5-0 Crystal Palace
-DESCRIPTION:Tulemus: 5 – 0 · Staadion: Falmer Stadium · Premier League
+DESCRIPTION:Tulemus: 5 – 0 · Staadion: Falmer Stadium · Valgevene Premi
+ um liiga
 LOCATION:Falmer Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -137,9 +144,10 @@ UID:premier-hist-20261025-liverpool-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
-SUMMARY:BRIGHTON | Premier League | V8 | ✈️ | Liverpool 🇬🇧
-DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Premier League\nStaadion
- : Anfield
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V8 | ✈️ | Liverpool 🇬
+ 🇧
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261025-liverpool-brighton-hove-albion-fc@sportcal
@@ -147,7 +155,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261025T140000Z
 DTEND:20261025T154500Z
 SUMMARY:Liverpool 2-0 Brighton & Hove Albion FC
-DESCRIPTION:Tulemus: 2 – 0 · Staadion: Anfield · Premier League
+DESCRIPTION:Tulemus: 2 – 0 · Staadion: Anfield · Valgevene Premium liig
+ a
 LOCATION:Anfield
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -157,9 +166,10 @@ UID:premier-hist-20261031-manchester-city-brighton-hove-albion-fc-dia@sport
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:BRIGHTON | Premier League | V9 | ✈️ | Manchester City 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : City of Manchester Stadium
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V9 | ✈️ | Manchester City 
+ 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: City of Manchester Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-manchester-city-brighton-hove-albion-fc@sportcal
@@ -167,8 +177,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261031T150000Z
 DTEND:20261031T164500Z
 SUMMARY:Manchester City 0-1 Brighton & Hove Albion FC
-DESCRIPTION:Tulemus: 0 – 1 · Staadion: City of Manchester Stadium · Pre
- mier League
+DESCRIPTION:Tulemus: 0 – 1 · Staadion: City of Manchester Stadium · Val
+ gevene Premium liiga
 LOCATION:City of Manchester Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -177,9 +187,10 @@ UID:premier-hist-20261107-brighton-hove-albion-fc-brentford-fc-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:BRIGHTON | Premier League | V10 | 🏟️ | Brentford FC 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Falmer Stadium
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V10 | 🏟️ | Brentford FC 
+ 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Falmer Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-brighton-hove-albion-fc-brentford-fc@sportcal
@@ -187,7 +198,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Brighton & Hove Albion FC 2-0 Brentford FC
-DESCRIPTION:Tulemus: 2 – 0 · Staadion: Falmer Stadium · Premier League
+DESCRIPTION:Tulemus: 2 – 0 · Staadion: Falmer Stadium · Valgevene Premi
+ um liiga
 LOCATION:Falmer Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -196,9 +208,10 @@ UID:premier-hist-20261121-hull-city-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-SUMMARY:BRIGHTON | Premier League | V11 | ✈️ | Hull City 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : MKM Stadium
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V11 | ✈️ | Hull City 🇬
+ 🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-hull-city-brighton-hove-albion-fc@sportcal
@@ -206,7 +219,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Hull City 2-0 Brighton & Hove Albion FC
-DESCRIPTION:Tulemus: 2 – 0 · Staadion: MKM Stadium · Premier League
+DESCRIPTION:Tulemus: 2 – 0 · Staadion: MKM Stadium · Valgevene Premium 
+ liiga
 LOCATION:MKM Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -216,10 +230,10 @@ UID:premier-hist-20261128-brighton-hove-albion-fc-newcastle-united-dia@spor
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:BRIGHTON | Premier League | V12 | 🏟️ | Newcastle United 🇬
- 🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Falmer Stadium
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V12 | 🏟️ | Newcastle Unit
+ ed 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Falmer Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-brighton-hove-albion-fc-newcastle-united@sportcal
@@ -227,7 +241,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Brighton & Hove Albion FC 0-1 Newcastle United
-DESCRIPTION:Tulemus: 0 – 1 · Staadion: Falmer Stadium · Premier League
+DESCRIPTION:Tulemus: 0 – 1 · Staadion: Falmer Stadium · Valgevene Premi
+ um liiga
 LOCATION:Falmer Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -237,9 +252,10 @@ UID:premier-hist-20261202-afc-bournemouth-brighton-hove-albion-fc-dia@sport
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:BRIGHTON | Premier League | V13 | ✈️ | AFC Bournemouth 🇬🇧
-DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · Premier League\nStaadion
- : Dean Court
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V13 | ✈️ | AFC Bournemouth
+  🇬🇧
+DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Dean Court
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-afc-bournemouth-brighton-hove-albion-fc@sportcal
@@ -247,7 +263,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261202T200000Z
 DTEND:20261202T214500Z
 SUMMARY:AFC Bournemouth 0-0 Brighton & Hove Albion FC
-DESCRIPTION:Tulemus: 0 – 0 · Staadion: Dean Court · Premier League
+DESCRIPTION:Tulemus: 0 – 0 · Staadion: Dean Court · Valgevene Premium l
+ iiga
 LOCATION:Dean Court
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -257,10 +274,10 @@ UID:premier-hist-20261205-nottingham-forest-brighton-hove-albion-fc-dia@spo
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:BRIGHTON | Premier League | V14 | ✈️ | Nottingham Forest 🇬
- 🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : City Ground
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V14 | ✈️ | Nottingham Fore
+ st 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-nottingham-forest-brighton-hove-albion-fc@sportca
@@ -269,7 +286,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Nottingham Forest 0-0 Brighton & Hove Albion FC
-DESCRIPTION:Tulemus: 0 – 0 · Staadion: City Ground · Premier League
+DESCRIPTION:Tulemus: 0 – 0 · Staadion: City Ground · Valgevene Premium 
+ liiga
 LOCATION:City Ground
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -278,9 +296,10 @@ UID:premier-20261212-brighton-hove-albion-fc-everton-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:BRIGHTON | Premier League | V15 | 🏟️ | Everton 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : American Express Stadium
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V15 | 🏟️ | Everton 🇬
+ 🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-brighton-hove-albion-fc-everton@sportcal
@@ -288,7 +307,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Brighton & Hove Albion FC - Everton
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -296,9 +315,10 @@ UID:premier-20261219-brighton-hove-albion-fc-ipswich-town-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:BRIGHTON | Premier League | V16 | 🏟️ | Ipswich Town 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : American Express Stadium
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V16 | 🏟️ | Ipswich Town 
+ 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-brighton-hove-albion-fc-ipswich-town@sportcal
@@ -306,7 +326,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Brighton & Hove Albion FC - Ipswich Town
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -314,9 +334,9 @@ UID:premier-20261226-fulham-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:BRIGHTON | Premier League | V17 | ✈️ | Fulham 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Craven Cottage
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V17 | ✈️ | Fulham 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-fulham-brighton-hove-albion-fc@sportcal
@@ -324,7 +344,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261226T150000Z
 DTEND:20261226T164500Z
 SUMMARY:Fulham - Brighton & Hove Albion FC
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
@@ -332,10 +352,10 @@ UID:premier-20261229-tottenham-hotspur-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:BRIGHTON | Premier League | V18 | ✈️ | Tottenham Hotspur 🇬
- 🇧
-DESCRIPTION:Mängu algus: 20:30 (Europe/Madrid) · Premier League\nStaadion
- : Tottenham Hotspur Stadium
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V18 | ✈️ | Tottenham Hotsp
+ ur 🇬🇧
+DESCRIPTION:Mängu algus: 20:30 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261229-tottenham-hotspur-brighton-hove-albion-fc@sportcal
@@ -343,7 +363,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261229T193000Z
 DTEND:20261229T211500Z
 SUMMARY:Tottenham Hotspur - Brighton & Hove Albion FC
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -351,10 +371,10 @@ UID:premier-20270102-brighton-hove-albion-fc-manchester-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:BRIGHTON | Premier League | V19 | 🏟️ | Manchester United 🇬
- 🇧
-DESCRIPTION:Mängu algus: 13:30 (Europe/Madrid) · Premier League\nStaadion
- : American Express Stadium
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V19 | 🏟️ | Manchester Uni
+ ted 🇬🇧
+DESCRIPTION:Mängu algus: 13:30 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-brighton-hove-albion-fc-manchester-united@sportcal
@@ -362,7 +382,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270102T123000Z
 DTEND:20270102T141500Z
 SUMMARY:Brighton & Hove Albion FC - Manchester United
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -370,10 +390,10 @@ UID:premier-20270105-brighton-hove-albion-fc-afc-bournemouth-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:BRIGHTON | Premier League | V20 | 🏟️ | AFC Bournemouth 🇬
- 🇧
-DESCRIPTION:Mängu algus: 20:30 (Europe/Madrid) · Premier League\nStaadion
- : American Express Stadium
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V20 | 🏟️ | AFC Bournemout
+ h 🇬🇧
+DESCRIPTION:Mängu algus: 20:30 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270105-brighton-hove-albion-fc-afc-bournemouth@sportcal
@@ -381,7 +401,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270105T193000Z
 DTEND:20270105T211500Z
 SUMMARY:Brighton & Hove Albion FC - AFC Bournemouth
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -389,9 +409,10 @@ UID:premier-20270116-brentford-fc-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:BRIGHTON | Premier League | V21 | ✈️ | Brentford FC 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Gtech Community Stadium
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V21 | ✈️ | Brentford FC 
+ 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-brentford-fc-brighton-hove-albion-fc@sportcal
@@ -399,7 +420,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:Brentford FC - Brighton & Hove Albion FC
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -407,10 +428,10 @@ UID:premier-20270123-brighton-hove-albion-fc-manchester-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:BRIGHTON | Premier League | V22 | 🏟️ | Manchester City 🇬
- 🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : American Express Stadium
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V22 | 🏟️ | Manchester Cit
+ y 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-brighton-hove-albion-fc-manchester-city@sportcal
@@ -418,7 +439,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270123T150000Z
 DTEND:20270123T164500Z
 SUMMARY:Brighton & Hove Albion FC - Manchester City
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -426,10 +447,10 @@ UID:premier-20270130-newcastle-united-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:BRIGHTON | Premier League | V23 | ✈️ | Newcastle United 🇬
- 🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : St James' Park
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V23 | ✈️ | Newcastle Unite
+ d 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: St James' Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-newcastle-united-brighton-hove-albion-fc@sportcal
@@ -437,7 +458,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270130T150000Z
 DTEND:20270130T164500Z
 SUMMARY:Newcastle United - Brighton & Hove Albion FC
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:St James' Park
 END:VEVENT
 BEGIN:VEVENT
@@ -445,9 +466,10 @@ UID:premier-20270206-brighton-hove-albion-fc-hull-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:BRIGHTON | Premier League | V24 | 🏟️ | Hull City 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : American Express Stadium
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V24 | 🏟️ | Hull City 🇬
+ 🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-brighton-hove-albion-fc-hull-city@sportcal
@@ -455,7 +477,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270206T150000Z
 DTEND:20270206T164500Z
 SUMMARY:Brighton & Hove Albion FC - Hull City
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -463,10 +485,10 @@ UID:premier-20270210-manchester-united-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:BRIGHTON | Premier League | V25 | ✈️ | Manchester United 🇬
- 🇧
-DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · Premier League\nStaadion
- : Old Trafford
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V25 | ✈️ | Manchester Unit
+ ed 🇬🇧
+DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-manchester-united-brighton-hove-albion-fc@sportcal
@@ -474,7 +496,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270210T200000Z
 DTEND:20270210T214500Z
 SUMMARY:Manchester United - Brighton & Hove Albion FC
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Old Trafford
 END:VEVENT
 BEGIN:VEVENT
@@ -482,10 +504,10 @@ UID:premier-20270220-brighton-hove-albion-fc-tottenham-hotspur-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:BRIGHTON | Premier League | V26 | 🏟️ | Tottenham Hotspur 🇬
- 🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : American Express Stadium
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V26 | 🏟️ | Tottenham Hots
+ pur 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-brighton-hove-albion-fc-tottenham-hotspur@sportcal
@@ -493,7 +515,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270220T150000Z
 DTEND:20270220T164500Z
 SUMMARY:Brighton & Hove Albion FC - Tottenham Hotspur
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -501,9 +523,10 @@ UID:premier-20270227-ipswich-town-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:BRIGHTON | Premier League | V27 | ✈️ | Ipswich Town 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Portman Road
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V27 | ✈️ | Ipswich Town 
+ 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-ipswich-town-brighton-hove-albion-fc@sportcal
@@ -511,7 +534,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270227T150000Z
 DTEND:20270227T164500Z
 SUMMARY:Ipswich Town - Brighton & Hove Albion FC
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Portman Road
 END:VEVENT
 BEGIN:VEVENT
@@ -519,9 +542,10 @@ UID:premier-20270303-brighton-hove-albion-fc-fulham-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:BRIGHTON | Premier League | V28 | 🏟️ | Fulham 🇬🇧
-DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · Premier League\nStaadion
- : American Express Stadium
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V28 | 🏟️ | Fulham 🇬
+ 🇧
+DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-brighton-hove-albion-fc-fulham@sportcal
@@ -529,7 +553,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270303T200000Z
 DTEND:20270303T214500Z
 SUMMARY:Brighton & Hove Albion FC - Fulham
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -537,9 +561,10 @@ UID:premier-20270313-leeds-united-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:BRIGHTON | Premier League | V29 | ✈️ | Leeds United 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Elland Road
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V29 | ✈️ | Leeds United 
+ 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-leeds-united-brighton-hove-albion-fc@sportcal
@@ -547,7 +572,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270313T150000Z
 DTEND:20270313T164500Z
 SUMMARY:Leeds United - Brighton & Hove Albion FC
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Elland Road
 END:VEVENT
 BEGIN:VEVENT
@@ -555,9 +580,10 @@ UID:premier-20270320-brighton-hove-albion-fc-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:BRIGHTON | Premier League | V30 | 🏟️ | Coventry City 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : American Express Stadium
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V30 | 🏟️ | Coventry City 
+ 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-brighton-hove-albion-fc-coventry-city@sportcal
@@ -565,7 +591,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270320T150000Z
 DTEND:20270320T164500Z
 SUMMARY:Brighton & Hove Albion FC - Coventry City
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -573,9 +599,10 @@ UID:premier-20270410-aston-villa-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:BRIGHTON | Premier League | V31 | ✈️ | Aston Villa 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Villa Park
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V31 | ✈️ | Aston Villa 
+ 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Villa Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-aston-villa-brighton-hove-albion-fc@sportcal
@@ -583,7 +610,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270410T140000Z
 DTEND:20270410T154500Z
 SUMMARY:Aston Villa - Brighton & Hove Albion FC
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Villa Park
 END:VEVENT
 BEGIN:VEVENT
@@ -591,9 +618,10 @@ UID:premier-20270417-brighton-hove-albion-fc-chelsea-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-SUMMARY:BRIGHTON | Premier League | V32 | 🏟️ | Chelsea 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : American Express Stadium
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V32 | 🏟️ | Chelsea 🇬
+ 🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-brighton-hove-albion-fc-chelsea@sportcal
@@ -601,7 +629,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270417T140000Z
 DTEND:20270417T154500Z
 SUMMARY:Brighton & Hove Albion FC - Chelsea
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -609,9 +637,10 @@ UID:premier-20270424-everton-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:BRIGHTON | Premier League | V33 | ✈️ | Everton 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Hill Dickinson Stadium
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V33 | ✈️ | Everton 🇬
+ 🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-everton-brighton-hove-albion-fc@sportcal
@@ -619,7 +648,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270424T140000Z
 DTEND:20270424T154500Z
 SUMMARY:Everton - Brighton & Hove Albion FC
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -627,10 +656,10 @@ UID:premier-20270501-brighton-hove-albion-fc-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:BRIGHTON | Premier League | V34 | 🏟️ | Nottingham Forest 🇬
- 🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : American Express Stadium
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V34 | 🏟️ | Nottingham For
+ est 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-brighton-hove-albion-fc-nottingham-forest@sportcal
@@ -638,7 +667,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270501T140000Z
 DTEND:20270501T154500Z
 SUMMARY:Brighton & Hove Albion FC - Nottingham Forest
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -646,9 +675,10 @@ UID:premier-20270508-brighton-hove-albion-fc-sunderland-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:BRIGHTON | Premier League | V35 | 🏟️ | Sunderland 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : American Express Stadium
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V35 | 🏟️ | Sunderland 
+ 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-brighton-hove-albion-fc-sunderland@sportcal
@@ -656,7 +686,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270508T140000Z
 DTEND:20270508T154500Z
 SUMMARY:Brighton & Hove Albion FC - Sunderland
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -664,9 +694,10 @@ UID:premier-20270515-crystal-palace-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:BRIGHTON | Premier League | V36 | ✈️ | Crystal Palace 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Selhurst Park
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V36 | ✈️ | Crystal Palace 
+ 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-crystal-palace-brighton-hove-albion-fc@sportcal
@@ -674,7 +705,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270515T140000Z
 DTEND:20270515T154500Z
 SUMMARY:Crystal Palace - Brighton & Hove Albion FC
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -682,9 +713,10 @@ UID:premier-20270523-brighton-hove-albion-fc-liverpool-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:BRIGHTON | Premier League | V37 | 🏟️ | Liverpool 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : American Express Stadium
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V37 | 🏟️ | Liverpool 🇬
+ 🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-brighton-hove-albion-fc-liverpool@sportcal
@@ -692,7 +724,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270523T140000Z
 DTEND:20270523T154500Z
 SUMMARY:Brighton & Hove Albion FC - Liverpool
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -700,9 +732,10 @@ UID:premier-20270530-arsenal-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:BRIGHTON | Premier League | V38 | ✈️ | Arsenal 🇬🇧
-DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Premier League\nStaadion
- : Emirates Stadium
+SUMMARY:BRIGHTON | Valgevene Premium liiga | V38 | ✈️ | Arsenal 🇬
+ 🇧
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-arsenal-brighton-hove-albion-fc@sportcal
@@ -710,7 +743,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270530T150000Z
 DTEND:20270530T164500Z
 SUMMARY:Arsenal - Brighton & Hove Albion FC
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Emirates Stadium
 END:VEVENT
 END:VCALENDAR

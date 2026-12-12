@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laurelvale · Northern Ireland karikas
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:irishcup-20260808-laurelvale-orangefield-old-boys-dia@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:LAURELVALE | Northern Ireland karikas | Esimene ring | 🏟️ | Or
+ angefield Old Boys 🇬🇧
+DESCRIPTION:Aeg kinnitamata · Northern Ireland karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260808-laurelvale-orangefield-old-boys@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:Laurelvale - Orangefield Old Boys · TBD
+DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · Northern 
+ Ireland karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260912-hanover-laurelvale-dia@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:LAURELVALE | Northern Ireland karikas | Teine ring | ✈️ | Hanov
+ er 🇬🇧
+DESCRIPTION:Northern Ireland karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260912-hanover-laurelvale@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:Hanover 2-1 Laurelvale
+DESCRIPTION:Northern Ireland karikas
+END:VEVENT
+END:VCALENDAR

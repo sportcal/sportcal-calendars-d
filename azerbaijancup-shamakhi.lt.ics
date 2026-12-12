@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shamakhi · Azerbaidžanas taurė
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20261028-hypers-shamakhi-dia@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:SHAMAKHI | Azerbaidžanas taurė | Antrasis etapas | ✈️ | Hyper
+ s 🇦🇿
+DESCRIPTION:Rungtynių pradžia: 11:00 (Europe/Madrid) · Azerbaidžanas ta
+ urė\nStadionas: City Stadium\, Shamakhi
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261028-hypers-shamakhi@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART:20261028T100000Z
+DTEND:20261028T114500Z
+SUMMARY:Hypers 1-5 Shamakhi
+DESCRIPTION:Azerbaidžanas taurė
+LOCATION:City Stadium\, Shamakhi
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261202-ganjabasar-shamakhi-dia@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:SHAMAKHI | Azerbaidžanas taurė | Last 16 | ✈️ | Ganjabasar 
+ 🇦🇿
+DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Azerbaidžanas ta
+ urė\nStadionas: City Stadium\, Ganja
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261202-ganjabasar-shamakhi@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART:20261202T150000Z
+DTEND:20261202T164500Z
+SUMMARY:Ganjabasar 1-3 Shamakhi
+DESCRIPTION:Azerbaidžanas taurė
+LOCATION:City Stadium\, Ganja
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20270202-shamakhi-neftci-dia@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:SHAMAKHI | Azerbaidžanas taurė | Ketvirtfinaliai | 🏟️ | Neft
+ çi 🇦🇿
+DESCRIPTION:Laikas laukia patvirtinimo · Azerbaidžanas taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20270202-shamakhi-neftci@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Shamakhi - Neftçi · TBD
+DESCRIPTION:Laukiama patvirtinimo: pradžios laikas dar nėra oficialus. ·
+  Azerbaidžanas taurė
+END:VEVENT
+END:VCALENDAR

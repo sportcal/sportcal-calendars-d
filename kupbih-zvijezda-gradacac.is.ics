@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zvijezda Gradačac · Bikar Bosnía og Hersegóvína
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261028-zvijezda-gradacac-velez-mostar-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:ZVIJEZDA GRADAČAC | Bikar Bosnía og Hersegóvína | 32-liða úrs
+ lit | 🏟️ | Velež Mostar 🇧🇦
+DESCRIPTION:Upphaf leiks: 13:00 (Europe/Madrid) · Bikar Bosnía og Herseg
+ óvína\nLeikvangur: Gradski stadion Srebrenik
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261028-zvijezda-gradacac-velez-mostar@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261028T120000Z
+DTEND:20261028T134500Z
+SUMMARY:Zvijezda Gradačac 2-1 Velež Mostar
+DESCRIPTION:Bikar Bosnía og Hersegóvína
+LOCATION:Gradski stadion Srebrenik
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-zvijezda-gradacac-celik-zenica-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:ZVIJEZDA GRADAČAC | Bikar Bosnía og Hersegóvína | 16-liða úrs
+ lit | 🏟️ | Čelik Zenica 🇧🇦
+DESCRIPTION:Tími óstaðfestur · Bikar Bosnía og Hersegóvína
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-zvijezda-gradacac-celik-zenica@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Zvijezda Gradačac - Čelik Zenica · TBD
+DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · Bi
+ kar Bosnía og Hersegóvína
+END:VEVENT
+END:VCALENDAR

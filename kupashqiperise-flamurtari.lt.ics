@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flamurtari · Albanija taurė
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupashqiperise-20261006-flamurtari-gramshi-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:FLAMURTARI | Albanija taurė | 1/32 finalo | 🏟️ | Gramshi 🇦
+ 🇱
+DESCRIPTION:Rungtynių pradžia: 13:30 (Europe/Madrid) · Albanija taurė\n
+ Stadionas: Oriku Stadium\, Orikum
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261006-flamurtari-gramshi@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART:20261006T113000Z
+DTEND:20261006T131500Z
+SUMMARY:Flamurtari 4-1 Gramshi
+DESCRIPTION:Albanija taurė
+LOCATION:Oriku Stadium\, Orikum
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261118-flamurtari-butrinti-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:FLAMURTARI | Albanija taurė | Šešioliktfinalis | 🏟️ | Butri
+ nti 🇦🇱
+DESCRIPTION:Rungtynių pradžia: 13:00 (Europe/Madrid) · Albanija taurė\n
+ Stadionas: Oriku Stadium\, Orikum
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261118-flamurtari-butrinti@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART:20261118T120000Z
+DTEND:20261118T134500Z
+SUMMARY:Flamurtari 6-1 Butrinti
+DESCRIPTION:Albanija taurė
+LOCATION:Oriku Stadium\, Orikum
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-vora-flamurtari-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:FLAMURTARI | Albanija taurė | Aštuntfinalis | ✈️ | Vora 🇦
+ 🇱
+DESCRIPTION:Laikas laukia patvirtinimo · Albanija taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-vora-flamurtari@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Vora - Flamurtari · TBD
+DESCRIPTION:Laukiama patvirtinimo: pradžios laikas dar nėra oficialus. ·
+  Albanija taurė
+LOCATION:Vora Stadium\, Vorë
+END:VEVENT
+END:VCALENDAR

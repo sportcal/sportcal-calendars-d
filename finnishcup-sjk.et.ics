@@ -1,0 +1,101 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SJK · Soome karikas
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260414-hapk-edustus-sjk-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:SJK | Soome karikas | 3. ring - Grup 3 | ✈️ | HaPK Edustus 🇫
+ 🇮
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  Urheilukenttä N\, Hamina
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260414-hapk-edustus-sjk@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260414T150000Z
+DTEND:20260414T164500Z
+SUMMARY:HaPK Edustus 1-6 SJK
+DESCRIPTION:Soome karikas
+LOCATION:Urheilukenttä N\, Hamina
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260428-vps-akatemia-sjk-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY:SJK | Soome karikas | 4. ring - Grup 4 | ✈️ | VPS Akatemia 🇫
+ 🇮
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  Lemonsoft Stadion\, Vaasa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260428-vps-akatemia-sjk@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260428T150000Z
+DTEND:20260428T164500Z
+SUMMARY:VPS Akatemia 1-6 SJK
+DESCRIPTION:Soome karikas
+LOCATION:Lemonsoft Stadion\, Vaasa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260512-sjk-pepo-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260512
+DTEND;VALUE=DATE:20260513
+SUMMARY:SJK | Soome karikas | 5. ring | 🏟️ | PEPO 🇫🇮
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  OmaSP Stadion\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260512-sjk-pepo@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260512T150000Z
+DTEND:20260512T164500Z
+SUMMARY:SJK 3-0 PEPO
+DESCRIPTION:Soome karikas
+LOCATION:OmaSP Stadion\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260526-sjk-akatemia-sjk-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260526
+DTEND;VALUE=DATE:20260527
+SUMMARY:SJK | Soome karikas | 6. ring | ✈️ | SJK Akatemia 🇫🇮
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  OmaSP Stadion\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260526-sjk-akatemia-sjk@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260526T150000Z
+DTEND:20260526T164500Z
+SUMMARY:SJK Akatemia 0-5 SJK
+DESCRIPTION:Soome karikas
+LOCATION:OmaSP Stadion\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260610-sjk-fc-inter-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260610
+DTEND;VALUE=DATE:20260611
+SUMMARY:SJK | Soome karikas | Veerandfinaalid | 🏟️ | FC Inter 🇫🇮
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  Keskuskenttä N\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260610-sjk-fc-inter@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260610T150000Z
+DTEND:20260610T164500Z
+SUMMARY:SJK 1-2 FC Inter
+DESCRIPTION:Soome karikas
+LOCATION:Keskuskenttä N\, Seinäjoki
+END:VEVENT
+END:VCALENDAR

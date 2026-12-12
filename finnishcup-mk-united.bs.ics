@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MK-United · Kup Finska
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260322-fc-eagles-mk-united-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260322
+DTEND;VALUE=DATE:20260323
+SUMMARY:MK-UNITED | Kup Finska | Group 1 (Capital region) | ✈️ | FC Eag
+ les 🇫🇮
+DESCRIPTION:Početak: 11:00 (Europe/Madrid) · Kup Finska\nStadion: Tööl
+ ö PK 1 TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260322-fc-eagles-mk-united@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260322T100000Z
+DTEND:20260322T114500Z
+SUMMARY:FC Eagles 1-5 MK-United
+DESCRIPTION:Kup Finska
+LOCATION:Töölö PK 1 TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260327-japs-47-mk-united-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260328
+SUMMARY:MK-UNITED | Kup Finska | 2. kolo - Grup 1 | ✈️ | JäPS/47 🇫
+ 🇮
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Kup Finska\nStadion: Keskusu
+ rheilukenttä TN\, Järvenpää
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260327-japs-47-mk-united@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260327T170000Z
+DTEND:20260327T184500Z
+SUMMARY:JäPS/47 2-2 MK-United
+DESCRIPTION:Kup Finska\nJäPS/47 won 4–1 on penalties.
+LOCATION:Keskusurheilukenttä TN\, Järvenpää
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Atmosfera · Kup Litvanija
+X-WR-CALDESC:Data from Wikipedia (lt.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:lithuaniancup-20260411-salcininku-ketera-atmosfera-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+SUMMARY:ATMOSFERA | Kup Litvanija | Prvo kolo | ✈️ | Šalčininkų Kete
+ ra 🇱🇹
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Kup Litvanija\nStadion: Žir
+ mūnų futbolo maniežas\, Vilnius
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260411-salcininku-ketera-atmosfera@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260411T140000Z
+DTEND:20260411T154500Z
+SUMMARY:Šalčininkų Ketera 0-2 Atmosfera
+DESCRIPTION:Kup Litvanija
+LOCATION:Žirmūnų futbolo maniežas\, Vilnius
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260421-atmosfera-zalgiris-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+SUMMARY:ATMOSFERA | Kup Litvanija | Šesnaestina finala | 🏟️ | Žalgir
+ is 🇱🇹
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Kup Litvanija\nStadion: Maž
+ eikių centrinio stadiono dirbtinės dangos aikštė
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260421-atmosfera-zalgiris@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260421T160000Z
+DTEND:20260421T174500Z
+SUMMARY:Atmosfera 2-1 Žalgiris
+DESCRIPTION:Kup Litvanija
+LOCATION:Mažeikių centrinio stadiono dirbtinės dangos aikštė
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260520-atmosfera-panevezys-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260520
+DTEND;VALUE=DATE:20260521
+SUMMARY:ATMOSFERA | Kup Litvanija | Osmina finala | 🏟️ | Panevėžys 
+ 🇱🇹
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Kup Litvanija\nStadion: Maž
+ eikių miesto centrinis stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260520-atmosfera-panevezys@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260520T160000Z
+DTEND:20260520T174500Z
+SUMMARY:Atmosfera 0-3 Panevėžys
+DESCRIPTION:Kup Litvanija
+LOCATION:Mažeikių miesto centrinis stadionas
+END:VEVENT
+END:VCALENDAR

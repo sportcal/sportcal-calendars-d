@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JPS · Куп Финска
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260228-jps-fc-metso-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+SUMMARY:JPS | Куп Финска | Group 7 (Central Finland\, South Savo\,
+  North Karelia) | 🏟️ | FC Metso 🇫🇮
+DESCRIPTION:Početak: 15:15 (Europe/Madrid) · Куп Финска\nStadion
+ : Huhtahalli TN\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260228-jps-fc-metso@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260228T141500Z
+DTEND:20260228T160000Z
+SUMMARY:JPS 1-0 FC Metso
+DESCRIPTION:Куп Финска
+LOCATION:Huhtahalli TN\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260326-jps-mipk-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260326
+DTEND;VALUE=DATE:20260327
+SUMMARY:JPS | Куп Финска | 2. kolo - Grup 5 | 🏟️ | MiPK 🇫
+ 🇮
+DESCRIPTION:Početak: 19:15 (Europe/Madrid) · Куп Финска\nStadion
+ : Huhtahalli TN\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260326-jps-mipk@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260326T181500Z
+DTEND:20260326T200000Z
+SUMMARY:JPS 2-1 MiPK
+DESCRIPTION:Куп Финска
+LOCATION:Huhtahalli TN\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260410-jippo-j-punamusta-jps-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:JPS | Куп Финска | 3. kolo - Grup 3 | ✈️ | JIPPO-j/Pun
+ aMusta 🇫🇮
+DESCRIPTION:Početak: 18:15 (Europe/Madrid) · Куп Финска\nStadion
+ : Mehtimäki TN\, Joensuu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260410-jippo-j-punamusta-jps@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260410T161500Z
+DTEND:20260410T180000Z
+SUMMARY:JIPPO-j/PunaMusta 0-2 JPS
+DESCRIPTION:Куп Финска
+LOCATION:Mehtimäki TN\, Joensuu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260428-jps-mp-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY:JPS | Куп Финска | 4. kolo - Grup 3 | 🏟️ | MP 🇫
+ 🇮
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Куп Финска\nStadion
+ : Viitaniemi TN\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260428-jps-mp@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260428T160000Z
+DTEND:20260428T174500Z
+SUMMARY:JPS 3-5 MP
+DESCRIPTION:Куп Финска
+LOCATION:Viitaniemi TN\, Jyväskylä
+END:VEVENT
+END:VCALENDAR

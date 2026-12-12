@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FA Šiauliai · Lietuva taurė
+X-WR-CALDESC:Data from Wikipedia (lt.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:lithuaniancup-20260429-fk-jonava-fa-siauliai-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:ŠIAULIAI | Lietuva taurė | Šešioliktfinalis | ✈️ | FK Jonav
+ a 🇱🇹
+DESCRIPTION:Rungtynių pradžia: 17:00 (Europe/Madrid) · Lietuva taurė\nS
+ tadionas: Jonavos miesto centrinis stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260429-fk-jonava-fa-siauliai@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260429T150000Z
+DTEND:20260429T164500Z
+SUMMARY:FK Jonava 0-4 FA Šiauliai
+DESCRIPTION:Lietuva taurė
+LOCATION:Jonavos miesto centrinis stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260520-vilniaus-ataka-fa-siauliai-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260520
+DTEND;VALUE=DATE:20260521
+SUMMARY:ŠIAULIAI | Lietuva taurė | Aštuntfinalis | ✈️ | Vilniaus Ata
+ ka 🇱🇹
+DESCRIPTION:Rungtynių pradžia: 19:00 (Europe/Madrid) · Lietuva taurė\nS
+ tadionas: Vilniaus Mykolo Biržiškos stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260520-vilniaus-ataka-fa-siauliai@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260520T170000Z
+DTEND:20260520T184500Z
+SUMMARY:Vilniaus Ataka 1-2 FA Šiauliai
+DESCRIPTION:Lietuva taurė
+LOCATION:Vilniaus Mykolo Biržiškos stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260624-fa-siauliai-dziugas-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:ŠIAULIAI | Lietuva taurė | Ketvirtfinaliai | 🏟️ | Džiugas 
+ 🇱🇹
+DESCRIPTION:Rungtynių pradžia: 17:00 (Europe/Madrid) · Lietuva taurė\nS
+ tadionas: Šiaulių miesto stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260624-fa-siauliai-dziugas@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260624T150000Z
+DTEND:20260624T164500Z
+SUMMARY:FA Šiauliai 2-1 Džiugas
+DESCRIPTION:Lietuva taurė
+LOCATION:Šiaulių miesto stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260903-fa-siauliai-kauno-zalgiris-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+SUMMARY:ŠIAULIAI | Lietuva taurė | Pusfinaliai | 🏟️ | Kauno Žalgiri
+ s 🇱🇹
+DESCRIPTION:Rungtynių pradžia: 16:15 (Europe/Madrid) · Lietuva taurė\nS
+ tadionas: Šiaulių miesto savivaldybės stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260903-fa-siauliai-kauno-zalgiris@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260903T141500Z
+DTEND:20260903T160000Z
+SUMMARY:FA Šiauliai 0-1 Kauno Žalgiris
+DESCRIPTION:Lietuva taurė
+LOCATION:Šiaulių miesto savivaldybės stadionas
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ivatsevichi · Bikar Hvíta-Rússland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20260503-kommunalnik-byelaazyorsk-ivatsevichi-dia@sportca
+ l
+DTSTAMP:20261212T025301Z
+DTSTART;VALUE=DATE:20260503
+DTEND;VALUE=DATE:20260504
+SUMMARY:IVATSEVICHI | Bikar Hvíta-Rússland | Önnur umferð - Brest Regio
+ n | ✈️ | Kommunalnik Byelaazyorsk 🇧🇾
+DESCRIPTION:Upphaf leiks: 03:00 (Europe/Madrid) · Bikar Hvíta-Rússland\n
+ Leikvangur: Sports School Stadium\, Byelaazyorsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260503-kommunalnik-byelaazyorsk-ivatsevichi@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART:20260503T010000Z
+DTEND:20260503T024500Z
+SUMMARY:Kommunalnik Byelaazyorsk 1-6 Ivatsevichi
+DESCRIPTION:Bikar Hvíta-Rússland
+LOCATION:Sports School Stadium\, Byelaazyorsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260520-ivatsevichi-slutsky-dia@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART;VALUE=DATE:20260520
+DTEND;VALUE=DATE:20260521
+SUMMARY:IVATSEVICHI | Bikar Hvíta-Rússland | Þriðja umferð | 🏟️ |
+  Slutsky 🇧🇾
+DESCRIPTION:Upphaf leiks: 05:00 (Europe/Madrid) · Bikar Hvíta-Rússland\n
+ Leikvangur: Klenovka Arena\, Ivatsevichy
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260520-ivatsevichi-slutsky@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART:20260520T030000Z
+DTEND:20260520T044500Z
+SUMMARY:Ivatsevichi 1-3 Slutsky
+DESCRIPTION:Bikar Hvíta-Rússland
+LOCATION:Klenovka Arena\, Ivatsevichy
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JPS · Suomija taurė
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260228-jps-fc-metso-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+SUMMARY:JPS | Suomija taurė | Group 7 (Central Finland\, South Savo\, Nort
+ h Karelia) | 🏟️ | FC Metso 🇫🇮
+DESCRIPTION:Rungtynių pradžia: 15:15 (Europe/Madrid) · Suomija taurė\nS
+ tadionas: Huhtahalli TN\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260228-jps-fc-metso@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260228T141500Z
+DTEND:20260228T160000Z
+SUMMARY:JPS 1-0 FC Metso
+DESCRIPTION:Suomija taurė
+LOCATION:Huhtahalli TN\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260326-jps-mipk-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260326
+DTEND;VALUE=DATE:20260327
+SUMMARY:JPS | Suomija taurė | Etapas 2 - Grup 5 | 🏟️ | MiPK 🇫🇮
+DESCRIPTION:Rungtynių pradžia: 19:15 (Europe/Madrid) · Suomija taurė\nS
+ tadionas: Huhtahalli TN\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260326-jps-mipk@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260326T181500Z
+DTEND:20260326T200000Z
+SUMMARY:JPS 2-1 MiPK
+DESCRIPTION:Suomija taurė
+LOCATION:Huhtahalli TN\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260410-jippo-j-punamusta-jps-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:JPS | Suomija taurė | Etapas 3 - Grup 3 | ✈️ | JIPPO-j/PunaMus
+ ta 🇫🇮
+DESCRIPTION:Rungtynių pradžia: 18:15 (Europe/Madrid) · Suomija taurė\nS
+ tadionas: Mehtimäki TN\, Joensuu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260410-jippo-j-punamusta-jps@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260410T161500Z
+DTEND:20260410T180000Z
+SUMMARY:JIPPO-j/PunaMusta 0-2 JPS
+DESCRIPTION:Suomija taurė
+LOCATION:Mehtimäki TN\, Joensuu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260428-jps-mp-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY:JPS | Suomija taurė | Etapas 4 - Grup 3 | 🏟️ | MP 🇫🇮
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Suomija taurė\nS
+ tadionas: Viitaniemi TN\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260428-jps-mp@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260428T160000Z
+DTEND:20260428T174500Z
+SUMMARY:JPS 3-5 MP
+DESCRIPTION:Suomija taurė
+LOCATION:Viitaniemi TN\, Jyväskylä
+END:VEVENT
+END:VCALENDAR

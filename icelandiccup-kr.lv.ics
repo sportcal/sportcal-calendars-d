@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KR · Islande kauss
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20260406-kr-valur-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:KR | Islande kauss | Sešpadsmitdaļfināls | 🏟️ | Valur 🇮
+ 🇸
+DESCRIPTION:Spēles sākums: 19:00 (Europe/Madrid) · Islande kauss\nStadio
+ ns: Egilshöll
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260406-kr-valur@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260406T170000Z
+DTEND:20260406T184500Z
+SUMMARY:KR 4-2 Valur
+DESCRIPTION:Islande kauss
+LOCATION:Egilshöll
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260513-stjarnan-kr-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:KR | Islande kauss | Astotdaļfināls | ✈️ | Stjarnan 🇮🇸
+DESCRIPTION:Spēles sākums: 22:00 (Europe/Madrid) · Islande kauss\nStadio
+ ns: Samsungvöllurinn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260513-stjarnan-kr@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260513T200000Z
+DTEND:20260513T214500Z
+SUMMARY:Stjarnan 2-1 KR
+DESCRIPTION:Islande kauss
+LOCATION:Samsungvöllurinn
+END:VEVENT
+END:VCALENDAR

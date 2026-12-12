@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Atyrau · Corn an Chasacstáin
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kazcup-20260408-zhas-kyran-atyrau-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY:ATYRAU | Corn an Chasacstáin | Céad babhta | ✈️ | Zhas Kyran 
+ 🇰🇿
+DESCRIPTION:Tús an chluiche: 11:00 (Europe/Madrid) · Corn an Chasacstáin
+ \nStaid: Zhas Kyran Stadium\, Almaty
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260408-zhas-kyran-atyrau@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260408T090000Z
+DTEND:20260408T104500Z
+SUMMARY:Zhas Kyran 0-4 Atyrau
+DESCRIPTION:Corn an Chasacstáin
+LOCATION:Zhas Kyran Stadium\, Almaty
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260429-atyrau-zhetysu-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:ATYRAU | Corn an Chasacstáin | Dara babhta | 🏟️ | Zhetysu 
+ 🇰🇿
+DESCRIPTION:Tús an chluiche: 13:00 (Europe/Madrid) · Corn an Chasacstáin
+ \nStaid: Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260429-atyrau-zhetysu@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260429T110000Z
+DTEND:20260429T124500Z
+SUMMARY:Atyrau 0-2 Zhetysu
+DESCRIPTION:Corn an Chasacstáin
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
+END:VCALENDAR

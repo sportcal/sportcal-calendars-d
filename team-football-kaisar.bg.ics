@@ -1,0 +1,633 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kaisar · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Kazakhstan Cup\, Premier League.
+X-SPORTCAL-COMBINED:kazcup,premierleaguekz
+BEGIN:VEVENT
+UID:premierleaguekz-20260308-kaisar-zhenis-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:KAISAR | Премиър лига Беларус | К1 | 🏟️ | Z
+ henis 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260308-kaisar-zhenis@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:Kaisar 1-1 Zhenis
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260316-kaisar-astana-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260316
+DTEND;VALUE=DATE:20260317
+SUMMARY:KAISAR | Премиър лига Беларус | К2 | 🏟️ | A
+ stana 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260316-kaisar-astana@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260316
+DTEND;VALUE=DATE:20260317
+SUMMARY:Kaisar 0-0 Astana
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260320-ordabasy-kaisar-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:KAISAR | Премиър лига Беларус | К3 | ✈️ | Or
+ dabasy 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260320-ordabasy-kaisar@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:Ordabasy 2-0 Kaisar
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260404-kaisar-kyzylzhar-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260404
+DTEND;VALUE=DATE:20260405
+SUMMARY:KAISAR | Премиър лига Беларус | К4 | 🏟️ | K
+ yzylzhar 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260404-kaisar-kyzylzhar@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260404
+DTEND;VALUE=DATE:20260405
+SUMMARY:Kaisar 0-0 Kyzylzhar
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260408-talas-kaisar-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY:KAISAR | Купа Казахстан | Първи кръг | ✈️
+  | Talas 🇰🇿
+DESCRIPTION:Начало: 11:00 (Europe/Madrid) · Купа Казахст
+ ан\nСтадион: Talas Stadium\, Karatau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260408-talas-kaisar@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260408T090000Z
+DTEND:20260408T104500Z
+SUMMARY:Talas 0-2 Kaisar
+DESCRIPTION:Купа Казахстан
+LOCATION:Talas Stadium\, Karatau
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260411-atyrau-kaisar-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+SUMMARY:KAISAR | Премиър лига Беларус | К5 | ✈️ | At
+ yrau 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260411-atyrau-kaisar@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+SUMMARY:Atyrau 2-0 Kaisar
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260419-kaisar-altai-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260419
+DTEND;VALUE=DATE:20260420
+SUMMARY:KAISAR | Премиър лига Беларус | К6 | 🏟️ | A
+ ltai 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260419-kaisar-altai@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260419
+DTEND;VALUE=DATE:20260420
+SUMMARY:Kaisar 1-1 Altai
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260425-okzhetpes-kaisar-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260425
+DTEND;VALUE=DATE:20260426
+SUMMARY:KAISAR | Премиър лига Беларус | К7 | ✈️ | Ok
+ zhetpes 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260425-okzhetpes-kaisar@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260425
+DTEND;VALUE=DATE:20260426
+SUMMARY:Okzhetpes 1-1 Kaisar
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260429-kaisar-kairat-almaty-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:KAISAR | Купа Казахстан | Втори кръг | 🏟
+ ️ | Kairat Almaty 🇰🇿
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Купа Казахст
+ ан\nСтадион: Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260429-kaisar-kairat-almaty@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260429T150000Z
+DTEND:20260429T164500Z
+SUMMARY:Kaisar 2-1 Kairat Almaty
+DESCRIPTION:Купа Казахстан
+LOCATION:Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260502-kaisar-zhetysu-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20260503
+SUMMARY:KAISAR | Премиър лига Беларус | К8 | 🏟️ | Z
+ hetysu 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260502-kaisar-zhetysu@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20260503
+SUMMARY:Kaisar 1-1 Zhetysu
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260506-kaisar-kairat-almaty-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260506
+DTEND;VALUE=DATE:20260507
+SUMMARY:KAISAR | Премиър лига Беларус | К20 | 🏟️ | 
+ Kairat Almaty 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260506-kaisar-kairat-almaty@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260506
+DTEND;VALUE=DATE:20260507
+SUMMARY:Kaisar 1-2 Kairat Almaty
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260510-aktobe-kaisar-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260510
+DTEND;VALUE=DATE:20260511
+SUMMARY:KAISAR | Премиър лига Беларус | К9 | ✈️ | Ak
+ tobe 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260510-aktobe-kaisar@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260510
+DTEND;VALUE=DATE:20260511
+SUMMARY:Aktobe 3-0 Kaisar
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260513-kaisar-tobol-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:KAISAR | Купа Казахстан | Четвъртфинали |
+  🏟️ | Tobol 🇰🇿
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Купа Казахст
+ ан\nСтадион: Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260513-kaisar-tobol@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260513T150000Z
+DTEND:20260513T164500Z
+SUMMARY:Kaisar 1-1 Tobol
+DESCRIPTION:Купа Казахстан\nKaisar won 5–3 on penalties.
+LOCATION:Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260517-kaisar-tobol-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20260518
+SUMMARY:KAISAR | Премиър лига Беларус | К10 | 🏟️ | 
+ Tobol 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260517-kaisar-tobol@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20260518
+SUMMARY:Kaisar 2-1 Tobol
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260523-kairat-almaty-kaisar-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260524
+SUMMARY:KAISAR | Премиър лига Беларус | К11 | ✈️ | K
+ airat Almaty 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260523-kairat-almaty-kaisar@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260524
+SUMMARY:Kairat Almaty 0-0 Kaisar
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260528-kaisar-yelimay-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260529
+SUMMARY:KAISAR | Премиър лига Беларус | К12 | 🏟️ | 
+ Yelimay 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260528-kaisar-yelimay@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260529
+SUMMARY:Kaisar 2-3 Yelimay
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260614-kaspiy-kaisar-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260614
+DTEND;VALUE=DATE:20260615
+SUMMARY:KAISAR | Премиър лига Беларус | К13 | ✈️ | K
+ aspiy 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260614-kaspiy-kaisar@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260614
+DTEND;VALUE=DATE:20260615
+SUMMARY:Kaspiy 1-2 Kaisar
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260620-kaisar-ulytau-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260621
+SUMMARY:KAISAR | Премиър лига Беларус | К14 | 🏟️ | 
+ Ulytau 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260620-kaisar-ulytau@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260621
+SUMMARY:Kaisar 0-0 Ulytau
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260628-irtysh-pavlodar-kaisar-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20260629
+SUMMARY:KAISAR | Премиър лига Беларус | К15 | ✈️ | I
+ rtysh Pavlodar 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260628-irtysh-pavlodar-kaisar@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20260629
+SUMMARY:Irtysh Pavlodar 1-2 Kaisar
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260705-kaisar-irtysh-pavlodar-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260705
+DTEND;VALUE=DATE:20260706
+SUMMARY:KAISAR | Премиър лига Беларус | К16 | 🏟️ | 
+ Irtysh Pavlodar 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260705-kaisar-irtysh-pavlodar@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260705
+DTEND;VALUE=DATE:20260706
+SUMMARY:Kaisar 0-0 Irtysh Pavlodar
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260712-ulytau-kaisar-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260712
+DTEND;VALUE=DATE:20260713
+SUMMARY:KAISAR | Премиър лига Беларус | К17 | ✈️ | U
+ lytau 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260712-ulytau-kaisar@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260712
+DTEND;VALUE=DATE:20260713
+SUMMARY:Ulytau 1-0 Kaisar
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260718-kaisar-kaspiy-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260719
+SUMMARY:KAISAR | Премиър лига Беларус | К18 | 🏟️ | 
+ Kaspiy 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260718-kaisar-kaspiy@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260719
+SUMMARY:Kaisar 1-1 Kaspiy
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260726-yelimay-kaisar-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+SUMMARY:KAISAR | Премиър лига Беларус | К19 | ✈️ | Y
+ elimay 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260726-yelimay-kaisar@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+SUMMARY:Yelimay 1-1 Kaisar
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260729-kaisar-zhenis-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
+SUMMARY:KAISAR | Купа Казахстан | Полуфинали | 🏟
+ ️ | Zhenis 🇰🇿
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Купа Казахст
+ ан\nСтадион: Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260729-kaisar-zhenis@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260729T150000Z
+DTEND:20260729T164500Z
+SUMMARY:Kaisar 3-1 Zhenis
+DESCRIPTION:Купа Казахстан
+LOCATION:Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260815-kaisar-aktobe-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:KAISAR | Премиър лига Беларус | К22 | 🏟️ | 
+ Aktobe 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260815-kaisar-aktobe@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:Kaisar 1-2 Aktobe
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260819-zhenis-kaisar-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:KAISAR | Купа Казахстан | Полуфинали | ✈
+ ️ | Zhenis 🇰🇿
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа Казахст
+ ан\nСтадион: Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260819-zhenis-kaisar@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260819T140000Z
+DTEND:20260819T154500Z
+SUMMARY:Zhenis 3-2 Kaisar
+DESCRIPTION:Купа Казахстан
+LOCATION:Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260825-tobol-kaisar-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:KAISAR | Премиър лига Беларус | К21 | ✈️ | T
+ obol 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260825-tobol-kaisar@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:Tobol 3-2 Kaisar
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260829-kaisar-okzhetpes-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:KAISAR | Премиър лига Беларус | К24 | 🏟️ | 
+ Okzhetpes 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260829-kaisar-okzhetpes@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:Kaisar 2-3 Okzhetpes
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260906-altai-kaisar-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:KAISAR | Премиър лига Беларус | К25 | ✈️ | A
+ ltai 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260906-altai-kaisar@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:Altai 2-0 Kaisar
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260912-kaisar-atyrau-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:KAISAR | Премиър лига Беларус | К26 | 🏟️ | 
+ Atyrau 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260912-kaisar-atyrau@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:Kaisar 1-0 Atyrau
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260918-kyzylzhar-kaisar-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:KAISAR | Премиър лига Беларус | К27 | ✈️ | K
+ yzylzhar 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20260918-kyzylzhar-kaisar@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:Kyzylzhar 1-1 Kaisar
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20261011-kaisar-ordabasy-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:KAISAR | Премиър лига Беларус | К28 | 🏟️ | 
+ Ordabasy 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20261011-kaisar-ordabasy@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:Kaisar 1-4 Ordabasy
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20261017-zhetysu-kaisar-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:KAISAR | Премиър лига Беларус | К23 | ✈️ | Z
+ hetysu 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20261017-zhetysu-kaisar@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:Zhetysu 2-1 Kaisar
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20261025-astana-kaisar-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:KAISAR | Премиър лига Беларус | К29 | ✈️ | A
+ stana 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20261025-astana-kaisar@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:Astana 0-0 Kaisar
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20261031-zhenis-kaisar-dia@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:KAISAR | Премиър лига Беларус | К30 | ✈️ | Z
+ henis 🇰🇿
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleaguekz-20261031-zhenis-kaisar@sportcal
+DTSTAMP:20261212T025239Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:Zhenis 2-1 Kaisar
+DESCRIPTION:Премиър лига Казахстан
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20261107-ordabasy-kaisar-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:KAISAR | Купа Казахстан | Финал | ✈️ | Ordaba
+ sy 🇰🇿
+DESCRIPTION:Начало: 12:00 (Europe/Madrid) · Купа Казахст
+ ан\nСтадион: Turkistan Arena\, Turkistan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20261107-ordabasy-kaisar@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20261107T110000Z
+DTEND:20261107T124500Z
+SUMMARY:Ordabasy 4-1 Kaisar
+DESCRIPTION:Купа Казахстан
+LOCATION:Turkistan Arena\, Turkistan
+END:VEVENT
+END:VCALENDAR

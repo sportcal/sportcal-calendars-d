@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PiPS · Somija kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260315-maps-2-pips-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260315
+DTEND;VALUE=DATE:20260316
+SUMMARY:PIPS | Somija kauss | Group 3 (Turku\, Åland\, Raseborg\, Salo) | 
+ ✈️ | MaPS 2 🇫🇮
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Somija kauss\nStadion
+ s: Karvetti TN\, Naantali
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260315-maps-2-pips@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260315T170000Z
+DTEND:20260315T184500Z
+SUMMARY:MaPS 2 0-4 PiPS
+DESCRIPTION:Somija kauss
+LOCATION:Karvetti TN\, Naantali
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260321-pif-pips-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:PIPS | Somija kauss | 2. kārta - Grup 2 | ✈️ | PIF 🇫🇮
+DESCRIPTION:Spēles sākums: 12:00 (Europe/Madrid) · Somija kauss\nStadion
+ s: Aktia LKV Arena TN\, Parainen
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260321-pif-pips@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260321T110000Z
+DTEND:20260321T124500Z
+SUMMARY:PIF 6-0 PiPS
+DESCRIPTION:Somija kauss
+LOCATION:Aktia LKV Arena TN\, Parainen
+END:VEVENT
+END:VCALENDAR

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Coventry City · Premier League
+X-WR-CALNAME:Coventry City · Valgevene Premium liiga
 X-WR-CALDESC:Històric: Viquipèdia (CC BY-SA 4.0). Temporada actual: fonts
   del projecte.
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:premier-hist-20260821-arsenal-coventry-city-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
-SUMMARY:COVENTRY | Premier League | V1 | ✈️ | Arsenal 🇬🇧
-DESCRIPTION:Tulemus: 3 – 0 · Premier League
+SUMMARY:COVENTRY | Valgevene Premium liiga | V1 | ✈️ | Arsenal 🇬🇧
+DESCRIPTION:Tulemus: 3 – 0 · Valgevene Premium liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260821-arsenal-coventry-city@sportcal
@@ -20,7 +20,7 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:Arsenal 3-0 Coventry City
-DESCRIPTION:Tulemus: 3 – 0 · Premier League
+DESCRIPTION:Tulemus: 3 – 0 · Valgevene Premium liiga
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -28,8 +28,9 @@ UID:premier-hist-20260829-coventry-city-hull-city-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
-SUMMARY:COVENTRY | Premier League | V2 | 🏟️ | Hull City 🇬🇧
-DESCRIPTION:Tulemus: 0 – 1 · Premier League
+SUMMARY:COVENTRY | Valgevene Premium liiga | V2 | 🏟️ | Hull City 🇬
+ 🇧
+DESCRIPTION:Tulemus: 0 – 1 · Valgevene Premium liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260829-coventry-city-hull-city@sportcal
@@ -37,7 +38,7 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Coventry City 0-1 Hull City
-DESCRIPTION:Tulemus: 0 – 1 · Premier League
+DESCRIPTION:Tulemus: 0 – 1 · Valgevene Premium liiga
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -45,8 +46,9 @@ UID:premier-hist-20260905-manchester-city-coventry-city-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
-SUMMARY:COVENTRY | Premier League | V3 | ✈️ | Manchester City 🇬🇧
-DESCRIPTION:Tulemus: 1 – 0 · Premier League
+SUMMARY:COVENTRY | Valgevene Premium liiga | V3 | ✈️ | Manchester City 
+ 🇬🇧
+DESCRIPTION:Tulemus: 1 – 0 · Valgevene Premium liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-manchester-city-coventry-city@sportcal
@@ -54,7 +56,7 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Manchester City 1-0 Coventry City
-DESCRIPTION:Tulemus: 1 – 0 · Premier League
+DESCRIPTION:Tulemus: 1 – 0 · Valgevene Premium liiga
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -63,9 +65,9 @@ UID:premier-hist-20260913-coventry-city-brighton-hove-albion-fc-dia@sportca
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
-SUMMARY:COVENTRY | Premier League | V4 | 🏟️ | Brighton & Hove Albion F
- C 🇬🇧
-DESCRIPTION:Tulemus: 0 – 5 · Premier League
+SUMMARY:COVENTRY | Valgevene Premium liiga | V4 | 🏟️ | Brighton & Hove
+  Albion FC 🇬🇧
+DESCRIPTION:Tulemus: 0 – 5 · Valgevene Premium liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260913-coventry-city-brighton-hove-albion-fc@sportcal
@@ -73,7 +75,7 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Coventry City 0-5 Brighton & Hove Albion FC
-DESCRIPTION:Tulemus: 0 – 5 · Premier League
+DESCRIPTION:Tulemus: 0 – 5 · Valgevene Premium liiga
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -81,9 +83,9 @@ UID:premier-hist-20260919-nottingham-forest-coventry-city-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
-SUMMARY:COVENTRY | Premier League | V5 | ✈️ | Nottingham Forest 🇬
- 🇧
-DESCRIPTION:Tulemus: 0 – 1 · Premier League
+SUMMARY:COVENTRY | Valgevene Premium liiga | V5 | ✈️ | Nottingham Fores
+ t 🇬🇧
+DESCRIPTION:Tulemus: 0 – 1 · Valgevene Premium liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-nottingham-forest-coventry-city@sportcal
@@ -91,7 +93,7 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Nottingham Forest 0-1 Coventry City
-DESCRIPTION:Tulemus: 0 – 1 · Premier League
+DESCRIPTION:Tulemus: 0 – 1 · Valgevene Premium liiga
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -99,10 +101,10 @@ UID:premier-hist-20261012-coventry-city-newcastle-united-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
-SUMMARY:COVENTRY | Premier League | V6 | 🏟️ | Newcastle United 🇬
- 🇧
-DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · Premier League\nStaadion
- : Coventry Building Society Arena
+SUMMARY:COVENTRY | Valgevene Premium liiga | V6 | 🏟️ | Newcastle Unite
+ d 🇬🇧
+DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261012-coventry-city-newcastle-united@sportcal
@@ -111,7 +113,7 @@ DTSTART:20261012T190000Z
 DTEND:20261012T204500Z
 SUMMARY:Coventry City 4-1 Newcastle United
 DESCRIPTION:Tulemus: 4 – 1 · Staadion: Coventry Building Society Arena 
- · Premier League
+ · Valgevene Premium liiga
 LOCATION:Coventry Building Society Arena
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -120,10 +122,10 @@ UID:premier-hist-20261019-tottenham-hotspur-coventry-city-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
-SUMMARY:COVENTRY | Premier League | V7 | ✈️ | Tottenham Hotspur 🇬
- 🇧
-DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · Premier League\nStaadion
- : Tottenham Hotspur Stadium
+SUMMARY:COVENTRY | Valgevene Premium liiga | V7 | ✈️ | Tottenham Hotspu
+ r 🇬🇧
+DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261019-tottenham-hotspur-coventry-city@sportcal
@@ -131,8 +133,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261019T190000Z
 DTEND:20261019T204500Z
 SUMMARY:Tottenham Hotspur 3-1 Coventry City
-DESCRIPTION:Tulemus: 3 – 1 · Staadion: Tottenham Hotspur Stadium · Prem
- ier League
+DESCRIPTION:Tulemus: 3 – 1 · Staadion: Tottenham Hotspur Stadium · Valg
+ evene Premium liiga
 LOCATION:Tottenham Hotspur Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -141,9 +143,9 @@ UID:premier-hist-20261024-coventry-city-fulham-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
-SUMMARY:COVENTRY | Premier League | V8 | 🏟️ | Fulham 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Coventry Building Society Arena
+SUMMARY:COVENTRY | Valgevene Premium liiga | V8 | 🏟️ | Fulham 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261024-coventry-city-fulham@sportcal
@@ -152,7 +154,7 @@ DTSTART:20261024T140000Z
 DTEND:20261024T154500Z
 SUMMARY:Coventry City 0-1 Fulham
 DESCRIPTION:Tulemus: 0 – 1 · Staadion: Coventry Building Society Arena 
- · Premier League
+ · Valgevene Premium liiga
 LOCATION:Coventry Building Society Arena
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -161,9 +163,10 @@ UID:premier-hist-20261031-coventry-city-sunderland-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:COVENTRY | Premier League | V9 | 🏟️ | Sunderland 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Coventry Building Society Arena
+SUMMARY:COVENTRY | Valgevene Premium liiga | V9 | 🏟️ | Sunderland 🇬
+ 🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-coventry-city-sunderland@sportcal
@@ -172,7 +175,7 @@ DTSTART:20261031T150000Z
 DTEND:20261031T164500Z
 SUMMARY:Coventry City 3-1 Sunderland
 DESCRIPTION:Tulemus: 3 – 1 · Staadion: Coventry Building Society Arena 
- · Premier League
+ · Valgevene Premium liiga
 LOCATION:Coventry Building Society Arena
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -181,9 +184,10 @@ UID:premier-hist-20261107-everton-coventry-city-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:COVENTRY | Premier League | V10 | ✈️ | Everton 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Hill Dickinson Stadium
+SUMMARY:COVENTRY | Valgevene Premium liiga | V10 | ✈️ | Everton 🇬
+ 🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-everton-coventry-city@sportcal
@@ -191,8 +195,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Everton 3-1 Coventry City
-DESCRIPTION:Tulemus: 3 – 1 · Staadion: Hill Dickinson Stadium · Premier
-  League
+DESCRIPTION:Tulemus: 3 – 1 · Staadion: Hill Dickinson Stadium · Valgeve
+ ne Premium liiga
 LOCATION:Hill Dickinson Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -201,9 +205,10 @@ UID:premier-hist-20261121-coventry-city-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-SUMMARY:COVENTRY | Premier League | V11 | 🏟️ | Crystal Palace 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Coventry Building Society Arena
+SUMMARY:COVENTRY | Valgevene Premium liiga | V11 | 🏟️ | Crystal Palace
+  🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-coventry-city-crystal-palace@sportcal
@@ -212,7 +217,7 @@ DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Coventry City 3-2 Crystal Palace
 DESCRIPTION:Tulemus: 3 – 2 · Staadion: Coventry Building Society Arena 
- · Premier League
+ · Valgevene Premium liiga
 LOCATION:Coventry Building Society Arena
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -221,9 +226,10 @@ UID:premier-hist-20261128-leeds-united-coventry-city-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:COVENTRY | Premier League | V12 | ✈️ | Leeds United 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Elland Road
+SUMMARY:COVENTRY | Valgevene Premium liiga | V12 | ✈️ | Leeds United 
+ 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-leeds-united-coventry-city@sportcal
@@ -231,7 +237,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Leeds United 3-0 Coventry City
-DESCRIPTION:Tulemus: 3 – 0 · Staadion: Elland Road · Premier League
+DESCRIPTION:Tulemus: 3 – 0 · Staadion: Elland Road · Valgevene Premium 
+ liiga
 LOCATION:Elland Road
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -240,9 +247,10 @@ UID:premier-hist-20261202-coventry-city-ipswich-town-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:COVENTRY | Premier League | V13 | 🏟️ | Ipswich Town 🇬🇧
-DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · Premier League\nStaadion
- : Coventry Building Society Arena
+SUMMARY:COVENTRY | Valgevene Premium liiga | V13 | 🏟️ | Ipswich Town 
+ 🇬🇧
+DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-coventry-city-ipswich-town@sportcal
@@ -251,7 +259,7 @@ DTSTART:20261202T200000Z
 DTEND:20261202T214500Z
 SUMMARY:Coventry City 2-0 Ipswich Town
 DESCRIPTION:Tulemus: 2 – 0 · Staadion: Coventry Building Society Arena 
- · Premier League
+ · Valgevene Premium liiga
 LOCATION:Coventry Building Society Arena
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -260,10 +268,10 @@ UID:premier-hist-20261205-manchester-united-coventry-city-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:COVENTRY | Premier League | V14 | ✈️ | Manchester United 🇬
- 🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Old Trafford
+SUMMARY:COVENTRY | Valgevene Premium liiga | V14 | ✈️ | Manchester Unit
+ ed 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-manchester-united-coventry-city@sportcal
@@ -271,7 +279,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Manchester United 3-1 Coventry City
-DESCRIPTION:Tulemus: 3 – 1 · Staadion: Old Trafford · Premier League
+DESCRIPTION:Tulemus: 3 – 1 · Staadion: Old Trafford · Valgevene Premium
+  liiga
 LOCATION:Old Trafford
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -280,9 +289,10 @@ UID:premier-20261212-coventry-city-aston-villa-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:COVENTRY | Premier League | V15 | 🏟️ | Aston Villa 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Coventry Building Society Arena
+SUMMARY:COVENTRY | Valgevene Premium liiga | V15 | 🏟️ | Aston Villa 
+ 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-coventry-city-aston-villa@sportcal
@@ -290,7 +300,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Coventry City - Aston Villa
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -298,9 +308,10 @@ UID:premier-20261219-afc-bournemouth-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:COVENTRY | Premier League | V16 | ✈️ | AFC Bournemouth 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Vitality Stadium
+SUMMARY:COVENTRY | Valgevene Premium liiga | V16 | ✈️ | AFC Bournemouth
+  🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Vitality Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-afc-bournemouth-coventry-city@sportcal
@@ -308,7 +319,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:AFC Bournemouth - Coventry City
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Vitality Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -316,9 +327,10 @@ UID:premier-20261227-coventry-city-chelsea-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:COVENTRY | Premier League | V17 | 🏟️ | Chelsea 🇬🇧
-DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Premier League\nStaadion
- : Coventry Building Society Arena
+SUMMARY:COVENTRY | Valgevene Premium liiga | V17 | 🏟️ | Chelsea 🇬
+ 🇧
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261227-coventry-city-chelsea@sportcal
@@ -326,7 +338,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261227T140000Z
 DTEND:20261227T154500Z
 SUMMARY:Coventry City - Chelsea
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -334,9 +346,10 @@ UID:premier-20261230-coventry-city-brentford-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:COVENTRY | Premier League | V18 | 🏟️ | Brentford FC 🇬🇧
-DESCRIPTION:Mängu algus: 20:30 (Europe/Madrid) · Premier League\nStaadion
- : Coventry Building Society Arena
+SUMMARY:COVENTRY | Valgevene Premium liiga | V18 | 🏟️ | Brentford FC 
+ 🇬🇧
+DESCRIPTION:Mängu algus: 20:30 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-coventry-city-brentford-fc@sportcal
@@ -344,7 +357,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261230T193000Z
 DTEND:20261230T211500Z
 SUMMARY:Coventry City - Brentford FC
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -352,9 +365,10 @@ UID:premier-20270102-liverpool-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:COVENTRY | Premier League | V19 | ✈️ | Liverpool 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Anfield
+SUMMARY:COVENTRY | Valgevene Premium liiga | V19 | ✈️ | Liverpool 🇬
+ 🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-liverpool-coventry-city@sportcal
@@ -362,7 +376,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270102T150000Z
 DTEND:20270102T164500Z
 SUMMARY:Liverpool - Coventry City
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Anfield
 END:VEVENT
 BEGIN:VEVENT
@@ -370,9 +384,10 @@ UID:premier-20270106-ipswich-town-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:COVENTRY | Premier League | V20 | ✈️ | Ipswich Town 🇬🇧
-DESCRIPTION:Mängu algus: 20:30 (Europe/Madrid) · Premier League\nStaadion
- : Portman Road
+SUMMARY:COVENTRY | Valgevene Premium liiga | V20 | ✈️ | Ipswich Town 
+ 🇬🇧
+DESCRIPTION:Mängu algus: 20:30 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270106-ipswich-town-coventry-city@sportcal
@@ -380,7 +395,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270106T193000Z
 DTEND:20270106T211500Z
 SUMMARY:Ipswich Town - Coventry City
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Portman Road
 END:VEVENT
 BEGIN:VEVENT
@@ -388,9 +403,10 @@ UID:premier-20270116-coventry-city-everton-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:COVENTRY | Premier League | V21 | 🏟️ | Everton 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Coventry Building Society Arena
+SUMMARY:COVENTRY | Valgevene Premium liiga | V21 | 🏟️ | Everton 🇬
+ 🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-coventry-city-everton@sportcal
@@ -398,7 +414,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:Coventry City - Everton
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -406,9 +422,10 @@ UID:premier-20270123-sunderland-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:COVENTRY | Premier League | V22 | ✈️ | Sunderland 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Stadium of Light
+SUMMARY:COVENTRY | Valgevene Premium liiga | V22 | ✈️ | Sunderland 🇬
+ 🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-sunderland-coventry-city@sportcal
@@ -416,7 +433,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270123T150000Z
 DTEND:20270123T164500Z
 SUMMARY:Sunderland - Coventry City
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
@@ -424,9 +441,10 @@ UID:premier-20270130-coventry-city-leeds-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:COVENTRY | Premier League | V23 | 🏟️ | Leeds United 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Coventry Building Society Arena
+SUMMARY:COVENTRY | Valgevene Premium liiga | V23 | 🏟️ | Leeds United 
+ 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-coventry-city-leeds-united@sportcal
@@ -434,7 +452,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270130T150000Z
 DTEND:20270130T164500Z
 SUMMARY:Coventry City - Leeds United
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -442,9 +460,10 @@ UID:premier-20270206-crystal-palace-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:COVENTRY | Premier League | V24 | ✈️ | Crystal Palace 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Selhurst Park
+SUMMARY:COVENTRY | Valgevene Premium liiga | V24 | ✈️ | Crystal Palace 
+ 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-crystal-palace-coventry-city@sportcal
@@ -452,7 +471,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270206T150000Z
 DTEND:20270206T164500Z
 SUMMARY:Crystal Palace - Coventry City
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -460,9 +479,10 @@ UID:premier-20270210-coventry-city-liverpool-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:COVENTRY | Premier League | V25 | 🏟️ | Liverpool 🇬🇧
-DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · Premier League\nStaadion
- : Coventry Building Society Arena
+SUMMARY:COVENTRY | Valgevene Premium liiga | V25 | 🏟️ | Liverpool 🇬
+ 🇧
+DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-coventry-city-liverpool@sportcal
@@ -470,7 +490,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270210T200000Z
 DTEND:20270210T214500Z
 SUMMARY:Coventry City - Liverpool
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -478,9 +498,10 @@ UID:premier-20270220-brentford-fc-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:COVENTRY | Premier League | V26 | ✈️ | Brentford FC 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Gtech Community Stadium
+SUMMARY:COVENTRY | Valgevene Premium liiga | V26 | ✈️ | Brentford FC 
+ 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-brentford-fc-coventry-city@sportcal
@@ -488,7 +509,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270220T150000Z
 DTEND:20270220T164500Z
 SUMMARY:Brentford FC - Coventry City
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -496,10 +517,10 @@ UID:premier-20270227-coventry-city-afc-bournemouth-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:COVENTRY | Premier League | V27 | 🏟️ | AFC Bournemouth 🇬
- 🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Coventry Building Society Arena
+SUMMARY:COVENTRY | Valgevene Premium liiga | V27 | 🏟️ | AFC Bournemout
+ h 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-coventry-city-afc-bournemouth@sportcal
@@ -507,7 +528,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270227T150000Z
 DTEND:20270227T164500Z
 SUMMARY:Coventry City - AFC Bournemouth
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -515,9 +536,10 @@ UID:premier-20270303-chelsea-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:COVENTRY | Premier League | V28 | ✈️ | Chelsea 🇬🇧
-DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · Premier League\nStaadion
- : Stamford Bridge
+SUMMARY:COVENTRY | Valgevene Premium liiga | V28 | ✈️ | Chelsea 🇬
+ 🇧
+DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Stamford Bridge
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-chelsea-coventry-city@sportcal
@@ -525,7 +547,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270303T200000Z
 DTEND:20270303T214500Z
 SUMMARY:Chelsea - Coventry City
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Stamford Bridge
 END:VEVENT
 BEGIN:VEVENT
@@ -533,10 +555,10 @@ UID:premier-20270313-coventry-city-manchester-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:COVENTRY | Premier League | V29 | 🏟️ | Manchester City 🇬
- 🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Coventry Building Society Arena
+SUMMARY:COVENTRY | Valgevene Premium liiga | V29 | 🏟️ | Manchester Cit
+ y 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-coventry-city-manchester-city@sportcal
@@ -544,7 +566,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270313T150000Z
 DTEND:20270313T164500Z
 SUMMARY:Coventry City - Manchester City
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -552,10 +574,10 @@ UID:premier-20270320-brighton-hove-albion-fc-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:COVENTRY | Premier League | V30 | ✈️ | Brighton & Hove Albion F
- C 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : American Express Stadium
+SUMMARY:COVENTRY | Valgevene Premium liiga | V30 | ✈️ | Brighton & Hove
+  Albion FC 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-brighton-hove-albion-fc-coventry-city@sportcal
@@ -563,7 +585,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270320T150000Z
 DTEND:20270320T164500Z
 SUMMARY:Brighton & Hove Albion FC - Coventry City
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -571,9 +593,10 @@ UID:premier-20270410-coventry-city-arsenal-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:COVENTRY | Premier League | V31 | 🏟️ | Arsenal 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Coventry Building Society Arena
+SUMMARY:COVENTRY | Valgevene Premium liiga | V31 | 🏟️ | Arsenal 🇬
+ 🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-coventry-city-arsenal@sportcal
@@ -581,7 +604,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270410T140000Z
 DTEND:20270410T154500Z
 SUMMARY:Coventry City - Arsenal
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -589,9 +612,10 @@ UID:premier-20270417-hull-city-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-SUMMARY:COVENTRY | Premier League | V32 | ✈️ | Hull City 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : MKM Stadium
+SUMMARY:COVENTRY | Valgevene Premium liiga | V32 | ✈️ | Hull City 🇬
+ 🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-hull-city-coventry-city@sportcal
@@ -599,7 +623,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270417T140000Z
 DTEND:20270417T154500Z
 SUMMARY:Hull City - Coventry City
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -607,9 +631,10 @@ UID:premier-20270424-aston-villa-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:COVENTRY | Premier League | V33 | ✈️ | Aston Villa 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Villa Park
+SUMMARY:COVENTRY | Valgevene Premium liiga | V33 | ✈️ | Aston Villa 
+ 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Villa Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-aston-villa-coventry-city@sportcal
@@ -617,7 +642,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270424T140000Z
 DTEND:20270424T154500Z
 SUMMARY:Aston Villa - Coventry City
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Villa Park
 END:VEVENT
 BEGIN:VEVENT
@@ -625,10 +650,10 @@ UID:premier-20270501-coventry-city-manchester-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:COVENTRY | Premier League | V34 | 🏟️ | Manchester United 🇬
- 🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Coventry Building Society Arena
+SUMMARY:COVENTRY | Valgevene Premium liiga | V34 | 🏟️ | Manchester Uni
+ ted 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-coventry-city-manchester-united@sportcal
@@ -636,7 +661,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270501T140000Z
 DTEND:20270501T154500Z
 SUMMARY:Coventry City - Manchester United
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -644,10 +669,10 @@ UID:premier-20270508-newcastle-united-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:COVENTRY | Premier League | V35 | ✈️ | Newcastle United 🇬
- 🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : St James' Park
+SUMMARY:COVENTRY | Valgevene Premium liiga | V35 | ✈️ | Newcastle Unite
+ d 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: St James' Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-newcastle-united-coventry-city@sportcal
@@ -655,7 +680,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270508T140000Z
 DTEND:20270508T154500Z
 SUMMARY:Newcastle United - Coventry City
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:St James' Park
 END:VEVENT
 BEGIN:VEVENT
@@ -663,10 +688,10 @@ UID:premier-20270515-coventry-city-tottenham-hotspur-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:COVENTRY | Premier League | V36 | 🏟️ | Tottenham Hotspur 🇬
- 🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Coventry Building Society Arena
+SUMMARY:COVENTRY | Valgevene Premium liiga | V36 | 🏟️ | Tottenham Hots
+ pur 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-coventry-city-tottenham-hotspur@sportcal
@@ -674,7 +699,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270515T140000Z
 DTEND:20270515T154500Z
 SUMMARY:Coventry City - Tottenham Hotspur
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -682,9 +707,9 @@ UID:premier-20270523-fulham-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:COVENTRY | Premier League | V37 | ✈️ | Fulham 🇬🇧
-DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Premier League\nStaadion
- : Craven Cottage
+SUMMARY:COVENTRY | Valgevene Premium liiga | V37 | ✈️ | Fulham 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-fulham-coventry-city@sportcal
@@ -692,7 +717,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270523T140000Z
 DTEND:20270523T154500Z
 SUMMARY:Fulham - Coventry City
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
@@ -700,10 +725,10 @@ UID:premier-20270530-coventry-city-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:COVENTRY | Premier League | V38 | 🏟️ | Nottingham Forest 🇬
- 🇧
-DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Premier League\nStaadion
- : Coventry Building Society Arena
+SUMMARY:COVENTRY | Valgevene Premium liiga | V38 | 🏟️ | Nottingham For
+ est 🇬🇧
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Valgevene Premium liiga\
+ nStaadion: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-coventry-city-nottingham-forest@sportcal
@@ -711,7 +736,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270530T150000Z
 DTEND:20270530T164500Z
 SUMMARY:Coventry City - Nottingham Forest
-DESCRIPTION:Premier League
+DESCRIPTION:Valgevene Premium liiga
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 END:VCALENDAR

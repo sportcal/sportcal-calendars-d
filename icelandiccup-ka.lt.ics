@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KÁ · Islandija taurė
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20260320-ka-selfoss-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:KÁ | Islandija taurė | 1/32 finalo | 🏟️ | Selfoss 🇮🇸
+DESCRIPTION:Rungtynių pradžia: 20:00 (Europe/Madrid) · Islandija taurė\
+ nStadionas: Knatthús Hauka
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260320-ka-selfoss@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260320T190000Z
+DTEND:20260320T204500Z
+SUMMARY:KÁ 0-3 Selfoss
+DESCRIPTION:Islandija taurė
+LOCATION:Knatthús Hauka
+END:VEVENT
+END:VCALENDAR

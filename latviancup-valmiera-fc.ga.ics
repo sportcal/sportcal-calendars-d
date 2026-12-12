@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Valmiera FC · Corn an Laitvia
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:latviancup-20260530-valmiera-fc-skanstes-sk-dia@sportcal
+DTSTAMP:20261212T025224Z
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20260531
+SUMMARY:VALMIERA | Corn an Laitvia | Babhta na 64 | 🏟️ | Skanstes SK 
+ 🇱🇻
+DESCRIPTION:Tús an chluiche: 14:00 (Europe/Madrid) · Corn an Laitvia\nSta
+ id: Valmieras Olimpiskā centra stadions
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20260530-valmiera-fc-skanstes-sk@sportcal
+DTSTAMP:20261212T025224Z
+DTSTART:20260530T120000Z
+DTEND:20260530T134500Z
+SUMMARY:Valmiera FC 2-0 Skanstes SK
+DESCRIPTION:Corn an Laitvia
+LOCATION:Valmieras Olimpiskā centra stadions
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20260622-fk-smiltene-bjss-valmiera-fc-dia@sportcal
+DTSTAMP:20261212T025224Z
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260623
+SUMMARY:VALMIERA | Corn an Laitvia | Babhta na 32 | ✈️ | FK Smiltene/BJ
+ SS 🇱🇻
+DESCRIPTION:Tús an chluiche: 19:00 (Europe/Madrid) · Corn an Laitvia\nSta
+ id: Smiltenes pilsētas (Tepera) stadions
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20260622-fk-smiltene-bjss-valmiera-fc@sportcal
+DTSTAMP:20261212T025224Z
+DTSTART:20260622T170000Z
+DTEND:20260622T184500Z
+SUMMARY:FK Smiltene/BJSS 1-4 Valmiera FC
+DESCRIPTION:Corn an Laitvia
+LOCATION:Smiltenes pilsētas (Tepera) stadions
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20260712-valmiera-fc-ogre-united-dia@sportcal
+DTSTAMP:20261212T025224Z
+DTSTART;VALUE=DATE:20260712
+DTEND;VALUE=DATE:20260713
+SUMMARY:VALMIERA | Corn an Laitvia | Babhta na 16 | 🏟️ | Ogre United 
+ 🇱🇻
+DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Corn an Laitvia\nSta
+ id: Jāņa Daliņa stadions
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20260712-valmiera-fc-ogre-united@sportcal
+DTSTAMP:20261212T025224Z
+DTSTART:20260712T150000Z
+DTEND:20260712T164500Z
+SUMMARY:Valmiera FC 2-4 Ogre United
+DESCRIPTION:Corn an Laitvia
+LOCATION:Jāņa Daliņa stadions
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sabah · Bikar Aserbaídsjan
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20261201-sabah-imishli-dia@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:SABAH | Bikar Aserbaídsjan | Last 16 | 🏟️ | Imishli 🇦🇿
+DESCRIPTION:Upphaf leiks: 13:00 (Europe/Madrid) · Bikar Aserbaídsjan\nLei
+ kvangur: Dalga Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261201-sabah-imishli@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART:20261201T120000Z
+DTEND:20261201T134500Z
+SUMMARY:Sabah 1-1 Imishli
+DESCRIPTION:Bikar Aserbaídsjan\nSabah won 4–3 on penalties.
+LOCATION:Dalga Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20270202-araz-naxc-van-sabah-dia@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:SABAH | Bikar Aserbaídsjan | Fjórðungsúrslit | ✈️ | Araz-Na
+ xçıvan 🇦🇿
+DESCRIPTION:Tími óstaðfestur · Bikar Aserbaídsjan
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20270202-araz-naxc-van-sabah@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Araz-Naxçıvan - Sabah · TBD
+DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · Bi
+ kar Aserbaídsjan
+END:VEVENT
+END:VCALENDAR

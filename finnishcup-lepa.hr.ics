@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LePa · Kup Finska
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260313-kasiysi-lepa-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260313
+DTEND;VALUE=DATE:20260314
+SUMMARY:LEPA | Kup Finska | Group 1 (Capital region) | ✈️ | Kasiysi 
+ 🇫🇮
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · Kup Finska\nStadion: Laaksol
+ ahti TN\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260313-kasiysi-lepa@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260313T180000Z
+DTEND:20260313T194500Z
+SUMMARY:Kasiysi 0-6 LePa
+DESCRIPTION:Kup Finska
+LOCATION:Laaksolahti TN\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260325-lepa-atlantis-fc-akatemia-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260325
+DTEND;VALUE=DATE:20260326
+SUMMARY:LEPA | Kup Finska | 2. kolo - Grup 1 | 🏟️ | Atlantis FC/Akatem
+ ia 🇫🇮
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · Kup Finska\nStadion: Leppäv
+ aara 2 TN\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260325-lepa-atlantis-fc-akatemia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260325T180000Z
+DTEND:20260325T194500Z
+SUMMARY:LePa 3-1 Atlantis FC/Akatemia
+DESCRIPTION:Kup Finska
+LOCATION:Leppävaara 2 TN\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260415-lepa-fc-honka-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+SUMMARY:LEPA | Kup Finska | 3. kolo - Grup 1 | 🏟️ | FC Honka 🇫🇮
+DESCRIPTION:Početak: 19:15 (Europe/Madrid) · Kup Finska\nStadion: Leppäv
+ aara 1 TN\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260415-lepa-fc-honka@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260415T171500Z
+DTEND:20260415T190000Z
+SUMMARY:LePa 1-4 FC Honka
+DESCRIPTION:Kup Finska
+LOCATION:Leppävaara 1 TN\, Espoo
+END:VEVENT
+END:VCALENDAR
