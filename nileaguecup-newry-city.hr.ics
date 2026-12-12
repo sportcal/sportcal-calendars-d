@@ -3,24 +3,24 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Newry City · Kup Ujedinjeno Kraljevstvo
+X-WR-CALNAME:Newry City · Kup Northern Ireland
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
 UID:nileaguecup-20261020-carrick-rangers-newry-city-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
-SUMMARY:NEWRY CITY | Kup Ujedinjeno Kraljevstvo | Prvo kolo | ✈️ | Carr
- ick Rangers 🇬🇧
-DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Ujedinjeno Kraljevstvo
+SUMMARY:NEWRY CITY | Kup Northern Ireland | Prvo kolo | ✈️ | Carrick Ra
+ ngers 🇬🇧
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261020-carrick-rangers-newry-city@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261020T184500Z
 DTEND:20261020T203000Z
 SUMMARY:Carrick Rangers 3-0 Newry City
-DESCRIPTION:Kup Ujedinjeno Kraljevstvo
+DESCRIPTION:Kup Northern Ireland
 END:VEVENT
 END:VCALENDAR

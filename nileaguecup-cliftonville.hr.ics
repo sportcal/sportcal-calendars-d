@@ -3,58 +3,58 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Cliftonville · Kup Ujedinjeno Kraljevstvo
+X-WR-CALNAME:Cliftonville · Kup Northern Ireland
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
 UID:nileaguecup-20261020-portadown-cliftonville-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
-SUMMARY:CLIFTONVILLE | Kup Ujedinjeno Kraljevstvo | Prvo kolo | ✈️ | Po
- rtadown 🇬🇧
-DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Ujedinjeno Kraljevstvo
+SUMMARY:CLIFTONVILLE | Kup Northern Ireland | Prvo kolo | ✈️ | Portadow
+ n 🇬🇧
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261020-portadown-cliftonville@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261020T184500Z
 DTEND:20261020T203000Z
 SUMMARY:Portadown 0-2 Cliftonville
-DESCRIPTION:Kup Ujedinjeno Kraljevstvo
+DESCRIPTION:Kup Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-warrenpoint-town-cliftonville-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:CLIFTONVILLE | Kup Ujedinjeno Kraljevstvo | Osmina finala | ✈️ 
- | Warrenpoint Town 🇬🇧
-DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Ujedinjeno Kraljevstvo
+SUMMARY:CLIFTONVILLE | Kup Northern Ireland | Osmina finala | ✈️ | Warr
+ enpoint Town 🇬🇧
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-warrenpoint-town-cliftonville@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261124T194500Z
 DTEND:20261124T213000Z
 SUMMARY:Warrenpoint Town 0-2 Cliftonville
-DESCRIPTION:Kup Ujedinjeno Kraljevstvo
+DESCRIPTION:Kup Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261215-queen-s-university-cliftonville-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:CLIFTONVILLE | Kup Ujedinjeno Kraljevstvo | Četvrtfinala | ✈️ 
- | Queen's University 🇬🇧
-DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Ujedinjeno Kraljevstvo
+SUMMARY:CLIFTONVILLE | Kup Northern Ireland | Četvrtfinala | ✈️ | Quee
+ n's University 🇬🇧
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261215-queen-s-university-cliftonville@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261215T194500Z
 DTEND:20261215T213000Z
 SUMMARY:Queen's University - Cliftonville
-DESCRIPTION:Kup Ujedinjeno Kraljevstvo
+DESCRIPTION:Kup Northern Ireland
 END:VEVENT
 END:VCALENDAR

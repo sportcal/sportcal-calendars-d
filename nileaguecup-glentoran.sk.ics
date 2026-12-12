@@ -3,25 +3,24 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Glentoran · Pohár Spojené kráľovstvo
+X-WR-CALNAME:Glentoran · Pohár Northern Ireland
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
 UID:nileaguecup-20261124-glentoran-larne-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:GLENTORAN | Pohár Spojené kráľovstvo | Osemfinále | 🏟️ | 
- Larne 🇬🇧
-DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Pohár Spojené kráľovstv
- o
+SUMMARY:GLENTORAN | Pohár Northern Ireland | Osemfinále | 🏟️ | Larne
+  🇬🇧
+DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Pohár Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-glentoran-larne@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261124T194500Z
 DTEND:20261124T213000Z
 SUMMARY:Glentoran 2-3 Larne
-DESCRIPTION:Pohár Spojené kráľovstvo
+DESCRIPTION:Pohár Northern Ireland
 END:VEVENT
 END:VCALENDAR

@@ -3,25 +3,25 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Institute · Apvienotā Karaliste kauss
+X-WR-CALNAME:Institute · Northern Ireland kauss
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
 UID:nileaguecup-20261020-institute-loughgall-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
-SUMMARY:INSTITUTE | Apvienotā Karaliste kauss | Pirmā kārta | 🏟️ | 
- Loughgall 🇬🇧
-DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Apvienotā Karaliste 
- kauss
+SUMMARY:INSTITUTE | Northern Ireland kauss | Pirmā kārta | 🏟️ | Loug
+ hgall 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Northern Ireland kaus
+ s
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261020-institute-loughgall@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261020T184500Z
 DTEND:20261020T203000Z
 SUMMARY:Institute 0-3 Loughgall
-DESCRIPTION:Apvienotā Karaliste kauss
+DESCRIPTION:Northern Ireland kauss
 END:VEVENT
 END:VCALENDAR

@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:bekervanbelgie-20261017-mons-charleroi-dia@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:CHARLEROI | Belgijski kup | Sedmo kolo | ✈️ | Mons 🇧🇪
@@ -17,7 +17,7 @@ DESCRIPTION:Početak: 17:30 (Europe/Madrid) · Belgijski kup\nStadion: Stad
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20261017-mons-charleroi@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261017T153000Z
 DTEND:20261017T171500Z
 SUMMARY:Mons 0-1 Charleroi
@@ -26,7 +26,7 @@ LOCATION:Stade Charles Tondreau\, Mons
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20261205-charleroi-sint-truiden-dia@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:CHARLEROI | Belgijski kup | Osmo kolo | 🏟️ | Sint-Truiden 🇧
@@ -36,7 +36,7 @@ DESCRIPTION:Početak: 17:30 (Europe/Madrid) · Belgijski kup\nStadion: Stad
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20261205-charleroi-sint-truiden@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261205T163000Z
 DTEND:20261205T181500Z
 SUMMARY:Charleroi 2-1 Sint-Truiden
@@ -44,20 +44,21 @@ DESCRIPTION:Belgijski kup
 LOCATION:Stade du Pays de Charleroi\, Charleroi
 END:VEVENT
 BEGIN:VEVENT
-UID:bekervanbelgie-20270204-charleroi-genk-dia@sportcal
-DTSTAMP:20261211T190046Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270205
+UID:bekervanbelgie-20270202-charleroi-genk-dia@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
 SUMMARY:CHARLEROI | Belgijski kup | Četvrtfinala | 🏟️ | Genk 🇧🇪
-DESCRIPTION:Vrijeme početka čeka potvrdu · Belgijski kup
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Belgijski kup\nStadion: Stad
+ e du Pays de Charleroi\, Charleroi
 END:VEVENT
 BEGIN:VEVENT
-UID:bekervanbelgie-20270204-charleroi-genk@sportcal
-DTSTAMP:20261211T190046Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270205
-SUMMARY:Charleroi - Genk · TBD
-DESCRIPTION:Čeka se potvrda: vrijeme početka još nije zvanično. · Belg
- ijski kup
+UID:bekervanbelgie-20270202-charleroi-genk@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART:20270202T200000Z
+DTEND:20270202T214500Z
+SUMMARY:Charleroi - Genk
+DESCRIPTION:Belgijski kup
+LOCATION:Stade du Pays de Charleroi\, Charleroi
 END:VEVENT
 END:VCALENDAR

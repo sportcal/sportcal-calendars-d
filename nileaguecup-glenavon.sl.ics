@@ -3,42 +3,42 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Glenavon · Pokal Združeno kraljestvo
+X-WR-CALNAME:Glenavon · Pokal Northern Ireland
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
 UID:nileaguecup-20261020-strabane-athletic-glenavon-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
-SUMMARY:GLENAVON | Pokal Združeno kraljestvo | Prvi krog | ✈️ | Straba
- ne Athletic 🇬🇧
-DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Pokal Združeno kraljestvo
+SUMMARY:GLENAVON | Pokal Northern Ireland | Prvi krog | ✈️ | Strabane A
+ thletic 🇬🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Pokal Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261020-strabane-athletic-glenavon@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261020T184500Z
 DTEND:20261020T203000Z
 SUMMARY:Strabane Athletic 0-5 Glenavon
-DESCRIPTION:Pokal Združeno kraljestvo
+DESCRIPTION:Pokal Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-carrick-rangers-glenavon-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:GLENAVON | Pokal Združeno kraljestvo | Osmina finala | ✈️ | Ca
- rrick Rangers 🇬🇧
-DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Pokal Združeno kraljestvo
+SUMMARY:GLENAVON | Pokal Northern Ireland | Osmina finala | ✈️ | Carric
+ k Rangers 🇬🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Pokal Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-carrick-rangers-glenavon@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261124T194500Z
 DTEND:20261124T213000Z
 SUMMARY:Carrick Rangers 2-2 Glenavon
-DESCRIPTION:Pokal Združeno kraljestvo\nCarrick Rangers won 8–7 on penalt
- ies. After extra time.
+DESCRIPTION:Pokal Northern Ireland\nCarrick Rangers won 8–7 on penalties.
+  After extra time.
 END:VEVENT
 END:VCALENDAR

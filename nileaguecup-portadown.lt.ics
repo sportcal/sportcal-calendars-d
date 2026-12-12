@@ -3,25 +3,25 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Portadown · Jungtinė Karalystė taurė
+X-WR-CALNAME:Portadown · Northern Ireland taurė
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
 UID:nileaguecup-20261020-portadown-cliftonville-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
-SUMMARY:PORTADOWN | Jungtinė Karalystė taurė | Pirmasis etapas | 🏟️
-  | Cliftonville 🇬🇧
-DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · Jungtinė Karalys
- tė taurė
+SUMMARY:PORTADOWN | Northern Ireland taurė | Pirmasis etapas | 🏟️ | C
+ liftonville 🇬🇧
+DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · Northern Ireland 
+ taurė
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261020-portadown-cliftonville@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261020T184500Z
 DTEND:20261020T203000Z
 SUMMARY:Portadown 0-2 Cliftonville
-DESCRIPTION:Jungtinė Karalystė taurė
+DESCRIPTION:Northern Ireland taurė
 END:VEVENT
 END:VCALENDAR

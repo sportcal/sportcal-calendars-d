@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:facup-20261107-bromley-rotherham-united-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:ROTHERHAM | FA Cup | Prvo kolo | ✈️ | Bromley 🇬🇧
@@ -17,7 +17,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · FA Cup\nStadion: Hayes Lane\
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261107-bromley-rotherham-united@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Bromley 0-2 Rotherham United
@@ -26,7 +26,7 @@ LOCATION:Hayes Lane\, Bromley
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261205-rotherham-united-bristol-rovers-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:ROTHERHAM | FA Cup | Drugo kolo | 🏟️ | Bristol Rovers 🇬🇧
@@ -35,7 +35,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · FA Cup\nStadion: New York St
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261205-rotherham-united-bristol-rovers@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Rotherham United 3-0 Bristol Rovers
@@ -44,20 +44,21 @@ LOCATION:New York Stadium\, Rotherham
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-charlton-athletic-rotherham-united-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:ROTHERHAM | FA Cup | Treće kolo | ✈️ | Charlton Athletic 🇬
  🇧
-DESCRIPTION:Vrijeme početka čeka potvrdu · FA Cup
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · FA Cup\nStadion: The Valley\
+ , Charlton
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-charlton-athletic-rotherham-united@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Charlton Athletic - Rotherham United · TBD
-DESCRIPTION:Čeka se potvrda: vrijeme početka još nije zvanično. · FA C
- up
+DTSTAMP:20261212T074903Z
+DTSTART:20270109T150000Z
+DTEND:20270109T164500Z
+SUMMARY:Charlton Athletic - Rotherham United
+DESCRIPTION:FA Cup
+LOCATION:The Valley\, Charlton
 END:VEVENT
 END:VCALENDAR

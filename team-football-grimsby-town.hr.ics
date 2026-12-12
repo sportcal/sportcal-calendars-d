@@ -8,7 +8,7 @@ X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
 X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
 BEGIN:VEVENT
 UID:leaguecup-20260808-grimsby-town-blackpool-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:GRIMSBY | Liga-kup | Prvo kolo - Sjeverna sekcija | 🏟️ | Black
@@ -18,7 +18,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Liga-kup\nStadion: Blundell
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260808-grimsby-town-blackpool@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART:20260808T140000Z
 DTEND:20260808T154500Z
 SUMMARY:Grimsby Town 1-3 Blackpool
@@ -27,7 +27,7 @@ LOCATION:Blundell Park\, Cleethorpes
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20260922-notts-county-grimsby-town-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:GRIMSBY | EFL Trophy | Grupna faza - Sjeverna sekcija | ✈️ | No
@@ -37,7 +37,7 @@ DESCRIPTION:Početak: 20:00 (Europe/Madrid) · EFL Trophy\nStadion: Meadow
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20260922-notts-county-grimsby-town@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261212T074903Z
 DTSTART:20260922T180000Z
 DTEND:20260922T194500Z
 SUMMARY:Notts County 2-1 Grimsby Town
@@ -46,7 +46,7 @@ LOCATION:Meadow Lane\, Nottingham
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261006-grimsby-town-burton-albion-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20261007
 SUMMARY:GRIMSBY | EFL Trophy | Grupna faza - Sjeverna sekcija | 🏟️ | B
@@ -56,7 +56,7 @@ DESCRIPTION:Početak: 20:00 (Europe/Madrid) · EFL Trophy\nStadion: Blundel
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261006-grimsby-town-burton-albion@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261006T180000Z
 DTEND:20261006T194500Z
 SUMMARY:Grimsby Town 0-0 Burton Albion
@@ -65,7 +65,7 @@ LOCATION:Blundell Park\, Cleethorpes
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261108-stafford-rangers-grimsby-town-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:GRIMSBY | FA Cup | Prvo kolo | ✈️ | Stafford Rangers 🇬🇧
@@ -74,7 +74,7 @@ DESCRIPTION:Početak: 13:00 (Europe/Madrid) · FA Cup\nStadion: Marston Roa
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261108-stafford-rangers-grimsby-town@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261108T120000Z
 DTEND:20261108T134500Z
 SUMMARY:Stafford Rangers 3-3 Grimsby Town
@@ -83,7 +83,7 @@ LOCATION:Marston Road\, Stafford
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261110-grimsby-town-nottingham-forest-u21-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:GRIMSBY | EFL Trophy | Grupna faza - Sjeverna sekcija | 🏟️ | N
@@ -93,7 +93,7 @@ DESCRIPTION:Početak: 20:00 (Europe/Madrid) · EFL Trophy\nStadion: Blundel
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261110-grimsby-town-nottingham-forest-u21@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261110T190000Z
 DTEND:20261110T204500Z
 SUMMARY:Grimsby Town 0-3 Nottingham Forest U21
@@ -102,7 +102,7 @@ LOCATION:Blundell Park\, Cleethorpes
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261205-grimsby-town-oldham-athletic-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:GRIMSBY | FA Cup | Drugo kolo | 🏟️ | Oldham Athletic 🇬🇧
@@ -111,7 +111,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · FA Cup\nStadion: Blundell Pa
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261205-grimsby-town-oldham-athletic@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Grimsby Town 3-2 Oldham Athletic
@@ -120,19 +120,20 @@ LOCATION:Blundell Park\, Cleethorpes
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-grimsby-town-reading-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:GRIMSBY | FA Cup | Treće kolo | 🏟️ | Reading 🇬🇧
-DESCRIPTION:Vrijeme početka čeka potvrdu · FA Cup
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · FA Cup\nStadion: Blundell Pa
+ rk\, Cleethorpes
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-grimsby-town-reading@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Grimsby Town - Reading · TBD
-DESCRIPTION:Čeka se potvrda: vrijeme početka još nije službeno. · FA C
- up
+DTSTAMP:20261212T074903Z
+DTSTART:20270109T150000Z
+DTEND:20270109T164500Z
+SUMMARY:Grimsby Town - Reading
+DESCRIPTION:FA Cup
+LOCATION:Blundell Park\, Cleethorpes
 END:VEVENT
 END:VCALENDAR

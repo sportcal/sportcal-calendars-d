@@ -3,24 +3,24 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Strabane Athletic · Bikar Bretland
+X-WR-CALNAME:Strabane Athletic · Bikar Northern Ireland
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
 UID:nileaguecup-20261020-strabane-athletic-glenavon-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
-SUMMARY:STRABANE ATHLETIC | Bikar Bretland | Fyrsta umferð | 🏟️ | Gle
- navon 🇬🇧
-DESCRIPTION:Upphaf leiks: 20:45 (Europe/Madrid) · Bikar Bretland
+SUMMARY:STRABANE ATHLETIC | Bikar Northern Ireland | Fyrsta umferð | 🏟
+ ️ | Glenavon 🇬🇧
+DESCRIPTION:Upphaf leiks: 20:45 (Europe/Madrid) · Bikar Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261020-strabane-athletic-glenavon@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261020T184500Z
 DTEND:20261020T203000Z
 SUMMARY:Strabane Athletic 0-5 Glenavon
-DESCRIPTION:Bikar Bretland
+DESCRIPTION:Bikar Northern Ireland
 END:VEVENT
 END:VCALENDAR

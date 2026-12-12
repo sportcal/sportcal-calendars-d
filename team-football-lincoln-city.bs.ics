@@ -8,7 +8,7 @@ X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup.
 X-SPORTCAL-COMBINED:facup,leaguecup
 BEGIN:VEVENT
 UID:leaguecup-20260808-derby-county-lincoln-city-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:LINCOLN | Liga kup | Prvo kolo - Sjeverna sekcija | ✈️ | Derby 
@@ -18,7 +18,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Liga kup\nStadion: Pride Par
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260808-derby-county-lincoln-city@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART:20260808T140000Z
 DTEND:20260808T154500Z
 SUMMARY:Derby County 1-2 Lincoln City
@@ -27,7 +27,7 @@ LOCATION:Pride Park Stadium\, Derby
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260825-blackpool-lincoln-city-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20260825
 DTEND;VALUE=DATE:20260826
 SUMMARY:LINCOLN | Liga kup | Drugo kolo - Sjeverna sekcija | ✈️ | Black
@@ -37,7 +37,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Liga kup\nStadion: Bloomfiel
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260825-blackpool-lincoln-city@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART:20260825T184500Z
 DTEND:20260825T203000Z
 SUMMARY:Blackpool 1-4 Lincoln City
@@ -46,7 +46,7 @@ LOCATION:Bloomfield Road\, Blackpool
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260908-bournemouth-lincoln-city-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:LINCOLN | Liga kup | Treće kolo | ✈️ | Bournemouth 🇬🇧
@@ -55,7 +55,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Liga kup\nStadion: Dean Cour
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260908-bournemouth-lincoln-city@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART:20260908T184500Z
 DTEND:20260908T203000Z
 SUMMARY:Bournemouth 4-0 Lincoln City
@@ -64,19 +64,20 @@ LOCATION:Dean Court\, Bournemouth
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-sheffield-united-lincoln-city-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:LINCOLN | FA Cup | Treće kolo | ✈️ | Sheffield United 🇬🇧
-DESCRIPTION:Vrijeme početka čeka potvrdu · FA Cup
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · FA Cup\nStadion: Bramall Lan
+ e\, Sheffield
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-sheffield-united-lincoln-city@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Sheffield United - Lincoln City · TBD
-DESCRIPTION:Čeka se potvrda: vrijeme početka još nije zvanično. · FA C
- up
+DTSTAMP:20261212T074903Z
+DTSTART:20270109T150000Z
+DTEND:20270109T164500Z
+SUMMARY:Sheffield United - Lincoln City
+DESCRIPTION:FA Cup
+LOCATION:Bramall Lane\, Sheffield
 END:VEVENT
 END:VCALENDAR

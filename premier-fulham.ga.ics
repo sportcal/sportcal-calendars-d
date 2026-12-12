@@ -3,703 +3,742 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Fulham · Premier League
+X-WR-CALNAME:Fulham · Príomhshraith an Bhealarúis
 X-WR-CALDESC:Històric: Viquipèdia (CC BY-SA 4.0). Temporada actual: fonts
   del projecte.
 BEGIN:VEVENT
 UID:premier-hist-20260824-fulham-chelsea-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260824
 DTEND;VALUE=DATE:20260825
-SUMMARY:FULHAM | Premier League | B1 | 🏟️ | Chelsea 🇬🇧
-DESCRIPTION:Toradh: 2 – 3 · Premier League
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B1 | 🏟️ | Chelsea 
+ 🇬🇧
+DESCRIPTION:Toradh: 2 – 3 · Príomhshraith an Bhealarúis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260824-fulham-chelsea@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260824
 DTEND;VALUE=DATE:20260825
 SUMMARY:Fulham 2-3 Chelsea
-DESCRIPTION:Toradh: 2 – 3 · Premier League
+DESCRIPTION:Toradh: 2 – 3 · Príomhshraith an Bhealarúis
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260830-sunderland-fulham-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
-SUMMARY:FULHAM | Premier League | B2 | ✈️ | Sunderland 🇬🇧
-DESCRIPTION:Toradh: 1 – 0 · Premier League
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B2 | ✈️ | Sunderland 
+ 🇬🇧
+DESCRIPTION:Toradh: 1 – 0 · Príomhshraith an Bhealarúis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260830-sunderland-fulham@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Sunderland 1-0 Fulham
-DESCRIPTION:Toradh: 1 – 0 · Premier League
+DESCRIPTION:Toradh: 1 – 0 · Príomhshraith an Bhealarúis
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-fulham-crystal-palace-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
-SUMMARY:FULHAM | Premier League | B3 | 🏟️ | Crystal Palace 🇬🇧
-DESCRIPTION:Toradh: 2 – 3 · Premier League
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B3 | 🏟️ | Crystal Pal
+ ace 🇬🇧
+DESCRIPTION:Toradh: 2 – 3 · Príomhshraith an Bhealarúis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-fulham-crystal-palace@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Fulham 2-3 Crystal Palace
-DESCRIPTION:Toradh: 2 – 3 · Premier League
+DESCRIPTION:Toradh: 2 – 3 · Príomhshraith an Bhealarúis
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-liverpool-fulham-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
-SUMMARY:FULHAM | Premier League | B4 | ✈️ | Liverpool 🇬🇧
-DESCRIPTION:Toradh: 0 – 0 · Premier League
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B4 | ✈️ | Liverpool 
+ 🇬🇧
+DESCRIPTION:Toradh: 0 – 0 · Príomhshraith an Bhealarúis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-liverpool-fulham@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Liverpool 0-0 Fulham
-DESCRIPTION:Toradh: 0 – 0 · Premier League
+DESCRIPTION:Toradh: 0 – 0 · Príomhshraith an Bhealarúis
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260920-fulham-manchester-united-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
-SUMMARY:FULHAM | Premier League | B5 | 🏟️ | Manchester United 🇬🇧
-DESCRIPTION:Toradh: 1 – 1 · Premier League
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B5 | 🏟️ | Manchester 
+ United 🇬🇧
+DESCRIPTION:Toradh: 1 – 1 · Príomhshraith an Bhealarúis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260920-fulham-manchester-united@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Fulham 1-1 Manchester United
-DESCRIPTION:Toradh: 1 – 1 · Premier League
+DESCRIPTION:Toradh: 1 – 1 · Príomhshraith an Bhealarúis
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-ipswich-town-fulham-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
-SUMMARY:FULHAM | Premier League | B6 | ✈️ | Ipswich Town 🇬🇧
-DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Premier League\nStai
- d: Portman Road
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B6 | ✈️ | Ipswich Town
+  🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-ipswich-town-fulham@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261010T140000Z
 DTEND:20261010T154500Z
 SUMMARY:Ipswich Town 2-1 Fulham
-DESCRIPTION:Toradh: 2 – 1 · Staid: Portman Road · Premier League
+DESCRIPTION:Toradh: 2 – 1 · Staid: Portman Road · Príomhshraith an Bhe
+ alarúis
 LOCATION:Portman Road
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261017-fulham-hull-city-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
-SUMMARY:FULHAM | Premier League | B7 | 🏟️ | Hull City 🇬🇧
-DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Premier League\nStai
- d: Craven Cottage
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B7 | 🏟️ | Hull City 
+ 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261017-fulham-hull-city@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261017T140000Z
 DTEND:20261017T154500Z
 SUMMARY:Fulham 1-0 Hull City
-DESCRIPTION:Toradh: 1 – 0 · Staid: Craven Cottage · Premier League
+DESCRIPTION:Toradh: 1 – 0 · Staid: Craven Cottage · Príomhshraith an B
+ healarúis
 LOCATION:Craven Cottage
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261024-coventry-city-fulham-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
-SUMMARY:FULHAM | Premier League | B8 | ✈️ | Coventry City 🇬🇧
-DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Premier League\nStai
- d: Coventry Building Society Arena
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B8 | ✈️ | Coventry Cit
+ y 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261024-coventry-city-fulham@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261024T140000Z
 DTEND:20261024T154500Z
 SUMMARY:Coventry City 0-1 Fulham
 DESCRIPTION:Toradh: 0 – 1 · Staid: Coventry Building Society Arena · Pr
- emier League
+ íomhshraith an Bhealarúis
 LOCATION:Coventry Building Society Arena
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-aston-villa-fulham-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:FULHAM | Premier League | B9 | ✈️ | Aston Villa 🇬🇧
-DESCRIPTION:Tús an chluiche: 21:00 (Europe/Madrid) · Premier League\nStai
- d: Villa Park
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B9 | ✈️ | Aston Villa 
+ 🇬🇧
+DESCRIPTION:Tús an chluiche: 21:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Villa Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-aston-villa-fulham@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261031T200000Z
 DTEND:20261031T214500Z
 SUMMARY:Aston Villa 1-1 Fulham
-DESCRIPTION:Toradh: 1 – 1 · Staid: Villa Park · Premier League
+DESCRIPTION:Toradh: 1 – 1 · Staid: Villa Park · Príomhshraith an Bheal
+ arúis
 LOCATION:Villa Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-fulham-newcastle-united-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:FULHAM | Premier League | B10 | 🏟️ | Newcastle United 🇬🇧
-DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Premier League\nStai
- d: Craven Cottage
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B10 | 🏟️ | Newcastle 
+ United 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-fulham-newcastle-united@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Fulham 1-1 Newcastle United
-DESCRIPTION:Toradh: 1 – 1 · Staid: Craven Cottage · Premier League
+DESCRIPTION:Toradh: 1 – 1 · Staid: Craven Cottage · Príomhshraith an B
+ healarúis
 LOCATION:Craven Cottage
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-manchester-city-fulham-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-SUMMARY:FULHAM | Premier League | B11 | ✈️ | Manchester City 🇬🇧
-DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Premier League\nStai
- d: City of Manchester Stadium
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B11 | ✈️ | Manchester 
+ City 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: City of Manchester Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-manchester-city-fulham@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Manchester City 1-1 Fulham
-DESCRIPTION:Toradh: 1 – 1 · Staid: City of Manchester Stadium · Premier
-  League
+DESCRIPTION:Toradh: 1 – 1 · Staid: City of Manchester Stadium · Príomh
+ shraith an Bhealarúis
 LOCATION:City of Manchester Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-fulham-afc-bournemouth-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:FULHAM | Premier League | B12 | 🏟️ | AFC Bournemouth 🇬🇧
-DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Premier League\nStai
- d: Craven Cottage
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B12 | 🏟️ | AFC Bourne
+ mouth 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-fulham-afc-bournemouth@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Fulham 1-2 AFC Bournemouth
-DESCRIPTION:Toradh: 1 – 2 · Staid: Craven Cottage · Premier League
+DESCRIPTION:Toradh: 1 – 2 · Staid: Craven Cottage · Príomhshraith an B
+ healarúis
 LOCATION:Craven Cottage
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261203-tottenham-hotspur-fulham-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:FULHAM | Premier League | B13 | ✈️ | Tottenham Hotspur 🇬🇧
-DESCRIPTION:Tús an chluiche: 21:00 (Europe/Madrid) · Premier League\nStai
- d: Tottenham Hotspur Stadium
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B13 | ✈️ | Tottenham H
+ otspur 🇬🇧
+DESCRIPTION:Tús an chluiche: 21:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261203-tottenham-hotspur-fulham@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261203T200000Z
 DTEND:20261203T214500Z
 SUMMARY:Tottenham Hotspur 1-1 Fulham
-DESCRIPTION:Toradh: 1 – 1 · Staid: Tottenham Hotspur Stadium · Premier 
- League
+DESCRIPTION:Toradh: 1 – 1 · Staid: Tottenham Hotspur Stadium · Príomhs
+ hraith an Bhealarúis
 LOCATION:Tottenham Hotspur Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261206-everton-fulham-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:FULHAM | Premier League | B14 | ✈️ | Everton 🇬🇧
-DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Premier League\nStai
- d: Hill Dickinson Stadium
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B14 | ✈️ | Everton 
+ 🇬🇧
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261206-everton-fulham@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261206T140000Z
 DTEND:20261206T154500Z
 SUMMARY:Everton 2-2 Fulham
-DESCRIPTION:Toradh: 2 – 2 · Staid: Hill Dickinson Stadium · Premier Lea
- gue
+DESCRIPTION:Toradh: 2 – 2 · Staid: Hill Dickinson Stadium · Príomhshra
+ ith an Bhealarúis
 LOCATION:Hill Dickinson Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-fulham-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:FULHAM | Premier League | B15 | 🏟️ | Brentford FC 🇬🇧
-DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Premier League\nStai
- d: Craven Cottage
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B15 | 🏟️ | Brentford 
+ FC 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-fulham-brentford-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Fulham - Brentford FC
-DESCRIPTION:Premier League
+DESCRIPTION:Príomhshraith an Bhealarúis
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-leeds-united-fulham-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:FULHAM | Premier League | B16 | ✈️ | Leeds United 🇬🇧
-DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Premier League\nStai
- d: Elland Road
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B16 | ✈️ | Leeds Unite
+ d 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-leeds-united-fulham@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Leeds United - Fulham
-DESCRIPTION:Premier League
+DESCRIPTION:Príomhshraith an Bhealarúis
 LOCATION:Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-fulham-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:FULHAM | Premier League | B17 | 🏟️ | Brighton & Hove Albion FC
-  🇬🇧
-DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Premier League\nStai
- d: Craven Cottage
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B17 | 🏟️ | Brighton &
+  Hove Albion FC 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-fulham-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261226T150000Z
 DTEND:20261226T164500Z
 SUMMARY:Fulham - Brighton & Hove Albion FC
-DESCRIPTION:Premier League
+DESCRIPTION:Príomhshraith an Bhealarúis
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-fulham-arsenal-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:FULHAM | Premier League | B18 | 🏟️ | Arsenal 🇬🇧
-DESCRIPTION:Tús an chluiche: 20:30 (Europe/Madrid) · Premier League\nStai
- d: Craven Cottage
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B18 | 🏟️ | Arsenal 
+ 🇬🇧
+DESCRIPTION:Tús an chluiche: 20:30 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-fulham-arsenal@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261230T193000Z
 DTEND:20261230T211500Z
 SUMMARY:Fulham - Arsenal
-DESCRIPTION:Premier League
+DESCRIPTION:Príomhshraith an Bhealarúis
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-nottingham-forest-fulham-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:FULHAM | Premier League | B19 | ✈️ | Nottingham Forest 🇬🇧
-DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Premier League\nStai
- d: City Ground
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B19 | ✈️ | Nottingham 
+ Forest 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-nottingham-forest-fulham@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270102T150000Z
 DTEND:20270102T164500Z
 SUMMARY:Nottingham Forest - Fulham
-DESCRIPTION:Premier League
+DESCRIPTION:Príomhshraith an Bhealarúis
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270106-fulham-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:FULHAM | Premier League | B20 | 🏟️ | Tottenham Hotspur 🇬
- 🇧
-DESCRIPTION:Tús an chluiche: 20:30 (Europe/Madrid) · Premier League\nStai
- d: Craven Cottage
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B20 | 🏟️ | Tottenham 
+ Hotspur 🇬🇧
+DESCRIPTION:Tús an chluiche: 20:30 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270106-fulham-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270106T193000Z
 DTEND:20270106T211500Z
 SUMMARY:Fulham - Tottenham Hotspur
-DESCRIPTION:Premier League
+DESCRIPTION:Príomhshraith an Bhealarúis
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-newcastle-united-fulham-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:FULHAM | Premier League | B21 | ✈️ | Newcastle United 🇬🇧
-DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Premier League\nStai
- d: St James' Park
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B21 | ✈️ | Newcastle U
+ nited 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: St James' Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-newcastle-united-fulham@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:Newcastle United - Fulham
-DESCRIPTION:Premier League
+DESCRIPTION:Príomhshraith an Bhealarúis
 LOCATION:St James' Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-fulham-aston-villa-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:FULHAM | Premier League | B22 | 🏟️ | Aston Villa 🇬🇧
-DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Premier League\nStai
- d: Craven Cottage
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B22 | 🏟️ | Aston Vill
+ a 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-fulham-aston-villa@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270123T150000Z
 DTEND:20270123T164500Z
 SUMMARY:Fulham - Aston Villa
-DESCRIPTION:Premier League
+DESCRIPTION:Príomhshraith an Bhealarúis
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-afc-bournemouth-fulham-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:FULHAM | Premier League | B23 | ✈️ | AFC Bournemouth 🇬🇧
-DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Premier League\nStai
- d: Vitality Stadium
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B23 | ✈️ | AFC Bournem
+ outh 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Vitality Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-afc-bournemouth-fulham@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270130T150000Z
 DTEND:20270130T164500Z
 SUMMARY:AFC Bournemouth - Fulham
-DESCRIPTION:Premier League
+DESCRIPTION:Príomhshraith an Bhealarúis
 LOCATION:Vitality Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-fulham-manchester-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:FULHAM | Premier League | B24 | 🏟️ | Manchester City 🇬🇧
-DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Premier League\nStai
- d: Craven Cottage
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B24 | 🏟️ | Manchester
+  City 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-fulham-manchester-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270206T150000Z
 DTEND:20270206T164500Z
 SUMMARY:Fulham - Manchester City
-DESCRIPTION:Premier League
+DESCRIPTION:Príomhshraith an Bhealarúis
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-fulham-nottingham-forest-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:FULHAM | Premier League | B25 | 🏟️ | Nottingham Forest 🇬
- 🇧
-DESCRIPTION:Tús an chluiche: 21:00 (Europe/Madrid) · Premier League\nStai
- d: Craven Cottage
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B25 | 🏟️ | Nottingham
+  Forest 🇬🇧
+DESCRIPTION:Tús an chluiche: 21:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-fulham-nottingham-forest@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270210T200000Z
 DTEND:20270210T214500Z
 SUMMARY:Fulham - Nottingham Forest
-DESCRIPTION:Premier League
+DESCRIPTION:Príomhshraith an Bhealarúis
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-arsenal-fulham-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:FULHAM | Premier League | B26 | ✈️ | Arsenal 🇬🇧
-DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Premier League\nStai
- d: Emirates Stadium
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B26 | ✈️ | Arsenal 
+ 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-arsenal-fulham@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270220T150000Z
 DTEND:20270220T164500Z
 SUMMARY:Arsenal - Fulham
-DESCRIPTION:Premier League
+DESCRIPTION:Príomhshraith an Bhealarúis
 LOCATION:Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-fulham-leeds-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:FULHAM | Premier League | B27 | 🏟️ | Leeds United 🇬🇧
-DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Premier League\nStai
- d: Craven Cottage
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B27 | 🏟️ | Leeds Unit
+ ed 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-fulham-leeds-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270227T150000Z
 DTEND:20270227T164500Z
 SUMMARY:Fulham - Leeds United
-DESCRIPTION:Premier League
+DESCRIPTION:Príomhshraith an Bhealarúis
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-brighton-hove-albion-fc-fulham-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:FULHAM | Premier League | B28 | ✈️ | Brighton & Hove Albion FC 
- 🇬🇧
-DESCRIPTION:Tús an chluiche: 21:00 (Europe/Madrid) · Premier League\nStai
- d: American Express Stadium
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B28 | ✈️ | Brighton & 
+ Hove Albion FC 🇬🇧
+DESCRIPTION:Tús an chluiche: 21:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-brighton-hove-albion-fc-fulham@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270303T200000Z
 DTEND:20270303T214500Z
 SUMMARY:Brighton & Hove Albion FC - Fulham
-DESCRIPTION:Premier League
+DESCRIPTION:Príomhshraith an Bhealarúis
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-crystal-palace-fulham-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:FULHAM | Premier League | B29 | ✈️ | Crystal Palace 🇬🇧
-DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Premier League\nStai
- d: Selhurst Park
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B29 | ✈️ | Crystal Pal
+ ace 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-crystal-palace-fulham@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270313T150000Z
 DTEND:20270313T164500Z
 SUMMARY:Crystal Palace - Fulham
-DESCRIPTION:Premier League
+DESCRIPTION:Príomhshraith an Bhealarúis
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-fulham-liverpool-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:FULHAM | Premier League | B30 | 🏟️ | Liverpool 🇬🇧
-DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Premier League\nStai
- d: Craven Cottage
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B30 | 🏟️ | Liverpool 
+ 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-fulham-liverpool@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270320T150000Z
 DTEND:20270320T164500Z
 SUMMARY:Fulham - Liverpool
-DESCRIPTION:Premier League
+DESCRIPTION:Príomhshraith an Bhealarúis
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-chelsea-fulham-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:FULHAM | Premier League | B31 | ✈️ | Chelsea 🇬🇧
-DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Premier League\nStai
- d: Stamford Bridge
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B31 | ✈️ | Chelsea 
+ 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Stamford Bridge
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-chelsea-fulham@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270410T140000Z
 DTEND:20270410T154500Z
 SUMMARY:Chelsea - Fulham
-DESCRIPTION:Premier League
+DESCRIPTION:Príomhshraith an Bhealarúis
 LOCATION:Stamford Bridge
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-fulham-sunderland-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-SUMMARY:FULHAM | Premier League | B32 | 🏟️ | Sunderland 🇬🇧
-DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Premier League\nStai
- d: Craven Cottage
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B32 | 🏟️ | Sunderland
+  🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-fulham-sunderland@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270417T140000Z
 DTEND:20270417T154500Z
 SUMMARY:Fulham - Sunderland
-DESCRIPTION:Premier League
+DESCRIPTION:Príomhshraith an Bhealarúis
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-brentford-fc-fulham-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:FULHAM | Premier League | B33 | ✈️ | Brentford FC 🇬🇧
-DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Premier League\nStai
- d: Gtech Community Stadium
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B33 | ✈️ | Brentford F
+ C 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-brentford-fc-fulham@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270424T140000Z
 DTEND:20270424T154500Z
 SUMMARY:Brentford FC - Fulham
-DESCRIPTION:Premier League
+DESCRIPTION:Príomhshraith an Bhealarúis
 LOCATION:Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-fulham-everton-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:FULHAM | Premier League | B34 | 🏟️ | Everton 🇬🇧
-DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Premier League\nStai
- d: Craven Cottage
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B34 | 🏟️ | Everton 
+ 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-fulham-everton@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270501T140000Z
 DTEND:20270501T154500Z
 SUMMARY:Fulham - Everton
-DESCRIPTION:Premier League
+DESCRIPTION:Príomhshraith an Bhealarúis
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-fulham-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:FULHAM | Premier League | B35 | 🏟️ | Ipswich Town 🇬🇧
-DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Premier League\nStai
- d: Craven Cottage
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B35 | 🏟️ | Ipswich To
+ wn 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-fulham-ipswich-town@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270508T140000Z
 DTEND:20270508T154500Z
 SUMMARY:Fulham - Ipswich Town
-DESCRIPTION:Premier League
+DESCRIPTION:Príomhshraith an Bhealarúis
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-hull-city-fulham-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:FULHAM | Premier League | B36 | ✈️ | Hull City 🇬🇧
-DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Premier League\nStai
- d: MKM Stadium
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B36 | ✈️ | Hull City 
+ 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-hull-city-fulham@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270515T140000Z
 DTEND:20270515T154500Z
 SUMMARY:Hull City - Fulham
-DESCRIPTION:Premier League
+DESCRIPTION:Príomhshraith an Bhealarúis
 LOCATION:MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-fulham-coventry-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:FULHAM | Premier League | B37 | 🏟️ | Coventry City 🇬🇧
-DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Premier League\nStai
- d: Craven Cottage
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B37 | 🏟️ | Coventry C
+ ity 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-fulham-coventry-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270523T140000Z
 DTEND:20270523T154500Z
 SUMMARY:Fulham - Coventry City
-DESCRIPTION:Premier League
+DESCRIPTION:Príomhshraith an Bhealarúis
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-manchester-united-fulham-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:FULHAM | Premier League | B38 | ✈️ | Manchester United 🇬🇧
-DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Premier League\nStai
- d: Old Trafford
+SUMMARY:FULHAM | Príomhshraith an Bhealarúis | B38 | ✈️ | Manchester 
+ United 🇬🇧
+DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Príomhshraith an Bh
+ ealarúis\nStaid: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-manchester-united-fulham@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270530T150000Z
 DTEND:20270530T164500Z
 SUMMARY:Manchester United - Fulham
-DESCRIPTION:Premier League
+DESCRIPTION:Príomhshraith an Bhealarúis
 LOCATION:Old Trafford
 END:VEVENT
 END:VCALENDAR

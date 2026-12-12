@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:bekervanbelgie-20261016-beveren-habay-la-neuve-dia@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:BEVEREN | Купа на Белгия | Седми кръг | 🏟
@@ -18,7 +18,7 @@ DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Купа на Белги
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20261016-beveren-habay-la-neuve@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261016T183000Z
 DTEND:20261016T201500Z
 SUMMARY:Beveren 3-0 Habay-la-Neuve
@@ -27,7 +27,7 @@ LOCATION:Freethiel Stadion\, Beveren
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20261204-club-brugge-beveren-dia@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:BEVEREN | Купа на Белгия | Осми кръг | ✈️ |
@@ -37,7 +37,7 @@ DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Купа на Белги
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20261204-club-brugge-beveren@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261204T193000Z
 DTEND:20261204T211500Z
 SUMMARY:Club Brugge 1-2 Beveren
@@ -45,23 +45,22 @@ DESCRIPTION:Купа на Белгия
 LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
-UID:bekervanbelgie-20270204-oh-leuven-beveren-dia@sportcal
-DTSTAMP:20261211T190046Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270205
+UID:bekervanbelgie-20270203-oh-leuven-beveren-dia@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
 SUMMARY:BEVEREN | Купа на Белгия | Четвъртфинали |
   ✈️ | OH Leuven 🇧🇪
-DESCRIPTION:Начален час в очакване на потвържд
- ение · Купа на Белгия
+DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Купа на Белги
+ я\nСтадион: Den Dreef\, Leuven
 END:VEVENT
 BEGIN:VEVENT
-UID:bekervanbelgie-20270204-oh-leuven-beveren@sportcal
-DTSTAMP:20261211T190046Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270205
-SUMMARY:OH Leuven - Beveren · TBD
-DESCRIPTION:Очаква се потвърждение: началният 
- час все още не е официален. · Купа на Белг
- ия
+UID:bekervanbelgie-20270203-oh-leuven-beveren@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART:20270203T193000Z
+DTEND:20270203T211500Z
+SUMMARY:OH Leuven - Beveren
+DESCRIPTION:Купа на Белгия
+LOCATION:Den Dreef\, Leuven
 END:VEVENT
 END:VCALENDAR

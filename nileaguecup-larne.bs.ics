@@ -3,41 +3,41 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Larne · Kup Ujedinjeno Kraljevstvo
+X-WR-CALNAME:Larne · Kup Northern Ireland
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
 UID:nileaguecup-20261124-glentoran-larne-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:LARNE | Kup Ujedinjeno Kraljevstvo | Osmina finala | ✈️ | Glent
- oran 🇬🇧
-DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Ujedinjeno Kraljevstvo
+SUMMARY:LARNE | Kup Northern Ireland | Osmina finala | ✈️ | Glentoran 
+ 🇬🇧
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-glentoran-larne@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261124T194500Z
 DTEND:20261124T213000Z
 SUMMARY:Glentoran 2-3 Larne
-DESCRIPTION:Kup Ujedinjeno Kraljevstvo
+DESCRIPTION:Kup Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261216-larne-limavady-united-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:LARNE | Kup Ujedinjeno Kraljevstvo | Četvrtfinala | 🏟️ | Lima
- vady United 🇬🇧
-DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Ujedinjeno Kraljevstvo
+SUMMARY:LARNE | Kup Northern Ireland | Četvrtfinala | 🏟️ | Limavady U
+ nited 🇬🇧
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261216-larne-limavady-united@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261216T194500Z
 DTEND:20261216T213000Z
 SUMMARY:Larne - Limavady United
-DESCRIPTION:Kup Ujedinjeno Kraljevstvo
+DESCRIPTION:Kup Northern Ireland
 END:VEVENT
 END:VCALENDAR

@@ -3,41 +3,41 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Larne · Pokal Združeno kraljestvo
+X-WR-CALNAME:Larne · Pokal Northern Ireland
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
 UID:nileaguecup-20261124-glentoran-larne-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:LARNE | Pokal Združeno kraljestvo | Osmina finala | ✈️ | Glent
- oran 🇬🇧
-DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Pokal Združeno kraljestvo
+SUMMARY:LARNE | Pokal Northern Ireland | Osmina finala | ✈️ | Glentoran
+  🇬🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Pokal Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-glentoran-larne@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261124T194500Z
 DTEND:20261124T213000Z
 SUMMARY:Glentoran 2-3 Larne
-DESCRIPTION:Pokal Združeno kraljestvo
+DESCRIPTION:Pokal Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261216-larne-limavady-united-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:LARNE | Pokal Združeno kraljestvo | Četrtfinala | 🏟️ | Limav
- ady United 🇬🇧
-DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Pokal Združeno kraljestvo
+SUMMARY:LARNE | Pokal Northern Ireland | Četrtfinala | 🏟️ | Limavady 
+ United 🇬🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Pokal Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261216-larne-limavady-united@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261216T194500Z
 DTEND:20261216T213000Z
 SUMMARY:Larne - Limavady United
-DESCRIPTION:Pokal Združeno kraljestvo
+DESCRIPTION:Pokal Northern Ireland
 END:VEVENT
 END:VCALENDAR
