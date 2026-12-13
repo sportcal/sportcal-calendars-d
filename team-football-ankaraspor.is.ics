@@ -4,148 +4,159 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Ankaraspor · Totes les competicions
-X-WR-CALDESC:Totes les competicions: 2. Lig\, Turkish Cup.
-X-SPORTCAL-COMBINED:lig2tr,turkishcup
+X-WR-CALDESC:Totes les competicions: TFF 2. Lig\, Turkish Cup.
+X-SPORTCAL-COMBINED:lig2trwhite,turkishcup
 BEGIN:VEVENT
-UID:lig2tr-20260906-sanl-urfaspor-ankaraspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260906-sanl-urfaspor-ankaraspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
-SUMMARY:ANKARASPOR | 2. Lig | U1 | ✈️ | Şanlıurfaspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: 11 Nisan Stadyumu
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U1 | ✈️ | Şanlıurfasp
+ or 🇹🇷
+DESCRIPTION:TFF 2. Lig · Beyaz Grup\nLeikvangur: 11 Nisan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260906-sanl-urfaspor-ankaraspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260906-sanl-urfaspor-ankaraspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Şanlıurfaspor 1-0 Ankaraspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Beyaz Grup
 LOCATION:11 Nisan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260913-ankaraspor-erbaaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260913-ankaraspor-erbaaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
-SUMMARY:ANKARASPOR | 2. Lig | U2 | 🏟️ | Erbaaspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: Sincan 15 Temmuz Milli Birlik Stadı
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U2 | 🏟️ | Erbaaspor 
+ 🇹🇷
+DESCRIPTION:TFF 2. Lig · Beyaz Grup\nLeikvangur: Sincan 15 Temmuz Milli Bi
+ rlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260913-ankaraspor-erbaaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260913-ankaraspor-erbaaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Ankaraspor 2-1 Erbaaspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Beyaz Grup
 LOCATION:Sincan 15 Temmuz Milli Birlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260920-menemen-ankaraspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260920-menemen-ankaraspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
-SUMMARY:ANKARASPOR | 2. Lig | U3 | ✈️ | Menemen 🇹🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: Menemen İlçe Stadyumu
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U3 | ✈️ | Menemen 🇹
+ 🇷
+DESCRIPTION:TFF 2. Lig · Beyaz Grup\nLeikvangur: Menemen İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260920-menemen-ankaraspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260920-menemen-ankaraspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Menemen 3-0 Ankaraspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Beyaz Grup
 LOCATION:Menemen İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260927-ankaraspor-somaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260927-ankaraspor-somaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
-SUMMARY:ANKARASPOR | 2. Lig | U4 | 🏟️ | Somaspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: Sincan 15 Temmuz Milli Birlik Stadı
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U4 | 🏟️ | Somaspor 
+ 🇹🇷
+DESCRIPTION:TFF 2. Lig · Beyaz Grup\nLeikvangur: Sincan 15 Temmuz Milli Bi
+ rlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260927-ankaraspor-somaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260927-ankaraspor-somaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
 SUMMARY:Ankaraspor 0-1 Somaspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Beyaz Grup
 LOCATION:Sincan 15 Temmuz Milli Birlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261004-68-aksaray-belediyespor-ankaraspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261004-68-aksaray-belediyespor-ankaraspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
-SUMMARY:ANKARASPOR | 2. Lig | U5 | ✈️ | 68 Aksaray Belediyespor 🇹
- 🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: Dağılgan Stadyumu
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U5 | ✈️ | 68 Aksaray Be
+ lediyespor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Beyaz Grup\nLeikvangur: Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261004-68-aksaray-belediyespor-ankaraspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261004-68-aksaray-belediyespor-ankaraspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:68 Aksaray Belediyespor 0-1 Ankaraspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Beyaz Grup
 LOCATION:Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261011-ankaraspor-inegol-kafkasspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261011-ankaraspor-inegol-kafkasspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
-SUMMARY:ANKARASPOR | 2. Lig | U6 | 🏟️ | İnegöl Kafkasspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: Sincan 15 Temmuz Milli Birlik Stadı
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U6 | 🏟️ | İnegöl Kaf
+ kasspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Beyaz Grup\nLeikvangur: Sincan 15 Temmuz Milli Bi
+ rlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261011-ankaraspor-inegol-kafkasspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261011-ankaraspor-inegol-kafkasspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Ankaraspor 1-2 İnegöl Kafkasspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Beyaz Grup
 LOCATION:Sincan 15 Temmuz Milli Birlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261018-musspor-ankaraspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261018-musspor-ankaraspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-SUMMARY:ANKARASPOR | 2. Lig | U7 | ✈️ | Muşspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: Muş Şehir Stadı
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U7 | ✈️ | Muşspor 🇹
+ 🇷
+DESCRIPTION:TFF 2. Lig · Beyaz Grup\nLeikvangur: Muş Şehir Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261018-musspor-ankaraspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261018-musspor-ankaraspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Muşspor 4-2 Ankaraspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Beyaz Grup
 LOCATION:Muş Şehir Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261025-ankaraspor-kastamonuspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261025-ankaraspor-kastamonuspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
-SUMMARY:ANKARASPOR | 2. Lig | U8 | 🏟️ | Kastamonuspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: Sincan 15 Temmuz Milli Birlik Stadı
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U8 | 🏟️ | Kastamonuspo
+ r 🇹🇷
+DESCRIPTION:TFF 2. Lig · Beyaz Grup\nLeikvangur: Sincan 15 Temmuz Milli Bi
+ rlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261025-ankaraspor-kastamonuspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261025-ankaraspor-kastamonuspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Ankaraspor 5-1 Kastamonuspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Beyaz Grup
 LOCATION:Sincan 15 Temmuz Milli Birlik Stadı
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261028-ankaraspor-k-rklarelispor-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:ANKARASPOR | Tyrklandsbikarinn | Þriðja umferð | 🏟️ | Kırk
@@ -155,7 +166,7 @@ DESCRIPTION:Upphaf leiks: 11:30 (Europe/Madrid) · Tyrklandsbikarinn\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261028-ankaraspor-k-rklarelispor@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART:20261028T103000Z
 DTEND:20261028T121500Z
 SUMMARY:Ankaraspor 3-2 Kırklarelispor
@@ -163,110 +174,120 @@ DESCRIPTION:Tyrklandsbikarinn
 LOCATION:Sincan 15 Temmuz Milli Birlik\, Ankara
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261101-ankaraspor-sebatspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261101-ankaraspor-sebatspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
-SUMMARY:ANKARASPOR | 2. Lig | U9 | 🏟️ | Sebatspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: Sincan 15 Temmuz Milli Birlik Stadı
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U9 | 🏟️ | Sebatspor 
+ 🇹🇷
+DESCRIPTION:TFF 2. Lig · Beyaz Grup\nLeikvangur: Sincan 15 Temmuz Milli Bi
+ rlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261101-ankaraspor-sebatspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261101-ankaraspor-sebatspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Ankaraspor 0-3 Sebatspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Beyaz Grup
 LOCATION:Sincan 15 Temmuz Milli Birlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261108-adana-demirspor-ankaraspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261108-adana-demirspor-ankaraspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
-SUMMARY:ANKARASPOR | 2. Lig | U10 | ✈️ | Adana Demirspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: Yeni Adana Stadyumu
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U10 | ✈️ | Adana Demirs
+ por 🇹🇷
+DESCRIPTION:TFF 2. Lig · Beyaz Grup\nLeikvangur: Yeni Adana Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261108-adana-demirspor-ankaraspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261108-adana-demirspor-ankaraspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Adana Demirspor 2-3 Ankaraspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Beyaz Grup
 LOCATION:Yeni Adana Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261114-ankaraspor-aliaga-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261114-ankaraspor-aliaga-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
-SUMMARY:ANKARASPOR | 2. Lig | U11 | 🏟️ | Aliağa 🇹🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: Sincan 15 Temmuz Milli Birlik Stadı
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U11 | 🏟️ | Aliağa 
+ 🇹🇷
+DESCRIPTION:TFF 2. Lig · Beyaz Grup\nLeikvangur: Sincan 15 Temmuz Milli Bi
+ rlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261114-ankaraspor-aliaga@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261114-ankaraspor-aliaga@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Ankaraspor 1-1 Aliağa
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Beyaz Grup
 LOCATION:Sincan 15 Temmuz Milli Birlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261118-guzide-gebzespor-ankaraspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261118-guzide-gebzespor-ankaraspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
-SUMMARY:ANKARASPOR | 2. Lig | U12 | ✈️ | Güzide Gebzespor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: Gebze Alaettin Kurt Stadı
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U12 | ✈️ | Güzide Gebz
+ espor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Beyaz Grup\nLeikvangur: Gebze Alaettin Kurt Stad
+ ı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261118-guzide-gebzespor-ankaraspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261118-guzide-gebzespor-ankaraspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Güzide Gebzespor 2-1 Ankaraspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Beyaz Grup
 LOCATION:Gebze Alaettin Kurt Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261122-ankaraspor-corluspor-1947-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261122-ankaraspor-corluspor-1947-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
-SUMMARY:ANKARASPOR | 2. Lig | U13 | 🏟️ | Çorluspor 1947 🇹🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: Sincan 15 Temmuz Milli Birlik Stadı
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U13 | 🏟️ | Çorluspor 
+ 1947 🇹🇷
+DESCRIPTION:TFF 2. Lig · Beyaz Grup\nLeikvangur: Sincan 15 Temmuz Milli Bi
+ rlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261122-ankaraspor-corluspor-1947@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261122-ankaraspor-corluspor-1947@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Ankaraspor 1-2 Çorluspor 1947
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Beyaz Grup
 LOCATION:Sincan 15 Temmuz Milli Birlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261129-hatayspor-ankaraspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261129-hatayspor-ankaraspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:ANKARASPOR | 2. Lig | U14 | ✈️ | Hatayspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: Fuat Tosyalı Stadyumu
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U14 | ✈️ | Hatayspor 
+ 🇹🇷
+DESCRIPTION:TFF 2. Lig · Beyaz Grup\nLeikvangur: Fuat Tosyalı Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261129-hatayspor-ankaraspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261129-hatayspor-ankaraspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Hatayspor 0-4 Ankaraspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Beyaz Grup
 LOCATION:Fuat Tosyalı Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261201-band-rmaspor-ankaraspor-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:ANKARASPOR | Tyrklandsbikarinn | Fjórða umferð | ✈️ | Bandı
@@ -276,7 +297,7 @@ DESCRIPTION:Upphaf leiks: 11:30 (Europe/Madrid) · Tyrklandsbikarinn\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261201-band-rmaspor-ankaraspor@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART:20261201T103000Z
 DTEND:20261201T121500Z
 SUMMARY:Bandırmaspor 2-0 Ankaraspor
@@ -284,365 +305,383 @@ DESCRIPTION:Tyrklandsbikarinn
 LOCATION:Bandırma 17 Eylül\, Balikesir
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261206-ankaraspor-arnavutkoy-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261206-ankaraspor-arnavutkoy-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:ANKARASPOR | 2. Lig | U15 | 🏟️ | Arnavutköy Belediyespor 🇹
- 🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: Sincan 15 Temmuz Milli Birlik Stadı
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U15 | 🏟️ | Arnavutköy
+  Belediyespor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Beyaz Grup\nLeikvangur: Sincan 15 Temmuz Milli Bi
+ rlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261206-ankaraspor-arnavutkoy-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261206-ankaraspor-arnavutkoy-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Ankaraspor 3-1 Arnavutköy Belediyespor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Beyaz Grup
 LOCATION:Sincan 15 Temmuz Milli Birlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261213-isparta-32-ankaraspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261213-isparta-32-ankaraspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:ANKARASPOR | 2. Lig | U16 | ✈️ | Isparta 32 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U16 | ✈️ | Isparta 32 
+ 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261213-isparta-32-ankaraspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261213-isparta-32-ankaraspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Isparta 32 - Ankaraspor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Beyaz Grup
 LOCATION:Isparta Atatürk Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261220-ankaraspor-elaz-gspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261220-ankaraspor-elaz-gspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:ANKARASPOR | 2. Lig | U17 | 🏟️ | Elazığspor 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U17 | 🏟️ | Elazığspo
+ r 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261220-ankaraspor-elaz-gspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261220-ankaraspor-elaz-gspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Ankaraspor - Elazığspor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Beyaz Grup
 LOCATION:Sincan 15 Temmuz Milli Birlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270117-ankaraspor-sanl-urfaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270117-ankaraspor-sanl-urfaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:ANKARASPOR | 2. Lig | U18 | 🏟️ | Şanlıurfaspor 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U18 | 🏟️ | Şanlıurfa
+ spor 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270117-ankaraspor-sanl-urfaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270117-ankaraspor-sanl-urfaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Ankaraspor - Şanlıurfaspor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Beyaz Grup
 LOCATION:Sincan 15 Temmuz Milli Birlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270124-erbaaspor-ankaraspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270124-erbaaspor-ankaraspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:ANKARASPOR | 2. Lig | U19 | ✈️ | Erbaaspor 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U19 | ✈️ | Erbaaspor 
+ 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270124-erbaaspor-ankaraspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270124-erbaaspor-ankaraspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Erbaaspor - Ankaraspor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Beyaz Grup
 LOCATION:Erbaa İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270131-ankaraspor-menemen-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270131-ankaraspor-menemen-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:ANKARASPOR | 2. Lig | U20 | 🏟️ | Menemen 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U20 | 🏟️ | Menemen 
+ 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270131-ankaraspor-menemen@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270131-ankaraspor-menemen@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Ankaraspor - Menemen · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Beyaz Grup
 LOCATION:Sincan 15 Temmuz Milli Birlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270207-somaspor-ankaraspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270207-somaspor-ankaraspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-SUMMARY:ANKARASPOR | 2. Lig | U21 | ✈️ | Somaspor 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U21 | ✈️ | Somaspor 
+ 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270207-somaspor-ankaraspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270207-somaspor-ankaraspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Somaspor - Ankaraspor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Beyaz Grup
 LOCATION:Nazım Yavuz Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270214-ankaraspor-68-aksaray-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270214-ankaraspor-68-aksaray-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:ANKARASPOR | 2. Lig | U22 | 🏟️ | 68 Aksaray Belediyespor 🇹
- 🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U22 | 🏟️ | 68 Aksaray 
+ Belediyespor 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270214-ankaraspor-68-aksaray-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270214-ankaraspor-68-aksaray-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Ankaraspor - 68 Aksaray Belediyespor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Beyaz Grup
 LOCATION:Sincan 15 Temmuz Milli Birlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270220-inegol-kafkasspor-ankaraspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270220-inegol-kafkasspor-ankaraspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:ANKARASPOR | 2. Lig | U23 | ✈️ | İnegöl Kafkasspor 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U23 | ✈️ | İnegöl Kaf
+ kasspor 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270220-inegol-kafkasspor-ankaraspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270220-inegol-kafkasspor-ankaraspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:İnegöl Kafkasspor - Ankaraspor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Beyaz Grup
 LOCATION:İnegöl İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270224-ankaraspor-musspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270224-ankaraspor-musspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-SUMMARY:ANKARASPOR | 2. Lig | U24 | 🏟️ | Muşspor 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U24 | 🏟️ | Muşspor 
+ 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270224-ankaraspor-musspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270224-ankaraspor-musspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Ankaraspor - Muşspor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Beyaz Grup
 LOCATION:Sincan 15 Temmuz Milli Birlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270228-kastamonuspor-ankaraspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270228-kastamonuspor-ankaraspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
-SUMMARY:ANKARASPOR | 2. Lig | U25 | ✈️ | Kastamonuspor 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U25 | ✈️ | Kastamonuspo
+ r 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270228-kastamonuspor-ankaraspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270228-kastamonuspor-ankaraspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Kastamonuspor - Ankaraspor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Beyaz Grup
 LOCATION:Gazi Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270307-sebatspor-ankaraspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270307-sebatspor-ankaraspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:ANKARASPOR | 2. Lig | U26 | ✈️ | Sebatspor 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U26 | ✈️ | Sebatspor 
+ 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270307-sebatspor-ankaraspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270307-sebatspor-ankaraspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Sebatspor - Ankaraspor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Beyaz Grup
 LOCATION:Yavuz Selim Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270314-ankaraspor-adana-demirspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270314-ankaraspor-adana-demirspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:ANKARASPOR | 2. Lig | U27 | 🏟️ | Adana Demirspor 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U27 | 🏟️ | Adana Demir
+ spor 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270314-ankaraspor-adana-demirspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270314-ankaraspor-adana-demirspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Ankaraspor - Adana Demirspor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Beyaz Grup
 LOCATION:Sincan 15 Temmuz Milli Birlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270320-aliaga-ankaraspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270320-aliaga-ankaraspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:ANKARASPOR | 2. Lig | U28 | ✈️ | Aliağa 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U28 | ✈️ | Aliağa 🇹
+ 🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270320-aliaga-ankaraspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270320-aliaga-ankaraspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Aliağa - Ankaraspor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Beyaz Grup
 LOCATION:Aliağa Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270324-ankaraspor-guzide-gebzespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270324-ankaraspor-guzide-gebzespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
-SUMMARY:ANKARASPOR | 2. Lig | U29 | 🏟️ | Güzide Gebzespor 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U29 | 🏟️ | Güzide Geb
+ zespor 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270324-ankaraspor-guzide-gebzespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270324-ankaraspor-guzide-gebzespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Ankaraspor - Güzide Gebzespor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Beyaz Grup
 LOCATION:Sincan 15 Temmuz Milli Birlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270328-corluspor-1947-ankaraspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270328-corluspor-1947-ankaraspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
-SUMMARY:ANKARASPOR | 2. Lig | U30 | ✈️ | Çorluspor 1947 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U30 | ✈️ | Çorluspor 1
+ 947 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270328-corluspor-1947-ankaraspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270328-corluspor-1947-ankaraspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Çorluspor 1947 - Ankaraspor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Beyaz Grup
 LOCATION:General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270404-ankaraspor-hatayspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270404-ankaraspor-hatayspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-SUMMARY:ANKARASPOR | 2. Lig | U31 | 🏟️ | Hatayspor 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U31 | 🏟️ | Hatayspor 
+ 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270404-ankaraspor-hatayspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270404-ankaraspor-hatayspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Ankaraspor - Hatayspor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Beyaz Grup
 LOCATION:Sincan 15 Temmuz Milli Birlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270411-arnavutkoy-belediyespor-ankaraspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270411-arnavutkoy-belediyespor-ankaraspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:ANKARASPOR | 2. Lig | U32 | ✈️ | Arnavutköy Belediyespor 🇹
- 🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U32 | ✈️ | Arnavutköy 
+ Belediyespor 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270411-arnavutkoy-belediyespor-ankaraspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270411-arnavutkoy-belediyespor-ankaraspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Arnavutköy Belediyespor - Ankaraspor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Beyaz Grup
 LOCATION:Bolluca
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270418-ankaraspor-isparta-32-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270418-ankaraspor-isparta-32-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
-SUMMARY:ANKARASPOR | 2. Lig | U33 | 🏟️ | Isparta 32 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U33 | 🏟️ | Isparta 32 
+ 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270418-ankaraspor-isparta-32@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270418-ankaraspor-isparta-32@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Ankaraspor - Isparta 32 · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Beyaz Grup
 LOCATION:Sincan 15 Temmuz Milli Birlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270424-elaz-gspor-ankaraspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270424-elaz-gspor-ankaraspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:ANKARASPOR | 2. Lig | U34 | ✈️ | Elazığspor 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:ANKARASPOR | TFF 2. Lig · Beyaz Grup | U34 | ✈️ | Elazığspor
+  🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270424-elaz-gspor-ankaraspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270424-elaz-gspor-ankaraspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Elazığspor - Ankaraspor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Beyaz Grup
 LOCATION:Elazığ Stadyumu
 END:VEVENT
 END:VCALENDAR

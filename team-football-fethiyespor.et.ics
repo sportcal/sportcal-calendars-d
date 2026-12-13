@@ -4,97 +4,105 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Fethiyespor · Totes les competicions
-X-WR-CALDESC:Totes les competicions: 2. Lig\, Turkish Cup.
-X-SPORTCAL-COMBINED:lig2tr,turkishcup
+X-WR-CALDESC:Totes les competicions: TFF 2. Lig\, Turkish Cup.
+X-SPORTCAL-COMBINED:lig2trred,turkishcup
 BEGIN:VEVENT
-UID:lig2tr-20260906-fethiyespor-52-orduspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260906-fethiyespor-52-orduspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
-SUMMARY:FETHIYESPOR | 2. Lig | V1 | 🏟️ | 52 Orduspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: Fethiye İlçe Stadyumu
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V1 | 🏟️ | 52 Ord
+ uspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Fethiye İlçe Stadyum
+ u
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260906-fethiyespor-52-orduspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260906-fethiyespor-52-orduspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Fethiyespor 0-3 52 Orduspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Fethiye İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260913-ankara-demirspor-fethiyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260913-ankara-demirspor-fethiyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
-SUMMARY:FETHIYESPOR | 2. Lig | V2 | ✈️ | Ankara Demirspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: TCDD Ankara Demirspor Stadyumu
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V2 | ✈️ | Ankara 
+ Demirspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: TCDD Ankara Demirspor 
+ Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260913-ankara-demirspor-fethiyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260913-ankara-demirspor-fethiyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Ankara Demirspor 3-1 Fethiyespor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:TCDD Ankara Demirspor Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260920-fethiyespor-12-bingolspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260920-fethiyespor-12-bingolspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
-SUMMARY:FETHIYESPOR | 2. Lig | V3 | 🏟️ | 12 Bingölspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: Fethiye İlçe Stadyumu
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V3 | 🏟️ | 12 Bin
+ gölspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Fethiye İlçe Stadyum
+ u
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260920-fethiyespor-12-bingolspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260920-fethiyespor-12-bingolspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Fethiyespor 1-1 12 Bingölspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Fethiye İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260927-serikspor-fethiyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260927-serikspor-fethiyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
-SUMMARY:FETHIYESPOR | 2. Lig | V4 | ✈️ | Serikspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: Serik İsmail Oğan
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V4 | ✈️ | Seriksp
+ or 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260927-serikspor-fethiyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260927-serikspor-fethiyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
 SUMMARY:Serikspor 0-1 Fethiyespor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261004-fethiyespor-karacabey-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261004-fethiyespor-karacabey-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
-SUMMARY:FETHIYESPOR | 2. Lig | V5 | 🏟️ | Karacabey Belediyespor 🇹
- 🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: Fethiye İlçe Stadyumu
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V5 | 🏟️ | Karaca
+ bey Belediyespor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Fethiye İlçe Stadyum
+ u
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261004-fethiyespor-karacabey-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261004-fethiyespor-karacabey-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:Fethiyespor 0-1 Karacabey Belediyespor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Fethiye İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261007-gaziemir-fethiyespor-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:FETHIYESPOR | Türgi karikas | Teine ring | ✈️ | Gaziemir 🇹
@@ -104,7 +112,7 @@ DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Türgi karikas\nStaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261007-gaziemir-fethiyespor@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART:20261007T120000Z
 DTEND:20261007T134500Z
 SUMMARY:Gaziemir 0-2 Fethiyespor
@@ -112,59 +120,64 @@ DESCRIPTION:Türgi karikas
 LOCATION:Bornova Aziz Kocaoğlu\, Izmir
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261011-inegolspor-fethiyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261011-inegolspor-fethiyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
-SUMMARY:FETHIYESPOR | 2. Lig | V6 | ✈️ | İnegölspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: İnegöl İlçe Stadyumu
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V6 | ✈️ | İnegö
+ lspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: İnegöl İlçe Stadyu
+ mu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261011-inegolspor-fethiyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261011-inegolspor-fethiyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:İnegölspor 2-1 Fethiyespor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:İnegöl İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261018-fethiyespor-ankaragucu-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261018-fethiyespor-ankaragucu-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-SUMMARY:FETHIYESPOR | 2. Lig | V7 | 🏟️ | Ankaragücü 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: Fethiye İlçe Stadyumu
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V7 | 🏟️ | Ankara
+ gücü 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Fethiye İlçe Stadyum
+ u
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261018-fethiyespor-ankaragucu@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261018-fethiyespor-ankaragucu@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Fethiyespor 2-2 Ankaragücü
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Fethiye İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261101-1461-trabzon-fethiyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261101-1461-trabzon-fethiyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
-SUMMARY:FETHIYESPOR | 2. Lig | V9 | ✈️ | 1461 Trabzon 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: Yavuz Selim Stadyumu
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V9 | ✈️ | 1461 Tr
+ abzon 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Yavuz Selim Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261101-1461-trabzon-fethiyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261101-1461-trabzon-fethiyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:1461 Trabzon 2-1 Fethiyespor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Yavuz Selim Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261104-fethiyespor-eyupspor-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:FETHIYESPOR | Türgi karikas | Kolmas ring | 🏟️ | Eyüpspor 
@@ -174,7 +187,7 @@ DESCRIPTION:Mängu algus: 11:00 (Europe/Madrid) · Türgi karikas\nStaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261104-fethiyespor-eyupspor@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART:20261104T100000Z
 DTEND:20261104T114500Z
 SUMMARY:Fethiyespor 2-4 Eyüpspor
@@ -182,433 +195,458 @@ DESCRIPTION:Türgi karikas
 LOCATION:Fethiye İlçe\, Muğla
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261108-fethiyespor-adana-01-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261108-fethiyespor-adana-01-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
-SUMMARY:FETHIYESPOR | 2. Lig | V10 | 🏟️ | Adana 01 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: Fethiye İlçe Stadyumu
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V10 | 🏟️ | Adana
+  01 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Fethiye İlçe Stadyum
+ u
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261108-fethiyespor-adana-01@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261108-fethiyespor-adana-01@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Fethiyespor 2-1 Adana 01
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Fethiye İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261114-kahramanmaras-istiklalspor-fethiyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261114-kahramanmaras-istiklalspor-fethiyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
-SUMMARY:FETHIYESPOR | 2. Lig | V11 | ✈️ | Kahramanmaraş İstiklalspor 
- 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: Merkez Spor Kompleksi Stadyumu
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V11 | ✈️ | Kahram
+ anmaraş İstiklalspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Merkez Spor Kompleksi 
+ Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261114-kahramanmaras-istiklalspor-fethiyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261114-kahramanmaras-istiklalspor-fethiyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Kahramanmaraş İstiklalspor 5-1 Fethiyespor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Merkez Spor Kompleksi Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261118-fethiyespor-kutahyaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261118-fethiyespor-kutahyaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
-SUMMARY:FETHIYESPOR | 2. Lig | V12 | 🏟️ | Kütahyaspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: Fethiye İlçe Stadyumu
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V12 | 🏟️ | Küta
+ hyaspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Fethiye İlçe Stadyum
+ u
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261118-fethiyespor-kutahyaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261118-fethiyespor-kutahyaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Fethiyespor 2-1 Kütahyaspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Fethiye İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261122-k-rklarelispor-fethiyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261122-k-rklarelispor-fethiyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
-SUMMARY:FETHIYESPOR | 2. Lig | V13 | ✈️ | Kırklarelispor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: Kırklareli Atatürk Stadyumu
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V13 | ✈️ | Kırkl
+ arelispor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Kırklareli Atatürk S
+ tadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261122-k-rklarelispor-fethiyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261122-k-rklarelispor-fethiyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Kırklarelispor 5-0 Fethiyespor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Kırklareli Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261129-fethiyespor-iskenderunspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261129-fethiyespor-iskenderunspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:FETHIYESPOR | 2. Lig | V14 | 🏟️ | İskenderunspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: Fethiye İlçe Stadyumu
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V14 | 🏟️ | İske
+ nderunspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Fethiye İlçe Stadyum
+ u
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261129-fethiyespor-iskenderunspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261129-fethiyespor-iskenderunspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Fethiyespor 5-0 İskenderunspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Fethiye İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261206-beyoglu-yeni-cars-fethiyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261206-beyoglu-yeni-cars-fethiyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:FETHIYESPOR | 2. Lig | V15 | ✈️ | Beyoğlu Yeni Çarşı 🇹
- 🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: Bayrampaşa Çetin Emeç Stadyumu
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V15 | ✈️ | Beyoğ
+ lu Yeni Çarşı 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Bayrampaşa Çetin Eme
+ ç Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261206-beyoglu-yeni-cars-fethiyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261206-beyoglu-yeni-cars-fethiyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Beyoğlu Yeni Çarşı 1-0 Fethiyespor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Bayrampaşa Çetin Emeç Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261213-fethiyespor-erzincanspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261213-fethiyespor-erzincanspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:FETHIYESPOR | 2. Lig | V16 | 🏟️ | Erzincanspor 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V16 | 🏟️ | Erzin
+ canspor 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261213-fethiyespor-erzincanspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261213-fethiyespor-erzincanspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Fethiyespor - Erzincanspor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Fethiye İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261220-sakaryaspor-fethiyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261220-sakaryaspor-fethiyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:FETHIYESPOR | 2. Lig | V17 | ✈️ | Sakaryaspor 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V17 | ✈️ | Sakary
+ aspor 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261220-sakaryaspor-fethiyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261220-sakaryaspor-fethiyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Sakaryaspor - Fethiyespor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Sakarya Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270117-52-orduspor-fethiyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270117-52-orduspor-fethiyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:FETHIYESPOR | 2. Lig | V18 | ✈️ | 52 Orduspor 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V18 | ✈️ | 52 Ord
+ uspor 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270117-52-orduspor-fethiyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270117-52-orduspor-fethiyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:52 Orduspor - Fethiyespor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:19 Eylül Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270124-fethiyespor-ankara-demirspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270124-fethiyespor-ankara-demirspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:FETHIYESPOR | 2. Lig | V19 | 🏟️ | Ankara Demirspor 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V19 | 🏟️ | Ankar
+ a Demirspor 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270124-fethiyespor-ankara-demirspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270124-fethiyespor-ankara-demirspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Fethiyespor - Ankara Demirspor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Fethiye İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270131-12-bingolspor-fethiyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270131-12-bingolspor-fethiyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:FETHIYESPOR | 2. Lig | V20 | ✈️ | 12 Bingölspor 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V20 | ✈️ | 12 Bin
+ gölspor 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270131-12-bingolspor-fethiyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270131-12-bingolspor-fethiyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:12 Bingölspor - Fethiyespor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270207-fethiyespor-serikspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270207-fethiyespor-serikspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-SUMMARY:FETHIYESPOR | 2. Lig | V21 | 🏟️ | Serikspor 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V21 | 🏟️ | Serik
+ spor 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270207-fethiyespor-serikspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270207-fethiyespor-serikspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Fethiyespor - Serikspor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Fethiye İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270214-karacabey-belediyespor-fethiyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270214-karacabey-belediyespor-fethiyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:FETHIYESPOR | 2. Lig | V22 | ✈️ | Karacabey Belediyespor 🇹
- 🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V22 | ✈️ | Karaca
+ bey Belediyespor 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270214-karacabey-belediyespor-fethiyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270214-karacabey-belediyespor-fethiyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Karacabey Belediyespor - Fethiyespor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Karacabey M. Fehmi Gerçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270220-fethiyespor-inegolspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270220-fethiyespor-inegolspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:FETHIYESPOR | 2. Lig | V23 | 🏟️ | İnegölspor 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V23 | 🏟️ | İneg
+ ölspor 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270220-fethiyespor-inegolspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270220-fethiyespor-inegolspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Fethiyespor - İnegölspor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Fethiye İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270224-ankaragucu-fethiyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270224-ankaragucu-fethiyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-SUMMARY:FETHIYESPOR | 2. Lig | V24 | ✈️ | Ankaragücü 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V24 | ✈️ | Ankara
+ gücü 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270224-ankaragucu-fethiyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270224-ankaragucu-fethiyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Ankaragücü - Fethiyespor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Eryaman Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270307-fethiyespor-1461-trabzon-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270307-fethiyespor-1461-trabzon-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:FETHIYESPOR | 2. Lig | V26 | 🏟️ | 1461 Trabzon 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V26 | 🏟️ | 1461 
+ Trabzon 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270307-fethiyespor-1461-trabzon@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270307-fethiyespor-1461-trabzon@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Fethiyespor - 1461 Trabzon · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Fethiye İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270314-adana-01-fethiyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270314-adana-01-fethiyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:FETHIYESPOR | 2. Lig | V27 | ✈️ | Adana 01 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V27 | ✈️ | Adana 
+ 01 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270314-adana-01-fethiyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270314-adana-01-fethiyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Adana 01 - Fethiyespor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Ali Hoşfikirer Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270320-fethiyespor-kahramanmaras-istiklalspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270320-fethiyespor-kahramanmaras-istiklalspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:FETHIYESPOR | 2. Lig | V28 | 🏟️ | Kahramanmaraş İstiklalspor
-  🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V28 | 🏟️ | Kahra
+ manmaraş İstiklalspor 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270320-fethiyespor-kahramanmaras-istiklalspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270320-fethiyespor-kahramanmaras-istiklalspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Fethiyespor - Kahramanmaraş İstiklalspor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Fethiye İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270324-kutahyaspor-fethiyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270324-kutahyaspor-fethiyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
-SUMMARY:FETHIYESPOR | 2. Lig | V29 | ✈️ | Kütahyaspor 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V29 | ✈️ | Kütah
+ yaspor 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270324-kutahyaspor-fethiyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270324-kutahyaspor-fethiyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Kütahyaspor - Fethiyespor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Dumlupınar Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270328-fethiyespor-k-rklarelispor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270328-fethiyespor-k-rklarelispor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
-SUMMARY:FETHIYESPOR | 2. Lig | V30 | 🏟️ | Kırklarelispor 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V30 | 🏟️ | Kırk
+ larelispor 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270328-fethiyespor-k-rklarelispor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270328-fethiyespor-k-rklarelispor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Fethiyespor - Kırklarelispor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Fethiye İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270404-iskenderunspor-fethiyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270404-iskenderunspor-fethiyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-SUMMARY:FETHIYESPOR | 2. Lig | V31 | ✈️ | İskenderunspor 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V31 | ✈️ | İsken
+ derunspor 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270404-iskenderunspor-fethiyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270404-iskenderunspor-fethiyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:İskenderunspor - Fethiyespor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Fuat Tosyalı Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270411-fethiyespor-beyoglu-yeni-cars-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270411-fethiyespor-beyoglu-yeni-cars-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:FETHIYESPOR | 2. Lig | V32 | 🏟️ | Beyoğlu Yeni Çarşı 🇹
- 🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V32 | 🏟️ | Beyo
+ ğlu Yeni Çarşı 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270411-fethiyespor-beyoglu-yeni-cars@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270411-fethiyespor-beyoglu-yeni-cars@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Fethiyespor - Beyoğlu Yeni Çarşı · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Fethiye İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270418-erzincanspor-fethiyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270418-erzincanspor-fethiyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
-SUMMARY:FETHIYESPOR | 2. Lig | V33 | ✈️ | Erzincanspor 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V33 | ✈️ | Erzinc
+ anspor 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270418-erzincanspor-fethiyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270418-erzincanspor-fethiyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Erzincanspor - Fethiyespor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Erzincan 13 Şubat Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270424-fethiyespor-sakaryaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270424-fethiyespor-sakaryaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:FETHIYESPOR | 2. Lig | V34 | 🏟️ | Sakaryaspor 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:FETHIYESPOR | TFF 2. Lig · Kırmızı Grup | V34 | 🏟️ | Sakar
+ yaspor 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270424-fethiyespor-sakaryaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270424-fethiyespor-sakaryaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Fethiyespor - Sakaryaspor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Fethiye İlçe Stadyumu
 END:VEVENT
 END:VCALENDAR

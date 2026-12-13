@@ -4,147 +4,158 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Adana 01 · Totes les competicions
-X-WR-CALDESC:Totes les competicions: 2. Lig\, Turkish Cup.
-X-SPORTCAL-COMBINED:lig2tr,turkishcup
+X-WR-CALDESC:Totes les competicions: TFF 2. Lig\, Turkish Cup.
+X-SPORTCAL-COMBINED:lig2trred,turkishcup
 BEGIN:VEVENT
-UID:lig2tr-20260906-adana-01-erzincanspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260906-adana-01-erzincanspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
-SUMMARY:ADANA 01 | 2. Lig | K1 | 🏟️ | Erzincanspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStadion: Ali Hoşfikirer Stadı
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K1 | 🏟️ | Erzincans
+ por 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStadion: Ali Hoşfikirer Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260906-adana-01-erzincanspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260906-adana-01-erzincanspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Adana 01 3-3 Erzincanspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Ali Hoşfikirer Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260913-sakaryaspor-adana-01-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260913-sakaryaspor-adana-01-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
-SUMMARY:ADANA 01 | 2. Lig | K2 | ✈️ | Sakaryaspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStadion: Sakarya Atatürk Stadyumu
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K2 | ✈️ | Sakaryaspo
+ r 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStadion: Sakarya Atatürk Stadyu
+ mu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260913-sakaryaspor-adana-01@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260913-sakaryaspor-adana-01@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Sakaryaspor 2-0 Adana 01
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Sakarya Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260920-adana-01-52-orduspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260920-adana-01-52-orduspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
-SUMMARY:ADANA 01 | 2. Lig | K3 | 🏟️ | 52 Orduspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStadion: Ali Hoşfikirer Stadı
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K3 | 🏟️ | 52 Ordusp
+ or 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStadion: Ali Hoşfikirer Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260920-adana-01-52-orduspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260920-adana-01-52-orduspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Adana 01 3-2 52 Orduspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Ali Hoşfikirer Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260927-ankara-demirspor-adana-01-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260927-ankara-demirspor-adana-01-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
-SUMMARY:ADANA 01 | 2. Lig | K4 | ✈️ | Ankara Demirspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStadion: TCDD Ankara Demirspor Stadyumu
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K4 | ✈️ | Ankara Dem
+ irspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStadion: TCDD Ankara Demirspor S
+ tadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260927-ankara-demirspor-adana-01@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260927-ankara-demirspor-adana-01@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
 SUMMARY:Ankara Demirspor 3-4 Adana 01
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:TCDD Ankara Demirspor Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261004-adana-01-12-bingolspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261004-adana-01-12-bingolspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
-SUMMARY:ADANA 01 | 2. Lig | K5 | 🏟️ | 12 Bingölspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStadion: Ali Hoşfikirer Stadı
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K5 | 🏟️ | 12 Bingö
+ lspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStadion: Ali Hoşfikirer Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261004-adana-01-12-bingolspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261004-adana-01-12-bingolspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:Adana 01 1-0 12 Bingölspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Ali Hoşfikirer Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261011-serikspor-adana-01-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261011-serikspor-adana-01-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
-SUMMARY:ADANA 01 | 2. Lig | K6 | ✈️ | Serikspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStadion: Serik İsmail Oğan
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K6 | ✈️ | Serikspor 
+ 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStadion: Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261011-serikspor-adana-01@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261011-serikspor-adana-01@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Serikspor 0-1 Adana 01
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261018-adana-01-karacabey-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261018-adana-01-karacabey-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-SUMMARY:ADANA 01 | 2. Lig | K7 | 🏟️ | Karacabey Belediyespor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStadion: Ali Hoşfikirer Stadı
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K7 | 🏟️ | Karacabey
+  Belediyespor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStadion: Ali Hoşfikirer Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261018-adana-01-karacabey-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261018-adana-01-karacabey-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Adana 01 4-0 Karacabey Belediyespor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Ali Hoşfikirer Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261025-inegolspor-adana-01-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261025-inegolspor-adana-01-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
-SUMMARY:ADANA 01 | 2. Lig | K8 | ✈️ | İnegölspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStadion: İnegöl İlçe Stadyumu
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K8 | ✈️ | İnegölsp
+ or 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStadion: İnegöl İlçe Stadyum
+ u
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261025-inegolspor-adana-01@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261025-inegolspor-adana-01@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:İnegölspor 1-1 Adana 01
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:İnegöl İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261028-adana-01-kutahyaspor-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:ADANA 01 | Turški pokal | Tretji krog | 🏟️ | Kütahyaspor 
@@ -154,7 +165,7 @@ DESCRIPTION:Začetek: 13:00 (Europe/Madrid) · Turški pokal\nStadion: Yeni
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261028-adana-01-kutahyaspor@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART:20261028T120000Z
 DTEND:20261028T134500Z
 SUMMARY:Adana 01 2-1 Kütahyaspor
@@ -162,94 +173,99 @@ DESCRIPTION:Turški pokal
 LOCATION:Yeni Adana\, Adana
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261101-adana-01-ankaragucu-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261101-adana-01-ankaragucu-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
-SUMMARY:ADANA 01 | 2. Lig | K9 | 🏟️ | Ankaragücü 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStadion: Ali Hoşfikirer Stadı
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K9 | 🏟️ | Ankaragü
+ cü 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStadion: Ali Hoşfikirer Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261101-adana-01-ankaragucu@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261101-adana-01-ankaragucu@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Adana 01 1-1 Ankaragücü
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Ali Hoşfikirer Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261108-fethiyespor-adana-01-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261108-fethiyespor-adana-01-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
-SUMMARY:ADANA 01 | 2. Lig | K10 | ✈️ | Fethiyespor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStadion: Fethiye İlçe Stadyumu
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K10 | ✈️ | Fethiyesp
+ or 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStadion: Fethiye İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261108-fethiyespor-adana-01@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261108-fethiyespor-adana-01@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Fethiyespor 2-1 Adana 01
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Fethiye İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261114-adana-01-1461-trabzon-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261114-adana-01-1461-trabzon-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
-SUMMARY:ADANA 01 | 2. Lig | K11 | 🏟️ | 1461 Trabzon 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStadion: Ali Hoşfikirer Stadı
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K11 | 🏟️ | 1461 Tra
+ bzon 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStadion: Ali Hoşfikirer Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261114-adana-01-1461-trabzon@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261114-adana-01-1461-trabzon@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Adana 01 3-0 1461 Trabzon
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Ali Hoşfikirer Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261122-kahramanmaras-istiklalspor-adana-01-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261122-kahramanmaras-istiklalspor-adana-01-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
-SUMMARY:ADANA 01 | 2. Lig | K13 | ✈️ | Kahramanmaraş İstiklalspor 
- 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStadion: Merkez Spor Kompleksi Stadyumu
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K13 | ✈️ | Kahramanm
+ araş İstiklalspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStadion: Merkez Spor Kompleksi S
+ tadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261122-kahramanmaras-istiklalspor-adana-01@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261122-kahramanmaras-istiklalspor-adana-01@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Kahramanmaraş İstiklalspor 2-1 Adana 01
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Merkez Spor Kompleksi Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261129-adana-01-kutahyaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261129-adana-01-kutahyaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:ADANA 01 | 2. Lig | K14 | 🏟️ | Kütahyaspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStadion: Ali Hoşfikirer Stadı
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K14 | 🏟️ | Kütahya
+ spor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStadion: Ali Hoşfikirer Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261129-adana-01-kutahyaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261129-adana-01-kutahyaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Adana 01 2-3 Kütahyaspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Ali Hoşfikirer Stadı
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261202-adana-01-esenler-erokspor-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:ADANA 01 | Turški pokal | Četrti krog | 🏟️ | Esenler Erokspo
@@ -259,7 +275,7 @@ DESCRIPTION:Začetek: 11:30 (Europe/Madrid) · Turški pokal\nStadion: Ali
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261202-adana-01-esenler-erokspor@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART:20261202T103000Z
 DTEND:20261202T121500Z
 SUMMARY:Adana 01 3-1 Esenler Erokspor
@@ -267,59 +283,65 @@ DESCRIPTION:Turški pokal
 LOCATION:Ali Hoşfikirer\, Adana
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261206-k-rklarelispor-adana-01-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261206-k-rklarelispor-adana-01-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:ADANA 01 | 2. Lig | K15 | ✈️ | Kırklarelispor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStadion: Kırklareli Atatürk Stadyumu
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K15 | ✈️ | Kırklare
+ lispor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStadion: Kırklareli Atatürk St
+ adyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261206-k-rklarelispor-adana-01@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261206-k-rklarelispor-adana-01@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Kırklarelispor 1-1 Adana 01
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Kırklareli Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261213-adana-01-iskenderunspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261213-adana-01-iskenderunspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:ADANA 01 | 2. Lig | K16 | 🏟️ | İskenderunspor 🇹🇷
-DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K16 | 🏟️ | İskende
+ runspor 🇹🇷
+DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261213-adana-01-iskenderunspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261213-adana-01-iskenderunspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Adana 01 - İskenderunspor · TBD
-DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig
+DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig 
+ · Kırmızı Grup
 LOCATION:Ali Hoşfikirer Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261220-beyoglu-yeni-cars-adana-01-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261220-beyoglu-yeni-cars-adana-01-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:ADANA 01 | 2. Lig | K17 | ✈️ | Beyoğlu Yeni Çarşı 🇹🇷
-DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K17 | ✈️ | Beyoğlu 
+ Yeni Çarşı 🇹🇷
+DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261220-beyoglu-yeni-cars-adana-01@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261220-beyoglu-yeni-cars-adana-01@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Beyoğlu Yeni Çarşı - Adana 01 · TBD
-DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig
+DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig 
+ · Kırmızı Grup
 LOCATION:Bayrampaşa Çetin Emeç Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261222-adana-01-amedspor-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:ADANA 01 | Turški pokal | Peti krog | 🏟️ | Amedspor 🇹🇷
@@ -328,7 +350,7 @@ DESCRIPTION:Začetek: 16:00 (Europe/Madrid) · Turški pokal\nStadion: Yeni
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261222-adana-01-amedspor@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART:20261222T150000Z
 DTEND:20261222T164500Z
 SUMMARY:Adana 01 - Amedspor
@@ -336,275 +358,306 @@ DESCRIPTION:Turški pokal
 LOCATION:Yeni Adana\, Adana
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270117-erzincanspor-adana-01-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270117-erzincanspor-adana-01-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:ADANA 01 | 2. Lig | K18 | ✈️ | Erzincanspor 🇹🇷
-DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K18 | ✈️ | Erzincans
+ por 🇹🇷
+DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270117-erzincanspor-adana-01@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270117-erzincanspor-adana-01@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Erzincanspor - Adana 01 · TBD
-DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig
+DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig 
+ · Kırmızı Grup
 LOCATION:Erzincan 13 Şubat Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270124-adana-01-sakaryaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270124-adana-01-sakaryaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:ADANA 01 | 2. Lig | K19 | 🏟️ | Sakaryaspor 🇹🇷
-DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K19 | 🏟️ | Sakaryas
+ por 🇹🇷
+DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270124-adana-01-sakaryaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270124-adana-01-sakaryaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Adana 01 - Sakaryaspor · TBD
-DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig
+DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig 
+ · Kırmızı Grup
 LOCATION:Ali Hoşfikirer Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270131-52-orduspor-adana-01-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270131-52-orduspor-adana-01-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:ADANA 01 | 2. Lig | K20 | ✈️ | 52 Orduspor 🇹🇷
-DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K20 | ✈️ | 52 Ordusp
+ or 🇹🇷
+DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270131-52-orduspor-adana-01@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270131-52-orduspor-adana-01@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:52 Orduspor - Adana 01 · TBD
-DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig
+DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig 
+ · Kırmızı Grup
 LOCATION:19 Eylül Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270207-adana-01-ankara-demirspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270207-adana-01-ankara-demirspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-SUMMARY:ADANA 01 | 2. Lig | K21 | 🏟️ | Ankara Demirspor 🇹🇷
-DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K21 | 🏟️ | Ankara D
+ emirspor 🇹🇷
+DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270207-adana-01-ankara-demirspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270207-adana-01-ankara-demirspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Adana 01 - Ankara Demirspor · TBD
-DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig
+DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig 
+ · Kırmızı Grup
 LOCATION:Ali Hoşfikirer Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270214-12-bingolspor-adana-01-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270214-12-bingolspor-adana-01-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:ADANA 01 | 2. Lig | K22 | ✈️ | 12 Bingölspor 🇹🇷
-DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K22 | ✈️ | 12 Bingö
+ lspor 🇹🇷
+DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270214-12-bingolspor-adana-01@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270214-12-bingolspor-adana-01@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:12 Bingölspor - Adana 01 · TBD
-DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig
+DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig 
+ · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270220-adana-01-serikspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270220-adana-01-serikspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:ADANA 01 | 2. Lig | K23 | 🏟️ | Serikspor 🇹🇷
-DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K23 | 🏟️ | Serikspo
+ r 🇹🇷
+DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270220-adana-01-serikspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270220-adana-01-serikspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Adana 01 - Serikspor · TBD
-DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig
+DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig 
+ · Kırmızı Grup
 LOCATION:Ali Hoşfikirer Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270224-karacabey-belediyespor-adana-01-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270224-karacabey-belediyespor-adana-01-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-SUMMARY:ADANA 01 | 2. Lig | K24 | ✈️ | Karacabey Belediyespor 🇹🇷
-DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K24 | ✈️ | Karacabey
+  Belediyespor 🇹🇷
+DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270224-karacabey-belediyespor-adana-01@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270224-karacabey-belediyespor-adana-01@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Karacabey Belediyespor - Adana 01 · TBD
-DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig
+DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig 
+ · Kırmızı Grup
 LOCATION:Karacabey M. Fehmi Gerçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270228-adana-01-inegolspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270228-adana-01-inegolspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
-SUMMARY:ADANA 01 | 2. Lig | K25 | 🏟️ | İnegölspor 🇹🇷
-DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K25 | 🏟️ | İnegöl
+ spor 🇹🇷
+DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270228-adana-01-inegolspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270228-adana-01-inegolspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Adana 01 - İnegölspor · TBD
-DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig
+DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig 
+ · Kırmızı Grup
 LOCATION:Ali Hoşfikirer Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270307-ankaragucu-adana-01-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270307-ankaragucu-adana-01-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:ADANA 01 | 2. Lig | K26 | ✈️ | Ankaragücü 🇹🇷
-DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K26 | ✈️ | Ankaragü
+ cü 🇹🇷
+DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270307-ankaragucu-adana-01@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270307-ankaragucu-adana-01@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Ankaragücü - Adana 01 · TBD
-DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig
+DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig 
+ · Kırmızı Grup
 LOCATION:Eryaman Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270314-adana-01-fethiyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270314-adana-01-fethiyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:ADANA 01 | 2. Lig | K27 | 🏟️ | Fethiyespor 🇹🇷
-DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K27 | 🏟️ | Fethiyes
+ por 🇹🇷
+DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270314-adana-01-fethiyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270314-adana-01-fethiyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Adana 01 - Fethiyespor · TBD
-DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig
+DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig 
+ · Kırmızı Grup
 LOCATION:Ali Hoşfikirer Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270320-1461-trabzon-adana-01-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270320-1461-trabzon-adana-01-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:ADANA 01 | 2. Lig | K28 | ✈️ | 1461 Trabzon 🇹🇷
-DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K28 | ✈️ | 1461 Trab
+ zon 🇹🇷
+DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270320-1461-trabzon-adana-01@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270320-1461-trabzon-adana-01@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:1461 Trabzon - Adana 01 · TBD
-DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig
+DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig 
+ · Kırmızı Grup
 LOCATION:Yavuz Selim Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270328-adana-01-kahramanmaras-istiklalspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270328-adana-01-kahramanmaras-istiklalspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
-SUMMARY:ADANA 01 | 2. Lig | K30 | 🏟️ | Kahramanmaraş İstiklalspor 
- 🇹🇷
-DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K30 | 🏟️ | Kahraman
+ maraş İstiklalspor 🇹🇷
+DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270328-adana-01-kahramanmaras-istiklalspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270328-adana-01-kahramanmaras-istiklalspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Adana 01 - Kahramanmaraş İstiklalspor · TBD
-DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig
+DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig 
+ · Kırmızı Grup
 LOCATION:Ali Hoşfikirer Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270404-kutahyaspor-adana-01-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270404-kutahyaspor-adana-01-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-SUMMARY:ADANA 01 | 2. Lig | K31 | ✈️ | Kütahyaspor 🇹🇷
-DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K31 | ✈️ | Kütahyas
+ por 🇹🇷
+DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270404-kutahyaspor-adana-01@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270404-kutahyaspor-adana-01@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Kütahyaspor - Adana 01 · TBD
-DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig
+DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig 
+ · Kırmızı Grup
 LOCATION:Dumlupınar Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270411-adana-01-k-rklarelispor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270411-adana-01-k-rklarelispor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:ADANA 01 | 2. Lig | K32 | 🏟️ | Kırklarelispor 🇹🇷
-DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K32 | 🏟️ | Kırklar
+ elispor 🇹🇷
+DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270411-adana-01-k-rklarelispor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270411-adana-01-k-rklarelispor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Adana 01 - Kırklarelispor · TBD
-DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig
+DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig 
+ · Kırmızı Grup
 LOCATION:Ali Hoşfikirer Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270418-iskenderunspor-adana-01-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270418-iskenderunspor-adana-01-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
-SUMMARY:ADANA 01 | 2. Lig | K33 | ✈️ | İskenderunspor 🇹🇷
-DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K33 | ✈️ | İskender
+ unspor 🇹🇷
+DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270418-iskenderunspor-adana-01@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270418-iskenderunspor-adana-01@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:İskenderunspor - Adana 01 · TBD
-DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig
+DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig 
+ · Kırmızı Grup
 LOCATION:Fuat Tosyalı Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270424-adana-01-beyoglu-yeni-cars-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270424-adana-01-beyoglu-yeni-cars-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:ADANA 01 | 2. Lig | K34 | 🏟️ | Beyoğlu Yeni Çarşı 🇹🇷
-DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig
+SUMMARY:ADANA 01 | TFF 2. Lig · Kırmızı Grup | K34 | 🏟️ | Beyoğlu
+  Yeni Çarşı 🇹🇷
+DESCRIPTION:Čas začetka čaka potrditev · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270424-adana-01-beyoglu-yeni-cars@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270424-adana-01-beyoglu-yeni-cars@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Adana 01 - Beyoğlu Yeni Çarşı · TBD
-DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig
+DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · TFF 2. Lig 
+ · Kırmızı Grup
 LOCATION:Ali Hoşfikirer Stadı
 END:VEVENT
 END:VCALENDAR

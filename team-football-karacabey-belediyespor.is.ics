@@ -4,79 +4,87 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Karacabey Belediyespor · Totes les competicions
-X-WR-CALDESC:Totes les competicions: 2. Lig\, Turkish Cup.
-X-SPORTCAL-COMBINED:lig2tr,turkishcup
+X-WR-CALDESC:Totes les competicions: TFF 2. Lig\, Turkish Cup.
+X-SPORTCAL-COMBINED:lig2trred,turkishcup
 BEGIN:VEVENT
-UID:lig2tr-20260906-karacabey-belediyespor-serikspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260906-karacabey-belediyespor-serikspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
-SUMMARY:KARACABEY | 2. Lig | U1 | 🏟️ | Serikspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: Karacabey M. Fehmi Gerçeker Stadı
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U1 | 🏟️ | Serikspo
+ r 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nLeikvangur: Karacabey M. Fehmi G
+ erçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260906-karacabey-belediyespor-serikspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260906-karacabey-belediyespor-serikspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Karacabey Belediyespor 1-1 Serikspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Karacabey M. Fehmi Gerçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260920-inegolspor-karacabey-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260920-inegolspor-karacabey-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
-SUMMARY:KARACABEY | 2. Lig | U3 | ✈️ | İnegölspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: İnegöl İlçe Stadyumu
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U3 | ✈️ | İnegöls
+ por 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nLeikvangur: İnegöl İlçe Stad
+ yumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260920-inegolspor-karacabey-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260920-inegolspor-karacabey-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:İnegölspor 0-1 Karacabey Belediyespor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:İnegöl İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260927-karacabey-belediyespor-ankaragucu-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260927-karacabey-belediyespor-ankaragucu-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
-SUMMARY:KARACABEY | 2. Lig | U4 | 🏟️ | Ankaragücü 🇹🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: Karacabey M. Fehmi Gerçeker Stadı
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U4 | 🏟️ | Ankarag
+ ücü 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nLeikvangur: Karacabey M. Fehmi G
+ erçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260927-karacabey-belediyespor-ankaragucu@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260927-karacabey-belediyespor-ankaragucu@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
 SUMMARY:Karacabey Belediyespor 1-4 Ankaragücü
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Karacabey M. Fehmi Gerçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261004-fethiyespor-karacabey-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261004-fethiyespor-karacabey-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
-SUMMARY:KARACABEY | 2. Lig | U5 | ✈️ | Fethiyespor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: Fethiye İlçe Stadyumu
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U5 | ✈️ | Fethiyesp
+ or 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nLeikvangur: Fethiye İlçe Stady
+ umu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261004-fethiyespor-karacabey-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261004-fethiyespor-karacabey-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:Fethiyespor 0-1 Karacabey Belediyespor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Fethiye İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261007-karacabey-belediyespor-galata-dia@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:KARACABEY | Tyrklandsbikarinn | Önnur umferð | 🏟️ | Galata 
@@ -86,7 +94,7 @@ DESCRIPTION:Upphaf leiks: 13:30 (Europe/Madrid) · Tyrklandsbikarinn\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261007-karacabey-belediyespor-galata@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261213T164635Z
 DTSTART:20261007T113000Z
 DTEND:20261007T131500Z
 SUMMARY:Karacabey Belediyespor 2-2 Galata
@@ -94,62 +102,67 @@ DESCRIPTION:Tyrklandsbikarinn
 LOCATION:Karacabey Mustafa Fehmi Gerçeker\, Bursa
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261011-karacabey-belediyespor-1461-trabzon-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261011-karacabey-belediyespor-1461-trabzon-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
-SUMMARY:KARACABEY | 2. Lig | U6 | 🏟️ | 1461 Trabzon 🇹🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: Karacabey M. Fehmi Gerçeker Stadı
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U6 | 🏟️ | 1461 Tra
+ bzon 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nLeikvangur: Karacabey M. Fehmi G
+ erçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261011-karacabey-belediyespor-1461-trabzon@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261011-karacabey-belediyespor-1461-trabzon@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Karacabey Belediyespor 2-2 1461 Trabzon
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Karacabey M. Fehmi Gerçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261018-adana-01-karacabey-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261018-adana-01-karacabey-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-SUMMARY:KARACABEY | 2. Lig | U7 | ✈️ | Adana 01 🇹🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: Ali Hoşfikirer Stadı
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U7 | ✈️ | Adana 01 
+ 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nLeikvangur: Ali Hoşfikirer Stad
+ ı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261018-adana-01-karacabey-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261018-adana-01-karacabey-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Adana 01 4-0 Karacabey Belediyespor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Ali Hoşfikirer Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261025-karacabey-belediyespor-kahramanmaras-istiklalspor-dia@s
- portcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261025-karacabey-belediyespor-kahramanmaras-istiklalspor-di
+ a@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
-SUMMARY:KARACABEY | 2. Lig | U8 | 🏟️ | Kahramanmaraş İstiklalspor 
- 🇹🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: Karacabey M. Fehmi Gerçeker Stadı
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U8 | 🏟️ | Kahraman
+ maraş İstiklalspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nLeikvangur: Karacabey M. Fehmi G
+ erçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261025-karacabey-belediyespor-kahramanmaras-istiklalspor@sport
- cal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261025-karacabey-belediyespor-kahramanmaras-istiklalspor@sp
+ ortcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Karacabey Belediyespor 3-1 Kahramanmaraş İstiklalspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Karacabey M. Fehmi Gerçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261028-menemen-karacabey-belediyespor-dia@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:KARACABEY | Tyrklandsbikarinn | Þriðja umferð | ✈️ | Menemen
@@ -159,7 +172,7 @@ DESCRIPTION:Upphaf leiks: 13:00 (Europe/Madrid) · Tyrklandsbikarinn\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261028-menemen-karacabey-belediyespor@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261213T164635Z
 DTSTART:20261028T120000Z
 DTEND:20261028T134500Z
 SUMMARY:Menemen 0-1 Karacabey Belediyespor
@@ -167,111 +180,122 @@ DESCRIPTION:Tyrklandsbikarinn
 LOCATION:Menemen İlçe\, Izmir
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261101-kutahyaspor-karacabey-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261101-kutahyaspor-karacabey-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
-SUMMARY:KARACABEY | 2. Lig | U9 | ✈️ | Kütahyaspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: Dumlupınar Stadyumu
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U9 | ✈️ | Kütahyas
+ por 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nLeikvangur: Dumlupınar Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261101-kutahyaspor-karacabey-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261101-kutahyaspor-karacabey-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Kütahyaspor 3-1 Karacabey Belediyespor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Dumlupınar Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261108-karacabey-belediyespor-k-rklarelispor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261108-karacabey-belediyespor-k-rklarelispor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
-SUMMARY:KARACABEY | 2. Lig | U10 | 🏟️ | Kırklarelispor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: Karacabey M. Fehmi Gerçeker Stadı
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U10 | 🏟️ | Kırkla
+ relispor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nLeikvangur: Karacabey M. Fehmi G
+ erçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261108-karacabey-belediyespor-k-rklarelispor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261108-karacabey-belediyespor-k-rklarelispor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Karacabey Belediyespor 1-1 Kırklarelispor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Karacabey M. Fehmi Gerçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261114-iskenderunspor-karacabey-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261114-iskenderunspor-karacabey-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
-SUMMARY:KARACABEY | 2. Lig | U11 | ✈️ | İskenderunspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: Fuat Tosyalı Stadyumu
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U11 | ✈️ | İskende
+ runspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nLeikvangur: Fuat Tosyalı Stadyu
+ mu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261114-iskenderunspor-karacabey-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261114-iskenderunspor-karacabey-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:İskenderunspor 0-1 Karacabey Belediyespor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Fuat Tosyalı Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261118-karacabey-belediyespor-beyoglu-yeni-cars-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261118-karacabey-belediyespor-beyoglu-yeni-cars-dia@sportca
+ l
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
-SUMMARY:KARACABEY | 2. Lig | U12 | 🏟️ | Beyoğlu Yeni Çarşı 🇹
- 🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: Karacabey M. Fehmi Gerçeker Stadı
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U12 | 🏟️ | Beyoğl
+ u Yeni Çarşı 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nLeikvangur: Karacabey M. Fehmi G
+ erçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261118-karacabey-belediyespor-beyoglu-yeni-cars@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261118-karacabey-belediyespor-beyoglu-yeni-cars@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Karacabey Belediyespor 0-3 Beyoğlu Yeni Çarşı
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Karacabey M. Fehmi Gerçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261122-erzincanspor-karacabey-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261122-erzincanspor-karacabey-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
-SUMMARY:KARACABEY | 2. Lig | U13 | ✈️ | Erzincanspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: Erzincan 13 Şubat Şehir Stadyumu
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U13 | ✈️ | Erzincan
+ spor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nLeikvangur: Erzincan 13 Şubat 
+ Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261122-erzincanspor-karacabey-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261122-erzincanspor-karacabey-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Erzincanspor 2-3 Karacabey Belediyespor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Erzincan 13 Şubat Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261129-karacabey-belediyespor-sakaryaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261129-karacabey-belediyespor-sakaryaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:KARACABEY | 2. Lig | U14 | 🏟️ | Sakaryaspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: Karacabey M. Fehmi Gerçeker Stadı
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U14 | 🏟️ | Sakarya
+ spor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nLeikvangur: Karacabey M. Fehmi G
+ erçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261129-karacabey-belediyespor-sakaryaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261129-karacabey-belediyespor-sakaryaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Karacabey Belediyespor 2-2 Sakaryaspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Karacabey M. Fehmi Gerçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261202-karacabey-belediyespor-corum-dia@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:KARACABEY | Tyrklandsbikarinn | Fjórða umferð | 🏟️ | Çorum
@@ -281,7 +305,7 @@ DESCRIPTION:Upphaf leiks: 13:30 (Europe/Madrid) · Tyrklandsbikarinn\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261202-karacabey-belediyespor-corum@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261213T164635Z
 DTSTART:20261202T123000Z
 DTEND:20261202T141500Z
 SUMMARY:Karacabey Belediyespor 0-3 Çorum
@@ -289,346 +313,365 @@ DESCRIPTION:Tyrklandsbikarinn
 LOCATION:Karacabey Mustafa Fehmi Gerçeker\, Bursa
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261206-52-orduspor-karacabey-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261206-52-orduspor-karacabey-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:KARACABEY | 2. Lig | U15 | ✈️ | 52 Orduspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nLeikvangur: 19 Eylül Stadyumu
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U15 | ✈️ | 52 Ordus
+ por 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nLeikvangur: 19 Eylül Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261206-52-orduspor-karacabey-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261206-52-orduspor-karacabey-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:52 Orduspor 1-1 Karacabey Belediyespor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:19 Eylül Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261213-karacabey-belediyespor-ankara-demirspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261213-karacabey-belediyespor-ankara-demirspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:KARACABEY | 2. Lig | U16 | 🏟️ | Ankara Demirspor 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U16 | 🏟️ | Ankara 
+ Demirspor 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261213-karacabey-belediyespor-ankara-demirspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261213-karacabey-belediyespor-ankara-demirspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Karacabey Belediyespor - Ankara Demirspor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Kırmızı Grup
 LOCATION:Karacabey M. Fehmi Gerçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261220-12-bingolspor-karacabey-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261220-12-bingolspor-karacabey-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:KARACABEY | 2. Lig | U17 | ✈️ | 12 Bingölspor 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U17 | ✈️ | 12 Bing
+ ölspor 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261220-12-bingolspor-karacabey-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261220-12-bingolspor-karacabey-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:12 Bingölspor - Karacabey Belediyespor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270117-serikspor-karacabey-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270117-serikspor-karacabey-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:KARACABEY | 2. Lig | U18 | ✈️ | Serikspor 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U18 | ✈️ | Serikspo
+ r 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270117-serikspor-karacabey-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270117-serikspor-karacabey-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Serikspor - Karacabey Belediyespor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Kırmızı Grup
 LOCATION:Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270131-karacabey-belediyespor-inegolspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270131-karacabey-belediyespor-inegolspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:KARACABEY | 2. Lig | U20 | 🏟️ | İnegölspor 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U20 | 🏟️ | İnegö
+ lspor 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270131-karacabey-belediyespor-inegolspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270131-karacabey-belediyespor-inegolspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Karacabey Belediyespor - İnegölspor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Kırmızı Grup
 LOCATION:Karacabey M. Fehmi Gerçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270207-ankaragucu-karacabey-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270207-ankaragucu-karacabey-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-SUMMARY:KARACABEY | 2. Lig | U21 | ✈️ | Ankaragücü 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U21 | ✈️ | Ankarag
+ ücü 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270207-ankaragucu-karacabey-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270207-ankaragucu-karacabey-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Ankaragücü - Karacabey Belediyespor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Kırmızı Grup
 LOCATION:Eryaman Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270214-karacabey-belediyespor-fethiyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270214-karacabey-belediyespor-fethiyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:KARACABEY | 2. Lig | U22 | 🏟️ | Fethiyespor 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U22 | 🏟️ | Fethiye
+ spor 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270214-karacabey-belediyespor-fethiyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270214-karacabey-belediyespor-fethiyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Karacabey Belediyespor - Fethiyespor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Kırmızı Grup
 LOCATION:Karacabey M. Fehmi Gerçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270220-1461-trabzon-karacabey-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270220-1461-trabzon-karacabey-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:KARACABEY | 2. Lig | U23 | ✈️ | 1461 Trabzon 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U23 | ✈️ | 1461 Tra
+ bzon 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270220-1461-trabzon-karacabey-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270220-1461-trabzon-karacabey-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:1461 Trabzon - Karacabey Belediyespor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Kırmızı Grup
 LOCATION:Yavuz Selim Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270224-karacabey-belediyespor-adana-01-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270224-karacabey-belediyespor-adana-01-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-SUMMARY:KARACABEY | 2. Lig | U24 | 🏟️ | Adana 01 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U24 | 🏟️ | Adana 0
+ 1 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270224-karacabey-belediyespor-adana-01@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270224-karacabey-belediyespor-adana-01@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Karacabey Belediyespor - Adana 01 · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Kırmızı Grup
 LOCATION:Karacabey M. Fehmi Gerçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270228-kahramanmaras-istiklalspor-karacabey-belediyespor-dia@s
- portcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270228-kahramanmaras-istiklalspor-karacabey-belediyespor-di
+ a@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
-SUMMARY:KARACABEY | 2. Lig | U25 | ✈️ | Kahramanmaraş İstiklalspor 
- 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U25 | ✈️ | Kahraman
+ maraş İstiklalspor 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270228-kahramanmaras-istiklalspor-karacabey-belediyespor@sport
- cal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270228-kahramanmaras-istiklalspor-karacabey-belediyespor@sp
+ ortcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Kahramanmaraş İstiklalspor - Karacabey Belediyespor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Kırmızı Grup
 LOCATION:Merkez Spor Kompleksi Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270307-karacabey-belediyespor-kutahyaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270307-karacabey-belediyespor-kutahyaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:KARACABEY | 2. Lig | U26 | 🏟️ | Kütahyaspor 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U26 | 🏟️ | Kütahy
+ aspor 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270307-karacabey-belediyespor-kutahyaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270307-karacabey-belediyespor-kutahyaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Karacabey Belediyespor - Kütahyaspor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Kırmızı Grup
 LOCATION:Karacabey M. Fehmi Gerçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270314-k-rklarelispor-karacabey-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270314-k-rklarelispor-karacabey-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:KARACABEY | 2. Lig | U27 | ✈️ | Kırklarelispor 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U27 | ✈️ | Kırklar
+ elispor 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270314-k-rklarelispor-karacabey-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270314-k-rklarelispor-karacabey-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Kırklarelispor - Karacabey Belediyespor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Kırmızı Grup
 LOCATION:Kırklareli Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270320-karacabey-belediyespor-iskenderunspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270320-karacabey-belediyespor-iskenderunspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:KARACABEY | 2. Lig | U28 | 🏟️ | İskenderunspor 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U28 | 🏟️ | İskend
+ erunspor 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270320-karacabey-belediyespor-iskenderunspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270320-karacabey-belediyespor-iskenderunspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Karacabey Belediyespor - İskenderunspor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Kırmızı Grup
 LOCATION:Karacabey M. Fehmi Gerçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270324-beyoglu-yeni-cars-karacabey-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270324-beyoglu-yeni-cars-karacabey-belediyespor-dia@sportca
+ l
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
-SUMMARY:KARACABEY | 2. Lig | U29 | ✈️ | Beyoğlu Yeni Çarşı 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U29 | ✈️ | Beyoğlu
+  Yeni Çarşı 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270324-beyoglu-yeni-cars-karacabey-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270324-beyoglu-yeni-cars-karacabey-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Beyoğlu Yeni Çarşı - Karacabey Belediyespor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Kırmızı Grup
 LOCATION:Bayrampaşa Çetin Emeç Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270328-karacabey-belediyespor-erzincanspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270328-karacabey-belediyespor-erzincanspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
-SUMMARY:KARACABEY | 2. Lig | U30 | 🏟️ | Erzincanspor 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U30 | 🏟️ | Erzinca
+ nspor 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270328-karacabey-belediyespor-erzincanspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270328-karacabey-belediyespor-erzincanspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Karacabey Belediyespor - Erzincanspor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Kırmızı Grup
 LOCATION:Karacabey M. Fehmi Gerçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270404-sakaryaspor-karacabey-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270404-sakaryaspor-karacabey-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-SUMMARY:KARACABEY | 2. Lig | U31 | ✈️ | Sakaryaspor 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U31 | ✈️ | Sakaryas
+ por 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270404-sakaryaspor-karacabey-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270404-sakaryaspor-karacabey-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Sakaryaspor - Karacabey Belediyespor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Kırmızı Grup
 LOCATION:Sakarya Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270411-karacabey-belediyespor-52-orduspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270411-karacabey-belediyespor-52-orduspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:KARACABEY | 2. Lig | U32 | 🏟️ | 52 Orduspor 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U32 | 🏟️ | 52 Ordu
+ spor 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270411-karacabey-belediyespor-52-orduspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270411-karacabey-belediyespor-52-orduspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Karacabey Belediyespor - 52 Orduspor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Kırmızı Grup
 LOCATION:Karacabey M. Fehmi Gerçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270418-ankara-demirspor-karacabey-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270418-ankara-demirspor-karacabey-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
-SUMMARY:KARACABEY | 2. Lig | U33 | ✈️ | Ankara Demirspor 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U33 | ✈️ | Ankara D
+ emirspor 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270418-ankara-demirspor-karacabey-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270418-ankara-demirspor-karacabey-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Ankara Demirspor - Karacabey Belediyespor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Kırmızı Grup
 LOCATION:TCDD Ankara Demirspor Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270424-karacabey-belediyespor-12-bingolspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270424-karacabey-belediyespor-12-bingolspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:KARACABEY | 2. Lig | U34 | 🏟️ | 12 Bingölspor 🇹🇷
-DESCRIPTION:Tími óstaðfestur · TFF 2. Lig
+SUMMARY:KARACABEY | TFF 2. Lig · Kırmızı Grup | U34 | 🏟️ | 12 Bing
+ ölspor 🇹🇷
+DESCRIPTION:Tími óstaðfestur · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270424-karacabey-belediyespor-12-bingolspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270424-karacabey-belediyespor-12-bingolspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Karacabey Belediyespor - 12 Bingölspor · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · TF
- F 2. Lig
+ F 2. Lig · Kırmızı Grup
 LOCATION:Karacabey M. Fehmi Gerçeker Stadı
 END:VEVENT
 END:VCALENDAR

@@ -4,96 +4,102 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Serikspor · Totes les competicions
-X-WR-CALDESC:Totes les competicions: 2. Lig\, Turkish Cup.
-X-SPORTCAL-COMBINED:lig2tr,turkishcup
+X-WR-CALDESC:Totes les competicions: TFF 2. Lig\, Turkish Cup.
+X-SPORTCAL-COMBINED:lig2trred,turkishcup
 BEGIN:VEVENT
-UID:lig2tr-20260906-karacabey-belediyespor-serikspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260906-karacabey-belediyespor-serikspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
-SUMMARY:SERIKSPOR | 2. Lig | B1 | ✈️ | Karacabey Belediyespor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaid: Karacabey M. Fehmi Gerçeker Stadı
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B1 | ✈️ | Karacabey
+  Belediyespor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: Karacabey M. Fehmi Gerçe
+ ker Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260906-karacabey-belediyespor-serikspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260906-karacabey-belediyespor-serikspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Karacabey Belediyespor 1-1 Serikspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Karacabey M. Fehmi Gerçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260913-serikspor-inegolspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260913-serikspor-inegolspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
-SUMMARY:SERIKSPOR | 2. Lig | B2 | 🏟️ | İnegölspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaid: Serik İsmail Oğan
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B2 | 🏟️ | İnegöl
+ spor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260913-serikspor-inegolspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260913-serikspor-inegolspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Serikspor 2-1 İnegölspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260920-ankaragucu-serikspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260920-ankaragucu-serikspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
-SUMMARY:SERIKSPOR | 2. Lig | B3 | ✈️ | Ankaragücü 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaid: Eryaman Stadyumu
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B3 | ✈️ | Ankaragü
+ cü 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: Eryaman Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260920-ankaragucu-serikspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260920-ankaragucu-serikspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Ankaragücü 1-1 Serikspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Eryaman Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260927-serikspor-fethiyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260927-serikspor-fethiyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
-SUMMARY:SERIKSPOR | 2. Lig | B4 | 🏟️ | Fethiyespor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaid: Serik İsmail Oğan
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B4 | 🏟️ | Fethiyes
+ por 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260927-serikspor-fethiyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260927-serikspor-fethiyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
 SUMMARY:Serikspor 0-1 Fethiyespor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261004-1461-trabzon-serikspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261004-1461-trabzon-serikspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
-SUMMARY:SERIKSPOR | 2. Lig | B5 | ✈️ | 1461 Trabzon 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaid: Yavuz Selim Stadyumu
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B5 | ✈️ | 1461 Trab
+ zon 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: Yavuz Selim Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261004-1461-trabzon-serikspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261004-1461-trabzon-serikspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:1461 Trabzon 4-1 Serikspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Yavuz Selim Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261008-denizli-idman-yurdu-1959-serikspor-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261008
 DTEND;VALUE=DATE:20261009
 SUMMARY:SERIKSPOR | Corn na Tuirce | Dara babhta | ✈️ | Denizli İdman 
@@ -103,7 +109,7 @@ DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na Tuirce\nStai
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261008-denizli-idman-yurdu-1959-serikspor@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART:20261008T140000Z
 DTEND:20261008T154500Z
 SUMMARY:Denizli İdman Yurdu 1959 0-1 Serikspor
@@ -111,60 +117,63 @@ DESCRIPTION:Corn na Tuirce
 LOCATION:Denizli Atatürk\, Denizli
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261011-serikspor-adana-01-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261011-serikspor-adana-01-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
-SUMMARY:SERIKSPOR | 2. Lig | B6 | 🏟️ | Adana 01 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaid: Serik İsmail Oğan
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B6 | 🏟️ | Adana 01
+  🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261011-serikspor-adana-01@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261011-serikspor-adana-01@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Serikspor 0-1 Adana 01
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261018-kahramanmaras-istiklalspor-serikspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261018-kahramanmaras-istiklalspor-serikspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-SUMMARY:SERIKSPOR | 2. Lig | B7 | ✈️ | Kahramanmaraş İstiklalspor 
- 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaid: Merkez Spor Kompleksi Stadyumu
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B7 | ✈️ | Kahramanm
+ araş İstiklalspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: Merkez Spor Kompleksi Sta
+ dyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261018-kahramanmaras-istiklalspor-serikspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261018-kahramanmaras-istiklalspor-serikspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Kahramanmaraş İstiklalspor 4-1 Serikspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Merkez Spor Kompleksi Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261025-serikspor-kutahyaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261025-serikspor-kutahyaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
-SUMMARY:SERIKSPOR | 2. Lig | B8 | 🏟️ | Kütahyaspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaid: Serik İsmail Oğan
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B8 | 🏟️ | Kütahya
+ spor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261025-serikspor-kutahyaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261025-serikspor-kutahyaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Serikspor 0-2 Kütahyaspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261028-serikspor-hakkari-zapspor-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:SERIKSPOR | Corn na Tuirce | Tríú babhta | 🏟️ | Hakkari Zaps
@@ -174,7 +183,7 @@ DESCRIPTION:Tús an chluiche: 11:30 (Europe/Madrid) · Corn na Tuirce\nStai
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261028-serikspor-hakkari-zapspor@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART:20261028T103000Z
 DTEND:20261028T121500Z
 SUMMARY:Serikspor 1-1 Hakkari Zapspor
@@ -182,110 +191,118 @@ DESCRIPTION:Corn na Tuirce
 LOCATION:Serik İsmail Ogan\, Antalya
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261101-k-rklarelispor-serikspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261101-k-rklarelispor-serikspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
-SUMMARY:SERIKSPOR | 2. Lig | B9 | ✈️ | Kırklarelispor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaid: Kırklareli Atatürk Stadyumu
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B9 | ✈️ | Kırklare
+ lispor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: Kırklareli Atatürk Stad
+ yumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261101-k-rklarelispor-serikspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261101-k-rklarelispor-serikspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Kırklarelispor 0-3 Serikspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Kırklareli Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261108-serikspor-iskenderunspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261108-serikspor-iskenderunspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
-SUMMARY:SERIKSPOR | 2. Lig | B10 | 🏟️ | İskenderunspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaid: Serik İsmail Oğan
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B10 | 🏟️ | İskend
+ erunspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261108-serikspor-iskenderunspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261108-serikspor-iskenderunspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Serikspor 1-1 İskenderunspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261114-beyoglu-yeni-cars-serikspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261114-beyoglu-yeni-cars-serikspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
-SUMMARY:SERIKSPOR | 2. Lig | B11 | ✈️ | Beyoğlu Yeni Çarşı 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaid: Bayrampaşa Çetin Emeç Stadyumu
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B11 | ✈️ | Beyoğlu
+  Yeni Çarşı 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: Bayrampaşa Çetin Emeç 
+ Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261114-beyoglu-yeni-cars-serikspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261114-beyoglu-yeni-cars-serikspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Beyoğlu Yeni Çarşı 1-1 Serikspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Bayrampaşa Çetin Emeç Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261118-serikspor-erzincanspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261118-serikspor-erzincanspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
-SUMMARY:SERIKSPOR | 2. Lig | B12 | 🏟️ | Erzincanspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaid: Serik İsmail Oğan
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B12 | 🏟️ | Erzinca
+ nspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261118-serikspor-erzincanspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261118-serikspor-erzincanspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Serikspor 0-1 Erzincanspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261122-sakaryaspor-serikspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261122-sakaryaspor-serikspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
-SUMMARY:SERIKSPOR | 2. Lig | B13 | ✈️ | Sakaryaspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaid: Sakarya Atatürk Stadyumu
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B13 | ✈️ | Sakaryas
+ por 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: Sakarya Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261122-sakaryaspor-serikspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261122-sakaryaspor-serikspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Sakaryaspor 4-0 Serikspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Sakarya Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261129-serikspor-52-orduspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261129-serikspor-52-orduspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:SERIKSPOR | 2. Lig | B14 | 🏟️ | 52 Orduspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaid: Serik İsmail Oğan
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B14 | 🏟️ | 52 Ordu
+ spor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261129-serikspor-52-orduspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261129-serikspor-52-orduspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Serikspor 1-3 52 Orduspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261202-kocaelispor-serikspor-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:SERIKSPOR | Corn na Tuirce | Ceathrú babhta | ✈️ | Kocaelispor
@@ -295,7 +312,7 @@ DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na Tuirce\nStai
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261202-kocaelispor-serikspor@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART:20261202T150000Z
 DTEND:20261202T164500Z
 SUMMARY:Kocaelispor 5-0 Serikspor
@@ -303,328 +320,344 @@ DESCRIPTION:Corn na Tuirce
 LOCATION:Kocaeli\, Kocaeli
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261206-ankara-demirspor-serikspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261206-ankara-demirspor-serikspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:SERIKSPOR | 2. Lig | B15 | ✈️ | Ankara Demirspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaid: TCDD Ankara Demirspor Stadyumu
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B15 | ✈️ | Ankara D
+ emirspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: TCDD Ankara Demirspor Sta
+ dyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261206-ankara-demirspor-serikspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261206-ankara-demirspor-serikspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Ankara Demirspor 1-0 Serikspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:TCDD Ankara Demirspor Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261213-serikspor-12-bingolspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261213-serikspor-12-bingolspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:SERIKSPOR | 2. Lig | B16 | 🏟️ | 12 Bingölspor 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B16 | 🏟️ | 12 Bing
+ ölspor 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261213-serikspor-12-bingolspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261213-serikspor-12-bingolspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Serikspor - 12 Bingölspor · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270117-serikspor-karacabey-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270117-serikspor-karacabey-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:SERIKSPOR | 2. Lig | B18 | 🏟️ | Karacabey Belediyespor 🇹
- 🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B18 | 🏟️ | Karacab
+ ey Belediyespor 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270117-serikspor-karacabey-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270117-serikspor-karacabey-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Serikspor - Karacabey Belediyespor · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270124-inegolspor-serikspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270124-inegolspor-serikspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:SERIKSPOR | 2. Lig | B19 | ✈️ | İnegölspor 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B19 | ✈️ | İnegöl
+ spor 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270124-inegolspor-serikspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270124-inegolspor-serikspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:İnegölspor - Serikspor · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:İnegöl İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270131-serikspor-ankaragucu-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270131-serikspor-ankaragucu-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:SERIKSPOR | 2. Lig | B20 | 🏟️ | Ankaragücü 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B20 | 🏟️ | Ankarag
+ ücü 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270131-serikspor-ankaragucu@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270131-serikspor-ankaragucu@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Serikspor - Ankaragücü · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270207-fethiyespor-serikspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270207-fethiyespor-serikspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-SUMMARY:SERIKSPOR | 2. Lig | B21 | ✈️ | Fethiyespor 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B21 | ✈️ | Fethiyes
+ por 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270207-fethiyespor-serikspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270207-fethiyespor-serikspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Fethiyespor - Serikspor · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Fethiye İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270214-serikspor-1461-trabzon-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270214-serikspor-1461-trabzon-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:SERIKSPOR | 2. Lig | B22 | 🏟️ | 1461 Trabzon 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B22 | 🏟️ | 1461 Tr
+ abzon 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270214-serikspor-1461-trabzon@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270214-serikspor-1461-trabzon@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Serikspor - 1461 Trabzon · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270220-adana-01-serikspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270220-adana-01-serikspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:SERIKSPOR | 2. Lig | B23 | ✈️ | Adana 01 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B23 | ✈️ | Adana 01
+  🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270220-adana-01-serikspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270220-adana-01-serikspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Adana 01 - Serikspor · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Ali Hoşfikirer Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270224-serikspor-kahramanmaras-istiklalspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270224-serikspor-kahramanmaras-istiklalspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-SUMMARY:SERIKSPOR | 2. Lig | B24 | 🏟️ | Kahramanmaraş İstiklalspor 
- 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B24 | 🏟️ | Kahrama
+ nmaraş İstiklalspor 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270224-serikspor-kahramanmaras-istiklalspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270224-serikspor-kahramanmaras-istiklalspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Serikspor - Kahramanmaraş İstiklalspor · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270228-kutahyaspor-serikspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270228-kutahyaspor-serikspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
-SUMMARY:SERIKSPOR | 2. Lig | B25 | ✈️ | Kütahyaspor 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B25 | ✈️ | Kütahya
+ spor 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270228-kutahyaspor-serikspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270228-kutahyaspor-serikspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Kütahyaspor - Serikspor · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Dumlupınar Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270307-serikspor-k-rklarelispor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270307-serikspor-k-rklarelispor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:SERIKSPOR | 2. Lig | B26 | 🏟️ | Kırklarelispor 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B26 | 🏟️ | Kırkla
+ relispor 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270307-serikspor-k-rklarelispor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270307-serikspor-k-rklarelispor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Serikspor - Kırklarelispor · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270314-iskenderunspor-serikspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270314-iskenderunspor-serikspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:SERIKSPOR | 2. Lig | B27 | ✈️ | İskenderunspor 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B27 | ✈️ | İskende
+ runspor 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270314-iskenderunspor-serikspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270314-iskenderunspor-serikspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:İskenderunspor - Serikspor · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Fuat Tosyalı Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270320-serikspor-beyoglu-yeni-cars-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270320-serikspor-beyoglu-yeni-cars-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:SERIKSPOR | 2. Lig | B28 | 🏟️ | Beyoğlu Yeni Çarşı 🇹
- 🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B28 | 🏟️ | Beyoğl
+ u Yeni Çarşı 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270320-serikspor-beyoglu-yeni-cars@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270320-serikspor-beyoglu-yeni-cars@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Serikspor - Beyoğlu Yeni Çarşı · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270324-erzincanspor-serikspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270324-erzincanspor-serikspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
-SUMMARY:SERIKSPOR | 2. Lig | B29 | ✈️ | Erzincanspor 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B29 | ✈️ | Erzincan
+ spor 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270324-erzincanspor-serikspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270324-erzincanspor-serikspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Erzincanspor - Serikspor · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Erzincan 13 Şubat Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270328-serikspor-sakaryaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270328-serikspor-sakaryaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
-SUMMARY:SERIKSPOR | 2. Lig | B30 | 🏟️ | Sakaryaspor 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B30 | 🏟️ | Sakarya
+ spor 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270328-serikspor-sakaryaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270328-serikspor-sakaryaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Serikspor - Sakaryaspor · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270404-52-orduspor-serikspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270404-52-orduspor-serikspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-SUMMARY:SERIKSPOR | 2. Lig | B31 | ✈️ | 52 Orduspor 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B31 | ✈️ | 52 Ordus
+ por 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270404-52-orduspor-serikspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270404-52-orduspor-serikspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:52 Orduspor - Serikspor · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:19 Eylül Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270411-serikspor-ankara-demirspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270411-serikspor-ankara-demirspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:SERIKSPOR | 2. Lig | B32 | 🏟️ | Ankara Demirspor 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B32 | 🏟️ | Ankara 
+ Demirspor 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270411-serikspor-ankara-demirspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270411-serikspor-ankara-demirspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Serikspor - Ankara Demirspor · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270418-12-bingolspor-serikspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270418-12-bingolspor-serikspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
-SUMMARY:SERIKSPOR | 2. Lig | B33 | ✈️ | 12 Bingölspor 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:SERIKSPOR | TFF 2. Lig · Kırmızı Grup | B33 | ✈️ | 12 Bing
+ ölspor 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270418-12-bingolspor-serikspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270418-12-bingolspor-serikspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:12 Bingölspor - Serikspor · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 END:VCALENDAR

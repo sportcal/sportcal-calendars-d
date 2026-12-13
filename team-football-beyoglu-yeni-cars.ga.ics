@@ -4,132 +4,145 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Beyoğlu Yeni Çarşı · Totes les competicions
-X-WR-CALDESC:Totes les competicions: 2. Lig\, Turkish Cup.
-X-SPORTCAL-COMBINED:lig2tr,turkishcup
+X-WR-CALDESC:Totes les competicions: TFF 2. Lig\, Turkish Cup.
+X-SPORTCAL-COMBINED:lig2trred,turkishcup
 BEGIN:VEVENT
-UID:lig2tr-20260906-kahramanmaras-istiklalspor-beyoglu-yeni-cars-dia@sportc
- al
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260906-kahramanmaras-istiklalspor-beyoglu-yeni-cars-dia@spo
+ rtcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
-SUMMARY:YENI ÇARŞI | 2. Lig | B1 | ✈️ | Kahramanmaraş İstiklalspor 
- 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaid: Merkez Spor Kompleksi Stadyumu
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B1 | ✈️ | Kahram
+ anmaraş İstiklalspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: Merkez Spor Kompleksi Sta
+ dyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260906-kahramanmaras-istiklalspor-beyoglu-yeni-cars@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260906-kahramanmaras-istiklalspor-beyoglu-yeni-cars@sportca
+ l
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Kahramanmaraş İstiklalspor 0-0 Beyoğlu Yeni Çarşı
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Merkez Spor Kompleksi Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260913-beyoglu-yeni-cars-kutahyaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260913-beyoglu-yeni-cars-kutahyaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
-SUMMARY:YENI ÇARŞI | 2. Lig | B2 | 🏟️ | Kütahyaspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaid: Bayrampaşa Çetin Emeç Stadyumu
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B2 | 🏟️ | Küta
+ hyaspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: Bayrampaşa Çetin Emeç 
+ Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260913-beyoglu-yeni-cars-kutahyaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260913-beyoglu-yeni-cars-kutahyaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Beyoğlu Yeni Çarşı 2-1 Kütahyaspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Bayrampaşa Çetin Emeç Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260920-k-rklarelispor-beyoglu-yeni-cars-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260920-k-rklarelispor-beyoglu-yeni-cars-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
-SUMMARY:YENI ÇARŞI | 2. Lig | B3 | ✈️ | Kırklarelispor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaid: Kırklareli Atatürk Stadyumu
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B3 | ✈️ | Kırkl
+ arelispor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: Kırklareli Atatürk Stad
+ yumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260920-k-rklarelispor-beyoglu-yeni-cars@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260920-k-rklarelispor-beyoglu-yeni-cars@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Kırklarelispor 1-2 Beyoğlu Yeni Çarşı
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Kırklareli Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260927-beyoglu-yeni-cars-iskenderunspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260927-beyoglu-yeni-cars-iskenderunspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
-SUMMARY:YENI ÇARŞI | 2. Lig | B4 | 🏟️ | İskenderunspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaid: Bayrampaşa Çetin Emeç Stadyumu
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B4 | 🏟️ | İske
+ nderunspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: Bayrampaşa Çetin Emeç 
+ Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260927-beyoglu-yeni-cars-iskenderunspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260927-beyoglu-yeni-cars-iskenderunspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
 SUMMARY:Beyoğlu Yeni Çarşı 5-0 İskenderunspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Bayrampaşa Çetin Emeç Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261011-erzincanspor-beyoglu-yeni-cars-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261011-erzincanspor-beyoglu-yeni-cars-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
-SUMMARY:YENI ÇARŞI | 2. Lig | B6 | ✈️ | Erzincanspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaid: Erzincan 13 Şubat Şehir Stadyumu
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B6 | ✈️ | Erzinc
+ anspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: Erzincan 13 Şubat Şehir
+  Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261011-erzincanspor-beyoglu-yeni-cars@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261011-erzincanspor-beyoglu-yeni-cars@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Erzincanspor 3-1 Beyoğlu Yeni Çarşı
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Erzincan 13 Şubat Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261018-beyoglu-yeni-cars-sakaryaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261018-beyoglu-yeni-cars-sakaryaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-SUMMARY:YENI ÇARŞI | 2. Lig | B7 | 🏟️ | Sakaryaspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaid: Bayrampaşa Çetin Emeç Stadyumu
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B7 | 🏟️ | Sakar
+ yaspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: Bayrampaşa Çetin Emeç 
+ Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261018-beyoglu-yeni-cars-sakaryaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261018-beyoglu-yeni-cars-sakaryaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Beyoğlu Yeni Çarşı 1-2 Sakaryaspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Bayrampaşa Çetin Emeç Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261025-52-orduspor-beyoglu-yeni-cars-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261025-52-orduspor-beyoglu-yeni-cars-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
-SUMMARY:YENI ÇARŞI | 2. Lig | B8 | ✈️ | 52 Orduspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaid: 19 Eylül Stadyumu
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B8 | ✈️ | 52 Ord
+ uspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: 19 Eylül Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261025-52-orduspor-beyoglu-yeni-cars@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261025-52-orduspor-beyoglu-yeni-cars@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:52 Orduspor 5-4 Beyoğlu Yeni Çarşı
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:19 Eylül Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261028-silivrispor-beyoglu-yeni-cars-dia@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:YENI ÇARŞI | Corn na Tuirce | Tríú babhta | ✈️ | Silivrispo
@@ -139,7 +152,7 @@ DESCRIPTION:Tús an chluiche: 11:30 (Europe/Madrid) · Corn na Tuirce\nStai
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261028-silivrispor-beyoglu-yeni-cars@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261213T164635Z
 DTSTART:20261028T103000Z
 DTEND:20261028T121500Z
 SUMMARY:Silivrispor 3-2 Beyoğlu Yeni Çarşı
@@ -147,449 +160,479 @@ DESCRIPTION:Corn na Tuirce
 LOCATION:Silivri Müjdat Gürsu\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261101-beyoglu-yeni-cars-ankara-demirspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261101-beyoglu-yeni-cars-ankara-demirspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
-SUMMARY:YENI ÇARŞI | 2. Lig | B9 | 🏟️ | Ankara Demirspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaid: Bayrampaşa Çetin Emeç Stadyumu
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B9 | 🏟️ | Ankar
+ a Demirspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: Bayrampaşa Çetin Emeç 
+ Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261101-beyoglu-yeni-cars-ankara-demirspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261101-beyoglu-yeni-cars-ankara-demirspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Beyoğlu Yeni Çarşı 1-1 Ankara Demirspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Bayrampaşa Çetin Emeç Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261108-12-bingolspor-beyoglu-yeni-cars-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261108-12-bingolspor-beyoglu-yeni-cars-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
-SUMMARY:YENI ÇARŞI | 2. Lig | B10 | ✈️ | 12 Bingölspor 🇹🇷
-DESCRIPTION:TFF 2. Lig
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B10 | ✈️ | 12 Bi
+ ngölspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261108-12-bingolspor-beyoglu-yeni-cars@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261108-12-bingolspor-beyoglu-yeni-cars@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:12 Bingölspor 0-2 Beyoğlu Yeni Çarşı
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261114-beyoglu-yeni-cars-serikspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261114-beyoglu-yeni-cars-serikspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
-SUMMARY:YENI ÇARŞI | 2. Lig | B11 | 🏟️ | Serikspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaid: Bayrampaşa Çetin Emeç Stadyumu
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B11 | 🏟️ | Seri
+ kspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: Bayrampaşa Çetin Emeç 
+ Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261114-beyoglu-yeni-cars-serikspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261114-beyoglu-yeni-cars-serikspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Beyoğlu Yeni Çarşı 1-1 Serikspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Bayrampaşa Çetin Emeç Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261118-karacabey-belediyespor-beyoglu-yeni-cars-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261118-karacabey-belediyespor-beyoglu-yeni-cars-dia@sportca
+ l
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
-SUMMARY:YENI ÇARŞI | 2. Lig | B12 | ✈️ | Karacabey Belediyespor 🇹
- 🇷
-DESCRIPTION:TFF 2. Lig\nStaid: Karacabey M. Fehmi Gerçeker Stadı
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B12 | ✈️ | Karac
+ abey Belediyespor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: Karacabey M. Fehmi Gerçe
+ ker Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261118-karacabey-belediyespor-beyoglu-yeni-cars@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261118-karacabey-belediyespor-beyoglu-yeni-cars@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Karacabey Belediyespor 0-3 Beyoğlu Yeni Çarşı
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Karacabey M. Fehmi Gerçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261122-beyoglu-yeni-cars-inegolspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261122-beyoglu-yeni-cars-inegolspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
-SUMMARY:YENI ÇARŞI | 2. Lig | B13 | 🏟️ | İnegölspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaid: Bayrampaşa Çetin Emeç Stadyumu
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B13 | 🏟️ | İne
+ gölspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: Bayrampaşa Çetin Emeç 
+ Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261122-beyoglu-yeni-cars-inegolspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261122-beyoglu-yeni-cars-inegolspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Beyoğlu Yeni Çarşı 4-0 İnegölspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Bayrampaşa Çetin Emeç Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261129-ankaragucu-beyoglu-yeni-cars-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261129-ankaragucu-beyoglu-yeni-cars-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:YENI ÇARŞI | 2. Lig | B14 | ✈️ | Ankaragücü 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaid: Eryaman Stadyumu
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B14 | ✈️ | Ankar
+ agücü 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: Eryaman Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261129-ankaragucu-beyoglu-yeni-cars@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261129-ankaragucu-beyoglu-yeni-cars@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Ankaragücü 2-5 Beyoğlu Yeni Çarşı
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Eryaman Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261206-beyoglu-yeni-cars-fethiyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261206-beyoglu-yeni-cars-fethiyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:YENI ÇARŞI | 2. Lig | B15 | 🏟️ | Fethiyespor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaid: Bayrampaşa Çetin Emeç Stadyumu
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B15 | 🏟️ | Feth
+ iyespor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaid: Bayrampaşa Çetin Emeç 
+ Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261206-beyoglu-yeni-cars-fethiyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261206-beyoglu-yeni-cars-fethiyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Beyoğlu Yeni Çarşı 1-0 Fethiyespor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Bayrampaşa Çetin Emeç Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261213-1461-trabzon-beyoglu-yeni-cars-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261213-1461-trabzon-beyoglu-yeni-cars-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:YENI ÇARŞI | 2. Lig | B16 | ✈️ | 1461 Trabzon 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B16 | ✈️ | 1461 
+ Trabzon 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261213-1461-trabzon-beyoglu-yeni-cars@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261213-1461-trabzon-beyoglu-yeni-cars@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:1461 Trabzon - Beyoğlu Yeni Çarşı · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Yavuz Selim Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261220-beyoglu-yeni-cars-adana-01-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261220-beyoglu-yeni-cars-adana-01-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:YENI ÇARŞI | 2. Lig | B17 | 🏟️ | Adana 01 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B17 | 🏟️ | Adan
+ a 01 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261220-beyoglu-yeni-cars-adana-01@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261220-beyoglu-yeni-cars-adana-01@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Beyoğlu Yeni Çarşı - Adana 01 · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Bayrampaşa Çetin Emeç Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270117-beyoglu-yeni-cars-kahramanmaras-istiklalspor-dia@sportc
- al
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270117-beyoglu-yeni-cars-kahramanmaras-istiklalspor-dia@spo
+ rtcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:YENI ÇARŞI | 2. Lig | B18 | 🏟️ | Kahramanmaraş İstiklalspo
- r 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B18 | 🏟️ | Kahr
+ amanmaraş İstiklalspor 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270117-beyoglu-yeni-cars-kahramanmaras-istiklalspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270117-beyoglu-yeni-cars-kahramanmaras-istiklalspor@sportca
+ l
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Beyoğlu Yeni Çarşı - Kahramanmaraş İstiklalspor · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Bayrampaşa Çetin Emeç Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270124-kutahyaspor-beyoglu-yeni-cars-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270124-kutahyaspor-beyoglu-yeni-cars-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:YENI ÇARŞI | 2. Lig | B19 | ✈️ | Kütahyaspor 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B19 | ✈️ | Küta
+ hyaspor 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270124-kutahyaspor-beyoglu-yeni-cars@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270124-kutahyaspor-beyoglu-yeni-cars@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Kütahyaspor - Beyoğlu Yeni Çarşı · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Dumlupınar Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270131-beyoglu-yeni-cars-k-rklarelispor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270131-beyoglu-yeni-cars-k-rklarelispor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:YENI ÇARŞI | 2. Lig | B20 | 🏟️ | Kırklarelispor 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B20 | 🏟️ | Kır
+ klarelispor 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270131-beyoglu-yeni-cars-k-rklarelispor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270131-beyoglu-yeni-cars-k-rklarelispor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Beyoğlu Yeni Çarşı - Kırklarelispor · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Bayrampaşa Çetin Emeç Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270207-iskenderunspor-beyoglu-yeni-cars-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270207-iskenderunspor-beyoglu-yeni-cars-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-SUMMARY:YENI ÇARŞI | 2. Lig | B21 | ✈️ | İskenderunspor 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B21 | ✈️ | İske
+ nderunspor 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270207-iskenderunspor-beyoglu-yeni-cars@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270207-iskenderunspor-beyoglu-yeni-cars@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:İskenderunspor - Beyoğlu Yeni Çarşı · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Fuat Tosyalı Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270220-beyoglu-yeni-cars-erzincanspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270220-beyoglu-yeni-cars-erzincanspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:YENI ÇARŞI | 2. Lig | B23 | 🏟️ | Erzincanspor 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B23 | 🏟️ | Erzi
+ ncanspor 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270220-beyoglu-yeni-cars-erzincanspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270220-beyoglu-yeni-cars-erzincanspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Beyoğlu Yeni Çarşı - Erzincanspor · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Bayrampaşa Çetin Emeç Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270224-sakaryaspor-beyoglu-yeni-cars-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270224-sakaryaspor-beyoglu-yeni-cars-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-SUMMARY:YENI ÇARŞI | 2. Lig | B24 | ✈️ | Sakaryaspor 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B24 | ✈️ | Sakar
+ yaspor 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270224-sakaryaspor-beyoglu-yeni-cars@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270224-sakaryaspor-beyoglu-yeni-cars@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Sakaryaspor - Beyoğlu Yeni Çarşı · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Sakarya Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270228-beyoglu-yeni-cars-52-orduspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270228-beyoglu-yeni-cars-52-orduspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
-SUMMARY:YENI ÇARŞI | 2. Lig | B25 | 🏟️ | 52 Orduspor 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B25 | 🏟️ | 52 O
+ rduspor 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270228-beyoglu-yeni-cars-52-orduspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270228-beyoglu-yeni-cars-52-orduspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Beyoğlu Yeni Çarşı - 52 Orduspor · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Bayrampaşa Çetin Emeç Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270307-ankara-demirspor-beyoglu-yeni-cars-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270307-ankara-demirspor-beyoglu-yeni-cars-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:YENI ÇARŞI | 2. Lig | B26 | ✈️ | Ankara Demirspor 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B26 | ✈️ | Ankar
+ a Demirspor 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270307-ankara-demirspor-beyoglu-yeni-cars@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270307-ankara-demirspor-beyoglu-yeni-cars@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Ankara Demirspor - Beyoğlu Yeni Çarşı · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:TCDD Ankara Demirspor Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270314-beyoglu-yeni-cars-12-bingolspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270314-beyoglu-yeni-cars-12-bingolspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:YENI ÇARŞI | 2. Lig | B27 | 🏟️ | 12 Bingölspor 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B27 | 🏟️ | 12 B
+ ingölspor 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270314-beyoglu-yeni-cars-12-bingolspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270314-beyoglu-yeni-cars-12-bingolspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Beyoğlu Yeni Çarşı - 12 Bingölspor · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Bayrampaşa Çetin Emeç Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270320-serikspor-beyoglu-yeni-cars-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270320-serikspor-beyoglu-yeni-cars-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:YENI ÇARŞI | 2. Lig | B28 | ✈️ | Serikspor 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B28 | ✈️ | Serik
+ spor 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270320-serikspor-beyoglu-yeni-cars@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270320-serikspor-beyoglu-yeni-cars@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Serikspor - Beyoğlu Yeni Çarşı · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270324-beyoglu-yeni-cars-karacabey-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270324-beyoglu-yeni-cars-karacabey-belediyespor-dia@sportca
+ l
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
-SUMMARY:YENI ÇARŞI | 2. Lig | B29 | 🏟️ | Karacabey Belediyespor 🇹
- 🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B29 | 🏟️ | Kara
+ cabey Belediyespor 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270324-beyoglu-yeni-cars-karacabey-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270324-beyoglu-yeni-cars-karacabey-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Beyoğlu Yeni Çarşı - Karacabey Belediyespor · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Bayrampaşa Çetin Emeç Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270328-inegolspor-beyoglu-yeni-cars-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270328-inegolspor-beyoglu-yeni-cars-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
-SUMMARY:YENI ÇARŞI | 2. Lig | B30 | ✈️ | İnegölspor 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B30 | ✈️ | İneg
+ ölspor 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270328-inegolspor-beyoglu-yeni-cars@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270328-inegolspor-beyoglu-yeni-cars@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:İnegölspor - Beyoğlu Yeni Çarşı · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:İnegöl İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270404-beyoglu-yeni-cars-ankaragucu-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270404-beyoglu-yeni-cars-ankaragucu-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-SUMMARY:YENI ÇARŞI | 2. Lig | B31 | 🏟️ | Ankaragücü 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B31 | 🏟️ | Anka
+ ragücü 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270404-beyoglu-yeni-cars-ankaragucu@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270404-beyoglu-yeni-cars-ankaragucu@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Beyoğlu Yeni Çarşı - Ankaragücü · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Bayrampaşa Çetin Emeç Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270411-fethiyespor-beyoglu-yeni-cars-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270411-fethiyespor-beyoglu-yeni-cars-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:YENI ÇARŞI | 2. Lig | B32 | ✈️ | Fethiyespor 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B32 | ✈️ | Fethi
+ yespor 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270411-fethiyespor-beyoglu-yeni-cars@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270411-fethiyespor-beyoglu-yeni-cars@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Fethiyespor - Beyoğlu Yeni Çarşı · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Fethiye İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270418-beyoglu-yeni-cars-1461-trabzon-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270418-beyoglu-yeni-cars-1461-trabzon-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
-SUMMARY:YENI ÇARŞI | 2. Lig | B33 | 🏟️ | 1461 Trabzon 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B33 | 🏟️ | 1461
+  Trabzon 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270418-beyoglu-yeni-cars-1461-trabzon@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270418-beyoglu-yeni-cars-1461-trabzon@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Beyoğlu Yeni Çarşı - 1461 Trabzon · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Bayrampaşa Çetin Emeç Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270424-adana-01-beyoglu-yeni-cars-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270424-adana-01-beyoglu-yeni-cars-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:YENI ÇARŞI | 2. Lig | B34 | ✈️ | Adana 01 🇹🇷
-DESCRIPTION:Am le deimhniú · TFF 2. Lig
+SUMMARY:YENI ÇARŞI | TFF 2. Lig · Kırmızı Grup | B34 | ✈️ | Adana
+  01 🇹🇷
+DESCRIPTION:Am le deimhniú · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270424-adana-01-beyoglu-yeni-cars@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270424-adana-01-beyoglu-yeni-cars@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Adana 01 - Beyoğlu Yeni Çarşı · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
-  · TFF 2. Lig
+  · TFF 2. Lig · Kırmızı Grup
 LOCATION:Ali Hoşfikirer Stadı
 END:VEVENT
 END:VCALENDAR

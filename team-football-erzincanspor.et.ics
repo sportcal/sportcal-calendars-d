@@ -4,132 +4,141 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Erzincanspor · Totes les competicions
-X-WR-CALDESC:Totes les competicions: 2. Lig\, Turkish Cup.
-X-SPORTCAL-COMBINED:lig2tr,turkishcup
+X-WR-CALDESC:Totes les competicions: TFF 2. Lig\, Turkish Cup.
+X-SPORTCAL-COMBINED:lig2trred,turkishcup
 BEGIN:VEVENT
-UID:lig2tr-20260906-adana-01-erzincanspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260906-adana-01-erzincanspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
-SUMMARY:ERZINCANSPOR | 2. Lig | V1 | ✈️ | Adana 01 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: Ali Hoşfikirer Stadı
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V1 | ✈️ | Adana 
+ 01 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Ali Hoşfikirer Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260906-adana-01-erzincanspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260906-adana-01-erzincanspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Adana 01 3-3 Erzincanspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Ali Hoşfikirer Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260913-erzincanspor-kahramanmaras-istiklalspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260913-erzincanspor-kahramanmaras-istiklalspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
-SUMMARY:ERZINCANSPOR | 2. Lig | V2 | 🏟️ | Kahramanmaraş İstiklalspor
-  🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: Erzincan 13 Şubat Şehir Stadyumu
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V2 | 🏟️ | Kahra
+ manmaraş İstiklalspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Erzincan 13 Şubat Şe
+ hir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260913-erzincanspor-kahramanmaras-istiklalspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260913-erzincanspor-kahramanmaras-istiklalspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Erzincanspor 2-2 Kahramanmaraş İstiklalspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Erzincan 13 Şubat Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260920-kutahyaspor-erzincanspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260920-kutahyaspor-erzincanspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
-SUMMARY:ERZINCANSPOR | 2. Lig | V3 | ✈️ | Kütahyaspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: Dumlupınar Stadyumu
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V3 | ✈️ | Kütah
+ yaspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Dumlupınar Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260920-kutahyaspor-erzincanspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260920-kutahyaspor-erzincanspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Kütahyaspor 0-1 Erzincanspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Dumlupınar Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260927-erzincanspor-k-rklarelispor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260927-erzincanspor-k-rklarelispor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
-SUMMARY:ERZINCANSPOR | 2. Lig | V4 | 🏟️ | Kırklarelispor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: Erzincan 13 Şubat Şehir Stadyumu
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V4 | 🏟️ | Kırk
+ larelispor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Erzincan 13 Şubat Şe
+ hir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260927-erzincanspor-k-rklarelispor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20260927-erzincanspor-k-rklarelispor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
 SUMMARY:Erzincanspor 0-0 Kırklarelispor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Erzincan 13 Şubat Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261004-iskenderunspor-erzincanspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261004-iskenderunspor-erzincanspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
-SUMMARY:ERZINCANSPOR | 2. Lig | V5 | ✈️ | İskenderunspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: Fuat Tosyalı Stadyumu
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V5 | ✈️ | İsken
+ derunspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Fuat Tosyalı Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261004-iskenderunspor-erzincanspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261004-iskenderunspor-erzincanspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:İskenderunspor 2-3 Erzincanspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Fuat Tosyalı Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261011-erzincanspor-beyoglu-yeni-cars-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261011-erzincanspor-beyoglu-yeni-cars-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
-SUMMARY:ERZINCANSPOR | 2. Lig | V6 | 🏟️ | Beyoğlu Yeni Çarşı 🇹
- 🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: Erzincan 13 Şubat Şehir Stadyumu
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V6 | 🏟️ | Beyo
+ ğlu Yeni Çarşı 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Erzincan 13 Şubat Şe
+ hir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261011-erzincanspor-beyoglu-yeni-cars@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261011-erzincanspor-beyoglu-yeni-cars@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Erzincanspor 3-1 Beyoğlu Yeni Çarşı
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Erzincan 13 Şubat Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261025-sakaryaspor-erzincanspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261025-sakaryaspor-erzincanspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
-SUMMARY:ERZINCANSPOR | 2. Lig | V8 | ✈️ | Sakaryaspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: Sakarya Atatürk Stadyumu
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V8 | ✈️ | Sakary
+ aspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Sakarya Atatürk Stady
+ umu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261025-sakaryaspor-erzincanspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261025-sakaryaspor-erzincanspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Sakaryaspor 1-3 Erzincanspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Sakarya Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261028-kastamonuspor-erzincanspor-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:ERZINCANSPOR | Türgi karikas | Kolmas ring | ✈️ | Kastamonuspo
@@ -139,7 +148,7 @@ DESCRIPTION:Mängu algus: 11:30 (Europe/Madrid) · Türgi karikas\nStaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261028-kastamonuspor-erzincanspor@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART:20261028T103000Z
 DTEND:20261028T121500Z
 SUMMARY:Kastamonuspor 1-4 Erzincanspor
@@ -147,111 +156,121 @@ DESCRIPTION:Türgi karikas
 LOCATION:Gazi\, Kastamonu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261101-erzincanspor-52-orduspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261101-erzincanspor-52-orduspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
-SUMMARY:ERZINCANSPOR | 2. Lig | V9 | 🏟️ | 52 Orduspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: Erzincan 13 Şubat Şehir Stadyumu
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V9 | 🏟️ | 52 Or
+ duspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Erzincan 13 Şubat Şe
+ hir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261101-erzincanspor-52-orduspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261101-erzincanspor-52-orduspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Erzincanspor 0-1 52 Orduspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Erzincan 13 Şubat Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261108-ankara-demirspor-erzincanspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261108-ankara-demirspor-erzincanspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
-SUMMARY:ERZINCANSPOR | 2. Lig | V10 | ✈️ | Ankara Demirspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: TCDD Ankara Demirspor Stadyumu
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V10 | ✈️ | Ankar
+ a Demirspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: TCDD Ankara Demirspor 
+ Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261108-ankara-demirspor-erzincanspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261108-ankara-demirspor-erzincanspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Ankara Demirspor 1-3 Erzincanspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:TCDD Ankara Demirspor Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261114-erzincanspor-12-bingolspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261114-erzincanspor-12-bingolspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
-SUMMARY:ERZINCANSPOR | 2. Lig | V11 | 🏟️ | 12 Bingölspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: Erzincan 13 Şubat Şehir Stadyumu
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V11 | 🏟️ | 12 B
+ ingölspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Erzincan 13 Şubat Şe
+ hir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261114-erzincanspor-12-bingolspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261114-erzincanspor-12-bingolspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Erzincanspor 1-0 12 Bingölspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Erzincan 13 Şubat Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261118-serikspor-erzincanspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261118-serikspor-erzincanspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
-SUMMARY:ERZINCANSPOR | 2. Lig | V12 | ✈️ | Serikspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: Serik İsmail Oğan
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V12 | ✈️ | Serik
+ spor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261118-serikspor-erzincanspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261118-serikspor-erzincanspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Serikspor 0-1 Erzincanspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261122-erzincanspor-karacabey-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261122-erzincanspor-karacabey-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
-SUMMARY:ERZINCANSPOR | 2. Lig | V13 | 🏟️ | Karacabey Belediyespor 🇹
- 🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: Erzincan 13 Şubat Şehir Stadyumu
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V13 | 🏟️ | Kara
+ cabey Belediyespor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Erzincan 13 Şubat Şe
+ hir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261122-erzincanspor-karacabey-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261122-erzincanspor-karacabey-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Erzincanspor 2-3 Karacabey Belediyespor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Erzincan 13 Şubat Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261129-inegolspor-erzincanspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261129-inegolspor-erzincanspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:ERZINCANSPOR | 2. Lig | V14 | ✈️ | İnegölspor 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: İnegöl İlçe Stadyumu
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V14 | ✈️ | İneg
+ ölspor 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: İnegöl İlçe Stadyu
+ mu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261129-inegolspor-erzincanspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261129-inegolspor-erzincanspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:İnegölspor 1-3 Erzincanspor
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:İnegöl İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261202-erzincanspor-pendikspor-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:ERZINCANSPOR | Türgi karikas | Neljas ring | 🏟️ | Pendikspor 
@@ -261,7 +280,7 @@ DESCRIPTION:Mängu algus: 13:00 (Europe/Madrid) · Türgi karikas\nStaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261202-erzincanspor-pendikspor@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART:20261202T120000Z
 DTEND:20261202T134500Z
 SUMMARY:Erzincanspor 3-1 Pendikspor
@@ -269,61 +288,65 @@ DESCRIPTION:Türgi karikas
 LOCATION:Erzincan 13 Şubat Şehir\, Erzincan
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261206-erzincanspor-ankaragucu-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261206-erzincanspor-ankaragucu-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:ERZINCANSPOR | 2. Lig | V15 | 🏟️ | Ankaragücü 🇹🇷
-DESCRIPTION:TFF 2. Lig\nStaadion: Erzincan 13 Şubat Şehir Stadyumu
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V15 | 🏟️ | Anka
+ ragücü 🇹🇷
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Erzincan 13 Şubat Şe
+ hir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261206-erzincanspor-ankaragucu@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261206-erzincanspor-ankaragucu@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Erzincanspor 1-2 Ankaragücü
-DESCRIPTION:TFF 2. Lig
+DESCRIPTION:TFF 2. Lig · Kırmızı Grup
 LOCATION:Erzincan 13 Şubat Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261213-fethiyespor-erzincanspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261213-fethiyespor-erzincanspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:ERZINCANSPOR | 2. Lig | V16 | ✈️ | Fethiyespor 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V16 | ✈️ | Fethi
+ yespor 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261213-fethiyespor-erzincanspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261213-fethiyespor-erzincanspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Fethiyespor - Erzincanspor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Fethiye İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261220-erzincanspor-1461-trabzon-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261220-erzincanspor-1461-trabzon-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:ERZINCANSPOR | 2. Lig | V17 | 🏟️ | 1461 Trabzon 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V17 | 🏟️ | 1461
+  Trabzon 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261220-erzincanspor-1461-trabzon@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20261220-erzincanspor-1461-trabzon@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Erzincanspor - 1461 Trabzon · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Erzincan 13 Şubat Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261222-fenerbahce-erzincanspor-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:ERZINCANSPOR | Türgi karikas | Viies ring | ✈️ | Fenerbahçe 
@@ -333,7 +356,7 @@ DESCRIPTION:Mängu algus: 18:30 (Europe/Madrid) · Türgi karikas\nStaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261222-fenerbahce-erzincanspor@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART:20261222T173000Z
 DTEND:20261222T191500Z
 SUMMARY:Fenerbahçe - Erzincanspor
@@ -341,293 +364,306 @@ DESCRIPTION:Türgi karikas
 LOCATION:Chobani\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270117-erzincanspor-adana-01-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270117-erzincanspor-adana-01-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:ERZINCANSPOR | 2. Lig | V18 | 🏟️ | Adana 01 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V18 | 🏟️ | Adan
+ a 01 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270117-erzincanspor-adana-01@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270117-erzincanspor-adana-01@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Erzincanspor - Adana 01 · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Erzincan 13 Şubat Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270124-kahramanmaras-istiklalspor-erzincanspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270124-kahramanmaras-istiklalspor-erzincanspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:ERZINCANSPOR | 2. Lig | V19 | ✈️ | Kahramanmaraş İstiklalspor
-  🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V19 | ✈️ | Kahra
+ manmaraş İstiklalspor 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270124-kahramanmaras-istiklalspor-erzincanspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270124-kahramanmaras-istiklalspor-erzincanspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Kahramanmaraş İstiklalspor - Erzincanspor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Merkez Spor Kompleksi Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270131-erzincanspor-kutahyaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270131-erzincanspor-kutahyaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:ERZINCANSPOR | 2. Lig | V20 | 🏟️ | Kütahyaspor 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V20 | 🏟️ | Küt
+ ahyaspor 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270131-erzincanspor-kutahyaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270131-erzincanspor-kutahyaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Erzincanspor - Kütahyaspor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Erzincan 13 Şubat Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270207-k-rklarelispor-erzincanspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270207-k-rklarelispor-erzincanspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-SUMMARY:ERZINCANSPOR | 2. Lig | V21 | ✈️ | Kırklarelispor 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V21 | ✈️ | Kırk
+ larelispor 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270207-k-rklarelispor-erzincanspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270207-k-rklarelispor-erzincanspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Kırklarelispor - Erzincanspor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Kırklareli Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270214-erzincanspor-iskenderunspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270214-erzincanspor-iskenderunspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:ERZINCANSPOR | 2. Lig | V22 | 🏟️ | İskenderunspor 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V22 | 🏟️ | İsk
+ enderunspor 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270214-erzincanspor-iskenderunspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270214-erzincanspor-iskenderunspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Erzincanspor - İskenderunspor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Erzincan 13 Şubat Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270220-beyoglu-yeni-cars-erzincanspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270220-beyoglu-yeni-cars-erzincanspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:ERZINCANSPOR | 2. Lig | V23 | ✈️ | Beyoğlu Yeni Çarşı 🇹
- 🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V23 | ✈️ | Beyo
+ ğlu Yeni Çarşı 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270220-beyoglu-yeni-cars-erzincanspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270220-beyoglu-yeni-cars-erzincanspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Beyoğlu Yeni Çarşı - Erzincanspor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Bayrampaşa Çetin Emeç Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270228-erzincanspor-sakaryaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270228-erzincanspor-sakaryaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
-SUMMARY:ERZINCANSPOR | 2. Lig | V25 | 🏟️ | Sakaryaspor 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V25 | 🏟️ | Saka
+ ryaspor 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270228-erzincanspor-sakaryaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270228-erzincanspor-sakaryaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Erzincanspor - Sakaryaspor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Erzincan 13 Şubat Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270307-52-orduspor-erzincanspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270307-52-orduspor-erzincanspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:ERZINCANSPOR | 2. Lig | V26 | ✈️ | 52 Orduspor 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V26 | ✈️ | 52 Or
+ duspor 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270307-52-orduspor-erzincanspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270307-52-orduspor-erzincanspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:52 Orduspor - Erzincanspor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:19 Eylül Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270314-erzincanspor-ankara-demirspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270314-erzincanspor-ankara-demirspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:ERZINCANSPOR | 2. Lig | V27 | 🏟️ | Ankara Demirspor 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V27 | 🏟️ | Anka
+ ra Demirspor 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270314-erzincanspor-ankara-demirspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270314-erzincanspor-ankara-demirspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Erzincanspor - Ankara Demirspor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Erzincan 13 Şubat Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270320-12-bingolspor-erzincanspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270320-12-bingolspor-erzincanspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:ERZINCANSPOR | 2. Lig | V28 | ✈️ | 12 Bingölspor 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V28 | ✈️ | 12 Bi
+ ngölspor 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270320-12-bingolspor-erzincanspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270320-12-bingolspor-erzincanspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:12 Bingölspor - Erzincanspor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270324-erzincanspor-serikspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270324-erzincanspor-serikspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
-SUMMARY:ERZINCANSPOR | 2. Lig | V29 | 🏟️ | Serikspor 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V29 | 🏟️ | Seri
+ kspor 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270324-erzincanspor-serikspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270324-erzincanspor-serikspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Erzincanspor - Serikspor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Erzincan 13 Şubat Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270328-karacabey-belediyespor-erzincanspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270328-karacabey-belediyespor-erzincanspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
-SUMMARY:ERZINCANSPOR | 2. Lig | V30 | ✈️ | Karacabey Belediyespor 🇹
- 🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V30 | ✈️ | Karac
+ abey Belediyespor 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270328-karacabey-belediyespor-erzincanspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270328-karacabey-belediyespor-erzincanspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Karacabey Belediyespor - Erzincanspor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Karacabey M. Fehmi Gerçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270404-erzincanspor-inegolspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270404-erzincanspor-inegolspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-SUMMARY:ERZINCANSPOR | 2. Lig | V31 | 🏟️ | İnegölspor 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V31 | 🏟️ | İne
+ gölspor 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270404-erzincanspor-inegolspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270404-erzincanspor-inegolspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Erzincanspor - İnegölspor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Erzincan 13 Şubat Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270411-ankaragucu-erzincanspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270411-ankaragucu-erzincanspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:ERZINCANSPOR | 2. Lig | V32 | ✈️ | Ankaragücü 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V32 | ✈️ | Ankar
+ agücü 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270411-ankaragucu-erzincanspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270411-ankaragucu-erzincanspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Ankaragücü - Erzincanspor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Eryaman Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270418-erzincanspor-fethiyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270418-erzincanspor-fethiyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
-SUMMARY:ERZINCANSPOR | 2. Lig | V33 | 🏟️ | Fethiyespor 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V33 | 🏟️ | Feth
+ iyespor 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270418-erzincanspor-fethiyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270418-erzincanspor-fethiyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Erzincanspor - Fethiyespor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Erzincan 13 Şubat Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270424-1461-trabzon-erzincanspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270424-1461-trabzon-erzincanspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:ERZINCANSPOR | 2. Lig | V34 | ✈️ | 1461 Trabzon 🇹🇷
-DESCRIPTION:Aeg kinnitamata · TFF 2. Lig
+SUMMARY:ERZINCANSPOR | TFF 2. Lig · Kırmızı Grup | V34 | ✈️ | 1461 
+ Trabzon 🇹🇷
+DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270424-1461-trabzon-erzincanspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trred-20270424-1461-trabzon-erzincanspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:1461 Trabzon - Erzincanspor · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · TFF 2. Li
- g
+ g · Kırmızı Grup
 LOCATION:Yavuz Selim Stadyumu
 END:VEVENT
 END:VCALENDAR
