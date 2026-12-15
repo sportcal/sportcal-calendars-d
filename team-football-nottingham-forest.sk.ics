@@ -8,7 +8,7 @@ X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup\, Premier League.
 X-SPORTCAL-COMBINED:facup,leaguecup,premier
 BEGIN:VEVENT
 UID:premier-hist-20260822-nottingham-forest-leeds-united-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:FOREST | Premier League Bielorusko | K1 | 🏟️ | Leeds United 
@@ -17,7 +17,7 @@ DESCRIPTION:Výsledok: 0 – 1 · Premier League Bielorusko
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260822-nottingham-forest-leeds-united@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Nottingham Forest 0-1 Leeds United
@@ -26,7 +26,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260825-nottingham-forest-leeds-united-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20260825
 DTEND;VALUE=DATE:20260826
 SUMMARY:FOREST | Ligový pohár | Druhé kolo - Severná sekcia | 🏟️ |
@@ -36,7 +36,7 @@ DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Ligový pohár\nŠtadión:
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260825-nottingham-forest-leeds-united@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART:20260825T190000Z
 DTEND:20260825T204500Z
 SUMMARY:Nottingham Forest 0-2 Leeds United
@@ -45,7 +45,7 @@ LOCATION:City Ground\, West Bridgford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260829-liverpool-nottingham-forest-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:FOREST | Premier League Bielorusko | K2 | ✈️ | Liverpool 🇬
@@ -54,7 +54,7 @@ DESCRIPTION:Výsledok: 2 – 2 · Premier League Bielorusko
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260829-liverpool-nottingham-forest@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Liverpool 2-2 Nottingham Forest
@@ -63,7 +63,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-nottingham-forest-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:FOREST | Premier League Bielorusko | K3 | 🏟️ | Tottenham Hotsp
@@ -72,7 +72,7 @@ DESCRIPTION:Výsledok: 0 – 0 · Premier League Bielorusko
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-nottingham-forest-tottenham-hotspur@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Nottingham Forest 0-0 Tottenham Hotspur
@@ -81,7 +81,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-aston-villa-nottingham-forest-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:FOREST | Premier League Bielorusko | K4 | ✈️ | Aston Villa 🇬
@@ -90,7 +90,7 @@ DESCRIPTION:Výsledok: 1 – 2 · Premier League Bielorusko
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-aston-villa-nottingham-forest@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Aston Villa 1-2 Nottingham Forest
@@ -99,7 +99,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-nottingham-forest-coventry-city-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:FOREST | Premier League Bielorusko | K5 | 🏟️ | Coventry City 
@@ -108,7 +108,7 @@ DESCRIPTION:Výsledok: 0 – 1 · Premier League Bielorusko
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-nottingham-forest-coventry-city@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Nottingham Forest 0-1 Coventry City
@@ -117,7 +117,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261011-crystal-palace-nottingham-forest-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:FOREST | Premier League Bielorusko | K6 | ✈️ | Crystal Palace 
@@ -127,18 +127,18 @@ DESCRIPTION:Začiatok: 15:00 (Europe/Madrid) · Premier League Bielorusko\n
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261011-crystal-palace-nottingham-forest@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART:20261011T130000Z
 DTEND:20261011T144500Z
 SUMMARY:Crystal Palace 3-1 Nottingham Forest
 DESCRIPTION:Výsledok: 3 – 1 · Štadión: Selhurst Park · Premier Leagu
  e Bielorusko
-LOCATION:Selhurst Park
+LOCATION:Selhurst Park\, Selhurst
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261018-nottingham-forest-arsenal-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:FOREST | Premier League Bielorusko | K7 | 🏟️ | Arsenal 🇬
@@ -148,18 +148,18 @@ DESCRIPTION:Začiatok: 17:30 (Europe/Madrid) · Premier League Bielorusko\n
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261018-nottingham-forest-arsenal@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART:20261018T153000Z
 DTEND:20261018T171500Z
 SUMMARY:Nottingham Forest 0-1 Arsenal
 DESCRIPTION:Výsledok: 0 – 1 · Štadión: City Ground · Premier League 
  Bielorusko
-LOCATION:City Ground
+LOCATION:City Ground\, West Bridgford
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261023-ipswich-town-nottingham-forest-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:FOREST | Premier League Bielorusko | K8 | ✈️ | Ipswich Town 
@@ -169,18 +169,18 @@ DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Premier League Bielorusko\n
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261023-ipswich-town-nottingham-forest@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART:20261023T190000Z
 DTEND:20261023T204500Z
 SUMMARY:Ipswich Town 1-1 Nottingham Forest
 DESCRIPTION:Výsledok: 1 – 1 · Štadión: Portman Road · Premier League
   Bielorusko
-LOCATION:Portman Road
+LOCATION:Portman Road\, Ipswich
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-brentford-fc-nottingham-forest-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:FOREST | Premier League Bielorusko | K9 | ✈️ | Brentford FC 
@@ -190,18 +190,18 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Premier League Bielorusko\n
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-brentford-fc-nottingham-forest@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART:20261031T150000Z
 DTEND:20261031T164500Z
 SUMMARY:Brentford FC 2-0 Nottingham Forest
 DESCRIPTION:Výsledok: 2 – 0 · Štadión: Brentford Community Stadium ·
   Premier League Bielorusko
-LOCATION:Brentford Community Stadium
+LOCATION:Brentford Community Stadium\, London
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-nottingham-forest-manchester-city-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:FOREST | Premier League Bielorusko | K10 | 🏟️ | Manchester Cit
@@ -211,18 +211,18 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Premier League Bielorusko\n
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-nottingham-forest-manchester-city@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Nottingham Forest 3-1 Manchester City
 DESCRIPTION:Výsledok: 3 – 1 · Štadión: City Ground · Premier League 
  Bielorusko
-LOCATION:City Ground
+LOCATION:City Ground\, West Bridgford
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-afc-bournemouth-nottingham-forest-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:FOREST | Premier League Bielorusko | K11 | ✈️ | AFC Bournemouth
@@ -232,18 +232,18 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Premier League Bielorusko\n
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-afc-bournemouth-nottingham-forest@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:AFC Bournemouth 2-0 Nottingham Forest
 DESCRIPTION:Výsledok: 2 – 0 · Štadión: Dean Court · Premier League B
  ielorusko
-LOCATION:Dean Court
+LOCATION:Dean Court\, Bournemouth
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-nottingham-forest-chelsea-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:FOREST | Premier League Bielorusko | K12 | 🏟️ | Chelsea 🇬
@@ -253,18 +253,18 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Premier League Bielorusko\n
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-nottingham-forest-chelsea@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Nottingham Forest 3-2 Chelsea
 DESCRIPTION:Výsledok: 3 – 2 · Štadión: City Ground · Premier League 
  Bielorusko
-LOCATION:City Ground
+LOCATION:City Ground\, West Bridgford
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-hull-city-nottingham-forest-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:FOREST | Premier League Bielorusko | K13 | ✈️ | Hull City 🇬
@@ -274,19 +274,19 @@ DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Premier League Bielorusko\n
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-hull-city-nottingham-forest@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART:20261202T200000Z
 DTEND:20261202T214500Z
 SUMMARY:Hull City 1-1 Nottingham Forest
 DESCRIPTION:Výsledok: 1 – 1 · Štadión: MKM Stadium · Premier League 
  Bielorusko
-LOCATION:MKM Stadium
+LOCATION:MKM Stadium\, Hull
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-nottingham-forest-brighton-hove-albion-fc-dia@spo
  rtcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:FOREST | Premier League Bielorusko | K14 | 🏟️ | Brighton & Hov
@@ -297,18 +297,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-nottingham-forest-brighton-hove-albion-fc@sportca
  l
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Nottingham Forest 0-0 Brighton & Hove Albion FC
 DESCRIPTION:Výsledok: 0 – 0 · Štadión: City Ground · Premier League 
  Bielorusko
-LOCATION:City Ground
+LOCATION:City Ground\, West Bridgford
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261213-sunderland-nottingham-forest-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:FOREST | Premier League Bielorusko | K15 | ✈️ | Sunderland 🇬
@@ -318,18 +318,18 @@ DESCRIPTION:Začiatok: 15:00 (Europe/Madrid) · Premier League Bielorusko\n
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261213-sunderland-nottingham-forest@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART:20261213T140000Z
 DTEND:20261213T154500Z
 SUMMARY:Sunderland 2-2 Nottingham Forest
 DESCRIPTION:Výsledok: 2 – 2 · Štadión: Stadium of Light · Premier Le
  ague Bielorusko
-LOCATION:Stadium of Light
+LOCATION:Stadium of Light\, Sunderland
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-nottingham-forest-everton-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:FOREST | Premier League Bielorusko | K16 | 🏟️ | Everton 🇬
@@ -339,7 +339,7 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Premier League Bielorusko\n
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-nottingham-forest-everton@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Nottingham Forest - Everton
@@ -348,7 +348,7 @@ LOCATION:City Ground\, West Bridgford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261227-manchester-united-nottingham-forest-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:FOREST | Premier League Bielorusko | K17 | ✈️ | Manchester Unit
@@ -358,7 +358,7 @@ DESCRIPTION:Začiatok: 17:30 (Europe/Madrid) · Premier League Bielorusko\n
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261227-manchester-united-nottingham-forest@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART:20261227T163000Z
 DTEND:20261227T181500Z
 SUMMARY:Manchester United - Nottingham Forest
@@ -367,7 +367,7 @@ LOCATION:Old Trafford\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-newcastle-united-nottingham-forest-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:FOREST | Premier League Bielorusko | K18 | ✈️ | Newcastle Unite
@@ -377,7 +377,7 @@ DESCRIPTION:Začiatok: 20:30 (Europe/Madrid) · Premier League Bielorusko\n
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-newcastle-united-nottingham-forest@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART:20261230T193000Z
 DTEND:20261230T211500Z
 SUMMARY:Newcastle United - Nottingham Forest
@@ -386,7 +386,7 @@ LOCATION:St James' Park\, Newcastle upon Tyne
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-nottingham-forest-fulham-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:FOREST | Premier League Bielorusko | K19 | 🏟️ | Fulham 🇬
@@ -396,7 +396,7 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Premier League Bielorusko\n
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-nottingham-forest-fulham@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART:20270102T150000Z
 DTEND:20270102T164500Z
 SUMMARY:Nottingham Forest - Fulham
@@ -405,7 +405,7 @@ LOCATION:City Ground\, West Bridgford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270105-nottingham-forest-hull-city-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:FOREST | Premier League Bielorusko | K20 | 🏟️ | Hull City 🇬
@@ -415,7 +415,7 @@ DESCRIPTION:Začiatok: 20:30 (Europe/Madrid) · Premier League Bielorusko\n
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270105-nottingham-forest-hull-city@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART:20270105T193000Z
 DTEND:20270105T211500Z
 SUMMARY:Nottingham Forest - Hull City
@@ -424,7 +424,7 @@ LOCATION:City Ground\, West Bridgford
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-nottingham-forest-liverpool-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:FOREST | FA Cup | Tretie kolo | 🏟️ | Liverpool 🇬🇧
@@ -433,7 +433,7 @@ DESCRIPTION:Začiatok: 18:15 (Europe/Madrid) · FA Cup\nŠtadión: City Gro
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-nottingham-forest-liverpool@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART:20270109T171500Z
 DTEND:20270109T190000Z
 SUMMARY:Nottingham Forest - Liverpool
@@ -442,7 +442,7 @@ LOCATION:City Ground\, West Bridgford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-manchester-city-nottingham-forest-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:FOREST | Premier League Bielorusko | K21 | ✈️ | Manchester City
@@ -452,7 +452,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Premier League Bielorusk
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-manchester-city-nottingham-forest@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Manchester City - Nottingham Forest · TBD
@@ -462,7 +462,7 @@ LOCATION:Etihad Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-nottingham-forest-afc-bournemouth-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:FOREST | Premier League Bielorusko | K22 | 🏟️ | AFC Bournemout
@@ -472,7 +472,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Premier League Bielorusk
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-nottingham-forest-afc-bournemouth@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Nottingham Forest - AFC Bournemouth · TBD
@@ -482,7 +482,7 @@ LOCATION:City Ground\, West Bridgford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-chelsea-nottingham-forest-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:FOREST | Premier League Bielorusko | K23 | ✈️ | Chelsea 🇬
@@ -492,7 +492,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Premier League Bielorusk
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-chelsea-nottingham-forest@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Chelsea - Nottingham Forest · TBD
@@ -502,7 +502,7 @@ LOCATION:Stamford Bridge\, Fulham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-nottingham-forest-brentford-fc-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:FOREST | Premier League Bielorusko | K24 | 🏟️ | Brentford FC 
@@ -512,7 +512,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Premier League Bielorusk
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-nottingham-forest-brentford-fc@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Nottingham Forest - Brentford FC · TBD
@@ -522,7 +522,7 @@ LOCATION:City Ground\, West Bridgford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-fulham-nottingham-forest-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:FOREST | Premier League Bielorusko | K25 | ✈️ | Fulham 🇬🇧
@@ -531,7 +531,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Premier League Bielorusk
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-fulham-nottingham-forest@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Fulham - Nottingham Forest · TBD
@@ -541,7 +541,7 @@ LOCATION:Craven Cottage\, Fulham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-nottingham-forest-manchester-united-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:FOREST | Premier League Bielorusko | K26 | 🏟️ | Manchester Uni
@@ -551,7 +551,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Premier League Bielorusk
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-nottingham-forest-manchester-united@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Nottingham Forest - Manchester United · TBD
@@ -561,7 +561,7 @@ LOCATION:City Ground\, West Bridgford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-everton-nottingham-forest-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:FOREST | Premier League Bielorusko | K27 | ✈️ | Everton 🇬
@@ -571,7 +571,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Premier League Bielorusk
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-everton-nottingham-forest@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Everton - Nottingham Forest · TBD
@@ -581,7 +581,7 @@ LOCATION:Hill Dickinson Stadium\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-nottingham-forest-newcastle-united-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:FOREST | Premier League Bielorusko | K28 | 🏟️ | Newcastle Unit
@@ -591,7 +591,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Premier League Bielorusk
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-nottingham-forest-newcastle-united@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Nottingham Forest - Newcastle United · TBD
@@ -601,7 +601,7 @@ LOCATION:City Ground\, West Bridgford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-tottenham-hotspur-nottingham-forest-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:FOREST | Premier League Bielorusko | K29 | ✈️ | Tottenham Hotsp
@@ -611,7 +611,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Premier League Bielorusk
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-tottenham-hotspur-nottingham-forest@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Tottenham Hotspur - Nottingham Forest · TBD
@@ -621,7 +621,7 @@ LOCATION:Tottenham Hotspur Stadium\, Tottenham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-nottingham-forest-aston-villa-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:FOREST | Premier League Bielorusko | K30 | 🏟️ | Aston Villa 
@@ -631,7 +631,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Premier League Bielorusk
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-nottingham-forest-aston-villa@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Nottingham Forest - Aston Villa · TBD
@@ -641,7 +641,7 @@ LOCATION:City Ground\, West Bridgford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-leeds-united-nottingham-forest-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:FOREST | Premier League Bielorusko | K31 | ✈️ | Leeds United 
@@ -651,7 +651,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Premier League Bielorusk
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-leeds-united-nottingham-forest@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Leeds United - Nottingham Forest · TBD
@@ -661,7 +661,7 @@ LOCATION:Elland Road\, Leeds
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-nottingham-forest-sunderland-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:FOREST | Premier League Bielorusko | K33 | 🏟️ | Sunderland 
@@ -671,7 +671,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Premier League Bielorusk
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-nottingham-forest-sunderland@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Nottingham Forest - Sunderland · TBD
@@ -681,7 +681,7 @@ LOCATION:City Ground\, West Bridgford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-nottingham-forest-liverpool-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:FOREST | Premier League Bielorusko | K32 | 🏟️ | Liverpool 🇬
@@ -691,7 +691,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Premier League Bielorusk
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-nottingham-forest-liverpool@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Nottingham Forest - Liverpool · TBD
@@ -701,7 +701,7 @@ LOCATION:City Ground\, West Bridgford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-brighton-hove-albion-fc-nottingham-forest-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:FOREST | Premier League Bielorusko | K34 | ✈️ | Brighton & Hove
@@ -711,7 +711,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Premier League Bielorusk
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-brighton-hove-albion-fc-nottingham-forest@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Brighton & Hove Albion FC - Nottingham Forest · TBD
@@ -721,7 +721,7 @@ LOCATION:American Express Stadium\, Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-nottingham-forest-crystal-palace-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:FOREST | Premier League Bielorusko | K35 | 🏟️ | Crystal Palace
@@ -731,7 +731,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Premier League Bielorusk
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-nottingham-forest-crystal-palace@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Nottingham Forest - Crystal Palace · TBD
@@ -741,7 +741,7 @@ LOCATION:City Ground\, West Bridgford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-arsenal-nottingham-forest-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:FOREST | Premier League Bielorusko | K36 | ✈️ | Arsenal 🇬
@@ -751,7 +751,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Premier League Bielorusk
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-arsenal-nottingham-forest@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Arsenal - Nottingham Forest · TBD
@@ -761,7 +761,7 @@ LOCATION:Emirates Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-nottingham-forest-ipswich-town-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:FOREST | Premier League Bielorusko | K37 | 🏟️ | Ipswich Town 
@@ -771,7 +771,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Premier League Bielorusk
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-nottingham-forest-ipswich-town@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Nottingham Forest - Ipswich Town · TBD
@@ -781,7 +781,7 @@ LOCATION:City Ground\, West Bridgford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-coventry-city-nottingham-forest-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:FOREST | Premier League Bielorusko | K38 | ✈️ | Coventry City 
@@ -791,7 +791,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Premier League Bielorusk
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-coventry-city-nottingham-forest@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:Coventry City - Nottingham Forest · TBD

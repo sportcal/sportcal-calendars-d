@@ -8,7 +8,7 @@ X-WR-CALDESC:Històric: Viquipèdia (CC BY-SA 4.0). Temporada actual: fonts
   del projecte.
 BEGIN:VEVENT
 UID:premier-hist-20260823-manchester-city-afc-bournemouth-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:CITY | Премиър лига Беларус | К1 | 🏟️ | AFC
@@ -18,7 +18,7 @@ DESCRIPTION:Резултат: 2 – 1 · Премиър лига Белар
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260823-manchester-city-afc-bournemouth@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:Manchester City 2-1 AFC Bournemouth
@@ -28,7 +28,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260828-crystal-palace-manchester-city-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:CITY | Премиър лига Беларус | К2 | ✈️ | Crys
@@ -38,7 +38,7 @@ DESCRIPTION:Резултат: 1 – 4 · Премиър лига Белар
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260828-crystal-palace-manchester-city@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:Crystal Palace 1-4 Manchester City
@@ -48,7 +48,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-manchester-city-coventry-city-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:CITY | Премиър лига Беларус | К3 | 🏟️ | Cov
@@ -58,7 +58,7 @@ DESCRIPTION:Резултат: 1 – 0 · Премиър лига Белар
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-manchester-city-coventry-city@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Manchester City 1-0 Coventry City
@@ -68,7 +68,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260913-manchester-united-manchester-city-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:CITY | Премиър лига Беларус | К4 | ✈️ | Manc
@@ -78,7 +78,7 @@ DESCRIPTION:Резултат: 0 – 1 · Премиър лига Белар
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260913-manchester-united-manchester-city@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Manchester United 0-1 Manchester City
@@ -88,7 +88,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260920-manchester-city-sunderland-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:CITY | Премиър лига Беларус | К5 | 🏟️ | Sun
@@ -98,7 +98,7 @@ DESCRIPTION:Резултат: 5 – 3 · Премиър лига Белар
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260920-manchester-city-sunderland@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Manchester City 5-3 Sunderland
@@ -108,7 +108,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261011-liverpool-manchester-city-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:CITY | Премиър лига Беларус | К6 | ✈️ | Live
@@ -118,18 +118,18 @@ DESCRIPTION:Начало: 17:30 (Europe/Madrid) · Премиър лига
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261011-liverpool-manchester-city@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART:20261011T153000Z
 DTEND:20261011T171500Z
 SUMMARY:Liverpool 0-3 Manchester City
 DESCRIPTION:Резултат: 0 – 3 · Стадион: Anfield · Пре
  миър лига Беларус
-LOCATION:Anfield
+LOCATION:Anfield\, Liverpool
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261017-manchester-city-ipswich-town-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:CITY | Премиър лига Беларус | К7 | 🏟️ | Ips
@@ -139,18 +139,18 @@ DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премиър лига
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261017-manchester-city-ipswich-town@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART:20261017T140000Z
 DTEND:20261017T154500Z
 SUMMARY:Manchester City 3-2 Ipswich Town
 DESCRIPTION:Резултат: 3 – 2 · Стадион: City of Manchester
   Stadium · Премиър лига Беларус
-LOCATION:City of Manchester Stadium
+LOCATION:City of Manchester Stadium\, Manchester
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261024-aston-villa-manchester-city-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:CITY | Премиър лига Беларус | К8 | ✈️ | Asto
@@ -160,19 +160,19 @@ DESCRIPTION:Начало: 13:30 (Europe/Madrid) · Премиър лига
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261024-aston-villa-manchester-city@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART:20261024T113000Z
 DTEND:20261024T131500Z
 SUMMARY:Aston Villa 2-1 Manchester City
 DESCRIPTION:Резултат: 2 – 1 · Стадион: Villa Park · Пр
  емиър лига Беларус
-LOCATION:Villa Park
+LOCATION:Villa Park\, Birmingham
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-manchester-city-brighton-hove-albion-fc-dia@sport
  cal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:CITY | Премиър лига Беларус | К9 | 🏟️ | Bri
@@ -182,18 +182,18 @@ DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премиър лига
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-manchester-city-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART:20261031T150000Z
 DTEND:20261031T164500Z
 SUMMARY:Manchester City 0-1 Brighton & Hove Albion FC
 DESCRIPTION:Резултат: 0 – 1 · Стадион: City of Manchester
   Stadium · Премиър лига Беларус
-LOCATION:City of Manchester Stadium
+LOCATION:City of Manchester Stadium\, Manchester
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-nottingham-forest-manchester-city-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:CITY | Премиър лига Беларус | К10 | ✈️ | Not
@@ -203,18 +203,18 @@ DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премиър лига
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-nottingham-forest-manchester-city@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Nottingham Forest 3-1 Manchester City
 DESCRIPTION:Резултат: 3 – 1 · Стадион: City Ground · П
  ремиър лига Беларус
-LOCATION:City Ground
+LOCATION:City Ground\, West Bridgford
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-manchester-city-fulham-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:CITY | Премиър лига Беларус | К11 | 🏟️ | Fu
@@ -224,18 +224,18 @@ DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премиър лига
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-manchester-city-fulham@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Manchester City 1-1 Fulham
 DESCRIPTION:Резултат: 1 – 1 · Стадион: City of Manchester
   Stadium · Премиър лига Беларус
-LOCATION:City of Manchester Stadium
+LOCATION:City of Manchester Stadium\, Manchester
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-arsenal-manchester-city-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:CITY | Премиър лига Беларус | К12 | ✈️ | Ars
@@ -245,18 +245,18 @@ DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премиър лига
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-arsenal-manchester-city@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Arsenal 2-2 Manchester City
 DESCRIPTION:Резултат: 2 – 2 · Стадион: Emirates Stadium 
  · Премиър лига Беларус
-LOCATION:Emirates Stadium
+LOCATION:Emirates Stadium\, London
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-manchester-city-leeds-united-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:CITY | Премиър лига Беларус | К13 | 🏟️ | Le
@@ -266,18 +266,18 @@ DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Премиър лига
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-manchester-city-leeds-united@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART:20261202T200000Z
 DTEND:20261202T214500Z
 SUMMARY:Manchester City 2-0 Leeds United
 DESCRIPTION:Резултат: 2 – 0 · Стадион: City of Manchester
   Stadium · Премиър лига Беларус
-LOCATION:City of Manchester Stadium
+LOCATION:City of Manchester Stadium\, Manchester
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-brentford-fc-manchester-city-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:CITY | Премиър лига Беларус | К14 | ✈️ | Bre
@@ -287,18 +287,18 @@ DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премиър лига
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-brentford-fc-manchester-city@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Brentford FC 1-1 Manchester City
 DESCRIPTION:Резултат: 1 – 1 · Стадион: Brentford Communit
  y Stadium · Премиър лига Беларус
-LOCATION:Brentford Community Stadium
+LOCATION:Brentford Community Stadium\, London
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261212-manchester-city-chelsea-dia@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:CITY | Премиър лига Беларус | К15 | 🏟️ | Ch
@@ -308,18 +308,18 @@ DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премиър лига
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261212-manchester-city-chelsea@sportcal
-DTSTAMP:20261215T105614Z
+DTSTAMP:20261215T120056Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Manchester City 3-3 Chelsea
 DESCRIPTION:Резултат: 3 – 3 · Стадион: City of Manchester
   Stadium · Премиър лига Беларус
-LOCATION:City of Manchester Stadium
+LOCATION:City of Manchester Stadium\, Manchester
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-manchester-city-hull-city-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:CITY | Премиър лига Беларус | К16 | 🏟️ | Hu
@@ -329,7 +329,7 @@ DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премиър лига
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-manchester-city-hull-city@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Manchester City - Hull City
@@ -338,7 +338,7 @@ LOCATION:Etihad Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-newcastle-united-manchester-city-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:CITY | Премиър лига Беларус | К17 | ✈️ | New
@@ -348,7 +348,7 @@ DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Премиър лига
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-newcastle-united-manchester-city@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART:20261226T200000Z
 DTEND:20261226T214500Z
 SUMMARY:Newcastle United - Manchester City
@@ -357,7 +357,7 @@ LOCATION:St James' Park\, Newcastle upon Tyne
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261229-everton-manchester-city-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:CITY | Премиър лига Беларус | К18 | ✈️ | Eve
@@ -367,7 +367,7 @@ DESCRIPTION:Начало: 21:15 (Europe/Madrid) · Премиър лига
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261229-everton-manchester-city@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART:20261229T201500Z
 DTEND:20261229T220000Z
 SUMMARY:Everton - Manchester City
@@ -376,7 +376,7 @@ LOCATION:Hill Dickinson Stadium\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270103-manchester-city-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:CITY | Премиър лига Беларус | К19 | 🏟️ | To
@@ -386,7 +386,7 @@ DESCRIPTION:Начало: 17:30 (Europe/Madrid) · Премиър лига
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270103-manchester-city-tottenham-hotspur@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART:20270103T163000Z
 DTEND:20270103T181500Z
 SUMMARY:Manchester City - Tottenham Hotspur
@@ -395,7 +395,7 @@ LOCATION:Etihad Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270106-leeds-united-manchester-city-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:CITY | Премиър лига Беларус | К20 | ✈️ | Lee
@@ -405,7 +405,7 @@ DESCRIPTION:Начало: 21:15 (Europe/Madrid) · Премиър лига
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270106-leeds-united-manchester-city@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART:20270106T201500Z
 DTEND:20270106T220000Z
 SUMMARY:Leeds United - Manchester City
@@ -414,7 +414,7 @@ LOCATION:Elland Road\, Leeds
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-manchester-city-nottingham-forest-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:CITY | Премиър лига Беларус | К21 | 🏟️ | No
@@ -424,7 +424,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-manchester-city-nottingham-forest@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Manchester City - Nottingham Forest · TBD
@@ -435,7 +435,7 @@ LOCATION:Etihad Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-brighton-hove-albion-fc-manchester-city-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:CITY | Премиър лига Беларус | К22 | ✈️ | Bri
@@ -445,7 +445,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-brighton-hove-albion-fc-manchester-city@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Brighton & Hove Albion FC - Manchester City · TBD
@@ -456,7 +456,7 @@ LOCATION:American Express Stadium\, Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-manchester-city-arsenal-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:CITY | Премиър лига Беларус | К23 | 🏟️ | Ar
@@ -466,7 +466,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-manchester-city-arsenal@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Manchester City - Arsenal · TBD
@@ -477,7 +477,7 @@ LOCATION:Etihad Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-fulham-manchester-city-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:CITY | Премиър лига Беларус | К24 | ✈️ | Ful
@@ -487,7 +487,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-fulham-manchester-city@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Fulham - Manchester City · TBD
@@ -498,7 +498,7 @@ LOCATION:Craven Cottage\, Fulham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-tottenham-hotspur-manchester-city-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:CITY | Премиър лига Беларус | К25 | ✈️ | Tot
@@ -508,7 +508,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-tottenham-hotspur-manchester-city@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Tottenham Hotspur - Manchester City · TBD
@@ -519,7 +519,7 @@ LOCATION:Tottenham Hotspur Stadium\, Tottenham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-manchester-city-newcastle-united-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:CITY | Премиър лига Беларус | К26 | 🏟️ | Ne
@@ -529,7 +529,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-manchester-city-newcastle-united@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Manchester City - Newcastle United · TBD
@@ -540,7 +540,7 @@ LOCATION:Etihad Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-hull-city-manchester-city-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:CITY | Премиър лига Беларус | К27 | ✈️ | Hul
@@ -550,18 +550,18 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-hull-city-manchester-city@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Hull City - Manchester City · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Премиър лиг
  а Беларус
-LOCATION:MKM Stadium
+LOCATION:MKM Stadium\, Hull
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-manchester-city-everton-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:CITY | Премиър лига Беларус | К28 | 🏟️ | Ev
@@ -571,7 +571,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-manchester-city-everton@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Manchester City - Everton · TBD
@@ -582,7 +582,7 @@ LOCATION:Etihad Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-coventry-city-manchester-city-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:CITY | Премиър лига Беларус | К29 | ✈️ | Cov
@@ -592,7 +592,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-coventry-city-manchester-city@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Coventry City - Manchester City · TBD
@@ -603,7 +603,7 @@ LOCATION:Coventry Building Society Arena\, Coventry
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-manchester-city-manchester-united-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:CITY | Премиър лига Беларус | К30 | 🏟️ | Ma
@@ -613,7 +613,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-manchester-city-manchester-united@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Manchester City - Manchester United · TBD
@@ -624,7 +624,7 @@ LOCATION:Etihad Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-afc-bournemouth-manchester-city-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:CITY | Премиър лига Беларус | К31 | ✈️ | AFC
@@ -634,7 +634,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-afc-bournemouth-manchester-city@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:AFC Bournemouth - Manchester City · TBD
@@ -645,7 +645,7 @@ LOCATION:Vitality Stadium\, Bournemouth
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-chelsea-manchester-city-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:CITY | Премиър лига Беларус | К33 | ✈️ | Che
@@ -655,7 +655,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-chelsea-manchester-city@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Chelsea - Manchester City · TBD
@@ -666,7 +666,7 @@ LOCATION:Stamford Bridge\, Fulham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-manchester-city-crystal-palace-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:CITY | Премиър лига Беларус | К32 | 🏟️ | Cr
@@ -676,7 +676,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-manchester-city-crystal-palace@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Manchester City - Crystal Palace · TBD
@@ -687,7 +687,7 @@ LOCATION:Etihad Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-manchester-city-brentford-fc-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:CITY | Премиър лига Беларус | К34 | 🏟️ | Br
@@ -697,7 +697,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-manchester-city-brentford-fc@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Manchester City - Brentford FC · TBD
@@ -708,7 +708,7 @@ LOCATION:Etihad Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-manchester-city-liverpool-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:CITY | Премиър лига Беларус | К35 | 🏟️ | Li
@@ -718,7 +718,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-manchester-city-liverpool@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Manchester City - Liverpool · TBD
@@ -729,7 +729,7 @@ LOCATION:Etihad Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-ipswich-town-manchester-city-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:CITY | Премиър лига Беларус | К36 | ✈️ | Ips
@@ -739,7 +739,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-ipswich-town-manchester-city@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Ipswich Town - Manchester City · TBD
@@ -750,7 +750,7 @@ LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-manchester-city-aston-villa-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:CITY | Премиър лига Беларус | К37 | 🏟️ | As
@@ -760,7 +760,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-manchester-city-aston-villa@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Manchester City - Aston Villa · TBD
@@ -771,7 +771,7 @@ LOCATION:Etihad Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-sunderland-manchester-city-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:CITY | Премиър лига Беларус | К38 | ✈️ | Sun
@@ -781,7 +781,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-sunderland-manchester-city@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T115815Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:Sunderland - Manchester City · TBD
