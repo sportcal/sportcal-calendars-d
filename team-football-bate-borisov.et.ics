@@ -8,41 +8,43 @@ X-WR-CALDESC:Totes les competicions: Belarusian Cup\, Premier League.
 X-SPORTCAL-COMBINED:belarusiancup,premierleagueby
 BEGIN:VEVENT
 UID:premierleagueby-20260321-neman-grodno-bate-borisov-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
 SUMMARY:BATE | Valgevene Premium liiga | V1 | ✈️ | Neman Grodno 🇧
  🇾
-DESCRIPTION:Valgevene Premium liiga
+DESCRIPTION:Valgevene Premium liiga\nStaadion: Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260321-neman-grodno-bate-borisov@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
 SUMMARY:Neman Grodno 0-0 BATE Borisov
 DESCRIPTION:Valgevene Premium liiga
+LOCATION:Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260405-bate-borisov-baranovichi-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260405
 DTEND;VALUE=DATE:20260406
 SUMMARY:BATE | Valgevene Premium liiga | V2 | 🏟️ | Baranovichi 🇧
  🇾
-DESCRIPTION:Valgevene Premium liiga
+DESCRIPTION:Valgevene Premium liiga\nStaadion: Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260405-bate-borisov-baranovichi@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260405
 DTEND;VALUE=DATE:20260406
 SUMMARY:BATE Borisov 3-0 Baranovichi
 DESCRIPTION:Valgevene Premium liiga
+LOCATION:Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260411-vitebsk-bate-borisov-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260412
 SUMMARY:BATE | Valgevene Premium liiga | V3 | ✈️ | Vitebsk 🇧🇾
@@ -50,7 +52,7 @@ DESCRIPTION:Valgevene Premium liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260411-vitebsk-bate-borisov@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260412
 SUMMARY:Vitebsk 1-0 BATE Borisov
@@ -58,24 +60,25 @@ DESCRIPTION:Valgevene Premium liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260419-bate-borisov-maxline-vitebsk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260419
 DTEND;VALUE=DATE:20260420
 SUMMARY:BATE | Valgevene Premium liiga | V4 | 🏟️ | Maxline Vitebsk 
  🇧🇾
-DESCRIPTION:Valgevene Premium liiga
+DESCRIPTION:Valgevene Premium liiga\nStaadion: Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260419-bate-borisov-maxline-vitebsk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260419
 DTEND;VALUE=DATE:20260420
 SUMMARY:BATE Borisov 1-2 Maxline Vitebsk
 DESCRIPTION:Valgevene Premium liiga
+LOCATION:Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260424-minsk-bate-borisov-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 SUMMARY:BATE | Valgevene Premium liiga | V5 | ✈️ | Minsk 🇧🇾
@@ -83,7 +86,7 @@ DESCRIPTION:Valgevene Premium liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260424-minsk-bate-borisov@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 SUMMARY:Minsk 1-0 BATE Borisov
@@ -91,109 +94,115 @@ DESCRIPTION:Valgevene Premium liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260503-bate-borisov-dynamo-brest-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260503
 DTEND;VALUE=DATE:20260504
 SUMMARY:BATE | Valgevene Premium liiga | V6 | 🏟️ | Dynamo Brest 🇧
  🇾
-DESCRIPTION:Valgevene Premium liiga
+DESCRIPTION:Valgevene Premium liiga\nStaadion: Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260503-bate-borisov-dynamo-brest@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260503
 DTEND;VALUE=DATE:20260504
 SUMMARY:BATE Borisov 0-3 Dynamo Brest
 DESCRIPTION:Valgevene Premium liiga
+LOCATION:Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260510-naftan-novopolotsk-bate-borisov-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260510
 DTEND;VALUE=DATE:20260511
 SUMMARY:BATE | Valgevene Premium liiga | V7 | ✈️ | Naftan Novopolotsk 
  🇧🇾
-DESCRIPTION:Valgevene Premium liiga
+DESCRIPTION:Valgevene Premium liiga\nStaadion: Atlant Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260510-naftan-novopolotsk-bate-borisov@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260510
 DTEND;VALUE=DATE:20260511
 SUMMARY:Naftan Novopolotsk 0-0 BATE Borisov
 DESCRIPTION:Valgevene Premium liiga
+LOCATION:Atlant Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260520-bate-borisov-dinamo-minsk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
 SUMMARY:BATE | Valgevene Premium liiga | V8 | 🏟️ | Dinamo Minsk 🇧
  🇾
-DESCRIPTION:Valgevene Premium liiga
+DESCRIPTION:Valgevene Premium liiga\nStaadion: Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260520-bate-borisov-dinamo-minsk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
 SUMMARY:BATE Borisov 0-0 Dinamo Minsk
 DESCRIPTION:Valgevene Premium liiga
+LOCATION:Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260524-slavia-mozyr-bate-borisov-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260524
 DTEND;VALUE=DATE:20260525
 SUMMARY:BATE | Valgevene Premium liiga | V9 | ✈️ | Slavia Mozyr 🇧
  🇾
-DESCRIPTION:Valgevene Premium liiga
+DESCRIPTION:Valgevene Premium liiga\nStaadion: Yunost Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260524-slavia-mozyr-bate-borisov@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260524
 DTEND;VALUE=DATE:20260525
 SUMMARY:Slavia Mozyr 1-1 BATE Borisov
 DESCRIPTION:Valgevene Premium liiga
+LOCATION:Yunost Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260531-bate-borisov-dnepr-mogilev-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260531
 DTEND;VALUE=DATE:20260601
 SUMMARY:BATE | Valgevene Premium liiga | V10 | 🏟️ | Dnepr Mogilev 🇧
  🇾
-DESCRIPTION:Valgevene Premium liiga
+DESCRIPTION:Valgevene Premium liiga\nStaadion: Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260531-bate-borisov-dnepr-mogilev@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260531
 DTEND;VALUE=DATE:20260601
 SUMMARY:BATE Borisov 1-1 Dnepr Mogilev
 DESCRIPTION:Valgevene Premium liiga
+LOCATION:Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260612-belshina-bobruisk-bate-borisov-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:BATE | Valgevene Premium liiga | V11 | ✈️ | Belshina Bobruisk 
  🇧🇾
-DESCRIPTION:Valgevene Premium liiga
+DESCRIPTION:Valgevene Premium liiga\nStaadion: Spartak Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260612-belshina-bobruisk-bate-borisov@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:Belshina Bobruisk 1-1 BATE Borisov
 DESCRIPTION:Valgevene Premium liiga
+LOCATION:Spartak Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260617-molodechno-bate-borisov-dia@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260617
 DTEND;VALUE=DATE:20260618
 SUMMARY:BATE | Valgevene karikas | Kuueteistkümnendikfinaal | ✈️ | Mol
@@ -203,7 +212,7 @@ DESCRIPTION:Mängu algus: 03:00 (Europe/Madrid) · Valgevene karikas\nStaad
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260617-molodechno-bate-borisov@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260617T010000Z
 DTEND:20260617T024500Z
 SUMMARY:Molodechno 1-4 BATE Borisov
@@ -212,58 +221,61 @@ LOCATION:City Stadium\, Maladzyechna
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260621-bate-borisov-arsenal-dzerzhinsk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
 SUMMARY:BATE | Valgevene Premium liiga | V12 | 🏟️ | Arsenal Dzerzhinsk
   🇧🇾
-DESCRIPTION:Valgevene Premium liiga
+DESCRIPTION:Valgevene Premium liiga\nStaadion: Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260621-bate-borisov-arsenal-dzerzhinsk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
 SUMMARY:BATE Borisov 2-3 Arsenal Dzerzhinsk
 DESCRIPTION:Valgevene Premium liiga
+LOCATION:Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260627-torpedo-belaz-zhodino-bate-borisov-dia@sportca
  l
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:BATE | Valgevene Premium liiga | V13 | ✈️ | Torpedo-BelAZ Zhodi
  no 🇧🇾
-DESCRIPTION:Valgevene Premium liiga
+DESCRIPTION:Valgevene Premium liiga\nStaadion: Torpedo Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260627-torpedo-belaz-zhodino-bate-borisov@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:Torpedo-BelAZ Zhodino 3-0 BATE Borisov
 DESCRIPTION:Valgevene Premium liiga
+LOCATION:Torpedo Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260702-bate-borisov-gomel-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260702
 DTEND;VALUE=DATE:20260703
 SUMMARY:BATE | Valgevene Premium liiga | V14 | 🏟️ | Gomel 🇧🇾
-DESCRIPTION:Valgevene Premium liiga
+DESCRIPTION:Valgevene Premium liiga\nStaadion: Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260702-bate-borisov-gomel@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260702
 DTEND;VALUE=DATE:20260703
 SUMMARY:BATE Borisov 0-1 Gomel
 DESCRIPTION:Valgevene Premium liiga
+LOCATION:Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260809-baranovichi-bate-borisov-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:BATE | Valgevene Premium liiga | V17 | ✈️ | Baranovichi 🇧
@@ -272,7 +284,7 @@ DESCRIPTION:Valgevene Premium liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260809-baranovichi-bate-borisov@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:Baranovichi 2-2 BATE Borisov
@@ -280,227 +292,242 @@ DESCRIPTION:Valgevene Premium liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260815-bate-borisov-vitebsk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:BATE | Valgevene Premium liiga | V18 | 🏟️ | Vitebsk 🇧🇾
-DESCRIPTION:Valgevene Premium liiga
+DESCRIPTION:Valgevene Premium liiga\nStaadion: Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260815-bate-borisov-vitebsk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:BATE Borisov 1-0 Vitebsk
 DESCRIPTION:Valgevene Premium liiga
+LOCATION:Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260823-maxline-vitebsk-bate-borisov-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:BATE | Valgevene Premium liiga | V19 | ✈️ | Maxline Vitebsk 
  🇧🇾
-DESCRIPTION:Valgevene Premium liiga
+DESCRIPTION:Valgevene Premium liiga\nStaadion: Dinamo-Yuni
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260823-maxline-vitebsk-bate-borisov@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:Maxline Vitebsk 0-0 BATE Borisov
 DESCRIPTION:Valgevene Premium liiga
+LOCATION:Dinamo-Yuni
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260830-bate-borisov-minsk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:BATE | Valgevene Premium liiga | V20 | 🏟️ | Minsk 🇧🇾
-DESCRIPTION:Valgevene Premium liiga
+DESCRIPTION:Valgevene Premium liiga\nStaadion: Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260830-bate-borisov-minsk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:BATE Borisov 2-1 Minsk
 DESCRIPTION:Valgevene Premium liiga
+LOCATION:Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260903-isloch-minsk-raion-bate-borisov-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:BATE | Valgevene Premium liiga | V15 | ✈️ | Isloch Minsk Raion 
  🇧🇾
-DESCRIPTION:Valgevene Premium liiga
+DESCRIPTION:Valgevene Premium liiga\nStaadion: Olympic Sports and Recreatio
+ n Center
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260903-isloch-minsk-raion-bate-borisov@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:Isloch Minsk Raion 2-0 BATE Borisov
 DESCRIPTION:Valgevene Premium liiga
+LOCATION:Olympic Sports and Recreation Center
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260907-dynamo-brest-bate-borisov-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:BATE | Valgevene Premium liiga | V21 | ✈️ | Dynamo Brest 🇧
  🇾
-DESCRIPTION:Valgevene Premium liiga
+DESCRIPTION:Valgevene Premium liiga\nStaadion: Regional Sport Complex Brest
+ sky
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260907-dynamo-brest-bate-borisov@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:Dynamo Brest 1-0 BATE Borisov
 DESCRIPTION:Valgevene Premium liiga
+LOCATION:Regional Sport Complex Brestsky
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260913-bate-borisov-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:BATE | Valgevene Premium liiga | V22 | 🏟️ | Naftan Novopolotsk
   🇧🇾
-DESCRIPTION:Valgevene Premium liiga
+DESCRIPTION:Valgevene Premium liiga\nStaadion: Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260913-bate-borisov-naftan-novopolotsk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:BATE Borisov 2-2 Naftan Novopolotsk
 DESCRIPTION:Valgevene Premium liiga
+LOCATION:Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260919-dinamo-minsk-bate-borisov-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:BATE | Valgevene Premium liiga | V23 | ✈️ | Dinamo Minsk 🇧
  🇾
-DESCRIPTION:Valgevene Premium liiga
+DESCRIPTION:Valgevene Premium liiga\nStaadion: National Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260919-dinamo-minsk-bate-borisov@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Dinamo Minsk 2-0 BATE Borisov
 DESCRIPTION:Valgevene Premium liiga
+LOCATION:National Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261010-bate-borisov-slavia-mozyr-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:BATE | Valgevene Premium liiga | V24 | 🏟️ | Slavia Mozyr 🇧
  🇾
-DESCRIPTION:Valgevene Premium liiga
+DESCRIPTION:Valgevene Premium liiga\nStaadion: Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261010-bate-borisov-slavia-mozyr@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:BATE Borisov 2-1 Slavia Mozyr
 DESCRIPTION:Valgevene Premium liiga
+LOCATION:Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261014-bate-borisov-neman-grodno-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:BATE | Valgevene Premium liiga | V16 | 🏟️ | Neman Grodno 🇧
  🇾
-DESCRIPTION:Valgevene Premium liiga
+DESCRIPTION:Valgevene Premium liiga\nStaadion: Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261014-bate-borisov-neman-grodno@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:BATE Borisov 0-2 Neman Grodno
 DESCRIPTION:Valgevene Premium liiga
+LOCATION:Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261018-dnepr-mogilev-bate-borisov-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:BATE | Valgevene Premium liiga | V25 | ✈️ | Dnepr Mogilev 🇧
  🇾
-DESCRIPTION:Valgevene Premium liiga
+DESCRIPTION:Valgevene Premium liiga\nStaadion: Spartak Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261018-dnepr-mogilev-bate-borisov@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Dnepr Mogilev 2-1 BATE Borisov
 DESCRIPTION:Valgevene Premium liiga
+LOCATION:Spartak Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261024-bate-borisov-belshina-bobruisk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:BATE | Valgevene Premium liiga | V26 | 🏟️ | Belshina Bobruisk 
  🇧🇾
-DESCRIPTION:Valgevene Premium liiga
+DESCRIPTION:Valgevene Premium liiga\nStaadion: Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261024-bate-borisov-belshina-bobruisk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:BATE Borisov 0-1 Belshina Bobruisk
 DESCRIPTION:Valgevene Premium liiga
+LOCATION:Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261030-arsenal-dzerzhinsk-bate-borisov-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:BATE | Valgevene Premium liiga | V27 | ✈️ | Arsenal Dzerzhinsk 
  🇧🇾
-DESCRIPTION:Valgevene Premium liiga
+DESCRIPTION:Valgevene Premium liiga\nStaadion: Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261030-arsenal-dzerzhinsk-bate-borisov@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:Arsenal Dzerzhinsk 1-0 BATE Borisov
 DESCRIPTION:Valgevene Premium liiga
+LOCATION:Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261107-bate-borisov-torpedo-belaz-zhodino-dia@sportca
  l
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:BATE | Valgevene Premium liiga | V28 | 🏟️ | Torpedo-BelAZ Zhod
  ino 🇧🇾
-DESCRIPTION:Valgevene Premium liiga
+DESCRIPTION:Valgevene Premium liiga\nStaadion: Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261107-bate-borisov-torpedo-belaz-zhodino@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:BATE Borisov 1-0 Torpedo-BelAZ Zhodino
 DESCRIPTION:Valgevene Premium liiga
+LOCATION:Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20261111-orsha-bate-borisov@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261110T233000Z
 DTEND:20261111T011500Z
 SUMMARY:Orsha 2-3 BATE Borisov
@@ -509,7 +536,7 @@ LOCATION:City Stadium\, Orsha
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20261111-orsha-bate-borisov-dia@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:BATE | Valgevene karikas | Kaheksandikfinaal | ✈️ | Orsha 🇧
@@ -519,35 +546,37 @@ DESCRIPTION:Mängu algus: 00:30 (Europe/Madrid) · Valgevene karikas\nStaad
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261121-gomel-bate-borisov-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:BATE | Valgevene Premium liiga | V29 | ✈️ | Gomel 🇧🇾
-DESCRIPTION:Valgevene Premium liiga
+DESCRIPTION:Valgevene Premium liiga\nStaadion: Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261121-gomel-bate-borisov@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Gomel 3-1 BATE Borisov
 DESCRIPTION:Valgevene Premium liiga
+LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261128-bate-borisov-isloch-minsk-raion-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:BATE | Valgevene Premium liiga | V30 | 🏟️ | Isloch Minsk Raion
   🇧🇾
-DESCRIPTION:Valgevene Premium liiga
+DESCRIPTION:Valgevene Premium liiga\nStaadion: Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261128-bate-borisov-isloch-minsk-raion@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:BATE Borisov 1-1 Isloch Minsk Raion
 DESCRIPTION:Valgevene Premium liiga
+LOCATION:Haradski Stadium
 END:VEVENT
 END:VCALENDAR

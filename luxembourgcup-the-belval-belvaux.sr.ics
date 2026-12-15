@@ -9,56 +9,58 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-moutfort-medingen-the-belval-belvaux-dia@sportca
  l
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:THE BELVAL BELVAUX | Куп Луксембург | Drugo kolo | ✈
  ️ | Moutfort-Medingen 🇱🇺
-DESCRIPTION:Куп Луксембург
+DESCRIPTION:Куп Луксембург\nStadion: Stade de Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-moutfort-medingen-the-belval-belvaux@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Moutfort-Medingen 1-4 The Belval Belvaux
 DESCRIPTION:Куп Луксембург
+LOCATION:Stade de Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-the-belval-belvaux-etzella-ettelbruck-dia@sportc
  al
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:THE BELVAL BELVAUX | Куп Луксембург | Šesnaestina fin
  ala | 🏟️ | Etzella Ettelbruck 🇱🇺
-DESCRIPTION:Куп Луксембург
+DESCRIPTION:Куп Луксембург\nStadion: Stade FC The Belval
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-the-belval-belvaux-etzella-ettelbruck@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:The Belval Belvaux 4-4 Etzella Ettelbruck
 DESCRIPTION:Куп Луксембург\nThe Belval Belvaux won 4–3 on pe
  nalties. After extra time.
+LOCATION:Stade FC The Belval
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-the-belval-belvaux-differdange-03-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:THE BELVAL BELVAUX | Куп Луксембург | Osmina finala | 
  🏟️ | Differdange 03 🇱🇺
-DESCRIPTION:Vreme početka čeka potvrdu · Куп Луксембург
+DESCRIPTION:Куп Луксембург\nStadion: Stade FC The Belval
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-the-belval-belvaux-differdange-03@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:The Belval Belvaux - Differdange 03 · TBD
-DESCRIPTION:Čeka se potvrda: vreme početka još nije zvanično. · Куп
-  Луксембург
+SUMMARY:The Belval Belvaux 2-7 Differdange 03
+DESCRIPTION:Куп Луксембург
+LOCATION:Stade FC The Belval
 END:VEVENT
 END:VCALENDAR

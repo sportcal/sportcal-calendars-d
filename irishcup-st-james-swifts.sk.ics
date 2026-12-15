@@ -8,75 +8,83 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260912-st-james-swifts-inspired-talents-f-c-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:ST JAMES' SWIFTS | Pohár Northern Ireland | Druhé kolo | 🏟️ 
  | Inspired Talents F.C. 🇬🇧
-DESCRIPTION:Pohár Northern Ireland
+DESCRIPTION:Pohár Northern Ireland\nŠtadión: Donegal Celtic Park\, Belfa
+ st
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-st-james-swifts-inspired-talents-f-c@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:St James' Swifts 6-0 Inspired Talents F.C.
 DESCRIPTION:Pohár Northern Ireland
+LOCATION:Donegal Celtic Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261031-dollingstown-st-james-swifts-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:ST JAMES' SWIFTS | Pohár Northern Ireland | Tretie kolo | ✈️ |
   Dollingstown 🇬🇧
-DESCRIPTION:Pohár Northern Ireland
+DESCRIPTION:Pohár Northern Ireland\nŠtadión: Planters ParkDollingstown\,
+  County Down
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261031-dollingstown-st-james-swifts@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Dollingstown 1-3 St James' Swifts
 DESCRIPTION:Pohár Northern Ireland
+LOCATION:Planters ParkDollingstown\, County Down
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261121-greenisland-st-james-swifts-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:ST JAMES' SWIFTS | Pohár Northern Ireland | Štvrté kolo | ✈️
   | Greenisland 🇬🇧
-DESCRIPTION:Pohár Northern Ireland
+DESCRIPTION:Pohár Northern Ireland\nŠtadión: Glenkeen Avenue\, Greenisla
+ nd
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261121-greenisland-st-james-swifts@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Greenisland 2-3 St James' Swifts
 DESCRIPTION:Pohár Northern Ireland
+LOCATION:Glenkeen Avenue\, Greenisland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261205-st-james-swifts-ballymoney-united-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:ST JAMES' SWIFTS | Pohár Northern Ireland | Piate kolo | 🏟️ |
   Ballymoney United 🇬🇧
-DESCRIPTION:Pohár Northern Ireland
+DESCRIPTION:Pohár Northern Ireland\nŠtadión: Donegal Celtic Park\, Belfa
+ st
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261205-st-james-swifts-ballymoney-united@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:St James' Swifts 5-4 Ballymoney United
 DESCRIPTION:Pohár Northern Ireland\nPo predĺžení.
+LOCATION:Donegal Celtic Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20270109-st-james-swifts-dungannon-swifts-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:ST JAMES' SWIFTS | Pohár Northern Ireland | Šieste kolo | 🏟️
@@ -85,11 +93,12 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Pohár Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20270109-st-james-swifts-dungannon-swifts@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:St James' Swifts - Dungannon Swifts · TBD
 DESCRIPTION:Čaká sa na potvrdenie: čas začiatku ešte nie je oficiálny
  . · Pohár Northern Ireland
+LOCATION:Donegal Celtic Park\, Belfast
 END:VEVENT
 END:VCALENDAR

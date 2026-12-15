@@ -8,133 +8,149 @@ X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:europa-20260916-olympiakos-piraeus-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:OLYMPIAKOS | Evrópudeildin | U1 | 🏟️ | Jagiellonia Białystok
   🇵🇱
-DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA
+DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
+ angur: Karaiskakis Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260916-olympiakos-piraeus-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260916T190000Z
 DTEND:20260916T204500Z
 SUMMARY:Olympiakos Piraeus 2-1 Jagiellonia Białystok
 DESCRIPTION:Evrópudeild UEFA
+LOCATION:Karaiskakis Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-olympique-marseille-olympiakos-piraeus-dia@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:OLYMPIAKOS | Evrópudeildin | U2 | ✈️ | Olympique Marseille 
  🇫🇷
-DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA
+DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
+ angur: CEPAC Vélodrome
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-olympique-marseille-olympiakos-piraeus@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261015T190000Z
 DTEND:20261015T204500Z
 SUMMARY:Olympique Marseille 0-1 Olympiakos Piraeus
 DESCRIPTION:Evrópudeild UEFA
+LOCATION:CEPAC Vélodrome
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-olympiakos-piraeus-sparta-praag-dia@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:OLYMPIAKOS | Evrópudeildin | U3 | 🏟️ | Sparta Praag 🇨🇿
-DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA
+DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
+ angur: Karaiskakis Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-olympiakos-piraeus-sparta-praag@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261022T190000Z
 DTEND:20261022T204500Z
 SUMMARY:Olympiakos Piraeus 1-0 Sparta Praag
 DESCRIPTION:Evrópudeild UEFA
+LOCATION:Karaiskakis Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261104-stade-rennais-olympiakos-piraeus-dia@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:OLYMPIAKOS | Evrópudeildin | U4 | ✈️ | Stade Rennais 🇫🇷
-DESCRIPTION:Upphaf leiks: 16:30 (Europe/Madrid) · Evrópudeild UEFA
+DESCRIPTION:Upphaf leiks: 16:30 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
+ angur: Roazhon Park
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261104-stade-rennais-olympiakos-piraeus@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261104T153000Z
 DTEND:20261104T171500Z
 SUMMARY:Stade Rennais 0-0 Olympiakos Piraeus
 DESCRIPTION:Evrópudeild UEFA
+LOCATION:Roazhon Park
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-olympiakos-piraeus-ac-milan-dia@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:OLYMPIAKOS | Evrópudeildin | U5 | 🏟️ | AC Milan 🇮🇹
-DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Evrópudeild UEFA
+DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
+ angur: Karaiskakis Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-olympiakos-piraeus-ac-milan@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261126T174500Z
 DTEND:20261126T193000Z
 SUMMARY:Olympiakos Piraeus 2-4 AC Milan
 DESCRIPTION:Evrópudeild UEFA
+LOCATION:Karaiskakis Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-celje-olympiakos-piraeus-dia@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:OLYMPIAKOS | Evrópudeildin | U6 | ✈️ | Celje 🇸🇮
-DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Evrópudeild UEFA
+DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
+ angur: Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-celje-olympiakos-piraeus@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261210T174500Z
 DTEND:20261210T193000Z
 SUMMARY:Celje 1-1 Olympiakos Piraeus
 DESCRIPTION:Evrópudeild UEFA
+LOCATION:Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-olympiakos-piraeus-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:OLYMPIAKOS | Evrópudeildin | U7 | 🏟️ | 1899 Hoffenheim 🇩
  🇪
-DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Evrópudeild UEFA
+DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
+ angur: Karaiskakis Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-olympiakos-piraeus-1899-hoffenheim@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270121T174500Z
 DTEND:20270121T193000Z
 SUMMARY:Olympiakos Piraeus - 1899 Hoffenheim
 DESCRIPTION:Evrópudeild UEFA
+LOCATION:Karaiskakis Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-torreense-olympiakos-piraeus-dia@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:OLYMPIAKOS | Evrópudeildin | U8 | ✈️ | Torreense 🇵🇹
-DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA
+DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
+ angur: Estádio Manuel Marques
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-torreense-olympiakos-piraeus@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270128T200000Z
 DTEND:20270128T214500Z
 SUMMARY:Torreense - Olympiakos Piraeus
 DESCRIPTION:Evrópudeild UEFA
+LOCATION:Estádio Manuel Marques
 END:VEVENT
 END:VCALENDAR

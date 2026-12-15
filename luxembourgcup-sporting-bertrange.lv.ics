@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:luxembourgcup-20260906-ehlerange-sporting-bertrange-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:SPORTING BERTRANGE | Luksemburga kauss | Pirmā kārta | ✈️ | E
@@ -17,7 +17,7 @@ DESCRIPTION:Luksemburga kauss
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260906-ehlerange-sporting-bertrange@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Ehlerange 1-3 Sporting Bertrange
@@ -25,54 +25,56 @@ DESCRIPTION:Luksemburga kauss
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-sporting-bertrange-marisca-mersch-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:SPORTING BERTRANGE | Luksemburga kauss | Otrā kārta | 🏟️ | M
  arisca Mersch 🇱🇺
-DESCRIPTION:Luksemburga kauss
+DESCRIPTION:Luksemburga kauss\nStadions: Stade de Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-sporting-bertrange-marisca-mersch@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Sporting Bertrange 3-2 Marisca Mersch
 DESCRIPTION:Luksemburga kauss
+LOCATION:Stade de Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-sporting-bertrange-hostert-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:SPORTING BERTRANGE | Luksemburga kauss | Sešpadsmitdaļfināls | 
  🏟️ | Hostert 🇱🇺
-DESCRIPTION:Luksemburga kauss
+DESCRIPTION:Luksemburga kauss\nStadions: Stade de Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-sporting-bertrange-hostert@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Sporting Bertrange 3-2 Hostert
 DESCRIPTION:Luksemburga kauss
+LOCATION:Stade de Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-minerva-lintgen-sporting-bertrange-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:SPORTING BERTRANGE | Luksemburga kauss | Astotdaļfināls | ✈️ 
  | Minerva Lintgen 🇱🇺
-DESCRIPTION:Laiks gaida apstiprinājumu · Luksemburga kauss
+DESCRIPTION:Luksemburga kauss\nStadions: Stade Jean Donnersbach
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-minerva-lintgen-sporting-bertrange@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:Minerva Lintgen - Sporting Bertrange · TBD
-DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Luk
- semburga kauss
+SUMMARY:Minerva Lintgen 5-0 Sporting Bertrange
+DESCRIPTION:Luksemburga kauss
+LOCATION:Stade Jean Donnersbach
 END:VEVENT
 END:VCALENDAR

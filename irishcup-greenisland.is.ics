@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260808-greenisland-wakehurst-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:GREENISLAND | Bikar Northern Ireland | Fyrsta umferð | 🏟️ | W
@@ -17,62 +17,67 @@ DESCRIPTION:Tími óstaðfestur · Bikar Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260808-greenisland-wakehurst@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Greenisland - Wakehurst · TBD
 DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · Bi
  kar Northern Ireland
+LOCATION:Glenkeen Avenue\, Greenisland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-knockbreda-greenisland-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:GREENISLAND | Bikar Northern Ireland | Önnur umferð | ✈️ | Kn
  ockbreda 🇬🇧
-DESCRIPTION:Bikar Northern Ireland
+DESCRIPTION:Bikar Northern Ireland\nLeikvangur: Breda Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-knockbreda-greenisland@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Knockbreda 0-2 Greenisland
 DESCRIPTION:Bikar Northern Ireland
+LOCATION:Breda Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261024-ballyclare-comrades-greenisland-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:GREENISLAND | Bikar Northern Ireland | Þriðja umferð | ✈️ | 
  Ballyclare Comrades 🇬🇧
-DESCRIPTION:Bikar Northern Ireland
+DESCRIPTION:Bikar Northern Ireland\nLeikvangur: Dixon Park\, Ballyclare
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261024-ballyclare-comrades-greenisland@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Ballyclare Comrades 1-2 Greenisland
 DESCRIPTION:Bikar Northern Ireland
+LOCATION:Dixon Park\, Ballyclare
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261121-greenisland-st-james-swifts-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:GREENISLAND | Bikar Northern Ireland | Fjórða umferð | 🏟️ |
   St James' Swifts 🇬🇧
-DESCRIPTION:Bikar Northern Ireland
+DESCRIPTION:Bikar Northern Ireland\nLeikvangur: Glenkeen Avenue\, Greenisla
+ nd
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261121-greenisland-st-james-swifts@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Greenisland 2-3 St James' Swifts
 DESCRIPTION:Bikar Northern Ireland
+LOCATION:Glenkeen Avenue\, Greenisland
 END:VEVENT
 END:VCALENDAR

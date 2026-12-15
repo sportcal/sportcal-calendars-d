@@ -8,7 +8,7 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
 UID:kupbih-20261028-romanija-pale-sloga-doboj-dia@sportcal
-DTSTAMP:20261212T025311Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:SLOGA DOBOJ | Pohár Bosna a Hercegovina | Šestnásťfinále | ✈
@@ -18,7 +18,7 @@ DESCRIPTION:Začiatok: 13:00 (Europe/Madrid) · Pohár Bosna a Hercegovina\
 END:VEVENT
 BEGIN:VEVENT
 UID:kupbih-20261028-romanija-pale-sloga-doboj@sportcal
-DTSTAMP:20261212T025311Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261028T120000Z
 DTEND:20261028T134500Z
 SUMMARY:Romanija Pale 0-4 Sloga Doboj
@@ -27,7 +27,7 @@ LOCATION:SRC Vlajko Petrović\, Pale
 END:VEVENT
 BEGIN:VEVENT
 UID:kupbih-20270130-sloga-doboj-bsk-banja-luka-dia@sportcal
-DTSTAMP:20261212T025311Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:SLOGA DOBOJ | Pohár Bosna a Hercegovina | Osemfinále | 🏟️ | 
@@ -37,11 +37,12 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Pohár Bosna a Hercegovi
 END:VEVENT
 BEGIN:VEVENT
 UID:kupbih-20270130-sloga-doboj-bsk-banja-luka@sportcal
-DTSTAMP:20261212T025311Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Sloga Doboj - BSK Banja Luka · TBD
 DESCRIPTION:Čaká sa na potvrdenie: čas začiatku ešte nie je oficiálny
  . · Pohár Bosna a Hercegovina
+LOCATION:LUKE
 END:VEVENT
 END:VCALENDAR

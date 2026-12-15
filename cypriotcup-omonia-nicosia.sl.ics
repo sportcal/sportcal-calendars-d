@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:cypriotcup-20270106-omonia-nicosia-olympiakos-nicosia-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:OMONIA | Ciprski pokal | Drugi krog | 🏟️ | Olympiakos Nicosia 
@@ -17,11 +17,12 @@ DESCRIPTION:Čas začetka čaka potrditev · Ciprski pokal
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270106-omonia-nicosia-olympiakos-nicosia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Omonia Nicosia - Olympiakos Nicosia · TBD
 DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · Ciprski pok
  al
+LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 END:VCALENDAR

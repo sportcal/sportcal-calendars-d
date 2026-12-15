@@ -8,36 +8,40 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:welshcup-20260725-llansantffraid-village-bethesda-athletic-dia@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:BETHESDA ATHLETIC | Pohár Wales | Prvé kvalifikačné kolo | ✈
  ️ | Llansantffraid Village 🇬🇧
-DESCRIPTION:Pohár Wales
+DESCRIPTION:Pohár Wales\nŠtadión: Recreation Ground\, Llansanffraid-ym-M
+ echain
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260725-llansantffraid-village-bethesda-athletic@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Llansantffraid Village 2-2 Bethesda Athletic
 DESCRIPTION:Pohár Wales\nBethesda Athletic won 3–2 on penalties.
+LOCATION:Recreation Ground\, Llansanffraid-ym-Mechain
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260822-bethesda-athletic-nantlle-vale-dia@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:BETHESDA ATHLETIC | Pohár Wales | Druhé kvalifikačné kolo | 
  🏟️ | Nantlle Vale 🇬🇧
-DESCRIPTION:Pohár Wales
+DESCRIPTION:Pohár Wales\nŠtadión: Parc Meurig[[Bethesda\, Gwynedd|Bethes
+ da]]
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260822-bethesda-athletic-nantlle-vale@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Bethesda Athletic 1-6 Nantlle Vale
 DESCRIPTION:Pohár Wales
+LOCATION:Parc Meurig[[Bethesda\, Gwynedd|Bethesda]]
 END:VEVENT
 END:VCALENDAR

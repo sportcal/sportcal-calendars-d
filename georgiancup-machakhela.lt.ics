@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:georgiancup-20260416-rustavi-2-machakhela-dia@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260416
 DTEND;VALUE=DATE:20260417
 SUMMARY:MACHAKHELA | Gruzija taurė | Preliminarus etapas | ✈️ | Rustav
@@ -17,7 +17,7 @@ DESCRIPTION:Gruzija taurė
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260416-rustavi-2-machakhela@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260416
 DTEND;VALUE=DATE:20260417
 SUMMARY:Rustavi-2 2-1 Machakhela
@@ -25,19 +25,20 @@ DESCRIPTION:Gruzija taurė
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260425-mertskhali-machakhela-dia@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:MACHAKHELA | Gruzija taurė | Preliminarus etapas | ✈️ | Mertsk
  hali 🇬🇪
-DESCRIPTION:Gruzija taurė
+DESCRIPTION:Gruzija taurė\nStadionas: Central stadium Ozurgeti\, Georgia
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260425-mertskhali-machakhela@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:Mertskhali 2-1 Machakhela
 DESCRIPTION:Gruzija taurė
+LOCATION:Central stadium Ozurgeti\, Georgia
 END:VEVENT
 END:VCALENDAR

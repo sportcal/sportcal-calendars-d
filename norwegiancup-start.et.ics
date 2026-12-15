@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:norwegiancup-20260822-flekkefjord-start-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:START | Norra karikas | Esimene ring | ✈️ | Flekkefjord 🇳
@@ -18,7 +18,7 @@ DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Norra karikas\nStaadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260822-flekkefjord-start@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260822T140000Z
 DTEND:20260822T154500Z
 SUMMARY:Flekkefjord 1-2 Start
@@ -27,7 +27,7 @@ LOCATION:Uenes stadion\, Flekkefjord
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260916-vindbjart-start-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:START | Norra karikas | Teine ring | ✈️ | Vindbjart 🇳🇴
@@ -36,7 +36,7 @@ DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Norra karikas\nStaadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260916-vindbjart-start@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260916T160000Z
 DTEND:20260916T174500Z
 SUMMARY:Vindbjart 2-3 Start
@@ -45,7 +45,7 @@ LOCATION:Sparebanken Norge-banen Vennesla\, Vennesla
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261006-raufoss-start-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20261007
 SUMMARY:START | Norra karikas | Kolmas ring | ✈️ | Raufoss 🇳🇴
@@ -54,7 +54,7 @@ DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Norra karikas\nStaadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261006-raufoss-start@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261006T160000Z
 DTEND:20261006T174500Z
 SUMMARY:Raufoss 1-5 Start
@@ -63,7 +63,7 @@ LOCATION:Nammo Stadion\, Raufoss
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20270307-sarpsborg-08-start-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:START | Norra karikas | Neljas ring | ✈️ | Sarpsborg 08 🇳
@@ -72,11 +72,12 @@ DESCRIPTION:Aeg kinnitamata · Norra karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20270307-sarpsborg-08-start@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Sarpsborg 08 - Start · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · Norra kar
  ikas
+LOCATION:Sarpsborg Stadion\, Sarpsborg
 END:VEVENT
 END:VCALENDAR

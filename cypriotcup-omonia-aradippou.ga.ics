@@ -9,24 +9,25 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
 BEGIN:VEVENT
 UID:cypriotcup-20261028-omonia-aradippou-digenis-akritas-morphou-dia@sportc
  al
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:OMONIA ARADIPPOU | Corn na Cipire | Céad babhta | 🏟️ | Digeni
  s Akritas Morphou 🇨🇾
-DESCRIPTION:Corn na Cipire
+DESCRIPTION:Corn na Cipire\nStaid: Aradippou Municipal Stadium\, Aradhippou
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20261028-omonia-aradippou-digenis-akritas-morphou@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:Omonia Aradippou 6-3 Digenis Akritas Morphou
 DESCRIPTION:Corn na Cipire
+LOCATION:Aradippou Municipal Stadium\, Aradhippou
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270127-omonia-aradippou-omonia-29m-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:OMONIA ARADIPPOU | Corn na Cipire | Dara babhta | 🏟️ | Omonia 
@@ -35,11 +36,12 @@ DESCRIPTION:Am le deimhniú · Corn na Cipire
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270127-omonia-aradippou-omonia-29m@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Omonia Aradippou - Omonia 29M · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
   · Corn na Cipire
+LOCATION:Aradippou Municipal Stadium\, Aradhippou
 END:VEVENT
 END:VCALENDAR

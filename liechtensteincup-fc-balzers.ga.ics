@@ -8,24 +8,26 @@ X-WR-CALDESC:Data from Wikipedia (de.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:liechtensteincup-20261028-fc-vaduz-ii-fc-balzers-dia@sportcal
-DTSTAMP:20261212T025402Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:BALZERS | Corn Lichtinstéin | Cluichí ceathrú ceannais | ✈️ 
  | FC Vaduz II 🇱🇮
-DESCRIPTION:Corn Lichtinstéin
+DESCRIPTION:Corn Lichtinstéin\nStaid: Rheinpark StadionVaduz\, Liechtenste
+ in
 END:VEVENT
 BEGIN:VEVENT
 UID:liechtensteincup-20261028-fc-vaduz-ii-fc-balzers@sportcal
-DTSTAMP:20261212T025402Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:FC Vaduz II 2-3 FC Balzers
 DESCRIPTION:Corn Lichtinstéin
+LOCATION:Rheinpark StadionVaduz\, Liechtenstein
 END:VEVENT
 BEGIN:VEVENT
 UID:liechtensteincup-20270407-fc-balzers-usv-eschen-mauren-dia@sportcal
-DTSTAMP:20261212T025402Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:BALZERS | Corn Lichtinstéin | Cluichí leathcheannais | 🏟️ | 
@@ -34,11 +36,12 @@ DESCRIPTION:Am le deimhniú · Corn Lichtinstéin
 END:VEVENT
 BEGIN:VEVENT
 UID:liechtensteincup-20270407-fc-balzers-usv-eschen-mauren@sportcal
-DTSTAMP:20261212T025402Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:FC Balzers - USV Eschen-Mauren · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
   · Corn Lichtinstéin
+LOCATION:Sportplatz Rheinau\, Balzers
 END:VEVENT
 END:VCALENDAR

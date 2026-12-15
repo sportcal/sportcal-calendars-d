@@ -8,36 +8,39 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:welshcup-20260725-glantraeth-llanfairpwll-dia@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:LLANFAIRPWLL | Wales taurė | Pirmasis kvalifikacinis etapas | ✈
  ️ | Glantraeth 🇬🇧
-DESCRIPTION:Wales taurė
+DESCRIPTION:Wales taurė\nStadionas: Trefdraeth\, Bodorgan (63 seats)
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260725-glantraeth-llanfairpwll@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Glantraeth 1-8 Llanfairpwll
 DESCRIPTION:Wales taurė
+LOCATION:Trefdraeth\, Bodorgan (63 seats)
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260822-llanfairpwll-gaerwen-dia@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:LLANFAIRPWLL | Wales taurė | Antrasis kvalifikacinis etapas | 🏟
  ️ | Gaerwen 🇬🇧
-DESCRIPTION:Wales taurė
+DESCRIPTION:Wales taurė\nStadionas: Maes Eilian (Eilian's Field)Llanfairpw
+ llgwyngyll
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260822-llanfairpwll-gaerwen@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Llanfairpwll 3-3 Gaerwen
 DESCRIPTION:Wales taurė\nPo pratęsimo.
+LOCATION:Maes Eilian (Eilian's Field)Llanfairpwllgwyngyll
 END:VEVENT
 END:VCALENDAR

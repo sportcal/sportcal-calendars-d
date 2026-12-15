@@ -8,24 +8,25 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:cypriotcup-20261021-aek-larnaca-akritas-chlorakas-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261022
 SUMMARY:AEK LARNACA | Küprose karikas | Esimene ring | 🏟️ | Akritas C
  hlorakas 🇨🇾
-DESCRIPTION:Küprose karikas
+DESCRIPTION:Küprose karikas\nStaadion: GSZ Stadium\, Larnaca
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20261021-aek-larnaca-akritas-chlorakas@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261022
 SUMMARY:AEK Larnaca 3-2 Akritas Chlorakas
 DESCRIPTION:Küprose karikas\nPärast lisaaega.
+LOCATION:GSZ Stadium\, Larnaca
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270120-aek-larnaca-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:AEK LARNACA | Küprose karikas | Teine ring | 🏟️ | Anorthosis 
@@ -34,11 +35,12 @@ DESCRIPTION:Aeg kinnitamata · Küprose karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270120-aek-larnaca-anorthosis-famagusta@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:AEK Larnaca - Anorthosis Famagusta · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · Küprose 
  karikas
+LOCATION:GSZ Stadium\, Larnaca
 END:VEVENT
 END:VCALENDAR

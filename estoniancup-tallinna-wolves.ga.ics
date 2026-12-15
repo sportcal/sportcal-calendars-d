@@ -8,19 +8,20 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:estoniancup-20260702-tallinna-wolves-tabasalu-dia@sportcal
-DTSTAMP:20261212T025235Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260702
 DTEND;VALUE=DATE:20260703
 SUMMARY:TALLINNA WOLVES | Corn an Eastóin | Céad babhta | 🏟️ | Tabas
  alu 🇪🇪
-DESCRIPTION:Corn an Eastóin
+DESCRIPTION:Corn an Eastóin\nStaid: Nike Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260702-tallinna-wolves-tabasalu@sportcal
-DTSTAMP:20261212T025235Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260702
 DTEND;VALUE=DATE:20260703
 SUMMARY:Tallinna Wolves 0-10 Tabasalu
 DESCRIPTION:Corn an Eastóin
+LOCATION:Nike Arena
 END:VEVENT
 END:VCALENDAR

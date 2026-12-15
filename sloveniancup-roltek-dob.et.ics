@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:sloveniancup-20260826-sentjernej-roltek-dob-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:DOB | Sloveenia karikas | Esimene ring | ✈️ | Šentjernej 🇸
@@ -18,7 +18,7 @@ DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Sloveenia karikas\nStaad
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20260826-sentjernej-roltek-dob@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260826T150000Z
 DTEND:20260826T164500Z
 SUMMARY:Šentjernej 2-5 Roltek Dob
@@ -27,7 +27,7 @@ LOCATION:Igrišče O.Š. Šentjernej\, Šentjernej
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20260909-roltek-dob-slovan-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:DOB | Sloveenia karikas | Teine ring | 🏟️ | Slovan 🇸🇮
@@ -36,7 +36,7 @@ DESCRIPTION:Mängu algus: 16:30 (Europe/Madrid) · Sloveenia karikas\nStaad
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20260909-roltek-dob-slovan@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260909T143000Z
 DTEND:20260909T161500Z
 SUMMARY:Roltek Dob 5-0 Slovan
@@ -45,7 +45,7 @@ LOCATION:Športni park Dob\, Domžale
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20261024-turnisce-roltek-dob-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:DOB | Sloveenia karikas | Kuueteistkümnendikfinaal | ✈️ | Turn
@@ -54,7 +54,7 @@ DESCRIPTION:Sloveenia karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20261024-turnisce-roltek-dob@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Turnišče 1-4 Roltek Dob
@@ -62,24 +62,25 @@ DESCRIPTION:Sloveenia karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20261119-roltek-dob-bistrica-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:DOB | Sloveenia karikas | Kaheksandikfinaal | 🏟️ | Bistrica 
  🇸🇮
-DESCRIPTION:Sloveenia karikas
+DESCRIPTION:Sloveenia karikas\nStaadion: Športni park Dob\, Domžale
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20261119-roltek-dob-bistrica@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Roltek Dob 1-1 Bistrica
 DESCRIPTION:Sloveenia karikas\nRoltek Dob won 4–3 on penalties.
+LOCATION:Športni park Dob\, Domžale
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20270303-roltek-dob-sencur-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:DOB | Sloveenia karikas | Veerandfinaalid | 🏟️ | Šenčur 🇸
@@ -88,11 +89,12 @@ DESCRIPTION:Aeg kinnitamata · Sloveenia karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20270303-roltek-dob-sencur@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Roltek Dob - Šenčur · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · Sloveenia
   karikas
+LOCATION:Športni park Dob\, Domžale
 END:VEVENT
 END:VCALENDAR

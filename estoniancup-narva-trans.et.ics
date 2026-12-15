@@ -8,70 +8,74 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:estoniancup-20260610-narva-trans-vana-hea-puur-dia@sportcal
-DTSTAMP:20261212T025235Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260610
 DTEND;VALUE=DATE:20260611
 SUMMARY:NARVA TRANS | Eesti karikas | Esimene ring | 🏟️ | Vana Hea Puu
  r 🇪🇪
-DESCRIPTION:Eesti karikas
+DESCRIPTION:Eesti karikas\nStaadion: Narva Jalgpallihall
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260610-narva-trans-vana-hea-puur@sportcal
-DTSTAMP:20261212T025235Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260610
 DTEND;VALUE=DATE:20260611
 SUMMARY:Narva Trans 10-0 Vana Hea Puur
 DESCRIPTION:Eesti karikas
+LOCATION:Narva Jalgpallihall
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260722-narva-trans-flora-u21-dia@sportcal
-DTSTAMP:20261212T025235Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260722
 DTEND;VALUE=DATE:20260723
 SUMMARY:NARVA TRANS | Eesti karikas | 1/32-finaal | 🏟️ | Flora U21 
  🇪🇪
-DESCRIPTION:Eesti karikas
+DESCRIPTION:Eesti karikas\nStaadion: Narva Jalgpallihall
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260722-narva-trans-flora-u21@sportcal
-DTSTAMP:20261212T025235Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260722
 DTEND;VALUE=DATE:20260723
 SUMMARY:Narva Trans 0-0 Flora U21
 DESCRIPTION:Eesti karikas\nNarva Trans won 4–3 on penalties.
+LOCATION:Narva Jalgpallihall
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260811-narva-trans-marjamaa-kompanii-dia@sportcal
-DTSTAMP:20261212T025235Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260811
 DTEND;VALUE=DATE:20260812
 SUMMARY:NARVA TRANS | Eesti karikas | Kuueteistkümnendikfinaal | 🏟️ |
   Märjamaa Kompanii 🇪🇪
-DESCRIPTION:Eesti karikas
+DESCRIPTION:Eesti karikas\nStaadion: Narva Jalgpallihall
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260811-narva-trans-marjamaa-kompanii@sportcal
-DTSTAMP:20261212T025235Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260811
 DTEND;VALUE=DATE:20260812
 SUMMARY:Narva Trans 8-0 Märjamaa Kompanii
 DESCRIPTION:Eesti karikas
+LOCATION:Narva Jalgpallihall
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260826-narva-trans-nomme-kalju-dia@sportcal
-DTSTAMP:20261212T025235Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:NARVA TRANS | Eesti karikas | Kaheksandikfinaal | 🏟️ | Nõmme 
  Kalju 🇪🇪
-DESCRIPTION:Eesti karikas
+DESCRIPTION:Eesti karikas\nStaadion: Narva Jalgpallihall
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260826-narva-trans-nomme-kalju@sportcal
-DTSTAMP:20261212T025235Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:Narva Trans 2-0 Nõmme Kalju
 DESCRIPTION:Eesti karikas
+LOCATION:Narva Jalgpallihall
 END:VEVENT
 END:VCALENDAR

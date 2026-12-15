@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260808-greenisland-wakehurst-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:GREENISLAND | Куп Northern Ireland | Prvo kolo | 🏟️ | Wakeh
@@ -17,62 +17,66 @@ DESCRIPTION:Vreme početka čeka potvrdu · Куп Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260808-greenisland-wakehurst@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Greenisland - Wakehurst · TBD
 DESCRIPTION:Čeka se potvrda: vreme početka još nije zvanično. · Куп
   Northern Ireland
+LOCATION:Glenkeen Avenue\, Greenisland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-knockbreda-greenisland-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:GREENISLAND | Куп Northern Ireland | Drugo kolo | ✈️ | Knock
  breda 🇬🇧
-DESCRIPTION:Куп Northern Ireland
+DESCRIPTION:Куп Northern Ireland\nStadion: Breda Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-knockbreda-greenisland@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Knockbreda 0-2 Greenisland
 DESCRIPTION:Куп Northern Ireland
+LOCATION:Breda Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261024-ballyclare-comrades-greenisland-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:GREENISLAND | Куп Northern Ireland | Treće kolo | ✈️ | Ball
  yclare Comrades 🇬🇧
-DESCRIPTION:Куп Northern Ireland
+DESCRIPTION:Куп Northern Ireland\nStadion: Dixon Park\, Ballyclare
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261024-ballyclare-comrades-greenisland@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Ballyclare Comrades 1-2 Greenisland
 DESCRIPTION:Куп Northern Ireland
+LOCATION:Dixon Park\, Ballyclare
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261121-greenisland-st-james-swifts-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:GREENISLAND | Куп Northern Ireland | Četvrto kolo | 🏟️ | S
  t James' Swifts 🇬🇧
-DESCRIPTION:Куп Northern Ireland
+DESCRIPTION:Куп Northern Ireland\nStadion: Glenkeen Avenue\, Greenisland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261121-greenisland-st-james-swifts@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Greenisland 2-3 St James' Swifts
 DESCRIPTION:Куп Northern Ireland
+LOCATION:Glenkeen Avenue\, Greenisland
 END:VEVENT
 END:VCALENDAR

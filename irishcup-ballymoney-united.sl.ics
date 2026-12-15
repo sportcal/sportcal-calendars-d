@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260808-portadown-bbob-ballymoney-united-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:BALLYMONEY UNITED | Pokal Northern Ireland | Prvi krog | ✈️ | P
@@ -17,7 +17,7 @@ DESCRIPTION:Pokal Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260808-portadown-bbob-ballymoney-united@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Portadown BBOB 0-2 Ballymoney United
@@ -25,70 +25,74 @@ DESCRIPTION:Pokal Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-banbridge-rangers-ballymoney-united-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:BALLYMONEY UNITED | Pokal Northern Ireland | Drugi krog | ✈️ | 
  Banbridge Rangers 🇬🇧
-DESCRIPTION:Pokal Northern Ireland
+DESCRIPTION:Pokal Northern Ireland\nStadion: Cheney Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-banbridge-rangers-ballymoney-united@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Banbridge Rangers 2-3 Ballymoney United
 DESCRIPTION:Pokal Northern Ireland
+LOCATION:Cheney Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261024-drumaness-mills-ballymoney-united-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:BALLYMONEY UNITED | Pokal Northern Ireland | Tretji krog | ✈️ |
   Drumaness Mills 🇬🇧
-DESCRIPTION:Pokal Northern Ireland
+DESCRIPTION:Pokal Northern Ireland\nStadion: Meadowvale\, Drumaness
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261024-drumaness-mills-ballymoney-united@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Drumaness Mills 2-5 Ballymoney United
 DESCRIPTION:Pokal Northern Ireland
+LOCATION:Meadowvale\, Drumaness
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261121-ballymoney-united-desertmartin-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:BALLYMONEY UNITED | Pokal Northern Ireland | Četrti krog | 🏟️
   | Desertmartin 🇬🇧
-DESCRIPTION:Pokal Northern Ireland
+DESCRIPTION:Pokal Northern Ireland\nStadion: Riada Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261121-ballymoney-united-desertmartin@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Ballymoney United 2-1 Desertmartin
 DESCRIPTION:Pokal Northern Ireland
+LOCATION:Riada Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261205-st-james-swifts-ballymoney-united-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:BALLYMONEY UNITED | Pokal Northern Ireland | Peti krog | ✈️ | S
  t James' Swifts 🇬🇧
-DESCRIPTION:Pokal Northern Ireland
+DESCRIPTION:Pokal Northern Ireland\nStadion: Donegal Celtic Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261205-st-james-swifts-ballymoney-united@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:St James' Swifts 5-4 Ballymoney United
 DESCRIPTION:Pokal Northern Ireland\nPo podaljšku.
+LOCATION:Donegal Celtic Park\, Belfast
 END:VEVENT
 END:VCALENDAR

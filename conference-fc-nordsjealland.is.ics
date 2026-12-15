@@ -8,102 +8,114 @@ X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:conference-20261015-heart-of-midlothian-fc-nordsjealland-dia@sportcal
-DTSTAMP:20261211T175857Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:NORDSJÆLLAND | Sambandsdeildin | U1 | ✈️ | Heart of Midlothian
   🇬🇧
-DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA
+DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA\nLeik
+ vangur: Tynecastle Park
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261015-heart-of-midlothian-fc-nordsjealland@sportcal
-DTSTAMP:20261211T175857Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261015T190000Z
 DTEND:20261015T204500Z
 SUMMARY:Heart of Midlothian 1-1 FC Nordsjealland
 DESCRIPTION:Sambandsdeild UEFA
+LOCATION:Tynecastle Park
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261022-fc-nordsjealland-cska-sofia-dia@sportcal
-DTSTAMP:20261211T175857Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:NORDSJÆLLAND | Sambandsdeildin | U2 | 🏟️ | CSKA Sofia 🇧
  🇬
-DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Sambandsdeild UEFA
+DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Sambandsdeild UEFA\nLeik
+ vangur: Right to Dream Park
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261022-fc-nordsjealland-cska-sofia@sportcal
-DTSTAMP:20261211T175857Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261022T164500Z
 DTEND:20261022T183000Z
 SUMMARY:FC Nordsjealland 2-2 CSKA Sofia
 DESCRIPTION:Sambandsdeild UEFA
+LOCATION:Right to Dream Park
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261105-as-monaco-fc-nordsjealland-dia@sportcal
-DTSTAMP:20261211T175857Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:NORDSJÆLLAND | Sambandsdeildin | U3 | ✈️ | AS Monaco 🇲🇨
-DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA
+DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA\nLeik
+ vangur: Stade Louis II
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261105-as-monaco-fc-nordsjealland@sportcal
-DTSTAMP:20261211T175857Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261105T200000Z
 DTEND:20261105T214500Z
 SUMMARY:AS Monaco 2-0 FC Nordsjealland
 DESCRIPTION:Sambandsdeild UEFA
+LOCATION:Stade Louis II
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261126-fc-nordsjealland-panathinaikos-dia@sportcal
-DTSTAMP:20261211T175857Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:NORDSJÆLLAND | Sambandsdeildin | U4 | 🏟️ | Panathinaikos 🇬
  🇷
-DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA
+DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA\nLeik
+ vangur: Right to Dream Park
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261126-fc-nordsjealland-panathinaikos@sportcal
-DTSTAMP:20261211T175857Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261126T200000Z
 DTEND:20261126T214500Z
 SUMMARY:FC Nordsjealland 3-2 Panathinaikos
 DESCRIPTION:Sambandsdeild UEFA
+LOCATION:Right to Dream Park
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261210-hajduk-split-fc-nordsjealland-dia@sportcal
-DTSTAMP:20261211T175857Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:NORDSJÆLLAND | Sambandsdeildin | U5 | ✈️ | Hajduk Split 🇭
  🇷
-DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA
+DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA\nLeik
+ vangur: Stadion Poljud
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261210-hajduk-split-fc-nordsjealland@sportcal
-DTSTAMP:20261211T175857Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261210T200000Z
 DTEND:20261210T214500Z
 SUMMARY:Hajduk Split 0-4 FC Nordsjealland
 DESCRIPTION:Sambandsdeild UEFA
+LOCATION:Stadion Poljud
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261217-fc-nordsjealland-kups-dia@sportcal
-DTSTAMP:20261211T175857Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:NORDSJÆLLAND | Sambandsdeildin | U6 | 🏟️ | KuPS 🇫🇮
-DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA
+DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA\nLeik
+ vangur: Right to Dream Park
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261217-fc-nordsjealland-kups@sportcal
-DTSTAMP:20261211T175857Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261217T200000Z
 DTEND:20261217T214500Z
 SUMMARY:FC Nordsjealland - KuPS
 DESCRIPTION:Sambandsdeild UEFA
+LOCATION:Right to Dream Park
 END:VEVENT
 END:VCALENDAR

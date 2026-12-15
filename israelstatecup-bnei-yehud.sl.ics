@@ -8,19 +8,20 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:israelstatecup-20261012-f-c-dimona-bnei-yehud-dia@sportcal
-DTSTAMP:20261211T233538Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:BNEI YEHUD | State Cup | Šesti krog | ✈️ | F.C. Dimona 🇮
  🇱
-DESCRIPTION:Izraelski državni pokal
+DESCRIPTION:Izraelski državni pokal\nStadion: Municipal Stadium\, Dimona
 END:VEVENT
 BEGIN:VEVENT
 UID:israelstatecup-20261012-f-c-dimona-bnei-yehud@sportcal
-DTSTAMP:20261211T233538Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:F.C. Dimona 2-0 Bnei Yehud
 DESCRIPTION:Izraelski državni pokal
+LOCATION:Municipal Stadium\, Dimona
 END:VEVENT
 END:VCALENDAR

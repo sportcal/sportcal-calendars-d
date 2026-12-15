@@ -8,53 +8,58 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260912-newbuildings-united-coagh-united-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:COAGH UNITED | Northern Ireland karikas | Teine ring | ✈️ | New
  buildings United 🇬🇧
-DESCRIPTION:Northern Ireland karikas
+DESCRIPTION:Northern Ireland karikas\nStaadion: 4 Duncastle Road\, Newbuild
+ ings
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-newbuildings-united-coagh-united@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Newbuildings United 1-2 Coagh United
 DESCRIPTION:Northern Ireland karikas
+LOCATION:4 Duncastle Road\, Newbuildings
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261031-coagh-united-sirocco-works-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:COAGH UNITED | Northern Ireland karikas | Kolmas ring | 🏟️ | S
  irocco Works 🇬🇧
-DESCRIPTION:Northern Ireland karikas
+DESCRIPTION:Northern Ireland karikas\nStaadion: Hagan Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261031-coagh-united-sirocco-works@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Coagh United 2-1 Sirocco Works
 DESCRIPTION:Northern Ireland karikas
+LOCATION:Hagan Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261121-shankill-united-coagh-united-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:COAGH UNITED | Northern Ireland karikas | Neljas ring | ✈️ | Sh
  ankill United 🇬🇧
-DESCRIPTION:Northern Ireland karikas
+DESCRIPTION:Northern Ireland karikas\nStaadion: Hammer Playing Fields\, Bel
+ fast
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261121-shankill-united-coagh-united@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Shankill United 1-0 Coagh United
 DESCRIPTION:Northern Ireland karikas
+LOCATION:Hammer Playing Fields\, Belfast
 END:VEVENT
 END:VCALENDAR

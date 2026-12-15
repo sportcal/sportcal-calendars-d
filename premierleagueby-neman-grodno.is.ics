@@ -8,41 +8,43 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
 UID:premierleagueby-20260321-neman-grodno-bate-borisov-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U1 | 🏟️ | BATE Borisov
   🇧🇾
-DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+DESCRIPTION:Úrvalsdeild Hvíta-Rússland\nLeikvangur: Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260321-neman-grodno-bate-borisov@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
 SUMMARY:Neman Grodno 0-0 BATE Borisov
 DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+LOCATION:Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260404-neman-grodno-vitebsk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260404
 DTEND;VALUE=DATE:20260405
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U2 | 🏟️ | Vitebsk 🇧
  🇾
-DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+DESCRIPTION:Úrvalsdeild Hvíta-Rússland\nLeikvangur: Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260404-neman-grodno-vitebsk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260404
 DTEND;VALUE=DATE:20260405
 SUMMARY:Neman Grodno 2-0 Vitebsk
 DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+LOCATION:Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260410-minsk-neman-grodno-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U3 | ✈️ | Minsk 🇧
@@ -51,7 +53,7 @@ DESCRIPTION:Úrvalsdeild Hvíta-Rússland
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260410-minsk-neman-grodno@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:Minsk 0-1 Neman Grodno
@@ -59,93 +61,98 @@ DESCRIPTION:Úrvalsdeild Hvíta-Rússland
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260418-neman-grodno-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260418
 DTEND;VALUE=DATE:20260419
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U4 | 🏟️ | Naftan Novop
  olotsk 🇧🇾
-DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+DESCRIPTION:Úrvalsdeild Hvíta-Rússland\nLeikvangur: Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260418-neman-grodno-naftan-novopolotsk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260418
 DTEND;VALUE=DATE:20260419
 SUMMARY:Neman Grodno 3-1 Naftan Novopolotsk
 DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+LOCATION:Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260424-slavia-mozyr-neman-grodno-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U5 | ✈️ | Slavia Mozyr 
  🇧🇾
-DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+DESCRIPTION:Úrvalsdeild Hvíta-Rússland\nLeikvangur: Yunost Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260424-slavia-mozyr-neman-grodno@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 SUMMARY:Slavia Mozyr 0-0 Neman Grodno
 DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+LOCATION:Yunost Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260502-neman-grodno-belshina-bobruisk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260502
 DTEND;VALUE=DATE:20260503
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U6 | 🏟️ | Belshina Bob
  ruisk 🇧🇾
-DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+DESCRIPTION:Úrvalsdeild Hvíta-Rússland\nLeikvangur: Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260502-neman-grodno-belshina-bobruisk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260502
 DTEND;VALUE=DATE:20260503
 SUMMARY:Neman Grodno 2-1 Belshina Bobruisk
 DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+LOCATION:Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260509-torpedo-belaz-zhodino-neman-grodno-dia@sportca
  l
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260510
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U7 | ✈️ | Torpedo-BelAZ
   Zhodino 🇧🇾
-DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+DESCRIPTION:Úrvalsdeild Hvíta-Rússland\nLeikvangur: Torpedo Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260509-torpedo-belaz-zhodino-neman-grodno@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260510
 SUMMARY:Torpedo-BelAZ Zhodino 1-0 Neman Grodno
 DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+LOCATION:Torpedo Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260515-neman-grodno-isloch-minsk-raion-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U8 | 🏟️ | Isloch Minsk
   Raion 🇧🇾
-DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+DESCRIPTION:Úrvalsdeild Hvíta-Rússland\nLeikvangur: Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260515-neman-grodno-isloch-minsk-raion@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:Neman Grodno 0-1 Isloch Minsk Raion
 DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+LOCATION:Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260524-baranovichi-neman-grodno-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260524
 DTEND;VALUE=DATE:20260525
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U9 | ✈️ | Baranovichi 
@@ -154,7 +161,7 @@ DESCRIPTION:Úrvalsdeild Hvíta-Rússland
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260524-baranovichi-neman-grodno@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260524
 DTEND;VALUE=DATE:20260525
 SUMMARY:Baranovichi 1-2 Neman Grodno
@@ -162,109 +169,116 @@ DESCRIPTION:Úrvalsdeild Hvíta-Rússland
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260530-neman-grodno-maxline-vitebsk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260530
 DTEND;VALUE=DATE:20260531
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U10 | 🏟️ | Maxline Vit
  ebsk 🇧🇾
-DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+DESCRIPTION:Úrvalsdeild Hvíta-Rússland\nLeikvangur: Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260530-neman-grodno-maxline-vitebsk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260530
 DTEND;VALUE=DATE:20260531
 SUMMARY:Neman Grodno 1-2 Maxline Vitebsk
 DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+LOCATION:Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260613-dynamo-brest-neman-grodno-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260613
 DTEND;VALUE=DATE:20260614
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U11 | ✈️ | Dynamo Brest
   🇧🇾
-DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+DESCRIPTION:Úrvalsdeild Hvíta-Rússland\nLeikvangur: Regional Sport Compl
+ ex Brestsky
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260613-dynamo-brest-neman-grodno@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260613
 DTEND;VALUE=DATE:20260614
 SUMMARY:Dynamo Brest 1-3 Neman Grodno
 DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+LOCATION:Regional Sport Complex Brestsky
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260621-neman-grodno-dinamo-minsk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U12 | 🏟️ | Dinamo Mins
  k 🇧🇾
-DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+DESCRIPTION:Úrvalsdeild Hvíta-Rússland\nLeikvangur: Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260621-neman-grodno-dinamo-minsk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
 SUMMARY:Neman Grodno 1-3 Dinamo Minsk
 DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+LOCATION:Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260628-dnepr-mogilev-neman-grodno-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260628
 DTEND;VALUE=DATE:20260629
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U13 | ✈️ | Dnepr Mogile
  v 🇧🇾
-DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+DESCRIPTION:Úrvalsdeild Hvíta-Rússland\nLeikvangur: Spartak Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260628-dnepr-mogilev-neman-grodno@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260628
 DTEND;VALUE=DATE:20260629
 SUMMARY:Dnepr Mogilev 2-0 Neman Grodno
 DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+LOCATION:Spartak Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260704-neman-grodno-arsenal-dzerzhinsk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260704
 DTEND;VALUE=DATE:20260705
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U14 | 🏟️ | Arsenal Dze
  rzhinsk 🇧🇾
-DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+DESCRIPTION:Úrvalsdeild Hvíta-Rússland\nLeikvangur: Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260704-neman-grodno-arsenal-dzerzhinsk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260704
 DTEND;VALUE=DATE:20260705
 SUMMARY:Neman Grodno 0-1 Arsenal Dzerzhinsk
 DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+LOCATION:Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260711-gomel-neman-grodno-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260711
 DTEND;VALUE=DATE:20260712
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U15 | ✈️ | Gomel 🇧
  🇾
-DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+DESCRIPTION:Úrvalsdeild Hvíta-Rússland\nLeikvangur: Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260711-gomel-neman-grodno@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260711
 DTEND;VALUE=DATE:20260712
 SUMMARY:Gomel 1-1 Neman Grodno
 DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260808-vitebsk-neman-grodno-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U17 | ✈️ | Vitebsk 🇧
@@ -273,7 +287,7 @@ DESCRIPTION:Úrvalsdeild Hvíta-Rússland
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260808-vitebsk-neman-grodno@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Vitebsk 1-0 Neman Grodno
@@ -281,241 +295,256 @@ DESCRIPTION:Úrvalsdeild Hvíta-Rússland
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260815-neman-grodno-minsk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U18 | 🏟️ | Minsk 🇧
  🇾
-DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+DESCRIPTION:Úrvalsdeild Hvíta-Rússland\nLeikvangur: Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260815-neman-grodno-minsk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:Neman Grodno 2-1 Minsk
 DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+LOCATION:Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260822-naftan-novopolotsk-neman-grodno-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U19 | ✈️ | Naftan Novop
  olotsk 🇧🇾
-DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+DESCRIPTION:Úrvalsdeild Hvíta-Rússland\nLeikvangur: Atlant Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260822-naftan-novopolotsk-neman-grodno@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Naftan Novopolotsk 0-2 Neman Grodno
 DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+LOCATION:Atlant Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260829-neman-grodno-slavia-mozyr-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U20 | 🏟️ | Slavia Mozy
  r 🇧🇾
-DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+DESCRIPTION:Úrvalsdeild Hvíta-Rússland\nLeikvangur: Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260829-neman-grodno-slavia-mozyr@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Neman Grodno 1-0 Slavia Mozyr
 DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+LOCATION:Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260906-belshina-bobruisk-neman-grodno-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U21 | ✈️ | Belshina Bob
  ruisk 🇧🇾
-DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+DESCRIPTION:Úrvalsdeild Hvíta-Rússland\nLeikvangur: Spartak Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260906-belshina-bobruisk-neman-grodno@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Belshina Bobruisk 2-2 Neman Grodno
 DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+LOCATION:Spartak Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260912-neman-grodno-torpedo-belaz-zhodino-dia@sportca
  l
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U22 | 🏟️ | Torpedo-Bel
  AZ Zhodino 🇧🇾
-DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+DESCRIPTION:Úrvalsdeild Hvíta-Rússland\nLeikvangur: Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260912-neman-grodno-torpedo-belaz-zhodino@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Neman Grodno 1-0 Torpedo-BelAZ Zhodino
 DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+LOCATION:Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260919-isloch-minsk-raion-neman-grodno-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U23 | ✈️ | Isloch Minsk
   Raion 🇧🇾
-DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+DESCRIPTION:Úrvalsdeild Hvíta-Rússland\nLeikvangur: Olympic Sports and R
+ ecreation Center
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260919-isloch-minsk-raion-neman-grodno@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Isloch Minsk Raion 1-2 Neman Grodno
 DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+LOCATION:Olympic Sports and Recreation Center
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261010-neman-grodno-baranovichi-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U24 | 🏟️ | Baranovichi
   🇧🇾
-DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+DESCRIPTION:Úrvalsdeild Hvíta-Rússland\nLeikvangur: Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261010-neman-grodno-baranovichi@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:Neman Grodno 3-0 Baranovichi
 DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+LOCATION:Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261014-bate-borisov-neman-grodno-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U16 | ✈️ | BATE Borisov
   🇧🇾
-DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+DESCRIPTION:Úrvalsdeild Hvíta-Rússland\nLeikvangur: Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261014-bate-borisov-neman-grodno@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:BATE Borisov 0-2 Neman Grodno
 DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+LOCATION:Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261018-maxline-vitebsk-neman-grodno-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U25 | ✈️ | Maxline Vite
  bsk 🇧🇾
-DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+DESCRIPTION:Úrvalsdeild Hvíta-Rússland\nLeikvangur: Dinamo-Yuni
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261018-maxline-vitebsk-neman-grodno@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Maxline Vitebsk 1-0 Neman Grodno
 DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+LOCATION:Dinamo-Yuni
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261025-neman-grodno-dynamo-brest-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U26 | 🏟️ | Dynamo Bres
  t 🇧🇾
-DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+DESCRIPTION:Úrvalsdeild Hvíta-Rússland\nLeikvangur: Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261025-neman-grodno-dynamo-brest@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Neman Grodno 1-4 Dynamo Brest
 DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+LOCATION:Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261101-dinamo-minsk-neman-grodno-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U27 | ✈️ | Dinamo Minsk
   🇧🇾
-DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+DESCRIPTION:Úrvalsdeild Hvíta-Rússland\nLeikvangur: National Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261101-dinamo-minsk-neman-grodno@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Dinamo Minsk 0-1 Neman Grodno
 DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+LOCATION:National Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261108-neman-grodno-dnepr-mogilev-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U28 | 🏟️ | Dnepr Mogil
  ev 🇧🇾
-DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+DESCRIPTION:Úrvalsdeild Hvíta-Rússland\nLeikvangur: Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261108-neman-grodno-dnepr-mogilev@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Neman Grodno 2-1 Dnepr Mogilev
 DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+LOCATION:Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261122-arsenal-dzerzhinsk-neman-grodno-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U29 | ✈️ | Arsenal Dzer
  zhinsk 🇧🇾
-DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+DESCRIPTION:Úrvalsdeild Hvíta-Rússland\nLeikvangur: Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261122-arsenal-dzerzhinsk-neman-grodno@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Arsenal Dzerzhinsk 2-3 Neman Grodno
 DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+LOCATION:Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261129-neman-grodno-gomel-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:NEMAN | Úrvalsdeild Hvíta-Rússland | U30 | 🏟️ | Gomel 🇧
  🇾
-DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+DESCRIPTION:Úrvalsdeild Hvíta-Rússland\nLeikvangur: Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261129-neman-grodno-gomel@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Neman Grodno 2-3 Gomel
 DESCRIPTION:Úrvalsdeild Hvíta-Rússland
+LOCATION:Stadyen FK Minsk
 END:VEVENT
 END:VCALENDAR

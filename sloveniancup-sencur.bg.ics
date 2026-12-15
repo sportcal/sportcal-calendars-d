@@ -8,42 +8,46 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:sloveniancup-20261024-sencur-krsko-posavje-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:ŠENČUR | Купа на Словения | 1/16 финал | 🏟
  ️ | Krško Posavje 🇸🇮
-DESCRIPTION:Купа на Словения
+DESCRIPTION:Купа на Словения\nСтадион: Šenčur Sports
+  Hall
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20261024-sencur-krsko-posavje@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Šenčur 3-2 Krško Posavje
 DESCRIPTION:Купа на Словения\nСлед продължения
  .
+LOCATION:Šenčur Sports Hall
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20261121-svoboda-ljubljana-sencur-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:ŠENČUR | Купа на Словения | Осминафинал 
  | ✈️ | Svoboda Ljubljana 🇸🇮
-DESCRIPTION:Купа на Словения
+DESCRIPTION:Купа на Словения\nСтадион: Športni park S
+ voboda\, Ljubljana
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20261121-svoboda-ljubljana-sencur@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Svoboda Ljubljana 0-1 Šenčur
 DESCRIPTION:Купа на Словения
+LOCATION:Športni park Svoboda\, Ljubljana
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20270303-roltek-dob-sencur-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:ŠENČUR | Купа на Словения | Четвъртфина
@@ -53,12 +57,13 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20270303-roltek-dob-sencur@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Roltek Dob - Šenčur · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Купа на Слов
  ения
+LOCATION:Športni park Dob\, Domžale
 END:VEVENT
 END:VCALENDAR

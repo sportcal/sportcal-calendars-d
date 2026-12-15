@@ -8,20 +8,22 @@ X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
 UID:nileaguecup-20261020-rathfriland-rangers-ards-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:ARDS | Kup Northern Ireland | Prvo kolo | ✈️ | Rathfriland Rang
  ers 🇬🇧
-DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Northern Ireland
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Northern Ireland\nStadio
+ n: Iveagh Park\, Rathfriland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261020-rathfriland-rangers-ards@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261020T184500Z
 DTEND:20261020T203000Z
 SUMMARY:Rathfriland Rangers 0-0 Ards
 DESCRIPTION:Kup Northern Ireland\nRathfriland Rangers won 6–5 on penaltie
  s.
+LOCATION:Iveagh Park\, Rathfriland
 END:VEVENT
 END:VCALENDAR

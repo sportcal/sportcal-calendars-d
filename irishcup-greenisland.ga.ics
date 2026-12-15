@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260808-greenisland-wakehurst-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:GREENISLAND | Corn Northern Ireland | Céad babhta | 🏟️ | Wake
@@ -17,62 +17,66 @@ DESCRIPTION:Am le deimhniú · Corn Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260808-greenisland-wakehurst@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Greenisland - Wakehurst · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
   · Corn Northern Ireland
+LOCATION:Glenkeen Avenue\, Greenisland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-knockbreda-greenisland-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:GREENISLAND | Corn Northern Ireland | Dara babhta | ✈️ | Knockb
  reda 🇬🇧
-DESCRIPTION:Corn Northern Ireland
+DESCRIPTION:Corn Northern Ireland\nStaid: Breda Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-knockbreda-greenisland@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Knockbreda 0-2 Greenisland
 DESCRIPTION:Corn Northern Ireland
+LOCATION:Breda Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261024-ballyclare-comrades-greenisland-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:GREENISLAND | Corn Northern Ireland | Tríú babhta | ✈️ | Ball
  yclare Comrades 🇬🇧
-DESCRIPTION:Corn Northern Ireland
+DESCRIPTION:Corn Northern Ireland\nStaid: Dixon Park\, Ballyclare
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261024-ballyclare-comrades-greenisland@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Ballyclare Comrades 1-2 Greenisland
 DESCRIPTION:Corn Northern Ireland
+LOCATION:Dixon Park\, Ballyclare
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261121-greenisland-st-james-swifts-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:GREENISLAND | Corn Northern Ireland | Ceathrú babhta | 🏟️ | S
  t James' Swifts 🇬🇧
-DESCRIPTION:Corn Northern Ireland
+DESCRIPTION:Corn Northern Ireland\nStaid: Glenkeen Avenue\, Greenisland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261121-greenisland-st-james-swifts@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Greenisland 2-3 St James' Swifts
 DESCRIPTION:Corn Northern Ireland
+LOCATION:Glenkeen Avenue\, Greenisland
 END:VEVENT
 END:VCALENDAR

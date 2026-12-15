@@ -8,54 +8,56 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-sandweiler-wiltz-71-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:WILTZ 71 | Luksemburga kauss | Otrā kārta | ✈️ | Sandweiler 
  🇱🇺
-DESCRIPTION:Luksemburga kauss
+DESCRIPTION:Luksemburga kauss\nStadions: Stade Norbert Hübsch\, Sandweiler
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-sandweiler-wiltz-71@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Sandweiler 2-6 Wiltz 71
 DESCRIPTION:Luksemburga kauss
+LOCATION:Stade Norbert Hübsch\, Sandweiler
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261107-progres-niederkorn-wiltz-71-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:WILTZ 71 | Luksemburga kauss | Sešpadsmitdaļfināls | ✈️ | Pr
  ogrès Niederkorn 🇱🇺
-DESCRIPTION:Luksemburga kauss
+DESCRIPTION:Luksemburga kauss\nStadions: Stade Jos Haupert\, Niederkorn
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261107-progres-niederkorn-wiltz-71@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Progrès Niederkorn 4-5 Wiltz 71
 DESCRIPTION:Luksemburga kauss
+LOCATION:Stade Jos Haupert\, Niederkorn
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-mondorf-les-bains-wiltz-71-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:WILTZ 71 | Luksemburga kauss | Astotdaļfināls | ✈️ | Mondorf-
  les-Bains 🇱🇺
-DESCRIPTION:Laiks gaida apstiprinājumu · Luksemburga kauss
+DESCRIPTION:Luksemburga kauss\nStadions: Stade John Grün
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-mondorf-les-bains-wiltz-71@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:Mondorf-les-Bains - Wiltz 71 · TBD
-DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Luk
- semburga kauss
+SUMMARY:Mondorf-les-Bains 4-3 Wiltz 71
+DESCRIPTION:Luksemburga kauss\nPēc papildlaika.
+LOCATION:Stade John Grün
 END:VEVENT
 END:VCALENDAR

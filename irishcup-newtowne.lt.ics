@@ -8,20 +8,22 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260912-killyleagh-youth-newtowne-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:NEWTOWNE | Northern Ireland taurė | Antrasis etapas | ✈️ | Kil
  lyleagh Youth 🇬🇧
-DESCRIPTION:Northern Ireland taurė
+DESCRIPTION:Northern Ireland taurė\nStadionas: The Showgrounds\, Killyleag
+ h
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-killyleagh-youth-newtowne@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Killyleagh Youth 2-2 Newtowne
 DESCRIPTION:Northern Ireland taurė\nKillyleagh Youth won 4–3 on penaltie
  s.
+LOCATION:The Showgrounds\, Killyleagh
 END:VEVENT
 END:VCALENDAR

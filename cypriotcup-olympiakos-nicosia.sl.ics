@@ -8,24 +8,26 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:cypriotcup-20261104-doxa-katokopias-olympiakos-nicosia-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:OLYMPIAKOS NICOSIA | Ciprski pokal | Prvi krog | ✈️ | Doxa Kato
  kopias 🇨🇾
-DESCRIPTION:Ciprski pokal
+DESCRIPTION:Ciprski pokal\nStadion: Doxa Th.O.I. Katokopia Stadium\, Katoko
+ pia
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20261104-doxa-katokopias-olympiakos-nicosia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:Doxa Katokopias 0-2 Olympiakos Nicosia
 DESCRIPTION:Ciprski pokal
+LOCATION:Doxa Th.O.I. Katokopia Stadium\, Katokopia
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270106-omonia-nicosia-olympiakos-nicosia-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:OLYMPIAKOS NICOSIA | Ciprski pokal | Drugi krog | ✈️ | Omonia N
@@ -34,11 +36,12 @@ DESCRIPTION:Čas začetka čaka potrditev · Ciprski pokal
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270106-omonia-nicosia-olympiakos-nicosia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Omonia Nicosia - Olympiakos Nicosia · TBD
 DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · Ciprski pok
  al
+LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 END:VCALENDAR

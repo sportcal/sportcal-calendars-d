@@ -9,265 +9,283 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  -SA 4.0
 BEGIN:VEVENT
 UID:uplua-20260801-kryvbas-kryvyi-rih-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:KARPATY | UPL | K1 | ✈️ | Kryvbas Kryvyi Rih 🇺🇦
-DESCRIPTION:Ukrainas Premier League
+DESCRIPTION:Ukrainas Premier League\nStadions: Hirnyk Stadium\, Kryvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260801-kryvbas-kryvyi-rih-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:Kryvbas Kryvyi Rih 1-4 Karpaty Lviv
 DESCRIPTION:Ukrainas Premier League
+LOCATION:Hirnyk Stadium\, Kryvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260810-karpaty-lviv-lnz-cherkasy-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260811
 SUMMARY:KARPATY | UPL | K2 | 🏟️ | LNZ Cherkasy 🇺🇦
-DESCRIPTION:Ukrainas Premier League
+DESCRIPTION:Ukrainas Premier League\nStadions: Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260810-karpaty-lviv-lnz-cherkasy@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260811
 SUMMARY:Karpaty Lviv 3-0 LNZ Cherkasy
 DESCRIPTION:Ukrainas Premier League
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260815-karpaty-lviv-bukovyna-chernivtsi-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:KARPATY | UPL | K3 | 🏟️ | Bukovyna Chernivtsi 🇺🇦
-DESCRIPTION:Ukrainas Premier League
+DESCRIPTION:Ukrainas Premier League\nStadions: Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260815-karpaty-lviv-bukovyna-chernivtsi@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:Karpaty Lviv 3-0 Bukovyna Chernivtsi
 DESCRIPTION:Ukrainas Premier League
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260829-livyi-bereh-kyiv-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:KARPATY | UPL | K4 | ✈️ | Livyi Bereh Kyiv 🇺🇦
-DESCRIPTION:Ukrainas Premier League
+DESCRIPTION:Ukrainas Premier League\nStadions: Arena Livyi Bereh
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260829-livyi-bereh-kyiv-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Livyi Bereh Kyiv 1-1 Karpaty Lviv
 DESCRIPTION:Ukrainas Premier League
+LOCATION:Arena Livyi Bereh
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260905-karpaty-lviv-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:KARPATY | UPL | K5 | 🏟️ | Shakhtar Donetsk 🇺🇦
-DESCRIPTION:Ukrainas Premier League
+DESCRIPTION:Ukrainas Premier League\nStadions: Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260905-karpaty-lviv-shakhtar-donetsk@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Karpaty Lviv 1-2 Shakhtar Donetsk
 DESCRIPTION:Ukrainas Premier League
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260911-kolos-kovalivka-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:KARPATY | UPL | K6 | ✈️ | Kolos Kovalivka 🇺🇦
-DESCRIPTION:Ukrainas Premier League
+DESCRIPTION:Ukrainas Premier League\nStadions: Kolos
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260911-kolos-kovalivka-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:Kolos Kovalivka 0-2 Karpaty Lviv
 DESCRIPTION:Ukrainas Premier League
+LOCATION:Kolos
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260920-karpaty-lviv-veres-rivne-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:KARPATY | UPL | K7 | 🏟️ | Veres Rivne 🇺🇦
-DESCRIPTION:Ukrainas Premier League
+DESCRIPTION:Ukrainas Premier League\nStadions: Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260920-karpaty-lviv-veres-rivne@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Karpaty Lviv 1-1 Veres Rivne
 DESCRIPTION:Ukrainas Premier League
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261011-dynamo-kyiv-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:KARPATY | UPL | K8 | ✈️ | Dynamo Kyiv 🇺🇦
-DESCRIPTION:Ukrainas Premier League
+DESCRIPTION:Ukrainas Premier League\nStadions: Olimpiyskiy National Sports 
+ Complex
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261011-dynamo-kyiv-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Dynamo Kyiv 1-0 Karpaty Lviv
 DESCRIPTION:Ukrainas Premier League
+LOCATION:Olimpiyskiy National Sports Complex
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261018-karpaty-lviv-epitsentr-kamianets-podilskyi-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:KARPATY | UPL | K9 | 🏟️ | Epitsentr Kamianets-Podilskyi 🇺
  🇦
-DESCRIPTION:Ukrainas Premier League
+DESCRIPTION:Ukrainas Premier League\nStadions: Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261018-karpaty-lviv-epitsentr-kamianets-podilskyi@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Karpaty Lviv 2-2 Epitsentr Kamianets-Podilskyi
 DESCRIPTION:Ukrainas Premier League
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261025-chornomorets-odesa-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:KARPATY | UPL | K10 | ✈️ | Chornomorets Odesa 🇺🇦
-DESCRIPTION:Ukrainas Premier League
+DESCRIPTION:Ukrainas Premier League\nStadions: Chornomorets Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261025-chornomorets-odesa-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Chornomorets Odesa 0-0 Karpaty Lviv
 DESCRIPTION:Ukrainas Premier League
+LOCATION:Chornomorets Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261102-karpaty-lviv-kudrivka-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:KARPATY | UPL | K11 | 🏟️ | Kudrivka 🇺🇦
-DESCRIPTION:Ukrainas Premier League
+DESCRIPTION:Ukrainas Premier League\nStadions: Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261102-karpaty-lviv-kudrivka@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:Karpaty Lviv 5-0 Kudrivka
 DESCRIPTION:Ukrainas Premier League
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261121-karpaty-lviv-zorya-luhansk-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:KARPATY | UPL | K13 | 🏟️ | Zorya Luhansk 🇺🇦
-DESCRIPTION:Ukrainas Premier League
+DESCRIPTION:Ukrainas Premier League\nStadions: Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261121-karpaty-lviv-zorya-luhansk@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Karpaty Lviv 1-0 Zorya Luhansk
 DESCRIPTION:Ukrainas Premier League
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261129-karpaty-lviv-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:KARPATY | UPL | K14 | 🏟️ | Polissya Zhytomyr 🇺🇦
-DESCRIPTION:Ukrainas Premier League
+DESCRIPTION:Ukrainas Premier League\nStadions: Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261129-karpaty-lviv-polissya-zhytomyr@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Karpaty Lviv 1-1 Polissya Zhytomyr
 DESCRIPTION:Ukrainas Premier League
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261205-karpaty-lviv-obolon-kyiv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:KARPATY | UPL | K15 | 🏟️ | Obolon Kyiv 🇺🇦
-DESCRIPTION:Ukrainas Premier League
+DESCRIPTION:Ukrainas Premier League\nStadions: Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261205-karpaty-lviv-obolon-kyiv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Karpaty Lviv 1-0 Obolon Kyiv
 DESCRIPTION:Ukrainas Premier League
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261209-kharkiv-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:KARPATY | UPL | K12 | ✈️ | Kharkiv 🇺🇦
-DESCRIPTION:Ukrainas Premier League
+DESCRIPTION:Ukrainas Premier League\nStadions: OSC Metalist (pre-war)Arena 
+ Livyi Bereh (currently)
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261209-kharkiv-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Kharkiv 1-2 Karpaty Lviv
 DESCRIPTION:Ukrainas Premier League
+LOCATION:OSC Metalist (pre-war)Arena Livyi Bereh (currently)
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261214-karpaty-lviv-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:KARPATY | UPL | K16 | 🏟️ | Kryvbas Kryvyi Rih 🇺🇦
 DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Ukrainas Premier Leag
- ue
+ ue\nStadions: Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261214-karpaty-lviv-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261214T160000Z
 DTEND:20261214T174500Z
-SUMMARY:Karpaty Lviv - Kryvbas Kryvyi Rih
+SUMMARY:Karpaty Lviv 2-2 Kryvbas Kryvyi Rih
 DESCRIPTION:Ukrainas Premier League
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270227-lnz-cherkasy-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:KARPATY | UPL | K17 | ✈️ | LNZ Cherkasy 🇺🇦
@@ -275,16 +293,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Ukrainas Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270227-lnz-cherkasy-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:LNZ Cherkasy - Karpaty Lviv · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Ukr
  ainas Premier League
+LOCATION:Cherkasy Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270306-bukovyna-chernivtsi-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:KARPATY | UPL | K18 | ✈️ | Bukovyna Chernivtsi 🇺🇦
@@ -292,16 +311,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Ukrainas Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270306-bukovyna-chernivtsi-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Bukovyna Chernivtsi - Karpaty Lviv · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Ukr
  ainas Premier League
+LOCATION:Bukovyna
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270313-karpaty-lviv-livyi-bereh-kyiv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:KARPATY | UPL | K19 | 🏟️ | Livyi Bereh Kyiv 🇺🇦
@@ -309,16 +329,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Ukrainas Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270313-karpaty-lviv-livyi-bereh-kyiv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Karpaty Lviv - Livyi Bereh Kyiv · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Ukr
  ainas Premier League
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270320-shakhtar-donetsk-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:KARPATY | UPL | K20 | ✈️ | Shakhtar Donetsk 🇺🇦
@@ -326,16 +347,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Ukrainas Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270320-shakhtar-donetsk-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Shakhtar Donetsk - Karpaty Lviv · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Ukr
  ainas Premier League
+LOCATION:Arena Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270403-karpaty-lviv-kolos-kovalivka-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:KARPATY | UPL | K21 | 🏟️ | Kolos Kovalivka 🇺🇦
@@ -343,16 +365,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Ukrainas Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270403-karpaty-lviv-kolos-kovalivka@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Karpaty Lviv - Kolos Kovalivka · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Ukr
  ainas Premier League
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270410-veres-rivne-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:KARPATY | UPL | K22 | ✈️ | Veres Rivne 🇺🇦
@@ -360,16 +383,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Ukrainas Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270410-veres-rivne-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Veres Rivne - Karpaty Lviv · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Ukr
  ainas Premier League
+LOCATION:Avanhard Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270417-karpaty-lviv-dynamo-kyiv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:KARPATY | UPL | K23 | 🏟️ | Dynamo Kyiv 🇺🇦
@@ -377,16 +401,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Ukrainas Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270417-karpaty-lviv-dynamo-kyiv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Karpaty Lviv - Dynamo Kyiv · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Ukr
  ainas Premier League
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270424-epitsentr-kamianets-podilskyi-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:KARPATY | UPL | K24 | ✈️ | Epitsentr Kamianets-Podilskyi 🇺
@@ -395,16 +420,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Ukrainas Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270424-epitsentr-kamianets-podilskyi-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Epitsentr Kamianets-Podilskyi - Karpaty Lviv · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Ukr
  ainas Premier League
+LOCATION:Tonkocheyev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270501-karpaty-lviv-chornomorets-odesa-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:KARPATY | UPL | K25 | 🏟️ | Chornomorets Odesa 🇺🇦
@@ -412,16 +438,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Ukrainas Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270501-karpaty-lviv-chornomorets-odesa@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Karpaty Lviv - Chornomorets Odesa · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Ukr
  ainas Premier League
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270508-kudrivka-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:KARPATY | UPL | K26 | ✈️ | Kudrivka 🇺🇦
@@ -429,7 +456,7 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Ukrainas Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270508-kudrivka-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Kudrivka - Karpaty Lviv · TBD
@@ -438,7 +465,7 @@ DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Ukr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270515-karpaty-lviv-kharkiv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:KARPATY | UPL | K27 | 🏟️ | Kharkiv 🇺🇦
@@ -446,16 +473,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Ukrainas Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270515-karpaty-lviv-kharkiv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Karpaty Lviv - Kharkiv · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Ukr
  ainas Premier League
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270522-zorya-luhansk-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:KARPATY | UPL | K28 | ✈️ | Zorya Luhansk 🇺🇦
@@ -463,16 +491,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Ukrainas Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270522-zorya-luhansk-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Zorya Luhansk - Karpaty Lviv · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Ukr
  ainas Premier League
+LOCATION:Dynamo imeni Lobanovskoho
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270529-polissya-zhytomyr-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:KARPATY | UPL | K29 | ✈️ | Polissya Zhytomyr 🇺🇦
@@ -480,16 +509,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Ukrainas Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270529-polissya-zhytomyr-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:Polissya Zhytomyr - Karpaty Lviv · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Ukr
  ainas Premier League
+LOCATION:Tsentralnyi
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270604-obolon-kyiv-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:KARPATY | UPL | K30 | ✈️ | Obolon Kyiv 🇺🇦
@@ -497,11 +527,12 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Ukrainas Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270604-obolon-kyiv-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:Obolon Kyiv - Karpaty Lviv · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Ukr
  ainas Premier League
+LOCATION:Obolon Arena
 END:VEVENT
 END:VCALENDAR

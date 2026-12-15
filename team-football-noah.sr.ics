@@ -9,7 +9,7 @@ X-WR-CALDESC:Totes les competicions: Armenian Cup\, Armenian Supercup\, Pre
 X-SPORTCAL-COMBINED:armeniancup,armeniansupercup,premierleagueam
 BEGIN:VEVENT
 UID:armeniansupercup-20260312-noah-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260312
 DTEND;VALUE=DATE:20260313
 SUMMARY:NOAH | Суперкуп Јерменија | Finale | 🏟️ | FC 
@@ -19,7 +19,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Суперкуп Јерме
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniansupercup-20260312-noah-fc-ararat-armenia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260312T150000Z
 DTEND:20260312T164500Z
 SUMMARY:Noah 1-1 FC Ararat-Armenia
@@ -29,194 +29,216 @@ LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260802-noah-syunik-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:NOAH | Премијер лига Белорусија | K1 | 🏟
  ️ | Syunik 🇦🇲
-DESCRIPTION:Премијер лига Јерменија
+DESCRIPTION:Премијер лига Јерменија\nStadion: Vahagn T
+ umasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260802-noah-syunik@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:Noah 3-0 Syunik
 DESCRIPTION:Премијер лига Јерменија
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260809-shirak-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:NOAH | Премијер лига Белорусија | K2 | ✈️
   | Shirak 🇦🇲
-DESCRIPTION:Премијер лига Јерменија
+DESCRIPTION:Премијер лига Јерменија\nStadion: Gyumri C
+ ity Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260809-shirak-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:Shirak 3-4 Noah
 DESCRIPTION:Премијер лига Јерменија
+LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260817-noah-alashkert-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
 SUMMARY:NOAH | Премијер лига Белорусија | K3 | 🏟
  ️ | Alashkert 🇦🇲
-DESCRIPTION:Премијер лига Јерменија
+DESCRIPTION:Премијер лига Јерменија\nStadion: Vahagn T
+ umasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260817-noah-alashkert@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
 SUMMARY:Noah 1-0 Alashkert
 DESCRIPTION:Премијер лига Јерменија
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260823-bkma-yerevan-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:NOAH | Премијер лига Белорусија | K4 | ✈️
   | BKMA Yerevan 🇦🇲
-DESCRIPTION:Премијер лига Јерменија
+DESCRIPTION:Премијер лига Јерменија\nStadion: Yerevan 
+ Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260823-bkma-yerevan-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:BKMA Yerevan 0-1 Noah
 DESCRIPTION:Премијер лига Јерменија
+LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260830-noah-ararat-yerevan-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:NOAH | Премијер лига Белорусија | K5 | 🏟
  ️ | Ararat Yerevan 🇦🇲
-DESCRIPTION:Премијер лига Јерменија
+DESCRIPTION:Премијер лига Јерменија\nStadion: Vahagn T
+ umasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260830-noah-ararat-yerevan@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Noah 4-0 Ararat Yerevan
 DESCRIPTION:Премијер лига Јерменија
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260904-noah-gandzasar-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:NOAH | Премијер лига Белорусија | K6 | 🏟
  ️ | Gandzasar 🇦🇲
-DESCRIPTION:Премијер лига Јерменија
+DESCRIPTION:Премијер лига Јерменија\nStadion: Vahagn T
+ umasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260904-noah-gandzasar@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:Noah 3-2 Gandzasar
 DESCRIPTION:Премијер лига Јерменија
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260912-urartu-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:NOAH | Премијер лига Белорусија | K7 | ✈️
   | Urartu 🇦🇲
-DESCRIPTION:Премијер лига Јерменија
+DESCRIPTION:Премијер лига Јерменија\nStadion: Urartu S
+ tadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260912-urartu-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Urartu 0-3 Noah
 DESCRIPTION:Премијер лига Јерменија
+LOCATION:Urartu Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260918-noah-van-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:NOAH | Премијер лига Белорусија | K8 | 🏟
  ️ | Van 🇦🇲
-DESCRIPTION:Премијер лига Јерменија
+DESCRIPTION:Премијер лига Јерменија\nStadion: Vahagn T
+ umasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260918-noah-van@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Noah 2-0 Van
 DESCRIPTION:Премијер лига Јерменија
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261011-sardarapat-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:NOAH | Премијер лига Белорусија | K9 | ✈️
   | Sardarapat 🇦🇲
-DESCRIPTION:Премијер лига Јерменија
+DESCRIPTION:Премијер лига Јерменија\nStadion: Academy 
+ Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261011-sardarapat-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Sardarapat 1-5 Noah
 DESCRIPTION:Премијер лига Јерменија
+LOCATION:Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261018-noah-pyunik-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:NOAH | Премијер лига Белорусија | K10 | 🏟
  ️ | Pyunik 🇦🇲
-DESCRIPTION:Премијер лига Јерменија
+DESCRIPTION:Премијер лига Јерменија\nStadion: Vahagn T
+ umasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261018-noah-pyunik@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Noah 1-1 Pyunik
 DESCRIPTION:Премијер лига Јерменија
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261026-fc-ararat-armenia-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:NOAH | Премијер лига Белорусија | K11 | ✈
  ️ | FC Ararat-Armenia 🇦🇲
-DESCRIPTION:Премијер лига Јерменија
+DESCRIPTION:Премијер лига Јерменија\nStadion: Football
+  Academy Stadium (Yerevan)
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261026-fc-ararat-armenia-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:FC Ararat-Armenia 2-1 Noah
 DESCRIPTION:Премијер лига Јерменија
+LOCATION:Football Academy Stadium (Yerevan)
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniancup-20261029-noah-syunik-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:NOAH | Куп Јерменија | Osmina finala | 🏟️ | Syunik
@@ -226,7 +248,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Куп Јерменија\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniancup-20261029-noah-syunik@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261029T150000Z
 DTEND:20261029T164500Z
 SUMMARY:Noah 4-3 Syunik
@@ -235,92 +257,102 @@ LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261101-syunik-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:NOAH | Премијер лига Белорусија | K12 | ✈
  ️ | Syunik 🇦🇲
-DESCRIPTION:Премијер лига Јерменија
+DESCRIPTION:Премијер лига Јерменија\nStadion: Gandzasa
+ r Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261101-syunik-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Syunik 1-3 Noah
 DESCRIPTION:Премијер лига Јерменија
+LOCATION:Gandzasar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261107-noah-shirak-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:NOAH | Премијер лига Белорусија | K13 | 🏟
  ️ | Shirak 🇦🇲
-DESCRIPTION:Премијер лига Јерменија
+DESCRIPTION:Премијер лига Јерменија\nStadion: Vahagn T
+ umasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261107-noah-shirak@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Noah 1-0 Shirak
 DESCRIPTION:Премијер лига Јерменија
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261122-alashkert-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:NOAH | Премијер лига Белорусија | K14 | ✈
  ️ | Alashkert 🇦🇲
-DESCRIPTION:Премијер лига Јерменија
+DESCRIPTION:Премијер лига Јерменија\nStadion: Academy 
+ Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261122-alashkert-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Alashkert 0-1 Noah
 DESCRIPTION:Премијер лига Јерменија
+LOCATION:Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261128-noah-bkma-yerevan-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:NOAH | Премијер лига Белорусија | K15 | 🏟
  ️ | BKMA Yerevan 🇦🇲
-DESCRIPTION:Премијер лига Јерменија
+DESCRIPTION:Премијер лига Јерменија\nStadion: Vahagn T
+ umasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261128-noah-bkma-yerevan@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Noah 4-0 BKMA Yerevan
 DESCRIPTION:Премијер лига Јерменија
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261206-ararat-yerevan-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:NOAH | Премијер лига Белорусија | K16 | ✈
  ️ | Ararat Yerevan 🇦🇲
-DESCRIPTION:Премијер лига Јерменија
+DESCRIPTION:Премијер лига Јерменија\nStadion: Republic
+ an Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261206-ararat-yerevan-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Ararat Yerevan 0-2 Noah
 DESCRIPTION:Премијер лига Јерменија
+LOCATION:Republican Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270220-noah-urartu-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:NOAH | Премијер лига Белорусија | K18 | 🏟
@@ -330,16 +362,17 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270220-noah-urartu@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Noah - Urartu · TBD
 DESCRIPTION:Čeka se potvrda: vreme početka još nije zvanično. · Пре
  мијер лига Јерменија
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270227-van-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:NOAH | Премијер лига Белорусија | K19 | ✈
@@ -349,16 +382,17 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270227-van-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Van - Noah · TBD
 DESCRIPTION:Čeka se potvrda: vreme početka još nije zvanično. · Пре
  мијер лига Јерменија
+LOCATION:City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270305-noah-sardarapat-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:NOAH | Премијер лига Белорусија | K20 | 🏟
@@ -368,16 +402,17 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270305-noah-sardarapat@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Noah - Sardarapat · TBD
 DESCRIPTION:Čeka se potvrda: vreme početka još nije zvanično. · Пре
  мијер лига Јерменија
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270311-pyunik-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:NOAH | Премијер лига Белорусија | K21 | ✈
@@ -387,16 +422,17 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270311-pyunik-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Pyunik - Noah · TBD
 DESCRIPTION:Čeka se potvrda: vreme početka još nije zvanično. · Пре
  мијер лига Јерменија
+LOCATION:Freedom Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270319-noah-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:NOAH | Премијер лига Белорусија | K22 | 🏟
@@ -406,16 +442,17 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270319-noah-fc-ararat-armenia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Noah - FC Ararat-Armenia · TBD
 DESCRIPTION:Čeka se potvrda: vreme početka još nije zvanično. · Пре
  мијер лига Јерменија
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270402-noah-syunik-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:NOAH | Премијер лига Белорусија | K23 | 🏟
@@ -425,16 +462,17 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270402-noah-syunik@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Noah - Syunik · TBD
 DESCRIPTION:Čeka se potvrda: vreme početka još nije zvanično. · Пре
  мијер лига Јерменија
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270408-shirak-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:NOAH | Премијер лига Белорусија | K24 | ✈
@@ -444,16 +482,17 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270408-shirak-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Shirak - Noah · TBD
 DESCRIPTION:Čeka se potvrda: vreme početka još nije zvanično. · Пре
  мијер лига Јерменија
+LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270416-noah-alashkert-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:NOAH | Премијер лига Белорусија | K25 | 🏟
@@ -463,16 +502,17 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270416-noah-alashkert@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Noah - Alashkert · TBD
 DESCRIPTION:Čeka se potvrda: vreme početka još nije zvanično. · Пре
  мијер лига Јерменија
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270421-bkma-yerevan-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:NOAH | Премијер лига Белорусија | K26 | ✈
@@ -482,16 +522,17 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270421-bkma-yerevan-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:BKMA Yerevan - Noah · TBD
 DESCRIPTION:Čeka se potvrda: vreme početka još nije zvanično. · Пре
  мијер лига Јерменија
+LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270426-noah-ararat-yerevan-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:NOAH | Премијер лига Белорусија | K27 | 🏟
@@ -501,16 +542,17 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270426-noah-ararat-yerevan@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:Noah - Ararat Yerevan · TBD
 DESCRIPTION:Čeka se potvrda: vreme početka još nije zvanično. · Пре
  мијер лига Јерменија
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270501-noah-gandzasar-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:NOAH | Премијер лига Белорусија | K28 | 🏟
@@ -520,16 +562,17 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270501-noah-gandzasar@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Noah - Gandzasar · TBD
 DESCRIPTION:Čeka se potvrda: vreme početka još nije zvanično. · Пре
  мијер лига Јерменија
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270506-urartu-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:NOAH | Премијер лига Белорусија | K29 | ✈
@@ -539,16 +582,17 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270506-urartu-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:Urartu - Noah · TBD
 DESCRIPTION:Čeka se potvrda: vreme početka još nije zvanično. · Пре
  мијер лига Јерменија
+LOCATION:Urartu Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270513-noah-van-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:NOAH | Премијер лига Белорусија | K30 | 🏟
@@ -558,16 +602,17 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270513-noah-van@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Noah - Van · TBD
 DESCRIPTION:Čeka se potvrda: vreme početka još nije zvanično. · Пре
  мијер лига Јерменија
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270518-sardarapat-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:NOAH | Премијер лига Белорусија | K31 | ✈
@@ -577,16 +622,17 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270518-sardarapat-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:Sardarapat - Noah · TBD
 DESCRIPTION:Čeka se potvrda: vreme početka još nije zvanično. · Пре
  мијер лига Јерменија
+LOCATION:Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270523-noah-pyunik-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:NOAH | Премијер лига Белорусија | K32 | 🏟
@@ -596,16 +642,17 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270523-noah-pyunik@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Noah - Pyunik · TBD
 DESCRIPTION:Čeka se potvrda: vreme početka još nije zvanično. · Пре
  мијер лига Јерменија
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270528-fc-ararat-armenia-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:NOAH | Премијер лига Белорусија | K33 | ✈
@@ -615,11 +662,12 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270528-fc-ararat-armenia-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:FC Ararat-Armenia - Noah · TBD
 DESCRIPTION:Čeka se potvrda: vreme početka još nije zvanično. · Пре
  мијер лига Јерменија
+LOCATION:Football Academy Stadium (Yerevan)
 END:VEVENT
 END:VCALENDAR

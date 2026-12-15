@@ -8,41 +8,43 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:tacadeportugal-20261014-uniao-de-santarem-gil-vicente-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:GIL VICENTE | Taça de Portugal | Tríú babhta | ✈️ | União d
  e Santarém 🇵🇹
-DESCRIPTION:Taça de Portugal
+DESCRIPTION:Taça de Portugal\nStaid: Campo Chã das Padeiras
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261014-uniao-de-santarem-gil-vicente@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:União de Santarém 2-3 Gil Vicente
 DESCRIPTION:Taça de Portugal\nTar éis am breise.
+LOCATION:Campo Chã das Padeiras
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-gil-vicente-olhanense-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:GIL VICENTE | Taça de Portugal | Ceathrú babhta | 🏟️ | Olhan
  ense 🇵🇹
-DESCRIPTION:Taça de Portugal
+DESCRIPTION:Taça de Portugal\nStaid: Estádio Cidade de Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-gil-vicente-olhanense@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Gil Vicente 3-1 Olhanense
 DESCRIPTION:Taça de Portugal
+LOCATION:Estádio Cidade de Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20270103-gil-vicente-sporting-braga-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:GIL VICENTE | Taça de Portugal | Cúigiú babhta | 🏟️ | Sport
@@ -51,11 +53,12 @@ DESCRIPTION:Am le deimhniú · Taça de Portugal
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20270103-gil-vicente-sporting-braga@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Gil Vicente - Sporting Braga · TBD
 DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
   · Taça de Portugal
+LOCATION:Estádio Cidade de Barcelos
 END:VEVENT
 END:VCALENDAR

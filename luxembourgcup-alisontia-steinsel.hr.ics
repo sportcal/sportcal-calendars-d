@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:luxembourgcup-20260906-wincrange-alisontia-steinsel-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:ALISONTIA STEINSEL | Kup Luksemburg | Prvo kolo | ✈️ | Wincrang
@@ -17,7 +17,7 @@ DESCRIPTION:Kup Luksemburg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260906-wincrange-alisontia-steinsel@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Wincrange 1-3 Alisontia Steinsel
@@ -25,20 +25,21 @@ DESCRIPTION:Kup Luksemburg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-alisontia-steinsel-hostert-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:ALISONTIA STEINSEL | Kup Luksemburg | Drugo kolo | 🏟️ | Hoster
  t 🇱🇺
-DESCRIPTION:Kup Luksemburg
+DESCRIPTION:Kup Luksemburg\nStadion: Stade Henri Bausch
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-alisontia-steinsel-hostert@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Alisontia Steinsel 1-1 Hostert
 DESCRIPTION:Kup Luksemburg\nHostert won 2–1 on penalties. After extra tim
  e.
+LOCATION:Stade Henri Bausch
 END:VEVENT
 END:VCALENDAR

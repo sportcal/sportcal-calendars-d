@@ -8,36 +8,39 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:welshcup-20260724-llandudno-swifts-llanrug-united-dia@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260724
 DTEND;VALUE=DATE:20260725
 SUMMARY:LLANRUG UNITED | Pohár Wales | Prvé kvalifikačné kolo | ✈️ 
  | Llandudno Swifts 🇬🇧
-DESCRIPTION:Pohár Wales
+DESCRIPTION:Pohár Wales\nŠtadión: Maesdu Park[[Llandudno\, Wales|Llandud
+ no]]
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260724-llandudno-swifts-llanrug-united@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260724
 DTEND;VALUE=DATE:20260725
 SUMMARY:Llandudno Swifts 3-4 Llanrug United
 DESCRIPTION:Pohár Wales
+LOCATION:Maesdu Park[[Llandudno\, Wales|Llandudno]]
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260822-llanrug-united-llannefydd-dia@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:LLANRUG UNITED | Pohár Wales | Druhé kvalifikačné kolo | 🏟
  ️ | Llannefydd 🇬🇧
-DESCRIPTION:Pohár Wales
+DESCRIPTION:Pohár Wales\nŠtadión: Eithin Duon\, Llanrug
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260822-llanrug-united-llannefydd@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Llanrug United 1-5 Llannefydd
 DESCRIPTION:Pohár Wales
+LOCATION:Eithin Duon\, Llanrug
 END:VEVENT
 END:VCALENDAR

@@ -8,36 +8,38 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:welshcup-20260919-penrhyncoch-porthmadog-dia@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:PORTHMADOG | Corn Wales | Céad babhta | ✈️ | Penrhyncoch 🇬
  🇧
-DESCRIPTION:Corn Wales
+DESCRIPTION:Corn Wales\nStaid: Cae BakerPenrhyn-coch
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260919-penrhyncoch-porthmadog@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Penrhyncoch 1-1 Porthmadog
 DESCRIPTION:Corn Wales\nPorthmadog won 4–3 on penalties.
+LOCATION:Cae BakerPenrhyn-coch
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261016-connah-s-quay-nomads-porthmadog-dia@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:PORTHMADOG | Corn Wales | Dara babhta | ✈️ | Connah's Quay Noma
  ds 🇬🇧
-DESCRIPTION:Corn Wales
+DESCRIPTION:Corn Wales\nStaid: Deeside Stadium\, Connah's Quay
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261016-connah-s-quay-nomads-porthmadog@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:Connah's Quay Nomads 4-0 Porthmadog
 DESCRIPTION:Corn Wales
+LOCATION:Deeside Stadium\, Connah's Quay
 END:VEVENT
 END:VCALENDAR

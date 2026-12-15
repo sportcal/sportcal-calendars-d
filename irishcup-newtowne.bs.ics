@@ -8,19 +8,20 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260912-killyleagh-youth-newtowne-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:NEWTOWNE | Kup Northern Ireland | Drugo kolo | ✈️ | Killyleagh 
  Youth 🇬🇧
-DESCRIPTION:Kup Northern Ireland
+DESCRIPTION:Kup Northern Ireland\nStadion: The Showgrounds\, Killyleagh
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-killyleagh-youth-newtowne@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Killyleagh Youth 2-2 Newtowne
 DESCRIPTION:Kup Northern Ireland\nKillyleagh Youth won 4–3 on penalties.
+LOCATION:The Showgrounds\, Killyleagh
 END:VEVENT
 END:VCALENDAR

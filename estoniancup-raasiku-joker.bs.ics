@@ -8,24 +8,25 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:estoniancup-20260722-arukula-vigri-raasiku-joker-dia@sportcal
-DTSTAMP:20261212T025235Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260722
 DTEND;VALUE=DATE:20260723
 SUMMARY:RAASIKU JOKER | Kup Estonija | 1/32 finala | ✈️ | Aruküla Vigr
  i 🇪🇪
-DESCRIPTION:Kup Estonija
+DESCRIPTION:Kup Estonija\nStadion: Lilleküla Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260722-arukula-vigri-raasiku-joker@sportcal
-DTSTAMP:20261212T025235Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260722
 DTEND;VALUE=DATE:20260723
 SUMMARY:Aruküla Vigri 0-1 Raasiku Joker
 DESCRIPTION:Kup Estonija\nNakon produžetaka.
+LOCATION:Lilleküla Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260812-elva-raasiku-joker-dia@sportcal
-DTSTAMP:20261212T025235Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260812
 DTEND;VALUE=DATE:20260813
 SUMMARY:RAASIKU JOKER | Kup Estonija | Šesnaestina finala | ✈️ | Elva 
@@ -34,7 +35,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Kup Estonija
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260812-elva-raasiku-joker@sportcal
-DTSTAMP:20261212T025235Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260812
 DTEND;VALUE=DATE:20260813
 SUMMARY:Elva - Raasiku Joker · TBD

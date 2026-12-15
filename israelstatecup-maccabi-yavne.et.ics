@@ -8,36 +8,38 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:israelstatecup-20261012-bnei-herzliya-maccabi-yavne-dia@sportcal
-DTSTAMP:20261211T233538Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:MACCABI YAVNE | State Cup | Kuues ring | ✈️ | Bnei Herzliya 
  🇮🇱
-DESCRIPTION:Iisraeli riigikarikas
+DESCRIPTION:Iisraeli riigikarikas\nStaadion: Hayovel Arena\, Herzliya
 END:VEVENT
 BEGIN:VEVENT
 UID:israelstatecup-20261012-bnei-herzliya-maccabi-yavne@sportcal
-DTSTAMP:20261211T233538Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:Bnei Herzliya 0-1 Maccabi Yavne
 DESCRIPTION:Iisraeli riigikarikas\nPärast lisaaega.
+LOCATION:Hayovel Arena\, Herzliya
 END:VEVENT
 BEGIN:VEVENT
 UID:israelstatecup-20261028-hapoel-nof-hagalil-maccabi-yavne-dia@sportcal
-DTSTAMP:20261211T233538Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:MACCABI YAVNE | State Cup | Seitsmes ring | ✈️ | Hapoel Nof HaG
  alil 🇮🇱
-DESCRIPTION:Iisraeli riigikarikas
+DESCRIPTION:Iisraeli riigikarikas\nStaadion: Barel Stadium\, Nof HaGalil
 END:VEVENT
 BEGIN:VEVENT
 UID:israelstatecup-20261028-hapoel-nof-hagalil-maccabi-yavne@sportcal
-DTSTAMP:20261211T233538Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:Hapoel Nof HaGalil 1-2 Maccabi Yavne
 DESCRIPTION:Iisraeli riigikarikas
+LOCATION:Barel Stadium\, Nof HaGalil
 END:VEVENT
 END:VCALENDAR

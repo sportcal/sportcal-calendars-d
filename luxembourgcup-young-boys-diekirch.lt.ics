@@ -9,38 +9,41 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
 BEGIN:VEVENT
 UID:luxembourgcup-20260906-union-05-kayl-tetange-young-boys-diekirch-dia@sp
  ortcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:YOUNG BOYS DIEKIRCH | Liuksemburgas taurė | Pirmasis etapas | ✈
  ️ | Union 05 Kayl-Tétange 🇱🇺
-DESCRIPTION:Liuksemburgas taurė
+DESCRIPTION:Liuksemburgas taurė\nStadionas: Stade Victor Marchal\, Tétang
+ e
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260906-union-05-kayl-tetange-young-boys-diekirch@sportc
  al
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Union 05 Kayl-Tétange 3-3 Young Boys Diekirch
 DESCRIPTION:Liuksemburgas taurė\nYoung Boys Diekirch won 4–3 on penaltie
  s. After extra time.
+LOCATION:Stade Victor Marchal\, Tétange
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-young-boys-diekirch-f91-dudelange-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:YOUNG BOYS DIEKIRCH | Liuksemburgas taurė | Antrasis etapas | 🏟
  ️ | F91 Dudelange 🇱🇺
-DESCRIPTION:Liuksemburgas taurė
+DESCRIPTION:Liuksemburgas taurė\nStadionas: Stade Municipal
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-young-boys-diekirch-f91-dudelange@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Young Boys Diekirch 1-3 F91 Dudelange
 DESCRIPTION:Liuksemburgas taurė
+LOCATION:Stade Municipal
 END:VEVENT
 END:VCALENDAR

@@ -8,25 +8,27 @@ X-WR-CALDESC:Totes les competicions: Irish Cup\, NI League Cup.
 X-SPORTCAL-COMBINED:irishcup,nileaguecup
 BEGIN:VEVENT
 UID:nileaguecup-20261020-rathfriland-rangers-ards-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:ARDS | Pohár Northern Ireland | Prvé kolo | ✈️ | Rathfriland 
  Rangers 🇬🇧
-DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Pohár Northern Ireland
+DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Pohár Northern Ireland\nŠ
+ tadión: Iveagh Park\, Rathfriland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261020-rathfriland-rangers-ards@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261020T184500Z
 DTEND:20261020T203000Z
 SUMMARY:Rathfriland Rangers 0-0 Ards
 DESCRIPTION:Pohár Northern Ireland\nRathfriland Rangers won 6–5 on penal
  ties.
+LOCATION:Iveagh Park\, Rathfriland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20270109-coleraine-ards-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:ARDS | Pohár Northern Ireland | Šieste kolo | ✈️ | Coleraine 
@@ -35,11 +37,12 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Pohár Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20270109-coleraine-ards@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Coleraine - Ards · TBD
 DESCRIPTION:Čaká sa na potvrdenie: čas začiatku ešte nie je oficiálny
  . · Pohár Northern Ireland
+LOCATION:The Showgrounds\, Coleraine
 END:VEVENT
 END:VCALENDAR

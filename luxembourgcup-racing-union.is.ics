@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-hosingen-racing-union-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:RACING UNION | Bikar Lúxemborg | Önnur umferð | ✈️ | Hosinge
@@ -17,7 +17,7 @@ DESCRIPTION:Bikar Lúxemborg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-hosingen-racing-union@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Hosingen 0-6 Racing Union
@@ -25,37 +25,40 @@ DESCRIPTION:Bikar Lúxemborg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-us-rumelange-racing-union-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:RACING UNION | Bikar Lúxemborg | 32-liða úrslit | ✈️ | US Ru
  melange 🇱🇺
-DESCRIPTION:Bikar Lúxemborg
+DESCRIPTION:Bikar Lúxemborg\nLeikvangur: Stade Municipal\, Rumelange\, Rum
+ elange
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-us-rumelange-racing-union@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:US Rumelange 2-3 Racing Union
 DESCRIPTION:Bikar Lúxemborg
+LOCATION:Stade Municipal\, Rumelange\, Rumelange
 END:VEVENT
 BEGIN:VEVENT
-UID:luxembourgcup-20261213-berdenia-berbourg-racing-union-dia@sportcal
-DTSTAMP:20261212T025336Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+UID:luxembourgcup-20261212-berdenia-berbourg-racing-union-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
 SUMMARY:RACING UNION | Bikar Lúxemborg | 16-liða úrslit | ✈️ | Berde
  nia Berbourg 🇱🇺
-DESCRIPTION:Tími óstaðfestur · Bikar Lúxemborg
+DESCRIPTION:Bikar Lúxemborg\nLeikvangur: Stade Josy Barthel\, Luxembourg C
+ ity
 END:VEVENT
 BEGIN:VEVENT
-UID:luxembourgcup-20261213-berdenia-berbourg-racing-union@sportcal
-DTSTAMP:20261212T025336Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Berdenia Berbourg - Racing Union · TBD
-DESCRIPTION:Beðið staðfestingar: upphafstími er ekki enn opinber. · Bi
- kar Lúxemborg
+UID:luxembourgcup-20261212-berdenia-berbourg-racing-union@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Berdenia Berbourg 1-6 Racing Union
+DESCRIPTION:Bikar Lúxemborg
+LOCATION:Stade Josy Barthel\, Luxembourg City
 END:VEVENT
 END:VCALENDAR

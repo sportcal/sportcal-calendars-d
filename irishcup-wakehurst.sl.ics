@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260808-greenisland-wakehurst-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:WAKEHURST | Pokal Northern Ireland | Prvi krog | ✈️ | Greenisla
@@ -17,11 +17,12 @@ DESCRIPTION:Čas začetka čaka potrditev · Pokal Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260808-greenisland-wakehurst@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Greenisland - Wakehurst · TBD
 DESCRIPTION:Čaka se potrditev: čas začetka še ni uraden. · Pokal North
  ern Ireland
+LOCATION:Glenkeen Avenue\, Greenisland
 END:VEVENT
 END:VCALENDAR

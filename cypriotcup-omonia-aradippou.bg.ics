@@ -9,24 +9,26 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
 BEGIN:VEVENT
 UID:cypriotcup-20261028-omonia-aradippou-digenis-akritas-morphou-dia@sportc
  al
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:OMONIA ARADIPPOU | Купа на Кипър | Първи кръг |
   🏟️ | Digenis Akritas Morphou 🇨🇾
-DESCRIPTION:Купа на Кипър
+DESCRIPTION:Купа на Кипър\nСтадион: Aradippou Municipal S
+ tadium\, Aradhippou
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20261028-omonia-aradippou-digenis-akritas-morphou@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:Omonia Aradippou 6-3 Digenis Akritas Morphou
 DESCRIPTION:Купа на Кипър
+LOCATION:Aradippou Municipal Stadium\, Aradhippou
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270127-omonia-aradippou-omonia-29m-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:OMONIA ARADIPPOU | Купа на Кипър | Втори кръг |
@@ -36,12 +38,13 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270127-omonia-aradippou-omonia-29m@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Omonia Aradippou - Omonia 29M · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Купа на Кипъ
  р
+LOCATION:Aradippou Municipal Stadium\, Aradhippou
 END:VEVENT
 END:VCALENDAR

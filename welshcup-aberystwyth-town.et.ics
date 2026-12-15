@@ -8,53 +8,57 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:welshcup-20260919-menai-bridge-tigers-aberystwyth-town-dia@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:ABERYSTWYTH TOWN | Wales karikas | Esimene ring | ✈️ | Menai Br
  idge Tigers 🇬🇧
-DESCRIPTION:Wales karikas
+DESCRIPTION:Wales karikas\nStaadion: Treborth Playing Fields\, Bangor Unive
+ rsity|
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260919-menai-bridge-tigers-aberystwyth-town@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Menai Bridge Tigers 0-2 Aberystwyth Town
 DESCRIPTION:Wales karikas
+LOCATION:Treborth Playing Fields\, Bangor University|
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261017-aberystwyth-town-prestatyn-town-dia@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:ABERYSTWYTH TOWN | Wales karikas | Teine ring | 🏟️ | Prestatyn
   Town 🇬🇧
-DESCRIPTION:Wales karikas
+DESCRIPTION:Wales karikas\nStaadion: Park Avenue\, Aberystwyth
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261017-aberystwyth-town-prestatyn-town@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Aberystwyth Town 5-1 Prestatyn Town
 DESCRIPTION:Wales karikas
+LOCATION:Park Avenue\, Aberystwyth
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261114-colwyn-bay-aberystwyth-town-dia@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:ABERYSTWYTH TOWN | Wales karikas | Kolmas ring | ✈️ | Colwyn Ba
  y 🇬🇧
-DESCRIPTION:Wales karikas
+DESCRIPTION:Wales karikas\nStaadion: Llanelian Road\, Old Colwyn
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261114-colwyn-bay-aberystwyth-town@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Colwyn Bay 2-0 Aberystwyth Town
 DESCRIPTION:Wales karikas
+LOCATION:Llanelian Road\, Old Colwyn
 END:VEVENT
 END:VCALENDAR

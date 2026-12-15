@@ -9,54 +9,59 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-les-aiglons-dalheim-union-titus-petange-dia@spor
  tcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:UNION TITUS PÉTANGE | Luksemburga kauss | Otrā kārta | ✈️ | 
  Les Aiglons Dalheim 🇱🇺
-DESCRIPTION:Luksemburga kauss
+DESCRIPTION:Luksemburga kauss\nStadions: [[Stade Municipal\, Pétange|Stade
+  Municipal]]
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-les-aiglons-dalheim-union-titus-petange@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Les Aiglons Dalheim 0-8 Union Titus Pétange
 DESCRIPTION:Luksemburga kauss
+LOCATION:[[Stade Municipal\, Pétange|Stade Municipal]]
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-union-titus-petange-urb-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:UNION TITUS PÉTANGE | Luksemburga kauss | Sešpadsmitdaļfināls |
   🏟️ | URB 🇱🇺
-DESCRIPTION:Luksemburga kauss
+DESCRIPTION:Luksemburga kauss\nStadions: Stade Municipal\, Pétange\, Péta
+ nge
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-union-titus-petange-urb@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Union Titus Pétange 3-1 URB
 DESCRIPTION:Luksemburga kauss
+LOCATION:Stade Municipal\, Pétange\, Pétange
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-avenir-beggen-union-titus-petange-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:UNION TITUS PÉTANGE | Luksemburga kauss | Astotdaļfināls | ✈
  ️ | Avenir Beggen 🇱🇺
-DESCRIPTION:Laiks gaida apstiprinājumu · Luksemburga kauss
+DESCRIPTION:Luksemburga kauss\nStadions: Stade rue Henri Dunant\, Luxembour
+ g
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-avenir-beggen-union-titus-petange@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:Avenir Beggen - Union Titus Pétange · TBD
-DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Luk
- semburga kauss
+SUMMARY:Avenir Beggen 1-3 Union Titus Pétange
+DESCRIPTION:Luksemburga kauss\nPēc papildlaika.
+LOCATION:Stade rue Henri Dunant\, Luxembourg
 END:VEVENT
 END:VCALENDAR
