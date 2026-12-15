@@ -8,24 +8,25 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
 UID:premierleagueam-20260802-noah-syunik-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K1 | 🏟️ | Syunik 🇦🇲
-DESCRIPTION:Armēnija Premjerlīga\nStadions: Vahagn Tumasyan Stadium
+DESCRIPTION:Armēnija Premjerlīga\nStadions: Vahagn Tumasyan Stadium\, Abo
+ vyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260802-noah-syunik@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:Noah 3-0 Syunik
 DESCRIPTION:Armēnija Premjerlīga
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260809-shirak-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K2 | ✈️ | Shirak 🇦🇲
@@ -33,7 +34,7 @@ DESCRIPTION:Armēnija Premjerlīga\nStadions: Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260809-shirak-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:Shirak 3-4 Noah
@@ -42,25 +43,26 @@ LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260817-noah-alashkert-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K3 | 🏟️ | Alashkert 🇦
  🇲
-DESCRIPTION:Armēnija Premjerlīga\nStadions: Vahagn Tumasyan Stadium
+DESCRIPTION:Armēnija Premjerlīga\nStadions: Vahagn Tumasyan Stadium\, Abo
+ vyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260817-noah-alashkert@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
 SUMMARY:Noah 1-0 Alashkert
 DESCRIPTION:Armēnija Premjerlīga
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260823-bkma-yerevan-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K4 | ✈️ | BKMA Yerevan 🇦
@@ -70,7 +72,7 @@ DESCRIPTION:Armēnija Premjerlīga\nStadions: Yerevan Football Academy Stad
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260823-bkma-yerevan-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:BKMA Yerevan 0-1 Noah
@@ -79,219 +81,225 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260830-noah-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K5 | 🏟️ | Ararat Yerevan 
  🇦🇲
-DESCRIPTION:Armēnija Premjerlīga\nStadions: Vahagn Tumasyan Stadium
+DESCRIPTION:Armēnija Premjerlīga\nStadions: Vahagn Tumasyan Stadium\, Abo
+ vyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260830-noah-ararat-yerevan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Noah 4-0 Ararat Yerevan
 DESCRIPTION:Armēnija Premjerlīga
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260904-noah-gandzasar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K6 | 🏟️ | Gandzasar 🇦
  🇲
-DESCRIPTION:Armēnija Premjerlīga\nStadions: Vahagn Tumasyan Stadium
+DESCRIPTION:Armēnija Premjerlīga\nStadions: Vahagn Tumasyan Stadium\, Abo
+ vyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260904-noah-gandzasar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:Noah 3-2 Gandzasar
 DESCRIPTION:Armēnija Premjerlīga
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260912-urartu-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K7 | ✈️ | Urartu 🇦🇲
-DESCRIPTION:Armēnija Premjerlīga\nStadions: Urartu Stadium
+DESCRIPTION:Armēnija Premjerlīga\nStadions: Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260912-urartu-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Urartu 0-3 Noah
 DESCRIPTION:Armēnija Premjerlīga
-LOCATION:Urartu Stadium
+LOCATION:Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260918-noah-van-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K8 | 🏟️ | Van 🇦🇲
-DESCRIPTION:Armēnija Premjerlīga\nStadions: Vahagn Tumasyan Stadium
+DESCRIPTION:Armēnija Premjerlīga\nStadions: Vahagn Tumasyan Stadium\, Abo
+ vyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260918-noah-van@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Noah 2-0 Van
 DESCRIPTION:Armēnija Premjerlīga
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261011-sardarapat-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K9 | ✈️ | Sardarapat 🇦
  🇲
-DESCRIPTION:Armēnija Premjerlīga\nStadions: Academy Stadium
+DESCRIPTION:Armēnija Premjerlīga\nStadions: Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261011-sardarapat-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Sardarapat 1-5 Noah
 DESCRIPTION:Armēnija Premjerlīga
-LOCATION:Academy Stadium
+LOCATION:Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261018-noah-pyunik-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K10 | 🏟️ | Pyunik 🇦🇲
-DESCRIPTION:Armēnija Premjerlīga\nStadions: Vahagn Tumasyan Stadium
+DESCRIPTION:Armēnija Premjerlīga\nStadions: Vahagn Tumasyan Stadium\, Abo
+ vyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261018-noah-pyunik@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Noah 1-1 Pyunik
 DESCRIPTION:Armēnija Premjerlīga
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261026-fc-ararat-armenia-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K11 | ✈️ | FC Ararat-Armenia
   🇦🇲
 DESCRIPTION:Armēnija Premjerlīga\nStadions: Football Academy Stadium (Yer
- evan)
+ evan)\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261026-fc-ararat-armenia-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:FC Ararat-Armenia 2-1 Noah
 DESCRIPTION:Armēnija Premjerlīga
-LOCATION:Football Academy Stadium (Yerevan)
+LOCATION:Football Academy Stadium (Yerevan)\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261101-syunik-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K12 | ✈️ | Syunik 🇦🇲
-DESCRIPTION:Armēnija Premjerlīga\nStadions: Gandzasar Stadium
+DESCRIPTION:Armēnija Premjerlīga\nStadions: Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261101-syunik-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Syunik 1-3 Noah
 DESCRIPTION:Armēnija Premjerlīga
-LOCATION:Gandzasar Stadium
+LOCATION:Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261107-noah-shirak-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K13 | 🏟️ | Shirak 🇦🇲
-DESCRIPTION:Armēnija Premjerlīga\nStadions: Vahagn Tumasyan Stadium
+DESCRIPTION:Armēnija Premjerlīga\nStadions: Vahagn Tumasyan Stadium\, Abo
+ vyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261107-noah-shirak@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Noah 1-0 Shirak
 DESCRIPTION:Armēnija Premjerlīga
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261122-alashkert-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K14 | ✈️ | Alashkert 🇦
  🇲
-DESCRIPTION:Armēnija Premjerlīga\nStadions: Academy Stadium
+DESCRIPTION:Armēnija Premjerlīga\nStadions: Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261122-alashkert-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Alashkert 0-1 Noah
 DESCRIPTION:Armēnija Premjerlīga
-LOCATION:Academy Stadium
+LOCATION:Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261128-noah-bkma-yerevan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K15 | 🏟️ | BKMA Yerevan 
  🇦🇲
-DESCRIPTION:Armēnija Premjerlīga\nStadions: Vahagn Tumasyan Stadium
+DESCRIPTION:Armēnija Premjerlīga\nStadions: Vahagn Tumasyan Stadium\, Abo
+ vyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261128-noah-bkma-yerevan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Noah 4-0 BKMA Yerevan
 DESCRIPTION:Armēnija Premjerlīga
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261206-ararat-yerevan-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K16 | ✈️ | Ararat Yerevan 
  🇦🇲
-DESCRIPTION:Armēnija Premjerlīga\nStadions: Republican Stadium
+DESCRIPTION:Armēnija Premjerlīga\nStadions: Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261206-ararat-yerevan-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Ararat Yerevan 0-2 Noah
 DESCRIPTION:Armēnija Premjerlīga
-LOCATION:Republican Stadium
+LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270220-noah-urartu-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K18 | 🏟️ | Urartu 🇦🇲
@@ -299,17 +307,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Armēnija Premjerlīga
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270220-noah-urartu@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Noah - Urartu · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Arm
  ēnija Premjerlīga
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270227-van-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K19 | ✈️ | Van 🇦🇲
@@ -317,17 +325,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Armēnija Premjerlīga
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270227-van-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Van - Noah · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Arm
  ēnija Premjerlīga
-LOCATION:City Stadium
+LOCATION:City Stadium\, Charentsavan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270305-noah-sardarapat-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K20 | 🏟️ | Sardarapat 🇦
@@ -336,17 +344,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Armēnija Premjerlīga
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270305-noah-sardarapat@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Noah - Sardarapat · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Arm
  ēnija Premjerlīga
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270311-pyunik-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K21 | ✈️ | Pyunik 🇦🇲
@@ -354,17 +362,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Armēnija Premjerlīga
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270311-pyunik-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Pyunik - Noah · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Arm
  ēnija Premjerlīga
-LOCATION:Freedom Arena
+LOCATION:Freedom Arena\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270319-noah-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K22 | 🏟️ | FC Ararat-Armeni
@@ -373,17 +381,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Armēnija Premjerlīga
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270319-noah-fc-ararat-armenia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Noah - FC Ararat-Armenia · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Arm
  ēnija Premjerlīga
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270402-noah-syunik-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K23 | 🏟️ | Syunik 🇦🇲
@@ -391,17 +399,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Armēnija Premjerlīga
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270402-noah-syunik@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Noah - Syunik · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Arm
  ēnija Premjerlīga
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270408-shirak-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K24 | ✈️ | Shirak 🇦🇲
@@ -409,7 +417,7 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Armēnija Premjerlīga
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270408-shirak-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Shirak - Noah · TBD
@@ -419,7 +427,7 @@ LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270416-noah-alashkert-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K25 | 🏟️ | Alashkert 🇦
@@ -428,17 +436,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Armēnija Premjerlīga
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270416-noah-alashkert@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Noah - Alashkert · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Arm
  ēnija Premjerlīga
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270421-bkma-yerevan-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K26 | ✈️ | BKMA Yerevan 🇦
@@ -447,7 +455,7 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Armēnija Premjerlīga
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270421-bkma-yerevan-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:BKMA Yerevan - Noah · TBD
@@ -457,7 +465,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270426-noah-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K27 | 🏟️ | Ararat Yerevan 
@@ -466,17 +474,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Armēnija Premjerlīga
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270426-noah-ararat-yerevan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:Noah - Ararat Yerevan · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Arm
  ēnija Premjerlīga
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270501-noah-gandzasar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K28 | 🏟️ | Gandzasar 🇦
@@ -485,17 +493,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Armēnija Premjerlīga
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270501-noah-gandzasar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Noah - Gandzasar · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Arm
  ēnija Premjerlīga
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270506-urartu-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K29 | ✈️ | Urartu 🇦🇲
@@ -503,17 +511,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Armēnija Premjerlīga
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270506-urartu-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:Urartu - Noah · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Arm
  ēnija Premjerlīga
-LOCATION:Urartu Stadium
+LOCATION:Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270513-noah-van-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K30 | 🏟️ | Van 🇦🇲
@@ -521,17 +529,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Armēnija Premjerlīga
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270513-noah-van@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Noah - Van · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Arm
  ēnija Premjerlīga
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270518-sardarapat-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K31 | ✈️ | Sardarapat 🇦
@@ -540,17 +548,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Armēnija Premjerlīga
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270518-sardarapat-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:Sardarapat - Noah · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Arm
  ēnija Premjerlīga
-LOCATION:Academy Stadium
+LOCATION:Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270523-noah-pyunik-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K32 | 🏟️ | Pyunik 🇦🇲
@@ -558,17 +566,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Armēnija Premjerlīga
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270523-noah-pyunik@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Noah - Pyunik · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Arm
  ēnija Premjerlīga
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270528-fc-ararat-armenia-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:NOAH | Baltkrievija Premjerlīga | K33 | ✈️ | FC Ararat-Armenia
@@ -577,12 +585,12 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Armēnija Premjerlīga
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270528-fc-ararat-armenia-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:FC Ararat-Armenia - Noah · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Arm
  ēnija Premjerlīga
-LOCATION:Football Academy Stadium (Yerevan)
+LOCATION:Football Academy Stadium (Yerevan)\, Yerevan
 END:VEVENT
 END:VCALENDAR

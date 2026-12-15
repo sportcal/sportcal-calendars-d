@@ -8,7 +8,7 @@ X-WR-CALDESC:Totes les competicions: Conference League\, Premier League.
 X-SPORTCAL-COMBINED:conference,premier
 BEGIN:VEVENT
 UID:premier-hist-20260823-brighton-hove-albion-fc-aston-villa-dia@sportcal
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:BRIGHTON | Премиър лига Беларус | К1 | 🏟️ |
@@ -18,7 +18,7 @@ DESCRIPTION:Резултат: 4 – 0 · Премиър лига Белар
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260823-brighton-hove-albion-fc-aston-villa@sportcal
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:Brighton & Hove Albion FC 4-0 Aston Villa
@@ -28,7 +28,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260830-chelsea-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:BRIGHTON | Премиър лига Беларус | К2 | ✈️ | 
@@ -38,7 +38,7 @@ DESCRIPTION:Резултат: 4 – 3 · Премиър лига Белар
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260830-chelsea-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Chelsea 4-3 Brighton & Hove Albion FC
@@ -48,7 +48,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-brighton-hove-albion-fc-leeds-united-dia@sportcal
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:BRIGHTON | Премиър лига Беларус | К3 | 🏟️ |
@@ -58,7 +58,7 @@ DESCRIPTION:Резултат: 1 – 1 · Премиър лига Белар
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-brighton-hove-albion-fc-leeds-united@sportcal
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Brighton & Hove Albion FC 1-1 Leeds United
@@ -69,7 +69,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260913-coventry-city-brighton-hove-albion-fc-dia@sportca
  l
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:BRIGHTON | Премиър лига Беларус | К4 | ✈️ | 
@@ -79,7 +79,7 @@ DESCRIPTION:Резултат: 0 – 5 · Премиър лига Белар
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260913-coventry-city-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Coventry City 0-5 Brighton & Hove Albion FC
@@ -89,7 +89,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-brighton-hove-albion-fc-arsenal-dia@sportcal
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:BRIGHTON | Премиър лига Беларус | К5 | 🏟️ |
@@ -99,7 +99,7 @@ DESCRIPTION:Резултат: 3 – 0 · Премиър лига Белар
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-brighton-hove-albion-fc-arsenal@sportcal
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Brighton & Hove Albion FC 3-0 Arsenal
@@ -109,7 +109,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-sunderland-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:BRIGHTON | Премиър лига Беларус | К6 | ✈️ | 
@@ -119,7 +119,7 @@ DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премиър лига
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-sunderland-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261010T140000Z
 DTEND:20261010T154500Z
 SUMMARY:Sunderland 0-2 Brighton & Hove Albion FC
@@ -131,27 +131,28 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261015-brighton-hove-albion-fc-fk-kauno-zalgiris-dia@sport
  cal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:BRIGHTON | Лига на конференциите | К1 | 🏟️
   | FK Kauno Zalgiris 🇱🇹
 DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига на конфе
- ренциите на УЕФА\nСтадион: American Express Stadium
+ ренциите на УЕФА\nСтадион: American Express Stadium\,
+  Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261015-brighton-hove-albion-fc-fk-kauno-zalgiris@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261015T190000Z
 DTEND:20261015T204500Z
 SUMMARY:Brighton & Hove Albion FC 4-0 FK Kauno Zalgiris
 DESCRIPTION:Лига на конференциите на УЕФА
-LOCATION:American Express Stadium
+LOCATION:American Express Stadium\, Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261018-brighton-hove-albion-fc-crystal-palace-dia@sportc
  al
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:BRIGHTON | Премиър лига Беларус | К7 | 🏟️ |
@@ -161,7 +162,7 @@ DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Премиър лига
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261018-brighton-hove-albion-fc-crystal-palace@sportcal
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261018T130000Z
 DTEND:20261018T144500Z
 SUMMARY:Brighton & Hove Albion FC 5-0 Crystal Palace
@@ -172,26 +173,27 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261022-fk-jablonec-97-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:BRIGHTON | Лига на конференциите | К2 | ✈️ 
  | FK Jablonec 97 🇨🇿
 DESCRIPTION:Начало: 18:45 (Europe/Madrid) · Лига на конфе
- ренциите на УЕФА\nСтадион: Stadion Střelnice
+ ренциите на УЕФА\nСтадион: Stadion Střelnice\, Jablo
+ nec nad Nisou
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261022-fk-jablonec-97-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261022T164500Z
 DTEND:20261022T183000Z
 SUMMARY:FK Jablonec 97 0-0 Brighton & Hove Albion FC
 DESCRIPTION:Лига на конференциите на УЕФА
-LOCATION:Stadion Střelnice
+LOCATION:Stadion Střelnice\, Jablonec nad Nisou
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261025-liverpool-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:BRIGHTON | Премиър лига Беларус | К8 | ✈️ | 
@@ -201,7 +203,7 @@ DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Премиър лига
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261025-liverpool-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261025T140000Z
 DTEND:20261025T154500Z
 SUMMARY:Liverpool 2-0 Brighton & Hove Albion FC
@@ -213,7 +215,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-manchester-city-brighton-hove-albion-fc-dia@sport
  cal
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:BRIGHTON | Премиър лига Беларус | К9 | ✈️ | 
@@ -223,7 +225,7 @@ DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премиър лига
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-manchester-city-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261031T150000Z
 DTEND:20261031T164500Z
 SUMMARY:Manchester City 0-1 Brighton & Hove Albion FC
@@ -234,26 +236,26 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261105-getafe-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:BRIGHTON | Лига на конференциите | К3 | ✈️ 
  | Getafe 🇪🇸
 DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига на конфе
- ренциите на УЕФА\nСтадион: Coliseum
+ ренциите на УЕФА\nСтадион: Coliseum\, Getafe
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261105-getafe-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261105T200000Z
 DTEND:20261105T214500Z
 SUMMARY:Getafe 0-0 Brighton & Hove Albion FC
 DESCRIPTION:Лига на конференциите на УЕФА
-LOCATION:Coliseum
+LOCATION:Coliseum\, Getafe
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-brighton-hove-albion-fc-brentford-fc-dia@sportcal
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:BRIGHTON | Премиър лига Беларус | К10 | 🏟️ 
@@ -263,7 +265,7 @@ DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премиър лига
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-brighton-hove-albion-fc-brentford-fc@sportcal
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Brighton & Hove Albion FC 2-0 Brentford FC
@@ -274,7 +276,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-hull-city-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:BRIGHTON | Премиър лига Беларус | К11 | ✈️ |
@@ -284,7 +286,7 @@ DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премиър лига
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-hull-city-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Hull City 2-0 Brighton & Hove Albion FC
@@ -296,28 +298,29 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261126-brighton-hove-albion-fc-cs-universitatea-craiova-di
  a@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:BRIGHTON | Лига на конференциите | К4 | 🏟️
   | CS Universitatea Craiova 🇷🇴
 DESCRIPTION:Начало: 18:45 (Europe/Madrid) · Лига на конфе
- ренциите на УЕФА\nСтадион: American Express Stadium
+ ренциите на УЕФА\nСтадион: American Express Stadium\,
+  Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261126-brighton-hove-albion-fc-cs-universitatea-craiova@sp
  ortcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261126T174500Z
 DTEND:20261126T193000Z
 SUMMARY:Brighton & Hove Albion FC 4-0 CS Universitatea Craiova
 DESCRIPTION:Лига на конференциите на УЕФА
-LOCATION:American Express Stadium
+LOCATION:American Express Stadium\, Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-brighton-hove-albion-fc-newcastle-united-dia@spor
  tcal
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:BRIGHTON | Премиър лига Беларус | К12 | 🏟️ 
@@ -327,7 +330,7 @@ DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премиър лига
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-brighton-hove-albion-fc-newcastle-united@sportcal
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Brighton & Hove Albion FC 0-1 Newcastle United
@@ -339,7 +342,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-afc-bournemouth-brighton-hove-albion-fc-dia@sport
  cal
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:BRIGHTON | Премиър лига Беларус | К13 | ✈️ |
@@ -349,7 +352,7 @@ DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Премиър лига
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-afc-bournemouth-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261202T200000Z
 DTEND:20261202T214500Z
 SUMMARY:AFC Bournemouth 0-0 Brighton & Hove Albion FC
@@ -361,7 +364,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-nottingham-forest-brighton-hove-albion-fc-dia@spo
  rtcal
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:BRIGHTON | Премиър лига Беларус | К14 | ✈️ |
@@ -372,7 +375,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-nottingham-forest-brighton-hove-albion-fc@sportca
  l
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Nottingham Forest 0-0 Brighton & Hove Albion FC
@@ -383,26 +386,27 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261210-brighton-hove-albion-fc-as-monaco-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:BRIGHTON | Лига на конференциите | К5 | 🏟️
   | AS Monaco 🇲🇨
 DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига на конфе
- ренциите на УЕФА\nСтадион: American Express Stadium
+ ренциите на УЕФА\nСтадион: American Express Stadium\,
+  Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261210-brighton-hove-albion-fc-as-monaco@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261210T200000Z
 DTEND:20261210T214500Z
 SUMMARY:Brighton & Hove Albion FC 2-2 AS Monaco
 DESCRIPTION:Лига на конференциите на УЕФА
-LOCATION:American Express Stadium
+LOCATION:American Express Stadium\, Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261213-brighton-hove-albion-fc-everton-dia@sportcal
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:BRIGHTON | Премиър лига Беларус | К15 | 🏟️ 
@@ -412,7 +416,7 @@ DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Премиър лига
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261213-brighton-hove-albion-fc-everton@sportcal
-DTSTAMP:20261215T030120Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261213T140000Z
 DTEND:20261213T154500Z
 SUMMARY:Brighton & Hove Albion FC 2-1 Everton
@@ -423,121 +427,122 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261217-panathinaikos-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:BRIGHTON | Лига на конференциите | К6 | ✈️ 
  | Panathinaikos 🇬🇷
 DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига на конфе
- ренциите на УЕФА\nСтадион: Athens Olympic Stadium
+ ренциите на УЕФА\nСтадион: Athens Olympic Stadium\, M
+ arousi
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261217-panathinaikos-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261217T200000Z
 DTEND:20261217T214500Z
 SUMMARY:Panathinaikos - Brighton & Hove Albion FC
 DESCRIPTION:Лига на конференциите на УЕФА
-LOCATION:Athens Olympic Stadium
+LOCATION:Athens Olympic Stadium\, Marousi
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-brighton-hove-albion-fc-ipswich-town-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:BRIGHTON | Премиър лига Беларус | К16 | 🏟️ 
  | Ipswich Town 🇬🇧
 DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Премиър лига 
- Беларус\nСтадион: American Express Stadium
+ Беларус\nСтадион: American Express Stadium\, Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-brighton-hove-albion-fc-ipswich-town@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261220T140000Z
 DTEND:20261220T154500Z
 SUMMARY:Brighton & Hove Albion FC - Ipswich Town
 DESCRIPTION:Премиър лига Беларус
-LOCATION:American Express Stadium
+LOCATION:American Express Stadium\, Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-fulham-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:BRIGHTON | Премиър лига Беларус | К17 | ✈️ |
   Fulham 🇬🇧
 DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премиър лига 
- Беларус\nСтадион: Craven Cottage
+ Беларус\nСтадион: Craven Cottage\, Fulham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-fulham-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261226T150000Z
 DTEND:20261226T164500Z
 SUMMARY:Fulham - Brighton & Hove Albion FC
 DESCRIPTION:Премиър лига Беларус
-LOCATION:Craven Cottage
+LOCATION:Craven Cottage\, Fulham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261229-tottenham-hotspur-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:BRIGHTON | Премиър лига Беларус | К18 | ✈️ |
   Tottenham Hotspur 🇬🇧
 DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Премиър лига 
- Беларус\nСтадион: Tottenham Hotspur Stadium
+ Беларус\nСтадион: Tottenham Hotspur Stadium\, Tottenham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261229-tottenham-hotspur-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261229T193000Z
 DTEND:20261229T211500Z
 SUMMARY:Tottenham Hotspur - Brighton & Hove Albion FC
 DESCRIPTION:Премиър лига Беларус
-LOCATION:Tottenham Hotspur Stadium
+LOCATION:Tottenham Hotspur Stadium\, Tottenham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-brighton-hove-albion-fc-manchester-united-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:BRIGHTON | Премиър лига Беларус | К19 | 🏟️ 
  | Manchester United 🇬🇧
 DESCRIPTION:Начало: 13:30 (Europe/Madrid) · Премиър лига 
- Беларус\nСтадион: American Express Stadium
+ Беларус\nСтадион: American Express Stadium\, Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-brighton-hove-albion-fc-manchester-united@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270102T123000Z
 DTEND:20270102T141500Z
 SUMMARY:Brighton & Hove Albion FC - Manchester United
 DESCRIPTION:Премиър лига Беларус
-LOCATION:American Express Stadium
+LOCATION:American Express Stadium\, Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270105-brighton-hove-albion-fc-afc-bournemouth-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:BRIGHTON | Премиър лига Беларус | К20 | 🏟️ 
  | AFC Bournemouth 🇬🇧
 DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Премиър лига 
- Беларус\nСтадион: American Express Stadium
+ Беларус\nСтадион: American Express Stadium\, Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270105-brighton-hove-albion-fc-afc-bournemouth@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270105T193000Z
 DTEND:20270105T211500Z
 SUMMARY:Brighton & Hove Albion FC - AFC Bournemouth
 DESCRIPTION:Премиър лига Беларус
-LOCATION:American Express Stadium
+LOCATION:American Express Stadium\, Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-brentford-fc-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:BRIGHTON | Премиър лига Беларус | К21 | ✈️ |
@@ -547,7 +552,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-brentford-fc-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Brentford FC - Brighton & Hove Albion FC · TBD
@@ -558,7 +563,7 @@ LOCATION:Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-brighton-hove-albion-fc-manchester-city-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:BRIGHTON | Премиър лига Беларус | К22 | 🏟️ 
@@ -568,18 +573,18 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-brighton-hove-albion-fc-manchester-city@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Brighton & Hove Albion FC - Manchester City · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Премиър лиг
  а Беларус
-LOCATION:American Express Stadium
+LOCATION:American Express Stadium\, Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-newcastle-united-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:BRIGHTON | Премиър лига Беларус | К23 | ✈️ |
@@ -589,18 +594,18 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-newcastle-united-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Newcastle United - Brighton & Hove Albion FC · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Премиър лиг
  а Беларус
-LOCATION:St James' Park
+LOCATION:St James' Park\, Newcastle upon Tyne
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-brighton-hove-albion-fc-hull-city-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:BRIGHTON | Премиър лига Беларус | К24 | 🏟️ 
@@ -610,18 +615,18 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-brighton-hove-albion-fc-hull-city@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Brighton & Hove Albion FC - Hull City · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Премиър лиг
  а Беларус
-LOCATION:American Express Stadium
+LOCATION:American Express Stadium\, Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-manchester-united-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:BRIGHTON | Премиър лига Беларус | К25 | ✈️ |
@@ -631,18 +636,18 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-manchester-united-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Manchester United - Brighton & Hove Albion FC · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Премиър лиг
  а Беларус
-LOCATION:Old Trafford
+LOCATION:Old Trafford\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-brighton-hove-albion-fc-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:BRIGHTON | Премиър лига Беларус | К26 | 🏟️ 
@@ -652,18 +657,18 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-brighton-hove-albion-fc-tottenham-hotspur@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Brighton & Hove Albion FC - Tottenham Hotspur · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Премиър лиг
  а Беларус
-LOCATION:American Express Stadium
+LOCATION:American Express Stadium\, Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-ipswich-town-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:BRIGHTON | Премиър лига Беларус | К27 | ✈️ |
@@ -673,18 +678,18 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-ipswich-town-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Ipswich Town - Brighton & Hove Albion FC · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Премиър лиг
  а Беларус
-LOCATION:Portman Road
+LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-brighton-hove-albion-fc-fulham-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:BRIGHTON | Премиър лига Беларус | К28 | 🏟️ 
@@ -694,18 +699,18 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-brighton-hove-albion-fc-fulham@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Brighton & Hove Albion FC - Fulham · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Премиър лиг
  а Беларус
-LOCATION:American Express Stadium
+LOCATION:American Express Stadium\, Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-leeds-united-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:BRIGHTON | Премиър лига Беларус | К29 | ✈️ |
@@ -715,18 +720,18 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-leeds-united-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Leeds United - Brighton & Hove Albion FC · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Премиър лиг
  а Беларус
-LOCATION:Elland Road
+LOCATION:Elland Road\, Leeds
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-brighton-hove-albion-fc-coventry-city-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:BRIGHTON | Премиър лига Беларус | К30 | 🏟️ 
@@ -736,18 +741,18 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-brighton-hove-albion-fc-coventry-city@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Brighton & Hove Albion FC - Coventry City · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Премиър лиг
  а Беларус
-LOCATION:American Express Stadium
+LOCATION:American Express Stadium\, Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-aston-villa-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:BRIGHTON | Премиър лига Беларус | К31 | ✈️ |
@@ -757,18 +762,18 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-aston-villa-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Aston Villa - Brighton & Hove Albion FC · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Премиър лиг
  а Беларус
-LOCATION:Villa Park
+LOCATION:Villa Park\, Birmingham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-everton-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:BRIGHTON | Премиър лига Беларус | К33 | ✈️ |
@@ -778,18 +783,18 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-everton-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Everton - Brighton & Hove Albion FC · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Премиър лиг
  а Беларус
-LOCATION:Hill Dickinson Stadium
+LOCATION:Hill Dickinson Stadium\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-brighton-hove-albion-fc-chelsea-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:BRIGHTON | Премиър лига Беларус | К32 | 🏟️ 
@@ -799,18 +804,18 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-brighton-hove-albion-fc-chelsea@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Brighton & Hove Albion FC - Chelsea · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Премиър лиг
  а Беларус
-LOCATION:American Express Stadium
+LOCATION:American Express Stadium\, Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-brighton-hove-albion-fc-nottingham-forest-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:BRIGHTON | Премиър лига Беларус | К34 | 🏟️ 
@@ -820,18 +825,18 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-brighton-hove-albion-fc-nottingham-forest@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Brighton & Hove Albion FC - Nottingham Forest · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Премиър лиг
  а Беларус
-LOCATION:American Express Stadium
+LOCATION:American Express Stadium\, Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-brighton-hove-albion-fc-sunderland-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:BRIGHTON | Премиър лига Беларус | К35 | 🏟️ 
@@ -841,18 +846,18 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-brighton-hove-albion-fc-sunderland@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Brighton & Hove Albion FC - Sunderland · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Премиър лиг
  а Беларус
-LOCATION:American Express Stadium
+LOCATION:American Express Stadium\, Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-crystal-palace-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:BRIGHTON | Премиър лига Беларус | К36 | ✈️ |
@@ -862,18 +867,18 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-crystal-palace-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Crystal Palace - Brighton & Hove Albion FC · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Премиър лиг
  а Беларус
-LOCATION:Selhurst Park
+LOCATION:Selhurst Park\, Selhurst
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-brighton-hove-albion-fc-liverpool-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:BRIGHTON | Премиър лига Беларус | К37 | 🏟️ 
@@ -883,18 +888,18 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-brighton-hove-albion-fc-liverpool@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Brighton & Hove Albion FC - Liverpool · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Премиър лиг
  а Беларус
-LOCATION:American Express Stadium
+LOCATION:American Express Stadium\, Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-arsenal-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:BRIGHTON | Премиър лига Беларус | К38 | ✈️ |
@@ -904,13 +909,13 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-arsenal-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:Arsenal - Brighton & Hove Albion FC · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Премиър лиг
  а Беларус
-LOCATION:Emirates Stadium
+LOCATION:Emirates Stadium\, London
 END:VEVENT
 END:VCALENDAR

@@ -8,25 +8,26 @@ X-WR-CALDESC:Totes les competicions: First Division\, Cypriot Cup.
 X-SPORTCAL-COMBINED:cyfirstdiv,cypriotcup
 BEGIN:VEVENT
 UID:cyfirstdiv-20260828-krasava-eny-ypsonas-omonia-29m-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:OMONIA 29M | Kipro Pirmasis divizionas | T1 | ✈️ | Krasava ENY 
  Ypsonas 🇨🇾
-DESCRIPTION:Kipro Pirmasis divizionas\nStadionas: Stelios Chari Stadium
+DESCRIPTION:Kipro Pirmasis divizionas\nStadionas: Stelios Chari Stadium\, Y
+ psonas
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260828-krasava-eny-ypsonas-omonia-29m@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:Krasava ENY Ypsonas 0-3 Omonia 29M
 DESCRIPTION:Kipro Pirmasis divizionas
-LOCATION:Stelios Chari Stadium
+LOCATION:Stelios Chari Stadium\, Ypsonas
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260904-omonia-29m-karmiotissa-pano-polemidia-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:OMONIA 29M | Kipro Pirmasis divizionas | T2 | 🏟️ | Karmiotissa
@@ -35,7 +36,7 @@ DESCRIPTION:Kipro Pirmasis divizionas\nStadionas: Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260904-omonia-29m-karmiotissa-pano-polemidia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:Omonia 29M 2-2 Karmiotissa Pano Polemidia
@@ -44,25 +45,25 @@ LOCATION:Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260913-olympiakos-nicosia-omonia-29m-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:OMONIA 29M | Kipro Pirmasis divizionas | T3 | ✈️ | Olympiakos N
  icosia 🇨🇾
-DESCRIPTION:Kipro Pirmasis divizionas\nStadionas: GSP Stadium
+DESCRIPTION:Kipro Pirmasis divizionas\nStadionas: GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260913-olympiakos-nicosia-omonia-29m@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Olympiakos Nicosia 3-3 Omonia 29M
 DESCRIPTION:Kipro Pirmasis divizionas
-LOCATION:GSP Stadium
+LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260918-omonia-29m-aek-larnaca-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:OMONIA 29M | Kipro Pirmasis divizionas | T4 | 🏟️ | AEK Larnaca
@@ -71,7 +72,7 @@ DESCRIPTION:Kipro Pirmasis divizionas\nStadionas: Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260918-omonia-29m-aek-larnaca@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Omonia 29M 1-2 AEK Larnaca
@@ -80,25 +81,25 @@ LOCATION:Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261011-ael-limassol-omonia-29m-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:OMONIA 29M | Kipro Pirmasis divizionas | T5 | ✈️ | AEL Limassol
   🇨🇾
-DESCRIPTION:Kipro Pirmasis divizionas\nStadionas: GSO Stadium
+DESCRIPTION:Kipro Pirmasis divizionas\nStadionas: GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261011-ael-limassol-omonia-29m@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:AEL Limassol 2-1 Omonia 29M
 DESCRIPTION:Kipro Pirmasis divizionas
-LOCATION:GSO Stadium
+LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261018-omonia-29m-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:OMONIA 29M | Kipro Pirmasis divizionas | T6 | 🏟️ | Anorthosis 
@@ -107,7 +108,7 @@ DESCRIPTION:Kipro Pirmasis divizionas\nStadionas: Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261018-omonia-29m-anorthosis-famagusta@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Omonia 29M 1-0 Anorthosis Famagusta
@@ -116,25 +117,25 @@ LOCATION:Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261025-apoel-omonia-29m-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:OMONIA 29M | Kipro Pirmasis divizionas | T7 | ✈️ | APOEL 🇨
  🇾
-DESCRIPTION:Kipro Pirmasis divizionas\nStadionas: GSP Stadium
+DESCRIPTION:Kipro Pirmasis divizionas\nStadionas: GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261025-apoel-omonia-29m@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:APOEL 4-1 Omonia 29M
 DESCRIPTION:Kipro Pirmasis divizionas
-LOCATION:GSP Stadium
+LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261101-omonia-29m-nea-salamis-famagusta-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:OMONIA 29M | Kipro Pirmasis divizionas | T8 | 🏟️ | Nea Salamis
@@ -143,7 +144,7 @@ DESCRIPTION:Kipro Pirmasis divizionas\nStadionas: Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261101-omonia-29m-nea-salamis-famagusta@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Omonia 29M 1-0 Nea Salamis Famagusta
@@ -152,7 +153,7 @@ LOCATION:Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20261105-omonia-29m-aep-polemidion-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:OMONIA 29M | Kipro taurė | Pirmasis etapas | 🏟️ | AEP Polemid
@@ -161,7 +162,7 @@ DESCRIPTION:Kipro taurė\nStadionas: Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20261105-omonia-29m-aep-polemidion@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:Omonia 29M 6-2 AEP Polemidion
@@ -170,44 +171,44 @@ LOCATION:Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261108-pafos-omonia-29m-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:OMONIA 29M | Kipro Pirmasis divizionas | T9 | ✈️ | Pafos 🇨
  🇾
 DESCRIPTION:Kipro Pirmasis divizionas\nStadionas: Stelios Kyriakides Stadiu
- m
+ m\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261108-pafos-omonia-29m@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Pafos 4-2 Omonia 29M
 DESCRIPTION:Kipro Pirmasis divizionas
-LOCATION:Stelios Kyriakides Stadium
+LOCATION:Stelios Kyriakides Stadium\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261122-apollon-limassol-omonia-29m-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:OMONIA 29M | Kipro Pirmasis divizionas | T10 | ✈️ | Apollon Lim
  assol 🇨🇾
-DESCRIPTION:Kipro Pirmasis divizionas\nStadionas: GSO Stadium
+DESCRIPTION:Kipro Pirmasis divizionas\nStadionas: GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261122-apollon-limassol-omonia-29m@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Apollon Limassol 1-0 Omonia 29M
 DESCRIPTION:Kipro Pirmasis divizionas
-LOCATION:GSO Stadium
+LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261127-omonia-29m-omonia-aradippou-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:OMONIA 29M | Kipro Pirmasis divizionas | T11 | 🏟️ | Omonia Ara
@@ -216,7 +217,7 @@ DESCRIPTION:Kipro Pirmasis divizionas\nStadionas: Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261127-omonia-29m-omonia-aradippou@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Omonia 29M 1-1 Omonia Aradippou
@@ -225,25 +226,25 @@ LOCATION:Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261203-aris-limassol-omonia-29m-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:OMONIA 29M | Kipro Pirmasis divizionas | T12 | ✈️ | Aris Limass
  ol 🇨🇾
-DESCRIPTION:Kipro Pirmasis divizionas\nStadionas: GSO Stadium
+DESCRIPTION:Kipro Pirmasis divizionas\nStadionas: GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261203-aris-limassol-omonia-29m@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Aris Limassol 1-0 Omonia 29M
 DESCRIPTION:Kipro Pirmasis divizionas
-LOCATION:GSO Stadium
+LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261207-omonia-29m-omonia-nicosia-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:OMONIA 29M | Kipro Pirmasis divizionas | T13 | 🏟️ | Omonia Nic
@@ -252,7 +253,7 @@ DESCRIPTION:Kipro Pirmasis divizionas\nStadionas: Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261207-omonia-29m-omonia-nicosia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Omonia 29M 1-6 Omonia Nicosia
@@ -261,7 +262,7 @@ LOCATION:Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261212-omonia-29m-krasava-eny-ypsonas-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:OMONIA 29M | Kipro Pirmasis divizionas | T14 | 🏟️ | Krasava EN
@@ -271,7 +272,7 @@ DESCRIPTION:Rungtynių pradžia: 15:00 (Europe/Madrid) · Kipro Pirmasis di
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261212-omonia-29m-krasava-eny-ypsonas@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261212T140000Z
 DTEND:20261212T154500Z
 SUMMARY:Omonia 29M 0-1 Krasava ENY Ypsonas
@@ -280,26 +281,26 @@ LOCATION:Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261219-karmiotissa-pano-polemidia-omonia-29m-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:OMONIA 29M | Kipro Pirmasis divizionas | T15 | ✈️ | Karmiotissa
   Pano Polemidia 🇨🇾
 DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Kipro Pirmasis di
- vizionas\nStadionas: Ammochostos Epistrofi Stadium
+ vizionas\nStadionas: Ammochostos Epistrofi Stadium\, Larnaca
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261219-karmiotissa-pano-polemidia-omonia-29m@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Karmiotissa Pano Polemidia - Omonia 29M
 DESCRIPTION:Kipro Pirmasis divizionas
-LOCATION:Ammochostos Epistrofi Stadium
+LOCATION:Ammochostos Epistrofi Stadium\, Larnaca
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270103-omonia-29m-olympiakos-nicosia-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:OMONIA 29M | Kipro Pirmasis divizionas | T16 | 🏟️ | Olympiakos
@@ -309,7 +310,7 @@ DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Kipro Pirmasis di
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270103-omonia-29m-olympiakos-nicosia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270103T150000Z
 DTEND:20270103T164500Z
 SUMMARY:Omonia 29M - Olympiakos Nicosia
@@ -318,26 +319,26 @@ LOCATION:Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270109-aek-larnaca-omonia-29m-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:OMONIA 29M | Kipro Pirmasis divizionas | T17 | ✈️ | AEK Larnaca
   🇨🇾
 DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Kipro Pirmasis di
- vizionas\nStadionas: GSZ Stadium
+ vizionas\nStadionas: GSZ Stadium\, Larnaca
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270109-aek-larnaca-omonia-29m@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270109T150000Z
 DTEND:20270109T164500Z
 SUMMARY:AEK Larnaca - Omonia 29M
 DESCRIPTION:Kipro Pirmasis divizionas
-LOCATION:GSZ Stadium
+LOCATION:GSZ Stadium\, Larnaca
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270112-omonia-29m-ael-limassol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:OMONIA 29M | Kipro Pirmasis divizionas | T18 | 🏟️ | AEL Limass
@@ -347,7 +348,7 @@ DESCRIPTION:Rungtynių pradžia: 19:00 (Europe/Madrid) · Kipro Pirmasis di
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270112-omonia-29m-ael-limassol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270112T180000Z
 DTEND:20270112T194500Z
 SUMMARY:Omonia 29M - AEL Limassol
@@ -356,26 +357,26 @@ LOCATION:Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270117-anorthosis-famagusta-omonia-29m-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:OMONIA 29M | Kipro Pirmasis divizionas | T19 | ✈️ | Anorthosis 
  Famagusta 🇨🇾
 DESCRIPTION:Rungtynių pradžia: 15:00 (Europe/Madrid) · Kipro Pirmasis di
- vizionas\nStadionas: GSE Stadium
+ vizionas\nStadionas: GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270117-anorthosis-famagusta-omonia-29m@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270117T140000Z
 DTEND:20270117T154500Z
 SUMMARY:Anorthosis Famagusta - Omonia 29M
 DESCRIPTION:Kipro Pirmasis divizionas
-LOCATION:GSE Stadium
+LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270124-omonia-29m-apoel-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:OMONIA 29M | Kipro Pirmasis divizionas | T20 | 🏟️ | APOEL 🇨
@@ -385,7 +386,7 @@ DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Kipro Pirmasis di
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270124-omonia-29m-apoel@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270124T150000Z
 DTEND:20270124T164500Z
 SUMMARY:Omonia 29M - APOEL
@@ -394,7 +395,7 @@ LOCATION:Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270127-omonia-aradippou-omonia-29m-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:OMONIA 29M | Kipro taurė | Antrasis etapas | ✈️ | Omonia Aradi
@@ -403,7 +404,7 @@ DESCRIPTION:Laikas laukia patvirtinimo · Kipro taurė
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270127-omonia-aradippou-omonia-29m@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Omonia Aradippou - Omonia 29M · TBD
@@ -413,26 +414,26 @@ LOCATION:Aradippou Municipal Stadium\, Aradhippou
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270131-nea-salamis-famagusta-omonia-29m-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:OMONIA 29M | Kipro Pirmasis divizionas | T21 | ✈️ | Nea Salamis
   Famagusta 🇨🇾
 DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Kipro Pirmasis di
- vizionas\nStadionas: GSE Stadium
+ vizionas\nStadionas: GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270131-nea-salamis-famagusta-omonia-29m@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270131T150000Z
 DTEND:20270131T164500Z
 SUMMARY:Nea Salamis Famagusta - Omonia 29M
 DESCRIPTION:Kipro Pirmasis divizionas
-LOCATION:GSE Stadium
+LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270205-omonia-29m-pafos-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:OMONIA 29M | Kipro Pirmasis divizionas | T22 | 🏟️ | Pafos 🇨
@@ -441,7 +442,7 @@ DESCRIPTION:Laikas laukia patvirtinimo · Kipro Pirmasis divizionas
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270205-omonia-29m-pafos@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Omonia 29M - Pafos · TBD
@@ -451,7 +452,7 @@ LOCATION:Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270212-omonia-29m-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:OMONIA 29M | Kipro Pirmasis divizionas | T23 | 🏟️ | Apollon Li
@@ -460,7 +461,7 @@ DESCRIPTION:Laikas laukia patvirtinimo · Kipro Pirmasis divizionas
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270212-omonia-29m-apollon-limassol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Omonia 29M - Apollon Limassol · TBD
@@ -470,7 +471,7 @@ LOCATION:Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270219-omonia-aradippou-omonia-29m-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:OMONIA 29M | Kipro Pirmasis divizionas | T24 | ✈️ | Omonia Arad
@@ -479,17 +480,17 @@ DESCRIPTION:Laikas laukia patvirtinimo · Kipro Pirmasis divizionas
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270219-omonia-aradippou-omonia-29m@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Omonia Aradippou - Omonia 29M · TBD
 DESCRIPTION:Laukiama patvirtinimo: pradžios laikas dar nėra oficialus. ·
   Kipro Pirmasis divizionas
-LOCATION:Aradippou Municipal Stadium
+LOCATION:Aradippou Municipal Stadium\, Aradhippou
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270226-omonia-29m-aris-limassol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:OMONIA 29M | Kipro Pirmasis divizionas | T25 | 🏟️ | Aris Limas
@@ -498,7 +499,7 @@ DESCRIPTION:Laikas laukia patvirtinimo · Kipro Pirmasis divizionas
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270226-omonia-29m-aris-limassol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Omonia 29M - Aris Limassol · TBD
@@ -508,7 +509,7 @@ LOCATION:Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270305-omonia-nicosia-omonia-29m-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:OMONIA 29M | Kipro Pirmasis divizionas | T26 | ✈️ | Omonia Nico
@@ -517,12 +518,12 @@ DESCRIPTION:Laikas laukia patvirtinimo · Kipro Pirmasis divizionas
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270305-omonia-nicosia-omonia-29m@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Omonia Nicosia - Omonia 29M · TBD
 DESCRIPTION:Laukiama patvirtinimo: pradžios laikas dar nėra oficialus. ·
   Kipro Pirmasis divizionas
-LOCATION:GSP Stadium
+LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 END:VCALENDAR

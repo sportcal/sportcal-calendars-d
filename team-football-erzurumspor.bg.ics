@@ -8,234 +8,235 @@ X-WR-CALDESC:Totes les competicions: Süper Lig\, Turkish Cup.
 X-SPORTCAL-COMBINED:superligtr,turkishcup
 BEGIN:VEVENT
 UID:superligtr-20260816-amedspor-erzurumspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:ERZURUMSPOR | Süper Lig | К1 | ✈️ | Amedspor 🇹🇷
 DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Süper Lig\nСтадио
- н: Diyarbakır
+ н: Diyarbakır\, Diyarbakir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260816-amedspor-erzurumspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260816T183000Z
 DTEND:20260816T201500Z
 SUMMARY:Amedspor 3-0 Erzurumspor
 DESCRIPTION:Süper Lig
-LOCATION:Diyarbakır
+LOCATION:Diyarbakır\, Diyarbakir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260821-erzurumspor-galatasaray-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:ERZURUMSPOR | Süper Lig | К2 | 🏟️ | Galatasaray 🇹🇷
 DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Süper Lig\nСтадио
- н: Erzurum Kazım Karabekir
+ н: Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260821-erzurumspor-galatasaray@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260821T183000Z
 DTEND:20260821T201500Z
 SUMMARY:Erzurumspor 0-4 Galatasaray
 DESCRIPTION:Süper Lig
-LOCATION:Erzurum Kazım Karabekir
+LOCATION:Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260828-genclerbirligi-erzurumspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:ERZURUMSPOR | Süper Lig | К3 | ✈️ | Gençlerbirliği 🇹🇷
 DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Süper Lig\nСтадио
- н: Eryaman
+ н: Eryaman\, Ankara
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260828-genclerbirligi-erzurumspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260828T183000Z
 DTEND:20260828T201500Z
 SUMMARY:Gençlerbirliği 1-1 Erzurumspor
 DESCRIPTION:Süper Lig
-LOCATION:Eryaman
+LOCATION:Eryaman\, Ankara
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260905-erzurumspor-konyaspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:ERZURUMSPOR | Süper Lig | К4 | 🏟️ | Konyaspor 🇹🇷
 DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Süper Lig\nСтадио
- н: Erzurum Kazım Karabekir
+ н: Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260905-erzurumspor-konyaspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260905T140000Z
 DTEND:20260905T154500Z
 SUMMARY:Erzurumspor 1-0 Konyaspor
 DESCRIPTION:Süper Lig
-LOCATION:Erzurum Kazım Karabekir
+LOCATION:Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260911-besiktas-erzurumspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:ERZURUMSPOR | Süper Lig | К5 | ✈️ | Beşiktaş 🇹🇷
 DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Süper Lig\nСтадио
- н: Beşiktaş Park
+ н: Beşiktaş Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260911-besiktas-erzurumspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260911T170000Z
 DTEND:20260911T184500Z
 SUMMARY:Beşiktaş 3-0 Erzurumspor
 DESCRIPTION:Süper Lig
-LOCATION:Beşiktaş Park
+LOCATION:Beşiktaş Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260920-erzurumspor-samsunspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:ERZURUMSPOR | Süper Lig | К6 | 🏟️ | Samsunspor 🇹🇷
 DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Süper Lig\nСтадио
- н: Erzurum Kazım Karabekir
+ н: Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260920-erzurumspor-samsunspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260920T140000Z
 DTEND:20260920T154500Z
 SUMMARY:Erzurumspor 1-0 Samsunspor
 DESCRIPTION:Süper Lig
-LOCATION:Erzurum Kazım Karabekir
+LOCATION:Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261011-alanyaspor-erzurumspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:ERZURUMSPOR | Süper Lig | К7 | ✈️ | Alanyaspor 🇹🇷
-DESCRIPTION:Süper Lig\nСтадион: Alanya Oba
+DESCRIPTION:Süper Lig\nСтадион: Alanya Oba\, Antalya
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261011-alanyaspor-erzurumspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Alanyaspor 0-0 Erzurumspor
 DESCRIPTION:Süper Lig
-LOCATION:Alanya Oba
+LOCATION:Alanya Oba\, Antalya
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261018-erzurumspor-eyupspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:ERZURUMSPOR | Süper Lig | К8 | 🏟️ | Eyüpspor 🇹🇷
-DESCRIPTION:Süper Lig\nСтадион: Erzurum Kazım Karabekir
+DESCRIPTION:Süper Lig\nСтадион: Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261018-erzurumspor-eyupspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Erzurumspor 2-0 Eyüpspor
 DESCRIPTION:Süper Lig
-LOCATION:Erzurum Kazım Karabekir
+LOCATION:Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261025-gaziantep-fk-erzurumspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:ERZURUMSPOR | Süper Lig | К9 | ✈️ | Gaziantep FK 🇹🇷
-DESCRIPTION:Süper Lig\nСтадион: Gaziantep Stadium
+DESCRIPTION:Süper Lig\nСтадион: Gaziantep Stadium\, Şehitkâmil di
+ strict
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261025-gaziantep-fk-erzurumspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Gaziantep FK 1-3 Erzurumspor
 DESCRIPTION:Süper Lig
-LOCATION:Gaziantep Stadium
+LOCATION:Gaziantep Stadium\, Şehitkâmil district
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261101-erzurumspor-corum-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:ERZURUMSPOR | Süper Lig | К10 | 🏟️ | Çorum 🇹🇷
-DESCRIPTION:Süper Lig\nСтадион: Erzurum Kazım Karabekir
+DESCRIPTION:Süper Lig\nСтадион: Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261101-erzurumspor-corum@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Erzurumspor 1-3 Çorum
 DESCRIPTION:Süper Lig
-LOCATION:Erzurum Kazım Karabekir
+LOCATION:Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261108-rizespor-erzurumspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:ERZURUMSPOR | Süper Lig | К11 | ✈️ | Rizespor 🇹🇷
-DESCRIPTION:Süper Lig\nСтадион: Yeni Rize Şehir Stadı
+DESCRIPTION:Süper Lig\nСтадион: Yeni Rize Şehir Stadı\, Rize
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261108-rizespor-erzurumspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Rizespor 2-1 Erzurumspor
 DESCRIPTION:Süper Lig
-LOCATION:Yeni Rize Şehir Stadı
+LOCATION:Yeni Rize Şehir Stadı\, Rize
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261122-erzurumspor-goztepe-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:ERZURUMSPOR | Süper Lig | К12 | 🏟️ | Göztepe 🇹🇷
-DESCRIPTION:Süper Lig\nСтадион: Erzurum Kazım Karabekir
+DESCRIPTION:Süper Lig\nСтадион: Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261122-erzurumspor-goztepe@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Erzurumspor 0-1 Göztepe
 DESCRIPTION:Süper Lig
-LOCATION:Erzurum Kazım Karabekir
+LOCATION:Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261129-fenerbahce-erzurumspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:ERZURUMSPOR | Süper Lig | К13 | ✈️ | Fenerbahçe 🇹🇷
-DESCRIPTION:Süper Lig\nСтадион: Chobani Stadyumu
+DESCRIPTION:Süper Lig\nСтадион: Chobani Stadyumu\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261129-fenerbahce-erzurumspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Fenerbahçe 3-0 Erzurumspor
 DESCRIPTION:Süper Lig
-LOCATION:Chobani Stadyumu
+LOCATION:Chobani Stadyumu\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261202-kahramanmaras-istiklalspor-erzurumspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:ERZURUMSPOR | Купа на Турция | Четвърти кръ
@@ -245,7 +246,7 @@ DESCRIPTION:Начало: 11:00 (Europe/Madrid) · Купа на Турци
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261202-kahramanmaras-istiklalspor-erzurumspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261202T100000Z
 DTEND:20261202T114500Z
 SUMMARY:Kahramanmaraş İstiklalspor 1-3 Erzurumspor
@@ -254,41 +255,41 @@ LOCATION:Kahramanmaraş Merkez\, Kahramanmaras
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261206-erzurumspor-kocaelispor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:ERZURUMSPOR | Süper Lig | К14 | 🏟️ | Kocaelispor 🇹🇷
-DESCRIPTION:Süper Lig\nСтадион: Erzurum Kazım Karabekir
+DESCRIPTION:Süper Lig\nСтадион: Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261206-erzurumspor-kocaelispor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Erzurumspor 2-2 Kocaelispor
 DESCRIPTION:Süper Lig
-LOCATION:Erzurum Kazım Karabekir
+LOCATION:Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261213-erzurumspor-kas-mpasa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:ERZURUMSPOR | Süper Lig | К15 | 🏟️ | Kasımpaşa 🇹🇷
-DESCRIPTION:Süper Lig\nСтадион: Erzurum Kazım Karabekir
+DESCRIPTION:Süper Lig\nСтадион: Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261213-erzurumspor-kas-mpasa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Erzurumspor 0-1 Kasımpaşa
 DESCRIPTION:Süper Lig
-LOCATION:Erzurum Kazım Karabekir
+LOCATION:Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261220-basaksehir-erzurumspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:ERZURUMSPOR | Süper Lig | К16 | ✈️ | Başakşehir 🇹🇷
@@ -297,17 +298,17 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261220-basaksehir-erzurumspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Başakşehir - Erzurumspor · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Süper Lig
-LOCATION:Başakşehir Fatih Terim
+LOCATION:Başakşehir Fatih Terim\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261223-erzurumspor-antalyaspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:ERZURUMSPOR | Купа на Турция | Пети кръг | 🏟
@@ -317,7 +318,7 @@ DESCRIPTION:Начало: 14:00 (Europe/Madrid) · Купа на Турци
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261223-erzurumspor-antalyaspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261223T130000Z
 DTEND:20261223T144500Z
 SUMMARY:Erzurumspor - Antalyaspor
@@ -326,7 +327,7 @@ LOCATION:Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270117-erzurumspor-trabzonspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:ERZURUMSPOR | Süper Lig | К17 | 🏟️ | Trabzonspor 🇹🇷
@@ -335,17 +336,17 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270117-erzurumspor-trabzonspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Erzurumspor - Trabzonspor · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Süper Lig
-LOCATION:Erzurum Kazım Karabekir
+LOCATION:Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270124-erzurumspor-amedspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:ERZURUMSPOR | Süper Lig | К18 | 🏟️ | Amedspor 🇹🇷
@@ -354,17 +355,17 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270124-erzurumspor-amedspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Erzurumspor - Amedspor · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Süper Lig
-LOCATION:Erzurum Kazım Karabekir
+LOCATION:Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270131-galatasaray-erzurumspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:ERZURUMSPOR | Süper Lig | К19 | ✈️ | Galatasaray 🇹🇷
@@ -373,17 +374,17 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270131-galatasaray-erzurumspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Galatasaray - Erzurumspor · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Süper Lig
-LOCATION:Rams Park
+LOCATION:Rams Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270207-erzurumspor-genclerbirligi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:ERZURUMSPOR | Süper Lig | К20 | 🏟️ | Gençlerbirliği 🇹
@@ -393,17 +394,17 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270207-erzurumspor-genclerbirligi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Erzurumspor - Gençlerbirliği · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Süper Lig
-LOCATION:Erzurum Kazım Karabekir
+LOCATION:Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270214-konyaspor-erzurumspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:ERZURUMSPOR | Süper Lig | К21 | ✈️ | Konyaspor 🇹🇷
@@ -412,17 +413,17 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270214-konyaspor-erzurumspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Konyaspor - Erzurumspor · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Süper Lig
-LOCATION:Medaş Konya Büyükşehir
+LOCATION:Medaş Konya Büyükşehir\, Konya
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270221-erzurumspor-besiktas-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:ERZURUMSPOR | Süper Lig | К22 | 🏟️ | Beşiktaş 🇹🇷
@@ -431,17 +432,17 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270221-erzurumspor-besiktas@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Erzurumspor - Beşiktaş · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Süper Lig
-LOCATION:Erzurum Kazım Karabekir
+LOCATION:Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270228-samsunspor-erzurumspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:ERZURUMSPOR | Süper Lig | К23 | ✈️ | Samsunspor 🇹🇷
@@ -450,17 +451,17 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270228-samsunspor-erzurumspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Samsunspor - Erzurumspor · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Süper Lig
-LOCATION:Samsun 19 Mayıs Stadium
+LOCATION:Samsun 19 Mayıs Stadium\, Tekkeköy district
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270307-erzurumspor-alanyaspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:ERZURUMSPOR | Süper Lig | К24 | 🏟️ | Alanyaspor 🇹🇷
@@ -469,17 +470,17 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270307-erzurumspor-alanyaspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Erzurumspor - Alanyaspor · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Süper Lig
-LOCATION:Erzurum Kazım Karabekir
+LOCATION:Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270314-eyupspor-erzurumspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:ERZURUMSPOR | Süper Lig | К25 | ✈️ | Eyüpspor 🇹🇷
@@ -488,17 +489,17 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270314-eyupspor-erzurumspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Eyüpspor - Erzurumspor · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Süper Lig
-LOCATION:Esenyurt Necmi Kadıoğlu
+LOCATION:Esenyurt Necmi Kadıoğlu\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270321-erzurumspor-gaziantep-fk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:ERZURUMSPOR | Süper Lig | К26 | 🏟️ | Gaziantep FK 🇹🇷
@@ -507,17 +508,17 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270321-erzurumspor-gaziantep-fk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Erzurumspor - Gaziantep FK · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Süper Lig
-LOCATION:Erzurum Kazım Karabekir
+LOCATION:Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270404-corum-erzurumspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:ERZURUMSPOR | Süper Lig | К27 | ✈️ | Çorum 🇹🇷
@@ -526,7 +527,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270404-corum-erzurumspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Çorum - Erzurumspor · TBD
@@ -535,7 +536,7 @@ DESCRIPTION:Очаква се потвърждение: началният
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270411-erzurumspor-rizespor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:ERZURUMSPOR | Süper Lig | К28 | 🏟️ | Rizespor 🇹🇷
@@ -544,17 +545,17 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270411-erzurumspor-rizespor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Erzurumspor - Rizespor · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Süper Lig
-LOCATION:Erzurum Kazım Karabekir
+LOCATION:Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270418-goztepe-erzurumspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:ERZURUMSPOR | Süper Lig | К29 | ✈️ | Göztepe 🇹🇷
@@ -563,17 +564,17 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270418-goztepe-erzurumspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Göztepe - Erzurumspor · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Süper Lig
-LOCATION:Isonem Park Gürsel Aksel
+LOCATION:Isonem Park Gürsel Aksel\, İzmir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270425-erzurumspor-fenerbahce-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:ERZURUMSPOR | Süper Lig | К30 | 🏟️ | Fenerbahçe 🇹🇷
@@ -582,17 +583,17 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270425-erzurumspor-fenerbahce@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Erzurumspor - Fenerbahçe · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Süper Lig
-LOCATION:Erzurum Kazım Karabekir
+LOCATION:Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270502-kocaelispor-erzurumspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:ERZURUMSPOR | Süper Lig | К31 | ✈️ | Kocaelispor 🇹🇷
@@ -601,17 +602,17 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270502-kocaelispor-erzurumspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Kocaelispor - Erzurumspor · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Süper Lig
-LOCATION:Kocaeli
+LOCATION:Kocaeli\, Kocaeli
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270509-kas-mpasa-erzurumspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:ERZURUMSPOR | Süper Lig | К32 | ✈️ | Kasımpaşa 🇹🇷
@@ -620,17 +621,17 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270509-kas-mpasa-erzurumspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Kasımpaşa - Erzurumspor · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Süper Lig
-LOCATION:Recep Tayyip Erdoğan
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270516-erzurumspor-basaksehir-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:ERZURUMSPOR | Süper Lig | К33 | 🏟️ | Başakşehir 🇹🇷
@@ -639,17 +640,17 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270516-erzurumspor-basaksehir@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:Erzurumspor - Başakşehir · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Süper Lig
-LOCATION:Erzurum Kazım Karabekir
+LOCATION:Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270523-trabzonspor-erzurumspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:ERZURUMSPOR | Süper Lig | К34 | ✈️ | Trabzonspor 🇹🇷
@@ -658,12 +659,12 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270523-trabzonspor-erzurumspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Trabzonspor - Erzurumspor · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Süper Lig
-LOCATION:Papara Park
+LOCATION:Papara Park\, Trabzon
 END:VEVENT
 END:VCALENDAR

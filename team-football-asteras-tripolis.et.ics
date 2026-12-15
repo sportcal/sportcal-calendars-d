@@ -8,7 +8,7 @@ X-WR-CALDESC:Totes les competicions: Greek Cup\, Greek Super League.
 X-SPORTCAL-COMBINED:greekcup,superleaguegr
 BEGIN:VEVENT
 UID:greekcup-20260818-levadiakos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260818
 DTEND;VALUE=DATE:20260819
 SUMMARY:ASTERAS | Kreeka karikas | Teine kvalifikatsiooniring | ✈️ | Le
@@ -18,7 +18,7 @@ DESCRIPTION:Mängu algus: 20:00 (Europe/Madrid) · Kreeka karikas\nStaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:greekcup-20260818-levadiakos-asteras-tripolis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260818T180000Z
 DTEND:20260818T194500Z
 SUMMARY:Levadiakos 0-3 Asteras Tripolis
@@ -27,61 +27,61 @@ LOCATION:Levadia Municipal Stadium\, Livadeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260823-panetolikos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:ASTERAS | Kreeka Super League | V1 | ✈️ | Panetolikos 🇬🇷
 DESCRIPTION:Mängu algus: 20:30 (Europe/Madrid) · Kreeka Super League\nSta
- adion: Panetolikos Stadium
+ adion: Panetolikos Stadium\, Agrinio municipality
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260823-panetolikos-asteras-tripolis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260823T183000Z
 DTEND:20260823T201500Z
 SUMMARY:Panetolikos 3-1 Asteras Tripolis
 DESCRIPTION:Kreeka Super League
-LOCATION:Panetolikos Stadium
+LOCATION:Panetolikos Stadium\, Agrinio municipality
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260830-asteras-tripolis-olympiacos-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:ASTERAS | Kreeka Super League | V2 | 🏟️ | Olympiacos 🇬🇷
 DESCRIPTION:Mängu algus: 20:00 (Europe/Madrid) · Kreeka Super League\nSta
- adion: Theodoros Kolokotronis Stadium
+ adion: Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260830-asteras-tripolis-olympiacos@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260830T180000Z
 DTEND:20260830T194500Z
 SUMMARY:Asteras Tripolis 0-1 Olympiacos
 DESCRIPTION:Kreeka Super League
-LOCATION:Theodoros Kolokotronis Stadium
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260907-asteras-tripolis-iraklis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:ASTERAS | Kreeka Super League | V3 | 🏟️ | Iraklis 🇬🇷
 DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Kreeka Super League\nSta
- adion: Theodoros Kolokotronis Stadium
+ adion: Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260907-asteras-tripolis-iraklis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260907T150000Z
 DTEND:20260907T164500Z
 SUMMARY:Asteras Tripolis 0-2 Iraklis
 DESCRIPTION:Kreeka Super League
-LOCATION:Theodoros Kolokotronis Stadium
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:greekcup-20260910-asteras-tripolis-aris-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20260911
 SUMMARY:ASTERAS | Kreeka karikas | Liigafaas | 🏟️ | Aris 🇬🇷
@@ -90,7 +90,7 @@ DESCRIPTION:Mängu algus: 16:45 (Europe/Madrid) · Kreeka karikas\nStaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:greekcup-20260910-asteras-tripolis-aris@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260910T144500Z
 DTEND:20260910T163000Z
 SUMMARY:Asteras Tripolis 1-1 Aris
@@ -99,25 +99,25 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260913-asteras-tripolis-aek-athens-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:ASTERAS | Kreeka Super League | V4 | 🏟️ | AEK Athens 🇬🇷
 DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Kreeka Super League\nSta
- adion: Theodoros Kolokotronis Stadium
+ adion: Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260913-asteras-tripolis-aek-athens@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260913T160000Z
 DTEND:20260913T174500Z
 SUMMARY:Asteras Tripolis 1-1 AEK Athens
 DESCRIPTION:Kreeka Super League
-LOCATION:Theodoros Kolokotronis Stadium
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:greekcup-20260916-niki-volos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:ASTERAS | Kreeka karikas | Liigafaas | ✈️ | Niki Volos 🇬🇷
@@ -126,7 +126,7 @@ DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Kreeka karikas\nStaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:greekcup-20260916-niki-volos-asteras-tripolis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260916T120000Z
 DTEND:20260916T134500Z
 SUMMARY:Niki Volos 0-3 Asteras Tripolis
@@ -135,80 +135,80 @@ LOCATION:Pantelis Magoulas Stadium\, Volos
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260920-ofi-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:ASTERAS | Kreeka Super League | V5 | ✈️ | OFI 🇬🇷
 DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Kreeka Super League\nSta
- adion: Pankritio Stadium
+ adion: Pankritio Stadium\, Heraklion
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260920-ofi-asteras-tripolis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260920T160000Z
 DTEND:20260920T174500Z
 SUMMARY:OFI 2-2 Asteras Tripolis
 DESCRIPTION:Kreeka Super League
-LOCATION:Pankritio Stadium
+LOCATION:Pankritio Stadium\, Heraklion
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261010-asteras-tripolis-atromitos-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:ASTERAS | Kreeka Super League | V6 | 🏟️ | Atromitos 🇬🇷
 DESCRIPTION:Mängu algus: 18:30 (Europe/Madrid) · Kreeka Super League\nSta
- adion: Theodoros Kolokotronis Stadium
+ adion: Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261010-asteras-tripolis-atromitos@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261010T163000Z
 DTEND:20261010T181500Z
 SUMMARY:Asteras Tripolis 2-1 Atromitos
 DESCRIPTION:Kreeka Super League
-LOCATION:Theodoros Kolokotronis Stadium
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261018-panathinaikos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:ASTERAS | Kreeka Super League | V7 | ✈️ | Panathinaikos 🇬
  🇷
 DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Kreeka Super League\nSta
- adion: Athens Olympic Stadium
+ adion: Athens Olympic Stadium\, Marousi
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261018-panathinaikos-asteras-tripolis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261018T160000Z
 DTEND:20261018T174500Z
 SUMMARY:Panathinaikos 5-1 Asteras Tripolis
 DESCRIPTION:Kreeka Super League
-LOCATION:Athens Olympic Stadium
+LOCATION:Athens Olympic Stadium\, Marousi
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261024-asteras-tripolis-levadiakos-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:ASTERAS | Kreeka Super League | V8 | 🏟️ | Levadiakos 🇬🇷
 DESCRIPTION:Mängu algus: 18:30 (Europe/Madrid) · Kreeka Super League\nSta
- adion: Theodoros Kolokotronis Stadium
+ adion: Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261024-asteras-tripolis-levadiakos@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261024T163000Z
 DTEND:20261024T181500Z
 SUMMARY:Asteras Tripolis 0-0 Levadiakos
 DESCRIPTION:Kreeka Super League
-LOCATION:Theodoros Kolokotronis Stadium
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:greekcup-20261027-asteras-tripolis-a-e-kifisia-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:ASTERAS | Kreeka karikas | Liigafaas | 🏟️ | A.E. Kifisia 🇬
@@ -218,7 +218,7 @@ DESCRIPTION:Mängu algus: 16:30 (Europe/Madrid) · Kreeka karikas\nStaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:greekcup-20261027-asteras-tripolis-a-e-kifisia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261027T153000Z
 DTEND:20261027T171500Z
 SUMMARY:Asteras Tripolis 0-2 A.E. Kifisia
@@ -227,79 +227,79 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261101-paok-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:ASTERAS | Kreeka Super League | V9 | ✈️ | PAOK 🇬🇷
 DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Kreeka Super League\nSta
- adion: Toumba Stadium
+ adion: Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261101-paok-asteras-tripolis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261101T170000Z
 DTEND:20261101T184500Z
 SUMMARY:PAOK 2-1 Asteras Tripolis
 DESCRIPTION:Kreeka Super League
-LOCATION:Toumba Stadium
+LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261108-asteras-tripolis-kalamata-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:ASTERAS | Kreeka Super League | V10 | 🏟️ | Kalamata 🇬🇷
 DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Kreeka Super League\nSta
- adion: Theodoros Kolokotronis Stadium
+ adion: Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261108-asteras-tripolis-kalamata@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261108T150000Z
 DTEND:20261108T164500Z
 SUMMARY:Asteras Tripolis 1-1 Kalamata
 DESCRIPTION:Kreeka Super League
-LOCATION:Theodoros Kolokotronis Stadium
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261123-asteras-tripolis-aris-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:ASTERAS | Kreeka Super League | V11 | 🏟️ | Aris 🇬🇷
 DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Kreeka Super League\nSta
- adion: Theodoros Kolokotronis Stadium
+ adion: Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261123-asteras-tripolis-aris@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261123T150000Z
 DTEND:20261123T164500Z
 SUMMARY:Asteras Tripolis 0-1 Aris
 DESCRIPTION:Kreeka Super League
-LOCATION:Theodoros Kolokotronis Stadium
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261128-volos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:ASTERAS | Kreeka Super League | V12 | ✈️ | Volos 🇬🇷
 DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Kreeka Super League\nSta
- adion: Panthessaliko Stadium
+ adion: Panthessaliko Stadium\, Volos
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261128-volos-asteras-tripolis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Volos 0-0 Asteras Tripolis
 DESCRIPTION:Kreeka Super League
-LOCATION:Panthessaliko Stadium
+LOCATION:Panthessaliko Stadium\, Volos
 END:VEVENT
 BEGIN:VEVENT
 UID:greekcup-20261202-aek-athens-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:ASTERAS | Kreeka karikas | Liigafaas | ✈️ | AEK Athens 🇬🇷
@@ -308,7 +308,7 @@ DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Kreeka karikas\nStaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:greekcup-20261202-aek-athens-asteras-tripolis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261202T170000Z
 DTEND:20261202T184500Z
 SUMMARY:AEK Athens 1-0 Asteras Tripolis
@@ -317,81 +317,81 @@ LOCATION:Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261206-asteras-tripolis-a-e-kifisia-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:ASTERAS | Kreeka Super League | V13 | 🏟️ | A.E. Kifisia 🇬
  🇷
 DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Kreeka Super League\nSta
- adion: Theodoros Kolokotronis Stadium
+ adion: Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261206-asteras-tripolis-a-e-kifisia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261206T140000Z
 DTEND:20261206T154500Z
 SUMMARY:Asteras Tripolis 1-4 A.E. Kifisia
 DESCRIPTION:Kreeka Super League
-LOCATION:Theodoros Kolokotronis Stadium
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261212-levadiakos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:ASTERAS | Kreeka Super League | V14 | ✈️ | Levadiakos 🇬🇷
 DESCRIPTION:Mängu algus: 18:30 (Europe/Madrid) · Kreeka Super League\nSta
- adion: Levadia Municipal Stadium
+ adion: Levadia Municipal Stadium\, Livadeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261212-levadiakos-asteras-tripolis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261212T173000Z
 DTEND:20261212T191500Z
 SUMMARY:Levadiakos 1-1 Asteras Tripolis
 DESCRIPTION:Kreeka Super League
-LOCATION:Levadia Municipal Stadium
+LOCATION:Levadia Municipal Stadium\, Livadeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261219-asteras-tripolis-paok-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:ASTERAS | Kreeka Super League | V15 | 🏟️ | PAOK 🇬🇷
 DESCRIPTION:Mängu algus: 18:30 (Europe/Madrid) · Kreeka Super League\nSta
- adion: Theodoros Kolokotronis Stadium
+ adion: Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261219-asteras-tripolis-paok@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261219T173000Z
 DTEND:20261219T191500Z
 SUMMARY:Asteras Tripolis - PAOK
 DESCRIPTION:Kreeka Super League
-LOCATION:Theodoros Kolokotronis Stadium
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270110-asteras-tripolis-panathinaikos-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:ASTERAS | Kreeka Super League | V16 | 🏟️ | Panathinaikos 🇬
  🇷
 DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Kreeka Super League\nSta
- adion: Theodoros Kolokotronis Stadium
+ adion: Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270110-asteras-tripolis-panathinaikos@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270110T150000Z
 DTEND:20270110T164500Z
 SUMMARY:Asteras Tripolis - Panathinaikos
 DESCRIPTION:Kreeka Super League
-LOCATION:Theodoros Kolokotronis Stadium
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270116-a-e-kifisia-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:ASTERAS | Kreeka Super League | V17 | ✈️ | A.E. Kifisia 🇬
@@ -400,17 +400,17 @@ DESCRIPTION:Aeg kinnitamata · Kreeka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270116-a-e-kifisia-asteras-tripolis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:A.E. Kifisia - Asteras Tripolis · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · Kreeka Su
  per League
-LOCATION:Leoforos Alexandras Stadium
+LOCATION:Leoforos Alexandras Stadium\, Ampelokipoi
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270123-kalamata-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:ASTERAS | Kreeka Super League | V18 | ✈️ | Kalamata 🇬🇷
@@ -418,17 +418,17 @@ DESCRIPTION:Aeg kinnitamata · Kreeka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270123-kalamata-asteras-tripolis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Kalamata - Asteras Tripolis · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · Kreeka Su
  per League
-LOCATION:Grigoris Lamprakis Stadium
+LOCATION:Grigoris Lamprakis Stadium\, Kallithea
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270130-iraklis-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:ASTERAS | Kreeka Super League | V19 | ✈️ | Iraklis 🇬🇷
@@ -436,17 +436,17 @@ DESCRIPTION:Aeg kinnitamata · Kreeka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270130-iraklis-asteras-tripolis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Iraklis - Asteras Tripolis · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · Kreeka Su
  per League
-LOCATION:Serres Municipal Stadium
+LOCATION:Serres Municipal Stadium\, Serres
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270206-olympiacos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:ASTERAS | Kreeka Super League | V20 | ✈️ | Olympiacos 🇬🇷
@@ -454,17 +454,17 @@ DESCRIPTION:Aeg kinnitamata · Kreeka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270206-olympiacos-asteras-tripolis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Olympiacos - Asteras Tripolis · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · Kreeka Su
  per League
-LOCATION:Karaiskakis Stadium
+LOCATION:Karaiskakis Stadium\, Piraeus
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270213-asteras-tripolis-panetolikos-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:ASTERAS | Kreeka Super League | V21 | 🏟️ | Panetolikos 🇬
@@ -473,17 +473,17 @@ DESCRIPTION:Aeg kinnitamata · Kreeka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270213-asteras-tripolis-panetolikos@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Asteras Tripolis - Panetolikos · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · Kreeka Su
  per League
-LOCATION:Theodoros Kolokotronis Stadium
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270220-aek-athens-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:ASTERAS | Kreeka Super League | V22 | ✈️ | AEK Athens 🇬🇷
@@ -491,17 +491,17 @@ DESCRIPTION:Aeg kinnitamata · Kreeka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270220-aek-athens-asteras-tripolis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:AEK Athens - Asteras Tripolis · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · Kreeka Su
  per League
-LOCATION:Agia Sophia Stadium
+LOCATION:Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270227-asteras-tripolis-ofi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:ASTERAS | Kreeka Super League | V23 | 🏟️ | OFI 🇬🇷
@@ -509,17 +509,17 @@ DESCRIPTION:Aeg kinnitamata · Kreeka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270227-asteras-tripolis-ofi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Asteras Tripolis - OFI · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · Kreeka Su
  per League
-LOCATION:Theodoros Kolokotronis Stadium
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270306-aris-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:ASTERAS | Kreeka Super League | V24 | ✈️ | Aris 🇬🇷
@@ -527,17 +527,17 @@ DESCRIPTION:Aeg kinnitamata · Kreeka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270306-aris-asteras-tripolis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Aris - Asteras Tripolis · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · Kreeka Su
  per League
-LOCATION:Kleanthis Vikelidis Stadium
+LOCATION:Kleanthis Vikelidis Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270313-asteras-tripolis-volos-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:ASTERAS | Kreeka Super League | V25 | 🏟️ | Volos 🇬🇷
@@ -545,17 +545,17 @@ DESCRIPTION:Aeg kinnitamata · Kreeka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270313-asteras-tripolis-volos@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Asteras Tripolis - Volos · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · Kreeka Su
  per League
-LOCATION:Theodoros Kolokotronis Stadium
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270320-atromitos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:ASTERAS | Kreeka Super League | V26 | ✈️ | Atromitos 🇬🇷
@@ -563,12 +563,12 @@ DESCRIPTION:Aeg kinnitamata · Kreeka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270320-atromitos-asteras-tripolis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Atromitos - Asteras Tripolis · TBD
 DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · Kreeka Su
  per League
-LOCATION:Peristeri Stadium
+LOCATION:Peristeri Stadium\, Peristeri
 END:VEVENT
 END:VCALENDAR

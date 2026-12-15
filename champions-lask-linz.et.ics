@@ -8,43 +8,43 @@ X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:champions-20260908-aek-athene-lask-linz-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:LASK | Meistrite liiga | V1 | ✈️ | AEK Athene 🇬🇷
 DESCRIPTION:Mängu algus: 18:45 (Europe/Madrid) · UEFA Meistrite liiga\nSt
- aadion: Agia Sophia Stadium
+ aadion: Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260908-aek-athene-lask-linz@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260908T164500Z
 DTEND:20260908T183000Z
 SUMMARY:AEK Athene 1-0 LASK Linz
 DESCRIPTION:UEFA Meistrite liiga
-LOCATION:Agia Sophia Stadium
+LOCATION:Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261014-lask-linz-liverpool-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:LASK | Meistrite liiga | V2 | 🏟️ | Liverpool 🇬🇧
 DESCRIPTION:Mängu algus: 18:45 (Europe/Madrid) · UEFA Meistrite liiga\nSt
- aadion: Linzer Stadion
+ aadion: Linzer Stadion\, Linz
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261014-lask-linz-liverpool@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261014T164500Z
 DTEND:20261014T183000Z
 SUMMARY:LASK Linz 3-6 Liverpool
 DESCRIPTION:UEFA Meistrite liiga
-LOCATION:Linzer Stadion
+LOCATION:Linzer Stadion\, Linz
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261021-sporting-portugal-lask-linz-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261022
 SUMMARY:LASK | Meistrite liiga | V3 | ✈️ | Sporting Portugal 🇵🇹
@@ -53,7 +53,7 @@ DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · UEFA Meistrite liiga\nSt
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261021-sporting-portugal-lask-linz@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261021T190000Z
 DTEND:20261021T204500Z
 SUMMARY:Sporting Portugal 2-3 LASK Linz
@@ -62,93 +62,93 @@ LOCATION:Estádio José Alvalade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261103-lask-linz-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:LASK | Meistrite liiga | V4 | 🏟️ | SK Slovan Bratislava 🇸
  🇰
 DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · UEFA Meistrite liiga\nSt
- aadion: Linzer Stadion
+ aadion: Linzer Stadion\, Linz
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261103-lask-linz-sk-slovan-bratislava@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261103T200000Z
 DTEND:20261103T214500Z
 SUMMARY:LASK Linz 4-0 SK Slovan Bratislava
 DESCRIPTION:UEFA Meistrite liiga
-LOCATION:Linzer Stadion
+LOCATION:Linzer Stadion\, Linz
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261124-bod-glimt-lask-linz-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:LASK | Meistrite liiga | V5 | ✈️ | Bodø/Glimt 🇳🇴
 DESCRIPTION:Mängu algus: 18:45 (Europe/Madrid) · UEFA Meistrite liiga\nSt
- aadion: Aspmyra Stadion
+ aadion: Aspmyra Stadion\, Bodø
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261124-bod-glimt-lask-linz@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261124T174500Z
 DTEND:20261124T193000Z
 SUMMARY:Bodø/Glimt 1-0 LASK Linz
 DESCRIPTION:UEFA Meistrite liiga
-LOCATION:Aspmyra Stadion
+LOCATION:Aspmyra Stadion\, Bodø
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261209-lask-linz-fenerbahce-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:LASK | Meistrite liiga | V6 | 🏟️ | Fenerbahçe 🇹🇷
 DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · UEFA Meistrite liiga\nSt
- aadion: Linzer Stadion
+ aadion: Linzer Stadion\, Linz
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261209-lask-linz-fenerbahce@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261209T200000Z
 DTEND:20261209T214500Z
 SUMMARY:LASK Linz 2-2 Fenerbahçe
 DESCRIPTION:UEFA Meistrite liiga
-LOCATION:Linzer Stadion
+LOCATION:Linzer Stadion\, Linz
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270119-real-madrid-lask-linz-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:LASK | Meistrite liiga | V7 | ✈️ | Real Madrid 🇪🇸
 DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · UEFA Meistrite liiga\nSt
- aadion: Santiago Bernabéu
+ aadion: Santiago Bernabéu\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270119-real-madrid-lask-linz@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270119T200000Z
 DTEND:20270119T214500Z
 SUMMARY:Real Madrid - LASK Linz
 DESCRIPTION:UEFA Meistrite liiga
-LOCATION:Santiago Bernabéu
+LOCATION:Santiago Bernabéu\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-lask-linz-fc-porto-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:LASK | Meistrite liiga | V8 | 🏟️ | FC Porto 🇵🇹
 DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · UEFA Meistrite liiga\nSt
- aadion: Linzer Stadion
+ aadion: Linzer Stadion\, Linz
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-lask-linz-fc-porto@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270127T200000Z
 DTEND:20270127T214500Z
 SUMMARY:LASK Linz - FC Porto
 DESCRIPTION:UEFA Meistrite liiga
-LOCATION:Linzer Stadion
+LOCATION:Linzer Stadion\, Linz
 END:VEVENT
 END:VCALENDAR

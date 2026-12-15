@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:welshcup-20261018-afan-lido-penybont-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:PENYBONT | Wales taurė | Antrasis etapas | ✈️ | Afan Lido 🇬
@@ -17,7 +17,7 @@ DESCRIPTION:Wales taurė\nStadionas: Lido Ground\, Neath Port Talbot
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261018-afan-lido-penybont@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Afan Lido 2-3 Penybont
@@ -26,7 +26,7 @@ LOCATION:Lido Ground\, Neath Port Talbot
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261113-penybont-cardiff-draconians-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:PENYBONT | Wales taurė | Trečiasis etapas | 🏟️ | Cardiff Dra
@@ -35,7 +35,7 @@ DESCRIPTION:Wales taurė\nStadionas: DragonBet Stadium\, Bridgend
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261113-penybont-cardiff-draconians@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:Penybont 6-0 Cardiff Draconians
@@ -44,7 +44,7 @@ LOCATION:DragonBet Stadium\, Bridgend
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261213-penybont-holyhead-hotspur-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:PENYBONT | Wales taurė | Ketvirtasis etapas | 🏟️ | Holyhead H
@@ -53,11 +53,30 @@ DESCRIPTION:Wales taurė\nStadionas: DragonBet Stadium\, Bridgend
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261213-penybont-holyhead-hotspur@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Penybont 6-1 Holyhead Hotspur
 DESCRIPTION:Wales taurė
 LOCATION:DragonBet Stadium\, Bridgend
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20270130-caernarfon-town-penybont-dia@sportcal
+DTSTAMP:20261215T105234Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:PENYBONT | Wales taurė | Ketvirtfinaliai | ✈️ | Caernarfon Tow
+ n 🇬🇧
+DESCRIPTION:Laikas laukia patvirtinimo · Wales taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20270130-caernarfon-town-penybont@sportcal
+DTSTAMP:20261215T105234Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Caernarfon Town - Penybont · TBD
+DESCRIPTION:Laukiama patvirtinimo: pradžios laikas dar nėra oficialus. ·
+  Wales taurė
+LOCATION:The Oval\, Caernarfon
 END:VEVENT
 END:VCALENDAR

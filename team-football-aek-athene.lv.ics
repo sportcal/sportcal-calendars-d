@@ -9,7 +9,7 @@ X-WR-CALDESC:Totes les competicions: Champions\, Greek Cup\, Greek Super Cu
 X-SPORTCAL-COMBINED:champions,greekcup,greeksupercup,superleaguegr
 BEGIN:VEVENT
 UID:greeksupercup-20260812-aek-athens-ofi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260812
 DTEND;VALUE=DATE:20260813
 SUMMARY:AEK | Grieķijas superkauss | Fināls | 🏟️ | OFI 🇬🇷
@@ -18,7 +18,7 @@ DESCRIPTION:Spēles sākums: 19:00 (Europe/Madrid) · Grieķijas superkauss
 END:VEVENT
 BEGIN:VEVENT
 UID:greeksupercup-20260812-aek-athens-ofi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260812T170000Z
 DTEND:20260812T184500Z
 SUMMARY:AEK Athens 2-2 OFI
@@ -27,43 +27,43 @@ LOCATION:Pankritio Stadium\, Heraklion
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260822-aek-athens-iraklis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:AEK | Grieķijas Superlīga | K1 | 🏟️ | Iraklis 🇬🇷
 DESCRIPTION:Spēles sākums: 19:00 (Europe/Madrid) · Grieķijas Superlīga
- \nStadions: Agia Sophia Stadium
+ \nStadions: Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260822-aek-athens-iraklis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260822T170000Z
 DTEND:20260822T184500Z
 SUMMARY:AEK Athens 4-0 Iraklis
 DESCRIPTION:Grieķijas Superlīga
-LOCATION:Agia Sophia Stadium
+LOCATION:Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260830-a-e-kifisia-aek-athens-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:AEK | Grieķijas Superlīga | K2 | ✈️ | A.E. Kifisia 🇬🇷
 DESCRIPTION:Spēles sākums: 20:00 (Europe/Madrid) · Grieķijas Superlīga
- \nStadions: Leoforos Alexandras Stadium
+ \nStadions: Leoforos Alexandras Stadium\, Ampelokipoi
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260830-a-e-kifisia-aek-athens@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260830T180000Z
 DTEND:20260830T194500Z
 SUMMARY:A.E. Kifisia 1-1 AEK Athens
 DESCRIPTION:Grieķijas Superlīga
-LOCATION:Leoforos Alexandras Stadium
+LOCATION:Leoforos Alexandras Stadium\, Ampelokipoi
 END:VEVENT
 BEGIN:VEVENT
 UID:greekcup-20260902-nestos-chrysoupoli-aek-athens-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:AEK | Grieķijas kauss | Līgas posms | ✈️ | Nestos Chrysoupoli
@@ -73,7 +73,7 @@ DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Grieķijas kauss\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:greekcup-20260902-nestos-chrysoupoli-aek-athens@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260902T140000Z
 DTEND:20260902T154500Z
 SUMMARY:Nestos Chrysoupoli 0-2 AEK Athens
@@ -82,62 +82,62 @@ LOCATION:Municipal Stadium of Chrysoupoli\, Chrysoupoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260905-aek-athens-aris-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:AEK | Grieķijas Superlīga | K3 | 🏟️ | Aris 🇬🇷
 DESCRIPTION:Spēles sākums: 20:00 (Europe/Madrid) · Grieķijas Superlīga
- \nStadions: Agia Sophia Stadium
+ \nStadions: Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260905-aek-athens-aris@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260905T180000Z
 DTEND:20260905T194500Z
 SUMMARY:AEK Athens 5-0 Aris
 DESCRIPTION:Grieķijas Superlīga
-LOCATION:Agia Sophia Stadium
+LOCATION:Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260908-aek-athene-lask-linz-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:AEK | Čempionu līga | K1 | 🏟️ | LASK Linz 🇦🇹
 DESCRIPTION:Spēles sākums: 18:45 (Europe/Madrid) · UEFA Čempionu līga\
- nStadions: Agia Sophia Stadium
+ nStadions: Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260908-aek-athene-lask-linz@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260908T164500Z
 DTEND:20260908T183000Z
 SUMMARY:AEK Athene 1-0 LASK Linz
 DESCRIPTION:UEFA Čempionu līga
-LOCATION:Agia Sophia Stadium
+LOCATION:Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260913-asteras-tripolis-aek-athens-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:AEK | Grieķijas Superlīga | K4 | ✈️ | Asteras Tripolis 🇬
  🇷
 DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Grieķijas Superlīga
- \nStadions: Theodoros Kolokotronis Stadium
+ \nStadions: Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260913-asteras-tripolis-aek-athens@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260913T160000Z
 DTEND:20260913T174500Z
 SUMMARY:Asteras Tripolis 1-1 AEK Athens
 DESCRIPTION:Grieķijas Superlīga
-LOCATION:Theodoros Kolokotronis Stadium
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:greekcup-20260917-aek-athens-panserraikos-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:AEK | Grieķijas kauss | Līgas posms | 🏟️ | Panserraikos 🇬
@@ -147,7 +147,7 @@ DESCRIPTION:Spēles sākums: 16:45 (Europe/Madrid) · Grieķijas kauss\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:greekcup-20260917-aek-athens-panserraikos@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260917T144500Z
 DTEND:20260917T163000Z
 SUMMARY:AEK Athens 8-1 Panserraikos
@@ -156,97 +156,97 @@ LOCATION:Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260920-volos-aek-athens-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:AEK | Grieķijas Superlīga | K5 | ✈️ | Volos 🇬🇷
 DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Grieķijas Superlīga
- \nStadions: Panthessaliko Stadium
+ \nStadions: Panthessaliko Stadium\, Volos
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260920-volos-aek-athens@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260920T150000Z
 DTEND:20260920T164500Z
 SUMMARY:Volos 1-2 AEK Athens
 DESCRIPTION:Grieķijas Superlīga
-LOCATION:Panthessaliko Stadium
+LOCATION:Panthessaliko Stadium\, Volos
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261010-aek-athens-ofi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:AEK | Grieķijas Superlīga | K6 | 🏟️ | OFI 🇬🇷
 DESCRIPTION:Spēles sākums: 18:30 (Europe/Madrid) · Grieķijas Superlīga
- \nStadions: Agia Sophia Stadium
+ \nStadions: Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261010-aek-athens-ofi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261010T163000Z
 DTEND:20261010T181500Z
 SUMMARY:AEK Athens 3-0 OFI
 DESCRIPTION:Grieķijas Superlīga
-LOCATION:Agia Sophia Stadium
+LOCATION:Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261014-shakhtar-donetsk-aek-athene-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:AEK | Čempionu līga | K2 | ✈️ | Shakhtar Donetsk 🇺🇦
 DESCRIPTION:Spēles sākums: 21:00 (Europe/Madrid) · UEFA Čempionu līga\
- nStadions: Stadion Miejski im. Henryka Reymana
+ nStadions: Stadion Miejski im. Henryka Reymana\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261014-shakhtar-donetsk-aek-athene@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261014T190000Z
 DTEND:20261014T204500Z
 SUMMARY:Shakhtar Donetsk 3-1 AEK Athene
 DESCRIPTION:UEFA Čempionu līga
-LOCATION:Stadion Miejski im. Henryka Reymana
+LOCATION:Stadion Miejski im. Henryka Reymana\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261020-manchester-city-aek-athene-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:AEK | Čempionu līga | K3 | ✈️ | Manchester City 🇬🇧
 DESCRIPTION:Spēles sākums: 21:00 (Europe/Madrid) · UEFA Čempionu līga\
- nStadions: Etihad Stadium
+ nStadions: Etihad Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261020-manchester-city-aek-athene@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261020T190000Z
 DTEND:20261020T204500Z
 SUMMARY:Manchester City 5-1 AEK Athene
 DESCRIPTION:UEFA Čempionu līga
-LOCATION:Etihad Stadium
+LOCATION:Etihad Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261024-aek-athens-panetolikos-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:AEK | Grieķijas Superlīga | K8 | 🏟️ | Panetolikos 🇬🇷
 DESCRIPTION:Spēles sākums: 19:00 (Europe/Madrid) · Grieķijas Superlīga
- \nStadions: Agia Sophia Stadium
+ \nStadions: Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261024-aek-athens-panetolikos@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261024T170000Z
 DTEND:20261024T184500Z
 SUMMARY:AEK Athens 5-0 Panetolikos
 DESCRIPTION:Grieķijas Superlīga
-LOCATION:Agia Sophia Stadium
+LOCATION:Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:greekcup-20261028-paok-aek-athens-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:AEK | Grieķijas kauss | Līgas posms | ✈️ | PAOK 🇬🇷
@@ -255,7 +255,7 @@ DESCRIPTION:Spēles sākums: 19:30 (Europe/Madrid) · Grieķijas kauss\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:greekcup-20261028-paok-aek-athens@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261028T183000Z
 DTEND:20261028T201500Z
 SUMMARY:PAOK 3-1 AEK Athens
@@ -264,115 +264,115 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261101-panathinaikos-aek-athens-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:AEK | Grieķijas Superlīga | K9 | ✈️ | Panathinaikos 🇬🇷
 DESCRIPTION:Spēles sākums: 20:00 (Europe/Madrid) · Grieķijas Superlīga
- \nStadions: Athens Olympic Stadium
+ \nStadions: Athens Olympic Stadium\, Marousi
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261101-panathinaikos-aek-athens@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261101T190000Z
 DTEND:20261101T204500Z
 SUMMARY:Panathinaikos 2-0 AEK Athens
 DESCRIPTION:Grieķijas Superlīga
-LOCATION:Athens Olympic Stadium
+LOCATION:Athens Olympic Stadium\, Marousi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261104-aek-athene-real-madrid-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:AEK | Čempionu līga | K4 | 🏟️ | Real Madrid 🇪🇸
 DESCRIPTION:Spēles sākums: 18:45 (Europe/Madrid) · UEFA Čempionu līga\
- nStadions: Agia Sophia Stadium
+ nStadions: Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261104-aek-athene-real-madrid@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261104T174500Z
 DTEND:20261104T193000Z
 SUMMARY:AEK Athene 2-3 Real Madrid
 DESCRIPTION:UEFA Čempionu līga
-LOCATION:Agia Sophia Stadium
+LOCATION:Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261108-aek-athens-levadiakos-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:AEK | Grieķijas Superlīga | K10 | 🏟️ | Levadiakos 🇬🇷
 DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Grieķijas Superlīga
- \nStadions: Agia Sophia Stadium
+ \nStadions: Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261108-aek-athens-levadiakos@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261108T150000Z
 DTEND:20261108T164500Z
 SUMMARY:AEK Athens 2-1 Levadiakos
 DESCRIPTION:Grieķijas Superlīga
-LOCATION:Agia Sophia Stadium
+LOCATION:Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261121-kalamata-aek-athens-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:AEK | Grieķijas Superlīga | K11 | ✈️ | Kalamata 🇬🇷
 DESCRIPTION:Spēles sākums: 18:30 (Europe/Madrid) · Grieķijas Superlīga
- \nStadions: Grigoris Lamprakis Stadium
+ \nStadions: Grigoris Lamprakis Stadium\, Kallithea
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261121-kalamata-aek-athens@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261121T173000Z
 DTEND:20261121T191500Z
 SUMMARY:Kalamata 0-1 AEK Athens
 DESCRIPTION:Grieķijas Superlīga
-LOCATION:Grigoris Lamprakis Stadium
+LOCATION:Grigoris Lamprakis Stadium\, Kallithea
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261124-como-aek-athene-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:AEK | Čempionu līga | K5 | ✈️ | Como 🇮🇹
 DESCRIPTION:Spēles sākums: 21:00 (Europe/Madrid) · UEFA Čempionu līga\
- nStadions: Stadio Giuseppe Sinigaglia
+ nStadions: Stadio Giuseppe Sinigaglia\, Como
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261124-como-aek-athene@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261124T200000Z
 DTEND:20261124T214500Z
 SUMMARY:Como 1-0 AEK Athene
 DESCRIPTION:UEFA Čempionu līga
-LOCATION:Stadio Giuseppe Sinigaglia
+LOCATION:Stadio Giuseppe Sinigaglia\, Como
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261129-aek-athens-paok-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:AEK | Grieķijas Superlīga | K12 | 🏟️ | PAOK 🇬🇷
 DESCRIPTION:Spēles sākums: 20:00 (Europe/Madrid) · Grieķijas Superlīga
- \nStadions: Agia Sophia Stadium
+ \nStadions: Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261129-aek-athens-paok@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261129T190000Z
 DTEND:20261129T204500Z
 SUMMARY:AEK Athens 3-2 PAOK
 DESCRIPTION:Grieķijas Superlīga
-LOCATION:Agia Sophia Stadium
+LOCATION:Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:greekcup-20261202-aek-athens-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:AEK | Grieķijas kauss | Līgas posms | 🏟️ | Asteras Tripolis 
@@ -382,7 +382,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Grieķijas kauss\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:greekcup-20261202-aek-athens-asteras-tripolis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261202T170000Z
 DTEND:20261202T184500Z
 SUMMARY:AEK Athens 1-0 Asteras Tripolis
@@ -391,79 +391,79 @@ LOCATION:Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261208-aek-athene-galatasaray-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:AEK | Čempionu līga | K6 | 🏟️ | Galatasaray 🇹🇷
 DESCRIPTION:Spēles sākums: 21:00 (Europe/Madrid) · UEFA Čempionu līga\
- nStadions: Agia Sophia Stadium
+ nStadions: Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261208-aek-athene-galatasaray@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261208T200000Z
 DTEND:20261208T214500Z
 SUMMARY:AEK Athene 3-3 Galatasaray
 DESCRIPTION:UEFA Čempionu līga
-LOCATION:Agia Sophia Stadium
+LOCATION:Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261213-aek-athens-volos-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:AEK | Grieķijas Superlīga | K14 | 🏟️ | Volos 🇬🇷
 DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Grieķijas Superlīga
- \nStadions: Agia Sophia Stadium
+ \nStadions: Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261213-aek-athens-volos@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261213T170000Z
 DTEND:20261213T184500Z
 SUMMARY:AEK Athens 4-0 Volos
 DESCRIPTION:Grieķijas Superlīga
-LOCATION:Agia Sophia Stadium
+LOCATION:Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261220-aris-aek-athens-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:AEK | Grieķijas Superlīga | K15 | ✈️ | Aris 🇬🇷
 DESCRIPTION:Spēles sākums: 18:30 (Europe/Madrid) · Grieķijas Superlīga
- \nStadions: Kleanthis Vikelidis Stadium
+ \nStadions: Kleanthis Vikelidis Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261220-aris-aek-athens@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261220T173000Z
 DTEND:20261220T191500Z
 SUMMARY:Aris - AEK Athens
 DESCRIPTION:Grieķijas Superlīga
-LOCATION:Kleanthis Vikelidis Stadium
+LOCATION:Kleanthis Vikelidis Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270109-aek-athens-atromitos-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:AEK | Grieķijas Superlīga | K16 | 🏟️ | Atromitos 🇬🇷
 DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Grieķijas Superlīga
- \nStadions: Agia Sophia Stadium
+ \nStadions: Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270109-aek-athens-atromitos@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270109T170000Z
 DTEND:20270109T184500Z
 SUMMARY:AEK Athens - Atromitos
 DESCRIPTION:Grieķijas Superlīga
-LOCATION:Agia Sophia Stadium
+LOCATION:Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270116-aek-athens-kalamata-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:AEK | Grieķijas Superlīga | K17 | 🏟️ | Kalamata 🇬🇷
@@ -471,35 +471,35 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Grieķijas Superlīga
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270116-aek-athens-kalamata@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:AEK Athens - Kalamata · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Gri
  eķijas Superlīga
-LOCATION:Agia Sophia Stadium
+LOCATION:Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270119-aek-athene-as-roma-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:AEK | Čempionu līga | K7 | 🏟️ | AS Roma 🇮🇹
 DESCRIPTION:Spēles sākums: 21:00 (Europe/Madrid) · UEFA Čempionu līga\
- nStadions: Agia Sophia Stadium
+ nStadions: Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270119-aek-athene-as-roma@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270119T200000Z
 DTEND:20270119T214500Z
 SUMMARY:AEK Athene - AS Roma
 DESCRIPTION:UEFA Čempionu līga
-LOCATION:Agia Sophia Stadium
+LOCATION:Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270123-panetolikos-aek-athens-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:AEK | Grieķijas Superlīga | K18 | ✈️ | Panetolikos 🇬🇷
@@ -507,35 +507,35 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Grieķijas Superlīga
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270123-panetolikos-aek-athens@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Panetolikos - AEK Athens · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Gri
  eķijas Superlīga
-LOCATION:Panetolikos Stadium
+LOCATION:Panetolikos Stadium\, Agrinio municipality
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-borussia-dortmund-aek-athene-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:AEK | Čempionu līga | K8 | ✈️ | Borussia Dortmund 🇩🇪
 DESCRIPTION:Spēles sākums: 21:00 (Europe/Madrid) · UEFA Čempionu līga\
- nStadions: Signal Iduna Park
+ nStadions: Signal Iduna Park\, Dortmund
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-borussia-dortmund-aek-athene@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270127T200000Z
 DTEND:20270127T214500Z
 SUMMARY:Borussia Dortmund - AEK Athene
 DESCRIPTION:UEFA Čempionu līga
-LOCATION:Signal Iduna Park
+LOCATION:Signal Iduna Park\, Dortmund
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270130-ofi-aek-athens-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:AEK | Grieķijas Superlīga | K19 | ✈️ | OFI 🇬🇷
@@ -543,17 +543,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Grieķijas Superlīga
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270130-ofi-aek-athens@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:OFI - AEK Athens · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Gri
  eķijas Superlīga
-LOCATION:Pankritio Stadium
+LOCATION:Pankritio Stadium\, Heraklion
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270206-aek-athens-a-e-kifisia-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:AEK | Grieķijas Superlīga | K20 | 🏟️ | A.E. Kifisia 🇬🇷
@@ -561,17 +561,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Grieķijas Superlīga
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270206-aek-athens-a-e-kifisia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:AEK Athens - A.E. Kifisia · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Gri
  eķijas Superlīga
-LOCATION:Agia Sophia Stadium
+LOCATION:Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270213-paok-aek-athens-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:AEK | Grieķijas Superlīga | K21 | ✈️ | PAOK 🇬🇷
@@ -579,17 +579,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Grieķijas Superlīga
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270213-paok-aek-athens@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:PAOK - AEK Athens · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Gri
  eķijas Superlīga
-LOCATION:Toumba Stadium
+LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270220-aek-athens-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:AEK | Grieķijas Superlīga | K22 | 🏟️ | Asteras Tripolis 🇬
@@ -598,17 +598,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Grieķijas Superlīga
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270220-aek-athens-asteras-tripolis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:AEK Athens - Asteras Tripolis · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Gri
  eķijas Superlīga
-LOCATION:Agia Sophia Stadium
+LOCATION:Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270227-levadiakos-aek-athens-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:AEK | Grieķijas Superlīga | K23 | ✈️ | Levadiakos 🇬🇷
@@ -616,17 +616,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Grieķijas Superlīga
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270227-levadiakos-aek-athens@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Levadiakos - AEK Athens · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Gri
  eķijas Superlīga
-LOCATION:Levadia Municipal Stadium
+LOCATION:Levadia Municipal Stadium\, Livadeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270306-aek-athens-olympiacos-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:AEK | Grieķijas Superlīga | K24 | 🏟️ | Olympiacos 🇬🇷
@@ -634,17 +634,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Grieķijas Superlīga
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270306-aek-athens-olympiacos@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:AEK Athens - Olympiacos · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Gri
  eķijas Superlīga
-LOCATION:Agia Sophia Stadium
+LOCATION:Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270313-iraklis-aek-athens-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:AEK | Grieķijas Superlīga | K25 | ✈️ | Iraklis 🇬🇷
@@ -652,17 +652,17 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Grieķijas Superlīga
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270313-iraklis-aek-athens@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Iraklis - AEK Athens · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Gri
  eķijas Superlīga
-LOCATION:Serres Municipal Stadium
+LOCATION:Serres Municipal Stadium\, Serres
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270320-aek-athens-panathinaikos-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:AEK | Grieķijas Superlīga | K26 | 🏟️ | Panathinaikos 🇬
@@ -671,12 +671,12 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Grieķijas Superlīga
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270320-aek-athens-panathinaikos@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:AEK Athens - Panathinaikos · TBD
 DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Gri
  eķijas Superlīga
-LOCATION:Agia Sophia Stadium
+LOCATION:Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 END:VCALENDAR
