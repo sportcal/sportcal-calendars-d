@@ -8,26 +8,26 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:tacadeportugal-20260919-imortal-tondela-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:TONDELA | Taça de Portugal | Втори кръг | ✈️ | Imorta
  l 🇵🇹
 DESCRIPTION:Taça de Portugal\nСтадион: Estádio Municipal de Albufe
- ira\, Albufeira
+ ira
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260919-imortal-tondela@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Imortal 1-5 Tondela
 DESCRIPTION:Taça de Portugal
-LOCATION:Estádio Municipal de Albufeira\, Albufeira
+LOCATION:Estádio Municipal de Albufeira
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261018-tondela-alverca-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:TONDELA | Taça de Portugal | Трети кръг | 🏟️ | Alver
@@ -36,7 +36,7 @@ DESCRIPTION:Taça de Portugal\nСтадион: Estádio João Cardoso
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261018-tondela-alverca@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Tondela 2-0 Alverca
@@ -45,7 +45,7 @@ LOCATION:Estádio João Cardoso
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261121-avs-tondela-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:TONDELA | Taça de Portugal | Четвърти кръг | ✈️ | 
@@ -54,7 +54,7 @@ DESCRIPTION:Taça de Portugal\nСтадион: Estádio do CD Aves
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261121-avs-tondela@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:AVS 1-5 Tondela
@@ -63,7 +63,7 @@ LOCATION:Estádio do CD Aves
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261217-benfica-tondela-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:TONDELA | Taça de Portugal | Пети кръг | ✈️ | Benfica 
@@ -73,12 +73,12 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261217-benfica-tondela@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Benfica - Tondela · TBD
 DESCRIPTION:Очаква се потвърждение: началният 
  час все още не е официален. · Taça de Portugal
-LOCATION:Estádio da Luz\, Lisbon
+LOCATION:Estádio da Luz
 END:VEVENT
 END:VCALENDAR

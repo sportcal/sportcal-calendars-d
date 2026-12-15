@@ -9,22 +9,21 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
 BEGIN:VEVENT
 UID:luxembourgcup-20260905-as-red-black-luxembourg-jeunesse-gilsdorf-dia@sp
  ortcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:JEUNESSE GILSDORF | Liuksemburgas taurė | Pirmasis etapas | ✈️
   | AS Red Black Luxembourg 🇱🇺
-DESCRIPTION:Liuksemburgas taurė\nStadionas: Stade Gaston Diederich\, Pfaff
- enthal Stade Michael Wagner
+DESCRIPTION:Liuksemburgas taurė\nStadionas: Stade Gaston Diederich
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260905-as-red-black-luxembourg-jeunesse-gilsdorf@sportc
  al
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:AS Red Black Luxembourg 5-0 Jeunesse Gilsdorf
 DESCRIPTION:Liuksemburgas taurė
-LOCATION:Stade Gaston Diederich\, Pfaffenthal Stade Michael Wagner
+LOCATION:Stade Gaston Diederich
 END:VEVENT
 END:VCALENDAR
