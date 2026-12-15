@@ -1,0 +1,138 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Austria Wien · Jaunimo lyga
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20130918-austria-wien-porto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130918
+DTEND;VALUE=DATE:20130919
+SUMMARY:AUSTRIA WIEN | Jaunimo lyga | T1 | 🏟️ | Porto
+DESCRIPTION:Rungtynių pradžia: 11:00 (Europe/Madrid) · UEFA Jaunimo lyga
+ \nStadionas: Generali Arena\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20130918-austria-wien-porto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130918T090000Z
+DTEND:20130918T104500Z
+SUMMARY:Austria Wien 3-0 Porto
+DESCRIPTION:UEFA Jaunimo lyga
+LOCATION:Generali Arena\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131001-zenit-saint-petersburg-austria-wien-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131001
+DTEND;VALUE=DATE:20131002
+SUMMARY:AUSTRIA WIEN | Jaunimo lyga | T2 | ✈️ | Zenit Saint Petersburg
+DESCRIPTION:Rungtynių pradžia: 11:00 (Europe/Madrid) · UEFA Jaunimo lyga
+ \nStadionas: Minor Sport Arena Petrovsky\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131001-zenit-saint-petersburg-austria-wien@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131001T090000Z
+DTEND:20131001T104500Z
+SUMMARY:Zenit Saint Petersburg 0-3 Austria Wien
+DESCRIPTION:UEFA Jaunimo lyga
+LOCATION:Minor Sport Arena Petrovsky\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131022-austria-wien-atletico-madrid-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131022
+DTEND;VALUE=DATE:20131023
+SUMMARY:AUSTRIA WIEN | Jaunimo lyga | T3 | 🏟️ | Atlético de Madrid 
+ 🇪🇸
+DESCRIPTION:Rungtynių pradžia: 11:00 (Europe/Madrid) · UEFA Jaunimo lyga
+ \nStadionas: Generali Arena\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131022-austria-wien-atletico-madrid@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131022T090000Z
+DTEND:20131022T104500Z
+SUMMARY:Austria Wien 3-3 Atlético de Madrid
+DESCRIPTION:UEFA Jaunimo lyga
+LOCATION:Generali Arena\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131106-atletico-madrid-austria-wien-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:AUSTRIA WIEN | Jaunimo lyga | T4 | ✈️ | Atlético de Madrid 
+ 🇪🇸
+DESCRIPTION:Rungtynių pradžia: 12:00 (Europe/Madrid) · UEFA Jaunimo lyga
+ \nStadionas: Ciudad Deportiva Cerro Del Espino\, Majadahonda
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131106-atletico-madrid-austria-wien@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131106T110000Z
+DTEND:20131106T124500Z
+SUMMARY:Atlético de Madrid 2-1 Austria Wien
+DESCRIPTION:UEFA Jaunimo lyga
+LOCATION:Ciudad Deportiva Cerro Del Espino\, Majadahonda
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131126-porto-austria-wien-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131126
+DTEND;VALUE=DATE:20131127
+SUMMARY:AUSTRIA WIEN | Jaunimo lyga | T5 | ✈️ | Porto
+DESCRIPTION:Rungtynių pradžia: 12:00 (Europe/Madrid) · UEFA Jaunimo lyga
+ \nStadionas: CTFD PortoGaia\, Vila Nova de Gaia
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131126-porto-austria-wien@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131126T110000Z
+DTEND:20131126T124500Z
+SUMMARY:Porto 0-0 Austria Wien
+DESCRIPTION:UEFA Jaunimo lyga
+LOCATION:CTFD PortoGaia\, Vila Nova de Gaia
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131211-austria-wien-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131211
+DTEND;VALUE=DATE:20131212
+SUMMARY:AUSTRIA WIEN | Jaunimo lyga | T6 | 🏟️ | Zenit Saint Petersburg
+DESCRIPTION:Rungtynių pradžia: 11:00 (Europe/Madrid) · UEFA Jaunimo lyga
+ \nStadionas: Generali Arena\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131211-austria-wien-zenit-saint-petersburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131211T100000Z
+DTEND:20131211T114500Z
+SUMMARY:Austria Wien 2-1 Zenit Saint Petersburg
+DESCRIPTION:UEFA Jaunimo lyga
+LOCATION:Generali Arena\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20140226-benfica-austria-wien-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140226
+DTEND;VALUE=DATE:20140227
+SUMMARY:AUSTRIA WIEN | Jaunimo lyga | Aštuntfinalis | ✈️ | Benfica 
+ 🇵🇹
+DESCRIPTION:Rungtynių pradžia: 17:00 (Europe/Madrid) · UEFA Jaunimo lyga
+ \nStadionas: Caixa Futebol Campus\, Seixal
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20140226-benfica-austria-wien@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140226T160000Z
+DTEND:20140226T174500Z
+SUMMARY:Benfica 4-1 Austria Wien
+DESCRIPTION:UEFA Jaunimo lyga
+LOCATION:Caixa Futebol Campus\, Seixal
+END:VEVENT
+END:VCALENDAR

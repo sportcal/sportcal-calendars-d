@@ -7,8 +7,518 @@ X-WR-CALNAME:Bolton Wanderers FC · Līgas kauss
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:leaguecup-20110824-bolton-wanderers-macclesfield-town-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110824
+DTEND;VALUE=DATE:20110825
+SUMMARY:BOLTON | Līgas kauss | Otrā kārta | 🏟️ | Macclesfield Town 
+ 🇬🇧
+DESCRIPTION:Spēles sākums: 21:00 (Europe/Madrid) · Līgas kauss\nStadion
+ s: Reebok Stadium\, Bolton
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20110824-bolton-wanderers-macclesfield-town@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110824T190000Z
+DTEND:20110824T204500Z
+SUMMARY:Bolton Wanderers FC 2-1 Macclesfield Town
+DESCRIPTION:Līgas kauss
+LOCATION:Reebok Stadium\, Bolton
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20110920-aston-villa-bolton-wanderers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110920
+DTEND;VALUE=DATE:20110921
+SUMMARY:BOLTON | Līgas kauss | Trešā kārta | ✈️ | Aston Villa 🇬
+ 🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Līgas kauss\nStadion
+ s: Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20110920-aston-villa-bolton-wanderers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110920T184500Z
+DTEND:20110920T203000Z
+SUMMARY:Aston Villa 0-2 Bolton Wanderers FC
+DESCRIPTION:Līgas kauss
+LOCATION:Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20111025-arsenal-bolton-wanderers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111025
+DTEND;VALUE=DATE:20111026
+SUMMARY:BOLTON | Līgas kauss | Ceturtā kārta | ✈️ | Arsenal 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Līgas kauss\nStadion
+ s: Emirates Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20111025-arsenal-bolton-wanderers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111025T184500Z
+DTEND:20111025T203000Z
+SUMMARY:Arsenal 2-1 Bolton Wanderers FC
+DESCRIPTION:Līgas kauss
+LOCATION:Emirates Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20120828-crawley-town-bolton-wanderers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120828
+DTEND;VALUE=DATE:20120829
+SUMMARY:BOLTON | Līgas kauss | Otrā kārta | ✈️ | Crawley Town 🇬
+ 🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Līgas kauss\nStadion
+ s: Broadfield Stadium\, Crawley
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20120828-crawley-town-bolton-wanderers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120828T184500Z
+DTEND:20120828T203000Z
+SUMMARY:Crawley Town 2-1 Bolton Wanderers FC
+DESCRIPTION:Līgas kauss
+LOCATION:Broadfield Stadium\, Crawley
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20130806-shrewsbury-town-bolton-wanderers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130806
+DTEND;VALUE=DATE:20130807
+SUMMARY:BOLTON | Līgas kauss | Pirmā kārta - Ziemeļu sekcija | ✈️ |
+  Shrewsbury Town 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Līgas kauss\nStadion
+ s: New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20130806-shrewsbury-town-bolton-wanderers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130806T184500Z
+DTEND:20130806T203000Z
+SUMMARY:Shrewsbury Town 1-3 Bolton Wanderers FC
+DESCRIPTION:Līgas kauss
+LOCATION:New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20130827-tranmere-rovers-bolton-wanderers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130827
+DTEND;VALUE=DATE:20130828
+SUMMARY:BOLTON | Līgas kauss | Otrā kārta | ✈️ | Tranmere Rovers 
+ 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Līgas kauss\nStadion
+ s: Prenton Park\, Birkenhead
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20130827-tranmere-rovers-bolton-wanderers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130827T184500Z
+DTEND:20130827T203000Z
+SUMMARY:Tranmere Rovers 1-1 Bolton Wanderers FC
+DESCRIPTION:Līgas kauss\nTranmere Rovers won 4–2 on penalties.
+LOCATION:Prenton Park\, Birkenhead
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20140812-bolton-wanderers-bury-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140812
+DTEND;VALUE=DATE:20140813
+SUMMARY:BOLTON | Līgas kauss | Pirmā kārta - Ziemeļu sekcija | 🏟️ 
+ | Bury 🇬🇧
+DESCRIPTION:Spēles sākums: 21:00 (Europe/Madrid) · Līgas kauss\nStadion
+ s: Macron Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20140812-bolton-wanderers-bury@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140812T190000Z
+DTEND:20140812T204500Z
+SUMMARY:Bolton Wanderers FC 3-2 Bury
+DESCRIPTION:Līgas kauss
+LOCATION:Macron Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20140826-crewe-alexandra-bolton-wanderers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140826
+DTEND;VALUE=DATE:20140827
+SUMMARY:BOLTON | Līgas kauss | Otrā kārta | ✈️ | Crewe Alexandra 
+ 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Līgas kauss\nStadion
+ s: Gresty Road\, Crewe
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20140826-crewe-alexandra-bolton-wanderers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140826T184500Z
+DTEND:20140826T203000Z
+SUMMARY:Crewe Alexandra 2-3 Bolton Wanderers FC
+DESCRIPTION:Līgas kauss
+LOCATION:Gresty Road\, Crewe
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20140924-chelsea-bolton-wanderers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140924
+DTEND;VALUE=DATE:20140925
+SUMMARY:BOLTON | Līgas kauss | Trešā kārta | ✈️ | Chelsea 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Līgas kauss\nStadion
+ s: Stamford Bridge\, Fulham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20140924-chelsea-bolton-wanderers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140924T184500Z
+DTEND:20140924T203000Z
+SUMMARY:Chelsea 2-1 Bolton Wanderers FC
+DESCRIPTION:Līgas kauss
+LOCATION:Stamford Bridge\, Fulham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20150811-bolton-wanderers-burton-albion-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150811
+DTEND;VALUE=DATE:20150812
+SUMMARY:BOLTON | Līgas kauss | Pirmā kārta - Ziemeļu sekcija | 🏟️ 
+ | Burton Albion 🇬🇧
+DESCRIPTION:Spēles sākums: 21:00 (Europe/Madrid) · Līgas kauss\nStadion
+ s: Macron Stadium\, Bolton
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20150811-bolton-wanderers-burton-albion@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150811T190000Z
+DTEND:20150811T204500Z
+SUMMARY:Bolton Wanderers FC 0-1 Burton Albion
+DESCRIPTION:Līgas kauss
+LOCATION:Macron Stadium\, Bolton
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20160809-blackpool-bolton-wanderers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160809
+DTEND;VALUE=DATE:20160810
+SUMMARY:BOLTON | Līgas kauss | Pirmā kārta - Ziemeļu sekcija | ✈️ |
+  Blackpool 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Līgas kauss\nStadion
+ s: Bloomfield Road\, Blackpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20160809-blackpool-bolton-wanderers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160809T184500Z
+DTEND:20160809T203000Z
+SUMMARY:Blackpool 4-2 Bolton Wanderers FC
+DESCRIPTION:Līgas kauss
+LOCATION:Bloomfield Road\, Blackpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20170809-crewe-alexandra-bolton-wanderers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170809
+DTEND;VALUE=DATE:20170810
+SUMMARY:BOLTON | Līgas kauss | Pirmā kārta - Ziemeļu sekcija | ✈️ |
+  Crewe Alexandra 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Līgas kauss\nStadion
+ s: Gresty Road\, Crewe
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20170809-crewe-alexandra-bolton-wanderers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170809T184500Z
+DTEND:20170809T203000Z
+SUMMARY:Crewe Alexandra 1-2 Bolton Wanderers FC
+DESCRIPTION:Līgas kauss
+LOCATION:Gresty Road\, Crewe
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20170822-bolton-wanderers-sheffield-wednesday-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170822
+DTEND;VALUE=DATE:20170823
+SUMMARY:BOLTON | Līgas kauss | Otrā kārta - Ziemeļu sekcija | 🏟️ |
+  Sheffield Wednesday 🇬🇧
+DESCRIPTION:Spēles sākums: 21:00 (Europe/Madrid) · Līgas kauss\nStadion
+ s: Macron Stadium\, Bolton
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20170822-bolton-wanderers-sheffield-wednesday@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170822T190000Z
+DTEND:20170822T204500Z
+SUMMARY:Bolton Wanderers FC 3-2 Sheffield Wednesday
+DESCRIPTION:Līgas kauss
+LOCATION:Macron Stadium\, Bolton
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20170919-west-ham-united-bolton-wanderers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:BOLTON | Līgas kauss | Trešā kārta | ✈️ | West Ham United 
+ 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Līgas kauss\nStadion
+ s: London Stadium\, Stratford\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20170919-west-ham-united-bolton-wanderers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170919T184500Z
+DTEND:20170919T203000Z
+SUMMARY:West Ham United 3-0 Bolton Wanderers FC
+DESCRIPTION:Līgas kauss
+LOCATION:London Stadium\, Stratford\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20180814-leeds-united-bolton-wanderers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180814
+DTEND;VALUE=DATE:20180815
+SUMMARY:BOLTON | Līgas kauss | Pirmā kārta - Ziemeļu sekcija | ✈️ |
+  Leeds United 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Līgas kauss\nStadion
+ s: Elland Road\, Leeds
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20180814-leeds-united-bolton-wanderers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180814T184500Z
+DTEND:20180814T203000Z
+SUMMARY:Leeds United 2-1 Bolton Wanderers FC
+DESCRIPTION:Līgas kauss
+LOCATION:Elland Road\, Leeds
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20190813-rochdale-bolton-wanderers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190813
+DTEND;VALUE=DATE:20190814
+SUMMARY:BOLTON | Līgas kauss | Pirmā kārta - Ziemeļu sekcija | ✈️ |
+  Rochdale 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Līgas kauss\nStadion
+ s: Spotland Stadium\, Rochdale
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20190813-rochdale-bolton-wanderers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190813T184500Z
+DTEND:20190813T203000Z
+SUMMARY:Rochdale 5-2 Bolton Wanderers FC
+DESCRIPTION:Līgas kauss
+LOCATION:Spotland Stadium\, Rochdale
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20200905-bolton-wanderers-bradford-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200905
+DTEND;VALUE=DATE:20200906
+SUMMARY:BOLTON | Līgas kauss | Pirmā kārta - Ziemeļu sekcija | 🏟️ 
+ | Bradford City 🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Līgas kauss\nStadion
+ s: University of Bolton Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20200905-bolton-wanderers-bradford-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200905T140000Z
+DTEND:20200905T154500Z
+SUMMARY:Bolton Wanderers FC 1-2 Bradford City
+DESCRIPTION:Līgas kauss
+LOCATION:University of Bolton Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20210810-bolton-wanderers-barnsley-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210810
+DTEND;VALUE=DATE:20210811
+SUMMARY:BOLTON | Līgas kauss | Pirmā kārta - Ziemeļu sekcija | 🏟️ 
+ | Barnsley 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Līgas kauss\nStadion
+ s: University of Bolton Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20210810-bolton-wanderers-barnsley@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210810T184500Z
+DTEND:20210810T203000Z
+SUMMARY:Bolton Wanderers FC 0-0 Barnsley
+DESCRIPTION:Līgas kauss\nBolton Wanderers FC won 5–4 on penalties.
+LOCATION:University of Bolton Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20210824-wigan-athletic-bolton-wanderers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210824
+DTEND;VALUE=DATE:20210825
+SUMMARY:BOLTON | Līgas kauss | Otrā kārta - Ziemeļu sekcija | ✈️ | 
+ Wigan Athletic 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Līgas kauss\nStadion
+ s: DW Stadium\, Wigan
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20210824-wigan-athletic-bolton-wanderers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210824T184500Z
+DTEND:20210824T203000Z
+SUMMARY:Wigan Athletic 0-0 Bolton Wanderers FC
+DESCRIPTION:Līgas kauss\nWigan Athletic won 5–4 on penalties.
+LOCATION:DW Stadium\, Wigan
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20220809-bolton-wanderers-salford-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220809
+DTEND;VALUE=DATE:20220810
+SUMMARY:BOLTON | Līgas kauss | Pirmā kārta - Ziemeļu sekcija | 🏟️ 
+ | Salford City 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Līgas kauss\nStadion
+ s: University of Bolton Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20220809-bolton-wanderers-salford-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220809T184500Z
+DTEND:20220809T203000Z
+SUMMARY:Bolton Wanderers FC 5-1 Salford City
+DESCRIPTION:Līgas kauss
+LOCATION:University of Bolton Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20220823-bolton-wanderers-aston-villa-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220823
+DTEND;VALUE=DATE:20220824
+SUMMARY:BOLTON | Līgas kauss | Otrā kārta - Ziemeļu sekcija | 🏟️ |
+  Aston Villa 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Līgas kauss\nStadion
+ s: University of Bolton Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20220823-bolton-wanderers-aston-villa@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220823T184500Z
+DTEND:20220823T203000Z
+SUMMARY:Bolton Wanderers FC 1-4 Aston Villa
+DESCRIPTION:Līgas kauss
+LOCATION:University of Bolton Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230808-bolton-wanderers-barrow-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230808
+DTEND;VALUE=DATE:20230809
+SUMMARY:BOLTON | Līgas kauss | Pirmā kārta - Ziemeļu sekcija | 🏟️ 
+ | Barrow 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Līgas kauss\nStadion
+ s: Toughsheet Community Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230808-bolton-wanderers-barrow@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230808T184500Z
+DTEND:20230808T203000Z
+SUMMARY:Bolton Wanderers FC 1-0 Barrow
+DESCRIPTION:Līgas kauss
+LOCATION:Toughsheet Community Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230829-bolton-wanderers-middlesbrough-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230829
+DTEND;VALUE=DATE:20230830
+SUMMARY:BOLTON | Līgas kauss | Otrā kārta - Ziemeļu sekcija | 🏟️ |
+  Middlesbrough 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Līgas kauss\nStadion
+ s: Toughsheet Community Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230829-bolton-wanderers-middlesbrough@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230829T184500Z
+DTEND:20230829T203000Z
+SUMMARY:Bolton Wanderers FC 1-3 Middlesbrough
+DESCRIPTION:Līgas kauss
+LOCATION:Toughsheet Community Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20240813-bolton-wanderers-mansfield-town-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240813
+DTEND;VALUE=DATE:20240814
+SUMMARY:BOLTON | Līgas kauss | Pirmā kārta - Ziemeļu sekcija | 🏟️ 
+ | Mansfield Town 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Līgas kauss\nStadion
+ s: Toughsheet Community Stadium\, Bolton
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20240813-bolton-wanderers-mansfield-town@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240813T184500Z
+DTEND:20240813T203000Z
+SUMMARY:Bolton Wanderers FC 1-1 Mansfield Town
+DESCRIPTION:Līgas kauss\nBolton Wanderers FC won 5–4 on penalties.
+LOCATION:Toughsheet Community Stadium\, Bolton
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20240827-shrewsbury-town-bolton-wanderers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240827
+DTEND;VALUE=DATE:20240828
+SUMMARY:BOLTON | Līgas kauss | Otrā kārta - Ziemeļu sekcija | ✈️ | 
+ Shrewsbury Town 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Līgas kauss\nStadion
+ s: New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20240827-shrewsbury-town-bolton-wanderers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240827T184500Z
+DTEND:20240827T203000Z
+SUMMARY:Shrewsbury Town 0-2 Bolton Wanderers FC
+DESCRIPTION:Līgas kauss
+LOCATION:New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20240925-arsenal-bolton-wanderers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240925
+DTEND;VALUE=DATE:20240926
+SUMMARY:BOLTON | Līgas kauss | Trešā kārta | ✈️ | Arsenal 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Līgas kauss\nStadion
+ s: Emirates Stadium\, Holloway
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20240925-arsenal-bolton-wanderers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240925T184500Z
+DTEND:20240925T203000Z
+SUMMARY:Arsenal 5-1 Bolton Wanderers FC
+DESCRIPTION:Līgas kauss
+LOCATION:Emirates Stadium\, Holloway
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250813-bolton-wanderers-sheffield-wednesday-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250813
+DTEND;VALUE=DATE:20250814
+SUMMARY:BOLTON | Līgas kauss | Pirmā kārta - Ziemeļu sekcija | 🏟️ 
+ | Sheffield Wednesday 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Līgas kauss\nStadion
+ s: Toughsheet Community Stadium\, Bolton
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250813-bolton-wanderers-sheffield-wednesday@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250813T184500Z
+DTEND:20250813T203000Z
+SUMMARY:Bolton Wanderers FC 3-3 Sheffield Wednesday
+DESCRIPTION:Līgas kauss\nSheffield Wednesday won 4–2 on penalties.
+LOCATION:Toughsheet Community Stadium\, Bolton
+END:VEVENT
+BEGIN:VEVENT
 UID:leaguecup-20260808-sheffield-wednesday-bolton-wanderers-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:BOLTON | Līgas kauss | Pirmā kārta - Ziemeļu sekcija | ✈️ |
@@ -18,7 +528,7 @@ DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Līgas kauss\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260808-sheffield-wednesday-bolton-wanderers@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260808T140000Z
 DTEND:20260808T154500Z
 SUMMARY:Sheffield Wednesday 1-0 Bolton Wanderers FC

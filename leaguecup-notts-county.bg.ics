@@ -7,8 +7,259 @@ X-WR-CALNAME:Notts County · Купа на лигата
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:leaguecup-20110809-nottingham-forest-notts-county-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110809
+DTEND;VALUE=DATE:20110810
+SUMMARY:NOTTS | Купа на лигата | Първи кръг - Севе
+ рна секция | ✈️ | Nottingham Forest 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Купа на лигат
+ а\nСтадион: City Ground\, Nottingham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20110809-nottingham-forest-notts-county@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110809T184500Z
+DTEND:20110809T203000Z
+SUMMARY:Nottingham Forest 3-3 Notts County
+DESCRIPTION:Купа на лигата\nNottingham Forest won 4–3 on pena
+ lties.
+LOCATION:City Ground\, Nottingham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20120811-notts-county-bradford-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120811
+DTEND;VALUE=DATE:20120812
+SUMMARY:NOTTS | Купа на лигата | Първи кръг - Севе
+ рна секция | 🏟️ | Bradford City 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на лигат
+ а\nСтадион: Meadow Lane\, Nottingham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20120811-notts-county-bradford-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120811T140000Z
+DTEND:20120811T154500Z
+SUMMARY:Notts County 0-1 Bradford City
+DESCRIPTION:Купа на лигата
+LOCATION:Meadow Lane\, Nottingham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20130807-notts-county-fleetwood-town-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130807
+DTEND;VALUE=DATE:20130808
+SUMMARY:NOTTS | Купа на лигата | Първи кръг - Севе
+ рна секция | 🏟️ | Fleetwood Town 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Купа на лигат
+ а\nСтадион: Meadow Lane\, Nottingham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20130807-notts-county-fleetwood-town@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130807T184500Z
+DTEND:20130807T203000Z
+SUMMARY:Notts County 3-2 Fleetwood Town
+DESCRIPTION:Купа на лигата
+LOCATION:Meadow Lane\, Nottingham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20130827-liverpool-notts-county-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130827
+DTEND;VALUE=DATE:20130828
+SUMMARY:NOTTS | Купа на лигата | Втори кръг | ✈️ |
+  Liverpool 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Купа на лигат
+ а\nСтадион: Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20130827-liverpool-notts-county@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130827T184500Z
+DTEND:20130827T203000Z
+SUMMARY:Liverpool 4-2 Notts County
+DESCRIPTION:Купа на лигата
+LOCATION:Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20140812-sheffield-wednesday-notts-county-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140812
+DTEND;VALUE=DATE:20140813
+SUMMARY:NOTTS | Купа на лигата | Първи кръг - Севе
+ рна секция | ✈️ | Sheffield Wednesday 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Купа на лигат
+ а\nСтадион: Hillsborough Stadium\, Sheffield
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20140812-sheffield-wednesday-notts-county@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140812T184500Z
+DTEND:20140812T203000Z
+SUMMARY:Sheffield Wednesday 3-0 Notts County
+DESCRIPTION:Купа на лигата
+LOCATION:Hillsborough Stadium\, Sheffield
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20150811-huddersfield-town-notts-county-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150811
+DTEND;VALUE=DATE:20150812
+SUMMARY:NOTTS | Купа на лигата | Първи кръг - Севе
+ рна секция | ✈️ | Huddersfield Town 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Купа на лигат
+ а\nСтадион: John Smith's Stadium\, Huddersfield
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20150811-huddersfield-town-notts-county@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150811T184500Z
+DTEND:20150811T203000Z
+SUMMARY:Huddersfield Town 1-2 Notts County
+DESCRIPTION:Купа на лигата
+LOCATION:John Smith's Stadium\, Huddersfield
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20150825-aston-villa-notts-county-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150825
+DTEND;VALUE=DATE:20150826
+SUMMARY:NOTTS | Купа на лигата | Втори кръг | ✈️ |
+  Aston Villa 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Купа на лигат
+ а\nСтадион: Villa Park\, Aston\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20150825-aston-villa-notts-county@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150825T184500Z
+DTEND:20150825T203000Z
+SUMMARY:Aston Villa 5-3 Notts County
+DESCRIPTION:Купа на лигата
+LOCATION:Villa Park\, Aston\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20160809-scunthorpe-united-notts-county-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160809
+DTEND;VALUE=DATE:20160810
+SUMMARY:NOTTS | Купа на лигата | Първи кръг - Севе
+ рна секция | ✈️ | Scunthorpe United 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Купа на лигат
+ а\nСтадион: Glanford Park\, Scunthorpe
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20160809-scunthorpe-united-notts-county@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160809T184500Z
+DTEND:20160809T203000Z
+SUMMARY:Scunthorpe United 2-0 Notts County
+DESCRIPTION:Купа на лигата
+LOCATION:Glanford Park\, Scunthorpe
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20170808-scunthorpe-united-notts-county-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170808
+DTEND;VALUE=DATE:20170809
+SUMMARY:NOTTS | Купа на лигата | Първи кръг - Севе
+ рна секция | ✈️ | Scunthorpe United 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Купа на лигат
+ а\nСтадион: Glanford Park\, Scunthorpe
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20170808-scunthorpe-united-notts-county@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170808T184500Z
+DTEND:20170808T203000Z
+SUMMARY:Scunthorpe United 3-3 Notts County
+DESCRIPTION:Купа на лигата\nScunthorpe United won 6–5 on pena
+ lties.
+LOCATION:Glanford Park\, Scunthorpe
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20180814-middlesbrough-notts-county-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180814
+DTEND;VALUE=DATE:20180815
+SUMMARY:NOTTS | Купа на лигата | Първи кръг - Севе
+ рна секция | ✈️ | Middlesbrough 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Купа на лигат
+ а\nСтадион: Riverside Stadium\, Middlesbrough
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20180814-middlesbrough-notts-county@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180814T184500Z
+DTEND:20180814T203000Z
+SUMMARY:Middlesbrough 3-3 Notts County
+DESCRIPTION:Купа на лигата\nMiddlesbrough won 4–3 on penaltie
+ s.
+LOCATION:Riverside Stadium\, Middlesbrough
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230808-notts-county-lincoln-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230808
+DTEND;VALUE=DATE:20230809
+SUMMARY:NOTTS | Купа на лигата | Първи кръг - Севе
+ рна секция | 🏟️ | Lincoln City FC 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Купа на лигат
+ а\nСтадион: Meadow Lane\, Nottingham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230808-notts-county-lincoln-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230808T184500Z
+DTEND:20230808T203000Z
+SUMMARY:Notts County 0-2 Lincoln City FC
+DESCRIPTION:Купа на лигата
+LOCATION:Meadow Lane\, Nottingham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20240813-shrewsbury-town-notts-county-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240813
+DTEND;VALUE=DATE:20240814
+SUMMARY:NOTTS | Купа на лигата | Първи кръг - Севе
+ рна секция | ✈️ | Shrewsbury Town 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Купа на лигат
+ а\nСтадион: New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20240813-shrewsbury-town-notts-county@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240813T184500Z
+DTEND:20240813T203000Z
+SUMMARY:Shrewsbury Town 3-3 Notts County
+DESCRIPTION:Купа на лигата\nShrewsbury Town won 4–3 on penalt
+ ies.
+LOCATION:New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250812-wigan-athletic-notts-county-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250812
+DTEND;VALUE=DATE:20250813
+SUMMARY:NOTTS | Купа на лигата | Първи кръг - Севе
+ рна секция | ✈️ | Wigan Athletic 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Купа на лигат
+ а\nСтадион: Brick Community Stadium\, Wigan
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250812-wigan-athletic-notts-county@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250812T184500Z
+DTEND:20250812T203000Z
+SUMMARY:Wigan Athletic 1-0 Notts County
+DESCRIPTION:Купа на лигата
+LOCATION:Brick Community Stadium\, Wigan
+END:VEVENT
+BEGIN:VEVENT
 UID:leaguecup-20260808-burnley-notts-county-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:NOTTS | Купа на лигата | Първи кръг - Севе
@@ -18,7 +269,7 @@ DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на лигат
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260808-burnley-notts-county@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260808T140000Z
 DTEND:20260808T154500Z
 SUMMARY:Burnley FC 1-1 Notts County

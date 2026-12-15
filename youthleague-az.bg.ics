@@ -1,0 +1,299 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AZ · Младежка лига
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20220208-az-villarreal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220208
+DTEND;VALUE=DATE:20220209
+SUMMARY:AZ | Младежка лига | Плейофи | 🏟️ | Villarr
+ eal 🇪🇸
+DESCRIPTION:Начало: 14:30 (Europe/Madrid) · Младежка лиг
+ а на УЕФА\nСтадион: AZ Training Centre\, Wijdewormer
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20220208-az-villarreal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220208T133000Z
+DTEND:20220208T151500Z
+SUMMARY:AZ 3-3 Villarreal
+DESCRIPTION:Младежка лига на УЕФА\nAZ won 4–3 on penalt
+ ies.
+LOCATION:AZ Training Centre\, Wijdewormer
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20220302-az-juventus-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220302
+DTEND;VALUE=DATE:20220303
+SUMMARY:AZ | Младежка лига | Осминафинал | 🏟️ |
+  Juventus 🇮🇹
+DESCRIPTION:Начало: 14:00 (Europe/Madrid) · Младежка лиг
+ а на УЕФА\nСтадион: AZ Training Centre\, Wijdewormer
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20220302-az-juventus@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220302T130000Z
+DTEND:20220302T144500Z
+SUMMARY:AZ 0-0 Juventus
+DESCRIPTION:Младежка лига на УЕФА\nJuventus won 5–4 on 
+ penalties.
+LOCATION:AZ Training Centre\, Wijdewormer
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20230208-az-eintracht-frankfurt-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230208
+DTEND;VALUE=DATE:20230209
+SUMMARY:AZ | Младежка лига | Плейофи | 🏟️ | Eintrac
+ ht Frankfurt 🇩🇪
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Младежка лиг
+ а на УЕФА\nСтадион: AZ Training Centre\, Wijdewormer
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20230208-az-eintracht-frankfurt@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230208T170000Z
+DTEND:20230208T184500Z
+SUMMARY:AZ 5-0 Eintracht Frankfurt
+DESCRIPTION:Младежка лига на УЕФА
+LOCATION:AZ Training Centre\, Wijdewormer
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20230301-fc-barcelona-az-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230301
+DTEND;VALUE=DATE:20230302
+SUMMARY:AZ | Младежка лига | Осминафинал | ✈️ | 
+ FC Barcelona 🇪🇸
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Младежка лиг
+ а на УЕФА\nСтадион: Johan Cruyff Stadium\, Sant Joan Despí
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20230301-fc-barcelona-az@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230301T150000Z
+DTEND:20230301T164500Z
+SUMMARY:FC Barcelona 0-3 AZ
+DESCRIPTION:Младежка лига на УЕФА
+LOCATION:Johan Cruyff Stadium\, Sant Joan Despí
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20230315-az-real-madrid-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230315
+DTEND;VALUE=DATE:20230316
+SUMMARY:AZ | Младежка лига | Четвъртфинали | 🏟
+ ️ | Real Madrid 🇪🇸
+DESCRIPTION:Начало: 14:00 (Europe/Madrid) · Младежка лиг
+ а на УЕФА\nСтадион: AZ Training Centre\, Wijdewormer
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20230315-az-real-madrid@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230315T130000Z
+DTEND:20230315T144500Z
+SUMMARY:AZ 4-0 Real Madrid
+DESCRIPTION:Младежка лига на УЕФА
+LOCATION:AZ Training Centre\, Wijdewormer
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20230421-sporting-cp-az-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230421
+DTEND;VALUE=DATE:20230422
+SUMMARY:AZ | Младежка лига | Полуфинали | ✈️ | Sp
+ orting CP 🇵🇹
+DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Младежка лиг
+ а на УЕФА\nСтадион: Stade de Genève\, Geneva
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20230421-sporting-cp-az@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230421T110000Z
+DTEND:20230421T124500Z
+SUMMARY:Sporting CP 2-2 AZ
+DESCRIPTION:Младежка лига на УЕФА\nAZ won 4–3 on penalt
+ ies.
+LOCATION:Stade de Genève\, Geneva
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20230424-az-hajduk-split-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230424
+DTEND;VALUE=DATE:20230425
+SUMMARY:AZ | Младежка лига | Финал | 🏟️ | Hajduk Spli
+ t 🇭🇷
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Младежка лиг
+ а на УЕФА\nСтадион: Stade de Genève\, Geneva
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20230424-az-hajduk-split@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230424T160000Z
+DTEND:20230424T174500Z
+SUMMARY:AZ 5-0 Hajduk Split
+DESCRIPTION:Младежка лига на УЕФА
+LOCATION:Stade de Genève\, Geneva
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20240207-az-atletico-madrid-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240207
+DTEND;VALUE=DATE:20240208
+SUMMARY:AZ | Младежка лига | Плейофи | 🏟️ | Atléti
+ co de Madrid 🇪🇸
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Младежка лиг
+ а на УЕФА\nСтадион: AZ Training Centre\, Wijdewormer
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20240207-az-atletico-madrid@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240207T150000Z
+DTEND:20240207T164500Z
+SUMMARY:AZ 1-0 Atlético de Madrid
+DESCRIPTION:Младежка лига на УЕФА
+LOCATION:AZ Training Centre\, Wijdewormer
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20240227-az-porto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240227
+DTEND;VALUE=DATE:20240228
+SUMMARY:AZ | Младежка лига | Осминафинал | 🏟️ |
+  Porto
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Младежка лиг
+ а на УЕФА\nСтадион: AZ Training Centre\, Wijdewormer
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20240227-az-porto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240227T150000Z
+DTEND:20240227T164500Z
+SUMMARY:AZ 1-1 Porto
+DESCRIPTION:Младежка лига на УЕФА\nPorto won 4–3 on pen
+ alties.
+LOCATION:AZ Training Centre\, Wijdewormer
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20250211-az-benfica-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250211
+DTEND;VALUE=DATE:20250212
+SUMMARY:AZ | Младежка лига | 1/16 финал | 🏟️ | Benfic
+ a 🇵🇹
+DESCRIPTION:Начало: 14:00 (Europe/Madrid) · Младежка лиг
+ а на УЕФА\nСтадион: AZ Training Centre\, Wijdewormer
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20250211-az-benfica@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250211T130000Z
+DTEND:20250211T144500Z
+SUMMARY:AZ 2-2 Benfica
+DESCRIPTION:Младежка лига на УЕФА\nAZ won 4–3 on penalt
+ ies.
+LOCATION:AZ Training Centre\, Wijdewormer
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20250305-real-madrid-az-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250305
+DTEND;VALUE=DATE:20250306
+SUMMARY:AZ | Младежка лига | Осминафинал | ✈️ | 
+ Real Madrid 🇪🇸
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Младежка лиг
+ а на УЕФА\nСтадион: Estadio Alfredo Di Stéfano\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20250305-real-madrid-az@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250305T150000Z
+DTEND:20250305T164500Z
+SUMMARY:Real Madrid 0-2 AZ
+DESCRIPTION:Младежка лига на УЕФА
+LOCATION:Estadio Alfredo Di Stéfano\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20250402-az-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250402
+DTEND;VALUE=DATE:20250403
+SUMMARY:AZ | Младежка лига | Четвъртфинали | 🏟
+ ️ | Manchester City 🇬🇧
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Младежка лиг
+ а на УЕФА\nСтадион: AZ Training Centre\, Wijdewormer
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20250402-az-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250402T160000Z
+DTEND:20250402T174500Z
+SUMMARY:AZ 1-0 Manchester City
+DESCRIPTION:Младежка лига на УЕФА
+LOCATION:AZ Training Centre\, Wijdewormer
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20250425-az-fc-barcelona-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250425
+DTEND;VALUE=DATE:20250426
+SUMMARY:AZ | Младежка лига | Полуфинали | 🏟️ | F
+ C Barcelona 🇪🇸
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Младежка лиг
+ а на УЕФА\nСтадион: Colovray Stadium\, Nyon
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20250425-az-fc-barcelona@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250425T160000Z
+DTEND:20250425T174500Z
+SUMMARY:AZ 0-1 FC Barcelona
+DESCRIPTION:Младежка лига на УЕФА
+LOCATION:Colovray Stadium\, Nyon
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20260203-az-borussia-dortmund-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260203
+DTEND;VALUE=DATE:20260204
+SUMMARY:AZ | Младежка лига | 1/16 финал | 🏟️ | Boruss
+ ia Dortmund 🇩🇪
+DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Младежка лиг
+ а на УЕФА\nСтадион: AZ Training Centre\, Wijdewormer
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20260203-az-borussia-dortmund@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260203T120000Z
+DTEND:20260203T134500Z
+SUMMARY:AZ 4-0 Borussia Dortmund
+DESCRIPTION:Младежка лига на УЕФА
+LOCATION:AZ Training Centre\, Wijdewormer
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20260225-benfica-az-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:AZ | Младежка лига | Осминафинал | ✈️ | 
+ Benfica 🇵🇹
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Младежка лиг
+ а на УЕФА\nСтадион: Futebol Campus\, Seixal
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20260225-benfica-az@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260225T140000Z
+DTEND:20260225T154500Z
+SUMMARY:Benfica 6-2 AZ
+DESCRIPTION:Младежка лига на УЕФА
+LOCATION:Futebol Campus\, Seixal
+END:VEVENT
+END:VCALENDAR

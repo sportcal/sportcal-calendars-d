@@ -7,8 +7,140 @@ X-WR-CALNAME:Wrexham AFC · Ligový pohár
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:leaguecup-20230808-wrexham-wigan-athletic-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230808
+DTEND;VALUE=DATE:20230809
+SUMMARY:WREXHAM | Ligový pohár | Prvé kolo - Severná sekcia | 🏟️ |
+  Wigan Athletic 🇬🇧
+DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Ligový pohár\nŠtadión: 
+ Racecourse Ground\, Wrexham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230808-wrexham-wigan-athletic@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230808T190000Z
+DTEND:20230808T204500Z
+SUMMARY:Wrexham AFC 0-0 Wigan Athletic
+DESCRIPTION:Ligový pohár\nWrexham AFC won 4–2 on penalties.
+LOCATION:Racecourse Ground\, Wrexham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230829-wrexham-bradford-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230829
+DTEND;VALUE=DATE:20230830
+SUMMARY:WREXHAM | Ligový pohár | Druhé kolo - Severná sekcia | 🏟️ 
+ | Bradford City 🇬🇧
+DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Ligový pohár\nŠtadión: 
+ Racecourse Ground\, Wrexham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230829-wrexham-bradford-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230829T184500Z
+DTEND:20230829T203000Z
+SUMMARY:Wrexham AFC 1-1 Bradford City
+DESCRIPTION:Ligový pohár\nBradford City won 4–3 on penalties.
+LOCATION:Racecourse Ground\, Wrexham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20240813-sheffield-united-wrexham-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240813
+DTEND;VALUE=DATE:20240814
+SUMMARY:WREXHAM | Ligový pohár | Prvé kolo - Severná sekcia | ✈️ | 
+ Sheffield United 🇬🇧
+DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Ligový pohár\nŠtadión: 
+ Bramall Lane\, Sheffield
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20240813-sheffield-united-wrexham@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240813T190000Z
+DTEND:20240813T204500Z
+SUMMARY:Sheffield United 4-2 Wrexham AFC
+DESCRIPTION:Ligový pohár
+LOCATION:Bramall Lane\, Sheffield
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250812-wrexham-hull-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250812
+DTEND;VALUE=DATE:20250813
+SUMMARY:WREXHAM | Ligový pohár | Prvé kolo - Severná sekcia | 🏟️ |
+  Hull City 🇬🇧
+DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Ligový pohár\nŠtadión: 
+ Racecourse Ground\, Wrexham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250812-wrexham-hull-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250812T184500Z
+DTEND:20250812T203000Z
+SUMMARY:Wrexham AFC 3-3 Hull City
+DESCRIPTION:Ligový pohár\nWrexham AFC won 5–3 on penalties.
+LOCATION:Racecourse Ground\, Wrexham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250826-preston-north-end-wrexham-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250826
+DTEND;VALUE=DATE:20250827
+SUMMARY:WREXHAM | Ligový pohár | Druhé kolo - Severná sekcia | ✈️ |
+  Preston North End FC 🇬🇧
+DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Ligový pohár\nŠtadión: 
+ Deepdale\, Preston
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250826-preston-north-end-wrexham@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250826T184500Z
+DTEND:20250826T203000Z
+SUMMARY:Preston North End FC 2-3 Wrexham AFC
+DESCRIPTION:Ligový pohár
+LOCATION:Deepdale\, Preston
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250923-wrexham-reading-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250923
+DTEND;VALUE=DATE:20250924
+SUMMARY:WREXHAM | Ligový pohár | Tretie kolo | 🏟️ | Reading 🇬🇧
+DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Ligový pohár\nŠtadión: 
+ Racecourse Ground\, Wrexham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250923-wrexham-reading@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250923T184500Z
+DTEND:20250923T203000Z
+SUMMARY:Wrexham AFC 2-0 Reading
+DESCRIPTION:Ligový pohár
+LOCATION:Racecourse Ground\, Wrexham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20251028-wrexham-cardiff-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251028
+DTEND;VALUE=DATE:20251029
+SUMMARY:WREXHAM | Ligový pohár | Štvrté kolo | 🏟️ | Cardiff City 
+ 🇬🇧
+DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Ligový pohár\nŠtadión: 
+ Racecourse Ground\, Wrexham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20251028-wrexham-cardiff-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251028T200000Z
+DTEND:20251028T214500Z
+SUMMARY:Wrexham AFC 1-2 Cardiff City
+DESCRIPTION:Ligový pohár
+LOCATION:Racecourse Ground\, Wrexham
+END:VEVENT
+BEGIN:VEVENT
 UID:leaguecup-20260807-middlesbrough-wrexham-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:WREXHAM | Ligový pohár | Prvé kolo - Severná sekcia | ✈️ | 
@@ -18,7 +150,7 @@ DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Ligový pohár\nŠtadión:
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260807-middlesbrough-wrexham@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260807T190000Z
 DTEND:20260807T204500Z
 SUMMARY:Middlesbrough 1-0 Wrexham AFC

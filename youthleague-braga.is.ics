@@ -1,0 +1,153 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Braga · Unglingadeildin
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20230920-braga-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230920
+DTEND;VALUE=DATE:20230921
+SUMMARY:BRAGA | Unglingadeildin | U1 | 🏟️ | Napoli 🇮🇹
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Unglingadeild UEFA\nLeik
+ vangur: Cidade Desportiva do SC Braga\, Braga
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20230920-braga-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230920T140000Z
+DTEND:20230920T154500Z
+SUMMARY:Braga 1-0 Napoli
+DESCRIPTION:Unglingadeild UEFA
+LOCATION:Cidade Desportiva do SC Braga\, Braga
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20231003-union-berlin-braga-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231003
+DTEND;VALUE=DATE:20231004
+SUMMARY:BRAGA | Unglingadeildin | U2 | ✈️ | Union Berlin
+DESCRIPTION:Upphaf leiks: 13:00 (Europe/Madrid) · Unglingadeild UEFA\nLeik
+ vangur: Stadion An der Alten Försterei\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20231003-union-berlin-braga@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231003T110000Z
+DTEND:20231003T124500Z
+SUMMARY:Union Berlin 1-4 Braga
+DESCRIPTION:Unglingadeild UEFA
+LOCATION:Stadion An der Alten Försterei\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20231024-braga-real-madrid-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231024
+DTEND;VALUE=DATE:20231025
+SUMMARY:BRAGA | Unglingadeildin | U3 | 🏟️ | Real Madrid 🇪🇸
+DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Unglingadeild UEFA\nLeik
+ vangur: Cidade Desportiva do SC Braga\, Braga
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20231024-braga-real-madrid@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231024T150000Z
+DTEND:20231024T164500Z
+SUMMARY:Braga 0-0 Real Madrid
+DESCRIPTION:Unglingadeild UEFA
+LOCATION:Cidade Desportiva do SC Braga\, Braga
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20231108-real-madrid-braga-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231108
+DTEND;VALUE=DATE:20231109
+SUMMARY:BRAGA | Unglingadeildin | U4 | ✈️ | Real Madrid 🇪🇸
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Unglingadeild UEFA\nLeik
+ vangur: Alfredo Di Stéfano Stadium\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20231108-real-madrid-braga@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231108T150000Z
+DTEND:20231108T164500Z
+SUMMARY:Real Madrid 0-0 Braga
+DESCRIPTION:Unglingadeild UEFA
+LOCATION:Alfredo Di Stéfano Stadium\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20231129-braga-union-berlin-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231129
+DTEND;VALUE=DATE:20231130
+SUMMARY:BRAGA | Unglingadeildin | U5 | 🏟️ | Union Berlin
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Unglingadeild UEFA\nLeik
+ vangur: Cidade Desportiva do SC Braga\, Braga
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20231129-braga-union-berlin@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231129T150000Z
+DTEND:20231129T164500Z
+SUMMARY:Braga 1-0 Union Berlin
+DESCRIPTION:Unglingadeild UEFA
+LOCATION:Cidade Desportiva do SC Braga\, Braga
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20231212-napoli-braga-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231212
+DTEND;VALUE=DATE:20231213
+SUMMARY:BRAGA | Unglingadeildin | U6 | ✈️ | Napoli 🇮🇹
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Unglingadeild UEFA\nLeik
+ vangur: Stadio Comunale Arena Giuseppe Piccolo\, Cercola
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20231212-napoli-braga@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231212T150000Z
+DTEND:20231212T164500Z
+SUMMARY:Napoli 2-2 Braga
+DESCRIPTION:Unglingadeild UEFA
+LOCATION:Stadio Comunale Arena Giuseppe Piccolo\, Cercola
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20240207-partizan-braga-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240207
+DTEND;VALUE=DATE:20240208
+SUMMARY:BRAGA | Unglingadeildin | Umspil | ✈️ | Partizan 🇷🇸
+DESCRIPTION:Upphaf leiks: 15:00 (Europe/Madrid) · Unglingadeild UEFA\nLeik
+ vangur: Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20240207-partizan-braga@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240207T140000Z
+DTEND:20240207T154500Z
+SUMMARY:Partizan 0-2 Braga
+DESCRIPTION:Unglingadeild UEFA
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20240228-milan-braga-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240228
+DTEND;VALUE=DATE:20240229
+SUMMARY:BRAGA | Unglingadeildin | 16-liða úrslit | ✈️ | Milan
+DESCRIPTION:Upphaf leiks: 14:30 (Europe/Madrid) · Unglingadeild UEFA\nLeik
+ vangur: Centro Sportivo Vismara\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20240228-milan-braga@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240228T133000Z
+DTEND:20240228T151500Z
+SUMMARY:Milan 2-2 Braga
+DESCRIPTION:Unglingadeild UEFA\nMilan won 4–2 on penalties.
+LOCATION:Centro Sportivo Vismara\, Milan
+END:VEVENT
+END:VCALENDAR

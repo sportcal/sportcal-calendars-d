@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Raheny United · Женска Шампионска лига
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20141009-raheny-united-bristol-academy-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141009
+DTEND;VALUE=DATE:20141010
+SUMMARY:RAHENY UNITED | Женска Шампионска лига | 1/16 
+ финал | 🏟️ | Bristol Academy
+DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Женска Шампи
+ онска лига на УЕФА\nСтадион: Richmond Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20141009-raheny-united-bristol-academy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141009T183000Z
+DTEND:20141009T201500Z
+SUMMARY:Raheny United 0-4 Bristol Academy
+DESCRIPTION:Женска Шампионска лига на УЕФА
+LOCATION:Richmond Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20141016-bristol-academy-raheny-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141016
+DTEND;VALUE=DATE:20141017
+SUMMARY:RAHENY UNITED | Женска Шампионска лига | 1/16 
+ финал | ✈️ | Bristol Academy
+DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Женска Шампи
+ онска лига на УЕФА\nСтадион: Ashton Gate Stadium\, B
+ ristol
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20141016-bristol-academy-raheny-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141016T183000Z
+DTEND:20141016T201500Z
+SUMMARY:Bristol Academy 2-1 Raheny United
+DESCRIPTION:Женска Шампионска лига на УЕФА
+LOCATION:Ashton Gate Stadium\, Bristol
+END:VEVENT
+END:VCALENDAR

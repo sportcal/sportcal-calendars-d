@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nantes · Sraith na hÓige
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20240207-nantes-sevilla-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240207
+DTEND;VALUE=DATE:20240208
+SUMMARY:NANTES | Sraith na hÓige | Cluichí díbeartha | 🏟️ | Sevilla
+  FC
+DESCRIPTION:Tús an chluiche: 19:00 (Europe/Madrid) · Sraith Óige UEFA\nS
+ taid: Stade de la Beaujoire\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20240207-nantes-sevilla-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240207T180000Z
+DTEND:20240207T194500Z
+SUMMARY:Nantes 3-3 Sevilla FC
+DESCRIPTION:Sraith Óige UEFA\nNantes won 3–2 on penalties.
+LOCATION:Stade de la Beaujoire\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20240228-red-bull-salzburg-nantes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240228
+DTEND;VALUE=DATE:20240229
+SUMMARY:NANTES | Sraith na hÓige | Babhta na 16 | ✈️ | Red Bull Salzbu
+ rg
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Sraith Óige UEFA\nS
+ taid: Red Bull Akademie\, Salzburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20240228-red-bull-salzburg-nantes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240228T140000Z
+DTEND:20240228T154500Z
+SUMMARY:Red Bull Salzburg 0-1 Nantes
+DESCRIPTION:Sraith Óige UEFA
+LOCATION:Red Bull Akademie\, Salzburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20240312-nantes-fc-copenhagen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240312
+DTEND;VALUE=DATE:20240313
+SUMMARY:NANTES | Sraith na hÓige | Cluichí ceathrú ceannais | 🏟️ | 
+ FC Copenhagen
+DESCRIPTION:Tús an chluiche: 19:00 (Europe/Madrid) · Sraith Óige UEFA\nS
+ taid: Stade de la Beaujoire\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20240312-nantes-fc-copenhagen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240312T180000Z
+DTEND:20240312T194500Z
+SUMMARY:Nantes 3-3 FC Copenhagen
+DESCRIPTION:Sraith Óige UEFA\nNantes won 5–4 on penalties.
+LOCATION:Stade de la Beaujoire\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20240419-olympiacos-nantes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240419
+DTEND;VALUE=DATE:20240420
+SUMMARY:NANTES | Sraith na hÓige | Cluichí leathcheannais | ✈️ | Olym
+ piacos 🇬🇷
+DESCRIPTION:Tús an chluiche: 14:00 (Europe/Madrid) · Sraith Óige UEFA\nS
+ taid: Colovray Stadium\, Nyon
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20240419-olympiacos-nantes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240419T120000Z
+DTEND:20240419T134500Z
+SUMMARY:Olympiacos 0-0 Nantes
+DESCRIPTION:Sraith Óige UEFA\nOlympiacos won 3–1 on penalties.
+LOCATION:Colovray Stadium\, Nyon
+END:VEVENT
+END:VCALENDAR

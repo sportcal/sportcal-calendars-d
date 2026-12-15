@@ -1,0 +1,266 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rayo Vallecano · Лига на конференциите
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:conference-20251002-rayo-vallecano-shkendija-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251002
+DTEND;VALUE=DATE:20251003
+SUMMARY:RAYO | Лига на конференциите | К1 | 🏟️ | S
+ hkëndija
+DESCRIPTION:Начало: 18:45 (Europe/Madrid) · Лига на конфе
+ ренциите на УЕФА\nСтадион: Campo de Fútbol de Vallec
+ as\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251002-rayo-vallecano-shkendija@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251002T164500Z
+DTEND:20251002T183000Z
+SUMMARY:Rayo Vallecano 2-0 Shkëndija
+DESCRIPTION:Лига на конференциите на УЕФА
+LOCATION:Campo de Fútbol de Vallecas\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251023-hacken-rayo-vallecano-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251023
+DTEND;VALUE=DATE:20251024
+SUMMARY:RAYO | Лига на конференциите | К2 | ✈️ | H
+ äcken
+DESCRIPTION:Начало: 18:45 (Europe/Madrid) · Лига на конфе
+ ренциите на УЕФА\nСтадион: Gamla Ullevi\, Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251023-hacken-rayo-vallecano@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251023T164500Z
+DTEND:20251023T183000Z
+SUMMARY:Häcken 2-2 Rayo Vallecano
+DESCRIPTION:Лига на конференциите на УЕФА
+LOCATION:Gamla Ullevi\, Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251106-rayo-vallecano-lech-poznan-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251106
+DTEND;VALUE=DATE:20251107
+SUMMARY:RAYO | Лига на конференциите | К3 | 🏟️ | L
+ ech Poznań 🇵🇱
+DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига на конфе
+ ренциите на УЕФА\nСтадион: Campo de Fútbol de Vallec
+ as\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251106-rayo-vallecano-lech-poznan@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251106T200000Z
+DTEND:20251106T214500Z
+SUMMARY:Rayo Vallecano 3-2 Lech Poznań
+DESCRIPTION:Лига на конференциите на УЕФА
+LOCATION:Campo de Fútbol de Vallecas\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251127-sk-slovan-bratislava-rayo-vallecano-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251127
+DTEND;VALUE=DATE:20251128
+SUMMARY:RAYO | Лига на конференциите | К4 | ✈️ | SK
+  Slovan Bratislava 🇸🇰
+DESCRIPTION:Начало: 18:45 (Europe/Madrid) · Лига на конфе
+ ренциите на УЕФА\nСтадион: Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251127-sk-slovan-bratislava-rayo-vallecano@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251127T174500Z
+DTEND:20251127T193000Z
+SUMMARY:SK Slovan Bratislava 2-1 Rayo Vallecano
+DESCRIPTION:Лига на конференциите на УЕФА
+LOCATION:Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251211-jagiellonia-bia-ystok-rayo-vallecano-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251211
+DTEND;VALUE=DATE:20251212
+SUMMARY:RAYO | Лига на конференциите | К5 | ✈️ | Ja
+ giellonia Białystok 🇵🇱
+DESCRIPTION:Начало: 18:45 (Europe/Madrid) · Лига на конфе
+ ренциите на УЕФА\nСтадион: Stadion Miejski\, Białyst
+ ok
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251211-jagiellonia-bia-ystok-rayo-vallecano@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251211T174500Z
+DTEND:20251211T193000Z
+SUMMARY:Jagiellonia Białystok 1-2 Rayo Vallecano
+DESCRIPTION:Лига на конференциите на УЕФА
+LOCATION:Stadion Miejski\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251218-rayo-vallecano-drita-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251218
+DTEND;VALUE=DATE:20251219
+SUMMARY:RAYO | Лига на конференциите | К6 | 🏟️ | D
+ rita
+DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига на конфе
+ ренциите на УЕФА\nСтадион: Campo de Fútbol de Vallec
+ as\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251218-rayo-vallecano-drita@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251218T200000Z
+DTEND:20251218T214500Z
+SUMMARY:Rayo Vallecano 3-0 Drita
+DESCRIPTION:Лига на конференциите на УЕФА
+LOCATION:Campo de Fútbol de Vallecas\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20260312-samsunspor-rayo-vallecano-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260312
+DTEND;VALUE=DATE:20260313
+SUMMARY:RAYO | Лига на конференциите | Осминафи
+ нал | ✈️ | Samsunspor
+DESCRIPTION:Начало: 16:45 (Europe/Madrid) · Лига на конфе
+ ренциите на УЕФА\nСтадион: Samsun 19 Mayıs Stadium\,
+  Samsun
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20260312-samsunspor-rayo-vallecano@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260312T154500Z
+DTEND:20260312T173000Z
+SUMMARY:Samsunspor 1-3 Rayo Vallecano
+DESCRIPTION:Лига на конференциите на УЕФА
+LOCATION:Samsun 19 Mayıs Stadium\, Samsun
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20260319-rayo-vallecano-samsunspor-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260319
+DTEND;VALUE=DATE:20260320
+SUMMARY:RAYO | Лига на конференциите | Осминафи
+ нал | 🏟️ | Samsunspor
+DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига на конфе
+ ренциите на УЕФА\nСтадион: Campo de Fútbol de Vallec
+ as\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20260319-rayo-vallecano-samsunspor@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260319T200000Z
+DTEND:20260319T214500Z
+SUMMARY:Rayo Vallecano 0-1 Samsunspor
+DESCRIPTION:Лига на конференциите на УЕФА
+LOCATION:Campo de Fútbol de Vallecas\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20260409-rayo-vallecano-aek-athene-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260409
+DTEND;VALUE=DATE:20260410
+SUMMARY:RAYO | Лига на конференциите | Четвъртф
+ инали | 🏟️ | AEK Athene 🇬🇷
+DESCRIPTION:Начало: 18:45 (Europe/Madrid) · Лига на конфе
+ ренциите на УЕФА\nСтадион: Campo de Fútbol de Vallec
+ as\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20260409-rayo-vallecano-aek-athene@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260409T164500Z
+DTEND:20260409T183000Z
+SUMMARY:Rayo Vallecano 3-0 AEK Athene
+DESCRIPTION:Лига на конференциите на УЕФА
+LOCATION:Campo de Fútbol de Vallecas\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20260416-aek-athene-rayo-vallecano-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:RAYO | Лига на конференциите | Четвъртф
+ инали | ✈️ | AEK Athene 🇬🇷
+DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Лига на конфе
+ ренциите на УЕФА\nСтадион: Agia Sophia Stadium\, Athe
+ ns
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20260416-aek-athene-rayo-vallecano@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260416T180000Z
+DTEND:20260416T194500Z
+SUMMARY:AEK Athene 3-1 Rayo Vallecano
+DESCRIPTION:Лига на конференциите на УЕФА
+LOCATION:Agia Sophia Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20260430-rayo-vallecano-strasbourg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
+SUMMARY:RAYO | Лига на конференциите | Полуфина
+ ли | 🏟️ | Strasbourg
+DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига на конфе
+ ренциите на УЕФА\nСтадион: Campo de Fútbol de Vallec
+ as\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20260430-rayo-vallecano-strasbourg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260430T190000Z
+DTEND:20260430T204500Z
+SUMMARY:Rayo Vallecano 1-0 Strasbourg
+DESCRIPTION:Лига на конференциите на УЕФА
+LOCATION:Campo de Fútbol de Vallecas\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20260507-strasbourg-rayo-vallecano-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260507
+DTEND;VALUE=DATE:20260508
+SUMMARY:RAYO | Лига на конференциите | Полуфина
+ ли | ✈️ | Strasbourg
+DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига на конфе
+ ренциите на УЕФА\nСтадион: Stade de la Meinau\, Stras
+ bourg
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20260507-strasbourg-rayo-vallecano@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260507T190000Z
+DTEND:20260507T204500Z
+SUMMARY:Strasbourg 0-1 Rayo Vallecano
+DESCRIPTION:Лига на конференциите на УЕФА
+LOCATION:Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20260527-crystal-palace-rayo-vallecano-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:RAYO | Лига на конференциите | Финал | ✈
+ ️ | Crystal Palace 🇬🇧
+DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига на конфе
+ ренциите на УЕФА\nСтадион: Red Bull Arena\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20260527-crystal-palace-rayo-vallecano@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260527T190000Z
+DTEND:20260527T204500Z
+SUMMARY:Crystal Palace 1-0 Rayo Vallecano
+DESCRIPTION:Лига на конференциите на УЕФА
+LOCATION:Red Bull Arena\, Leipzig
+END:VEVENT
+END:VCALENDAR

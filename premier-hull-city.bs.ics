@@ -7,8 +7,2380 @@ X-WR-CALNAME:Hull City · Premijer liga Bjelorusija
 X-WR-CALDESC:Històric: Viquipèdia (CC BY-SA 4.0). Temporada actual: fonts
   del projecte.
 BEGIN:VEVENT
+UID:premier-hist-20130818-chelsea-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20130818
+DTEND;VALUE=DATE:20130819
+SUMMARY:HULL | Premijer liga Bjelorusija | K1 | ✈️ | Chelsea 🇬🇧
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Stamford Bridge
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20130818-chelsea-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20130818T150000Z
+DTEND:20130818T164500Z
+SUMMARY:Chelsea 2-0 Hull City
+DESCRIPTION:Rezultat: 2 – 0 · Stadion: Stamford Bridge · Premijer liga 
+ Bjelorusija
+LOCATION:Stamford Bridge\, Fulham
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20130824-hull-city-norwich-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20130824
+DTEND;VALUE=DATE:20130825
+SUMMARY:HULL | Premijer liga Bjelorusija | K2 | 🏟️ | Norwich City 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20130824-hull-city-norwich-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20130824T140000Z
+DTEND:20130824T154500Z
+SUMMARY:Hull City 1-0 Norwich City
+DESCRIPTION:Rezultat: 1 – 0 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20130831-manchester-city-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20130831
+DTEND;VALUE=DATE:20130901
+SUMMARY:HULL | Premijer liga Bjelorusija | K3 | ✈️ | Manchester City 
+ 🇬🇧
+DESCRIPTION:Početak: 13:45 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: City of Manchester Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20130831-manchester-city-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20130831T114500Z
+DTEND:20130831T133000Z
+SUMMARY:Manchester City 2-0 Hull City
+DESCRIPTION:Rezultat: 2 – 0 · Stadion: City of Manchester Stadium · Pre
+ mijer liga Bjelorusija
+LOCATION:City of Manchester Stadium\, Manchester
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20130914-hull-city-cardiff-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20130914
+DTEND;VALUE=DATE:20130915
+SUMMARY:HULL | Premijer liga Bjelorusija | K4 | 🏟️ | Cardiff City 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20130914-hull-city-cardiff-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20130914T140000Z
+DTEND:20130914T154500Z
+SUMMARY:Hull City 1-1 Cardiff City
+DESCRIPTION:Rezultat: 1 – 1 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20130921-newcastle-united-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20130921
+DTEND;VALUE=DATE:20130922
+SUMMARY:HULL | Premijer liga Bjelorusija | K5 | ✈️ | Newcastle United 
+ 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: St James' Park
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20130921-newcastle-united-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20130921T140000Z
+DTEND:20130921T154500Z
+SUMMARY:Newcastle United 2-3 Hull City
+DESCRIPTION:Rezultat: 2 – 3 · Stadion: St James' Park · Premijer liga B
+ jelorusija
+LOCATION:St James' Park\, Newcastle upon Tyne
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20130928-hull-city-west-ham-united-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20130928
+DTEND;VALUE=DATE:20130929
+SUMMARY:HULL | Premijer liga Bjelorusija | K6 | 🏟️ | West Ham United 
+ 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20130928-hull-city-west-ham-united@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20130928T140000Z
+DTEND:20130928T154500Z
+SUMMARY:Hull City 1-0 West Ham United
+DESCRIPTION:Rezultat: 1 – 0 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20131005-hull-city-aston-villa-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20131005
+DTEND;VALUE=DATE:20131006
+SUMMARY:HULL | Premijer liga Bjelorusija | K7 | 🏟️ | Aston Villa 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20131005-hull-city-aston-villa@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20131005T140000Z
+DTEND:20131005T154500Z
+SUMMARY:Hull City 0-0 Aston Villa
+DESCRIPTION:Rezultat: 0 – 0 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20131019-everton-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20131019
+DTEND;VALUE=DATE:20131020
+SUMMARY:HULL | Premijer liga Bjelorusija | K8 | ✈️ | Everton 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Goodison Park
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20131019-everton-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20131019T140000Z
+DTEND:20131019T154500Z
+SUMMARY:Everton 2-1 Hull City
+DESCRIPTION:Rezultat: 2 – 1 · Stadion: Goodison Park · Premijer liga Bj
+ elorusija
+LOCATION:Goodison Park\, Liverpool
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20131027-tottenham-hotspur-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20131027
+DTEND;VALUE=DATE:20131028
+SUMMARY:HULL | Premijer liga Bjelorusija | K9 | ✈️ | Tottenham Hotspur 
+ 🇬🇧
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: White Hart Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20131027-tottenham-hotspur-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20131027T160000Z
+DTEND:20131027T174500Z
+SUMMARY:Tottenham Hotspur 1-0 Hull City
+DESCRIPTION:Rezultat: 1 – 0 · Stadion: White Hart Lane · Premijer liga 
+ Bjelorusija
+LOCATION:White Hart Lane\, Tottenham
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20131102-hull-city-sunderland-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20131102
+DTEND;VALUE=DATE:20131103
+SUMMARY:HULL | Premijer liga Bjelorusija | K10 | 🏟️ | Sunderland 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20131102-hull-city-sunderland@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20131102T150000Z
+DTEND:20131102T164500Z
+SUMMARY:Hull City 1-0 Sunderland
+DESCRIPTION:Rezultat: 1 – 0 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20131109-southampton-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20131109
+DTEND;VALUE=DATE:20131110
+SUMMARY:HULL | Premijer liga Bjelorusija | K11 | ✈️ | Southampton 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: St Mary's Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20131109-southampton-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20131109T150000Z
+DTEND:20131109T164500Z
+SUMMARY:Southampton 4-1 Hull City
+DESCRIPTION:Rezultat: 4 – 1 · Stadion: St Mary's Stadium · Premijer lig
+ a Bjelorusija
+LOCATION:St Mary's Stadium\, Southampton
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20131123-hull-city-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20131123
+DTEND;VALUE=DATE:20131124
+SUMMARY:HULL | Premijer liga Bjelorusija | K12 | 🏟️ | Crystal Palace 
+ 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20131123-hull-city-crystal-palace@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20131123T150000Z
+DTEND:20131123T164500Z
+SUMMARY:Hull City 0-1 Crystal Palace
+DESCRIPTION:Rezultat: 0 – 1 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20131201-hull-city-liverpool-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20131201
+DTEND;VALUE=DATE:20131202
+SUMMARY:HULL | Premijer liga Bjelorusija | K13 | 🏟️ | Liverpool 🇬
+ 🇧
+DESCRIPTION:Početak: 15:05 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20131201-hull-city-liverpool@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20131201T140500Z
+DTEND:20131201T155000Z
+SUMMARY:Hull City 3-1 Liverpool
+DESCRIPTION:Rezultat: 3 – 1 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20131204-arsenal-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20131204
+DTEND;VALUE=DATE:20131205
+SUMMARY:HULL | Premijer liga Bjelorusija | K14 | ✈️ | Arsenal 🇬🇧
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Emirates Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20131204-arsenal-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20131204T194500Z
+DTEND:20131204T213000Z
+SUMMARY:Arsenal 2-0 Hull City
+DESCRIPTION:Rezultat: 2 – 0 · Stadion: Emirates Stadium · Premijer liga
+  Bjelorusija
+LOCATION:Emirates Stadium\, London
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20131209-swansea-city-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20131209
+DTEND;VALUE=DATE:20131210
+SUMMARY:HULL | Premijer liga Bjelorusija | K15 | ✈️ | Swansea City 🇬
+ 🇧
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Liberty Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20131209-swansea-city-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20131209T200000Z
+DTEND:20131209T214500Z
+SUMMARY:Swansea City 1-1 Hull City
+DESCRIPTION:Rezultat: 1 – 1 · Stadion: Liberty Stadium · Premijer liga 
+ Bjelorusija
+LOCATION:Liberty Stadium\, Swansea
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20131214-hull-city-stoke-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20131214
+DTEND;VALUE=DATE:20131215
+SUMMARY:HULL | Premijer liga Bjelorusija | K16 | 🏟️ | Stoke City 🇬
+ 🇧
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20131214-hull-city-stoke-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20131214T173000Z
+DTEND:20131214T191500Z
+SUMMARY:Hull City 0-0 Stoke City
+DESCRIPTION:Rezultat: 0 – 0 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20131221-west-bromwich-albion-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20131221
+DTEND;VALUE=DATE:20131222
+SUMMARY:HULL | Premijer liga Bjelorusija | K17 | ✈️ | West Bromwich Alb
+ ion 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: The Hawthorns
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20131221-west-bromwich-albion-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20131221T150000Z
+DTEND:20131221T164500Z
+SUMMARY:West Bromwich Albion 1-1 Hull City
+DESCRIPTION:Rezultat: 1 – 1 · Stadion: The Hawthorns · Premijer liga Bj
+ elorusija
+LOCATION:The Hawthorns\, West Bromwich
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20131226-hull-city-manchester-united-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20131226
+DTEND;VALUE=DATE:20131227
+SUMMARY:HULL | Premijer liga Bjelorusija | K18 | 🏟️ | Manchester Unite
+ d 🇬🇧
+DESCRIPTION:Početak: 13:45 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20131226-hull-city-manchester-united@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20131226T124500Z
+DTEND:20131226T143000Z
+SUMMARY:Hull City 2-3 Manchester United
+DESCRIPTION:Rezultat: 2 – 3 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20131228-hull-city-fulham-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20131228
+DTEND;VALUE=DATE:20131229
+SUMMARY:HULL | Premijer liga Bjelorusija | K19 | 🏟️ | Fulham 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20131228-hull-city-fulham@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20131228T150000Z
+DTEND:20131228T164500Z
+SUMMARY:Hull City 6-0 Fulham
+DESCRIPTION:Rezultat: 6 – 0 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140101-liverpool-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20140101
+DTEND;VALUE=DATE:20140102
+SUMMARY:HULL | Premijer liga Bjelorusija | K20 | ✈️ | Liverpool 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Anfield
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140101-liverpool-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20140101T150000Z
+DTEND:20140101T164500Z
+SUMMARY:Liverpool 2-0 Hull City
+DESCRIPTION:Rezultat: 2 – 0 · Stadion: Anfield · Premijer liga Bjelorus
+ ija
+LOCATION:Anfield\, Liverpool
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140111-hull-city-chelsea-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20140111
+DTEND;VALUE=DATE:20140112
+SUMMARY:HULL | Premijer liga Bjelorusija | K21 | 🏟️ | Chelsea 🇬🇧
+DESCRIPTION:Početak: 13:45 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140111-hull-city-chelsea@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20140111T124500Z
+DTEND:20140111T143000Z
+SUMMARY:Hull City 0-2 Chelsea
+DESCRIPTION:Rezultat: 0 – 2 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140118-norwich-city-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20140118
+DTEND;VALUE=DATE:20140119
+SUMMARY:HULL | Premijer liga Bjelorusija | K22 | ✈️ | Norwich City 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Carrow Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140118-norwich-city-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20140118T150000Z
+DTEND:20140118T164500Z
+SUMMARY:Norwich City 1-0 Hull City
+DESCRIPTION:Rezultat: 1 – 0 · Stadion: Carrow Road · Premijer liga Bjel
+ orusija
+LOCATION:Carrow Road\, Norwich
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140128-crystal-palace-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20140128
+DTEND;VALUE=DATE:20140129
+SUMMARY:HULL | Premijer liga Bjelorusija | K23 | ✈️ | Crystal Palace 
+ 🇬🇧
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Selhurst Park
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140128-crystal-palace-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20140128T200000Z
+DTEND:20140128T214500Z
+SUMMARY:Crystal Palace 1-0 Hull City
+DESCRIPTION:Rezultat: 1 – 0 · Stadion: Selhurst Park · Premijer liga Bj
+ elorusija
+LOCATION:Selhurst Park\, Selhurst
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140201-hull-city-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20140201
+DTEND;VALUE=DATE:20140202
+SUMMARY:HULL | Premijer liga Bjelorusija | K24 | 🏟️ | Tottenham Hotspu
+ r 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140201-hull-city-tottenham-hotspur@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20140201T150000Z
+DTEND:20140201T164500Z
+SUMMARY:Hull City 1-1 Tottenham Hotspur
+DESCRIPTION:Rezultat: 1 – 1 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140208-sunderland-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20140208
+DTEND;VALUE=DATE:20140209
+SUMMARY:HULL | Premijer liga Bjelorusija | K25 | ✈️ | Sunderland 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Stadium of Light
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140208-sunderland-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20140208T150000Z
+DTEND:20140208T164500Z
+SUMMARY:Sunderland 0-2 Hull City
+DESCRIPTION:Rezultat: 0 – 2 · Stadion: Stadium of Light · Premijer liga
+  Bjelorusija
+LOCATION:Stadium of Light\, Sunderland
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140211-hull-city-southampton-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20140211
+DTEND;VALUE=DATE:20140212
+SUMMARY:HULL | Premijer liga Bjelorusija | K26 | 🏟️ | Southampton 🇬
+ 🇧
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140211-hull-city-southampton@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20140211T194500Z
+DTEND:20140211T213000Z
+SUMMARY:Hull City 0-1 Southampton
+DESCRIPTION:Rezultat: 0 – 1 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140222-cardiff-city-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20140222
+DTEND;VALUE=DATE:20140223
+SUMMARY:HULL | Premijer liga Bjelorusija | K27 | ✈️ | Cardiff City 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Cardiff City Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140222-cardiff-city-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20140222T150000Z
+DTEND:20140222T164500Z
+SUMMARY:Cardiff City 0-4 Hull City
+DESCRIPTION:Rezultat: 0 – 4 · Stadion: Cardiff City Stadium · Premijer 
+ liga Bjelorusija
+LOCATION:Cardiff City Stadium\, Cardiff
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140301-hull-city-newcastle-united-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20140301
+DTEND;VALUE=DATE:20140302
+SUMMARY:HULL | Premijer liga Bjelorusija | K28 | 🏟️ | Newcastle United
+  🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140301-hull-city-newcastle-united@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20140301T150000Z
+DTEND:20140301T164500Z
+SUMMARY:Hull City 1-4 Newcastle United
+DESCRIPTION:Rezultat: 1 – 4 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140315-hull-city-manchester-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20140315
+DTEND;VALUE=DATE:20140316
+SUMMARY:HULL | Premijer liga Bjelorusija | K30 | 🏟️ | Manchester City 
+ 🇬🇧
+DESCRIPTION:Početak: 13:45 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140315-hull-city-manchester-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20140315T124500Z
+DTEND:20140315T143000Z
+SUMMARY:Hull City 0-2 Manchester City
+DESCRIPTION:Rezultat: 0 – 2 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140322-hull-city-west-bromwich-albion-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20140322
+DTEND;VALUE=DATE:20140323
+SUMMARY:HULL | Premijer liga Bjelorusija | K30 | 🏟️ | West Bromwich Al
+ bion 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140322-hull-city-west-bromwich-albion@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20140322T150000Z
+DTEND:20140322T164500Z
+SUMMARY:Hull City 2-0 West Bromwich Albion
+DESCRIPTION:Rezultat: 2 – 0 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140326-west-ham-united-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20140326
+DTEND;VALUE=DATE:20140327
+SUMMARY:HULL | Premijer liga Bjelorusija | K31 | ✈️ | West Ham United 
+ 🇬🇧
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Boleyn Ground
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140326-west-ham-united-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20140326T194500Z
+DTEND:20140326T213000Z
+SUMMARY:West Ham United 2-1 Hull City
+DESCRIPTION:Rezultat: 2 – 1 · Stadion: Boleyn Ground · Premijer liga Bj
+ elorusija
+LOCATION:Boleyn Ground\, London
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140329-stoke-city-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20140329
+DTEND;VALUE=DATE:20140330
+SUMMARY:HULL | Premijer liga Bjelorusija | K32 | ✈️ | Stoke City 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Britannia Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140329-stoke-city-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20140329T150000Z
+DTEND:20140329T164500Z
+SUMMARY:Stoke City 1-0 Hull City
+DESCRIPTION:Rezultat: 1 – 0 · Stadion: Britannia Stadium · Premijer lig
+ a Bjelorusija
+LOCATION:Britannia Stadium\, Stoke-on-Trent
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140405-hull-city-swansea-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20140405
+DTEND;VALUE=DATE:20140406
+SUMMARY:HULL | Premijer liga Bjelorusija | K33 | 🏟️ | Swansea City 
+ 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140405-hull-city-swansea-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20140405T140000Z
+DTEND:20140405T154500Z
+SUMMARY:Hull City 1-0 Swansea City
+DESCRIPTION:Rezultat: 1 – 0 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140420-hull-city-arsenal-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20140420
+DTEND;VALUE=DATE:20140421
+SUMMARY:HULL | Premijer liga Bjelorusija | K35 | 🏟️ | Arsenal 🇬🇧
+DESCRIPTION:Početak: 15:05 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140420-hull-city-arsenal@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20140420T130500Z
+DTEND:20140420T145000Z
+SUMMARY:Hull City 0-3 Arsenal
+DESCRIPTION:Rezultat: 0 – 3 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140426-fulham-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20140426
+DTEND;VALUE=DATE:20140427
+SUMMARY:HULL | Premijer liga Bjelorusija | K36 | ✈️ | Fulham 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Craven Cottage
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140426-fulham-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20140426T140000Z
+DTEND:20140426T154500Z
+SUMMARY:Fulham 2-2 Hull City
+DESCRIPTION:Rezultat: 2 – 2 · Stadion: Craven Cottage · Premijer liga B
+ jelorusija
+LOCATION:Craven Cottage\, Fulham
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140503-aston-villa-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20140503
+DTEND;VALUE=DATE:20140504
+SUMMARY:HULL | Premijer liga Bjelorusija | K36 | ✈️ | Aston Villa 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Villa Park
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140503-aston-villa-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20140503T140000Z
+DTEND:20140503T154500Z
+SUMMARY:Aston Villa 3-1 Hull City
+DESCRIPTION:Rezultat: 3 – 1 · Stadion: Villa Park · Premijer liga Bjelo
+ rusija
+LOCATION:Villa Park\, Birmingham
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140506-manchester-united-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20140506
+DTEND;VALUE=DATE:20140507
+SUMMARY:HULL | Premijer liga Bjelorusija | K37 | ✈️ | Manchester United
+  🇬🇧
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Old Trafford
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140506-manchester-united-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20140506T184500Z
+DTEND:20140506T203000Z
+SUMMARY:Manchester United 3-1 Hull City
+DESCRIPTION:Rezultat: 3 – 1 · Stadion: Old Trafford · Premijer liga Bje
+ lorusija
+LOCATION:Old Trafford\, Trafford
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140511-hull-city-everton-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20140511
+DTEND;VALUE=DATE:20140512
+SUMMARY:HULL | Premijer liga Bjelorusija | K38 | 🏟️ | Everton 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140511-hull-city-everton@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20140511T140000Z
+DTEND:20140511T154500Z
+SUMMARY:Hull City 0-2 Everton
+DESCRIPTION:Rezultat: 0 – 2 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2013-14
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140816-queens-park-rangers-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20140816
+DTEND;VALUE=DATE:20140817
+SUMMARY:HULL | Premijer liga Bjelorusija | K1 | ✈️ | Queens Park Ranger
+ s 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Loftus Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140816-queens-park-rangers-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20140816T140000Z
+DTEND:20140816T154500Z
+SUMMARY:Queens Park Rangers 0-1 Hull City
+DESCRIPTION:Rezultat: 0 – 1 · Stadion: Loftus Road · Premijer liga Bjel
+ orusija
+LOCATION:Loftus Road\, London
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140824-hull-city-stoke-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20140824
+DTEND;VALUE=DATE:20140825
+SUMMARY:HULL | Premijer liga Bjelorusija | K2 | 🏟️ | Stoke City 🇬
+ 🇧
+DESCRIPTION:Početak: 14:30 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140824-hull-city-stoke-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20140824T123000Z
+DTEND:20140824T141500Z
+SUMMARY:Hull City 1-1 Stoke City
+DESCRIPTION:Rezultat: 1 – 1 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140831-aston-villa-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20140831
+DTEND;VALUE=DATE:20140901
+SUMMARY:HULL | Premijer liga Bjelorusija | K3 | ✈️ | Aston Villa 🇬
+ 🇧
+DESCRIPTION:Početak: 14:30 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Villa Park
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140831-aston-villa-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20140831T123000Z
+DTEND:20140831T141500Z
+SUMMARY:Aston Villa 2-1 Hull City
+DESCRIPTION:Rezultat: 2 – 1 · Stadion: Villa Park · Premijer liga Bjelo
+ rusija
+LOCATION:Villa Park\, Birmingham
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140915-hull-city-west-ham-united-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20140915
+DTEND;VALUE=DATE:20140916
+SUMMARY:HULL | Premijer liga Bjelorusija | K4 | 🏟️ | West Ham United 
+ 🇬🇧
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140915-hull-city-west-ham-united@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20140915T190000Z
+DTEND:20140915T204500Z
+SUMMARY:Hull City 2-2 West Ham United
+DESCRIPTION:Rezultat: 2 – 2 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140920-newcastle-united-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20140920
+DTEND;VALUE=DATE:20140921
+SUMMARY:HULL | Premijer liga Bjelorusija | K5 | ✈️ | Newcastle United 
+ 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: St James' Park
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140920-newcastle-united-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20140920T140000Z
+DTEND:20140920T154500Z
+SUMMARY:Newcastle United 2-2 Hull City
+DESCRIPTION:Rezultat: 2 – 2 · Stadion: St James' Park · Premijer liga B
+ jelorusija
+LOCATION:St James' Park\, Newcastle upon Tyne
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140927-hull-city-manchester-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20140927
+DTEND;VALUE=DATE:20140928
+SUMMARY:HULL | Premijer liga Bjelorusija | K6 | 🏟️ | Manchester City 
+ 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20140927-hull-city-manchester-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20140927T140000Z
+DTEND:20140927T154500Z
+SUMMARY:Hull City 2-4 Manchester City
+DESCRIPTION:Rezultat: 2 – 4 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20141004-hull-city-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20141004
+DTEND;VALUE=DATE:20141005
+SUMMARY:HULL | Premijer liga Bjelorusija | K7 | 🏟️ | Crystal Palace 
+ 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20141004-hull-city-crystal-palace@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20141004T140000Z
+DTEND:20141004T154500Z
+SUMMARY:Hull City 2-0 Crystal Palace
+DESCRIPTION:Rezultat: 2 – 0 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20141018-arsenal-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20141018
+DTEND;VALUE=DATE:20141019
+SUMMARY:HULL | Premijer liga Bjelorusija | K8 | ✈️ | Arsenal 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Emirates Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20141018-arsenal-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20141018T140000Z
+DTEND:20141018T154500Z
+SUMMARY:Arsenal 2-2 Hull City
+DESCRIPTION:Rezultat: 2 – 2 · Stadion: Emirates Stadium · Premijer liga
+  Bjelorusija
+LOCATION:Emirates Stadium\, London
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20141025-liverpool-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20141025
+DTEND;VALUE=DATE:20141026
+SUMMARY:HULL | Premijer liga Bjelorusija | K9 | ✈️ | Liverpool 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Anfield
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20141025-liverpool-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20141025T140000Z
+DTEND:20141025T154500Z
+SUMMARY:Liverpool 0-0 Hull City
+DESCRIPTION:Rezultat: 0 – 0 · Stadion: Anfield · Premijer liga Bjelorus
+ ija
+LOCATION:Anfield\, Liverpool
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20141101-hull-city-southampton-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20141101
+DTEND;VALUE=DATE:20141102
+SUMMARY:HULL | Premijer liga Bjelorusija | K10 | 🏟️ | Southampton 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20141101-hull-city-southampton@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20141101T150000Z
+DTEND:20141101T164500Z
+SUMMARY:Hull City 0-1 Southampton
+DESCRIPTION:Rezultat: 0 – 1 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20141108-burnley-fc-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20141108
+DTEND;VALUE=DATE:20141109
+SUMMARY:HULL | Premijer liga Bjelorusija | K11 | ✈️ | Burnley FC 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Turf Moor
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20141108-burnley-fc-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20141108T150000Z
+DTEND:20141108T164500Z
+SUMMARY:Burnley FC 1-0 Hull City
+DESCRIPTION:Rezultat: 1 – 0 · Stadion: Turf Moor · Premijer liga Bjelor
+ usija
+LOCATION:Turf Moor\, Burnley
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20141123-hull-city-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20141123
+DTEND;VALUE=DATE:20141124
+SUMMARY:HULL | Premijer liga Bjelorusija | K12 | 🏟️ | Tottenham Hotspu
+ r 🇬🇧
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20141123-hull-city-tottenham-hotspur@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20141123T160000Z
+DTEND:20141123T174500Z
+SUMMARY:Hull City 1-2 Tottenham Hotspur
+DESCRIPTION:Rezultat: 1 – 2 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20141129-manchester-united-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20141129
+DTEND;VALUE=DATE:20141130
+SUMMARY:HULL | Premijer liga Bjelorusija | K13 | ✈️ | Manchester United
+  🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Old Trafford
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20141129-manchester-united-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20141129T150000Z
+DTEND:20141129T164500Z
+SUMMARY:Manchester United 3-0 Hull City
+DESCRIPTION:Rezultat: 3 – 0 · Stadion: Old Trafford · Premijer liga Bje
+ lorusija
+LOCATION:Old Trafford\, Trafford
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20141203-everton-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20141203
+DTEND;VALUE=DATE:20141204
+SUMMARY:HULL | Premijer liga Bjelorusija | K14 | ✈️ | Everton 🇬🇧
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Goodison Park
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20141203-everton-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20141203T194500Z
+DTEND:20141203T213000Z
+SUMMARY:Everton 1-1 Hull City
+DESCRIPTION:Rezultat: 1 – 1 · Stadion: Goodison Park · Premijer liga Bj
+ elorusija
+LOCATION:Goodison Park\, Liverpool
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20141206-hull-city-west-bromwich-albion-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20141206
+DTEND;VALUE=DATE:20141207
+SUMMARY:HULL | Premijer liga Bjelorusija | K15 | 🏟️ | West Bromwich Al
+ bion 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20141206-hull-city-west-bromwich-albion@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20141206T150000Z
+DTEND:20141206T164500Z
+SUMMARY:Hull City 0-0 West Bromwich Albion
+DESCRIPTION:Rezultat: 0 – 0 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20141213-chelsea-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20141213
+DTEND;VALUE=DATE:20141214
+SUMMARY:HULL | Premijer liga Bjelorusija | K16 | ✈️ | Chelsea 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Stamford Bridge
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20141213-chelsea-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20141213T150000Z
+DTEND:20141213T164500Z
+SUMMARY:Chelsea 2-0 Hull City
+DESCRIPTION:Rezultat: 2 – 0 · Stadion: Stamford Bridge · Premijer liga 
+ Bjelorusija
+LOCATION:Stamford Bridge\, Fulham
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20141220-hull-city-swansea-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20141220
+DTEND;VALUE=DATE:20141221
+SUMMARY:HULL | Premijer liga Bjelorusija | K17 | 🏟️ | Swansea City 
+ 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20141220-hull-city-swansea-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20141220T150000Z
+DTEND:20141220T164500Z
+SUMMARY:Hull City 0-1 Swansea City
+DESCRIPTION:Rezultat: 0 – 1 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20141226-sunderland-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20141226
+DTEND;VALUE=DATE:20141227
+SUMMARY:HULL | Premijer liga Bjelorusija | K18 | ✈️ | Sunderland 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Stadium of Light
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20141226-sunderland-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20141226T150000Z
+DTEND:20141226T164500Z
+SUMMARY:Sunderland 1-3 Hull City
+DESCRIPTION:Rezultat: 1 – 3 · Stadion: Stadium of Light · Premijer liga
+  Bjelorusija
+LOCATION:Stadium of Light\, Sunderland
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20141228-hull-city-leicester-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20141228
+DTEND;VALUE=DATE:20141229
+SUMMARY:HULL | Premijer liga Bjelorusija | K19 | 🏟️ | Leicester City 
+ 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20141228-hull-city-leicester-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20141228T150000Z
+DTEND:20141228T164500Z
+SUMMARY:Hull City 0-1 Leicester City
+DESCRIPTION:Rezultat: 0 – 1 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150101-hull-city-everton-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20150101
+DTEND;VALUE=DATE:20150102
+SUMMARY:HULL | Premijer liga Bjelorusija | K20 | 🏟️ | Everton 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150101-hull-city-everton@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20150101T150000Z
+DTEND:20150101T164500Z
+SUMMARY:Hull City 2-0 Everton
+DESCRIPTION:Rezultat: 2 – 0 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150110-west-bromwich-albion-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20150110
+DTEND;VALUE=DATE:20150111
+SUMMARY:HULL | Premijer liga Bjelorusija | K21 | ✈️ | West Bromwich Alb
+ ion 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: The Hawthorns
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150110-west-bromwich-albion-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20150110T150000Z
+DTEND:20150110T164500Z
+SUMMARY:West Bromwich Albion 1-0 Hull City
+DESCRIPTION:Rezultat: 1 – 0 · Stadion: The Hawthorns · Premijer liga Bj
+ elorusija
+LOCATION:The Hawthorns\, West Bromwich
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150118-west-ham-united-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20150118
+DTEND;VALUE=DATE:20150119
+SUMMARY:HULL | Premijer liga Bjelorusija | K22 | ✈️ | West Ham United 
+ 🇬🇧
+DESCRIPTION:Početak: 14:30 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Boleyn Ground
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150118-west-ham-united-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20150118T133000Z
+DTEND:20150118T151500Z
+SUMMARY:West Ham United 3-0 Hull City
+DESCRIPTION:Rezultat: 3 – 0 · Stadion: Boleyn Ground · Premijer liga Bj
+ elorusija
+LOCATION:Boleyn Ground\, London
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150131-hull-city-newcastle-united-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20150131
+DTEND;VALUE=DATE:20150201
+SUMMARY:HULL | Premijer liga Bjelorusija | K23 | 🏟️ | Newcastle United
+  🇬🇧
+DESCRIPTION:Početak: 13:45 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150131-hull-city-newcastle-united@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20150131T124500Z
+DTEND:20150131T143000Z
+SUMMARY:Hull City 0-3 Newcastle United
+DESCRIPTION:Rezultat: 0 – 3 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150207-manchester-city-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20150207
+DTEND;VALUE=DATE:20150208
+SUMMARY:HULL | Premijer liga Bjelorusija | K24 | ✈️ | Manchester City 
+ 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: City of Manchester Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150207-manchester-city-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20150207T150000Z
+DTEND:20150207T164500Z
+SUMMARY:Manchester City 1-1 Hull City
+DESCRIPTION:Rezultat: 1 – 1 · Stadion: City of Manchester Stadium · Pre
+ mijer liga Bjelorusija
+LOCATION:City of Manchester Stadium\, Manchester
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150210-hull-city-aston-villa-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20150210
+DTEND;VALUE=DATE:20150211
+SUMMARY:HULL | Premijer liga Bjelorusija | K25 | 🏟️ | Aston Villa 🇬
+ 🇧
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150210-hull-city-aston-villa@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20150210T194500Z
+DTEND:20150210T213000Z
+SUMMARY:Hull City 2-0 Aston Villa
+DESCRIPTION:Rezultat: 2 – 0 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150221-hull-city-queens-park-rangers-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20150221
+DTEND;VALUE=DATE:20150222
+SUMMARY:HULL | Premijer liga Bjelorusija | K26 | 🏟️ | Queens Park Rang
+ ers 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150221-hull-city-queens-park-rangers@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20150221T150000Z
+DTEND:20150221T164500Z
+SUMMARY:Hull City 2-1 Queens Park Rangers
+DESCRIPTION:Rezultat: 2 – 1 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150228-stoke-city-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20150228
+DTEND;VALUE=DATE:20150301
+SUMMARY:HULL | Premijer liga Bjelorusija | K27 | ✈️ | Stoke City 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Britannia Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150228-stoke-city-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20150228T150000Z
+DTEND:20150228T164500Z
+SUMMARY:Stoke City 1-0 Hull City
+DESCRIPTION:Rezultat: 1 – 0 · Stadion: Britannia Stadium · Premijer lig
+ a Bjelorusija
+LOCATION:Britannia Stadium\, Stoke-on-Trent
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150303-hull-city-sunderland-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20150303
+DTEND;VALUE=DATE:20150304
+SUMMARY:HULL | Premijer liga Bjelorusija | K28 | 🏟️ | Sunderland 🇬
+ 🇧
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150303-hull-city-sunderland@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20150303T194500Z
+DTEND:20150303T213000Z
+SUMMARY:Hull City 1-1 Sunderland
+DESCRIPTION:Rezultat: 1 – 1 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150314-leicester-city-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20150314
+DTEND;VALUE=DATE:20150315
+SUMMARY:HULL | Premijer liga Bjelorusija | K29 | ✈️ | Leicester City 
+ 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: King Power Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150314-leicester-city-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20150314T150000Z
+DTEND:20150314T164500Z
+SUMMARY:Leicester City 0-0 Hull City
+DESCRIPTION:Rezultat: 0 – 0 · Stadion: King Power Stadium · Premijer li
+ ga Bjelorusija
+LOCATION:King Power Stadium\, Leicester
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150322-hull-city-chelsea-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20150322
+DTEND;VALUE=DATE:20150323
+SUMMARY:HULL | Premijer liga Bjelorusija | K30 | 🏟️ | Chelsea 🇬🇧
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150322-hull-city-chelsea@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20150322T160000Z
+DTEND:20150322T174500Z
+SUMMARY:Hull City 2-3 Chelsea
+DESCRIPTION:Rezultat: 2 – 3 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150404-swansea-city-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20150404
+DTEND;VALUE=DATE:20150405
+SUMMARY:HULL | Premijer liga Bjelorusija | K31 | ✈️ | Swansea City 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Liberty Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150404-swansea-city-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20150404T140000Z
+DTEND:20150404T154500Z
+SUMMARY:Swansea City 3-1 Hull City
+DESCRIPTION:Rezultat: 3 – 1 · Stadion: Liberty Stadium · Premijer liga 
+ Bjelorusija
+LOCATION:Liberty Stadium\, Swansea
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150411-southampton-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20150411
+DTEND;VALUE=DATE:20150412
+SUMMARY:HULL | Premijer liga Bjelorusija | K32 | ✈️ | Southampton 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: St Mary's Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150411-southampton-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20150411T140000Z
+DTEND:20150411T154500Z
+SUMMARY:Southampton 2-0 Hull City
+DESCRIPTION:Rezultat: 2 – 0 · Stadion: St Mary's Stadium · Premijer lig
+ a Bjelorusija
+LOCATION:St Mary's Stadium\, Southampton
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150425-crystal-palace-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20150425
+DTEND;VALUE=DATE:20150426
+SUMMARY:HULL | Premijer liga Bjelorusija | K34 | ✈️ | Crystal Palace 
+ 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Selhurst Park
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150425-crystal-palace-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20150425T140000Z
+DTEND:20150425T154500Z
+SUMMARY:Crystal Palace 0-2 Hull City
+DESCRIPTION:Rezultat: 0 – 2 · Stadion: Selhurst Park · Premijer liga Bj
+ elorusija
+LOCATION:Selhurst Park\, Selhurst
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150428-hull-city-liverpool-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20150428
+DTEND;VALUE=DATE:20150429
+SUMMARY:HULL | Premijer liga Bjelorusija | K34 | 🏟️ | Liverpool 🇬
+ 🇧
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150428-hull-city-liverpool@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20150428T184500Z
+DTEND:20150428T203000Z
+SUMMARY:Hull City 1-0 Liverpool
+DESCRIPTION:Rezultat: 1 – 0 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150504-hull-city-arsenal-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20150504
+DTEND;VALUE=DATE:20150505
+SUMMARY:HULL | Premijer liga Bjelorusija | K36 | 🏟️ | Arsenal 🇬🇧
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150504-hull-city-arsenal@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20150504T190000Z
+DTEND:20150504T204500Z
+SUMMARY:Hull City 1-3 Arsenal
+DESCRIPTION:Rezultat: 1 – 3 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150509-hull-city-burnley-fc-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20150509
+DTEND;VALUE=DATE:20150510
+SUMMARY:HULL | Premijer liga Bjelorusija | K36 | 🏟️ | Burnley FC 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150509-hull-city-burnley-fc@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20150509T140000Z
+DTEND:20150509T154500Z
+SUMMARY:Hull City 0-1 Burnley FC
+DESCRIPTION:Rezultat: 0 – 1 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150516-tottenham-hotspur-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20150516
+DTEND;VALUE=DATE:20150517
+SUMMARY:HULL | Premijer liga Bjelorusija | K37 | ✈️ | Tottenham Hotspur
+  🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: White Hart Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150516-tottenham-hotspur-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20150516T140000Z
+DTEND:20150516T154500Z
+SUMMARY:Tottenham Hotspur 2-0 Hull City
+DESCRIPTION:Rezultat: 2 – 0 · Stadion: White Hart Lane · Premijer liga 
+ Bjelorusija
+LOCATION:White Hart Lane\, Tottenham
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150524-hull-city-manchester-united-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20150524
+DTEND;VALUE=DATE:20150525
+SUMMARY:HULL | Premijer liga Bjelorusija | K38 | 🏟️ | Manchester Unite
+ d 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KC Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20150524-hull-city-manchester-united@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20150524T140000Z
+DTEND:20150524T154500Z
+SUMMARY:Hull City 0-0 Manchester United
+DESCRIPTION:Rezultat: 0 – 0 · Stadion: KC Stadium · Premijer liga Bjelo
+ rusija
+LOCATION:KC Stadium\, Hull
+X-SPORTCAL-ROUND:2014-15
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20160813-hull-city-leicester-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20160813
+DTEND;VALUE=DATE:20160814
+SUMMARY:HULL | Premijer liga Bjelorusija | K1 | 🏟️ | Leicester City 
+ 🇬🇧
+DESCRIPTION:Početak: 13:30 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KCOM Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20160813-hull-city-leicester-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20160813T113000Z
+DTEND:20160813T131500Z
+SUMMARY:Hull City 2-1 Leicester City
+DESCRIPTION:Rezultat: 2 – 1 · Stadion: KCOM Stadium · Premijer liga Bje
+ lorusija
+LOCATION:KCOM Stadium\, Hull
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20160820-swansea-city-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20160820
+DTEND;VALUE=DATE:20160821
+SUMMARY:HULL | Premijer liga Bjelorusija | K2 | ✈️ | Swansea City 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Liberty Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20160820-swansea-city-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20160820T140000Z
+DTEND:20160820T154500Z
+SUMMARY:Swansea City 0-2 Hull City
+DESCRIPTION:Rezultat: 0 – 2 · Stadion: Liberty Stadium · Premijer liga 
+ Bjelorusija
+LOCATION:Liberty Stadium\, Swansea
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20160827-hull-city-manchester-united-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20160827
+DTEND;VALUE=DATE:20160828
+SUMMARY:HULL | Premijer liga Bjelorusija | K3 | 🏟️ | Manchester United
+  🇬🇧
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KCOM Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20160827-hull-city-manchester-united@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20160827T163000Z
+DTEND:20160827T181500Z
+SUMMARY:Hull City 0-1 Manchester United
+DESCRIPTION:Rezultat: 0 – 1 · Stadion: KCOM Stadium · Premijer liga Bje
+ lorusija
+LOCATION:KCOM Stadium\, Hull
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20160910-burnley-fc-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20160910
+DTEND;VALUE=DATE:20160911
+SUMMARY:HULL | Premijer liga Bjelorusija | K4 | ✈️ | Burnley FC 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Turf Moor
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20160910-burnley-fc-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20160910T140000Z
+DTEND:20160910T154500Z
+SUMMARY:Burnley FC 1-1 Hull City
+DESCRIPTION:Rezultat: 1 – 1 · Stadion: Turf Moor · Premijer liga Bjelor
+ usija
+LOCATION:Turf Moor\, Burnley
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20160917-hull-city-arsenal-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20160917
+DTEND;VALUE=DATE:20160918
+SUMMARY:HULL | Premijer liga Bjelorusija | K5 | 🏟️ | Arsenal 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KCOM Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20160917-hull-city-arsenal@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20160917T140000Z
+DTEND:20160917T154500Z
+SUMMARY:Hull City 1-4 Arsenal
+DESCRIPTION:Rezultat: 1 – 4 · Stadion: KCOM Stadium · Premijer liga Bje
+ lorusija
+LOCATION:KCOM Stadium\, Hull
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20160924-liverpool-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20160924
+DTEND;VALUE=DATE:20160925
+SUMMARY:HULL | Premijer liga Bjelorusija | K6 | ✈️ | Liverpool 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Anfield
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20160924-liverpool-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20160924T140000Z
+DTEND:20160924T154500Z
+SUMMARY:Liverpool 5-1 Hull City
+DESCRIPTION:Rezultat: 5 – 1 · Stadion: Anfield · Premijer liga Bjelorus
+ ija
+LOCATION:Anfield\, Liverpool
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20161001-hull-city-chelsea-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20161001
+DTEND;VALUE=DATE:20161002
+SUMMARY:HULL | Premijer liga Bjelorusija | K7 | 🏟️ | Chelsea 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KCOM Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20161001-hull-city-chelsea@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20161001T140000Z
+DTEND:20161001T154500Z
+SUMMARY:Hull City 0-2 Chelsea
+DESCRIPTION:Rezultat: 0 – 2 · Stadion: KCOM Stadium · Premijer liga Bje
+ lorusija
+LOCATION:KCOM Stadium\, Hull
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20161015-afc-bournemouth-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20161015
+DTEND;VALUE=DATE:20161016
+SUMMARY:HULL | Premijer liga Bjelorusija | K8 | ✈️ | AFC Bournemouth 
+ 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Dean Court
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20161015-afc-bournemouth-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20161015T140000Z
+DTEND:20161015T154500Z
+SUMMARY:AFC Bournemouth 6-1 Hull City
+DESCRIPTION:Rezultat: 6 – 1 · Stadion: Dean Court · Premijer liga Bjelo
+ rusija
+LOCATION:Dean Court\, Bournemouth
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20161022-hull-city-stoke-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20161022
+DTEND;VALUE=DATE:20161023
+SUMMARY:HULL | Premijer liga Bjelorusija | K9 | 🏟️ | Stoke City 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KCOM Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20161022-hull-city-stoke-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20161022T140000Z
+DTEND:20161022T154500Z
+SUMMARY:Hull City 0-2 Stoke City
+DESCRIPTION:Rezultat: 0 – 2 · Stadion: KCOM Stadium · Premijer liga Bje
+ lorusija
+LOCATION:KCOM Stadium\, Hull
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20161029-watford-fc-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20161029
+DTEND;VALUE=DATE:20161030
+SUMMARY:HULL | Premijer liga Bjelorusija | K10 | ✈️ | Watford FC 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Vicarage Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20161029-watford-fc-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20161029T140000Z
+DTEND:20161029T154500Z
+SUMMARY:Watford FC 1-0 Hull City
+DESCRIPTION:Rezultat: 1 – 0 · Stadion: Vicarage Road · Premijer liga Bj
+ elorusija
+LOCATION:Vicarage Road\, Watford
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20161106-hull-city-southampton-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20161106
+DTEND;VALUE=DATE:20161107
+SUMMARY:HULL | Premijer liga Bjelorusija | K11 | 🏟️ | Southampton 🇬
+ 🇧
+DESCRIPTION:Početak: 15:15 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KCOM Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20161106-hull-city-southampton@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20161106T141500Z
+DTEND:20161106T160000Z
+SUMMARY:Hull City 2-1 Southampton
+DESCRIPTION:Rezultat: 2 – 1 · Stadion: KCOM Stadium · Premijer liga Bje
+ lorusija
+LOCATION:KCOM Stadium\, Hull
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20161119-sunderland-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20161119
+DTEND;VALUE=DATE:20161120
+SUMMARY:HULL | Premijer liga Bjelorusija | K12 | ✈️ | Sunderland 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Stadium of Light
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20161119-sunderland-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20161119T150000Z
+DTEND:20161119T164500Z
+SUMMARY:Sunderland 3-0 Hull City
+DESCRIPTION:Rezultat: 3 – 0 · Stadion: Stadium of Light · Premijer liga
+  Bjelorusija
+LOCATION:Stadium of Light\, Sunderland
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20161126-hull-city-west-bromwich-albion-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20161126
+DTEND;VALUE=DATE:20161127
+SUMMARY:HULL | Premijer liga Bjelorusija | K13 | 🏟️ | West Bromwich Al
+ bion 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KCOM Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20161126-hull-city-west-bromwich-albion@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20161126T150000Z
+DTEND:20161126T164500Z
+SUMMARY:Hull City 1-1 West Bromwich Albion
+DESCRIPTION:Rezultat: 1 – 1 · Stadion: KCOM Stadium · Premijer liga Bje
+ lorusija
+LOCATION:KCOM Stadium\, Hull
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20161205-middlesbrough-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20161205
+DTEND;VALUE=DATE:20161206
+SUMMARY:HULL | Premijer liga Bjelorusija | K14 | ✈️ | Middlesbrough 
+ 🇬🇧
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Riverside Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20161205-middlesbrough-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20161205T200000Z
+DTEND:20161205T214500Z
+SUMMARY:Middlesbrough 1-0 Hull City
+DESCRIPTION:Rezultat: 1 – 0 · Stadion: Riverside Stadium · Premijer lig
+ a Bjelorusija
+LOCATION:Riverside Stadium\, Middlesbrough
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20161210-hull-city-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20161210
+DTEND;VALUE=DATE:20161211
+SUMMARY:HULL | Premijer liga Bjelorusija | K15 | 🏟️ | Crystal Palace 
+ 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KCOM Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20161210-hull-city-crystal-palace@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20161210T150000Z
+DTEND:20161210T164500Z
+SUMMARY:Hull City 3-3 Crystal Palace
+DESCRIPTION:Rezultat: 3 – 3 · Stadion: KCOM Stadium · Premijer liga Bje
+ lorusija
+LOCATION:KCOM Stadium\, Hull
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20161214-tottenham-hotspur-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20161214
+DTEND;VALUE=DATE:20161215
+SUMMARY:HULL | Premijer liga Bjelorusija | K16 | ✈️ | Tottenham Hotspur
+  🇬🇧
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: White Hart Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20161214-tottenham-hotspur-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20161214T200000Z
+DTEND:20161214T214500Z
+SUMMARY:Tottenham Hotspur 3-0 Hull City
+DESCRIPTION:Rezultat: 3 – 0 · Stadion: White Hart Lane · Premijer liga 
+ Bjelorusija
+LOCATION:White Hart Lane\, Tottenham
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20161217-west-ham-united-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20161217
+DTEND;VALUE=DATE:20161218
+SUMMARY:HULL | Premijer liga Bjelorusija | K17 | ✈️ | West Ham United 
+ 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: London Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20161217-west-ham-united-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20161217T150000Z
+DTEND:20161217T164500Z
+SUMMARY:West Ham United 1-0 Hull City
+DESCRIPTION:Rezultat: 1 – 0 · Stadion: London Stadium · Premijer liga B
+ jelorusija
+LOCATION:London Stadium\, London
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20161226-hull-city-manchester-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20161226
+DTEND;VALUE=DATE:20161227
+SUMMARY:HULL | Premijer liga Bjelorusija | K18 | 🏟️ | Manchester City 
+ 🇬🇧
+DESCRIPTION:Početak: 18:15 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KCOM Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20161226-hull-city-manchester-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20161226T171500Z
+DTEND:20161226T190000Z
+SUMMARY:Hull City 0-3 Manchester City
+DESCRIPTION:Rezultat: 0 – 3 · Stadion: KCOM Stadium · Premijer liga Bje
+ lorusija
+LOCATION:KCOM Stadium\, Hull
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20161230-hull-city-everton-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20161230
+DTEND;VALUE=DATE:20161231
+SUMMARY:HULL | Premijer liga Bjelorusija | K19 | 🏟️ | Everton 🇬🇧
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KCOM Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20161230-hull-city-everton@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20161230T200000Z
+DTEND:20161230T214500Z
+SUMMARY:Hull City 2-2 Everton
+DESCRIPTION:Rezultat: 2 – 2 · Stadion: KCOM Stadium · Premijer liga Bje
+ lorusija
+LOCATION:KCOM Stadium\, Hull
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170102-west-bromwich-albion-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20170102
+DTEND;VALUE=DATE:20170103
+SUMMARY:HULL | Premijer liga Bjelorusija | K20 | ✈️ | West Bromwich Alb
+ ion 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: The Hawthorns
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170102-west-bromwich-albion-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20170102T150000Z
+DTEND:20170102T164500Z
+SUMMARY:West Bromwich Albion 3-1 Hull City
+DESCRIPTION:Rezultat: 3 – 1 · Stadion: The Hawthorns · Premijer liga Bj
+ elorusija
+LOCATION:The Hawthorns\, West Bromwich
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170114-hull-city-afc-bournemouth-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20170114
+DTEND;VALUE=DATE:20170115
+SUMMARY:HULL | Premijer liga Bjelorusija | K21 | 🏟️ | AFC Bournemouth 
+ 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KCOM Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170114-hull-city-afc-bournemouth@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20170114T150000Z
+DTEND:20170114T164500Z
+SUMMARY:Hull City 3-1 AFC Bournemouth
+DESCRIPTION:Rezultat: 3 – 1 · Stadion: KCOM Stadium · Premijer liga Bje
+ lorusija
+LOCATION:KCOM Stadium\, Hull
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170122-chelsea-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20170122
+DTEND;VALUE=DATE:20170123
+SUMMARY:HULL | Premijer liga Bjelorusija | K22 | ✈️ | Chelsea 🇬🇧
+DESCRIPTION:Početak: 17:30 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Stamford Bridge
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170122-chelsea-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20170122T163000Z
+DTEND:20170122T181500Z
+SUMMARY:Chelsea 2-0 Hull City
+DESCRIPTION:Rezultat: 2 – 0 · Stadion: Stamford Bridge · Premijer liga 
+ Bjelorusija
+LOCATION:Stamford Bridge\, Fulham
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170201-manchester-united-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20170201
+DTEND;VALUE=DATE:20170202
+SUMMARY:HULL | Premijer liga Bjelorusija | K23 | ✈️ | Manchester United
+  🇬🇧
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Old Trafford
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170201-manchester-united-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20170201T200000Z
+DTEND:20170201T214500Z
+SUMMARY:Manchester United 0-0 Hull City
+DESCRIPTION:Rezultat: 0 – 0 · Stadion: Old Trafford · Premijer liga Bje
+ lorusija
+LOCATION:Old Trafford\, Trafford
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170204-hull-city-liverpool-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20170204
+DTEND;VALUE=DATE:20170205
+SUMMARY:HULL | Premijer liga Bjelorusija | K24 | 🏟️ | Liverpool 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KCOM Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170204-hull-city-liverpool@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20170204T150000Z
+DTEND:20170204T164500Z
+SUMMARY:Hull City 2-0 Liverpool
+DESCRIPTION:Rezultat: 2 – 0 · Stadion: KCOM Stadium · Premijer liga Bje
+ lorusija
+LOCATION:KCOM Stadium\, Hull
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170211-arsenal-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20170211
+DTEND;VALUE=DATE:20170212
+SUMMARY:HULL | Premijer liga Bjelorusija | K25 | ✈️ | Arsenal 🇬🇧
+DESCRIPTION:Početak: 13:30 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Emirates Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170211-arsenal-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20170211T123000Z
+DTEND:20170211T141500Z
+SUMMARY:Arsenal 2-0 Hull City
+DESCRIPTION:Rezultat: 2 – 0 · Stadion: Emirates Stadium · Premijer liga
+  Bjelorusija
+LOCATION:Emirates Stadium\, London
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170225-hull-city-burnley-fc-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20170225
+DTEND;VALUE=DATE:20170226
+SUMMARY:HULL | Premijer liga Bjelorusija | K26 | 🏟️ | Burnley FC 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KCOM Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170225-hull-city-burnley-fc@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20170225T150000Z
+DTEND:20170225T164500Z
+SUMMARY:Hull City 1-1 Burnley FC
+DESCRIPTION:Rezultat: 1 – 1 · Stadion: KCOM Stadium · Premijer liga Bje
+ lorusija
+LOCATION:KCOM Stadium\, Hull
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170304-leicester-city-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20170304
+DTEND;VALUE=DATE:20170305
+SUMMARY:HULL | Premijer liga Bjelorusija | K27 | ✈️ | Leicester City 
+ 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: King Power Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170304-leicester-city-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20170304T150000Z
+DTEND:20170304T164500Z
+SUMMARY:Leicester City 3-1 Hull City
+DESCRIPTION:Rezultat: 3 – 1 · Stadion: King Power Stadium · Premijer li
+ ga Bjelorusija
+LOCATION:King Power Stadium\, Leicester
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170311-hull-city-swansea-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20170311
+DTEND;VALUE=DATE:20170312
+SUMMARY:HULL | Premijer liga Bjelorusija | K28 | 🏟️ | Swansea City 
+ 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KCOM Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170311-hull-city-swansea-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20170311T150000Z
+DTEND:20170311T164500Z
+SUMMARY:Hull City 2-1 Swansea City
+DESCRIPTION:Rezultat: 2 – 1 · Stadion: KCOM Stadium · Premijer liga Bje
+ lorusija
+LOCATION:KCOM Stadium\, Hull
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170318-everton-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20170318
+DTEND;VALUE=DATE:20170319
+SUMMARY:HULL | Premijer liga Bjelorusija | K29 | ✈️ | Everton 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Goodison Park
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170318-everton-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20170318T150000Z
+DTEND:20170318T164500Z
+SUMMARY:Everton 4-0 Hull City
+DESCRIPTION:Rezultat: 4 – 0 · Stadion: Goodison Park · Premijer liga Bj
+ elorusija
+LOCATION:Goodison Park\, Liverpool
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170401-hull-city-west-ham-united-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20170401
+DTEND;VALUE=DATE:20170402
+SUMMARY:HULL | Premijer liga Bjelorusija | K30 | 🏟️ | West Ham United 
+ 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KCOM Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170401-hull-city-west-ham-united@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20170401T140000Z
+DTEND:20170401T154500Z
+SUMMARY:Hull City 2-1 West Ham United
+DESCRIPTION:Rezultat: 2 – 1 · Stadion: KCOM Stadium · Premijer liga Bje
+ lorusija
+LOCATION:KCOM Stadium\, Hull
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170405-hull-city-middlesbrough-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20170405
+DTEND;VALUE=DATE:20170406
+SUMMARY:HULL | Premijer liga Bjelorusija | K30 | 🏟️ | Middlesbrough 
+ 🇬🇧
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KCOM Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170405-hull-city-middlesbrough@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20170405T184500Z
+DTEND:20170405T203000Z
+SUMMARY:Hull City 4-2 Middlesbrough
+DESCRIPTION:Rezultat: 4 – 2 · Stadion: KCOM Stadium · Premijer liga Bje
+ lorusija
+LOCATION:KCOM Stadium\, Hull
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170408-manchester-city-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20170408
+DTEND;VALUE=DATE:20170409
+SUMMARY:HULL | Premijer liga Bjelorusija | K31 | ✈️ | Manchester City 
+ 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: City of Manchester Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170408-manchester-city-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20170408T140000Z
+DTEND:20170408T154500Z
+SUMMARY:Manchester City 3-1 Hull City
+DESCRIPTION:Rezultat: 3 – 1 · Stadion: City of Manchester Stadium · Pre
+ mijer liga Bjelorusija
+LOCATION:City of Manchester Stadium\, Manchester
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170415-stoke-city-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20170415
+DTEND;VALUE=DATE:20170416
+SUMMARY:HULL | Premijer liga Bjelorusija | K33 | ✈️ | Stoke City 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Bet365 Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170415-stoke-city-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20170415T140000Z
+DTEND:20170415T154500Z
+SUMMARY:Stoke City 3-1 Hull City
+DESCRIPTION:Rezultat: 3 – 1 · Stadion: Bet365 Stadium · Premijer liga B
+ jelorusija
+LOCATION:Bet365 Stadium\, Stoke-on-Trent
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170422-hull-city-watford-fc-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20170422
+DTEND;VALUE=DATE:20170423
+SUMMARY:HULL | Premijer liga Bjelorusija | K34 | 🏟️ | Watford FC 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KCOM Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170422-hull-city-watford-fc@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20170422T140000Z
+DTEND:20170422T154500Z
+SUMMARY:Hull City 2-0 Watford FC
+DESCRIPTION:Rezultat: 2 – 0 · Stadion: KCOM Stadium · Premijer liga Bje
+ lorusija
+LOCATION:KCOM Stadium\, Hull
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170429-southampton-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20170429
+DTEND;VALUE=DATE:20170430
+SUMMARY:HULL | Premijer liga Bjelorusija | K35 | ✈️ | Southampton 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: St Mary's Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170429-southampton-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20170429T140000Z
+DTEND:20170429T154500Z
+SUMMARY:Southampton 0-0 Hull City
+DESCRIPTION:Rezultat: 0 – 0 · Stadion: St Mary's Stadium · Premijer lig
+ a Bjelorusija
+LOCATION:St Mary's Stadium\, Southampton
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170506-hull-city-sunderland-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20170506
+DTEND;VALUE=DATE:20170507
+SUMMARY:HULL | Premijer liga Bjelorusija | K36 | 🏟️ | Sunderland 🇬
+ 🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KCOM Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170506-hull-city-sunderland@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20170506T140000Z
+DTEND:20170506T154500Z
+SUMMARY:Hull City 0-2 Sunderland
+DESCRIPTION:Rezultat: 0 – 2 · Stadion: KCOM Stadium · Premijer liga Bje
+ lorusija
+LOCATION:KCOM Stadium\, Hull
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170514-crystal-palace-hull-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20170514
+DTEND;VALUE=DATE:20170515
+SUMMARY:HULL | Premijer liga Bjelorusija | K37 | ✈️ | Crystal Palace 
+ 🇬🇧
+DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: Selhurst Park
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170514-crystal-palace-hull-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20170514T110000Z
+DTEND:20170514T124500Z
+SUMMARY:Crystal Palace 4-0 Hull City
+DESCRIPTION:Rezultat: 4 – 0 · Stadion: Selhurst Park · Premijer liga Bj
+ elorusija
+LOCATION:Selhurst Park\, Selhurst
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170521-hull-city-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20170521
+DTEND;VALUE=DATE:20170522
+SUMMARY:HULL | Premijer liga Bjelorusija | K38 | 🏟️ | Tottenham Hotspu
+ r 🇬🇧
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
+ tadion: KCOM Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20170521-hull-city-tottenham-hotspur@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20170521T140000Z
+DTEND:20170521T154500Z
+SUMMARY:Hull City 1-7 Tottenham Hotspur
+DESCRIPTION:Rezultat: 1 – 7 · Stadion: KCOM Stadium · Premijer liga Bje
+ lorusija
+LOCATION:KCOM Stadium\, Hull
+X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20260822-hull-city-manchester-united-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:HULL | Premijer liga Bjelorusija | K1 | 🏟️ | Manchester United
@@ -17,7 +2389,7 @@ DESCRIPTION:Rezultat: 2 – 0 · Premijer liga Bjelorusija
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260822-hull-city-manchester-united@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Hull City 2-0 Manchester United
@@ -26,7 +2398,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260829-coventry-city-hull-city-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:HULL | Premijer liga Bjelorusija | K2 | ✈️ | Coventry City 🇬
@@ -35,7 +2407,7 @@ DESCRIPTION:Rezultat: 0 – 1 · Premijer liga Bjelorusija
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260829-coventry-city-hull-city@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Coventry City 0-1 Hull City
@@ -44,7 +2416,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-hull-city-aston-villa-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:HULL | Premijer liga Bjelorusija | K3 | 🏟️ | Aston Villa 🇬
@@ -53,7 +2425,7 @@ DESCRIPTION:Rezultat: 0 – 0 · Premijer liga Bjelorusija
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-hull-city-aston-villa@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Hull City 0-0 Aston Villa
@@ -62,7 +2434,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-chelsea-hull-city-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:HULL | Premijer liga Bjelorusija | K4 | ✈️ | Chelsea 🇬🇧
@@ -70,7 +2442,7 @@ DESCRIPTION:Rezultat: 2 – 2 · Premijer liga Bjelorusija
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-chelsea-hull-city@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Chelsea 2-2 Hull City
@@ -79,7 +2451,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-newcastle-united-hull-city-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:HULL | Premijer liga Bjelorusija | K5 | ✈️ | Newcastle United 
@@ -88,7 +2460,7 @@ DESCRIPTION:Rezultat: 2 – 1 · Premijer liga Bjelorusija
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-newcastle-united-hull-city@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Newcastle United 2-1 Hull City
@@ -97,7 +2469,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261011-hull-city-everton-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:HULL | Premijer liga Bjelorusija | K6 | 🏟️ | Everton 🇬🇧
@@ -106,7 +2478,7 @@ DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261011-hull-city-everton@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261011T130000Z
 DTEND:20261011T144500Z
 SUMMARY:Hull City 2-2 Everton
@@ -117,7 +2489,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261017-fulham-hull-city-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:HULL | Premijer liga Bjelorusija | K7 | ✈️ | Fulham 🇬🇧
@@ -126,7 +2498,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261017-fulham-hull-city@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261017T140000Z
 DTEND:20261017T154500Z
 SUMMARY:Fulham 1-0 Hull City
@@ -137,7 +2509,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261025-hull-city-brentford-fc-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:HULL | Premijer liga Bjelorusija | K8 | 🏟️ | Brentford FC 🇬
@@ -147,7 +2519,7 @@ DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261025-hull-city-brentford-fc@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261025T140000Z
 DTEND:20261025T154500Z
 SUMMARY:Hull City 1-1 Brentford FC
@@ -158,7 +2530,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-hull-city-ipswich-town-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:HULL | Premijer liga Bjelorusija | K9 | 🏟️ | Ipswich Town 🇬
@@ -168,7 +2540,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-hull-city-ipswich-town@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261031T150000Z
 DTEND:20261031T164500Z
 SUMMARY:Hull City 2-2 Ipswich Town
@@ -179,7 +2551,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-arsenal-hull-city-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:HULL | Premijer liga Bjelorusija | K10 | ✈️ | Arsenal 🇬🇧
@@ -188,7 +2560,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-arsenal-hull-city@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Arsenal 1-0 Hull City
@@ -199,7 +2571,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-hull-city-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:HULL | Premijer liga Bjelorusija | K11 | 🏟️ | Brighton & Hove 
@@ -209,7 +2581,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-hull-city-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Hull City 2-0 Brighton & Hove Albion FC
@@ -220,7 +2592,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-crystal-palace-hull-city-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:HULL | Premijer liga Bjelorusija | K12 | ✈️ | Crystal Palace 
@@ -230,7 +2602,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-crystal-palace-hull-city@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Crystal Palace 2-3 Hull City
@@ -241,7 +2613,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-hull-city-nottingham-forest-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:HULL | Premijer liga Bjelorusija | K13 | 🏟️ | Nottingham Fores
@@ -251,7 +2623,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-hull-city-nottingham-forest@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261202T200000Z
 DTEND:20261202T214500Z
 SUMMARY:Hull City 1-1 Nottingham Forest
@@ -262,7 +2634,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-afc-bournemouth-hull-city-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:HULL | Premijer liga Bjelorusija | K14 | ✈️ | AFC Bournemouth 
@@ -272,7 +2644,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-afc-bournemouth-hull-city@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:AFC Bournemouth 0-2 Hull City
@@ -283,7 +2655,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261214-hull-city-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:HULL | Premijer liga Bjelorusija | K15 | 🏟️ | Tottenham Hotspu
@@ -293,7 +2665,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261214-hull-city-tottenham-hotspur@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261214T200000Z
 DTEND:20261214T214500Z
 SUMMARY:Hull City 2-0 Tottenham Hotspur
@@ -304,7 +2676,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-manchester-city-hull-city-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:HULL | Premijer liga Bjelorusija | K16 | ✈️ | Manchester City 
@@ -314,7 +2686,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-manchester-city-hull-city@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Manchester City - Hull City
@@ -323,7 +2695,7 @@ LOCATION:Etihad Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-hull-city-liverpool-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:HULL | Premijer liga Bjelorusija | K17 | 🏟️ | Liverpool 🇬
@@ -333,7 +2705,7 @@ DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Premijer liga Bjelorusija\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-hull-city-liverpool@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261226T173000Z
 DTEND:20261226T191500Z
 SUMMARY:Hull City - Liverpool
@@ -342,7 +2714,7 @@ LOCATION:MKM Stadium\, Hull
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261229-hull-city-leeds-united-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:HULL | Premijer liga Bjelorusija | K18 | 🏟️ | Leeds United 
@@ -352,7 +2724,7 @@ DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Premijer liga Bjelorusija\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261229-hull-city-leeds-united@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261229T193000Z
 DTEND:20261229T211500Z
 SUMMARY:Hull City - Leeds United
@@ -361,7 +2733,7 @@ LOCATION:MKM Stadium\, Hull
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-sunderland-hull-city-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:HULL | Premijer liga Bjelorusija | K19 | ✈️ | Sunderland 🇬
@@ -371,7 +2743,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Premijer liga Bjelorusija\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-sunderland-hull-city@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270102T150000Z
 DTEND:20270102T164500Z
 SUMMARY:Sunderland - Hull City
@@ -380,7 +2752,7 @@ LOCATION:Stadium of Light\, Sunderland
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270105-nottingham-forest-hull-city-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:HULL | Premijer liga Bjelorusija | K20 | ✈️ | Nottingham Forest
@@ -390,7 +2762,7 @@ DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Premijer liga Bjelorusija\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270105-nottingham-forest-hull-city@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270105T193000Z
 DTEND:20270105T211500Z
 SUMMARY:Nottingham Forest - Hull City
@@ -399,7 +2771,7 @@ LOCATION:City Ground\, West Bridgford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-hull-city-arsenal-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:HULL | Premijer liga Bjelorusija | K21 | 🏟️ | Arsenal 🇬🇧
@@ -407,7 +2779,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premijer liga Bjelorusija
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-hull-city-arsenal@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Hull City - Arsenal · TBD
@@ -417,7 +2789,7 @@ LOCATION:MKM Stadium\, Hull
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-ipswich-town-hull-city-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:HULL | Premijer liga Bjelorusija | K22 | ✈️ | Ipswich Town 🇬
@@ -426,7 +2798,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premijer liga Bjelorusija
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-ipswich-town-hull-city@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Ipswich Town - Hull City · TBD
@@ -436,7 +2808,7 @@ LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-hull-city-crystal-palace-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:HULL | Premijer liga Bjelorusija | K23 | 🏟️ | Crystal Palace 
@@ -445,7 +2817,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premijer liga Bjelorusija
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-hull-city-crystal-palace@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Hull City - Crystal Palace · TBD
@@ -455,7 +2827,7 @@ LOCATION:MKM Stadium\, Hull
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-brighton-hove-albion-fc-hull-city-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:HULL | Premijer liga Bjelorusija | K24 | ✈️ | Brighton & Hove A
@@ -464,7 +2836,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premijer liga Bjelorusija
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-brighton-hove-albion-fc-hull-city@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Brighton & Hove Albion FC - Hull City · TBD
@@ -474,7 +2846,7 @@ LOCATION:American Express Stadium\, Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-hull-city-sunderland-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:HULL | Premijer liga Bjelorusija | K25 | 🏟️ | Sunderland 🇬
@@ -483,7 +2855,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premijer liga Bjelorusija
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-hull-city-sunderland@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Hull City - Sunderland · TBD
@@ -493,7 +2865,7 @@ LOCATION:MKM Stadium\, Hull
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-liverpool-hull-city-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:HULL | Premijer liga Bjelorusija | K26 | ✈️ | Liverpool 🇬
@@ -502,7 +2874,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premijer liga Bjelorusija
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-liverpool-hull-city@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Liverpool - Hull City · TBD
@@ -512,7 +2884,7 @@ LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-hull-city-manchester-city-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:HULL | Premijer liga Bjelorusija | K27 | 🏟️ | Manchester City 
@@ -521,7 +2893,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premijer liga Bjelorusija
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-hull-city-manchester-city@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Hull City - Manchester City · TBD
@@ -531,7 +2903,7 @@ LOCATION:MKM Stadium\, Hull
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-leeds-united-hull-city-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:HULL | Premijer liga Bjelorusija | K28 | ✈️ | Leeds United 🇬
@@ -540,7 +2912,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premijer liga Bjelorusija
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-leeds-united-hull-city@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Leeds United - Hull City · TBD
@@ -550,7 +2922,7 @@ LOCATION:Elland Road\, Leeds
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-aston-villa-hull-city-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:HULL | Premijer liga Bjelorusija | K29 | ✈️ | Aston Villa 🇬
@@ -559,7 +2931,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premijer liga Bjelorusija
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-aston-villa-hull-city@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Aston Villa - Hull City · TBD
@@ -569,7 +2941,7 @@ LOCATION:Villa Park\, Birmingham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-hull-city-chelsea-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:HULL | Premijer liga Bjelorusija | K30 | 🏟️ | Chelsea 🇬🇧
@@ -577,7 +2949,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premijer liga Bjelorusija
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-hull-city-chelsea@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Hull City - Chelsea · TBD
@@ -587,7 +2959,7 @@ LOCATION:MKM Stadium\, Hull
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-manchester-united-hull-city-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:HULL | Premijer liga Bjelorusija | K31 | ✈️ | Manchester United
@@ -596,7 +2968,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premijer liga Bjelorusija
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-manchester-united-hull-city@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Manchester United - Hull City · TBD
@@ -606,7 +2978,7 @@ LOCATION:Old Trafford\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-tottenham-hotspur-hull-city-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:HULL | Premijer liga Bjelorusija | K33 | ✈️ | Tottenham Hotspur
@@ -615,7 +2987,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premijer liga Bjelorusija
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-tottenham-hotspur-hull-city@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Tottenham Hotspur - Hull City · TBD
@@ -625,7 +2997,7 @@ LOCATION:Tottenham Hotspur Stadium\, Tottenham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-hull-city-coventry-city-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:HULL | Premijer liga Bjelorusija | K32 | 🏟️ | Coventry City 
@@ -634,7 +3006,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premijer liga Bjelorusija
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-hull-city-coventry-city@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Hull City - Coventry City · TBD
@@ -644,7 +3016,7 @@ LOCATION:MKM Stadium\, Hull
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-hull-city-afc-bournemouth-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:HULL | Premijer liga Bjelorusija | K34 | 🏟️ | AFC Bournemouth 
@@ -653,7 +3025,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premijer liga Bjelorusija
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-hull-city-afc-bournemouth@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Hull City - AFC Bournemouth · TBD
@@ -663,7 +3035,7 @@ LOCATION:MKM Stadium\, Hull
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-everton-hull-city-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:HULL | Premijer liga Bjelorusija | K35 | ✈️ | Everton 🇬🇧
@@ -671,7 +3043,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premijer liga Bjelorusija
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-everton-hull-city@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Everton - Hull City · TBD
@@ -681,7 +3053,7 @@ LOCATION:Hill Dickinson Stadium\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-hull-city-fulham-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:HULL | Premijer liga Bjelorusija | K36 | 🏟️ | Fulham 🇬🇧
@@ -689,7 +3061,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premijer liga Bjelorusija
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-hull-city-fulham@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Hull City - Fulham · TBD
@@ -699,7 +3071,7 @@ LOCATION:MKM Stadium\, Hull
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-brentford-fc-hull-city-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:HULL | Premijer liga Bjelorusija | K37 | ✈️ | Brentford FC 🇬
@@ -708,7 +3080,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premijer liga Bjelorusija
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-brentford-fc-hull-city@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Brentford FC - Hull City · TBD
@@ -718,7 +3090,7 @@ LOCATION:Gtech Community Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-hull-city-newcastle-united-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:HULL | Premijer liga Bjelorusija | K38 | 🏟️ | Newcastle United
@@ -727,7 +3099,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premijer liga Bjelorusija
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-hull-city-newcastle-united@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:Hull City - Newcastle United · TBD

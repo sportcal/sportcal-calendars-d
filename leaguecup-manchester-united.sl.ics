@@ -7,8 +7,857 @@ X-WR-CALNAME:Manchester United · Ligovski pokal
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:leaguecup-20110920-leeds-united-manchester-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110920
+DTEND;VALUE=DATE:20110921
+SUMMARY:UNITED | Ligovski pokal | Tretji krog | ✈️ | Leeds United 🇬
+ 🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Ligovski pokal\nStadion: Ell
+ and Road\, Leeds
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20110920-leeds-united-manchester-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110920T184500Z
+DTEND:20110920T203000Z
+SUMMARY:Leeds United 0-3 Manchester United
+DESCRIPTION:Ligovski pokal
+LOCATION:Elland Road\, Leeds
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20111025-aldershot-town-manchester-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111025
+DTEND;VALUE=DATE:20111026
+SUMMARY:UNITED | Ligovski pokal | Četrti krog | ✈️ | Aldershot Town 
+ 🇬🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Ligovski pokal\nStadion: EBB
+  Stadium\, Aldershot
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20111025-aldershot-town-manchester-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111025T184500Z
+DTEND:20111025T203000Z
+SUMMARY:Aldershot Town 0-3 Manchester United
+DESCRIPTION:Ligovski pokal
+LOCATION:EBB Stadium\, Aldershot
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20111130-manchester-united-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111130
+DTEND;VALUE=DATE:20111201
+SUMMARY:UNITED | Ligovski pokal | Četrtfinala | 🏟️ | Crystal Palace 
+ 🇬🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Ligovski pokal\nStadion: Old
+  Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20111130-manchester-united-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111130T194500Z
+DTEND:20111130T213000Z
+SUMMARY:Manchester United 1-2 Crystal Palace
+DESCRIPTION:Ligovski pokal
+LOCATION:Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20120926-manchester-united-newcastle-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120926
+DTEND;VALUE=DATE:20120927
+SUMMARY:UNITED | Ligovski pokal | Tretji krog | 🏟️ | Newcastle United 
+ 🇬🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Ligovski pokal\nStadion: Old
+  Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20120926-manchester-united-newcastle-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120926T184500Z
+DTEND:20120926T203000Z
+SUMMARY:Manchester United 2-1 Newcastle United
+DESCRIPTION:Ligovski pokal
+LOCATION:Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20121031-chelsea-manchester-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121031
+DTEND;VALUE=DATE:20121101
+SUMMARY:UNITED | Ligovski pokal | Četrti krog | ✈️ | Chelsea 🇬🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Ligovski pokal\nStadion: Sta
+ mford Bridge\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20121031-chelsea-manchester-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121031T194500Z
+DTEND:20121031T213000Z
+SUMMARY:Chelsea 5-4 Manchester United
+DESCRIPTION:Ligovski pokal
+LOCATION:Stamford Bridge\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20130925-manchester-united-liverpool-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:UNITED | Ligovski pokal | Tretji krog | 🏟️ | Liverpool 🇬
+ 🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Ligovski pokal\nStadion: Old
+  Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20130925-manchester-united-liverpool@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130925T184500Z
+DTEND:20130925T203000Z
+SUMMARY:Manchester United 1-0 Liverpool
+DESCRIPTION:Ligovski pokal
+LOCATION:Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20131029-manchester-united-norwich-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131029
+DTEND;VALUE=DATE:20131030
+SUMMARY:UNITED | Ligovski pokal | Četrti krog | 🏟️ | Norwich City 
+ 🇬🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Ligovski pokal\nStadion: Old
+  Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20131029-manchester-united-norwich-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131029T194500Z
+DTEND:20131029T213000Z
+SUMMARY:Manchester United 4-0 Norwich City
+DESCRIPTION:Ligovski pokal
+LOCATION:Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20131218-stoke-city-manchester-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131218
+DTEND;VALUE=DATE:20131219
+SUMMARY:UNITED | Ligovski pokal | Četrtfinala | ✈️ | Stoke City 🇬
+ 🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Ligovski pokal\nStadion: Bri
+ tannia Stadium\, Stoke-on-Trent
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20131218-stoke-city-manchester-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131218T194500Z
+DTEND:20131218T213000Z
+SUMMARY:Stoke City 0-2 Manchester United
+DESCRIPTION:Ligovski pokal
+LOCATION:Britannia Stadium\, Stoke-on-Trent
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20140107-sunderland-manchester-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140107
+DTEND;VALUE=DATE:20140108
+SUMMARY:UNITED | Ligovski pokal | Polfinala - Prva tekma | ✈️ | Sunderl
+ and 🇬🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Ligovski pokal\nStadion: Sta
+ dium of Light\, Sunderland
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20140107-sunderland-manchester-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140107T194500Z
+DTEND:20140107T213000Z
+SUMMARY:Sunderland 2-1 Manchester United
+DESCRIPTION:Ligovski pokal
+LOCATION:Stadium of Light\, Sunderland
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20140122-manchester-united-sunderland-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140122
+DTEND;VALUE=DATE:20140123
+SUMMARY:UNITED | Ligovski pokal | Polfinala - Povratna tekma | 🏟️ | Su
+ nderland 🇬🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Ligovski pokal\nStadion: Old
+  Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20140122-manchester-united-sunderland@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140122T194500Z
+DTEND:20140122T213000Z
+SUMMARY:Manchester United 2-1 Sunderland
+DESCRIPTION:Ligovski pokal
+LOCATION:Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20140826-milton-keynes-dons-manchester-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140826
+DTEND;VALUE=DATE:20140827
+SUMMARY:UNITED | Ligovski pokal | Drugi krog | ✈️ | Milton Keynes Dons 
+ 🇬🇧
+DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Ligovski pokal\nStadion: Sta
+ dium mk\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20140826-milton-keynes-dons-manchester-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140826T190000Z
+DTEND:20140826T204500Z
+SUMMARY:Milton Keynes Dons 4-0 Manchester United
+DESCRIPTION:Ligovski pokal
+LOCATION:Stadium mk\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20150923-manchester-united-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150923
+DTEND;VALUE=DATE:20150924
+SUMMARY:UNITED | Ligovski pokal | Tretji krog | 🏟️ | Ipswich Town 🇬
+ 🇧
+DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Ligovski pokal\nStadion: Old
+  Trafford\, Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20150923-manchester-united-ipswich-town@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150923T190000Z
+DTEND:20150923T204500Z
+SUMMARY:Manchester United 3-0 Ipswich Town
+DESCRIPTION:Ligovski pokal
+LOCATION:Old Trafford\, Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20151028-manchester-united-middlesbrough-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151028
+DTEND;VALUE=DATE:20151029
+SUMMARY:UNITED | Ligovski pokal | Četrti krog | 🏟️ | Middlesbrough 
+ 🇬🇧
+DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Ligovski pokal\nStadion: Old
+  Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20151028-manchester-united-middlesbrough@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151028T200000Z
+DTEND:20151028T214500Z
+SUMMARY:Manchester United 0-0 Middlesbrough
+DESCRIPTION:Ligovski pokal\nMiddlesbrough won 3–1 on penalties.
+LOCATION:Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20160921-northampton-town-manchester-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:UNITED | Ligovski pokal | Tretji krog | ✈️ | Northampton Town 
+ 🇬🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Ligovski pokal\nStadion: Six
+ fields Stadium\, Northampton
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20160921-northampton-town-manchester-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160921T184500Z
+DTEND:20160921T203000Z
+SUMMARY:Northampton Town 1-3 Manchester United
+DESCRIPTION:Ligovski pokal
+LOCATION:Sixfields Stadium\, Northampton
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20161026-manchester-united-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161026
+DTEND;VALUE=DATE:20161027
+SUMMARY:UNITED | Ligovski pokal | Četrti krog | 🏟️ | Manchester City 
+ 🇬🇧
+DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Ligovski pokal\nStadion: Old
+  Trafford\, Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20161026-manchester-united-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161026T190000Z
+DTEND:20161026T204500Z
+SUMMARY:Manchester United 1-0 Manchester City
+DESCRIPTION:Ligovski pokal
+LOCATION:Old Trafford\, Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20161130-manchester-united-west-ham-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161130
+DTEND;VALUE=DATE:20161201
+SUMMARY:UNITED | Ligovski pokal | Četrtfinala | 🏟️ | West Ham United 
+ 🇬🇧
+DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Ligovski pokal\nStadion: Old
+  Trafford\, Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20161130-manchester-united-west-ham-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161130T200000Z
+DTEND:20161130T214500Z
+SUMMARY:Manchester United 4-1 West Ham United
+DESCRIPTION:Ligovski pokal
+LOCATION:Old Trafford\, Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20170110-manchester-united-hull-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170110
+DTEND;VALUE=DATE:20170111
+SUMMARY:UNITED | Ligovski pokal | Polfinala - Prva tekma | 🏟️ | Hull C
+ ity 🇬🇧
+DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Ligovski pokal\nStadion: Old
+  Trafford\, Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20170110-manchester-united-hull-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170110T200000Z
+DTEND:20170110T214500Z
+SUMMARY:Manchester United 2-0 Hull City
+DESCRIPTION:Ligovski pokal
+LOCATION:Old Trafford\, Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20170126-hull-city-manchester-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170126
+DTEND;VALUE=DATE:20170127
+SUMMARY:UNITED | Ligovski pokal | Polfinala - Povratna tekma | ✈️ | Hul
+ l City 🇬🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Ligovski pokal\nStadion: KCO
+ M Stadium\, Kingston upon Hull
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20170126-hull-city-manchester-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170126T194500Z
+DTEND:20170126T213000Z
+SUMMARY:Hull City 2-1 Manchester United
+DESCRIPTION:Ligovski pokal
+LOCATION:KCOM Stadium\, Kingston upon Hull
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20170226-manchester-united-southampton-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170226
+DTEND;VALUE=DATE:20170227
+SUMMARY:UNITED | Ligovski pokal | Finale | 🏟️ | Southampton 🇬🇧
+DESCRIPTION:Začetek: 17:30 (Europe/Madrid) · Ligovski pokal\nStadion: Wem
+ bley Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20170226-manchester-united-southampton@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170226T163000Z
+DTEND:20170226T181500Z
+SUMMARY:Manchester United 3-2 Southampton
+DESCRIPTION:Ligovski pokal
+LOCATION:Wembley Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20170920-manchester-united-burton-albion-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:UNITED | Ligovski pokal | Tretji krog | 🏟️ | Burton Albion 
+ 🇬🇧
+DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Ligovski pokal\nStadion: Old
+  Trafford\, Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20170920-manchester-united-burton-albion@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170920T190000Z
+DTEND:20170920T204500Z
+SUMMARY:Manchester United 4-1 Burton Albion
+DESCRIPTION:Ligovski pokal
+LOCATION:Old Trafford\, Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20171024-swansea-city-manchester-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171024
+DTEND;VALUE=DATE:20171025
+SUMMARY:UNITED | Ligovski pokal | Četrti krog | ✈️ | Swansea City 🇬
+ 🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Ligovski pokal\nStadion: Lib
+ erty Stadium\, Swansea
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20171024-swansea-city-manchester-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171024T184500Z
+DTEND:20171024T203000Z
+SUMMARY:Swansea City 0-2 Manchester United
+DESCRIPTION:Ligovski pokal
+LOCATION:Liberty Stadium\, Swansea
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20171220-bristol-city-manchester-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171220
+DTEND;VALUE=DATE:20171221
+SUMMARY:UNITED | Ligovski pokal | Četrtfinala | ✈️ | Bristol City FC 
+ 🇬🇧
+DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Ligovski pokal\nStadion: Ash
+ ton Gate\, Bristol
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20171220-bristol-city-manchester-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171220T200000Z
+DTEND:20171220T214500Z
+SUMMARY:Bristol City FC 2-1 Manchester United
+DESCRIPTION:Ligovski pokal
+LOCATION:Ashton Gate\, Bristol
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20180925-manchester-united-derby-county-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:UNITED | Ligovski pokal | Tretji krog | 🏟️ | Derby County 🇬
+ 🇧
+DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Ligovski pokal\nStadion: Old
+  Trafford\, Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20180925-manchester-united-derby-county@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180925T190000Z
+DTEND:20180925T204500Z
+SUMMARY:Manchester United 2-2 Derby County
+DESCRIPTION:Ligovski pokal\nDerby County won 8–7 on penalties.
+LOCATION:Old Trafford\, Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20190925-manchester-united-rochdale-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190925
+DTEND;VALUE=DATE:20190926
+SUMMARY:UNITED | Ligovski pokal | Tretji krog | 🏟️ | Rochdale 🇬🇧
+DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Ligovski pokal\nStadion: Old
+  Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20190925-manchester-united-rochdale@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190925T190000Z
+DTEND:20190925T204500Z
+SUMMARY:Manchester United 1-1 Rochdale
+DESCRIPTION:Ligovski pokal\nManchester United won 5–3 on penalties.
+LOCATION:Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20191030-chelsea-manchester-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191030
+DTEND;VALUE=DATE:20191031
+SUMMARY:UNITED | Ligovski pokal | Četrti krog | ✈️ | Chelsea 🇬🇧
+DESCRIPTION:Začetek: 21:05 (Europe/Madrid) · Ligovski pokal\nStadion: Sta
+ mford Bridge\, Fulham\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20191030-chelsea-manchester-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191030T200500Z
+DTEND:20191030T215000Z
+SUMMARY:Chelsea 1-2 Manchester United
+DESCRIPTION:Ligovski pokal
+LOCATION:Stamford Bridge\, Fulham\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20191218-manchester-united-colchester-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191218
+DTEND;VALUE=DATE:20191219
+SUMMARY:UNITED | Ligovski pokal | Četrtfinala | 🏟️ | Colchester Unite
+ d 🇬🇧
+DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Ligovski pokal\nStadion: Old
+  Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20191218-manchester-united-colchester-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191218T200000Z
+DTEND:20191218T214500Z
+SUMMARY:Manchester United 3-0 Colchester United
+DESCRIPTION:Ligovski pokal
+LOCATION:Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20200107-manchester-united-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200107
+DTEND;VALUE=DATE:20200108
+SUMMARY:UNITED | Ligovski pokal | Polfinala | 🏟️ | Manchester City 
+ 🇬🇧
+DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Ligovski pokal\nStadion: Old
+  Trafford\, Greater Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20200107-manchester-united-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200107T200000Z
+DTEND:20200107T214500Z
+SUMMARY:Manchester United 1-3 Manchester City
+DESCRIPTION:Ligovski pokal
+LOCATION:Old Trafford\, Greater Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20200129-manchester-city-manchester-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200129
+DTEND;VALUE=DATE:20200130
+SUMMARY:UNITED | Ligovski pokal | Polfinala | ✈️ | Manchester City 🇬
+ 🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Ligovski pokal\nStadion: Cit
+ y of Manchester Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20200129-manchester-city-manchester-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200129T194500Z
+DTEND:20200129T213000Z
+SUMMARY:Manchester City 0-1 Manchester United
+DESCRIPTION:Ligovski pokal
+LOCATION:City of Manchester Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20200922-luton-town-manchester-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200922
+DTEND;VALUE=DATE:20200923
+SUMMARY:UNITED | Ligovski pokal | Tretji krog | ✈️ | Luton Town 🇬
+ 🇧
+DESCRIPTION:Začetek: 21:15 (Europe/Madrid) · Ligovski pokal\nStadion: Ken
+ ilworth Road\, Luton
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20200922-luton-town-manchester-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200922T191500Z
+DTEND:20200922T210000Z
+SUMMARY:Luton Town 0-3 Manchester United
+DESCRIPTION:Ligovski pokal
+LOCATION:Kenilworth Road\, Luton
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20200930-brighton-hove-albion-manchester-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200930
+DTEND;VALUE=DATE:20201001
+SUMMARY:UNITED | Ligovski pokal | Četrti krog | ✈️ | Brighton & Hove A
+ lbion FC 🇬🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Ligovski pokal\nStadion: Fal
+ mer Stadium\, Brighton
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20200930-brighton-hove-albion-manchester-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200930T184500Z
+DTEND:20200930T203000Z
+SUMMARY:Brighton & Hove Albion FC 0-3 Manchester United
+DESCRIPTION:Ligovski pokal
+LOCATION:Falmer Stadium\, Brighton
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20201223-everton-manchester-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201223
+DTEND;VALUE=DATE:20201224
+SUMMARY:UNITED | Ligovski pokal | Četrtfinala | ✈️ | Everton 🇬🇧
+DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Ligovski pokal\nStadion: Goo
+ dison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20201223-everton-manchester-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201223T200000Z
+DTEND:20201223T214500Z
+SUMMARY:Everton 0-2 Manchester United
+DESCRIPTION:Ligovski pokal
+LOCATION:Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20210106-manchester-united-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210106
+DTEND;VALUE=DATE:20210107
+SUMMARY:UNITED | Ligovski pokal | Polfinala | 🏟️ | Manchester City 
+ 🇬🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Ligovski pokal\nStadion: Old
+  Trafford\, Trafford\, Greater Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20210106-manchester-united-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210106T194500Z
+DTEND:20210106T213000Z
+SUMMARY:Manchester United 0-2 Manchester City
+DESCRIPTION:Ligovski pokal
+LOCATION:Old Trafford\, Trafford\, Greater Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20210922-manchester-united-west-ham-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210922
+DTEND;VALUE=DATE:20210923
+SUMMARY:UNITED | Ligovski pokal | Tretji krog | 🏟️ | West Ham United 
+ 🇬🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Ligovski pokal\nStadion: Old
+  Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20210922-manchester-united-west-ham-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210922T184500Z
+DTEND:20210922T203000Z
+SUMMARY:Manchester United 0-1 West Ham United
+DESCRIPTION:Ligovski pokal
+LOCATION:Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20221110-manchester-united-aston-villa-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221110
+DTEND;VALUE=DATE:20221111
+SUMMARY:UNITED | Ligovski pokal | Tretji krog | 🏟️ | Aston Villa 🇬
+ 🇧
+DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Ligovski pokal\nStadion: Old
+  Trafford\, Trafford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20221110-manchester-united-aston-villa@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221110T200000Z
+DTEND:20221110T214500Z
+SUMMARY:Manchester United 4-2 Aston Villa
+DESCRIPTION:Ligovski pokal
+LOCATION:Old Trafford\, Trafford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20221221-manchester-united-burnley-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221221
+DTEND;VALUE=DATE:20221222
+SUMMARY:UNITED | Ligovski pokal | Četrti krog | 🏟️ | Burnley FC 🇬
+ 🇧
+DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Ligovski pokal\nStadion: Old
+  Trafford\, Trafford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20221221-manchester-united-burnley@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221221T200000Z
+DTEND:20221221T214500Z
+SUMMARY:Manchester United 2-0 Burnley FC
+DESCRIPTION:Ligovski pokal
+LOCATION:Old Trafford\, Trafford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230110-manchester-united-charlton-athletic-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230110
+DTEND;VALUE=DATE:20230111
+SUMMARY:UNITED | Ligovski pokal | Četrtfinala | 🏟️ | Charlton Athleti
+ c 🇬🇧
+DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Ligovski pokal\nStadion: Old
+  Trafford\, Trafford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230110-manchester-united-charlton-athletic@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230110T200000Z
+DTEND:20230110T214500Z
+SUMMARY:Manchester United 3-0 Charlton Athletic
+DESCRIPTION:Ligovski pokal
+LOCATION:Old Trafford\, Trafford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230125-nottingham-forest-manchester-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230125
+DTEND;VALUE=DATE:20230126
+SUMMARY:UNITED | Ligovski pokal | Polfinala | ✈️ | Nottingham Forest 
+ 🇬🇧
+DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Ligovski pokal\nStadion: Cit
+ y Ground\, West Bridgford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230125-nottingham-forest-manchester-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230125T200000Z
+DTEND:20230125T214500Z
+SUMMARY:Nottingham Forest 0-3 Manchester United
+DESCRIPTION:Ligovski pokal
+LOCATION:City Ground\, West Bridgford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230201-manchester-united-nottingham-forest-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230201
+DTEND;VALUE=DATE:20230202
+SUMMARY:UNITED | Ligovski pokal | Polfinala | 🏟️ | Nottingham Forest 
+ 🇬🇧
+DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Ligovski pokal\nStadion: Old
+  Trafford\, Trafford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230201-manchester-united-nottingham-forest@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230201T200000Z
+DTEND:20230201T214500Z
+SUMMARY:Manchester United 2-0 Nottingham Forest
+DESCRIPTION:Ligovski pokal
+LOCATION:Old Trafford\, Trafford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230226-manchester-united-newcastle-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230226
+DTEND;VALUE=DATE:20230227
+SUMMARY:UNITED | Ligovski pokal | Finale | 🏟️ | Newcastle United 🇬
+ 🇧
+DESCRIPTION:Začetek: 17:30 (Europe/Madrid) · Ligovski pokal\nStadion: Wem
+ bley Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230226-manchester-united-newcastle-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230226T163000Z
+DTEND:20230226T181500Z
+SUMMARY:Manchester United 2-0 Newcastle United
+DESCRIPTION:Ligovski pokal
+LOCATION:Wembley Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230926-manchester-united-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230926
+DTEND;VALUE=DATE:20230927
+SUMMARY:UNITED | Ligovski pokal | Tretji krog | 🏟️ | Crystal Palace 
+ 🇬🇧
+DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Ligovski pokal\nStadion: Old
+  Trafford\, Trafford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230926-manchester-united-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230926T190000Z
+DTEND:20230926T204500Z
+SUMMARY:Manchester United 3-0 Crystal Palace
+DESCRIPTION:Ligovski pokal
+LOCATION:Old Trafford\, Trafford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20231101-manchester-united-newcastle-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:UNITED | Ligovski pokal | Četrti krog | 🏟️ | Newcastle United
+  🇬🇧
+DESCRIPTION:Začetek: 21:15 (Europe/Madrid) · Ligovski pokal\nStadion: Old
+  Trafford\, Trafford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20231101-manchester-united-newcastle-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231101T201500Z
+DTEND:20231101T220000Z
+SUMMARY:Manchester United 0-3 Newcastle United
+DESCRIPTION:Ligovski pokal
+LOCATION:Old Trafford\, Trafford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20240917-manchester-united-barnsley-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240917
+DTEND;VALUE=DATE:20240918
+SUMMARY:UNITED | Ligovski pokal | Tretji krog | 🏟️ | Barnsley 🇬🇧
+DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Ligovski pokal\nStadion: Old
+  Trafford\, Trafford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20240917-manchester-united-barnsley@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240917T190000Z
+DTEND:20240917T204500Z
+SUMMARY:Manchester United 7-0 Barnsley
+DESCRIPTION:Ligovski pokal
+LOCATION:Old Trafford\, Trafford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20241030-manchester-united-leicester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:UNITED | Ligovski pokal | Četrti krog | 🏟️ | Leicester City 
+ 🇬🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Ligovski pokal\nStadion: Old
+  Trafford\, Trafford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20241030-manchester-united-leicester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241030T194500Z
+DTEND:20241030T213000Z
+SUMMARY:Manchester United 5-2 Leicester City
+DESCRIPTION:Ligovski pokal
+LOCATION:Old Trafford\, Trafford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20241219-tottenham-hotspur-manchester-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241219
+DTEND;VALUE=DATE:20241220
+SUMMARY:UNITED | Ligovski pokal | Četrtfinala | ✈️ | Tottenham Hotspur
+  🇬🇧
+DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Ligovski pokal\nStadion: Tot
+ tenham Hotspur Stadium\, Tottenham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20241219-tottenham-hotspur-manchester-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241219T200000Z
+DTEND:20241219T214500Z
+SUMMARY:Tottenham Hotspur 4-3 Manchester United
+DESCRIPTION:Ligovski pokal
+LOCATION:Tottenham Hotspur Stadium\, Tottenham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250827-grimsby-town-manchester-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250827
+DTEND;VALUE=DATE:20250828
+SUMMARY:UNITED | Ligovski pokal | Drugi krog - Severna sekcija | ✈️ | G
+ rimsby Town 🇬🇧
+DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Ligovski pokal\nStadion: Blu
+ ndell Park\, Cleethorpes
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250827-grimsby-town-manchester-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250827T190000Z
+DTEND:20250827T204500Z
+SUMMARY:Grimsby Town 2-2 Manchester United
+DESCRIPTION:Ligovski pokal\nGrimsby Town won 12–11 on penalties.
+LOCATION:Blundell Park\, Cleethorpes
+END:VEVENT
+BEGIN:VEVENT
 UID:leaguecup-20260916-manchester-united-brighton-hove-albion-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:UNITED | Ligovski pokal | Tretji krog | 🏟️ | Brighton & Hove A
@@ -18,7 +867,7 @@ DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Ligovski pokal\nStadion: Old
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260916-manchester-united-brighton-hove-albion@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260916T190000Z
 DTEND:20260916T204500Z
 SUMMARY:Manchester United 2-3 Brighton & Hove Albion FC

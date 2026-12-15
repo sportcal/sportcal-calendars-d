@@ -1,0 +1,148 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:1. FC Heidenheim · Liga konferencije
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:conference-20241003-1-fc-heidenheim-olimpija-ljubljana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241003
+DTEND;VALUE=DATE:20241004
+SUMMARY:1. FC HEIDENHEIM | Liga konferencije | K1 | 🏟️ | Olimpija Ljub
+ ljana
+DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Liga konferencije
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241003-1-fc-heidenheim-olimpija-ljubljana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241003T164500Z
+DTEND:20241003T183000Z
+SUMMARY:1. FC Heidenheim 2-1 Olimpija Ljubljana
+DESCRIPTION:UEFA Liga konferencije
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241024-pafos-1-fc-heidenheim-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241024
+DTEND;VALUE=DATE:20241025
+SUMMARY:1. FC HEIDENHEIM | Liga konferencije | K2 | ✈️ | Pafos 🇨🇾
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga konferencije\nStad
+ ion: Stelios Kyriakides Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241024-pafos-1-fc-heidenheim@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241024T190000Z
+DTEND:20241024T204500Z
+SUMMARY:Pafos 0-1 1. FC Heidenheim
+DESCRIPTION:UEFA Liga konferencije
+LOCATION:Stelios Kyriakides Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241107-heart-of-midlothian-1-fc-heidenheim-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241107
+DTEND;VALUE=DATE:20241108
+SUMMARY:1. FC HEIDENHEIM | Liga konferencije | K3 | ✈️ | Heart of Midlo
+ thian 🇬🇧
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga konferencije\nStad
+ ion: Tynecastle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241107-heart-of-midlothian-1-fc-heidenheim@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241107T200000Z
+DTEND:20241107T214500Z
+SUMMARY:Heart of Midlothian 0-2 1. FC Heidenheim
+DESCRIPTION:UEFA Liga konferencije
+LOCATION:Tynecastle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241128-1-fc-heidenheim-chelsea-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241128
+DTEND;VALUE=DATE:20241129
+SUMMARY:1. FC HEIDENHEIM | Liga konferencije | K4 | 🏟️ | Chelsea
+DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Liga konferencije
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241128-1-fc-heidenheim-chelsea@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241128T174500Z
+DTEND:20241128T193000Z
+SUMMARY:1. FC Heidenheim 0-2 Chelsea
+DESCRIPTION:UEFA Liga konferencije
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241212-istanbul-basaksehir-1-fc-heidenheim-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241212
+DTEND;VALUE=DATE:20241213
+SUMMARY:1. FC HEIDENHEIM | Liga konferencije | K5 | ✈️ | İstanbul Baş
+ akşehir
+DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Liga konferencije
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241212-istanbul-basaksehir-1-fc-heidenheim@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241212T174500Z
+DTEND:20241212T193000Z
+SUMMARY:İstanbul Başakşehir 3-1 1. FC Heidenheim
+DESCRIPTION:UEFA Liga konferencije
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241219-1-fc-heidenheim-st-gallen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241219
+DTEND;VALUE=DATE:20241220
+SUMMARY:1. FC HEIDENHEIM | Liga konferencije | K6 | 🏟️ | St. Gallen
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga konferencije
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241219-1-fc-heidenheim-st-gallen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241219T200000Z
+DTEND:20241219T214500Z
+SUMMARY:1. FC Heidenheim 1-1 St. Gallen
+DESCRIPTION:UEFA Liga konferencije
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250213-fc-kopenhagen-1-fc-heidenheim-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250213
+DTEND;VALUE=DATE:20250214
+SUMMARY:1. FC HEIDENHEIM | Liga konferencije | Plej-of | ✈️ | FC Kopenh
+ agen 🇩🇰
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga konferencije\nStad
+ ion: Parken Stadium\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250213-fc-kopenhagen-1-fc-heidenheim@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250213T200000Z
+DTEND:20250213T214500Z
+SUMMARY:FC Kopenhagen 1-2 1. FC Heidenheim
+DESCRIPTION:UEFA Liga konferencije
+LOCATION:Parken Stadium\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250220-1-fc-heidenheim-fc-kopenhagen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250220
+DTEND;VALUE=DATE:20250221
+SUMMARY:1. FC HEIDENHEIM | Liga konferencije | Plej-of | 🏟️ | FC Kopen
+ hagen 🇩🇰
+DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Liga konferencije
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250220-1-fc-heidenheim-fc-kopenhagen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250220T174500Z
+DTEND:20250220T193000Z
+SUMMARY:1. FC Heidenheim 1-3 FC Kopenhagen
+DESCRIPTION:UEFA Liga konferencije
+END:VEVENT
+END:VCALENDAR

@@ -4,12 +4,456 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Shamrock Rovers · Totes les competicions
-X-WR-CALDESC:Totes les competicions: FAI Cup\, LOI Premier\, President's Cu
- p.
-X-SPORTCAL-COMBINED:faicup,irelandprem,presidentscup
+X-WR-CALDESC:Totes les competicions: Conference League\, Europa League\, FA
+ I Cup\, LOI Premier\, President's Cup.
+X-SPORTCAL-COMBINED:conference,europa,faicup,irelandprem,presidentscup
+BEGIN:VEVENT
+UID:europa-20110915-shamrock-rovers-rubin-kazan-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110915
+DTEND;VALUE=DATE:20110916
+SUMMARY:SHAMROCK | Európska liga | K1 | 🏟️ | Rubin Kazan
+DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Tallaght Stadium\, Tallaght
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110915-shamrock-rovers-rubin-kazan@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110915T170000Z
+DTEND:20110915T184500Z
+SUMMARY:Shamrock Rovers 0-3 Rubin Kazan
+DESCRIPTION:Európska liga UEFA
+LOCATION:Tallaght Stadium\, Tallaght
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110929-tottenham-hotspur-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110929
+DTEND;VALUE=DATE:20110930
+SUMMARY:SHAMROCK | Európska liga | K2 | ✈️ | Tottenham Hotspur
+DESCRIPTION:Začiatok: 21:05 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: White Hart Lane\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110929-tottenham-hotspur-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110929T190500Z
+DTEND:20110929T205000Z
+SUMMARY:Tottenham Hotspur 3-1 Shamrock Rovers
+DESCRIPTION:Európska liga UEFA
+LOCATION:White Hart Lane\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111020-paok-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111020
+DTEND;VALUE=DATE:20111021
+SUMMARY:SHAMROCK | Európska liga | K3 | ✈️ | PAOK 🇬🇷
+DESCRIPTION:Začiatok: 21:05 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111020-paok-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111020T190500Z
+DTEND:20111020T205000Z
+SUMMARY:PAOK 2-1 Shamrock Rovers
+DESCRIPTION:Európska liga UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111103-shamrock-rovers-paok-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111103
+DTEND;VALUE=DATE:20111104
+SUMMARY:SHAMROCK | Európska liga | K4 | 🏟️ | PAOK 🇬🇷
+DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Tallaght Stadium\, Tallaght
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111103-shamrock-rovers-paok@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111103T180000Z
+DTEND:20111103T194500Z
+SUMMARY:Shamrock Rovers 1-3 PAOK
+DESCRIPTION:Európska liga UEFA
+LOCATION:Tallaght Stadium\, Tallaght
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111130-rubin-kazan-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111130
+DTEND;VALUE=DATE:20111201
+SUMMARY:SHAMROCK | Európska liga | K5 | ✈️ | Rubin Kazan
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Central Stadium\, Kazan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111130-rubin-kazan-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111130T170000Z
+DTEND:20111130T184500Z
+SUMMARY:Rubin Kazan 4-1 Shamrock Rovers
+DESCRIPTION:Európska liga UEFA
+LOCATION:Central Stadium\, Kazan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111215-shamrock-rovers-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111215
+DTEND;VALUE=DATE:20111216
+SUMMARY:SHAMROCK | Európska liga | K6 | 🏟️ | Tottenham Hotspur
+DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Tallaght Stadium\, Tallaght
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111215-shamrock-rovers-tottenham-hotspur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111215T180000Z
+DTEND:20111215T194500Z
+SUMMARY:Shamrock Rovers 0-4 Tottenham Hotspur
+DESCRIPTION:Európska liga UEFA
+LOCATION:Tallaght Stadium\, Tallaght
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20220908-shamrock-rovers-djurgarden-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220908
+DTEND;VALUE=DATE:20220909
+SUMMARY:SHAMROCK | Konferenčná liga | K1 | 🏟️ | Djurgården
+DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Konferenčná liga UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20220908-shamrock-rovers-djurgarden@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220908T190000Z
+DTEND:20220908T204500Z
+SUMMARY:Shamrock Rovers 0-0 Djurgården
+DESCRIPTION:Konferenčná liga UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20220915-kaa-gent-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220915
+DTEND;VALUE=DATE:20220916
+SUMMARY:SHAMROCK | Konferenčná liga | K2 | ✈️ | KAA Gent 🇧🇪
+DESCRIPTION:Začiatok: 18:45 (Europe/Madrid) · Konferenčná liga UEFA\nŠ
+ tadión: Planet Group Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20220915-kaa-gent-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220915T164500Z
+DTEND:20220915T183000Z
+SUMMARY:KAA Gent 3-0 Shamrock Rovers
+DESCRIPTION:Konferenčná liga UEFA
+LOCATION:Planet Group Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221006-molde-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221006
+DTEND;VALUE=DATE:20221007
+SUMMARY:SHAMROCK | Konferenčná liga | K3 | ✈️ | Molde
+DESCRIPTION:Začiatok: 18:45 (Europe/Madrid) · Konferenčná liga UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221006-molde-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221006T164500Z
+DTEND:20221006T183000Z
+SUMMARY:Molde 3-0 Shamrock Rovers
+DESCRIPTION:Konferenčná liga UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221013-shamrock-rovers-molde-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221013
+DTEND;VALUE=DATE:20221014
+SUMMARY:SHAMROCK | Konferenčná liga | K4 | 🏟️ | Molde
+DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Konferenčná liga UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221013-shamrock-rovers-molde@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221013T190000Z
+DTEND:20221013T204500Z
+SUMMARY:Shamrock Rovers 0-2 Molde
+DESCRIPTION:Konferenčná liga UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221027-shamrock-rovers-kaa-gent-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221027
+DTEND;VALUE=DATE:20221028
+SUMMARY:SHAMROCK | Konferenčná liga | K5 | 🏟️ | KAA Gent 🇧🇪
+DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Konferenčná liga UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221027-shamrock-rovers-kaa-gent@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221027T190000Z
+DTEND:20221027T204500Z
+SUMMARY:Shamrock Rovers 1-1 KAA Gent
+DESCRIPTION:Konferenčná liga UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221103-djurgarden-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221103
+DTEND;VALUE=DATE:20221104
+SUMMARY:SHAMROCK | Konferenčná liga | K6 | ✈️ | Djurgården
+DESCRIPTION:Začiatok: 18:45 (Europe/Madrid) · Konferenčná liga UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221103-djurgarden-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221103T174500Z
+DTEND:20221103T193000Z
+SUMMARY:Djurgården 1-0 Shamrock Rovers
+DESCRIPTION:Konferenčná liga UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241003-shamrock-rovers-apoel-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241003
+DTEND;VALUE=DATE:20241004
+SUMMARY:SHAMROCK | Konferenčná liga | K1 | 🏟️ | APOEL
+DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Konferenčná liga UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241003-shamrock-rovers-apoel@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241003T190000Z
+DTEND:20241003T204500Z
+SUMMARY:Shamrock Rovers 1-1 APOEL
+DESCRIPTION:Konferenčná liga UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241024-larne-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241024
+DTEND;VALUE=DATE:20241025
+SUMMARY:SHAMROCK | Konferenčná liga | K2 | ✈️ | Larne
+DESCRIPTION:Začiatok: 18:45 (Europe/Madrid) · Konferenčná liga UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241024-larne-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241024T164500Z
+DTEND:20241024T183000Z
+SUMMARY:Larne 1-4 Shamrock Rovers
+DESCRIPTION:Konferenčná liga UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241107-shamrock-rovers-the-new-saints-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241107
+DTEND;VALUE=DATE:20241108
+SUMMARY:SHAMROCK | Konferenčná liga | K3 | 🏟️ | The New Saints
+DESCRIPTION:Začiatok: 18:45 (Europe/Madrid) · Konferenčná liga UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241107-shamrock-rovers-the-new-saints@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241107T174500Z
+DTEND:20241107T193000Z
+SUMMARY:Shamrock Rovers 2-1 The New Saints
+DESCRIPTION:Konferenčná liga UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241128-rapid-wien-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241128
+DTEND;VALUE=DATE:20241129
+SUMMARY:SHAMROCK | Konferenčná liga | K4 | ✈️ | Rapid Wien
+DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Konferenčná liga UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241128-rapid-wien-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241128T200000Z
+DTEND:20241128T214500Z
+SUMMARY:Rapid Wien 1-1 Shamrock Rovers
+DESCRIPTION:Konferenčná liga UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241212-shamrock-rovers-borac-banja-luka-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241212
+DTEND;VALUE=DATE:20241213
+SUMMARY:SHAMROCK | Konferenčná liga | K5 | 🏟️ | Borac Banja Luka 
+ 🇧🇦
+DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Konferenčná liga UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241212-shamrock-rovers-borac-banja-luka@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241212T200000Z
+DTEND:20241212T214500Z
+SUMMARY:Shamrock Rovers 3-0 Borac Banja Luka
+DESCRIPTION:Konferenčná liga UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241219-chelsea-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241219
+DTEND;VALUE=DATE:20241220
+SUMMARY:SHAMROCK | Konferenčná liga | K6 | ✈️ | Chelsea
+DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Konferenčná liga UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241219-chelsea-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241219T200000Z
+DTEND:20241219T214500Z
+SUMMARY:Chelsea 5-1 Shamrock Rovers
+DESCRIPTION:Konferenčná liga UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250213-molde-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250213
+DTEND;VALUE=DATE:20250214
+SUMMARY:SHAMROCK | Konferenčná liga | Play-off | ✈️ | Molde
+DESCRIPTION:Začiatok: 18:45 (Europe/Madrid) · Konferenčná liga UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250213-molde-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250213T174500Z
+DTEND:20250213T193000Z
+SUMMARY:Molde 0-1 Shamrock Rovers
+DESCRIPTION:Konferenčná liga UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250220-shamrock-rovers-molde-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250220
+DTEND;VALUE=DATE:20250221
+SUMMARY:SHAMROCK | Konferenčná liga | Play-off | 🏟️ | Molde
+DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Konferenčná liga UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250220-shamrock-rovers-molde@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250220T200000Z
+DTEND:20250220T214500Z
+SUMMARY:Shamrock Rovers 0-1 Molde
+DESCRIPTION:Konferenčná liga UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251002-sparta-praag-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251002
+DTEND;VALUE=DATE:20251003
+SUMMARY:SHAMROCK | Konferenčná liga | K1 | ✈️ | Sparta Praag 🇨🇿
+DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Konferenčná liga UEFA\nŠ
+ tadión: Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251002-sparta-praag-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251002T190000Z
+DTEND:20251002T204500Z
+SUMMARY:Sparta Praag 4-1 Shamrock Rovers
+DESCRIPTION:Konferenčná liga UEFA
+LOCATION:Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251023-shamrock-rovers-celje-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251023
+DTEND;VALUE=DATE:20251024
+SUMMARY:SHAMROCK | Konferenčná liga | K2 | 🏟️ | Celje 🇸🇮
+DESCRIPTION:Začiatok: 22:00 (Europe/Madrid) · Konferenčná liga UEFA\nŠ
+ tadión: Tallaght Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251023-shamrock-rovers-celje@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251023T200000Z
+DTEND:20251023T214500Z
+SUMMARY:Shamrock Rovers 0-2 Celje
+DESCRIPTION:Konferenčná liga UEFA
+LOCATION:Tallaght Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251106-aek-athene-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251106
+DTEND;VALUE=DATE:20251107
+SUMMARY:SHAMROCK | Konferenčná liga | K3 | ✈️ | AEK Athene 🇬🇷
+DESCRIPTION:Začiatok: 17:45 (Europe/Madrid) · Konferenčná liga UEFA\nŠ
+ tadión: Agia Sophia Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251106-aek-athene-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251106T164500Z
+DTEND:20251106T183000Z
+SUMMARY:AEK Athene 1-1 Shamrock Rovers
+DESCRIPTION:Konferenčná liga UEFA
+LOCATION:Agia Sophia Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251127-shamrock-rovers-shakhtar-donetsk-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251127
+DTEND;VALUE=DATE:20251128
+SUMMARY:SHAMROCK | Konferenčná liga | K4 | 🏟️ | Shakhtar Donetsk 
+ 🇺🇦
+DESCRIPTION:Začiatok: 22:00 (Europe/Madrid) · Konferenčná liga UEFA\nŠ
+ tadión: Tallaght Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251127-shamrock-rovers-shakhtar-donetsk@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251127T210000Z
+DTEND:20251127T224500Z
+SUMMARY:Shamrock Rovers 1-2 Shakhtar Donetsk
+DESCRIPTION:Konferenčná liga UEFA
+LOCATION:Tallaght Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251211-brei-ablik-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251211
+DTEND;VALUE=DATE:20251212
+SUMMARY:SHAMROCK | Konferenčná liga | K5 | ✈️ | Breiðablik
+DESCRIPTION:Začiatok: 19:45 (Europe/Madrid) · Konferenčná liga UEFA\nŠ
+ tadión: Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251211-brei-ablik-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251211T184500Z
+DTEND:20251211T203000Z
+SUMMARY:Breiðablik 3-1 Shamrock Rovers
+DESCRIPTION:Konferenčná liga UEFA
+LOCATION:Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251218-shamrock-rovers-amrun-spartans-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251218
+DTEND;VALUE=DATE:20251219
+SUMMARY:SHAMROCK | Konferenčná liga | K6 | 🏟️ | Ħamrun Spartans
+DESCRIPTION:Začiatok: 22:00 (Europe/Madrid) · Konferenčná liga UEFA\nŠ
+ tadión: Tallaght Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251218-shamrock-rovers-amrun-spartans@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251218T210000Z
+DTEND:20251218T224500Z
+SUMMARY:Shamrock Rovers 3-1 Ħamrun Spartans
+DESCRIPTION:Konferenčná liga UEFA
+LOCATION:Tallaght Stadium\, Dublin
+END:VEVENT
 BEGIN:VEVENT
 UID:presidentscup-20260131-shamrock-rovers-derry-city-dia@sportcal
-DTSTAMP:20261212T025214Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260131
 DTEND;VALUE=DATE:20260201
 SUMMARY:SHAMROCK | Superpohár Írsko | Finále | 🏟️ | Derry City 🇮
@@ -19,7 +463,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Superpohár Írsko\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:presidentscup-20260131-shamrock-rovers-derry-city@sportcal
-DTSTAMP:20261212T025214Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260131T170000Z
 DTEND:20260131T184500Z
 SUMMARY:Shamrock Rovers 0-1 Derry City
@@ -28,7 +472,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260220-shamrock-rovers-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260220
 DTEND;VALUE=DATE:20260221
 SUMMARY:SHAMROCK | Premier League Írsko | K2 | 🏟️ | St Patrick's Athl
@@ -37,7 +481,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260220-shamrock-rovers-st-patrick-s-athletic@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260220
 DTEND;VALUE=DATE:20260221
 SUMMARY:Shamrock Rovers 2-0 St Patrick's Athletic
@@ -46,7 +490,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260223-shamrock-rovers-dundalk-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260223
 DTEND;VALUE=DATE:20260224
 SUMMARY:SHAMROCK | Premier League Írsko | K1 | 🏟️ | Dundalk 🇮🇪
@@ -54,7 +498,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260223-shamrock-rovers-dundalk@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260223
 DTEND;VALUE=DATE:20260224
 SUMMARY:Shamrock Rovers 1-1 Dundalk
@@ -63,7 +507,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260227-bohemians-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260227
 DTEND;VALUE=DATE:20260228
 SUMMARY:SHAMROCK | Premier League Írsko | K4 | ✈️ | Bohemians 🇮🇪
@@ -71,7 +515,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260227-bohemians-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260227
 DTEND;VALUE=DATE:20260228
 SUMMARY:Bohemians 3-2 Shamrock Rovers
@@ -80,7 +524,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260306-shamrock-rovers-derry-city-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
 SUMMARY:SHAMROCK | Premier League Írsko | K5 | 🏟️ | Derry City 🇮
@@ -89,7 +533,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260306-shamrock-rovers-derry-city@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
 SUMMARY:Shamrock Rovers 1-0 Derry City
@@ -98,7 +542,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260309-shelbourne-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260309
 DTEND;VALUE=DATE:20260310
 SUMMARY:SHAMROCK | Premier League Írsko | K3 | ✈️ | Shelbourne 🇮
@@ -107,7 +551,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260309-shelbourne-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260309
 DTEND;VALUE=DATE:20260310
 SUMMARY:Shelbourne 2-2 Shamrock Rovers
@@ -116,7 +560,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260313-sligo-rovers-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
 SUMMARY:SHAMROCK | Premier League Írsko | K6 | ✈️ | Sligo Rovers 🇮
@@ -125,7 +569,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: The Showgrounds
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260313-sligo-rovers-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
 SUMMARY:Sligo Rovers 0-2 Shamrock Rovers
@@ -134,7 +578,7 @@ LOCATION:The Showgrounds
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260316-drogheda-united-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:SHAMROCK | Premier League Írsko | K7 | ✈️ | Drogheda United 
@@ -143,7 +587,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Weavers Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260316-drogheda-united-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:Drogheda United 0-0 Shamrock Rovers
@@ -152,7 +596,7 @@ LOCATION:Weavers Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260320-shamrock-rovers-galway-united-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:SHAMROCK | Premier League Írsko | K8 | 🏟️ | Galway United 
@@ -161,7 +605,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260320-shamrock-rovers-galway-united@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:Shamrock Rovers 2-0 Galway United
@@ -170,7 +614,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260403-waterford-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:SHAMROCK | Premier League Írsko | K9 | ✈️ | Waterford 🇮🇪
@@ -178,7 +622,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Regional Sports Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260403-waterford-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:Waterford 1-1 Shamrock Rovers
@@ -187,7 +631,7 @@ LOCATION:Regional Sports Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260406-shamrock-rovers-shelbourne-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260406
 DTEND;VALUE=DATE:20260407
 SUMMARY:SHAMROCK | Premier League Írsko | K10 | 🏟️ | Shelbourne 🇮
@@ -196,7 +640,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260406-shamrock-rovers-shelbourne@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260406
 DTEND;VALUE=DATE:20260407
 SUMMARY:Shamrock Rovers 3-2 Shelbourne
@@ -205,7 +649,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260410-st-patrick-s-athletic-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:SHAMROCK | Premier League Írsko | K11 | ✈️ | St Patrick's Athl
@@ -214,7 +658,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260410-st-patrick-s-athletic-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:St Patrick's Athletic 0-1 Shamrock Rovers
@@ -223,7 +667,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260417-shamrock-rovers-bohemians-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
 SUMMARY:SHAMROCK | Premier League Írsko | K12 | 🏟️ | Bohemians 🇮
@@ -232,7 +676,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260417-shamrock-rovers-bohemians@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
 SUMMARY:Shamrock Rovers 2-1 Bohemians
@@ -241,7 +685,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260424-derry-city-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 SUMMARY:SHAMROCK | Premier League Írsko | K13 | ✈️ | Derry City 🇮
@@ -250,7 +694,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Ryan McBride Brandywell
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260424-derry-city-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 SUMMARY:Derry City 1-0 Shamrock Rovers
@@ -259,7 +703,7 @@ LOCATION:Ryan McBride Brandywell
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260501-shamrock-rovers-waterford-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:SHAMROCK | Premier League Írsko | K14 | 🏟️ | Waterford 🇮
@@ -268,7 +712,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260501-shamrock-rovers-waterford@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:Shamrock Rovers 1-0 Waterford
@@ -277,7 +721,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260504-shamrock-rovers-drogheda-united-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260504
 DTEND;VALUE=DATE:20260505
 SUMMARY:SHAMROCK | Premier League Írsko | K15 | 🏟️ | Drogheda United 
@@ -286,7 +730,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260504-shamrock-rovers-drogheda-united@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260504
 DTEND;VALUE=DATE:20260505
 SUMMARY:Shamrock Rovers 4-1 Drogheda United
@@ -295,7 +739,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260508-galway-united-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
 SUMMARY:SHAMROCK | Premier League Írsko | K16 | ✈️ | Galway United 
@@ -304,7 +748,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Eamonn Deacy Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260508-galway-united-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
 SUMMARY:Galway United 1-3 Shamrock Rovers
@@ -313,7 +757,7 @@ LOCATION:Eamonn Deacy Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260515-dundalk-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:SHAMROCK | Premier League Írsko | K17 | ✈️ | Dundalk 🇮🇪
@@ -321,7 +765,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Oriel Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260515-dundalk-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:Dundalk 1-0 Shamrock Rovers
@@ -330,7 +774,7 @@ LOCATION:Oriel Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260522-shamrock-rovers-sligo-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 SUMMARY:SHAMROCK | Premier League Írsko | K18 | 🏟️ | Sligo Rovers 
@@ -339,7 +783,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260522-shamrock-rovers-sligo-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 SUMMARY:Shamrock Rovers 1-2 Sligo Rovers
@@ -348,7 +792,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260525-bohemians-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260525
 DTEND;VALUE=DATE:20260526
 SUMMARY:SHAMROCK | Premier League Írsko | K19 | ✈️ | Bohemians 🇮
@@ -357,7 +801,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260525-bohemians-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260525
 DTEND;VALUE=DATE:20260526
 SUMMARY:Bohemians 1-2 Shamrock Rovers
@@ -366,7 +810,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260529-shamrock-rovers-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:SHAMROCK | Premier League Írsko | K20 | 🏟️ | St Patrick's Ath
@@ -375,7 +819,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260529-shamrock-rovers-st-patrick-s-athletic@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:Shamrock Rovers 1-0 St Patrick's Athletic
@@ -384,7 +828,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260612-shelbourne-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:SHAMROCK | Premier League Írsko | K21 | ✈️ | Shelbourne 🇮
@@ -393,7 +837,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260612-shelbourne-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:Shelbourne 2-1 Shamrock Rovers
@@ -402,7 +846,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260619-waterford-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:SHAMROCK | Premier League Írsko | K22 | ✈️ | Waterford 🇮
@@ -411,7 +855,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Regional Sports Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260619-waterford-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:Waterford 0-2 Shamrock Rovers
@@ -420,7 +864,7 @@ LOCATION:Regional Sports Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260622-shamrock-rovers-derry-city-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260622
 DTEND;VALUE=DATE:20260623
 SUMMARY:SHAMROCK | Premier League Írsko | K23 | 🏟️ | Derry City 🇮
@@ -429,7 +873,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260622-shamrock-rovers-derry-city@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260622
 DTEND;VALUE=DATE:20260623
 SUMMARY:Shamrock Rovers 1-1 Derry City
@@ -438,7 +882,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260626-shamrock-rovers-galway-united-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260627
 SUMMARY:SHAMROCK | Premier League Írsko | K24 | 🏟️ | Galway United 
@@ -447,7 +891,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260626-shamrock-rovers-galway-united@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260627
 SUMMARY:Shamrock Rovers 3-1 Galway United
@@ -456,7 +900,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260703-sligo-rovers-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:SHAMROCK | Premier League Írsko | K25 | ✈️ | Sligo Rovers 🇮
@@ -465,7 +909,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: The Showgrounds
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260703-sligo-rovers-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:Sligo Rovers 1-2 Shamrock Rovers
@@ -474,7 +918,7 @@ LOCATION:The Showgrounds
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260717-shamrock-rovers-cork-city-dia@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260717
 DTEND;VALUE=DATE:20260718
 SUMMARY:SHAMROCK | Pohár Írsko | Druhé kolo | 🏟️ | Cork City 🇮
@@ -484,7 +928,7 @@ DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Pohár Írsko\nŠtadión: T
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260717-shamrock-rovers-cork-city@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260717T190000Z
 DTEND:20260717T204500Z
 SUMMARY:Shamrock Rovers 4-1 Cork City
@@ -493,7 +937,7 @@ LOCATION:Tallaght Stadium\, Tallaght\, Dublin 24
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260731-drogheda-united-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:SHAMROCK | Premier League Írsko | K27 | ✈️ | Drogheda United 
@@ -502,7 +946,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Weavers Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260731-drogheda-united-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:Drogheda United 0-0 Shamrock Rovers
@@ -511,7 +955,7 @@ LOCATION:Weavers Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260807-shamrock-rovers-dundalk-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:SHAMROCK | Premier League Írsko | K28 | 🏟️ | Dundalk 🇮🇪
@@ -519,7 +963,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260807-shamrock-rovers-dundalk@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:Shamrock Rovers 3-2 Dundalk
@@ -528,7 +972,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260816-st-patrick-s-athletic-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:SHAMROCK | Pohár Írsko | Tretie kolo | ✈️ | St Patrick's Athl
@@ -538,7 +982,7 @@ DESCRIPTION:Začiatok: 15:00 (Europe/Madrid) · Pohár Írsko\nŠtadión: R
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260816-st-patrick-s-athletic-shamrock-rovers@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260816T130000Z
 DTEND:20260816T144500Z
 SUMMARY:St Patrick's Athletic 3-2 Shamrock Rovers
@@ -547,7 +991,7 @@ LOCATION:Richmond Park\, Inchicore\, Dublin 8
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260830-derry-city-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:SHAMROCK | Premier League Írsko | K29 | ✈️ | Derry City 🇮
@@ -556,7 +1000,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Ryan McBride Brandywell
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260830-derry-city-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Derry City 3-3 Shamrock Rovers
@@ -565,7 +1009,7 @@ LOCATION:Ryan McBride Brandywell
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260904-shamrock-rovers-shelbourne-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:SHAMROCK | Premier League Írsko | K26 | 🏟️ | Shelbourne 🇮
@@ -574,7 +1018,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260904-shamrock-rovers-shelbourne@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:Shamrock Rovers 0-0 Shelbourne
@@ -583,7 +1027,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260911-st-patrick-s-athletic-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:SHAMROCK | Premier League Írsko | K30 | ✈️ | St Patrick's Athl
@@ -592,7 +1036,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260911-st-patrick-s-athletic-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:St Patrick's Athletic 2-0 Shamrock Rovers
@@ -601,7 +1045,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260918-shamrock-rovers-waterford-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:SHAMROCK | Premier League Írsko | K32 | 🏟️ | Waterford 🇮
@@ -610,7 +1054,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260918-shamrock-rovers-waterford@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Shamrock Rovers 3-2 Waterford
@@ -619,7 +1063,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261008-shamrock-rovers-drogheda-united-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261008
 DTEND;VALUE=DATE:20261009
 SUMMARY:SHAMROCK | Premier League Írsko | K33 | 🏟️ | Drogheda United 
@@ -628,7 +1072,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261008-shamrock-rovers-drogheda-united@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261008
 DTEND;VALUE=DATE:20261009
 SUMMARY:Shamrock Rovers 3-1 Drogheda United
@@ -637,7 +1081,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261012-shamrock-rovers-bohemians-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:SHAMROCK | Premier League Írsko | K31 | 🏟️ | Bohemians 🇮
@@ -646,7 +1090,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261012-shamrock-rovers-bohemians@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:Shamrock Rovers 2-1 Bohemians
@@ -655,7 +1099,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261016-galway-united-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:SHAMROCK | Premier League Írsko | K34 | ✈️ | Galway United 
@@ -664,7 +1108,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Eamonn Deacy Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261016-galway-united-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:Galway United 2-0 Shamrock Rovers
@@ -673,7 +1117,7 @@ LOCATION:Eamonn Deacy Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261023-shamrock-rovers-sligo-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:SHAMROCK | Premier League Írsko | K35 | 🏟️ | Sligo Rovers 
@@ -682,7 +1126,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261023-shamrock-rovers-sligo-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:Shamrock Rovers 4-0 Sligo Rovers
@@ -691,7 +1135,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261030-dundalk-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:SHAMROCK | Premier League Írsko | K36 | ✈️ | Dundalk 🇮🇪
@@ -699,7 +1143,7 @@ DESCRIPTION:Premier League Írsko\nŠtadión: Oriel Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261030-dundalk-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:Dundalk 3-1 Shamrock Rovers

@@ -4,12 +4,597 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Omonia Nicosia · Totes les competicions
-X-WR-CALDESC:Totes les competicions: First Division\, Cypriot Cup\, Europa 
- League.
-X-SPORTCAL-COMBINED:cyfirstdiv,cypriotcup,europa
+X-WR-CALDESC:Totes les competicions: Conference League\, First Division\, C
+ ypriot Cup\, Europa League.
+X-SPORTCAL-COMBINED:conference,cyfirstdiv,cypriotcup,europa
+BEGIN:VEVENT
+UID:europa-20201022-paok-omonia-nicosia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201022
+DTEND;VALUE=DATE:20201023
+SUMMARY:OMONIA | Evrópudeildin | U1 | ✈️ | PAOK 🇬🇷
+DESCRIPTION:Upphaf leiks: 18:55 (Europe/Madrid) · Evrópudeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20201022-paok-omonia-nicosia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201022T165500Z
+DTEND:20201022T184000Z
+SUMMARY:PAOK 1-1 Omonia Nicosia
+DESCRIPTION:Evrópudeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20201029-omonia-nicosia-psv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201029
+DTEND;VALUE=DATE:20201030
+SUMMARY:OMONIA | Evrópudeildin | U2 | 🏟️ | PSV 🇳🇱
+DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
+ angur: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20201029-omonia-nicosia-psv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201029T200000Z
+DTEND:20201029T214500Z
+SUMMARY:Omonia Nicosia 1-2 PSV
+DESCRIPTION:Evrópudeild UEFA
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20201105-omonia-nicosia-granada-cf-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201105
+DTEND;VALUE=DATE:20201106
+SUMMARY:OMONIA | Evrópudeildin | U3 | 🏟️ | Granada CF
+DESCRIPTION:Upphaf leiks: 18:55 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
+ angur: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20201105-omonia-nicosia-granada-cf@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201105T175500Z
+DTEND:20201105T194000Z
+SUMMARY:Omonia Nicosia 0-2 Granada CF
+DESCRIPTION:Evrópudeild UEFA
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20201126-granada-cf-omonia-nicosia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201126
+DTEND;VALUE=DATE:20201127
+SUMMARY:OMONIA | Evrópudeildin | U4 | ✈️ | Granada CF
+DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20201126-granada-cf-omonia-nicosia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201126T200000Z
+DTEND:20201126T214500Z
+SUMMARY:Granada CF 2-1 Omonia Nicosia
+DESCRIPTION:Evrópudeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20201203-omonia-nicosia-paok-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201203
+DTEND;VALUE=DATE:20201204
+SUMMARY:OMONIA | Evrópudeildin | U5 | 🏟️ | PAOK 🇬🇷
+DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
+ angur: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20201203-omonia-nicosia-paok@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201203T200000Z
+DTEND:20201203T214500Z
+SUMMARY:Omonia Nicosia 2-1 PAOK
+DESCRIPTION:Evrópudeild UEFA
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20201210-psv-omonia-nicosia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201210
+DTEND;VALUE=DATE:20201211
+SUMMARY:OMONIA | Evrópudeildin | U6 | ✈️ | PSV 🇳🇱
+DESCRIPTION:Upphaf leiks: 18:55 (Europe/Madrid) · Evrópudeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20201210-psv-omonia-nicosia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201210T175500Z
+DTEND:20201210T194000Z
+SUMMARY:PSV 4-0 Omonia Nicosia
+DESCRIPTION:Evrópudeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20210916-kairat-almaty-omonia-nicosia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210916
+DTEND;VALUE=DATE:20210917
+SUMMARY:OMONIA | Sambandsdeildin | U1 | ✈️ | Kairat Almaty 🇰🇿
+DESCRIPTION:Upphaf leiks: 16:30 (Europe/Madrid) · Sambandsdeild UEFA\nLeik
+ vangur: Almaty Central Stadium\, Almaty
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20210916-kairat-almaty-omonia-nicosia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210916T143000Z
+DTEND:20210916T161500Z
+SUMMARY:Kairat Almaty 0-0 Omonia Nicosia
+DESCRIPTION:Sambandsdeild UEFA
+LOCATION:Almaty Central Stadium\, Almaty
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20210930-omonia-nicosia-qarabag-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210930
+DTEND;VALUE=DATE:20211001
+SUMMARY:OMONIA | Sambandsdeildin | U2 | 🏟️ | Qarabağ
+DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20210930-omonia-nicosia-qarabag@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210930T190000Z
+DTEND:20210930T204500Z
+SUMMARY:Omonia Nicosia 1-4 Qarabağ
+DESCRIPTION:Sambandsdeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20211021-fc-basel-omonia-nicosia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211021
+DTEND;VALUE=DATE:20211022
+SUMMARY:OMONIA | Sambandsdeildin | U3 | ✈️ | FC Basel
+DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20211021-fc-basel-omonia-nicosia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211021T190000Z
+DTEND:20211021T204500Z
+SUMMARY:FC Basel 3-1 Omonia Nicosia
+DESCRIPTION:Sambandsdeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20211104-omonia-nicosia-fc-basel-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211104
+DTEND;VALUE=DATE:20211105
+SUMMARY:OMONIA | Sambandsdeildin | U4 | 🏟️ | FC Basel
+DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Sambandsdeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20211104-omonia-nicosia-fc-basel@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211104T174500Z
+DTEND:20211104T193000Z
+SUMMARY:Omonia Nicosia 1-1 FC Basel
+DESCRIPTION:Sambandsdeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20211125-qarabag-omonia-nicosia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211125
+DTEND;VALUE=DATE:20211126
+SUMMARY:OMONIA | Sambandsdeildin | U5 | ✈️ | Qarabağ
+DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Sambandsdeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20211125-qarabag-omonia-nicosia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211125T174500Z
+DTEND:20211125T193000Z
+SUMMARY:Qarabağ 2-2 Omonia Nicosia
+DESCRIPTION:Sambandsdeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20211209-omonia-nicosia-kairat-almaty-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211209
+DTEND;VALUE=DATE:20211210
+SUMMARY:OMONIA | Sambandsdeildin | U6 | 🏟️ | Kairat Almaty 🇰🇿
+DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20211209-omonia-nicosia-kairat-almaty@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211209T200000Z
+DTEND:20211209T214500Z
+SUMMARY:Omonia Nicosia 0-0 Kairat Almaty
+DESCRIPTION:Sambandsdeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20220908-omonia-nicosia-sheriff-tiraspol-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220908
+DTEND;VALUE=DATE:20220909
+SUMMARY:OMONIA | Evrópudeildin | U1 | 🏟️ | Sheriff Tiraspol
+DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
+ angur: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20220908-omonia-nicosia-sheriff-tiraspol@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220908T190000Z
+DTEND:20220908T204500Z
+SUMMARY:Omonia Nicosia 0-3 Sheriff Tiraspol
+DESCRIPTION:Evrópudeild UEFA
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20220915-real-sociedad-omonia-nicosia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220915
+DTEND;VALUE=DATE:20220916
+SUMMARY:OMONIA | Evrópudeildin | U2 | ✈️ | Real Sociedad 🇪🇸
+DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
+ angur: Reale Arena\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20220915-real-sociedad-omonia-nicosia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220915T164500Z
+DTEND:20220915T183000Z
+SUMMARY:Real Sociedad 2-1 Omonia Nicosia
+DESCRIPTION:Evrópudeild UEFA
+LOCATION:Reale Arena\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20221006-omonia-nicosia-manchester-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221006
+DTEND;VALUE=DATE:20221007
+SUMMARY:OMONIA | Evrópudeildin | U3 | 🏟️ | Manchester United 🇬🇧
+DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
+ angur: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20221006-omonia-nicosia-manchester-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221006T164500Z
+DTEND:20221006T183000Z
+SUMMARY:Omonia Nicosia 2-3 Manchester United
+DESCRIPTION:Evrópudeild UEFA
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20221013-manchester-united-omonia-nicosia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221013
+DTEND;VALUE=DATE:20221014
+SUMMARY:OMONIA | Evrópudeildin | U4 | ✈️ | Manchester United 🇬🇧
+DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20221013-manchester-united-omonia-nicosia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221013T190000Z
+DTEND:20221013T204500Z
+SUMMARY:Manchester United 1-0 Omonia Nicosia
+DESCRIPTION:Evrópudeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20221027-omonia-nicosia-real-sociedad-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221027
+DTEND;VALUE=DATE:20221028
+SUMMARY:OMONIA | Evrópudeildin | U5 | 🏟️ | Real Sociedad 🇪🇸
+DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
+ angur: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20221027-omonia-nicosia-real-sociedad@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221027T190000Z
+DTEND:20221027T204500Z
+SUMMARY:Omonia Nicosia 0-2 Real Sociedad
+DESCRIPTION:Evrópudeild UEFA
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20221103-sheriff-tiraspol-omonia-nicosia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221103
+DTEND;VALUE=DATE:20221104
+SUMMARY:OMONIA | Evrópudeildin | U6 | ✈️ | Sheriff Tiraspol
+DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Evrópudeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20221103-sheriff-tiraspol-omonia-nicosia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221103T174500Z
+DTEND:20221103T193000Z
+SUMMARY:Sheriff Tiraspol 1-0 Omonia Nicosia
+DESCRIPTION:Evrópudeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241003-omonia-nicosia-vikingur-reykjavik-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241003
+DTEND;VALUE=DATE:20241004
+SUMMARY:OMONIA | Sambandsdeildin | U1 | 🏟️ | Víkingur Reykjavík
+DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Sambandsdeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241003-omonia-nicosia-vikingur-reykjavik@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241003T164500Z
+DTEND:20241003T183000Z
+SUMMARY:Omonia Nicosia 4-0 Víkingur Reykjavík
+DESCRIPTION:Sambandsdeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241024-heart-of-midlothian-omonia-nicosia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241024
+DTEND;VALUE=DATE:20241025
+SUMMARY:OMONIA | Sambandsdeildin | U2 | ✈️ | Heart of Midlothian 🇬
+ 🇧
+DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Sambandsdeild UEFA\nLeik
+ vangur: Tynecastle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241024-heart-of-midlothian-omonia-nicosia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241024T164500Z
+DTEND:20241024T183000Z
+SUMMARY:Heart of Midlothian 2-0 Omonia Nicosia
+DESCRIPTION:Sambandsdeild UEFA
+LOCATION:Tynecastle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241107-kaa-gent-omonia-nicosia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241107
+DTEND;VALUE=DATE:20241108
+SUMMARY:OMONIA | Sambandsdeildin | U3 | ✈️ | KAA Gent 🇧🇪
+DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Sambandsdeild UEFA\nLeik
+ vangur: Planet Group Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241107-kaa-gent-omonia-nicosia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241107T174500Z
+DTEND:20241107T193000Z
+SUMMARY:KAA Gent 1-0 Omonia Nicosia
+DESCRIPTION:Sambandsdeild UEFA
+LOCATION:Planet Group Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241128-omonia-nicosia-legia-warszawa-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241128
+DTEND;VALUE=DATE:20241129
+SUMMARY:OMONIA | Sambandsdeildin | U4 | 🏟️ | Legia Warszawa
+DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241128-omonia-nicosia-legia-warszawa@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241128T200000Z
+DTEND:20241128T214500Z
+SUMMARY:Omonia Nicosia 0-3 Legia Warszawa
+DESCRIPTION:Sambandsdeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241212-omonia-nicosia-rapid-wien-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241212
+DTEND;VALUE=DATE:20241213
+SUMMARY:OMONIA | Sambandsdeildin | U5 | 🏟️ | Rapid Wien
+DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241212-omonia-nicosia-rapid-wien@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241212T200000Z
+DTEND:20241212T214500Z
+SUMMARY:Omonia Nicosia 3-1 Rapid Wien
+DESCRIPTION:Sambandsdeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241219-borac-banja-luka-omonia-nicosia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241219
+DTEND;VALUE=DATE:20241220
+SUMMARY:OMONIA | Sambandsdeildin | U6 | ✈️ | Borac Banja Luka 🇧🇦
+DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA\nLeik
+ vangur: Gradski stadion Banja Luka\, Banja Luka
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241219-borac-banja-luka-omonia-nicosia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241219T200000Z
+DTEND:20241219T214500Z
+SUMMARY:Borac Banja Luka 0-0 Omonia Nicosia
+DESCRIPTION:Sambandsdeild UEFA
+LOCATION:Gradski stadion Banja Luka\, Banja Luka
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250213-omonia-nicosia-pafos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250213
+DTEND;VALUE=DATE:20250214
+SUMMARY:OMONIA | Sambandsdeildin | Umspil | 🏟️ | Pafos 🇨🇾
+DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250213-omonia-nicosia-pafos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250213T200000Z
+DTEND:20250213T214500Z
+SUMMARY:Omonia Nicosia 1-1 Pafos
+DESCRIPTION:Sambandsdeild UEFA
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250220-pafos-omonia-nicosia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250220
+DTEND;VALUE=DATE:20250221
+SUMMARY:OMONIA | Sambandsdeildin | Umspil | ✈️ | Pafos 🇨🇾
+DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Sambandsdeild UEFA\nLeik
+ vangur: Stelios Kyriakides Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250220-pafos-omonia-nicosia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250220T174500Z
+DTEND:20250220T193000Z
+SUMMARY:Pafos 2-1 Omonia Nicosia
+DESCRIPTION:Sambandsdeild UEFA
+LOCATION:Stelios Kyriakides Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251002-omonia-nicosia-mainz-05-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251002
+DTEND;VALUE=DATE:20251003
+SUMMARY:OMONIA | Sambandsdeildin | U1 | 🏟️ | Mainz 05
+DESCRIPTION:Upphaf leiks: 17:45 (Europe/Madrid) · Sambandsdeild UEFA\nLeik
+ vangur: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251002-omonia-nicosia-mainz-05@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251002T154500Z
+DTEND:20251002T173000Z
+SUMMARY:Omonia Nicosia 0-1 Mainz 05
+DESCRIPTION:Sambandsdeild UEFA
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251023-drita-omonia-nicosia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251023
+DTEND;VALUE=DATE:20251024
+SUMMARY:OMONIA | Sambandsdeildin | U2 | ✈️ | Drita
+DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Sambandsdeild UEFA\nLeik
+ vangur: Fadil Vokrri Stadium\, Pristina
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251023-drita-omonia-nicosia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251023T164500Z
+DTEND:20251023T183000Z
+SUMMARY:Drita 1-1 Omonia Nicosia
+DESCRIPTION:Sambandsdeild UEFA
+LOCATION:Fadil Vokrri Stadium\, Pristina
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251106-lausanne-sport-omonia-nicosia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251106
+DTEND;VALUE=DATE:20251107
+SUMMARY:OMONIA | Sambandsdeildin | U3 | ✈️ | Lausanne-Sport
+DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA\nLeik
+ vangur: Stade de la Tuilière\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251106-lausanne-sport-omonia-nicosia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251106T200000Z
+DTEND:20251106T214500Z
+SUMMARY:Lausanne-Sport 1-1 Omonia Nicosia
+DESCRIPTION:Sambandsdeild UEFA
+LOCATION:Stade de la Tuilière\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251127-omonia-nicosia-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251127
+DTEND;VALUE=DATE:20251128
+SUMMARY:OMONIA | Sambandsdeildin | U4 | 🏟️ | Dynamo Kyiv
+DESCRIPTION:Upphaf leiks: 17:45 (Europe/Madrid) · Sambandsdeild UEFA\nLeik
+ vangur: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251127-omonia-nicosia-dynamo-kyiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251127T164500Z
+DTEND:20251127T183000Z
+SUMMARY:Omonia Nicosia 2-0 Dynamo Kyiv
+DESCRIPTION:Sambandsdeild UEFA
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251211-rapid-wien-omonia-nicosia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251211
+DTEND;VALUE=DATE:20251212
+SUMMARY:OMONIA | Sambandsdeildin | U5 | ✈️ | Rapid Wien
+DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA\nLeik
+ vangur: Allianz Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251211-rapid-wien-omonia-nicosia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251211T200000Z
+DTEND:20251211T214500Z
+SUMMARY:Rapid Wien 0-1 Omonia Nicosia
+DESCRIPTION:Sambandsdeild UEFA
+LOCATION:Allianz Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251218-omonia-nicosia-rakow-czestochowa-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251218
+DTEND;VALUE=DATE:20251219
+SUMMARY:OMONIA | Sambandsdeildin | U6 | 🏟️ | Raków Częstochowa
+DESCRIPTION:Upphaf leiks: 20:00 (Europe/Madrid) · Sambandsdeild UEFA\nLeik
+ vangur: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251218-omonia-nicosia-rakow-czestochowa@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251218T190000Z
+DTEND:20251218T204500Z
+SUMMARY:Omonia Nicosia 0-1 Raków Częstochowa
+DESCRIPTION:Sambandsdeild UEFA
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20260219-omonia-nicosia-rijeka-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260219
+DTEND;VALUE=DATE:20260220
+SUMMARY:OMONIA | Sambandsdeildin | Umspil | 🏟️ | Rijeka
+DESCRIPTION:Upphaf leiks: 20:00 (Europe/Madrid) · Sambandsdeild UEFA\nLeik
+ vangur: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20260219-omonia-nicosia-rijeka@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260219T190000Z
+DTEND:20260219T204500Z
+SUMMARY:Omonia Nicosia 0-1 Rijeka
+DESCRIPTION:Sambandsdeild UEFA
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20260226-rijeka-omonia-nicosia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260226
+DTEND;VALUE=DATE:20260227
+SUMMARY:OMONIA | Sambandsdeildin | Umspil | ✈️ | Rijeka
+DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Sambandsdeild UEFA\nLeik
+ vangur: Stadion Rujevica\, Rijeka
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20260226-rijeka-omonia-nicosia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260226T174500Z
+DTEND:20260226T193000Z
+SUMMARY:Rijeka 3-1 Omonia Nicosia
+DESCRIPTION:Sambandsdeild UEFA
+LOCATION:Stadion Rujevica\, Rijeka
+END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260831-omonia-nicosia-omonia-aradippou-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:OMONIA | Fyrsta deild Kýpur | U1 | 🏟️ | Omonia Aradippou 🇨
@@ -18,7 +603,7 @@ DESCRIPTION:Fyrsta deild Kýpur\nLeikvangur: GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260831-omonia-nicosia-omonia-aradippou@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:Omonia Nicosia 0-0 Omonia Aradippou
@@ -27,7 +612,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260907-aris-limassol-omonia-nicosia-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:OMONIA | Fyrsta deild Kýpur | U2 | ✈️ | Aris Limassol 🇨🇾
@@ -35,7 +620,7 @@ DESCRIPTION:Fyrsta deild Kýpur\nLeikvangur: GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260907-aris-limassol-omonia-nicosia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:Aris Limassol 1-4 Omonia Nicosia
@@ -44,7 +629,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260912-omonia-nicosia-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:OMONIA | Fyrsta deild Kýpur | U3 | 🏟️ | Apollon Limassol 🇨
@@ -53,7 +638,7 @@ DESCRIPTION:Fyrsta deild Kýpur\nLeikvangur: GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260912-omonia-nicosia-apollon-limassol@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Omonia Nicosia 0-0 Apollon Limassol
@@ -62,7 +647,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260916-omonia-nicosia-celta-de-vigo-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:OMONIA | Evrópudeildin | U1 | 🏟️ | Celta de Vigo 🇪🇸
@@ -71,7 +656,7 @@ DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260916-omonia-nicosia-celta-de-vigo@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260916T164500Z
 DTEND:20260916T183000Z
 SUMMARY:Omonia Nicosia 1-0 Celta de Vigo
@@ -80,7 +665,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260920-omonia-nicosia-krasava-eny-ypsonas-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:OMONIA | Fyrsta deild Kýpur | U4 | 🏟️ | Krasava ENY Ypsonas 
@@ -89,7 +674,7 @@ DESCRIPTION:Fyrsta deild Kýpur\nLeikvangur: GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260920-omonia-nicosia-krasava-eny-ypsonas@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Omonia Nicosia 4-1 Krasava ENY Ypsonas
@@ -99,7 +684,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261009-karmiotissa-pano-polemidia-omonia-nicosia-dia@sport
  cal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:OMONIA | Fyrsta deild Kýpur | U5 | ✈️ | Karmiotissa Pano Polem
@@ -109,7 +694,7 @@ DESCRIPTION:Fyrsta deild Kýpur\nLeikvangur: Ammochostos Epistrofi Stadium\
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261009-karmiotissa-pano-polemidia-omonia-nicosia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:Karmiotissa Pano Polemidia 0-3 Omonia Nicosia
@@ -118,7 +703,7 @@ LOCATION:Ammochostos Epistrofi Stadium\, Larnaca
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-celje-omonia-nicosia-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:OMONIA | Evrópudeildin | U2 | ✈️ | Celje 🇸🇮
@@ -127,7 +712,7 @@ DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-celje-omonia-nicosia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261015T164500Z
 DTEND:20261015T183000Z
 SUMMARY:Celje 0-3 Omonia Nicosia
@@ -136,7 +721,7 @@ LOCATION:Stadion Z'dežele\, Celje
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261019-omonia-nicosia-olympiakos-nicosia-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:OMONIA | Fyrsta deild Kýpur | U6 | 🏟️ | Olympiakos Nicosia 
@@ -145,7 +730,7 @@ DESCRIPTION:Fyrsta deild Kýpur\nLeikvangur: GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261019-omonia-nicosia-olympiakos-nicosia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:Omonia Nicosia 2-2 Olympiakos Nicosia
@@ -154,7 +739,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-omonia-nicosia-benfica-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:OMONIA | Evrópudeildin | U3 | 🏟️ | Benfica 🇵🇹
@@ -163,7 +748,7 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-omonia-nicosia-benfica@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261022T190000Z
 DTEND:20261022T204500Z
 SUMMARY:Omonia Nicosia 1-4 Benfica
@@ -172,7 +757,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261026-aek-larnaca-omonia-nicosia-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:OMONIA | Fyrsta deild Kýpur | U7 | ✈️ | AEK Larnaca 🇨🇾
@@ -180,7 +765,7 @@ DESCRIPTION:Fyrsta deild Kýpur\nLeikvangur: GSZ Stadium\, Larnaca
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261026-aek-larnaca-omonia-nicosia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:AEK Larnaca 2-0 Omonia Nicosia
@@ -189,7 +774,7 @@ LOCATION:GSZ Stadium\, Larnaca
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261031-omonia-nicosia-ael-limassol-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:OMONIA | Fyrsta deild Kýpur | U8 | 🏟️ | AEL Limassol 🇨🇾
@@ -197,7 +782,7 @@ DESCRIPTION:Fyrsta deild Kýpur\nLeikvangur: GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261031-omonia-nicosia-ael-limassol@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Omonia Nicosia 2-0 AEL Limassol
@@ -206,7 +791,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-n-e-c-omonia-nicosia-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:OMONIA | Evrópudeildin | U4 | ✈️ | N.E.C. 🇳🇱
@@ -215,7 +800,7 @@ DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-n-e-c-omonia-nicosia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261105T174500Z
 DTEND:20261105T193000Z
 SUMMARY:N.E.C. 3-1 Omonia Nicosia
@@ -224,7 +809,7 @@ LOCATION:Goffertstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261108-anorthosis-famagusta-omonia-nicosia-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:OMONIA | Fyrsta deild Kýpur | U9 | ✈️ | Anorthosis Famagusta 
@@ -233,7 +818,7 @@ DESCRIPTION:Fyrsta deild Kýpur\nLeikvangur: GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261108-anorthosis-famagusta-omonia-nicosia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Anorthosis Famagusta 0-2 Omonia Nicosia
@@ -242,7 +827,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261121-omonia-nicosia-apoel-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:OMONIA | Fyrsta deild Kýpur | U10 | 🏟️ | APOEL 🇨🇾
@@ -250,7 +835,7 @@ DESCRIPTION:Fyrsta deild Kýpur\nLeikvangur: GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261121-omonia-nicosia-apoel@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Omonia Nicosia 1-1 APOEL
@@ -259,7 +844,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-juventus-omonia-nicosia-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:OMONIA | Evrópudeildin | U5 | ✈️ | Juventus 🇮🇹
@@ -268,7 +853,7 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-juventus-omonia-nicosia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261126T200000Z
 DTEND:20261126T214500Z
 SUMMARY:Juventus 4-1 Omonia Nicosia
@@ -277,7 +862,7 @@ LOCATION:Allianz Stadium\, Turin
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261130-nea-salamis-famagusta-omonia-nicosia-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:OMONIA | Fyrsta deild Kýpur | U11 | ✈️ | Nea Salamis Famagusta
@@ -286,7 +871,7 @@ DESCRIPTION:Fyrsta deild Kýpur\nLeikvangur: GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261130-nea-salamis-famagusta-omonia-nicosia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Nea Salamis Famagusta 0-2 Omonia Nicosia
@@ -295,7 +880,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261203-omonia-nicosia-pafos-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:OMONIA | Fyrsta deild Kýpur | U12 | 🏟️ | Pafos 🇨🇾
@@ -303,7 +888,7 @@ DESCRIPTION:Fyrsta deild Kýpur\nLeikvangur: GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261203-omonia-nicosia-pafos@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Omonia Nicosia 0-0 Pafos
@@ -312,7 +897,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261207-omonia-29m-omonia-nicosia-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:OMONIA | Fyrsta deild Kýpur | U13 | ✈️ | Omonia 29M 🇨🇾
@@ -320,7 +905,7 @@ DESCRIPTION:Fyrsta deild Kýpur\nLeikvangur: Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261207-omonia-29m-omonia-nicosia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Omonia 29M 1-6 Omonia Nicosia
@@ -329,7 +914,7 @@ LOCATION:Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-omonia-nicosia-celtic-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:OMONIA | Evrópudeildin | U6 | 🏟️ | Celtic 🇬🇧
@@ -338,7 +923,7 @@ DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-omonia-nicosia-celtic@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261210T174500Z
 DTEND:20261210T193000Z
 SUMMARY:Omonia Nicosia 2-3 Celtic
@@ -347,7 +932,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261215-omonia-aradippou-omonia-nicosia-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:OMONIA | Fyrsta deild Kýpur | U14 | ✈️ | Omonia Aradippou 🇨
@@ -357,7 +942,7 @@ DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Fyrsta deild Kýpur\nLei
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261215-omonia-aradippou-omonia-nicosia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261215T170000Z
 DTEND:20261215T184500Z
 SUMMARY:Omonia Aradippou - Omonia Nicosia
@@ -366,7 +951,7 @@ LOCATION:Aradippou Municipal Stadium\, Aradhippou
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261220-omonia-nicosia-aris-limassol-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:OMONIA | Fyrsta deild Kýpur | U15 | 🏟️ | Aris Limassol 🇨
@@ -376,7 +961,7 @@ DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Fyrsta deild Kýpur\nLei
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261220-omonia-nicosia-aris-limassol@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261220T150000Z
 DTEND:20261220T164500Z
 SUMMARY:Omonia Nicosia - Aris Limassol
@@ -385,7 +970,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270103-apollon-limassol-omonia-nicosia-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:OMONIA | Fyrsta deild Kýpur | U16 | ✈️ | Apollon Limassol 🇨
@@ -395,7 +980,7 @@ DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Fyrsta deild Kýpur\nLei
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270103-apollon-limassol-omonia-nicosia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270103T170000Z
 DTEND:20270103T184500Z
 SUMMARY:Apollon Limassol - Omonia Nicosia
@@ -404,7 +989,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270106-omonia-nicosia-olympiakos-nicosia-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:OMONIA | Kýpurbikarinn | Önnur umferð | 🏟️ | Olympiakos Nic
@@ -413,7 +998,7 @@ DESCRIPTION:Tími óstaðfestur · Kýpurbikarinn
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270106-omonia-nicosia-olympiakos-nicosia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Omonia Nicosia - Olympiakos Nicosia · TBD
@@ -423,7 +1008,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270110-krasava-eny-ypsonas-omonia-nicosia-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:OMONIA | Fyrsta deild Kýpur | U17 | ✈️ | Krasava ENY Ypsonas 
@@ -433,7 +1018,7 @@ DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Fyrsta deild Kýpur\nLei
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270110-krasava-eny-ypsonas-omonia-nicosia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270110T170000Z
 DTEND:20270110T184500Z
 SUMMARY:Krasava ENY Ypsonas - Omonia Nicosia
@@ -443,7 +1028,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270114-omonia-nicosia-karmiotissa-pano-polemidia-dia@sport
  cal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:OMONIA | Fyrsta deild Kýpur | U18 | 🏟️ | Karmiotissa Pano Pol
@@ -453,7 +1038,7 @@ DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Fyrsta deild Kýpur\nLei
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270114-omonia-nicosia-karmiotissa-pano-polemidia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270114T170000Z
 DTEND:20270114T184500Z
 SUMMARY:Omonia Nicosia - Karmiotissa Pano Polemidia
@@ -462,7 +1047,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270118-olympiakos-nicosia-omonia-nicosia-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:OMONIA | Fyrsta deild Kýpur | U19 | ✈️ | Olympiakos Nicosia 
@@ -472,7 +1057,7 @@ DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Fyrsta deild Kýpur\nLei
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270118-olympiakos-nicosia-omonia-nicosia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270118T170000Z
 DTEND:20270118T184500Z
 SUMMARY:Olympiakos Nicosia - Omonia Nicosia
@@ -481,7 +1066,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-stade-rennais-omonia-nicosia-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:OMONIA | Evrópudeildin | U7 | ✈️ | Stade Rennais 🇫🇷
@@ -490,7 +1075,7 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-stade-rennais-omonia-nicosia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270121T200000Z
 DTEND:20270121T214500Z
 SUMMARY:Stade Rennais - Omonia Nicosia
@@ -499,7 +1084,7 @@ LOCATION:Roazhon Park\, Rennes
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270125-omonia-nicosia-aek-larnaca-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:OMONIA | Fyrsta deild Kýpur | U20 | 🏟️ | AEK Larnaca 🇨🇾
@@ -508,7 +1093,7 @@ DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Fyrsta deild Kýpur\nLei
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270125-omonia-nicosia-aek-larnaca@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270125T170000Z
 DTEND:20270125T184500Z
 SUMMARY:Omonia Nicosia - AEK Larnaca
@@ -517,7 +1102,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-omonia-nicosia-besiktas-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:OMONIA | Evrópudeildin | U8 | 🏟️ | Beşiktaş 🇹🇷
@@ -526,7 +1111,7 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-omonia-nicosia-besiktas@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270128T200000Z
 DTEND:20270128T214500Z
 SUMMARY:Omonia Nicosia - Beşiktaş
@@ -535,7 +1120,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270201-ael-limassol-omonia-nicosia-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:OMONIA | Fyrsta deild Kýpur | U21 | ✈️ | AEL Limassol 🇨🇾
@@ -544,7 +1129,7 @@ DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Fyrsta deild Kýpur\nLei
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270201-ael-limassol-omonia-nicosia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270201T170000Z
 DTEND:20270201T184500Z
 SUMMARY:AEL Limassol - Omonia Nicosia
@@ -553,7 +1138,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270205-omonia-nicosia-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:OMONIA | Fyrsta deild Kýpur | U22 | 🏟️ | Anorthosis Famagusta
@@ -562,7 +1147,7 @@ DESCRIPTION:Tími óstaðfestur · Fyrsta deild Kýpur
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270205-omonia-nicosia-anorthosis-famagusta@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Omonia Nicosia - Anorthosis Famagusta · TBD
@@ -572,7 +1157,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270212-apoel-omonia-nicosia-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:OMONIA | Fyrsta deild Kýpur | U23 | ✈️ | APOEL 🇨🇾
@@ -580,7 +1165,7 @@ DESCRIPTION:Tími óstaðfestur · Fyrsta deild Kýpur
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270212-apoel-omonia-nicosia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:APOEL - Omonia Nicosia · TBD
@@ -590,7 +1175,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270219-omonia-nicosia-nea-salamis-famagusta-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:OMONIA | Fyrsta deild Kýpur | U24 | 🏟️ | Nea Salamis Famagust
@@ -599,7 +1184,7 @@ DESCRIPTION:Tími óstaðfestur · Fyrsta deild Kýpur
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270219-omonia-nicosia-nea-salamis-famagusta@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Omonia Nicosia - Nea Salamis Famagusta · TBD
@@ -609,7 +1194,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270226-pafos-omonia-nicosia-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:OMONIA | Fyrsta deild Kýpur | U25 | ✈️ | Pafos 🇨🇾
@@ -617,7 +1202,7 @@ DESCRIPTION:Tími óstaðfestur · Fyrsta deild Kýpur
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270226-pafos-omonia-nicosia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Pafos - Omonia Nicosia · TBD
@@ -627,7 +1212,7 @@ LOCATION:Stelios Kyriakides Stadium\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270305-omonia-nicosia-omonia-29m-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:OMONIA | Fyrsta deild Kýpur | U26 | 🏟️ | Omonia 29M 🇨🇾
@@ -635,7 +1220,7 @@ DESCRIPTION:Tími óstaðfestur · Fyrsta deild Kýpur
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270305-omonia-nicosia-omonia-29m@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Omonia Nicosia - Omonia 29M · TBD

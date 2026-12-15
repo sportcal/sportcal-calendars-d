@@ -7,8 +7,198 @@ X-WR-CALNAME:Salford City · Ligovski pokal
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:leaguecup-20190813-salford-city-leeds-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190813
+DTEND;VALUE=DATE:20190814
+SUMMARY:SALFORD | Ligovski pokal | Prvi krog - Severna sekcija | 🏟️ | 
+ Leeds United 🇬🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Ligovski pokal\nStadion: Moo
+ r Lane\, Salford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20190813-salford-city-leeds-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190813T184500Z
+DTEND:20190813T203000Z
+SUMMARY:Salford City 0-3 Leeds United
+DESCRIPTION:Ligovski pokal
+LOCATION:Moor Lane\, Salford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20200905-salford-city-rotherham-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200905
+DTEND;VALUE=DATE:20200906
+SUMMARY:SALFORD | Ligovski pokal | Prvi krog - Severna sekcija | 🏟️ | 
+ Rotherham United 🇬🇧
+DESCRIPTION:Začetek: 16:00 (Europe/Madrid) · Ligovski pokal\nStadion: Moo
+ r Lane\, Salford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20200905-salford-city-rotherham-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200905T140000Z
+DTEND:20200905T154500Z
+SUMMARY:Salford City 1-1 Rotherham United
+DESCRIPTION:Ligovski pokal\nSalford City won 4–2 on penalties.
+LOCATION:Moor Lane\, Salford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20200916-everton-salford-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200916
+DTEND;VALUE=DATE:20200917
+SUMMARY:SALFORD | Ligovski pokal | Drugi krog - Severna sekcija | ✈️ | 
+ Everton 🇬🇧
+DESCRIPTION:Začetek: 21:15 (Europe/Madrid) · Ligovski pokal\nStadion: Goo
+ dison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20200916-everton-salford-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200916T191500Z
+DTEND:20200916T210000Z
+SUMMARY:Everton 3-0 Salford City
+DESCRIPTION:Ligovski pokal
+LOCATION:Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20210810-derby-county-salford-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210810
+DTEND;VALUE=DATE:20210811
+SUMMARY:SALFORD | Ligovski pokal | Prvi krog - Severna sekcija | ✈️ | D
+ erby County 🇬🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Ligovski pokal\nStadion: Pri
+ de Park Stadium\, Derby
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20210810-derby-county-salford-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210810T184500Z
+DTEND:20210810T203000Z
+SUMMARY:Derby County 3-3 Salford City
+DESCRIPTION:Ligovski pokal\nDerby County won 5–3 on penalties.
+LOCATION:Pride Park Stadium\, Derby
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20220809-bolton-wanderers-salford-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220809
+DTEND;VALUE=DATE:20220810
+SUMMARY:SALFORD | Ligovski pokal | Prvi krog - Severna sekcija | ✈️ | B
+ olton Wanderers FC 🇬🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Ligovski pokal\nStadion: Uni
+ versity of Bolton Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20220809-bolton-wanderers-salford-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220809T184500Z
+DTEND:20220809T203000Z
+SUMMARY:Bolton Wanderers FC 5-1 Salford City
+DESCRIPTION:Ligovski pokal
+LOCATION:University of Bolton Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230808-preston-north-end-salford-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230808
+DTEND;VALUE=DATE:20230809
+SUMMARY:SALFORD | Ligovski pokal | Prvi krog - Severna sekcija | ✈️ | P
+ reston North End FC 🇬🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Ligovski pokal\nStadion: Dee
+ pdale\, Preston
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230808-preston-north-end-salford-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230808T184500Z
+DTEND:20230808T203000Z
+SUMMARY:Preston North End FC 2-2 Salford City
+DESCRIPTION:Ligovski pokal\nSalford City won 4–2 on penalties.
+LOCATION:Deepdale\, Preston
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230829-salford-city-leeds-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230829
+DTEND;VALUE=DATE:20230830
+SUMMARY:SALFORD | Ligovski pokal | Drugi krog - Severna sekcija | 🏟️ |
+  Leeds United 🇬🇧
+DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Ligovski pokal\nStadion: Moo
+ r Lane\, Salford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230829-salford-city-leeds-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230829T190000Z
+DTEND:20230829T204500Z
+SUMMARY:Salford City 1-1 Leeds United
+DESCRIPTION:Ligovski pokal\nSalford City won 9–8 on penalties.
+LOCATION:Moor Lane\, Salford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230926-salford-city-burnley-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230926
+DTEND;VALUE=DATE:20230927
+SUMMARY:SALFORD | Ligovski pokal | Tretji krog | 🏟️ | Burnley FC 🇬
+ 🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Ligovski pokal\nStadion: Moo
+ r Lane\, Salford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230926-salford-city-burnley@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230926T184500Z
+DTEND:20230926T203000Z
+SUMMARY:Salford City 0-4 Burnley FC
+DESCRIPTION:Ligovski pokal
+LOCATION:Moor Lane\, Salford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20240813-salford-city-doncaster-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240813
+DTEND;VALUE=DATE:20240814
+SUMMARY:SALFORD | Ligovski pokal | Prvi krog - Severna sekcija | 🏟️ | 
+ Doncaster Rovers 🇬🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Ligovski pokal\nStadion: Moo
+ r Lane\, Salford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20240813-salford-city-doncaster-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240813T184500Z
+DTEND:20240813T203000Z
+SUMMARY:Salford City 0-2 Doncaster Rovers
+DESCRIPTION:Ligovski pokal
+LOCATION:Moor Lane\, Salford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250812-salford-city-rotherham-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250812
+DTEND;VALUE=DATE:20250813
+SUMMARY:SALFORD | Ligovski pokal | Prvi krog - Severna sekcija | 🏟️ | 
+ Rotherham United 🇬🇧
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Ligovski pokal\nStadion: Moo
+ r Lane\, Salford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250812-salford-city-rotherham-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250812T184500Z
+DTEND:20250812T203000Z
+SUMMARY:Salford City 0-0 Rotherham United
+DESCRIPTION:Ligovski pokal\nRotherham United won 3–2 on penalties.
+LOCATION:Moor Lane\, Salford
+END:VEVENT
+BEGIN:VEVENT
 UID:leaguecup-20260808-salford-city-shrewsbury-town-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:SALFORD | Ligovski pokal | Prvi krog - Severna sekcija | 🏟️ | 
@@ -18,7 +208,7 @@ DESCRIPTION:Začetek: 16:00 (Europe/Madrid) · Ligovski pokal\nStadion: Moo
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260808-salford-city-shrewsbury-town@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260808T140000Z
 DTEND:20260808T154500Z
 SUMMARY:Salford City 1-1 Shrewsbury Town

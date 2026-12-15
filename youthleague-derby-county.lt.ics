@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Derby County · Jaunimo lyga
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20200211-derby-county-borussia-dortmund-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200211
+DTEND;VALUE=DATE:20200212
+SUMMARY:DERBY | Jaunimo lyga | Atkrintamosios varžybos | 🏟️ | Borussi
+ a Dortmund 🇩🇪
+DESCRIPTION:Rungtynių pradžia: 15:00 (Europe/Madrid) · UEFA Jaunimo lyga
+ \nStadionas: Pride Park Stadium\, Derby
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20200211-derby-county-borussia-dortmund@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200211T140000Z
+DTEND:20200211T154500Z
+SUMMARY:Derby County 3-1 Borussia Dortmund
+DESCRIPTION:UEFA Jaunimo lyga
+LOCATION:Pride Park Stadium\, Derby
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20200304-red-bull-salzburg-derby-county-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200304
+DTEND;VALUE=DATE:20200305
+SUMMARY:DERBY | Jaunimo lyga | Aštuntfinalis | ✈️ | Red Bull Salzburg
+DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · UEFA Jaunimo lyga
+ \nStadionas: Untersberg-Arena\, Grödig
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20200304-red-bull-salzburg-derby-county@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200304T150000Z
+DTEND:20200304T164500Z
+SUMMARY:Red Bull Salzburg 4-1 Derby County
+DESCRIPTION:UEFA Jaunimo lyga
+LOCATION:Untersberg-Arena\, Grödig
+END:VEVENT
+END:VCALENDAR

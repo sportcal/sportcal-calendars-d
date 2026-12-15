@@ -4,11 +4,255 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Zrinjski Mostar · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Kup BiH\, Premier League BA.
-X-SPORTCAL-COMBINED:kupbih,premierleagueba
+X-WR-CALDESC:Totes les competicions: Conference League\, Kup BiH\, Premier 
+ League BA.
+X-SPORTCAL-COMBINED:conference,kupbih,premierleagueba
+BEGIN:VEVENT
+UID:conference-20230921-zrinjski-mostar-az-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230921
+DTEND;VALUE=DATE:20230922
+SUMMARY:ZRINJSKI | Liga konferencije | K1 | 🏟️ | AZ 🇳🇱
+DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Liga konferencije
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20230921-zrinjski-mostar-az@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230921T164500Z
+DTEND:20230921T183000Z
+SUMMARY:Zrinjski Mostar 4-3 AZ
+DESCRIPTION:UEFA Liga konferencije
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20231005-aston-villa-zrinjski-mostar-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231005
+DTEND;VALUE=DATE:20231006
+SUMMARY:ZRINJSKI | Liga konferencije | K2 | ✈️ | Aston Villa 🇬🇧
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga konferencije
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20231005-aston-villa-zrinjski-mostar@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231005T190000Z
+DTEND:20231005T204500Z
+SUMMARY:Aston Villa 1-0 Zrinjski Mostar
+DESCRIPTION:UEFA Liga konferencije
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20231026-zrinjski-mostar-legia-warszawa-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231026
+DTEND;VALUE=DATE:20231027
+SUMMARY:ZRINJSKI | Liga konferencije | K3 | 🏟️ | Legia Warszawa
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga konferencije
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20231026-zrinjski-mostar-legia-warszawa@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231026T190000Z
+DTEND:20231026T204500Z
+SUMMARY:Zrinjski Mostar 1-2 Legia Warszawa
+DESCRIPTION:UEFA Liga konferencije
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20231109-legia-warszawa-zrinjski-mostar-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231109
+DTEND;VALUE=DATE:20231110
+SUMMARY:ZRINJSKI | Liga konferencije | K4 | ✈️ | Legia Warszawa
+DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Liga konferencije
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20231109-legia-warszawa-zrinjski-mostar@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231109T174500Z
+DTEND:20231109T193000Z
+SUMMARY:Legia Warszawa 2-0 Zrinjski Mostar
+DESCRIPTION:UEFA Liga konferencije
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20231130-az-zrinjski-mostar-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231130
+DTEND;VALUE=DATE:20231201
+SUMMARY:ZRINJSKI | Liga konferencije | K5 | ✈️ | AZ 🇳🇱
+DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Liga konferencije
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20231130-az-zrinjski-mostar@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231130T174500Z
+DTEND:20231130T193000Z
+SUMMARY:AZ 1-0 Zrinjski Mostar
+DESCRIPTION:UEFA Liga konferencije
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20231214-zrinjski-mostar-aston-villa-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231214
+DTEND;VALUE=DATE:20231215
+SUMMARY:ZRINJSKI | Liga konferencije | K6 | 🏟️ | Aston Villa 🇬🇧
+DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Liga konferencije
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20231214-zrinjski-mostar-aston-villa@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231214T174500Z
+DTEND:20231214T193000Z
+SUMMARY:Zrinjski Mostar 1-1 Aston Villa
+DESCRIPTION:UEFA Liga konferencije
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251002-zrinjski-mostar-lincoln-red-imps-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251002
+DTEND;VALUE=DATE:20251003
+SUMMARY:ZRINJSKI | Liga konferencije | K1 | 🏟️ | Lincoln Red Imps 🇬
+ 🇮
+DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Liga konferencije\nStad
+ ion: Stadion pod Bijelim Brijegom\, Mostar
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251002-zrinjski-mostar-lincoln-red-imps@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251002T164500Z
+DTEND:20251002T183000Z
+SUMMARY:Zrinjski Mostar 5-0 Lincoln Red Imps
+DESCRIPTION:UEFA Liga konferencije
+LOCATION:Stadion pod Bijelim Brijegom\, Mostar
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251023-mainz-05-zrinjski-mostar-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251023
+DTEND;VALUE=DATE:20251024
+SUMMARY:ZRINJSKI | Liga konferencije | K2 | ✈️ | Mainz 05
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga konferencije\nStad
+ ion: Mewa Arena\, Mainz
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251023-mainz-05-zrinjski-mostar@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251023T190000Z
+DTEND:20251023T204500Z
+SUMMARY:Mainz 05 1-0 Zrinjski Mostar
+DESCRIPTION:UEFA Liga konferencije
+LOCATION:Mewa Arena\, Mainz
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251106-dynamo-kyiv-zrinjski-mostar-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251106
+DTEND;VALUE=DATE:20251107
+SUMMARY:ZRINJSKI | Liga konferencije | K3 | ✈️ | Dynamo Kyiv
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga konferencije\nStad
+ ion: Arena Lublin\, Lublin\, Poland
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251106-dynamo-kyiv-zrinjski-mostar@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251106T200000Z
+DTEND:20251106T214500Z
+SUMMARY:Dynamo Kyiv 6-0 Zrinjski Mostar
+DESCRIPTION:UEFA Liga konferencije
+LOCATION:Arena Lublin\, Lublin\, Poland
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251127-zrinjski-mostar-hacken-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251127
+DTEND;VALUE=DATE:20251128
+SUMMARY:ZRINJSKI | Liga konferencije | K4 | 🏟️ | Häcken
+DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Liga konferencije\nStad
+ ion: Stadion pod Bijelim Brijegom\, Mostar
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251127-zrinjski-mostar-hacken@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251127T174500Z
+DTEND:20251127T193000Z
+SUMMARY:Zrinjski Mostar 2-1 Häcken
+DESCRIPTION:UEFA Liga konferencije
+LOCATION:Stadion pod Bijelim Brijegom\, Mostar
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251211-rakow-czestochowa-zrinjski-mostar-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251211
+DTEND;VALUE=DATE:20251212
+SUMMARY:ZRINJSKI | Liga konferencije | K5 | ✈️ | Raków Częstochowa
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga konferencije\nStad
+ ion: Zagłębie Sports Park\, Sosnowiec
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251211-rakow-czestochowa-zrinjski-mostar@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251211T200000Z
+DTEND:20251211T214500Z
+SUMMARY:Raków Częstochowa 1-0 Zrinjski Mostar
+DESCRIPTION:UEFA Liga konferencije
+LOCATION:Zagłębie Sports Park\, Sosnowiec
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251218-zrinjski-mostar-rapid-wien-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251218
+DTEND;VALUE=DATE:20251219
+SUMMARY:ZRINJSKI | Liga konferencije | K6 | 🏟️ | Rapid Wien
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga konferencije\nStad
+ ion: Stadion pod Bijelim Brijegom\, Mostar
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251218-zrinjski-mostar-rapid-wien@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251218T200000Z
+DTEND:20251218T214500Z
+SUMMARY:Zrinjski Mostar 1-1 Rapid Wien
+DESCRIPTION:UEFA Liga konferencije
+LOCATION:Stadion pod Bijelim Brijegom\, Mostar
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20260219-zrinjski-mostar-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260219
+DTEND;VALUE=DATE:20260220
+SUMMARY:ZRINJSKI | Liga konferencije | Plej-of | 🏟️ | Crystal Palace 
+ 🇬🇧
+DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Liga konferencije\nStad
+ ion: Stadion pod Bijelim Brijegom\, Mostar
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20260219-zrinjski-mostar-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260219T174500Z
+DTEND:20260219T193000Z
+SUMMARY:Zrinjski Mostar 1-1 Crystal Palace
+DESCRIPTION:UEFA Liga konferencije
+LOCATION:Stadion pod Bijelim Brijegom\, Mostar
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20260226-crystal-palace-zrinjski-mostar-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260226
+DTEND;VALUE=DATE:20260227
+SUMMARY:ZRINJSKI | Liga konferencije | Plej-of | ✈️ | Crystal Palace 
+ 🇬🇧
+DESCRIPTION:Početak: 22:00 (Europe/Madrid) · UEFA Liga konferencije\nStad
+ ion: Selhurst Park\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20260226-crystal-palace-zrinjski-mostar@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260226T210000Z
+DTEND:20260226T224500Z
+SUMMARY:Crystal Palace 2-0 Zrinjski Mostar
+DESCRIPTION:UEFA Liga konferencije
+LOCATION:Selhurst Park\, London
+END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260809-zrinjski-mostar-celik-zenica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:ZRINJSKI | Премијер лига Босна и Херцегов
@@ -18,7 +262,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260809-zrinjski-mostar-celik-zenica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260809T190000Z
 DTEND:20260809T204500Z
 SUMMARY:Zrinjski Mostar 2-1 Čelik Zenica
@@ -27,7 +271,7 @@ LOCATION:HŠK 'Zrinjski'\, Mostar
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260816-radnik-bijeljina-zrinjski-mostar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:ZRINJSKI | Премијер лига Босна и Херцегов
@@ -37,7 +281,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260816-radnik-bijeljina-zrinjski-mostar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260816T190000Z
 DTEND:20260816T204500Z
 SUMMARY:Radnik Bijeljina 1-5 Zrinjski Mostar
@@ -47,7 +291,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260823-zrinjski-mostar-zeljeznicar-sarajevo-dia@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:ZRINJSKI | Премијер лига Босна и Херцегов
@@ -57,7 +301,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260823-zrinjski-mostar-zeljeznicar-sarajevo@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260823T190000Z
 DTEND:20260823T204500Z
 SUMMARY:Zrinjski Mostar 2-0 Željezničar Sarajevo
@@ -66,7 +310,7 @@ LOCATION:HŠK 'Zrinjski'\, Mostar
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260829-sarajevo-zrinjski-mostar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:ZRINJSKI | Премијер лига Босна и Херцегов
@@ -77,7 +321,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260829-sarajevo-zrinjski-mostar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260829T184500Z
 DTEND:20260829T203000Z
 SUMMARY:Sarajevo 0-1 Zrinjski Mostar
@@ -86,7 +330,7 @@ LOCATION:Olimpijski stadion Asim Ferhatović-Hase\, Sarajevo
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260901-zrinjski-mostar-bsk-banja-luka-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:ZRINJSKI | Премијер лига Босна и Херцегов
@@ -96,7 +340,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260901-zrinjski-mostar-bsk-banja-luka@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260901T184500Z
 DTEND:20260901T203000Z
 SUMMARY:Zrinjski Mostar 3-1 BSK Banja Luka
@@ -105,7 +349,7 @@ LOCATION:HŠK 'Zrinjski'\, Mostar
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260906-zrinjski-mostar-siroki-brijeg-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:ZRINJSKI | Премијер лига Босна и Херцегов
@@ -115,7 +359,7 @@ DESCRIPTION:Početak: 20:15 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260906-zrinjski-mostar-siroki-brijeg@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260906T181500Z
 DTEND:20260906T200000Z
 SUMMARY:Zrinjski Mostar 2-1 Široki Brijeg
@@ -124,7 +368,7 @@ LOCATION:HŠK 'Zrinjski'\, Mostar
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260912-borac-banja-luka-zrinjski-mostar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:ZRINJSKI | Премијер лига Босна и Херцегов
@@ -135,7 +379,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260912-borac-banja-luka-zrinjski-mostar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260912T184500Z
 DTEND:20260912T203000Z
 SUMMARY:Borac Banja Luka 1-0 Zrinjski Mostar
@@ -144,7 +388,7 @@ LOCATION:Gradski stadion Banja Luka\, Banja Luka
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260919-zrinjski-mostar-velez-mostar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:ZRINJSKI | Премијер лига Босна и Херцегов
@@ -154,7 +398,7 @@ DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260919-zrinjski-mostar-velez-mostar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260919T163000Z
 DTEND:20260919T181500Z
 SUMMARY:Zrinjski Mostar 2-0 Velež Mostar
@@ -163,7 +407,7 @@ LOCATION:HŠK 'Zrinjski'\, Mostar
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261011-sloga-doboj-zrinjski-mostar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:ZRINJSKI | Премијер лига Босна и Херцегов
@@ -173,7 +417,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261011-sloga-doboj-zrinjski-mostar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261011T140000Z
 DTEND:20261011T154500Z
 SUMMARY:Sloga Doboj 2-6 Zrinjski Mostar
@@ -182,7 +426,7 @@ LOCATION:LUKE\, Doboj
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261018-celik-zenica-zrinjski-mostar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:ZRINJSKI | Премијер лига Босна и Херцегов
@@ -192,7 +436,7 @@ DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261018-celik-zenica-zrinjski-mostar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261018T180000Z
 DTEND:20261018T194500Z
 SUMMARY:Čelik Zenica 0-3 Zrinjski Mostar
@@ -201,7 +445,7 @@ LOCATION:Bilino polje\, Zenica
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261023-zrinjski-mostar-radnik-bijeljina-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:ZRINJSKI | Премијер лига Босна и Херцегов
@@ -211,7 +455,7 @@ DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261023-zrinjski-mostar-radnik-bijeljina@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261023T180000Z
 DTEND:20261023T194500Z
 SUMMARY:Zrinjski Mostar 1-0 Radnik Bijeljina
@@ -220,7 +464,7 @@ LOCATION:HŠK 'Zrinjski'\, Mostar
 END:VEVENT
 BEGIN:VEVENT
 UID:kupbih-20261027-laktasi-zrinjski-mostar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:ZRINJSKI | Куп Босна и Херцеговина | Šesnaesti
@@ -230,7 +474,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Куп Босна и Хер
 END:VEVENT
 BEGIN:VEVENT
 UID:kupbih-20261027-laktasi-zrinjski-mostar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261027T170000Z
 DTEND:20261027T184500Z
 SUMMARY:Laktaši 1-3 Zrinjski Mostar
@@ -240,7 +484,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261031-zeljeznicar-sarajevo-zrinjski-mostar-dia@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:ZRINJSKI | Премијер лига Босна и Херцегов
@@ -250,7 +494,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261031-zeljeznicar-sarajevo-zrinjski-mostar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261031T150000Z
 DTEND:20261031T164500Z
 SUMMARY:Željezničar Sarajevo 0-4 Zrinjski Mostar
@@ -259,7 +503,7 @@ LOCATION:Stadion Grbavica\, Sarajevo
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261108-zrinjski-mostar-sarajevo-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:ZRINJSKI | Премијер лига Босна и Херцегов
@@ -269,7 +513,7 @@ DESCRIPTION:Početak: 17:30 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261108-zrinjski-mostar-sarajevo@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261108T163000Z
 DTEND:20261108T181500Z
 SUMMARY:Zrinjski Mostar 0-0 Sarajevo
@@ -278,7 +522,7 @@ LOCATION:HŠK 'Zrinjski'\, Mostar
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261121-bsk-banja-luka-zrinjski-mostar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:ZRINJSKI | Премијер лига Босна и Херцегов
@@ -288,7 +532,7 @@ DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261121-bsk-banja-luka-zrinjski-mostar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261121T120000Z
 DTEND:20261121T134500Z
 SUMMARY:BSK Banja Luka 1-2 Zrinjski Mostar
@@ -297,7 +541,7 @@ LOCATION:"Krupa"\, Krupa na Vrbasu
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261128-siroki-brijeg-zrinjski-mostar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:ZRINJSKI | Премијер лига Босна и Херцегов
@@ -307,7 +551,7 @@ DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261128-siroki-brijeg-zrinjski-mostar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261128T173000Z
 DTEND:20261128T191500Z
 SUMMARY:Široki Brijeg 1-2 Zrinjski Mostar
@@ -316,7 +560,7 @@ LOCATION:Pecara\, Široki Brijeg
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261202-zrinjski-mostar-borac-banja-luka-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:ZRINJSKI | Премијер лига Босна и Херцегов
@@ -326,7 +570,7 @@ DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261202-zrinjski-mostar-borac-banja-luka@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261202T193000Z
 DTEND:20261202T211500Z
 SUMMARY:Zrinjski Mostar 1-1 Borac Banja Luka
@@ -335,7 +579,7 @@ LOCATION:HŠK 'Zrinjski'\, Mostar
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261206-velez-mostar-zrinjski-mostar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:ZRINJSKI | Премијер лига Босна и Херцегов
@@ -346,7 +590,7 @@ DESCRIPTION:Početak: 17:30 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261206-velez-mostar-zrinjski-mostar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261206T163000Z
 DTEND:20261206T181500Z
 SUMMARY:Velež Mostar 0-0 Zrinjski Mostar
@@ -355,7 +599,7 @@ LOCATION:Stadion Rođeni\, Mostar - Vrapčići
 END:VEVENT
 BEGIN:VEVENT
 UID:kupbih-20270130-zrinjski-mostar-zeljeznicar-sarajevo-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:ZRINJSKI | Куп Босна и Херцеговина | Osmina fin
@@ -365,7 +609,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Куп Босна и Херце
 END:VEVENT
 BEGIN:VEVENT
 UID:kupbih-20270130-zrinjski-mostar-zeljeznicar-sarajevo@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Zrinjski Mostar - Željezničar Sarajevo · TBD

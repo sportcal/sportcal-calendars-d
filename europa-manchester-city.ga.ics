@@ -1,0 +1,263 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Manchester City · Sraith Europa
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20100916-rb-salzburg-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100916
+DTEND;VALUE=DATE:20100917
+SUMMARY:CITY | Sraith Europa | B1 | ✈️ | RB Salzburg 🇦🇹
+DESCRIPTION:Tús an chluiche: 19:00 (Europe/Madrid) · Sraith Europa UEFA\n
+ Staid: Red Bull Arena\, Wals-Siezenheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100916-rb-salzburg-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100916T170000Z
+DTEND:20100916T184500Z
+SUMMARY:RB Salzburg 0-2 Manchester City
+DESCRIPTION:Sraith Europa UEFA
+LOCATION:Red Bull Arena\, Wals-Siezenheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100930-manchester-city-juventus-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100930
+DTEND;VALUE=DATE:20101001
+SUMMARY:CITY | Sraith Europa | B2 | 🏟️ | Juventus 🇮🇹
+DESCRIPTION:Tús an chluiche: 21:05 (Europe/Madrid) · Sraith Europa UEFA\n
+ Staid: City of Manchester Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100930-manchester-city-juventus@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100930T190500Z
+DTEND:20100930T205000Z
+SUMMARY:Manchester City 1-1 Juventus
+DESCRIPTION:Sraith Europa UEFA
+LOCATION:City of Manchester Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20101021-manchester-city-lech-poznan-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101021
+DTEND;VALUE=DATE:20101022
+SUMMARY:CITY | Sraith Europa | B3 | 🏟️ | Lech Poznań 🇵🇱
+DESCRIPTION:Tús an chluiche: 21:05 (Europe/Madrid) · Sraith Europa UEFA\n
+ Staid: City of Manchester Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20101021-manchester-city-lech-poznan@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101021T190500Z
+DTEND:20101021T205000Z
+SUMMARY:Manchester City 3-1 Lech Poznań
+DESCRIPTION:Sraith Europa UEFA
+LOCATION:City of Manchester Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20101104-lech-poznan-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101104
+DTEND;VALUE=DATE:20101105
+SUMMARY:CITY | Sraith Europa | B4 | ✈️ | Lech Poznań 🇵🇱
+DESCRIPTION:Tús an chluiche: 19:00 (Europe/Madrid) · Sraith Europa UEFA\n
+ Staid: Stadion Miejski\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20101104-lech-poznan-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101104T180000Z
+DTEND:20101104T194500Z
+SUMMARY:Lech Poznań 3-1 Manchester City
+DESCRIPTION:Sraith Europa UEFA
+LOCATION:Stadion Miejski\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20101201-manchester-city-rb-salzburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101201
+DTEND;VALUE=DATE:20101202
+SUMMARY:CITY | Sraith Europa | B5 | 🏟️ | RB Salzburg 🇦🇹
+DESCRIPTION:Tús an chluiche: 21:05 (Europe/Madrid) · Sraith Europa UEFA\n
+ Staid: City of Manchester Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20101201-manchester-city-rb-salzburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101201T200500Z
+DTEND:20101201T215000Z
+SUMMARY:Manchester City 3-0 RB Salzburg
+DESCRIPTION:Sraith Europa UEFA
+LOCATION:City of Manchester Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20101216-juventus-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101216
+DTEND;VALUE=DATE:20101217
+SUMMARY:CITY | Sraith Europa | B6 | ✈️ | Juventus 🇮🇹
+DESCRIPTION:Tús an chluiche: 19:00 (Europe/Madrid) · Sraith Europa UEFA\n
+ Staid: Stadio Olimpico\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20101216-juventus-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101216T180000Z
+DTEND:20101216T194500Z
+SUMMARY:Juventus 1-1 Manchester City
+DESCRIPTION:Sraith Europa UEFA
+LOCATION:Stadio Olimpico\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110215-aris-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110215
+DTEND;VALUE=DATE:20110216
+SUMMARY:CITY | Sraith Europa | Babhta na 32 | ✈️ | Aris 🇬🇷
+DESCRIPTION:Tús an chluiche: 18:00 (Europe/Madrid) · Sraith Europa UEFA\n
+ Staid: Kleanthis Vikelidis Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110215-aris-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110215T170000Z
+DTEND:20110215T184500Z
+SUMMARY:Aris 0-0 Manchester City
+DESCRIPTION:Sraith Europa UEFA
+LOCATION:Kleanthis Vikelidis Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110224-manchester-city-aris-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110224
+DTEND;VALUE=DATE:20110225
+SUMMARY:CITY | Sraith Europa | Babhta na 32 | 🏟️ | Aris 🇬🇷
+DESCRIPTION:Tús an chluiche: 21:05 (Europe/Madrid) · Sraith Europa UEFA\n
+ Staid: City of Manchester Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110224-manchester-city-aris@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110224T200500Z
+DTEND:20110224T215000Z
+SUMMARY:Manchester City 3-0 Aris
+DESCRIPTION:Sraith Europa UEFA
+LOCATION:City of Manchester Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110310-dynamo-kyiv-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110310
+DTEND;VALUE=DATE:20110311
+SUMMARY:CITY | Sraith Europa | Babhta na 16 | ✈️ | Dynamo Kyiv
+DESCRIPTION:Tús an chluiche: 21:05 (Europe/Madrid) · Sraith Europa UEFA\n
+ Staid: Lobanovsky Dynamo Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110310-dynamo-kyiv-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110310T200500Z
+DTEND:20110310T215000Z
+SUMMARY:Dynamo Kyiv 2-0 Manchester City
+DESCRIPTION:Sraith Europa UEFA
+LOCATION:Lobanovsky Dynamo Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110317-manchester-city-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110317
+DTEND;VALUE=DATE:20110318
+SUMMARY:CITY | Sraith Europa | Babhta na 16 | 🏟️ | Dynamo Kyiv
+DESCRIPTION:Tús an chluiche: 19:00 (Europe/Madrid) · Sraith Europa UEFA\n
+ Staid: City of Manchester Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110317-manchester-city-dynamo-kyiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110317T180000Z
+DTEND:20110317T194500Z
+SUMMARY:Manchester City 1-0 Dynamo Kyiv
+DESCRIPTION:Sraith Europa UEFA
+LOCATION:City of Manchester Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120216-fc-porto-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120216
+DTEND;VALUE=DATE:20120217
+SUMMARY:CITY | Sraith Europa | Babhta na 32 | ✈️ | FC Porto 🇵🇹
+DESCRIPTION:Tús an chluiche: 21:05 (Europe/Madrid) · Sraith Europa UEFA\n
+ Staid: Estádio do Dragão\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120216-fc-porto-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120216T200500Z
+DTEND:20120216T215000Z
+SUMMARY:FC Porto 1-2 Manchester City
+DESCRIPTION:Sraith Europa UEFA
+LOCATION:Estádio do Dragão\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120222-manchester-city-fc-porto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120222
+DTEND;VALUE=DATE:20120223
+SUMMARY:CITY | Sraith Europa | Babhta na 32 | 🏟️ | FC Porto 🇵🇹
+DESCRIPTION:Tús an chluiche: 18:00 (Europe/Madrid) · Sraith Europa UEFA\n
+ Staid: City of Manchester Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120222-manchester-city-fc-porto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120222T170000Z
+DTEND:20120222T184500Z
+SUMMARY:Manchester City 4-0 FC Porto
+DESCRIPTION:Sraith Europa UEFA
+LOCATION:City of Manchester Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120308-sporting-portugal-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120308
+DTEND;VALUE=DATE:20120309
+SUMMARY:CITY | Sraith Europa | Babhta na 16 | ✈️ | Sporting Portugal 
+ 🇵🇹
+DESCRIPTION:Tús an chluiche: 19:00 (Europe/Madrid) · Sraith Europa UEFA\n
+ Staid: Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120308-sporting-portugal-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120308T180000Z
+DTEND:20120308T194500Z
+SUMMARY:Sporting Portugal 1-0 Manchester City
+DESCRIPTION:Sraith Europa UEFA
+LOCATION:Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120315-manchester-city-sporting-portugal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120315
+DTEND;VALUE=DATE:20120316
+SUMMARY:CITY | Sraith Europa | Babhta na 16 | 🏟️ | Sporting Portugal 
+ 🇵🇹
+DESCRIPTION:Tús an chluiche: 21:05 (Europe/Madrid) · Sraith Europa UEFA\n
+ Staid: City of Manchester Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120315-manchester-city-sporting-portugal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120315T200500Z
+DTEND:20120315T215000Z
+SUMMARY:Manchester City 3-2 Sporting Portugal
+DESCRIPTION:Sraith Europa UEFA
+LOCATION:City of Manchester Stadium\, Manchester
+END:VEVENT
+END:VCALENDAR

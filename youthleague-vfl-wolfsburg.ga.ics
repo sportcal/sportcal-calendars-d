@@ -1,0 +1,227 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VfL Wolfsburg · Sraith na hÓige
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20150915-vfl-wolfsburg-cska-moscow-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150915
+DTEND;VALUE=DATE:20150916
+SUMMARY:WOLFSBURG | Sraith na hÓige | B1 | 🏟️ | CSKA Moscow
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Sraith Óige UEFA\nS
+ taid: AOK Stadion\, Wolfsburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20150915-vfl-wolfsburg-cska-moscow@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150915T140000Z
+DTEND:20150915T154500Z
+SUMMARY:VfL Wolfsburg 2-4 CSKA Moscow
+DESCRIPTION:Sraith Óige UEFA
+LOCATION:AOK Stadion\, Wolfsburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20150930-manchester-united-vfl-wolfsburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150930
+DTEND;VALUE=DATE:20151001
+SUMMARY:WOLFSBURG | Sraith na hÓige | B2 | ✈️ | Manchester United 🇬
+ 🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Sraith Óige UEFA\nS
+ taid: Leigh Sports Village\, Leigh
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20150930-manchester-united-vfl-wolfsburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150930T140000Z
+DTEND:20150930T154500Z
+SUMMARY:Manchester United 1-1 VfL Wolfsburg
+DESCRIPTION:Sraith Óige UEFA
+LOCATION:Leigh Sports Village\, Leigh
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151021-vfl-wolfsburg-psv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151021
+DTEND;VALUE=DATE:20151022
+SUMMARY:WOLFSBURG | Sraith na hÓige | B3 | 🏟️ | PSV 🇳🇱
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Sraith Óige UEFA\nS
+ taid: AOK Stadion\, Wolfsburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151021-vfl-wolfsburg-psv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151021T140000Z
+DTEND:20151021T154500Z
+SUMMARY:VfL Wolfsburg 4-1 PSV
+DESCRIPTION:Sraith Óige UEFA
+LOCATION:AOK Stadion\, Wolfsburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151103-psv-vfl-wolfsburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151103
+DTEND;VALUE=DATE:20151104
+SUMMARY:WOLFSBURG | Sraith na hÓige | B4 | ✈️ | PSV 🇳🇱
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Sraith Óige UEFA\nS
+ taid: De Herdgang\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151103-psv-vfl-wolfsburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151103T150000Z
+DTEND:20151103T164500Z
+SUMMARY:PSV 2-1 VfL Wolfsburg
+DESCRIPTION:Sraith Óige UEFA
+LOCATION:De Herdgang\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151125-cska-moscow-vfl-wolfsburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151125
+DTEND;VALUE=DATE:20151126
+SUMMARY:WOLFSBURG | Sraith na hÓige | B5 | ✈️ | CSKA Moscow
+DESCRIPTION:Tús an chluiche: 12:00 (Europe/Madrid) · Sraith Óige UEFA\nS
+ taid: Oktyabr Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151125-cska-moscow-vfl-wolfsburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151125T110000Z
+DTEND:20151125T124500Z
+SUMMARY:CSKA Moscow 1-2 VfL Wolfsburg
+DESCRIPTION:Sraith Óige UEFA
+LOCATION:Oktyabr Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151208-vfl-wolfsburg-manchester-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151208
+DTEND;VALUE=DATE:20151209
+SUMMARY:WOLFSBURG | Sraith na hÓige | B6 | 🏟️ | Manchester United 
+ 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Sraith Óige UEFA\nS
+ taid: AOK Stadion\, Wolfsburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151208-vfl-wolfsburg-manchester-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151208T150000Z
+DTEND:20151208T164500Z
+SUMMARY:VfL Wolfsburg 0-2 Manchester United
+DESCRIPTION:Sraith Óige UEFA
+LOCATION:AOK Stadion\, Wolfsburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20210914-lille-vfl-wolfsburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210914
+DTEND;VALUE=DATE:20210915
+SUMMARY:WOLFSBURG | Sraith na hÓige | B1 | ✈️ | Lille 🇫🇷
+DESCRIPTION:Tús an chluiche: 14:00 (Europe/Madrid) · Sraith Óige UEFA\nS
+ taid: Domaine de Luchin\, Lille
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20210914-lille-vfl-wolfsburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210914T120000Z
+DTEND:20210914T134500Z
+SUMMARY:Lille 2-0 VfL Wolfsburg
+DESCRIPTION:Sraith Óige UEFA
+LOCATION:Domaine de Luchin\, Lille
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20210929-vfl-wolfsburg-sevilla-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210929
+DTEND;VALUE=DATE:20210930
+SUMMARY:WOLFSBURG | Sraith na hÓige | B2 | 🏟️ | Sevilla FC
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Sraith Óige UEFA\nS
+ taid: AOK Stadion\, Wolfsburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20210929-vfl-wolfsburg-sevilla-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210929T140000Z
+DTEND:20210929T154500Z
+SUMMARY:VfL Wolfsburg 1-1 Sevilla FC
+DESCRIPTION:Sraith Óige UEFA
+LOCATION:AOK Stadion\, Wolfsburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211020-red-bull-salzburg-vfl-wolfsburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211020
+DTEND;VALUE=DATE:20211021
+SUMMARY:WOLFSBURG | Sraith na hÓige | B3 | ✈️ | Red Bull Salzburg
+DESCRIPTION:Tús an chluiche: 14:00 (Europe/Madrid) · Sraith Óige UEFA\nS
+ taid: Stadion Grödig\, Grödig
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211020-red-bull-salzburg-vfl-wolfsburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211020T120000Z
+DTEND:20211020T134500Z
+SUMMARY:Red Bull Salzburg 3-0 VfL Wolfsburg
+DESCRIPTION:Sraith Óige UEFA
+LOCATION:Stadion Grödig\, Grödig
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211102-vfl-wolfsburg-red-bull-salzburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211102
+DTEND;VALUE=DATE:20211103
+SUMMARY:WOLFSBURG | Sraith na hÓige | B4 | 🏟️ | Red Bull Salzburg
+DESCRIPTION:Tús an chluiche: 14:00 (Europe/Madrid) · Sraith Óige UEFA\nS
+ taid: AOK Stadion\, Wolfsburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211102-vfl-wolfsburg-red-bull-salzburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211102T130000Z
+DTEND:20211102T144500Z
+SUMMARY:VfL Wolfsburg 1-2 Red Bull Salzburg
+DESCRIPTION:Sraith Óige UEFA
+LOCATION:AOK Stadion\, Wolfsburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211123-sevilla-fc-vfl-wolfsburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211123
+DTEND;VALUE=DATE:20211124
+SUMMARY:WOLFSBURG | Sraith na hÓige | B5 | ✈️ | Sevilla FC
+DESCRIPTION:Tús an chluiche: 14:00 (Europe/Madrid) · Sraith Óige UEFA\nS
+ taid: Estadio Jesús Navas\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211123-sevilla-fc-vfl-wolfsburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211123T130000Z
+DTEND:20211123T144500Z
+SUMMARY:Sevilla FC 2-0 VfL Wolfsburg
+DESCRIPTION:Sraith Óige UEFA
+LOCATION:Estadio Jesús Navas\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211208-vfl-wolfsburg-lille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211208
+DTEND;VALUE=DATE:20211209
+SUMMARY:WOLFSBURG | Sraith na hÓige | B6 | 🏟️ | Lille 🇫🇷
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Sraith Óige UEFA\nS
+ taid: AOK Stadion\, Wolfsburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211208-vfl-wolfsburg-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211208T150000Z
+DTEND:20211208T164500Z
+SUMMARY:VfL Wolfsburg 0-3 Lille
+DESCRIPTION:Sraith Óige UEFA
+LOCATION:AOK Stadion\, Wolfsburg
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,301 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Belenenses · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Europa League\, Taça de Portugal.
+X-SPORTCAL-COMBINED:europa,tacadeportugal
+BEGIN:VEVENT
+UID:europa-20150917-lech-poznan-belenenses-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150917
+DTEND;VALUE=DATE:20150918
+SUMMARY:BELENENSES | Sraith Europa | B1 | ✈️ | Lech Poznań 🇵🇱
+DESCRIPTION:Tús an chluiche: 21:05 (Europe/Madrid) · Sraith Europa UEFA\n
+ Staid: INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20150917-lech-poznan-belenenses@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150917T190500Z
+DTEND:20150917T205000Z
+SUMMARY:Lech Poznań 0-0 Belenenses
+DESCRIPTION:Sraith Europa UEFA
+LOCATION:INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151001-belenenses-acf-fiorentina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151001
+DTEND;VALUE=DATE:20151002
+SUMMARY:BELENENSES | Sraith Europa | B2 | 🏟️ | ACF Fiorentina
+DESCRIPTION:Tús an chluiche: 19:00 (Europe/Madrid) · Sraith Europa UEFA\n
+ Staid: Estádio do Restelo\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151001-belenenses-acf-fiorentina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151001T170000Z
+DTEND:20151001T184500Z
+SUMMARY:Belenenses 0-4 ACF Fiorentina
+DESCRIPTION:Sraith Europa UEFA
+LOCATION:Estádio do Restelo\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151022-fc-basel-belenenses-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151022
+DTEND;VALUE=DATE:20151023
+SUMMARY:BELENENSES | Sraith Europa | B3 | ✈️ | FC Basel
+DESCRIPTION:Tús an chluiche: 19:00 (Europe/Madrid) · Sraith Europa UEFA\n
+ Staid: St. Jakob-Park\, Basel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151022-fc-basel-belenenses@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151022T170000Z
+DTEND:20151022T184500Z
+SUMMARY:FC Basel 1-2 Belenenses
+DESCRIPTION:Sraith Europa UEFA
+LOCATION:St. Jakob-Park\, Basel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151105-belenenses-fc-basel-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151105
+DTEND;VALUE=DATE:20151106
+SUMMARY:BELENENSES | Sraith Europa | B4 | 🏟️ | FC Basel
+DESCRIPTION:Tús an chluiche: 21:05 (Europe/Madrid) · Sraith Europa UEFA\n
+ Staid: Estádio do Restelo\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151105-belenenses-fc-basel@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151105T200500Z
+DTEND:20151105T215000Z
+SUMMARY:Belenenses 0-2 FC Basel
+DESCRIPTION:Sraith Europa UEFA
+LOCATION:Estádio do Restelo\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151126-belenenses-lech-poznan-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151126
+DTEND;VALUE=DATE:20151127
+SUMMARY:BELENENSES | Sraith Europa | B5 | 🏟️ | Lech Poznań 🇵🇱
+DESCRIPTION:Tús an chluiche: 19:00 (Europe/Madrid) · Sraith Europa UEFA\n
+ Staid: Estádio do Restelo\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151126-belenenses-lech-poznan@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151126T180000Z
+DTEND:20151126T194500Z
+SUMMARY:Belenenses 0-0 Lech Poznań
+DESCRIPTION:Sraith Europa UEFA
+LOCATION:Estádio do Restelo\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151210-acf-fiorentina-belenenses-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151210
+DTEND;VALUE=DATE:20151211
+SUMMARY:BELENENSES | Sraith Europa | B6 | ✈️ | ACF Fiorentina
+DESCRIPTION:Tús an chluiche: 21:05 (Europe/Madrid) · Sraith Europa UEFA\n
+ Staid: Stadio Artemio Franchi\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151210-acf-fiorentina-belenenses@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151210T200500Z
+DTEND:20151210T215000Z
+SUMMARY:ACF Fiorentina 1-0 Belenenses
+DESCRIPTION:Sraith Europa UEFA
+LOCATION:Stadio Artemio Franchi\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210925-belenenses-pero-pinheiro-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210925
+DTEND;VALUE=DATE:20210926
+SUMMARY:BELENENSES | Taça de Portugal | Dara babhta | 🏟️ | Pêro Pinh
+ eiro 🇵🇹
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Taça de Portugal\nS
+ taid: Estádio do Restelo\, Belém
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210925-belenenses-pero-pinheiro@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210925T140000Z
+DTEND:20210925T154500Z
+SUMMARY:Belenenses 5-3 Pêro Pinheiro
+DESCRIPTION:Taça de Portugal
+LOCATION:Estádio do Restelo\, Belém
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211015-belenenses-sporting-portugal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211015
+DTEND;VALUE=DATE:20211016
+SUMMARY:BELENENSES | Taça de Portugal | Tríú babhta | 🏟️ | Sporting
+  Portugal 🇵🇹
+DESCRIPTION:Tús an chluiche: 21:45 (Europe/Madrid) · Taça de Portugal\nS
+ taid: Estádio do Restelo\, Belém
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211015-belenenses-sporting-portugal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211015T194500Z
+DTEND:20211015T213000Z
+SUMMARY:Belenenses 0-4 Sporting Portugal
+DESCRIPTION:Taça de Portugal
+LOCATION:Estádio do Restelo\, Belém
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221001-belenenses-torreense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221001
+DTEND;VALUE=DATE:20221002
+SUMMARY:BELENENSES | Taça de Portugal | Dara babhta | 🏟️ | Torreense 
+ 🇵🇹
+DESCRIPTION:Tús an chluiche: 17:45 (Europe/Madrid) · Taça de Portugal\nS
+ taid: Estádio do Restelo\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221001-belenenses-torreense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221001T154500Z
+DTEND:20221001T173000Z
+SUMMARY:Belenenses 3-1 Torreense
+DESCRIPTION:Taça de Portugal
+LOCATION:Estádio do Restelo\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221015-sanjoanense-belenenses-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221015
+DTEND;VALUE=DATE:20221016
+SUMMARY:BELENENSES | Taça de Portugal | Tríú babhta | ✈️ | Sanjoanen
+ se 🇵🇹
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Taça de Portugal\nS
+ taid: Estádio Conde Dias Garcia\, São João da Madeira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221015-sanjoanense-belenenses@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221015T140000Z
+DTEND:20221015T154500Z
+SUMMARY:Sanjoanense 3-2 Belenenses
+DESCRIPTION:Taça de Portugal
+LOCATION:Estádio Conde Dias Garcia\, São João da Madeira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240908-sp-viana-alentejo-belenenses-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:BELENENSES | Taça de Portugal | Céad babhta | ✈️ | Sp. Viana 
+ Alentejo 🇵🇹
+DESCRIPTION:Taça de Portugal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240908-sp-viana-alentejo-belenenses@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:Sp. Viana Alentejo 1-2 Belenenses
+DESCRIPTION:Taça de Portugal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240922-belenenses-trofense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+SUMMARY:BELENENSES | Taça de Portugal | Dara babhta | 🏟️ | Trofense 
+ 🇵🇹
+DESCRIPTION:Taça de Portugal\nStaid: Estádio do Restelo
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240922-belenenses-trofense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+SUMMARY:Belenenses 3-0 Trofense
+DESCRIPTION:Taça de Portugal
+LOCATION:Estádio do Restelo
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20241019-belenenses-gil-vicente-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241019
+DTEND;VALUE=DATE:20241020
+SUMMARY:BELENENSES | Taça de Portugal | Tríú babhta | 🏟️ | Gil Vice
+ nte 🇵🇹
+DESCRIPTION:Taça de Portugal\nStaid: Estádio do Restelo
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20241019-belenenses-gil-vicente@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241019
+DTEND;VALUE=DATE:20241020
+SUMMARY:Belenenses 0-2 Gil Vicente
+DESCRIPTION:Taça de Portugal
+LOCATION:Estádio do Restelo
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20260830-lusitano-evora-belenenses-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:BELENENSES | Taça de Portugal | Céad babhta | ✈️ | Lusitano 
+ Évora 🇵🇹
+DESCRIPTION:Taça de Portugal\nStaid: Campo Estrela
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20260830-lusitano-evora-belenenses@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:Lusitano Évora 1-2 Belenenses
+DESCRIPTION:Taça de Portugal
+LOCATION:Campo Estrela
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20260919-beira-mar-belenenses-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:BELENENSES | Taça de Portugal | Dara babhta | ✈️ | Beira-Mar 
+ 🇵🇹
+DESCRIPTION:Taça de Portugal\nStaid: Estádio Municipal de Aveiro – Már
+ io Duarte
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20260919-beira-mar-belenenses@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:Beira-Mar 0-2 Belenenses
+DESCRIPTION:Taça de Portugal
+LOCATION:Estádio Municipal de Aveiro – Mário Duarte
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261018-belenenses-fc-arouca-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:BELENENSES | Taça de Portugal | Tríú babhta | 🏟️ | FC Arouc
+ a 🇵🇹
+DESCRIPTION:Taça de Portugal\nStaid: Estádio do Restelo
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261018-belenenses-fc-arouca@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:Belenenses 3-4 FC Arouca
+DESCRIPTION:Taça de Portugal\nTar éis am breise.
+LOCATION:Estádio do Restelo
+END:VEVENT
+END:VCALENDAR
