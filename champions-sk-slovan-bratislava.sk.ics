@@ -9,7 +9,7 @@ X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
 BEGIN:VEVENT
 UID:champions-20260909-paris-saint-germain-sk-slovan-bratislava-dia@sportca
  l
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:SLOVAN | Liga majstrov | K1 | ✈️ | Paris Saint-Germain 🇫🇷
@@ -18,7 +18,7 @@ DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260909-paris-saint-germain-sk-slovan-bratislava@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20260909T190000Z
 DTEND:20260909T204500Z
 SUMMARY:Paris Saint-Germain 6-1 SK Slovan Bratislava
@@ -27,7 +27,7 @@ LOCATION:Parc des Princes\, Paris
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261014-sk-slovan-bratislava-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:SLOVAN | Liga majstrov | K2 | 🏟️ | VfB Stuttgart 🇩🇪
@@ -36,7 +36,7 @@ DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261014-sk-slovan-bratislava-vfb-stuttgart@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261014T190000Z
 DTEND:20261014T204500Z
 SUMMARY:SK Slovan Bratislava 0-3 VfB Stuttgart
@@ -45,25 +45,25 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261020-as-roma-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:SLOVAN | Liga majstrov | K3 | ✈️ | AS Roma 🇮🇹
 DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
- ón: Stadio Olimpico
+ ón: Stadio Olimpico\, Rome
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261020-as-roma-sk-slovan-bratislava@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261020T190000Z
 DTEND:20261020T204500Z
 SUMMARY:AS Roma 4-0 SK Slovan Bratislava
 DESCRIPTION:Liga majstrov UEFA
-LOCATION:Stadio Olimpico
+LOCATION:Stadio Olimpico\, Rome
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261103-lask-linz-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:SLOVAN | Liga majstrov | K4 | ✈️ | LASK Linz 🇦🇹
@@ -72,7 +72,7 @@ DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261103-lask-linz-sk-slovan-bratislava@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261103T200000Z
 DTEND:20261103T214500Z
 SUMMARY:LASK Linz 4-0 SK Slovan Bratislava
@@ -81,7 +81,7 @@ LOCATION:Linzer Stadion\, Linz
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261124-sk-slovan-bratislava-real-betis-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:SLOVAN | Liga majstrov | K5 | 🏟️ | Real Betis 🇪🇸
@@ -90,7 +90,7 @@ DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261124-sk-slovan-bratislava-real-betis@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261124T200000Z
 DTEND:20261124T214500Z
 SUMMARY:SK Slovan Bratislava 0-2 Real Betis
@@ -99,7 +99,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261209-sk-slovan-bratislava-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:SLOVAN | Liga majstrov | K6 | 🏟️ | Shakhtar Donetsk 🇺🇦
@@ -108,7 +108,7 @@ DESCRIPTION:Začiatok: 18:45 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261209-sk-slovan-bratislava-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261209T174500Z
 DTEND:20261209T193000Z
 SUMMARY:SK Slovan Bratislava 0-3 Shakhtar Donetsk
@@ -117,7 +117,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270119-lille-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:SLOVAN | Liga majstrov | K7 | ✈️ | Lille 🇫🇷
@@ -126,7 +126,7 @@ DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270119-lille-sk-slovan-bratislava@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20270119T200000Z
 DTEND:20270119T214500Z
 SUMMARY:Lille - SK Slovan Bratislava
@@ -135,7 +135,7 @@ LOCATION:Decathlon Arena – Stade Pierre-Mauroy\, Lille
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-sk-slovan-bratislava-inter-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:SLOVAN | Liga majstrov | K8 | 🏟️ | Inter 🇮🇹
@@ -144,7 +144,7 @@ DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-sk-slovan-bratislava-inter@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20270127T200000Z
 DTEND:20270127T214500Z
 SUMMARY:SK Slovan Bratislava - Inter
