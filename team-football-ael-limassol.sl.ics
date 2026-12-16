@@ -4,12 +4,48 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:AEL Limassol · Totes les competicions
-X-WR-CALDESC:Totes les competicions: First Division\, Cypriot Cup\, Europa 
- League.
-X-SPORTCAL-COMBINED:cyfirstdiv,cypriotcup,europa
+X-WR-CALDESC:Totes les competicions: Champions\, First Division\, Cypriot C
+ up\, Europa League.
+X-SPORTCAL-COMBINED:champions,cyfirstdiv,cypriotcup,europa
+BEGIN:VEVENT
+UID:champions-19680918-real-madrid-ael-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19680918
+DTEND;VALUE=DATE:19680919
+SUMMARY:AEL LIMASSOL | Liga prvakov | Prvi krog | ✈️ | Real Madrid 🇪
+ 🇸
+DESCRIPTION:Liga prvakov UEFA\nStadion: Santiago Bernabéu Stadium\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19680918-real-madrid-ael-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19680918
+DTEND;VALUE=DATE:19680919
+SUMMARY:Real Madrid 6-0 AEL Limassol
+DESCRIPTION:Liga prvakov UEFA
+LOCATION:Santiago Bernabéu Stadium\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19680926-ael-limassol-real-madrid-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19680926
+DTEND;VALUE=DATE:19680927
+SUMMARY:AEL LIMASSOL | Liga prvakov | Prvi krog | 🏟️ | Real Madrid 
+ 🇪🇸
+DESCRIPTION:Liga prvakov UEFA\nStadion: Santiago Bernabéu Stadium\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19680926-ael-limassol-real-madrid@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19680926
+DTEND;VALUE=DATE:19680927
+SUMMARY:AEL Limassol 0-6 Real Madrid
+DESCRIPTION:Liga prvakov UEFA
+LOCATION:Santiago Bernabéu Stadium\, Madrid
+END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120920-ael-limassol-borussia-monchengladbach-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20120920
 DTEND;VALUE=DATE:20120921
 SUMMARY:AEL LIMASSOL | Evropska liga | K1 | 🏟️ | Borussia Mönchenglad
@@ -19,7 +55,7 @@ DESCRIPTION:Začetek: 19:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120920-ael-limassol-borussia-monchengladbach@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20120920T170000Z
 DTEND:20120920T184500Z
 SUMMARY:AEL Limassol 0-0 Borussia Mönchengladbach
@@ -28,7 +64,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121004-olympique-marseille-ael-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20121004
 DTEND;VALUE=DATE:20121005
 SUMMARY:AEL LIMASSOL | Evropska liga | K2 | ✈️ | Olympique Marseille 
@@ -38,7 +74,7 @@ DESCRIPTION:Začetek: 21:05 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121004-olympique-marseille-ael-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20121004T190500Z
 DTEND:20121004T205000Z
 SUMMARY:Olympique Marseille 5-1 AEL Limassol
@@ -47,7 +83,7 @@ LOCATION:Stade Vélodrome\, Marseille
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121025-ael-limassol-fenerbahce-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20121025
 DTEND;VALUE=DATE:20121026
 SUMMARY:AEL LIMASSOL | Evropska liga | K3 | 🏟️ | Fenerbahçe 🇹🇷
@@ -56,7 +92,7 @@ DESCRIPTION:Začetek: 21:05 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121025-ael-limassol-fenerbahce@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20121025T190500Z
 DTEND:20121025T205000Z
 SUMMARY:AEL Limassol 0-1 Fenerbahçe
@@ -65,7 +101,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121108-fenerbahce-ael-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20121108
 DTEND;VALUE=DATE:20121109
 SUMMARY:AEL LIMASSOL | Evropska liga | K4 | ✈️ | Fenerbahçe 🇹🇷
@@ -74,7 +110,7 @@ DESCRIPTION:Začetek: 19:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121108-fenerbahce-ael-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20121108T180000Z
 DTEND:20121108T194500Z
 SUMMARY:Fenerbahçe 2-0 AEL Limassol
@@ -83,7 +119,7 @@ LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121122-borussia-monchengladbach-ael-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20121122
 DTEND;VALUE=DATE:20121123
 SUMMARY:AEL LIMASSOL | Evropska liga | K5 | ✈️ | Borussia Mönchengladb
@@ -93,7 +129,7 @@ DESCRIPTION:Začetek: 21:05 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121122-borussia-monchengladbach-ael-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20121122T200500Z
 DTEND:20121122T215000Z
 SUMMARY:Borussia Mönchengladbach 2-0 AEL Limassol
@@ -102,7 +138,7 @@ LOCATION:Borussia-Park\, Mönchengladbach
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121206-ael-limassol-olympique-marseille-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20121206
 DTEND;VALUE=DATE:20121207
 SUMMARY:AEL LIMASSOL | Evropska liga | K6 | 🏟️ | Olympique Marseille 
@@ -112,7 +148,7 @@ DESCRIPTION:Začetek: 19:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121206-ael-limassol-olympique-marseille@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20121206T180000Z
 DTEND:20121206T194500Z
 SUMMARY:AEL Limassol 3-0 Olympique Marseille
@@ -120,8 +156,387 @@ DESCRIPTION:Evropska liga UEFA
 LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
+UID:cypriotcup-20140108-apoel-ael-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20140108
+DTEND;VALUE=DATE:20140109
+SUMMARY:AEL LIMASSOL | Ciprski pokal | Drugi krog - Prva tekma | ✈️ | A
+ POEL 🇨🇾
+DESCRIPTION:Začetek: 18:00 (Europe/Madrid) · Ciprski pokal\nStadion: GSP 
+ Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20140108-apoel-ael-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20140108T170000Z
+DTEND:20140108T184500Z
+SUMMARY:APOEL 1-0 AEL Limassol
+DESCRIPTION:Ciprski pokal
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20140122-ael-limassol-apoel-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20140122
+DTEND;VALUE=DATE:20140123
+SUMMARY:AEL LIMASSOL | Ciprski pokal | Drugi krog - Povratna tekma | 🏟
+ ️ | APOEL 🇨🇾
+DESCRIPTION:Začetek: 14:00 (Europe/Madrid) · Ciprski pokal\nStadion: Tsir
+ ion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20140122-ael-limassol-apoel@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20140122T130000Z
+DTEND:20140122T144500Z
+SUMMARY:AEL Limassol 0-1 APOEL
+DESCRIPTION:Ciprski pokal
+LOCATION:Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160113-ael-limassol-ayia-napa-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20160113
+DTEND;VALUE=DATE:20160114
+SUMMARY:AEL LIMASSOL | Ciprski pokal | Drugi krog - Prva tekma | 🏟️ | 
+ Ayia Napa 🇨🇾
+DESCRIPTION:Začetek: 16:00 (Europe/Madrid) · Ciprski pokal\nStadion: Tsir
+ ion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160113-ael-limassol-ayia-napa@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20160113T150000Z
+DTEND:20160113T164500Z
+SUMMARY:AEL Limassol 1-0 Ayia Napa
+DESCRIPTION:Ciprski pokal
+LOCATION:Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160120-ayia-napa-ael-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20160120
+DTEND;VALUE=DATE:20160121
+SUMMARY:AEL LIMASSOL | Ciprski pokal | Drugi krog - Povratna tekma | ✈️
+  | Ayia Napa 🇨🇾
+DESCRIPTION:Začetek: 16:00 (Europe/Madrid) · Ciprski pokal\nStadion: Taso
+ s Markou Stadium\, Paralimni
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160120-ayia-napa-ael-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20160120T150000Z
+DTEND:20160120T164500Z
+SUMMARY:Ayia Napa 1-2 AEL Limassol
+DESCRIPTION:Ciprski pokal
+LOCATION:Tasos Markou Stadium\, Paralimni
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160210-apollon-limassol-ael-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20160210
+DTEND;VALUE=DATE:20160211
+SUMMARY:AEL LIMASSOL | Ciprski pokal | Četrtfinala - Prva tekma | ✈️ |
+  Apollon Limassol 🇨🇾
+DESCRIPTION:Začetek: 15:00 (Europe/Madrid) · Ciprski pokal\nStadion: Tsir
+ ion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160210-apollon-limassol-ael-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20160210T140000Z
+DTEND:20160210T154500Z
+SUMMARY:Apollon Limassol 2-0 AEL Limassol
+DESCRIPTION:Ciprski pokal
+LOCATION:Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160224-ael-limassol-apollon-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20160224
+DTEND;VALUE=DATE:20160225
+SUMMARY:AEL LIMASSOL | Ciprski pokal | Četrtfinala - Povratna tekma | 🏟
+ ️ | Apollon Limassol 🇨🇾
+DESCRIPTION:Začetek: 15:00 (Europe/Madrid) · Ciprski pokal\nStadion: Tsir
+ ion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160224-ael-limassol-apollon-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20160224T140000Z
+DTEND:20160224T154500Z
+SUMMARY:AEL Limassol 0-1 Apollon Limassol
+DESCRIPTION:Ciprski pokal
+LOCATION:Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20161102-alki-oroklini-ael-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20161102
+DTEND;VALUE=DATE:20161103
+SUMMARY:AEL LIMASSOL | Ciprski pokal | Prvi krog | ✈️ | Alki Oroklini 
+ 🇨🇾
+DESCRIPTION:Začetek: 17:00 (Europe/Madrid) · Ciprski pokal\nStadion: Ammo
+ chostos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20161102-alki-oroklini-ael-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20161102T160000Z
+DTEND:20161102T174500Z
+SUMMARY:Alki Oroklini 1-2 AEL Limassol
+DESCRIPTION:Ciprski pokal
+LOCATION:Ammochostos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170111-aris-limassol-ael-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20170111
+DTEND;VALUE=DATE:20170112
+SUMMARY:AEL LIMASSOL | Ciprski pokal | Drugi krog - Prva tekma | ✈️ | A
+ ris Limassol 🇨🇾
+DESCRIPTION:Začetek: 18:00 (Europe/Madrid) · Ciprski pokal\nStadion: Tsir
+ ion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170111-aris-limassol-ael-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20170111T170000Z
+DTEND:20170111T184500Z
+SUMMARY:Aris Limassol 0-2 AEL Limassol
+DESCRIPTION:Ciprski pokal
+LOCATION:Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170125-ael-limassol-aris-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20170125
+DTEND;VALUE=DATE:20170126
+SUMMARY:AEL LIMASSOL | Ciprski pokal | Drugi krog - Povratna tekma | 🏟
+ ️ | Aris Limassol 🇨🇾
+DESCRIPTION:Začetek: 14:00 (Europe/Madrid) · Ciprski pokal\nStadion: Tsir
+ ion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170125-ael-limassol-aris-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20170125T130000Z
+DTEND:20170125T144500Z
+SUMMARY:AEL Limassol 1-0 Aris Limassol
+DESCRIPTION:Ciprski pokal
+LOCATION:Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170405-apoel-ael-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20170405
+DTEND;VALUE=DATE:20170406
+SUMMARY:AEL LIMASSOL | Ciprski pokal | Četrtfinala - Prva tekma | ✈️ |
+  APOEL 🇨🇾
+DESCRIPTION:Začetek: 15:00 (Europe/Madrid) · Ciprski pokal\nStadion: GSP 
+ Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170405-apoel-ael-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20170405T130000Z
+DTEND:20170405T144500Z
+SUMMARY:APOEL 0-0 AEL Limassol
+DESCRIPTION:Ciprski pokal
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170419-ael-limassol-apoel-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20170419
+DTEND;VALUE=DATE:20170420
+SUMMARY:AEL LIMASSOL | Ciprski pokal | Četrtfinala - Povratna tekma | 🏟
+ ️ | APOEL 🇨🇾
+DESCRIPTION:Začetek: 15:00 (Europe/Madrid) · Ciprski pokal\nStadion: Tsir
+ ion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170419-ael-limassol-apoel@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20170419T130000Z
+DTEND:20170419T144500Z
+SUMMARY:AEL Limassol 1-1 APOEL
+DESCRIPTION:Ciprski pokal
+LOCATION:Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20171206-ayia-napa-ael-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20171206
+DTEND;VALUE=DATE:20171207
+SUMMARY:AEL LIMASSOL | Ciprski pokal | Prvi krog | ✈️ | Ayia Napa 🇨
+ 🇾
+DESCRIPTION:Začetek: 17:00 (Europe/Madrid) · Ciprski pokal\nStadion: GSZ 
+ Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20171206-ayia-napa-ael-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20171206T160000Z
+DTEND:20171206T174500Z
+SUMMARY:Ayia Napa 2-1 AEL Limassol
+DESCRIPTION:Ciprski pokal
+LOCATION:GSZ Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20181205-omonia-aradippou-ael-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20181205
+DTEND;VALUE=DATE:20181206
+SUMMARY:AEL LIMASSOL | Ciprski pokal | Prvi krog | ✈️ | Omonia Aradippo
+ u 🇨🇾
+DESCRIPTION:Začetek: 17:00 (Europe/Madrid) · Ciprski pokal\nStadion: GSZ 
+ Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20181205-omonia-aradippou-ael-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20181205T160000Z
+DTEND:20181205T174500Z
+SUMMARY:Omonia Aradippou 0-3 AEL Limassol
+DESCRIPTION:Ciprski pokal
+LOCATION:GSZ Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190130-ael-limassol-thoi-lakatamia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20190130
+DTEND;VALUE=DATE:20190131
+SUMMARY:AEL LIMASSOL | Ciprski pokal | Drugi krog - Prva tekma | 🏟️ | 
+ THOI Lakatamia 🇨🇾
+DESCRIPTION:Začetek: 14:01 (Europe/Madrid) · Ciprski pokal\nStadion: Tsir
+ io Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190130-ael-limassol-thoi-lakatamia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20190130T130100Z
+DTEND:20190130T144600Z
+SUMMARY:AEL Limassol 8-0 THOI Lakatamia
+DESCRIPTION:Ciprski pokal
+LOCATION:Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190213-thoi-lakatamia-ael-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20190213
+DTEND;VALUE=DATE:20190214
+SUMMARY:AEL LIMASSOL | Ciprski pokal | Drugi krog - Povratna tekma | ✈️
+  | THOI Lakatamia 🇨🇾
+DESCRIPTION:Začetek: 14:01 (Europe/Madrid) · Ciprski pokal\nStadion: Maka
+ rio Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190213-thoi-lakatamia-ael-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20190213T130100Z
+DTEND:20190213T144600Z
+SUMMARY:THOI Lakatamia 0-6 AEL Limassol
+DESCRIPTION:Ciprski pokal
+LOCATION:Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190220-ael-limassol-ermis-aradippou-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20190220
+DTEND;VALUE=DATE:20190221
+SUMMARY:AEL LIMASSOL | Ciprski pokal | Četrtfinala - Prva tekma | 🏟️ 
+ | Ermis Aradippou 🇨🇾
+DESCRIPTION:Začetek: 13:00 (Europe/Madrid) · Ciprski pokal\nStadion: Tsir
+ io Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190220-ael-limassol-ermis-aradippou@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20190220T120000Z
+DTEND:20190220T134500Z
+SUMMARY:AEL Limassol 4-0 Ermis Aradippou
+DESCRIPTION:Ciprski pokal
+LOCATION:Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190227-ermis-aradippou-ael-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20190227
+DTEND;VALUE=DATE:20190228
+SUMMARY:AEL LIMASSOL | Ciprski pokal | Četrtfinala - Povratna tekma | ✈
+ ️ | Ermis Aradippou 🇨🇾
+DESCRIPTION:Začetek: 13:00 (Europe/Madrid) · Ciprski pokal\nStadion: Ammo
+ chostos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190227-ermis-aradippou-ael-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20190227T120000Z
+DTEND:20190227T134500Z
+SUMMARY:Ermis Aradippou 2-3 AEL Limassol
+DESCRIPTION:Ciprski pokal
+LOCATION:Ammochostos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190403-apollon-limassol-ael-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20190403
+DTEND;VALUE=DATE:20190404
+SUMMARY:AEL LIMASSOL | Ciprski pokal | Polfinala - Prva tekma | ✈️ | Ap
+ ollon Limassol 🇨🇾
+DESCRIPTION:Začetek: 15:00 (Europe/Madrid) · Ciprski pokal\nStadion: Tsir
+ io Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190403-apollon-limassol-ael-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20190403T130000Z
+DTEND:20190403T144500Z
+SUMMARY:Apollon Limassol 1-2 AEL Limassol
+DESCRIPTION:Ciprski pokal
+LOCATION:Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190417-ael-limassol-apollon-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20190417
+DTEND;VALUE=DATE:20190418
+SUMMARY:AEL LIMASSOL | Ciprski pokal | Polfinala - Povratna tekma | 🏟️
+  | Apollon Limassol 🇨🇾
+DESCRIPTION:Začetek: 17:00 (Europe/Madrid) · Ciprski pokal\nStadion: Tsir
+ io Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190417-ael-limassol-apollon-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20190417T150000Z
+DTEND:20190417T164500Z
+SUMMARY:AEL Limassol 0-0 Apollon Limassol
+DESCRIPTION:Ciprski pokal
+LOCATION:Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190522-apoel-ael-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20190522
+DTEND;VALUE=DATE:20190523
+SUMMARY:AEL LIMASSOL | Ciprski pokal | Finale | ✈️ | APOEL 🇨🇾
+DESCRIPTION:Začetek: 18:00 (Europe/Madrid) · Ciprski pokal\nStadion: GSP 
+ Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190522-apoel-ael-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20190522T160000Z
+DTEND:20190522T174500Z
+SUMMARY:APOEL 0-2 AEL Limassol
+DESCRIPTION:Ciprski pokal
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
 UID:cyfirstdiv-20260830-ael-limassol-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:AEL LIMASSOL | Ciprska prva divizija | K1 | 🏟️ | Anorthosis Fa
@@ -130,7 +545,7 @@ DESCRIPTION:Ciprska prva divizija\nStadion: GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260830-ael-limassol-anorthosis-famagusta@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:AEL Limassol 2-0 Anorthosis Famagusta
@@ -139,7 +554,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260906-apoel-ael-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:AEL LIMASSOL | Ciprska prva divizija | K2 | ✈️ | APOEL 🇨🇾
@@ -147,7 +562,7 @@ DESCRIPTION:Ciprska prva divizija\nStadion: GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260906-apoel-ael-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:APOEL 6-0 AEL Limassol
@@ -156,7 +571,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260911-ael-limassol-nea-salamis-famagusta-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:AEL LIMASSOL | Ciprska prva divizija | K3 | 🏟️ | Nea Salamis F
@@ -165,7 +580,7 @@ DESCRIPTION:Ciprska prva divizija\nStadion: GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260911-ael-limassol-nea-salamis-famagusta@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:AEL Limassol 2-1 Nea Salamis Famagusta
@@ -174,7 +589,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260918-pafos-ael-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:AEL LIMASSOL | Ciprska prva divizija | K4 | ✈️ | Pafos 🇨🇾
@@ -183,7 +598,7 @@ DESCRIPTION:Ciprska prva divizija\nStadion: Stelios Kyriakides Stadium\, Pa
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260918-pafos-ael-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Pafos 0-2 AEL Limassol
@@ -192,7 +607,7 @@ LOCATION:Stelios Kyriakides Stadium\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261011-ael-limassol-omonia-29m-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:AEL LIMASSOL | Ciprska prva divizija | K5 | 🏟️ | Omonia 29M 
@@ -201,7 +616,7 @@ DESCRIPTION:Ciprska prva divizija\nStadion: GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261011-ael-limassol-omonia-29m@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:AEL Limassol 2-1 Omonia 29M
@@ -210,7 +625,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261018-omonia-aradippou-ael-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:AEL LIMASSOL | Ciprska prva divizija | K6 | ✈️ | Omonia Aradipp
@@ -220,7 +635,7 @@ DESCRIPTION:Ciprska prva divizija\nStadion: Aradippou Municipal Stadium\, A
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261018-omonia-aradippou-ael-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Omonia Aradippou 0-2 AEL Limassol
@@ -229,7 +644,7 @@ LOCATION:Aradippou Municipal Stadium\, Aradhippou
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261025-ael-limassol-aris-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:AEL LIMASSOL | Ciprska prva divizija | K7 | 🏟️ | Aris Limassol
@@ -238,7 +653,7 @@ DESCRIPTION:Ciprska prva divizija\nStadion: GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261025-ael-limassol-aris-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:AEL Limassol 1-3 Aris Limassol
@@ -247,7 +662,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261031-omonia-nicosia-ael-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:AEL LIMASSOL | Ciprska prva divizija | K8 | ✈️ | Omonia Nicosia
@@ -256,7 +671,7 @@ DESCRIPTION:Ciprska prva divizija\nStadion: GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261031-omonia-nicosia-ael-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Omonia Nicosia 2-0 AEL Limassol
@@ -265,7 +680,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20261103-ael-limassol-iraklis-gerolakkou-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:AEL LIMASSOL | Ciprski pokal | Prvi krog | 🏟️ | Iraklis Gerola
@@ -274,7 +689,7 @@ DESCRIPTION:Ciprski pokal\nStadion: GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20261103-ael-limassol-iraklis-gerolakkou@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:AEL Limassol 2-1 Iraklis Gerolakkou
@@ -283,7 +698,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261107-ael-limassol-krasava-eny-ypsonas-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:AEL LIMASSOL | Ciprska prva divizija | K9 | 🏟️ | Krasava ENY Y
@@ -292,7 +707,7 @@ DESCRIPTION:Ciprska prva divizija\nStadion: GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261107-ael-limassol-krasava-eny-ypsonas@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:AEL Limassol 3-1 Krasava ENY Ypsonas
@@ -302,7 +717,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261122-karmiotissa-pano-polemidia-ael-limassol-dia@sportca
  l
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:AEL LIMASSOL | Ciprska prva divizija | K10 | ✈️ | Karmiotissa P
@@ -312,7 +727,7 @@ DESCRIPTION:Ciprska prva divizija\nStadion: Ammochostos Epistrofi Stadium\,
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261122-karmiotissa-pano-polemidia-ael-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Karmiotissa Pano Polemidia 1-2 AEL Limassol
@@ -321,7 +736,7 @@ LOCATION:Ammochostos Epistrofi Stadium\, Larnaca
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261127-ael-limassol-olympiakos-nicosia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:AEL LIMASSOL | Ciprska prva divizija | K11 | 🏟️ | Olympiakos N
@@ -330,7 +745,7 @@ DESCRIPTION:Ciprska prva divizija\nStadion: GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261127-ael-limassol-olympiakos-nicosia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:AEL Limassol 1-1 Olympiakos Nicosia
@@ -339,7 +754,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261201-aek-larnaca-ael-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:AEL LIMASSOL | Ciprska prva divizija | K12 | ✈️ | AEK Larnaca 
@@ -348,7 +763,7 @@ DESCRIPTION:Ciprska prva divizija\nStadion: GSZ Stadium\, Larnaca
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261201-aek-larnaca-ael-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:AEK Larnaca 1-1 AEL Limassol
@@ -357,7 +772,7 @@ LOCATION:GSZ Stadium\, Larnaca
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261206-ael-limassol-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:AEL LIMASSOL | Ciprska prva divizija | K13 | 🏟️ | Apollon Lima
@@ -366,7 +781,7 @@ DESCRIPTION:Ciprska prva divizija\nStadion: GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261206-ael-limassol-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:AEL Limassol 1-0 Apollon Limassol
@@ -375,7 +790,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20261209-ael-limassol-enosis-neon-paralimni-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:AEL LIMASSOL | Ciprski pokal | Drugi krog | 🏟️ | Enosis Neon P
@@ -384,7 +799,7 @@ DESCRIPTION:Ciprski pokal\nStadion: GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20261209-ael-limassol-enosis-neon-paralimni@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:AEL Limassol 2-1 Enosis Neon Paralimni
@@ -393,7 +808,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261213-anorthosis-famagusta-ael-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:AEL LIMASSOL | Ciprska prva divizija | K14 | ✈️ | Anorthosis Fa
@@ -403,7 +818,7 @@ DESCRIPTION:Začetek: 15:00 (Europe/Madrid) · Ciprska prva divizija\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261213-anorthosis-famagusta-ael-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261213T140000Z
 DTEND:20261213T154500Z
 SUMMARY:Anorthosis Famagusta 1-0 AEL Limassol
@@ -412,7 +827,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261220-ael-limassol-apoel-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:AEL LIMASSOL | Ciprska prva divizija | K15 | 🏟️ | APOEL 🇨
@@ -422,7 +837,7 @@ DESCRIPTION:Začetek: 18:00 (Europe/Madrid) · Ciprska prva divizija\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261220-ael-limassol-apoel@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261220T170000Z
 DTEND:20261220T184500Z
 SUMMARY:AEL Limassol - APOEL
@@ -431,7 +846,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270102-nea-salamis-famagusta-ael-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:AEL LIMASSOL | Ciprska prva divizija | K16 | ✈️ | Nea Salamis F
@@ -441,7 +856,7 @@ DESCRIPTION:Začetek: 18:00 (Europe/Madrid) · Ciprska prva divizija\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270102-nea-salamis-famagusta-ael-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270102T170000Z
 DTEND:20270102T184500Z
 SUMMARY:Nea Salamis Famagusta - AEL Limassol
@@ -450,7 +865,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270108-ael-limassol-pafos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:AEL LIMASSOL | Ciprska prva divizija | K17 | 🏟️ | Pafos 🇨
@@ -460,7 +875,7 @@ DESCRIPTION:Začetek: 18:00 (Europe/Madrid) · Ciprska prva divizija\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270108-ael-limassol-pafos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270108T170000Z
 DTEND:20270108T184500Z
 SUMMARY:AEL Limassol - Pafos
@@ -469,7 +884,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270112-omonia-29m-ael-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:AEL LIMASSOL | Ciprska prva divizija | K18 | ✈️ | Omonia 29M 
@@ -479,7 +894,7 @@ DESCRIPTION:Začetek: 19:00 (Europe/Madrid) · Ciprska prva divizija\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270112-omonia-29m-ael-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270112T180000Z
 DTEND:20270112T194500Z
 SUMMARY:Omonia 29M - AEL Limassol
@@ -488,7 +903,7 @@ LOCATION:Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270119-ael-limassol-omonia-aradippou-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:AEL LIMASSOL | Ciprska prva divizija | K19 | 🏟️ | Omonia Aradi
@@ -498,7 +913,7 @@ DESCRIPTION:Začetek: 18:00 (Europe/Madrid) · Ciprska prva divizija\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270119-ael-limassol-omonia-aradippou@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270119T170000Z
 DTEND:20270119T184500Z
 SUMMARY:AEL Limassol - Omonia Aradippou
@@ -507,7 +922,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270124-aris-limassol-ael-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:AEL LIMASSOL | Ciprska prva divizija | K20 | ✈️ | Aris Limassol
@@ -517,7 +932,7 @@ DESCRIPTION:Začetek: 18:00 (Europe/Madrid) · Ciprska prva divizija\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270124-aris-limassol-ael-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270124T170000Z
 DTEND:20270124T184500Z
 SUMMARY:Aris Limassol - AEL Limassol
@@ -526,7 +941,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270201-ael-limassol-omonia-nicosia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:AEL LIMASSOL | Ciprska prva divizija | K21 | 🏟️ | Omonia Nicos
@@ -536,7 +951,7 @@ DESCRIPTION:Začetek: 18:00 (Europe/Madrid) · Ciprska prva divizija\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270201-ael-limassol-omonia-nicosia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270201T170000Z
 DTEND:20270201T184500Z
 SUMMARY:AEL Limassol - Omonia Nicosia
@@ -545,7 +960,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270205-krasava-eny-ypsonas-ael-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:AEL LIMASSOL | Ciprska prva divizija | K22 | ✈️ | Krasava ENY Y
@@ -554,7 +969,7 @@ DESCRIPTION:Čas začetka čaka potrditev · Ciprska prva divizija
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270205-krasava-eny-ypsonas-ael-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Krasava ENY Ypsonas - AEL Limassol · TBD
@@ -565,7 +980,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270212-ael-limassol-karmiotissa-pano-polemidia-dia@sportca
  l
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:AEL LIMASSOL | Ciprska prva divizija | K23 | 🏟️ | Karmiotissa 
@@ -574,7 +989,7 @@ DESCRIPTION:Čas začetka čaka potrditev · Ciprska prva divizija
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270212-ael-limassol-karmiotissa-pano-polemidia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:AEL Limassol - Karmiotissa Pano Polemidia · TBD
@@ -584,7 +999,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270219-olympiakos-nicosia-ael-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:AEL LIMASSOL | Ciprska prva divizija | K24 | ✈️ | Olympiakos Ni
@@ -593,7 +1008,7 @@ DESCRIPTION:Čas začetka čaka potrditev · Ciprska prva divizija
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270219-olympiakos-nicosia-ael-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Olympiakos Nicosia - AEL Limassol · TBD
@@ -603,7 +1018,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270226-ael-limassol-aek-larnaca-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:AEL LIMASSOL | Ciprska prva divizija | K25 | 🏟️ | AEK Larnaca 
@@ -612,7 +1027,7 @@ DESCRIPTION:Čas začetka čaka potrditev · Ciprska prva divizija
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270226-ael-limassol-aek-larnaca@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:AEL Limassol - AEK Larnaca · TBD
@@ -622,7 +1037,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270305-apollon-limassol-ael-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:AEL LIMASSOL | Ciprska prva divizija | K26 | ✈️ | Apollon Limas
@@ -631,7 +1046,7 @@ DESCRIPTION:Čas začetka čaka potrditev · Ciprska prva divizija
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270305-apollon-limassol-ael-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Apollon Limassol - AEL Limassol · TBD

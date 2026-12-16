@@ -8,8 +8,494 @@ X-WR-CALDESC:Totes les competicions: Conference League\, Kup BiH\, Premier
  League BA.
 X-SPORTCAL-COMBINED:conference,kupbih,premierleagueba
 BEGIN:VEVENT
+UID:kupbih-20110914-borac-banja-luka-brotnjo-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:BORAC | Куп Босна и Херцеговина | Šesnaestina 
+ finala | 🏟️ | Brotnjo 🇧🇦
+DESCRIPTION:Куп Босна и Херцеговина
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20110914-borac-banja-luka-brotnjo@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:Borac Banja Luka 3-1 Brotnjo
+DESCRIPTION:Куп Босна и Херцеговина
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20110928-borac-banja-luka-zvijezda-gradacac-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20110928
+DTEND;VALUE=DATE:20110929
+SUMMARY:BORAC | Куп Босна и Херцеговина | Osmina finala
+  - Prva utakmica | 🏟️ | Zvijezda Gradačac 🇧🇦
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Куп Босна и Хер
+ цеговина\nStadion: Gradski stadion\, Banja Luka
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20110928-borac-banja-luka-zvijezda-gradacac@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20110928T163000Z
+DTEND:20110928T181500Z
+SUMMARY:Borac Banja Luka 2-0 Zvijezda Gradačac
+DESCRIPTION:Куп Босна и Херцеговина
+LOCATION:Gradski stadion\, Banja Luka
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20111019-zvijezda-gradacac-borac-banja-luka-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20111019
+DTEND;VALUE=DATE:20111020
+SUMMARY:BORAC | Куп Босна и Херцеговина | Osmina finala
+  - Revanš utakmica | ✈️ | Zvijezda Gradačac 🇧🇦
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Куп Босна и Хер
+ цеговина\nStadion: Banja Ilidža\, Gradačac
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20111019-zvijezda-gradacac-borac-banja-luka@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20111019T130000Z
+DTEND:20111019T144500Z
+SUMMARY:Zvijezda Gradačac 0-0 Borac Banja Luka
+DESCRIPTION:Куп Босна и Херцеговина
+LOCATION:Banja Ilidža\, Gradačac
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20111102-sarajevo-borac-banja-luka-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20111102
+DTEND;VALUE=DATE:20111103
+SUMMARY:BORAC | Куп Босна и Херцеговина | Četvrtfinala
+  - Prva utakmica | ✈️ | Sarajevo 🇧🇦
+DESCRIPTION:Početak: 17:30 (Europe/Madrid) · Куп Босна и Хер
+ цеговина\nStadion: Asim Ferhatović Hase\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20111102-sarajevo-borac-banja-luka@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20111102T163000Z
+DTEND:20111102T181500Z
+SUMMARY:Sarajevo 0-0 Borac Banja Luka
+DESCRIPTION:Куп Босна и Херцеговина
+LOCATION:Asim Ferhatović Hase\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20111123-borac-banja-luka-sarajevo-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20111123
+DTEND;VALUE=DATE:20111124
+SUMMARY:BORAC | Куп Босна и Херцеговина | Četvrtfinala
+  - Revanš utakmica | 🏟️ | Sarajevo 🇧🇦
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Куп Босна и Хер
+ цеговина\nStadion: Gradski stadion\, Banja Luka
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20111123-borac-banja-luka-sarajevo@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20111123T150000Z
+DTEND:20111123T164500Z
+SUMMARY:Borac Banja Luka 0-0 Sarajevo
+DESCRIPTION:Куп Босна и Херцеговина\nBorac Banja Luka w
+ on 6–5 on penalties.
+LOCATION:Gradski stadion\, Banja Luka
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20120314-zeljeznicar-sarajevo-borac-banja-luka-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20120314
+DTEND;VALUE=DATE:20120315
+SUMMARY:BORAC | Куп Босна и Херцеговина | Polufinala - 
+ Prva utakmica | ✈️ | Željezničar Sarajevo 🇧🇦
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Куп Босна и Хер
+ цеговина\nStadion: Grbavica\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20120314-zeljeznicar-sarajevo-borac-banja-luka@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20120314T160000Z
+DTEND:20120314T174500Z
+SUMMARY:Željezničar Sarajevo 1-0 Borac Banja Luka
+DESCRIPTION:Куп Босна и Херцеговина
+LOCATION:Grbavica\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20120404-borac-banja-luka-zeljeznicar-sarajevo-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20120404
+DTEND;VALUE=DATE:20120405
+SUMMARY:BORAC | Куп Босна и Херцеговина | Polufinala - 
+ Revanš utakmica | 🏟️ | Željezničar Sarajevo 🇧🇦
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Куп Босна и Хер
+ цеговина\nStadion: Gradski stadion\, Banja Luka
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20120404-borac-banja-luka-zeljeznicar-sarajevo@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20120404T150000Z
+DTEND:20120404T164500Z
+SUMMARY:Borac Banja Luka 0-3 Željezničar Sarajevo
+DESCRIPTION:Куп Босна и Херцеговина
+LOCATION:Gradski stadion\, Banja Luka
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20120919-capljina-borac-banja-luka-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20120919
+DTEND;VALUE=DATE:20120920
+SUMMARY:BORAC | Куп Босна и Херцеговина | Šesnaestina 
+ finala | ✈️ | Čapljina 🇧🇦
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Куп Босна и Хер
+ цеговина\nStadion: Bjelave\, Čapljina
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20120919-capljina-borac-banja-luka@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20120919T140000Z
+DTEND:20120919T154500Z
+SUMMARY:Čapljina 1-1 Borac Banja Luka
+DESCRIPTION:Куп Босна и Херцеговина\nČapljina won 3–
+ 1 on penalties.
+LOCATION:Bjelave\, Čapljina
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20130917-borac-banja-luka-drina-he-visegrad-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20130917
+DTEND;VALUE=DATE:20130918
+SUMMARY:BORAC | Куп Босна и Херцеговина | Šesnaestina 
+ finala | 🏟️ | Drina HE Višegrad 🇧🇦
+DESCRIPTION:Куп Босна и Херцеговина
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20130917-borac-banja-luka-drina-he-visegrad@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20130917
+DTEND;VALUE=DATE:20130918
+SUMMARY:Borac Banja Luka 3-0 Drina HE Višegrad
+DESCRIPTION:Куп Босна и Херцеговина
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20131022-zrinjski-mostar-borac-banja-luka-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20131022
+DTEND;VALUE=DATE:20131023
+SUMMARY:BORAC | Куп Босна и Херцеговина | Osmina finala
+  - Prva utakmica | ✈️ | Zrinjski Mostar 🇧🇦
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Куп Босна и Хер
+ цеговина\nStadion: Bijeli Brijeg Stadium\, Mostar
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20131022-zrinjski-mostar-borac-banja-luka@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20131022T150000Z
+DTEND:20131022T164500Z
+SUMMARY:Zrinjski Mostar 4-0 Borac Banja Luka
+DESCRIPTION:Куп Босна и Херцеговина
+LOCATION:Bijeli Brijeg Stadium\, Mostar
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20131106-borac-banja-luka-zrinjski-mostar-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:BORAC | Куп Босна и Херцеговина | Osmina finala
+  - Revanš utakmica | 🏟️ | Zrinjski Mostar 🇧🇦
+DESCRIPTION:Početak: 17:30 (Europe/Madrid) · Куп Босна и Хер
+ цеговина\nStadion: Banja Luka City Stadium\, Banja Luka
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20131106-borac-banja-luka-zrinjski-mostar@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20131106T163000Z
+DTEND:20131106T181500Z
+SUMMARY:Borac Banja Luka 1-1 Zrinjski Mostar
+DESCRIPTION:Куп Босна и Херцеговина
+LOCATION:Banja Luka City Stadium\, Banja Luka
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20150922-mladost-gacko-borac-banja-luka-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150922
+DTEND;VALUE=DATE:20150923
+SUMMARY:BORAC | Куп Босна и Херцеговина | Šesnaestina 
+ finala | ✈️ | Mladost Gacko 🇧🇦
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Куп Босна и Хер
+ цеговина\nStadion: Gradski stadion\, Gacko
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20150922-mladost-gacko-borac-banja-luka@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20150922T140000Z
+DTEND:20150922T154500Z
+SUMMARY:Mladost Gacko 0-1 Borac Banja Luka
+DESCRIPTION:Куп Босна и Херцеговина
+LOCATION:Gradski stadion\, Gacko
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20151021-borac-banja-luka-bratstvo-gracanica-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20151021
+DTEND;VALUE=DATE:20151022
+SUMMARY:BORAC | Куп Босна и Херцеговина | Osmina finala
+  - Prva utakmica | 🏟️ | Bratstvo Gračanica 🇧🇦
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Куп Босна и Хер
+ цеговина\nStadion: Gradski stadion\, Banja Luka
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20151021-borac-banja-luka-bratstvo-gracanica@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20151021T130000Z
+DTEND:20151021T144500Z
+SUMMARY:Borac Banja Luka 1-0 Bratstvo Gračanica
+DESCRIPTION:Куп Босна и Херцеговина
+LOCATION:Gradski stadion\, Banja Luka
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20151104-bratstvo-gracanica-borac-banja-luka-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20151104
+DTEND;VALUE=DATE:20151105
+SUMMARY:BORAC | Куп Босна и Херцеговина | Osmina finala
+  - Revanš utakmica | ✈️ | Bratstvo Gračanica 🇧🇦
+DESCRIPTION:Početak: 13:30 (Europe/Madrid) · Куп Босна и Хер
+ цеговина\nStadion: Luke\, Gračanica
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20151104-bratstvo-gracanica-borac-banja-luka@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20151104T123000Z
+DTEND:20151104T141500Z
+SUMMARY:Bratstvo Gračanica 0-2 Borac Banja Luka
+DESCRIPTION:Куп Босна и Херцеговина
+LOCATION:Luke\, Gračanica
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20160309-borac-banja-luka-zeljeznicar-sarajevo-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20160309
+DTEND;VALUE=DATE:20160310
+SUMMARY:BORAC | Куп Босна и Херцеговина | Četvrtfinala
+  - Prva utakmica | 🏟️ | Željezničar Sarajevo 🇧🇦
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Куп Босна и Хер
+ цеговина\nStadion: Gradski stadion\, Banja Luka
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20160309-borac-banja-luka-zeljeznicar-sarajevo@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20160309T170000Z
+DTEND:20160309T184500Z
+SUMMARY:Borac Banja Luka 0-2 Željezničar Sarajevo
+DESCRIPTION:Куп Босна и Херцеговина
+LOCATION:Gradski stadion\, Banja Luka
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20160316-zeljeznicar-sarajevo-borac-banja-luka-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20160316
+DTEND;VALUE=DATE:20160317
+SUMMARY:BORAC | Куп Босна и Херцеговина | Četvrtfinala
+  - Revanš utakmica | ✈️ | Željezničar Sarajevo 🇧🇦
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Куп Босна и Хер
+ цеговина\nStadion: Grbavica\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20160316-zeljeznicar-sarajevo-borac-banja-luka@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20160316T170000Z
+DTEND:20160316T184500Z
+SUMMARY:Željezničar Sarajevo 2-1 Borac Banja Luka
+DESCRIPTION:Куп Босна и Херцеговина
+LOCATION:Grbavica\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20160921-zrinjski-mostar-borac-banja-luka-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:BORAC | Куп Босна и Херцеговина | Šesnaestina 
+ finala | ✈️ | Zrinjski Mostar 🇧🇦
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Куп Босна и Хер
+ цеговина\nStadion: Pod Bijelim Brijegom\, Mostar
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20160921-zrinjski-mostar-borac-banja-luka@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20160921T150000Z
+DTEND:20160921T164500Z
+SUMMARY:Zrinjski Mostar 5-0 Borac Banja Luka
+DESCRIPTION:Куп Босна и Херцеговина
+LOCATION:Pod Bijelim Brijegom\, Mostar
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20170920-vitez-borac-banja-luka-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:BORAC | Куп Босна и Херцеговина | Šesnaestina 
+ finala | ✈️ | Vitez 🇧🇦
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Куп Босна и Хер
+ цеговина\nStadion: Gradski stadion\, Vitez
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20170920-vitez-borac-banja-luka@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20170920T140000Z
+DTEND:20170920T154500Z
+SUMMARY:Vitez 3-8 Borac Banja Luka
+DESCRIPTION:Куп Босна и Херцеговина
+LOCATION:Gradski stadion\, Vitez
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20171025-borac-banja-luka-krupa-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:BORAC | Куп Босна и Херцеговина | Osmina finala
+  | 🏟️ | Krupa 🇧🇦
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Куп Босна и Хер
+ цеговина\nStadion: Gradski stadion\, Banja Luka
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20171025-borac-banja-luka-krupa@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20171025T163000Z
+DTEND:20171025T181500Z
+SUMMARY:Borac Banja Luka 0-2 Krupa
+DESCRIPTION:Куп Босна и Херцеговина
+LOCATION:Gradski stadion\, Banja Luka
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20180919-modrica-borac-banja-luka-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20180919
+DTEND;VALUE=DATE:20180920
+SUMMARY:BORAC | Куп Босна и Херцеговина | Šesnaestina 
+ finala | ✈️ | Modriča 🇧🇦
+DESCRIPTION:Početak: 16:30 (Europe/Madrid) · Куп Босна и Хер
+ цеговина\nStadion: "Dr Milan Jelić"\, Modriča
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20180919-modrica-borac-banja-luka@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20180919T143000Z
+DTEND:20180919T161500Z
+SUMMARY:Modriča 1-3 Borac Banja Luka
+DESCRIPTION:Куп Босна и Херцеговина
+LOCATION:"Dr Milan Jelić"\, Modriča
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20181003-borac-banja-luka-radnik-bijeljina-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20181003
+DTEND;VALUE=DATE:20181004
+SUMMARY:BORAC | Куп Босна и Херцеговина | Osmina finala
+  | 🏟️ | Radnik Bijeljina 🇧🇦
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Куп Босна и Хер
+ цеговина\nStadion: Gradski stadion\, Banja Luka
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20181003-borac-banja-luka-radnik-bijeljina@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20181003T150000Z
+DTEND:20181003T164500Z
+SUMMARY:Borac Banja Luka 0-0 Radnik Bijeljina
+DESCRIPTION:Куп Босна и Херцеговина
+LOCATION:Gradski stadion\, Banja Luka
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20190227-siroki-brijeg-borac-banja-luka-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20190227
+DTEND;VALUE=DATE:20190228
+SUMMARY:BORAC | Куп Босна и Херцеговина | Četvrtfinala
+  - Prva utakmica | ✈️ | Široki Brijeg 🇧🇦
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · Куп Босна и Хер
+ цеговина\nStadion: Pecara\, Široki Brijeg
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20190227-siroki-brijeg-borac-banja-luka@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20190227T180000Z
+DTEND:20190227T194500Z
+SUMMARY:Široki Brijeg 2-1 Borac Banja Luka
+DESCRIPTION:Куп Босна и Херцеговина
+LOCATION:Pecara\, Široki Brijeg
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20190313-borac-banja-luka-siroki-brijeg-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20190313
+DTEND;VALUE=DATE:20190314
+SUMMARY:BORAC | Куп Босна и Херцеговина | Četvrtfinala
+  - Revanš utakmica | 🏟️ | Široki Brijeg 🇧🇦
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Куп Босна и Хер
+ цеговина\nStadion: Gradski stadion\, Banja Luka
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20190313-borac-banja-luka-siroki-brijeg@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20190313T170000Z
+DTEND:20190313T184500Z
+SUMMARY:Borac Banja Luka 0-1 Široki Brijeg
+DESCRIPTION:Куп Босна и Херцеговина
+LOCATION:Gradski stadion\, Banja Luka
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20190918-orasje-borac-banja-luka-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20190918
+DTEND;VALUE=DATE:20190919
+SUMMARY:BORAC | Куп Босна и Херцеговина | Šesnaestina 
+ finala | ✈️ | Orašje 🇧🇦
+DESCRIPTION:Куп Босна и Херцеговина
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20190918-orasje-borac-banja-luka@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20190918
+DTEND;VALUE=DATE:20190919
+SUMMARY:Orašje 0-4 Borac Banja Luka
+DESCRIPTION:Куп Босна и Херцеговина
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20191002-zvijezda-09-borac-banja-luka-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20191002
+DTEND;VALUE=DATE:20191003
+SUMMARY:BORAC | Куп Босна и Херцеговина | Osmina finala
+  | ✈️ | Zvijezda-09 🇧🇦
+DESCRIPTION:Куп Босна и Херцеговина
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20191002-zvijezda-09-borac-banja-luka@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20191002
+DTEND;VALUE=DATE:20191003
+SUMMARY:Zvijezda-09 0-6 Borac Banja Luka
+DESCRIPTION:Куп Босна и Херцеговина
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20200304-borac-banja-luka-zeljeznicar-sarajevo-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20200304
+DTEND;VALUE=DATE:20200305
+SUMMARY:BORAC | Куп Босна и Херцеговина | Četvrtfinala
+  | 🏟️ | Željezničar Sarajevo 🇧🇦
+DESCRIPTION:Куп Босна и Херцеговина
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20200304-borac-banja-luka-zeljeznicar-sarajevo@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20200304
+DTEND;VALUE=DATE:20200305
+SUMMARY:Borac Banja Luka 0-2 Željezničar Sarajevo
+DESCRIPTION:Куп Босна и Херцеговина
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20241003-borac-banja-luka-panathinaikos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241003
 DTEND;VALUE=DATE:20241004
 SUMMARY:BORAC | Liga konferencije | K1 | 🏟️ | Panathinaikos 🇬🇷
@@ -18,7 +504,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga konferencije\nStad
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241003-borac-banja-luka-panathinaikos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241003T190000Z
 DTEND:20241003T204500Z
 SUMMARY:Borac Banja Luka 1-1 Panathinaikos
@@ -27,7 +513,7 @@ LOCATION:Gradski stadion Banja Luka\, Banja Luka
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241024-apoel-borac-banja-luka-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241024
 DTEND;VALUE=DATE:20241025
 SUMMARY:BORAC | Liga konferencije | K2 | ✈️ | APOEL
@@ -35,7 +521,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Liga konferencije
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241024-apoel-borac-banja-luka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241024T164500Z
 DTEND:20241024T183000Z
 SUMMARY:APOEL 0-1 Borac Banja Luka
@@ -43,7 +529,7 @@ DESCRIPTION:UEFA Liga konferencije
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241107-vikingur-reykjavik-borac-banja-luka-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241107
 DTEND;VALUE=DATE:20241108
 SUMMARY:BORAC | Liga konferencije | K3 | ✈️ | Víkingur Reykjavík
@@ -51,7 +537,7 @@ DESCRIPTION:Početak: 15:30 (Europe/Madrid) · UEFA Liga konferencije
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241107-vikingur-reykjavik-borac-banja-luka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241107T143000Z
 DTEND:20241107T161500Z
 SUMMARY:Víkingur Reykjavík 2-0 Borac Banja Luka
@@ -59,7 +545,7 @@ DESCRIPTION:UEFA Liga konferencije
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241128-borac-banja-luka-lask-linz-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241128
 DTEND;VALUE=DATE:20241129
 SUMMARY:BORAC | Liga konferencije | K4 | 🏟️ | LASK Linz 🇦🇹
@@ -68,7 +554,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Liga konferencije\nStad
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241128-borac-banja-luka-lask-linz@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241128T174500Z
 DTEND:20241128T193000Z
 SUMMARY:Borac Banja Luka 2-1 LASK Linz
@@ -77,7 +563,7 @@ LOCATION:Gradski stadion Banja Luka\, Banja Luka
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241212-shamrock-rovers-borac-banja-luka-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241212
 DTEND;VALUE=DATE:20241213
 SUMMARY:BORAC | Liga konferencije | K5 | ✈️ | Shamrock Rovers
@@ -85,7 +571,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga konferencije
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241212-shamrock-rovers-borac-banja-luka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241212T200000Z
 DTEND:20241212T214500Z
 SUMMARY:Shamrock Rovers 3-0 Borac Banja Luka
@@ -93,7 +579,7 @@ DESCRIPTION:UEFA Liga konferencije
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241219-borac-banja-luka-omonia-nicosia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241219
 DTEND;VALUE=DATE:20241220
 SUMMARY:BORAC | Liga konferencije | K6 | 🏟️ | Omonia Nicosia 🇨🇾
@@ -102,7 +588,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga konferencije\nStad
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241219-borac-banja-luka-omonia-nicosia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241219T200000Z
 DTEND:20241219T214500Z
 SUMMARY:Borac Banja Luka 0-0 Omonia Nicosia
@@ -111,7 +597,7 @@ LOCATION:Gradski stadion Banja Luka\, Banja Luka
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250213-borac-banja-luka-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250213
 DTEND;VALUE=DATE:20250214
 SUMMARY:BORAC | Liga konferencije | Plej-of | 🏟️ | Olimpija Ljubljana
@@ -120,7 +606,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga konferencije\nStad
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250213-borac-banja-luka-olimpija-ljubljana@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250213T200000Z
 DTEND:20250213T214500Z
 SUMMARY:Borac Banja Luka 1-0 Olimpija Ljubljana
@@ -129,7 +615,7 @@ LOCATION:Gradski stadion Banja Luka\, Banja Luka
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250220-olimpija-ljubljana-borac-banja-luka-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250220
 DTEND;VALUE=DATE:20250221
 SUMMARY:BORAC | Liga konferencije | Plej-of | ✈️ | Olimpija Ljubljana
@@ -137,7 +623,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Liga konferencije
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250220-olimpija-ljubljana-borac-banja-luka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250220T174500Z
 DTEND:20250220T193000Z
 SUMMARY:Olimpija Ljubljana 0-0 Borac Banja Luka
@@ -145,7 +631,7 @@ DESCRIPTION:UEFA Liga konferencije
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250306-borac-banja-luka-rapid-wien-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250306
 DTEND;VALUE=DATE:20250307
 SUMMARY:BORAC | Liga konferencije | Osmina finala | 🏟️ | Rapid Wien
@@ -154,7 +640,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga konferencije\nStad
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250306-borac-banja-luka-rapid-wien@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250306T200000Z
 DTEND:20250306T214500Z
 SUMMARY:Borac Banja Luka 1-1 Rapid Wien
@@ -163,7 +649,7 @@ LOCATION:Gradski stadion Banja Luka\, Banja Luka
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250313-rapid-wien-borac-banja-luka-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250313
 DTEND;VALUE=DATE:20250314
 SUMMARY:BORAC | Liga konferencije | Osmina finala | ✈️ | Rapid Wien
@@ -171,7 +657,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Liga konferencije
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250313-rapid-wien-borac-banja-luka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250313T174500Z
 DTEND:20250313T193000Z
 SUMMARY:Rapid Wien 2-1 Borac Banja Luka
@@ -179,7 +665,7 @@ DESCRIPTION:UEFA Liga konferencije
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260809-borac-banja-luka-velez-mostar-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:BORAC | Премијер лига Босна и Херцегови
@@ -190,7 +676,7 @@ DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260809-borac-banja-luka-velez-mostar@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260809T163000Z
 DTEND:20260809T181500Z
 SUMMARY:Borac Banja Luka 3-1 Velež Mostar
@@ -199,7 +685,7 @@ LOCATION:Gradski stadion Banja Luka\, Banja Luka
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260823-borac-banja-luka-celik-zenica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:BORAC | Премијер лига Босна и Херцегови
@@ -210,7 +696,7 @@ DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260823-borac-banja-luka-celik-zenica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260823T163000Z
 DTEND:20260823T181500Z
 SUMMARY:Borac Banja Luka 2-0 Čelik Zenica
@@ -219,7 +705,7 @@ LOCATION:Gradski stadion Banja Luka\, Banja Luka
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260830-radnik-bijeljina-borac-banja-luka-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:BORAC | Премијер лига Босна и Херцегови
@@ -229,7 +715,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260830-radnik-bijeljina-borac-banja-luka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260830T190000Z
 DTEND:20260830T204500Z
 SUMMARY:Radnik Bijeljina 2-2 Borac Banja Luka
@@ -239,7 +725,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260902-borac-banja-luka-zeljeznicar-sarajevo-dia@spor
  tcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:BORAC | Премијер лига Босна и Херцегови
@@ -250,7 +736,7 @@ DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260902-borac-banja-luka-zeljeznicar-sarajevo@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260902T183000Z
 DTEND:20260902T201500Z
 SUMMARY:Borac Banja Luka 2-0 Željezničar Sarajevo
@@ -259,7 +745,7 @@ LOCATION:Gradski stadion Banja Luka\, Banja Luka
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260906-sarajevo-borac-banja-luka-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:BORAC | Премијер лига Босна и Херцегови
@@ -270,7 +756,7 @@ DESCRIPTION:Početak: 17:30 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260906-sarajevo-borac-banja-luka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260906T153000Z
 DTEND:20260906T171500Z
 SUMMARY:Sarajevo 1-0 Borac Banja Luka
@@ -279,7 +765,7 @@ LOCATION:Olimpijski stadion Asim Ferhatović-Hase\, Sarajevo
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260912-borac-banja-luka-zrinjski-mostar-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:BORAC | Премијер лига Босна и Херцегови
@@ -290,7 +776,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260912-borac-banja-luka-zrinjski-mostar@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260912T184500Z
 DTEND:20260912T203000Z
 SUMMARY:Borac Banja Luka 1-0 Zrinjski Mostar
@@ -299,7 +785,7 @@ LOCATION:Gradski stadion Banja Luka\, Banja Luka
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260916-sloga-doboj-borac-banja-luka-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:BORAC | Премијер лига Босна и Херцегови
@@ -309,7 +795,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260916-sloga-doboj-borac-banja-luka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260916T160000Z
 DTEND:20260916T174500Z
 SUMMARY:Sloga Doboj 1-2 Borac Banja Luka
@@ -318,7 +804,7 @@ LOCATION:LUKE\, Doboj
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260920-siroki-brijeg-borac-banja-luka-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:BORAC | Премијер лига Босна и Херцегови
@@ -328,7 +814,7 @@ DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20260920-siroki-brijeg-borac-banja-luka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260920T150000Z
 DTEND:20260920T164500Z
 SUMMARY:Široki Brijeg 2-3 Borac Banja Luka
@@ -337,7 +823,7 @@ LOCATION:Pecara\, Široki Brijeg
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261010-borac-banja-luka-bsk-banja-luka-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:BORAC | Премијер лига Босна и Херцегови
@@ -348,7 +834,7 @@ DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261010-borac-banja-luka-bsk-banja-luka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261010T163000Z
 DTEND:20261010T181500Z
 SUMMARY:Borac Banja Luka 2-0 BSK Banja Luka
@@ -357,7 +843,7 @@ LOCATION:Gradski stadion Banja Luka\, Banja Luka
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261015-panathinaikos-borac-banja-luka-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:BORAC | Liga konferencije | K1 | ✈️ | Panathinaikos 🇬🇷
@@ -366,7 +852,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Liga konferencije\nStad
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261015-panathinaikos-borac-banja-luka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261015T164500Z
 DTEND:20261015T183000Z
 SUMMARY:Panathinaikos 2-1 Borac Banja Luka
@@ -375,7 +861,7 @@ LOCATION:Athens Olympic Stadium\, Marousi
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261022-borac-banja-luka-kups-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:BORAC | Liga konferencije | K2 | 🏟️ | KuPS 🇫🇮
@@ -384,7 +870,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga konferencije\nStad
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261022-borac-banja-luka-kups@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261022T190000Z
 DTEND:20261022T204500Z
 SUMMARY:Borac Banja Luka 2-0 KuPS
@@ -393,7 +879,7 @@ LOCATION:Gradski stadion Banja Luka\, Banja Luka
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261025-borac-banja-luka-sloga-doboj-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:BORAC | Премијер лига Босна и Херцегови
@@ -404,7 +890,7 @@ DESCRIPTION:Početak: 17:30 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261025-borac-banja-luka-sloga-doboj@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261025T163000Z
 DTEND:20261025T181500Z
 SUMMARY:Borac Banja Luka 2-0 Sloga Doboj
@@ -413,7 +899,7 @@ LOCATION:Gradski stadion Banja Luka\, Banja Luka
 END:VEVENT
 BEGIN:VEVENT
 UID:kupbih-20261028-krajina-cazin-borac-banja-luka-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:BORAC | Куп Босна и Херцеговина | Šesnaestina 
@@ -423,7 +909,7 @@ DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Куп Босна и Хер
 END:VEVENT
 BEGIN:VEVENT
 UID:kupbih-20261028-krajina-cazin-borac-banja-luka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261028T120000Z
 DTEND:20261028T134500Z
 SUMMARY:Krajina Cazin 0-2 Borac Banja Luka
@@ -432,7 +918,7 @@ LOCATION:Gradski stadion\, Cazin
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261031-celik-zenica-borac-banja-luka-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:BORAC | Премијер лига Босна и Херцегови
@@ -442,7 +928,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261031-celik-zenica-borac-banja-luka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261031T194500Z
 DTEND:20261031T213000Z
 SUMMARY:Čelik Zenica 2-4 Borac Banja Luka
@@ -451,7 +937,7 @@ LOCATION:Bilino polje\, Zenica
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261105-mjallby-borac-banja-luka-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:BORAC | Liga konferencije | K3 | ✈️ | Mjällby 🇸🇪
@@ -460,7 +946,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Liga konferencije\nStad
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261105-mjallby-borac-banja-luka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261105T174500Z
 DTEND:20261105T193000Z
 SUMMARY:Mjällby 2-0 Borac Banja Luka
@@ -469,7 +955,7 @@ LOCATION:Strandvallen\, Sölvesborg
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261108-borac-banja-luka-radnik-bijeljina-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:BORAC | Премијер лига Босна и Херцегови
@@ -480,7 +966,7 @@ DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261108-borac-banja-luka-radnik-bijeljina@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261108T140000Z
 DTEND:20261108T154500Z
 SUMMARY:Borac Banja Luka 4-1 Radnik Bijeljina
@@ -490,7 +976,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261121-zeljeznicar-sarajevo-borac-banja-luka-dia@spor
  tcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:BORAC | Премијер лига Босна и Херцегови
@@ -500,7 +986,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261121-zeljeznicar-sarajevo-borac-banja-luka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Željezničar Sarajevo 0-4 Borac Banja Luka
@@ -509,7 +995,7 @@ LOCATION:Stadion Grbavica\, Sarajevo
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261126-borac-banja-luka-atalanta-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:BORAC | Liga konferencije | K4 | 🏟️ | Atalanta 🇮🇹
@@ -518,7 +1004,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga konferencije\nStad
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261126-borac-banja-luka-atalanta@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261126T200000Z
 DTEND:20261126T214500Z
 SUMMARY:Borac Banja Luka 2-3 Atalanta
@@ -527,7 +1013,7 @@ LOCATION:Gradski stadion Banja Luka\, Banja Luka
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261129-borac-banja-luka-sarajevo-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:BORAC | Премијер лига Босна и Херцегови
@@ -538,7 +1024,7 @@ DESCRIPTION:Početak: 17:30 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261129-borac-banja-luka-sarajevo@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261129T163000Z
 DTEND:20261129T181500Z
 SUMMARY:Borac Banja Luka 3-2 Sarajevo
@@ -547,7 +1033,7 @@ LOCATION:Gradski stadion Banja Luka\, Banja Luka
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261202-zrinjski-mostar-borac-banja-luka-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:BORAC | Премијер лига Босна и Херцегови
@@ -557,7 +1043,7 @@ DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261202-zrinjski-mostar-borac-banja-luka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261202T193000Z
 DTEND:20261202T211500Z
 SUMMARY:Zrinjski Mostar 1-1 Borac Banja Luka
@@ -566,7 +1052,7 @@ LOCATION:HŠK 'Zrinjski'\, Mostar
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261206-borac-banja-luka-siroki-brijeg-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:BORAC | Премијер лига Босна и Херцегови
@@ -577,7 +1063,7 @@ DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261206-borac-banja-luka-siroki-brijeg@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261206T140000Z
 DTEND:20261206T154500Z
 SUMMARY:Borac Banja Luka 1-0 Široki Brijeg
@@ -586,7 +1072,7 @@ LOCATION:Gradski stadion Banja Luka\, Banja Luka
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261210-heart-of-midlothian-borac-banja-luka-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:BORAC | Liga konferencije | K5 | ✈️ | Heart of Midlothian 🇬
@@ -596,7 +1082,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga konferencije\nStad
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261210-heart-of-midlothian-borac-banja-luka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261210T200000Z
 DTEND:20261210T214500Z
 SUMMARY:Heart of Midlothian 1-0 Borac Banja Luka
@@ -605,7 +1091,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261217-borac-banja-luka-riga-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:BORAC | Liga konferencije | K6 | 🏟️ | Riga 🇱🇻
@@ -614,7 +1100,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga konferencije\nStad
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261217-borac-banja-luka-riga@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261217T200000Z
 DTEND:20261217T214500Z
 SUMMARY:Borac Banja Luka - Riga
@@ -623,7 +1109,7 @@ LOCATION:Gradski stadion Banja Luka\, Banja Luka
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261220-velez-mostar-borac-banja-luka-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:BORAC | Премијер лига Босна и Херцегови
@@ -634,7 +1120,7 @@ DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Премијер лига Б
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueba-20261220-velez-mostar-borac-banja-luka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261220T120000Z
 DTEND:20261220T134500Z
 SUMMARY:Velež Mostar - Borac Banja Luka
@@ -643,7 +1129,7 @@ LOCATION:Stadion Rođeni\, Mostar - Vrapčići
 END:VEVENT
 BEGIN:VEVENT
 UID:kupbih-20270130-gosk-gabela-borac-banja-luka-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:BORAC | Куп Босна и Херцеговина | Osmina finala
@@ -653,7 +1139,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Куп Босна и Херце
 END:VEVENT
 BEGIN:VEVENT
 UID:kupbih-20270130-gosk-gabela-borac-banja-luka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:GOŠK Gabela - Borac Banja Luka · TBD

@@ -4,12 +4,154 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Ħamrun Spartans · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Conference League\, FA Trophy\, Malta 
- Premier.
-X-SPORTCAL-COMBINED:conference,maltesecup,maltesepremier
+X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, FA Tro
+ phy\, Malta Premier.
+X-SPORTCAL-COMBINED:champions,conference,maltesecup,maltesepremier
+BEGIN:VEVENT
+UID:champions-19830914-amrun-spartans-dundee-united-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19830914
+DTEND;VALUE=DATE:19830915
+SUMMARY:ĦAMRUN | Liga majstrov | Prvé kolo | 🏟️ | Dundee United
+DESCRIPTION:Liga majstrov UEFA\nŠtadión: Ta' Qali National Stadium\, Ta' 
+ Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19830914-amrun-spartans-dundee-united@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19830914
+DTEND;VALUE=DATE:19830915
+SUMMARY:Ħamrun Spartans 0-3 Dundee United
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Ta' Qali National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19830928-dundee-united-amrun-spartans-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19830928
+DTEND;VALUE=DATE:19830929
+SUMMARY:ĦAMRUN | Liga majstrov | Prvé kolo | ✈️ | Dundee United
+DESCRIPTION:Liga majstrov UEFA\nŠtadión: Tannadice Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19830928-dundee-united-amrun-spartans@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19830928
+DTEND;VALUE=DATE:19830929
+SUMMARY:Dundee United 3-0 Ħamrun Spartans
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Tannadice Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19870916-rapid-wien-amrun-spartans-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:ĦAMRUN | Liga majstrov | Prvé kolo | ✈️ | Rapid Wien
+DESCRIPTION:Začiatok: 19:30 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Gerhard Hanappi Stadium\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19870916-rapid-wien-amrun-spartans@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19870916T173000Z
+DTEND:19870916T191500Z
+SUMMARY:Rapid Wien 6-0 Ħamrun Spartans
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Gerhard Hanappi Stadium\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19870930-amrun-spartans-rapid-wien-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:ĦAMRUN | Liga majstrov | Prvé kolo | 🏟️ | Rapid Wien
+DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: National Stadium\, Attard
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19870930-amrun-spartans-rapid-wien@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19870930T130000Z
+DTEND:19870930T144500Z
+SUMMARY:Ħamrun Spartans 0-1 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:National Stadium\, Attard
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19880907-amrun-spartans-kf-tirana-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:ĦAMRUN | Liga majstrov | Prvé kolo | 🏟️ | KF Tirana
+DESCRIPTION:Začiatok: 16:45 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: National Stadium\, Ta' Qali\, Attard
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19880907-amrun-spartans-kf-tirana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19880907T144500Z
+DTEND:19880907T163000Z
+SUMMARY:Ħamrun Spartans 2-1 KF Tirana
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:National Stadium\, Ta' Qali\, Attard
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19881005-kf-tirana-amrun-spartans-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:ĦAMRUN | Liga majstrov | Prvé kolo | ✈️ | KF Tirana
+DESCRIPTION:Liga majstrov UEFA\nŠtadión: Qemal Stafa Stadium\, Tirana
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19881005-kf-tirana-amrun-spartans@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:KF Tirana 2-0 Ħamrun Spartans
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Qemal Stafa Stadium\, Tirana
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19910918-amrun-spartans-benfica-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19910918
+DTEND;VALUE=DATE:19910919
+SUMMARY:ĦAMRUN | Liga majstrov | Prvé kolo | 🏟️ | Benfica 🇵🇹
+DESCRIPTION:Začiatok: 16:45 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19910918-amrun-spartans-benfica@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19910918T144500Z
+DTEND:19910918T163000Z
+SUMMARY:Ħamrun Spartans 0-6 Benfica
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19911002-benfica-amrun-spartans-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19911002
+DTEND;VALUE=DATE:19911003
+SUMMARY:ĦAMRUN | Liga majstrov | Prvé kolo | ✈️ | Benfica 🇵🇹
+DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19911002-benfica-amrun-spartans@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19911002T200000Z
+DTEND:19911002T214500Z
+SUMMARY:Benfica 4-0 Ħamrun Spartans
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Estádio da Luz\, Lisbon
+END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20101112-amrun-spartans-melita-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20101112
 DTEND;VALUE=DATE:20101113
 SUMMARY:ĦAMRUN | Pohár Malta | Prvé kolo | 🏟️ | Melita 🇲🇹
@@ -17,7 +159,7 @@ DESCRIPTION:Pohár Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20101112-amrun-spartans-melita@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20101112
 DTEND;VALUE=DATE:20101113
 SUMMARY:Ħamrun Spartans 5-0 Melita
@@ -25,7 +167,7 @@ DESCRIPTION:Pohár Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20110119-amrun-spartans-tarxien-rainbows-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20110119
 DTEND;VALUE=DATE:20110120
 SUMMARY:ĦAMRUN | Pohár Malta | Druhé kolo | 🏟️ | Tarxien Rainbows 
@@ -34,7 +176,7 @@ DESCRIPTION:Pohár Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20110119-amrun-spartans-tarxien-rainbows@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20110119
 DTEND;VALUE=DATE:20110120
 SUMMARY:Ħamrun Spartans 2-3 Tarxien Rainbows
@@ -42,7 +184,7 @@ DESCRIPTION:Pohár Malta\nPo predĺžení.
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20111216-amrun-spartans-dingli-swallows-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20111216
 DTEND;VALUE=DATE:20111217
 SUMMARY:ĦAMRUN | Pohár Malta | Tretie kolo | 🏟️ | Dingli Swallows 
@@ -51,7 +193,7 @@ DESCRIPTION:Pohár Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20111216-amrun-spartans-dingli-swallows@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20111216
 DTEND;VALUE=DATE:20111217
 SUMMARY:Ħamrun Spartans 3-1 Dingli Swallows
@@ -59,7 +201,7 @@ DESCRIPTION:Pohár Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20120122-birkirkara-amrun-spartans-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20120122
 DTEND;VALUE=DATE:20120123
 SUMMARY:ĦAMRUN | Pohár Malta | Štvrté kolo | ✈️ | Birkirkara 🇲
@@ -68,7 +210,7 @@ DESCRIPTION:Pohár Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20120122-birkirkara-amrun-spartans@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20120122
 DTEND;VALUE=DATE:20120123
 SUMMARY:Birkirkara 2-3 Ħamrun Spartans
@@ -76,7 +218,7 @@ DESCRIPTION:Pohár Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20120226-amrun-spartans-st-george-s-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20120226
 DTEND;VALUE=DATE:20120227
 SUMMARY:ĦAMRUN | Pohár Malta | Štvrťfinále | 🏟️ | St. George's 
@@ -86,7 +228,7 @@ DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Pohár Malta\nŠtadión: Hi
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20120226-amrun-spartans-st-george-s@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20120226T130000Z
 DTEND:20120226T144500Z
 SUMMARY:Ħamrun Spartans 3-1 St. George's
@@ -95,7 +237,7 @@ LOCATION:Hibernians Ground\, Paola
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20120521-hibernians-amrun-spartans-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20120521
 DTEND;VALUE=DATE:20120522
 SUMMARY:ĦAMRUN | Pohár Malta | Semifinále | ✈️ | Hibernians 🇲🇹
@@ -104,7 +246,7 @@ DESCRIPTION:Začiatok: 20:30 (Europe/Madrid) · Pohár Malta\nŠtadión: Ta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20120521-hibernians-amrun-spartans@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20120521T183000Z
 DTEND:20120521T201500Z
 SUMMARY:Hibernians 2-1 Ħamrun Spartans
@@ -113,7 +255,7 @@ LOCATION:Ta' Qali National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20151025-amrun-spartans-st-george-s-f-c-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20151025
 DTEND;VALUE=DATE:20151026
 SUMMARY:ĦAMRUN | Pohár Malta | Druhé kolo | 🏟️ | St. George's F.C. 
@@ -122,7 +264,7 @@ DESCRIPTION:Pohár Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20151025-amrun-spartans-st-george-s-f-c@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20151025
 DTEND;VALUE=DATE:20151026
 SUMMARY:Ħamrun Spartans 0-1 St. George's F.C.
@@ -130,7 +272,7 @@ DESCRIPTION:Pohár Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20171203-gzira-united-amrun-spartans-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20171203
 DTEND;VALUE=DATE:20171204
 SUMMARY:ĦAMRUN | Pohár Malta | Tretie kolo | ✈️ | Gżira United 🇲
@@ -140,7 +282,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Pohár Malta\nŠtadión: Ta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20171203-gzira-united-amrun-spartans@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20171203T151500Z
 DTEND:20171203T170000Z
 SUMMARY:Gżira United 0-1 Ħamrun Spartans
@@ -149,7 +291,7 @@ LOCATION:Ta' Qali National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20180120-amrun-spartans-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20180120
 DTEND;VALUE=DATE:20180121
 SUMMARY:ĦAMRUN | Pohár Malta | Štvrté kolo | 🏟️ | Sliema Wanderers
@@ -159,7 +301,7 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Pohár Malta\nŠtadión: Hi
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20180120-amrun-spartans-sliema-wanderers@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20180120T150000Z
 DTEND:20180120T164500Z
 SUMMARY:Ħamrun Spartans 0-1 Sliema Wanderers
@@ -168,7 +310,7 @@ LOCATION:Hibernians Stadium\, Paola
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20181202-floriana-amrun-spartans-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20181202
 DTEND;VALUE=DATE:20181203
 SUMMARY:ĦAMRUN | Pohár Malta | Tretie kolo | ✈️ | Floriana 🇲🇹
@@ -177,7 +319,7 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Pohár Malta\nŠtadión: Ta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20181202-floriana-amrun-spartans@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20181202T150000Z
 DTEND:20181202T164500Z
 SUMMARY:Floriana 0-1 Ħamrun Spartans
@@ -186,7 +328,7 @@ LOCATION:Ta' Qali National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20190127-birkirkara-amrun-spartans-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20190127
 DTEND;VALUE=DATE:20190128
 SUMMARY:ĦAMRUN | Pohár Malta | Štvrté kolo | ✈️ | Birkirkara 🇲
@@ -196,7 +338,7 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Pohár Malta\nŠtadión: Ta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20190127-birkirkara-amrun-spartans@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20190127T150000Z
 DTEND:20190127T164500Z
 SUMMARY:Birkirkara 2-1 Ħamrun Spartans
@@ -205,7 +347,7 @@ LOCATION:Ta' Qali National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20220210-amrun-spartans-naxxar-lions-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20220210
 DTEND;VALUE=DATE:20220211
 SUMMARY:ĦAMRUN | Pohár Malta | Šestnásťfinále | 🏟️ | Naxxar Lion
@@ -215,7 +357,7 @@ DESCRIPTION:Začiatok: 11:00 (Europe/Madrid) · Pohár Malta\nŠtadión: Ce
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20220210-amrun-spartans-naxxar-lions@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20220210T100000Z
 DTEND:20220210T114500Z
 SUMMARY:Ħamrun Spartans 1-0 Naxxar Lions
@@ -224,7 +366,7 @@ LOCATION:Centenary Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20220315-balzan-amrun-spartans-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20220315
 DTEND;VALUE=DATE:20220316
 SUMMARY:ĦAMRUN | Pohár Malta | Osemfinále | ✈️ | Balzan 🇲🇹
@@ -233,7 +375,7 @@ DESCRIPTION:Začiatok: 20:30 (Europe/Madrid) · Pohár Malta\nŠtadión: Ta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20220315-balzan-amrun-spartans@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20220315T193000Z
 DTEND:20220315T211500Z
 SUMMARY:Balzan 1-1 Ħamrun Spartans
@@ -242,7 +384,7 @@ LOCATION:Ta' Qali National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20220416-amrun-spartans-hibernians-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20220416
 DTEND;VALUE=DATE:20220417
 SUMMARY:ĦAMRUN | Pohár Malta | Štvrťfinále | 🏟️ | Hibernians 🇲
@@ -252,7 +394,7 @@ DESCRIPTION:Začiatok: 17:30 (Europe/Madrid) · Pohár Malta\nŠtadión: Ta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20220416-amrun-spartans-hibernians@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20220416T153000Z
 DTEND:20220416T171500Z
 SUMMARY:Ħamrun Spartans 1-2 Hibernians
@@ -261,7 +403,7 @@ LOCATION:Ta' Qali National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20230115-amrun-spartans-g-ajnsielem-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20230115
 DTEND;VALUE=DATE:20230116
 SUMMARY:ĦAMRUN | Pohár Malta | Šestnásťfinále | 🏟️ | Għajnsiele
@@ -271,7 +413,7 @@ DESCRIPTION:Začiatok: 15:00 (Europe/Madrid) · Pohár Malta\nŠtadión: Go
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20230115-amrun-spartans-g-ajnsielem@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20230115T140000Z
 DTEND:20230115T154500Z
 SUMMARY:Ħamrun Spartans 3-1 Għajnsielem
@@ -280,7 +422,7 @@ LOCATION:Gozo Stadium\, Xewkija
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20230215-valletta-amrun-spartans-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20230215
 DTEND;VALUE=DATE:20230216
 SUMMARY:ĦAMRUN | Pohár Malta | Osemfinále | ✈️ | Valletta 🇲🇹
@@ -289,7 +431,7 @@ DESCRIPTION:Začiatok: 20:20 (Europe/Madrid) · Pohár Malta\nŠtadión: Ta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20230215-valletta-amrun-spartans@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20230215T192000Z
 DTEND:20230215T210500Z
 SUMMARY:Valletta 1-2 Ħamrun Spartans
@@ -298,7 +440,7 @@ LOCATION:Ta' Qali National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20230225-birkirkara-amrun-spartans-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20230225
 DTEND;VALUE=DATE:20230226
 SUMMARY:ĦAMRUN | Pohár Malta | Štvrťfinále | ✈️ | Birkirkara 🇲
@@ -308,7 +450,7 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Pohár Malta\nŠtadión: Ta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20230225-birkirkara-amrun-spartans@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20230225T150000Z
 DTEND:20230225T164500Z
 SUMMARY:Birkirkara 1-0 Ħamrun Spartans
@@ -317,7 +459,7 @@ LOCATION:Ta' Qali National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20240113-amrun-spartans-lija-athletic-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240113
 DTEND;VALUE=DATE:20240114
 SUMMARY:ĦAMRUN | Pohár Malta | Šestnásťfinále | 🏟️ | Lija Athlet
@@ -327,7 +469,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Pohár Malta\nŠtadión: Ce
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20240113-amrun-spartans-lija-athletic@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240113T180000Z
 DTEND:20240113T194500Z
 SUMMARY:Ħamrun Spartans 3-0 Lija Athletic
@@ -336,7 +478,7 @@ LOCATION:Centenary Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20240208-amrun-spartans-gudja-united-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240208
 DTEND;VALUE=DATE:20240209
 SUMMARY:ĦAMRUN | Pohár Malta | Osemfinále | 🏟️ | Gudja United 🇲
@@ -346,7 +488,7 @@ DESCRIPTION:Začiatok: 20:30 (Europe/Madrid) · Pohár Malta\nŠtadión: Ce
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20240208-amrun-spartans-gudja-united@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240208T193000Z
 DTEND:20240208T211500Z
 SUMMARY:Ħamrun Spartans 3-0 Gudja United
@@ -355,7 +497,7 @@ LOCATION:Centenary Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20240330-birkirkara-amrun-spartans-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240330
 DTEND;VALUE=DATE:20240331
 SUMMARY:ĦAMRUN | Pohár Malta | Štvrťfinále | ✈️ | Birkirkara 🇲
@@ -365,7 +507,7 @@ DESCRIPTION:Začiatok: 15:00 (Europe/Madrid) · Pohár Malta\nŠtadión: Ta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20240330-birkirkara-amrun-spartans@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240330T140000Z
 DTEND:20240330T154500Z
 SUMMARY:Birkirkara 2-2 Ħamrun Spartans
@@ -374,7 +516,7 @@ LOCATION:Ta' Qali National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251002-jagiellonia-bia-ystok-amrun-spartans-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20251002
 DTEND;VALUE=DATE:20251003
 SUMMARY:ĦAMRUN | Konferenčná liga | K1 | ✈️ | Jagiellonia Białystok
@@ -384,7 +526,7 @@ DESCRIPTION:Začiatok: 18:45 (Europe/Madrid) · Konferenčná liga UEFA\nŠ
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251002-jagiellonia-bia-ystok-amrun-spartans@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20251002T164500Z
 DTEND:20251002T183000Z
 SUMMARY:Jagiellonia Białystok 1-0 Ħamrun Spartans
@@ -393,7 +535,7 @@ LOCATION:Stadion Miejski\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251023-amrun-spartans-lausanne-sport-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20251023
 DTEND;VALUE=DATE:20251024
 SUMMARY:ĦAMRUN | Konferenčná liga | K2 | 🏟️ | Lausanne-Sport
@@ -402,7 +544,7 @@ DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Konferenčná liga UEFA\nŠ
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251023-amrun-spartans-lausanne-sport@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20251023T190000Z
 DTEND:20251023T204500Z
 SUMMARY:Ħamrun Spartans 0-1 Lausanne-Sport
@@ -411,7 +553,7 @@ LOCATION:National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251106-samsunspor-amrun-spartans-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20251106
 DTEND;VALUE=DATE:20251107
 SUMMARY:ĦAMRUN | Konferenčná liga | K3 | ✈️ | Samsunspor
@@ -420,7 +562,7 @@ DESCRIPTION:Začiatok: 16:45 (Europe/Madrid) · Konferenčná liga UEFA\nŠ
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251106-samsunspor-amrun-spartans@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20251106T154500Z
 DTEND:20251106T173000Z
 SUMMARY:Samsunspor 3-0 Ħamrun Spartans
@@ -429,7 +571,7 @@ LOCATION:Samsun 19 Mayıs Stadium\, Samsun
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251127-amrun-spartans-lincoln-red-imps-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20251127
 DTEND;VALUE=DATE:20251128
 SUMMARY:ĦAMRUN | Konferenčná liga | K4 | 🏟️ | Lincoln Red Imps 🇬
@@ -439,7 +581,7 @@ DESCRIPTION:Začiatok: 18:45 (Europe/Madrid) · Konferenčná liga UEFA\nŠ
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251127-amrun-spartans-lincoln-red-imps@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20251127T174500Z
 DTEND:20251127T193000Z
 SUMMARY:Ħamrun Spartans 3-1 Lincoln Red Imps
@@ -448,7 +590,7 @@ LOCATION:National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251211-amrun-spartans-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20251211
 DTEND;VALUE=DATE:20251212
 SUMMARY:ĦAMRUN | Konferenčná liga | K5 | 🏟️ | Shakhtar Donetsk 🇺
@@ -458,7 +600,7 @@ DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Konferenčná liga UEFA\nŠ
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251211-amrun-spartans-shakhtar-donetsk@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20251211T200000Z
 DTEND:20251211T214500Z
 SUMMARY:Ħamrun Spartans 0-2 Shakhtar Donetsk
@@ -467,7 +609,7 @@ LOCATION:National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251218-shamrock-rovers-amrun-spartans-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20251218
 DTEND;VALUE=DATE:20251219
 SUMMARY:ĦAMRUN | Konferenčná liga | K6 | ✈️ | Shamrock Rovers
@@ -476,7 +618,7 @@ DESCRIPTION:Začiatok: 22:00 (Europe/Madrid) · Konferenčná liga UEFA\nŠ
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251218-shamrock-rovers-amrun-spartans@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20251218T210000Z
 DTEND:20251218T224500Z
 SUMMARY:Shamrock Rovers 3-1 Ħamrun Spartans
@@ -485,7 +627,7 @@ LOCATION:Tallaght Stadium\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260817-amrun-spartans-mosta-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
 SUMMARY:ĦAMRUN | Premier League Malta | K1 | 🏟️ | Mosta 🇲🇹
@@ -494,7 +636,7 @@ DESCRIPTION:Začiatok: 20:30 (Europe/Madrid) · Premier League Malta\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260817-amrun-spartans-mosta@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260817T183000Z
 DTEND:20260817T201500Z
 SUMMARY:Ħamrun Spartans 0-2 Mosta
@@ -503,7 +645,7 @@ LOCATION:Victor Tedesco Stadium\, Hamrun
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260822-birkirkara-amrun-spartans-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:ĦAMRUN | Premier League Malta | K2 | ✈️ | Birkirkara 🇲🇹
@@ -512,7 +654,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Premier League Malta\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260822-birkirkara-amrun-spartans@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260822T163000Z
 DTEND:20260822T181500Z
 SUMMARY:Birkirkara 1-0 Ħamrun Spartans
@@ -521,7 +663,7 @@ LOCATION:Ta' Qali National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260829-amrun-spartans-floriana-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:ĦAMRUN | Premier League Malta | K3 | 🏟️ | Floriana 🇲🇹
@@ -530,7 +672,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Premier League Malta\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260829-amrun-spartans-floriana@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260829T163000Z
 DTEND:20260829T181500Z
 SUMMARY:Ħamrun Spartans 1-1 Floriana
@@ -539,7 +681,7 @@ LOCATION:Victor Tedesco Stadium\, Hamrun
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260906-zabbar-st-patrick-amrun-spartans-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:ĦAMRUN | Premier League Malta | K4 | ✈️ | Żabbar St. Patrick 
@@ -549,7 +691,7 @@ DESCRIPTION:Začiatok: 20:30 (Europe/Madrid) · Premier League Malta\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260906-zabbar-st-patrick-amrun-spartans@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260906T183000Z
 DTEND:20260906T201500Z
 SUMMARY:Żabbar St. Patrick 1-2 Ħamrun Spartans
@@ -559,7 +701,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260911-birzebbuga-st-peter-s-amrun-spartans-dia@sportc
  al
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:ĦAMRUN | Premier League Malta | K5 | ✈️ | Birżebbuġa St. Pet
@@ -569,7 +711,7 @@ DESCRIPTION:Začiatok: 20:30 (Europe/Madrid) · Premier League Malta\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260911-birzebbuga-st-peter-s-amrun-spartans@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260911T183000Z
 DTEND:20260911T201500Z
 SUMMARY:Birżebbuġa St. Peter's 0-2 Ħamrun Spartans
@@ -578,7 +720,7 @@ LOCATION:Centenary Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260918-amrun-spartans-marsaxlokk-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:ĦAMRUN | Premier League Malta | K6 | 🏟️ | Marsaxlokk 🇲🇹
@@ -587,7 +729,7 @@ DESCRIPTION:Začiatok: 20:30 (Europe/Madrid) · Premier League Malta\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260918-amrun-spartans-marsaxlokk@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260918T183000Z
 DTEND:20260918T201500Z
 SUMMARY:Ħamrun Spartans 4-1 Marsaxlokk
@@ -596,7 +738,7 @@ LOCATION:Victor Tedesco Stadium\, Hamrun
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261011-amrun-spartans-hibernians-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:ĦAMRUN | Premier League Malta | K7 | 🏟️ | Hibernians 🇲🇹
@@ -605,7 +747,7 @@ DESCRIPTION:Začiatok: 15:30 (Europe/Madrid) · Premier League Malta\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261011-amrun-spartans-hibernians@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261011T133000Z
 DTEND:20261011T151500Z
 SUMMARY:Ħamrun Spartans 2-2 Hibernians
@@ -614,7 +756,7 @@ LOCATION:Victor Tedesco Stadium\, Hamrun
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261018-gzira-united-amrun-spartans-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:ĦAMRUN | Premier League Malta | K8 | ✈️ | Gżira United 🇲
@@ -624,7 +766,7 @@ DESCRIPTION:Začiatok: 11:00 (Europe/Madrid) · Premier League Malta\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261018-gzira-united-amrun-spartans@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261018T090000Z
 DTEND:20261018T104500Z
 SUMMARY:Gżira United 2-2 Ħamrun Spartans
@@ -633,7 +775,7 @@ LOCATION:Centenary Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261021-amrun-spartans-balzan-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261022
 SUMMARY:ĦAMRUN | Premier League Malta | K9 | 🏟️ | Balzan 🇲🇹
@@ -642,7 +784,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Premier League Malta\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261021-amrun-spartans-balzan@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261021T160000Z
 DTEND:20261021T174500Z
 SUMMARY:Ħamrun Spartans 1-1 Balzan
@@ -651,7 +793,7 @@ LOCATION:Victor Tedesco Stadium\, Hamrun
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261025-valletta-amrun-spartans-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:ĦAMRUN | Premier League Malta | K10 | ✈️ | Valletta 🇲🇹
@@ -660,7 +802,7 @@ DESCRIPTION:Začiatok: 15:30 (Europe/Madrid) · Premier League Malta\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261025-valletta-amrun-spartans@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261025T143000Z
 DTEND:20261025T161500Z
 SUMMARY:Valletta 1-2 Ħamrun Spartans
@@ -669,7 +811,7 @@ LOCATION:National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261031-sliema-wanderers-amrun-spartans-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:ĦAMRUN | Premier League Malta | K11 | ✈️ | Sliema Wanderers 
@@ -679,7 +821,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Premier League Malta\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261031-sliema-wanderers-amrun-spartans@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261031T180000Z
 DTEND:20261031T194500Z
 SUMMARY:Sliema Wanderers 1-1 Ħamrun Spartans
@@ -688,7 +830,7 @@ LOCATION:Centenary Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261108-marsaxlokk-amrun-spartans-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:ĦAMRUN | Premier League Malta | K12 | ✈️ | Marsaxlokk 🇲🇹
@@ -697,7 +839,7 @@ DESCRIPTION:Začiatok: 19:45 (Europe/Madrid) · Premier League Malta\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261108-marsaxlokk-amrun-spartans@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261108T184500Z
 DTEND:20261108T203000Z
 SUMMARY:Marsaxlokk 2-2 Ħamrun Spartans
@@ -706,7 +848,7 @@ LOCATION:Victor Tedesco Stadium\, Hamrun
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261122-amrun-spartans-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:ĦAMRUN | Premier League Malta | K13 | 🏟️ | Sliema Wanderers 
@@ -716,7 +858,7 @@ DESCRIPTION:Začiatok: 15:00 (Europe/Madrid) · Premier League Malta\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261122-amrun-spartans-sliema-wanderers@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261122T140000Z
 DTEND:20261122T154500Z
 SUMMARY:Ħamrun Spartans 0-0 Sliema Wanderers
@@ -725,7 +867,7 @@ LOCATION:Victor Tedesco Stadium\, Hamrun
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261128-floriana-amrun-spartans-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:ĦAMRUN | Premier League Malta | K14 | ✈️ | Floriana 🇲🇹
@@ -734,7 +876,7 @@ DESCRIPTION:Začiatok: 15:00 (Europe/Madrid) · Premier League Malta\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261128-floriana-amrun-spartans@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261128T140000Z
 DTEND:20261128T154500Z
 SUMMARY:Floriana 2-3 Ħamrun Spartans
@@ -743,7 +885,7 @@ LOCATION:Centenary Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261205-hibernians-amrun-spartans-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:ĦAMRUN | Premier League Malta | K15 | ✈️ | Hibernians 🇲🇹
@@ -752,7 +894,7 @@ DESCRIPTION:Začiatok: 15:00 (Europe/Madrid) · Premier League Malta\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261205-hibernians-amrun-spartans@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261205T140000Z
 DTEND:20261205T154500Z
 SUMMARY:Hibernians 1-1 Ħamrun Spartans
@@ -761,7 +903,7 @@ LOCATION:National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20261220-amrun-spartans-sannat-lions-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:ĦAMRUN | Pohár Malta | Šestnásťfinále | 🏟️ | Sannat Lion
@@ -771,7 +913,7 @@ DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Pohár Malta\nŠtadión: Vi
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20261220-amrun-spartans-sannat-lions@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261220T130000Z
 DTEND:20261220T144500Z
 SUMMARY:Ħamrun Spartans - Sannat Lions

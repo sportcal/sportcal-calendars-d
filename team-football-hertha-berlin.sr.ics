@@ -1,0 +1,340 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hertha Berlin · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Champions\, Europa League.
+X-SPORTCAL-COMBINED:champions,europa
+BEGIN:VEVENT
+UID:champions-19990915-galatasaray-hertha-berlin-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19990915
+DTEND;VALUE=DATE:19990916
+SUMMARY:HERTHA BERLIN | Liga šampiona | K1 | ✈️ | Galatasaray 🇹🇷
+DESCRIPTION:Početak: 21:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Ali Sami Yen Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19990915-galatasaray-hertha-berlin@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19990915T194500Z
+DTEND:19990915T213000Z
+SUMMARY:Galatasaray 2-2 Hertha Berlin
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Ali Sami Yen Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19990921-hertha-berlin-chelsea-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19990921
+DTEND;VALUE=DATE:19990922
+SUMMARY:HERTHA BERLIN | Liga šampiona | K2 | 🏟️ | Chelsea
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Olympic Stadium\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19990921-hertha-berlin-chelsea@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19990921T184500Z
+DTEND:19990921T203000Z
+SUMMARY:Hertha Berlin 2-1 Chelsea
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Olympic Stadium\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19990928-ac-milan-hertha-berlin-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19990928
+DTEND;VALUE=DATE:19990929
+SUMMARY:HERTHA BERLIN | Liga šampiona | K3 | ✈️ | AC Milan 🇮🇹
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19990928-ac-milan-hertha-berlin@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19990928T184500Z
+DTEND:19990928T203000Z
+SUMMARY:AC Milan 1-1 Hertha Berlin
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19991020-hertha-berlin-ac-milan-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19991020
+DTEND;VALUE=DATE:19991021
+SUMMARY:HERTHA BERLIN | Liga šampiona | K4 | 🏟️ | AC Milan 🇮🇹
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Olympic Stadium\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19991020-hertha-berlin-ac-milan@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19991020T184500Z
+DTEND:19991020T203000Z
+SUMMARY:Hertha Berlin 1-0 AC Milan
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Olympic Stadium\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19991026-hertha-berlin-galatasaray-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19991026
+DTEND;VALUE=DATE:19991027
+SUMMARY:HERTHA BERLIN | Liga šampiona | K5 | 🏟️ | Galatasaray 🇹
+ 🇷
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Olympic Stadium\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19991026-hertha-berlin-galatasaray@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19991026T184500Z
+DTEND:19991026T203000Z
+SUMMARY:Hertha Berlin 1-4 Galatasaray
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Olympic Stadium\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19991103-chelsea-hertha-berlin-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19991103
+DTEND;VALUE=DATE:19991104
+SUMMARY:HERTHA BERLIN | Liga šampiona | K6 | ✈️ | Chelsea
+DESCRIPTION:Početak: 19:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Stamford Bridge\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19991103-chelsea-hertha-berlin@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19991103T184500Z
+DTEND:19991103T203000Z
+SUMMARY:Chelsea 2-0 Hertha Berlin
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Stamford Bridge\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19991123-hertha-berlin-fc-barcelona-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19991123
+DTEND;VALUE=DATE:19991124
+SUMMARY:HERTHA BERLIN | Liga šampiona | Second group stage - K1 | 🏟️ 
+ | FC Barcelona 🇪🇸
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Olympiastadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19991123-hertha-berlin-fc-barcelona@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19991123T194500Z
+DTEND:19991123T213000Z
+SUMMARY:Hertha Berlin 1-1 FC Barcelona
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Olympiastadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19991208-fc-porto-hertha-berlin-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19991208
+DTEND;VALUE=DATE:19991209
+SUMMARY:HERTHA BERLIN | Liga šampiona | Second group stage - K2 | ✈️ |
+  FC Porto 🇵🇹
+DESCRIPTION:Početak: 19:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Estádio das Antas\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19991208-fc-porto-hertha-berlin@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19991208T184500Z
+DTEND:19991208T203000Z
+SUMMARY:FC Porto 1-0 Hertha Berlin
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Estádio das Antas\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20000301-hertha-berlin-sparta-praag-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20000301
+DTEND;VALUE=DATE:20000302
+SUMMARY:HERTHA BERLIN | Liga šampiona | Second group stage - K3 | 🏟️ 
+ | Sparta Praag 🇨🇿
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Olympiastadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20000301-hertha-berlin-sparta-praag@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20000301T194500Z
+DTEND:20000301T213000Z
+SUMMARY:Hertha Berlin 1-1 Sparta Praag
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Olympiastadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20000307-sparta-praag-hertha-berlin-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20000307
+DTEND;VALUE=DATE:20000308
+SUMMARY:HERTHA BERLIN | Liga šampiona | Second group stage - K4 | ✈️ |
+  Sparta Praag 🇨🇿
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Letná Stadium\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20000307-sparta-praag-hertha-berlin@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20000307T194500Z
+DTEND:20000307T213000Z
+SUMMARY:Sparta Praag 1-0 Hertha Berlin
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Letná Stadium\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20000315-fc-barcelona-hertha-berlin-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20000315
+DTEND;VALUE=DATE:20000316
+SUMMARY:HERTHA BERLIN | Liga šampiona | Second group stage - K5 | ✈️ |
+  FC Barcelona 🇪🇸
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20000315-fc-barcelona-hertha-berlin@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20000315T194500Z
+DTEND:20000315T213000Z
+SUMMARY:FC Barcelona 3-1 Hertha Berlin
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20000321-hertha-berlin-fc-porto-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20000321
+DTEND;VALUE=DATE:20000322
+SUMMARY:HERTHA BERLIN | Liga šampiona | Second group stage - K6 | 🏟️ 
+ | FC Porto 🇵🇹
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Olympiastadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20000321-hertha-berlin-fc-porto@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20000321T194500Z
+DTEND:20000321T213000Z
+SUMMARY:Hertha Berlin 0-1 FC Porto
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Olympiastadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170914-hertha-berlin-athletic-bilbao-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20170914
+DTEND;VALUE=DATE:20170915
+SUMMARY:HERTHA BERLIN | Liga Evrope | K1 | 🏟️ | Athletic Club 🇪🇸
+DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Liga Evrope\nStadion: O
+ lympiastadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170914-hertha-berlin-athletic-bilbao@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20170914T190500Z
+DTEND:20170914T205000Z
+SUMMARY:Hertha Berlin 0-0 Athletic Club
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Olympiastadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170928-ostersund-hertha-berlin-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20170928
+DTEND;VALUE=DATE:20170929
+SUMMARY:HERTHA BERLIN | Liga Evrope | K2 | ✈️ | Östersund
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Liga Evrope\nStadion: J
+ ämtkraft Arena\, Östersund
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170928-ostersund-hertha-berlin@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20170928T170000Z
+DTEND:20170928T184500Z
+SUMMARY:Östersund 1-0 Hertha Berlin
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Jämtkraft Arena\, Östersund
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171019-zorya-luhansk-hertha-berlin-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20171019
+DTEND;VALUE=DATE:20171020
+SUMMARY:HERTHA BERLIN | Liga Evrope | K3 | ✈️ | Zorya Luhansk
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Liga Evrope\nStadion: A
+ rena Lviv\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171019-zorya-luhansk-hertha-berlin@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20171019T170000Z
+DTEND:20171019T184500Z
+SUMMARY:Zorya Luhansk 2-1 Hertha Berlin
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Arena Lviv\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171102-hertha-berlin-zorya-luhansk-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20171102
+DTEND;VALUE=DATE:20171103
+SUMMARY:HERTHA BERLIN | Liga Evrope | K4 | 🏟️ | Zorya Luhansk
+DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Liga Evrope\nStadion: O
+ lympiastadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171102-hertha-berlin-zorya-luhansk@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20171102T200500Z
+DTEND:20171102T215000Z
+SUMMARY:Hertha Berlin 2-0 Zorya Luhansk
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Olympiastadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171123-athletic-bilbao-hertha-berlin-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20171123
+DTEND;VALUE=DATE:20171124
+SUMMARY:HERTHA BERLIN | Liga Evrope | K5 | ✈️ | Athletic Club 🇪🇸
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Liga Evrope\nStadion: S
+ an Mamés\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171123-athletic-bilbao-hertha-berlin@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20171123T180000Z
+DTEND:20171123T194500Z
+SUMMARY:Athletic Club 3-2 Hertha Berlin
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:San Mamés\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171207-hertha-berlin-ostersund-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20171207
+DTEND;VALUE=DATE:20171208
+SUMMARY:HERTHA BERLIN | Liga Evrope | K6 | 🏟️ | Östersund
+DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Liga Evrope\nStadion: O
+ lympiastadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171207-hertha-berlin-ostersund@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20171207T200500Z
+DTEND:20171207T215000Z
+SUMMARY:Hertha Berlin 1-1 Östersund
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Olympiastadion\, Berlin
+END:VEVENT
+END:VCALENDAR

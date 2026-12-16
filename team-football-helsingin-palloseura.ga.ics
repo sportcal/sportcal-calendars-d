@@ -1,0 +1,162 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Helsingin Palloseura · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Champions\, Finnish Cup.
+X-SPORTCAL-COMBINED:champions,finnishcup
+BEGIN:VEVENT
+UID:champions-19581126-reims-helsingin-palloseura-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19581126
+DTEND;VALUE=DATE:19581127
+SUMMARY:HELSINGIN PALLOSEURA | Sraith na Seaimpíní | Céad babhta | ✈
+ ️ | Reims
+DESCRIPTION:Tús an chluiche: 20:00 (Europe/Madrid) · Sraith Seaimpíní U
+ EFA\nStaid: Stade Auguste-Delaune\, Reims
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19581126-reims-helsingin-palloseura@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19581126T190000Z
+DTEND:19581126T204500Z
+SUMMARY:Reims 4-0 Helsingin Palloseura
+DESCRIPTION:Sraith Seaimpíní UEFA
+LOCATION:Stade Auguste-Delaune\, Reims
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19581203-helsingin-palloseura-reims-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19581203
+DTEND;VALUE=DATE:19581204
+SUMMARY:HELSINGIN PALLOSEURA | Sraith na Seaimpíní | Céad babhta | 🏟
+ ️ | Reims
+DESCRIPTION:Tús an chluiche: 20:00 (Europe/Madrid) · Sraith Seaimpíní U
+ EFA\nStaid: Stade Robert Diochon\, Rouen
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19581203-helsingin-palloseura-reims@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19581203T190000Z
+DTEND:19581203T204500Z
+SUMMARY:Helsingin Palloseura 0-3 Reims
+DESCRIPTION:Sraith Seaimpíní UEFA
+LOCATION:Stade Robert Diochon\, Rouen
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220311-helsingin-palloseura-leppavaaran-pallo-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220311
+DTEND;VALUE=DATE:20220312
+SUMMARY:HELSINGIN PALLOSEURA | Corn an Fhionlainn | Céad babhta - Grup 2 |
+  🏟️ | Leppävaaran Pallo 🇫🇮
+DESCRIPTION:Tús an chluiche: 19:00 (Europe/Madrid) · Corn an Fhionlainn\n
+ Staid: Töölön Pallokenttä 6\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220311-helsingin-palloseura-leppavaaran-pallo@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20220311T180000Z
+DTEND:20220311T194500Z
+SUMMARY:Helsingin Palloseura 5-0 Leppävaaran Pallo
+DESCRIPTION:Corn an Fhionlainn
+LOCATION:Töölön Pallokenttä 6\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220403-pps-old-stars-helsingin-palloseura-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220403
+DTEND;VALUE=DATE:20220404
+SUMMARY:HELSINGIN PALLOSEURA | Corn an Fhionlainn | Dara babhta - Grup 2 | 
+ ✈️ | PPS/Old Stars 🇫🇮
+DESCRIPTION:Tús an chluiche: 13:00 (Europe/Madrid) · Corn an Fhionlainn\n
+ Staid: Myyrmäen jalkapallostadion\, Myyrmäki\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220403-pps-old-stars-helsingin-palloseura@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20220403T110000Z
+DTEND:20220403T124500Z
+SUMMARY:PPS/Old Stars 2-6 Helsingin Palloseura
+DESCRIPTION:Corn an Fhionlainn
+LOCATION:Myyrmäen jalkapallostadion\, Myyrmäki\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220412-helsingin-palloseura-atlantis-fc-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220412
+DTEND;VALUE=DATE:20220413
+SUMMARY:HELSINGIN PALLOSEURA | Corn an Fhionlainn | Tríú babhta - Grup 2 
+ | 🏟️ | Atlantis FC 🇫🇮
+DESCRIPTION:Tús an chluiche: 19:00 (Europe/Madrid) · Corn an Fhionlainn\n
+ Staid: HofS Areena\, Paloheinä\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220412-helsingin-palloseura-atlantis-fc@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20220412T170000Z
+DTEND:20220412T184500Z
+SUMMARY:Helsingin Palloseura 2-2 Atlantis FC
+DESCRIPTION:Corn an Fhionlainn\nAtlantis FC won 5–3 on penalties.
+LOCATION:HofS Areena\, Paloheinä\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230331-laaksolahden-jalkapalloseura-helsingin-palloseura-d
+ ia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230331
+DTEND;VALUE=DATE:20230401
+SUMMARY:HELSINGIN PALLOSEURA | Corn an Fhionlainn | Babhta 2 - Grup 1 | ✈
+ ️ | Laaksolahden Jalkapalloseura 🇫🇮
+DESCRIPTION:Corn an Fhionlainn\nStaid: Laaksolahti\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230331-laaksolahden-jalkapalloseura-helsingin-palloseura@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230331
+DTEND;VALUE=DATE:20230401
+SUMMARY:Laaksolahden Jalkapalloseura 0-7 Helsingin Palloseura
+DESCRIPTION:Corn an Fhionlainn
+LOCATION:Laaksolahti\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230428-tote-taiskin-tykit-helsingin-palloseura-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230428
+DTEND;VALUE=DATE:20230429
+SUMMARY:HELSINGIN PALLOSEURA | Corn an Fhionlainn | Babhta 3 - Grup 1 | ✈
+ ️ | ToTe/Taiskin Tykit 🇫🇮
+DESCRIPTION:Corn an Fhionlainn\nStaid: Töölön Pallokenttä\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230428-tote-taiskin-tykit-helsingin-palloseura@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230428
+DTEND;VALUE=DATE:20230429
+SUMMARY:ToTe/Taiskin Tykit 0-6 Helsingin Palloseura
+DESCRIPTION:Corn an Fhionlainn
+LOCATION:Töölön Pallokenttä\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230516-helsingin-palloseura-atlantis-fc-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230516
+DTEND;VALUE=DATE:20230517
+SUMMARY:HELSINGIN PALLOSEURA | Corn an Fhionlainn | Babhta 4 - Grup 1 | 
+ 🏟️ | Atlantis FC 🇫🇮
+DESCRIPTION:Corn an Fhionlainn\nStaid: JYA Housing Areena\, Paloheinä\, He
+ lsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230516-helsingin-palloseura-atlantis-fc@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230516
+DTEND;VALUE=DATE:20230517
+SUMMARY:Helsingin Palloseura 0-6 Atlantis FC
+DESCRIPTION:Corn an Fhionlainn
+LOCATION:JYA Housing Areena\, Paloheinä\, Helsinki
+END:VEVENT
+END:VCALENDAR
