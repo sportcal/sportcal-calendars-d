@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Clyde · Купа на лигата
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scotleaguecup-20110730-brechin-city-clyde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110730
+DTEND;VALUE=DATE:20110731
+SUMMARY:CLYDE | Купа на лигата | Първи кръг | ✈️ |
+  Brechin City 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Шотландска к
+ упа на лигата\nСтадион: Glebe Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110730-brechin-city-clyde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110730T140000Z
+DTEND:20110730T154500Z
+SUMMARY:Brechin City 2-4 Clyde
+DESCRIPTION:Шотландска купа на лигата
+LOCATION:Glebe Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110824-clyde-motherwell-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110824
+DTEND;VALUE=DATE:20110825
+SUMMARY:CLYDE | Купа на лигата | Втори кръг | 🏟️ 
+ | Motherwell 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Шотландска к
+ упа на лигата\nСтадион: Broadwood Stadium\, Cumbernauld
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110824-clyde-motherwell@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110824T184500Z
+DTEND:20110824T203000Z
+SUMMARY:Clyde 0-4 Motherwell
+DESCRIPTION:Шотландска купа на лигата
+LOCATION:Broadwood Stadium\, Cumbernauld
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120804-ayr-united-clyde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120804
+DTEND;VALUE=DATE:20120805
+SUMMARY:CLYDE | Купа на лигата | Първи кръг | ✈️ |
+  Ayr United 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Шотландска к
+ упа на лигата\nСтадион: Somerset Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120804-ayr-united-clyde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120804T140000Z
+DTEND:20120804T154500Z
+SUMMARY:Ayr United 6-1 Clyde
+DESCRIPTION:Шотландска купа на лигата
+LOCATION:Somerset Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130803-falkirk-clyde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130803
+DTEND;VALUE=DATE:20130804
+SUMMARY:CLYDE | Купа на лигата | Първи кръг | ✈️ |
+  Falkirk 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Шотландска к
+ упа на лигата\nСтадион: Recreation Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130803-falkirk-clyde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130803T140000Z
+DTEND:20130803T154500Z
+SUMMARY:Falkirk 3-0 Clyde
+DESCRIPTION:Шотландска купа на лигата
+LOCATION:Recreation Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140802-clyde-cowdenbeath-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140802
+DTEND;VALUE=DATE:20140803
+SUMMARY:CLYDE | Купа на лигата | Първи кръг | 🏟️ 
+ | Cowdenbeath 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Шотландска к
+ упа на лигата\nСтадион: Broadwood Stadium\, Cumbernauld
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140802-clyde-cowdenbeath@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140802T140000Z
+DTEND:20140802T154500Z
+SUMMARY:Clyde 1-2 Cowdenbeath
+DESCRIPTION:Шотландска купа на лигата
+LOCATION:Broadwood Stadium\, Cumbernauld
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150801-livingston-clyde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150801
+DTEND;VALUE=DATE:20150802
+SUMMARY:CLYDE | Купа на лигата | Първи кръг | ✈️ |
+  Livingston 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Шотландска к
+ упа на лигата\nСтадион: Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150801-livingston-clyde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150801T140000Z
+DTEND:20150801T154500Z
+SUMMARY:Livingston 1-0 Clyde
+DESCRIPTION:Шотландска купа на лигата
+LOCATION:Almondvale Stadium\, Livingston
+END:VEVENT
+END:VCALENDAR

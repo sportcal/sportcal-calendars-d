@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lok Meiningen · Sieviešu DFB kauss
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbf-20210829-lok-meiningen-wormatia-worms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210829
+DTEND;VALUE=DATE:20210830
+SUMMARY:LOK MEININGEN | Sieviešu DFB kauss | Pirmā kārta | 🏟️ | Wor
+ matia Worms 🇩🇪
+DESCRIPTION:Spēles sākums: 14:00 (Europe/Madrid) · Sieviešu DFB kauss\n
+ Stadions: Stadion Maßfelder Weg\, Meiningen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20210829-lok-meiningen-wormatia-worms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210829T120000Z
+DTEND:20210829T134500Z
+SUMMARY:Lok Meiningen 1-6 Wormatia Worms
+DESCRIPTION:Sieviešu DFB kauss
+LOCATION:Stadion Maßfelder Weg\, Meiningen
+END:VEVENT
+END:VCALENDAR

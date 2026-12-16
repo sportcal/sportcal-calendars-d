@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Narva United · Pohár Estónsko
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:estoniancup-20170412-narva-united-kuressaare-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170412
+DTEND;VALUE=DATE:20170413
+SUMMARY:NARVA UNITED | Pohár Estónsko | Štvrťfinále | 🏟️ | Kuress
+ aare 🇪🇪
+DESCRIPTION:Pohár Estónsko\nŠtadión: Narva Fama staadion\, Narva
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20170412-narva-united-kuressaare@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170412
+DTEND;VALUE=DATE:20170413
+SUMMARY:Narva United 3-1 Kuressaare
+DESCRIPTION:Pohár Estónsko
+LOCATION:Narva Fama staadion\, Narva
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20170510-fci-tallinn-narva-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170510
+DTEND;VALUE=DATE:20170511
+SUMMARY:NARVA UNITED | Pohár Estónsko | Semifinále | ✈️ | FCI Tallin
+ n 🇪🇪
+DESCRIPTION:Pohár Estónsko\nŠtadión: Lasnamäe kunstmurustaadion\, Tall
+ inn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20170510-fci-tallinn-narva-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170510
+DTEND;VALUE=DATE:20170511
+SUMMARY:FCI Tallinn 2-0 Narva United
+DESCRIPTION:Pohár Estónsko
+LOCATION:Lasnamäe kunstmurustaadion\, Tallinn
+END:VEVENT
+END:VCALENDAR

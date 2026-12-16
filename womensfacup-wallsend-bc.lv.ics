@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wallsend BC · Sieviešu FA kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20251026-manchester-laces-wallsend-bc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:WALLSEND BC | Sieviešu FA kauss | First round proper | ✈️ | Ma
+ nchester Laces 🇬🇧
+DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Sieviešu FA kauss\nS
+ tadions: Ericstan Park\, Wythenshawe
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-manchester-laces-wallsend-bc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:Manchester Laces 1-3 Wallsend BC
+DESCRIPTION:Sieviešu FA kauss
+LOCATION:Ericstan Park\, Wythenshawe
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251130-peterborough-united-wallsend-bc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251130
+DTEND;VALUE=DATE:20251201
+SUMMARY:WALLSEND BC | Sieviešu FA kauss | Second round proper | ✈️ | P
+ eterborough United 🇬🇧
+DESCRIPTION:Spēles sākums: 14:00 (Europe/Madrid) · Sieviešu FA kauss\nS
+ tadions: PIMS Stadium\, Peterborough
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251130-peterborough-united-wallsend-bc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251130T130000Z
+DTEND:20251130T144500Z
+SUMMARY:Peterborough United 4-0 Wallsend BC
+DESCRIPTION:Sieviešu FA kauss
+LOCATION:PIMS Stadium\, Peterborough
+END:VEVENT
+END:VCALENDAR

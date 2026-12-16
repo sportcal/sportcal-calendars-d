@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hades · Corn na Beilge
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-patro-eisden-maasmechelen-hades-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:HADES | Corn na Beilge | Cúigiú babhta | ✈️ | Patro Eisden Ma
+ asmechelen 🇧🇪
+DESCRIPTION:Corn na Beilge\nStaid: Patro Stadion\, Maasmechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-patro-eisden-maasmechelen-hades@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:Patro Eisden Maasmechelen 5-0 Hades
+DESCRIPTION:Corn na Beilge
+LOCATION:Patro Stadion\, Maasmechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20201011-westerlo-hades-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201011
+DTEND;VALUE=DATE:20201012
+SUMMARY:HADES | Corn na Beilge | Cúigiú babhta | ✈️ | Westerlo 🇧
+ 🇪
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na Beilge\nStai
+ d: Het Kuipje\, Westerlo
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20201011-westerlo-hades@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201011T140000Z
+DTEND:20201011T154500Z
+SUMMARY:Westerlo 5-1 Hades
+DESCRIPTION:Corn na Beilge
+LOCATION:Het Kuipje\, Westerlo
+END:VEVENT
+END:VCALENDAR

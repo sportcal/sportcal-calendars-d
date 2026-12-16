@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flamingo United · Bikar Finnland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20230219-flamingo-united-japs-m35-35-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230219
+DTEND;VALUE=DATE:20230220
+SUMMARY:FLAMINGO UNITED | Bikar Finnland | Ronda 0 - Grup 6 | 🏟️ | JaP
+ S/M35 (+35) 🇫🇮
+DESCRIPTION:Bikar Finnland\nLeikvangur: Mukkulan Halli\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230219-flamingo-united-japs-m35-35@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230219
+DTEND;VALUE=DATE:20230220
+SUMMARY:Flamingo United 1-9 JaPS/M35 (+35)
+DESCRIPTION:Bikar Finnland
+LOCATION:Mukkulan Halli\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240217-flamingo-united-hapk-edustus-2-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240217
+DTEND;VALUE=DATE:20240218
+SUMMARY:FLAMINGO UNITED | Bikar Finnland | Ronda 0 - Grup 6 | 🏟️ | HaP
+ K Edustus/2 🇫🇮
+DESCRIPTION:Upphaf leiks: 14:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Kisapuisto Stadion\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240217-flamingo-united-hapk-edustus-2@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240217T130000Z
+DTEND:20240217T144500Z
+SUMMARY:Flamingo United 7-1 HaPK Edustus/2
+DESCRIPTION:Bikar Finnland
+LOCATION:Kisapuisto Stadion\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240309-flamingo-united-kultsu-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240309
+DTEND;VALUE=DATE:20240310
+SUMMARY:FLAMINGO UNITED | Bikar Finnland | 1. umferð - Grup 6 | 🏟️ | 
+ Kultsu FC 🇫🇮
+DESCRIPTION:Upphaf leiks: 17:45 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Mukkula Halli\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240309-flamingo-united-kultsu-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240309T164500Z
+DTEND:20240309T183000Z
+SUMMARY:Flamingo United 0-8 Kultsu FC
+DESCRIPTION:Bikar Finnland
+LOCATION:Mukkula Halli\, Lahti
+END:VEVENT
+END:VCALENDAR

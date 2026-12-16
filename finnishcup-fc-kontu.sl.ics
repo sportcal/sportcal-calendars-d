@@ -7,8 +7,176 @@ X-WR-CALNAME:FC Kontu · Pokal Finska
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:finnishcup-20130316-fc-kontu-fc-kooteepee-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130316
+DTEND;VALUE=DATE:20130317
+SUMMARY:FC KONTU | Pokal Finska | 4. krog | 🏟️ | FC KooTeePee 🇫🇮
+DESCRIPTION:Začetek: 13:00 (Europe/Madrid) · Pokal Finska\nStadion: Talin
+  jalkapallohalli\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130316-fc-kontu-fc-kooteepee@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130316T120000Z
+DTEND:20130316T134500Z
+SUMMARY:FC Kontu 0-3 FC KooTeePee
+DESCRIPTION:Pokal Finska
+LOCATION:Talin jalkapallohalli\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150212-fc-kontu-lps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150212
+DTEND;VALUE=DATE:20150213
+SUMMARY:FC KONTU | Pokal Finska | Drugi krog | 🏟️ | LPS 🇫🇮
+DESCRIPTION:Začetek: 20:00 (Europe/Madrid) · Pokal Finska\nStadion: Pallo
+ mylly TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150212-fc-kontu-lps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150212T190000Z
+DTEND:20150212T204500Z
+SUMMARY:FC Kontu 1-1 LPS
+DESCRIPTION:Pokal Finska\nFC Kontu won 5–3 on penalties.
+LOCATION:Pallomylly TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150307-fc-kontu-fc-myllypuro-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150307
+DTEND;VALUE=DATE:20150308
+SUMMARY:FC KONTU | Pokal Finska | Tretji krog | 🏟️ | FC Myllypuro 🇫
+ 🇮
+DESCRIPTION:Začetek: 09:45 (Europe/Madrid) · Pokal Finska\nStadion: Tali 
+ halli TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150307-fc-kontu-fc-myllypuro@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150307T084500Z
+DTEND:20150307T103000Z
+SUMMARY:FC Kontu 1-6 FC Myllypuro
+DESCRIPTION:Pokal Finska
+LOCATION:Tali halli TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220304-fc-kontu-fc-finnkurd-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220304
+DTEND;VALUE=DATE:20220305
+SUMMARY:FC KONTU | Pokal Finska | Prvi krog - Grup 3 | 🏟️ | FC FINNKUR
+ D 🇫🇮
+DESCRIPTION:Začetek: 19:00 (Europe/Madrid) · Pokal Finska\nStadion: Karta
+ no\, Vuosaari\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220304-fc-kontu-fc-finnkurd@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220304T180000Z
+DTEND:20220304T194500Z
+SUMMARY:FC Kontu 5-1 FC FINNKURD
+DESCRIPTION:Pokal Finska
+LOCATION:Kartano\, Vuosaari\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220402-eps-reservi-fc-kontu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220402
+DTEND;VALUE=DATE:20220403
+SUMMARY:FC KONTU | Pokal Finska | Drugi krog - Grup 2 | ✈️ | EPS/Reserv
+ i 🇫🇮
+DESCRIPTION:Začetek: 16:00 (Europe/Madrid) · Pokal Finska\nStadion: Espoo
+ nlahden urheilupuisto 2\, Espoonlahti\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220402-eps-reservi-fc-kontu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220402T140000Z
+DTEND:20220402T154500Z
+SUMMARY:EPS/Reservi 4-0 FC Kontu
+DESCRIPTION:Pokal Finska
+LOCATION:Espoonlahden urheilupuisto 2\, Espoonlahti\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230312-toukolan-teras-fc-kontu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230312
+DTEND;VALUE=DATE:20230313
+SUMMARY:FC KONTU | Pokal Finska | 1. krog - Grup 2 | ✈️ | Toukolan Ter
+ äs 🇫🇮
+DESCRIPTION:Pokal Finska\nStadion: Töölön Pallokenttä\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230312-toukolan-teras-fc-kontu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230312
+DTEND;VALUE=DATE:20230313
+SUMMARY:Toukolan Teräs 1-0 FC Kontu
+DESCRIPTION:Pokal Finska
+LOCATION:Töölön Pallokenttä\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240315-hjk-toolon-ihme-fc-kontu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240315
+DTEND;VALUE=DATE:20240316
+SUMMARY:FC KONTU | Pokal Finska | 1. krog - Grup 2 | ✈️ | HJK/Töölön
+  Ihme 🇫🇮
+DESCRIPTION:Začetek: 19:00 (Europe/Madrid) · Pokal Finska\nStadion: Töö
+ lö PK 6\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240315-hjk-toolon-ihme-fc-kontu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240315T180000Z
+DTEND:20240315T194500Z
+SUMMARY:HJK/Töölön Ihme 0-29 FC Kontu
+DESCRIPTION:Pokal Finska
+LOCATION:Töölö PK 6\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240406-fc-kontu-hifk-2-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240406
+DTEND;VALUE=DATE:20240407
+SUMMARY:FC KONTU | Pokal Finska | 2. krog - Grup 1 | 🏟️ | HIFK/2 🇫
+ 🇮
+DESCRIPTION:Začetek: 12:00 (Europe/Madrid) · Pokal Finska\nStadion: Tali 
+ halli\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240406-fc-kontu-hifk-2@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240406T100000Z
+DTEND:20240406T114500Z
+SUMMARY:FC Kontu 4-0 HIFK/2
+DESCRIPTION:Pokal Finska
+LOCATION:Tali halli\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240429-fc-kontu-grifk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240429
+DTEND;VALUE=DATE:20240430
+SUMMARY:FC KONTU | Pokal Finska | 3. krog - Grup 1 | 🏟️ | GrIFK 🇫
+ 🇮
+DESCRIPTION:Začetek: 19:00 (Europe/Madrid) · Pokal Finska\nStadion: Kontu
+ la\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240429-fc-kontu-grifk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240429T170000Z
+DTEND:20240429T184500Z
+SUMMARY:FC Kontu 0-0 GrIFK
+DESCRIPTION:Pokal Finska\nGrIFK won 4–3 on penalties.
+LOCATION:Kontula\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
 UID:finnishcup-20260218-espa-fc-kontu-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260218
 DTEND;VALUE=DATE:20260219
 SUMMARY:FC KONTU | Pokal Finska | Group 1 (Capital region) | ✈️ | EsPa 
@@ -18,7 +186,7 @@ DESCRIPTION:Začetek: 19:00 (Europe/Madrid) · Pokal Finska\nStadion: Matin
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260218-espa-fc-kontu@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260218T180000Z
 DTEND:20260218T194500Z
 SUMMARY:EsPa 0-1 FC Kontu
@@ -27,7 +195,7 @@ LOCATION:Matinkylä 1 TN\, Espoo
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260321-toukolan-teras-fc-kontu-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
 SUMMARY:FC KONTU | Pokal Finska | 2. krog - Grup 1 | ✈️ | Toukolan Ter
@@ -37,7 +205,7 @@ DESCRIPTION:Začetek: 16:00 (Europe/Madrid) · Pokal Finska\nStadion: Tali
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260321-toukolan-teras-fc-kontu@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260321T150000Z
 DTEND:20260321T164500Z
 SUMMARY:Toukolan Teräs 4-1 FC Kontu

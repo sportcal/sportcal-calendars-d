@@ -7,8 +7,527 @@ X-WR-CALNAME:Fram · Island karikas
 X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
+UID:icelandiccup-20120606-fram-haukar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120606
+DTEND;VALUE=DATE:20120607
+SUMMARY:FRAM | Island karikas | Kolmas ring | 🏟️ | Haukar 🇮🇸
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120606-fram-haukar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120606
+DTEND;VALUE=DATE:20120607
+SUMMARY:Fram 1-1 Haukar
+DESCRIPTION:Island karikas\nPärast lisaaega.
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120625-afturelding-fram-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120625
+DTEND;VALUE=DATE:20120626
+SUMMARY:FRAM | Island karikas | Neljas ring | ✈️ | Afturelding 🇮🇸
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120625-afturelding-fram@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120625
+DTEND;VALUE=DATE:20120626
+SUMMARY:Afturelding 2-3 Fram
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120709-stjarnan-fram-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120709
+DTEND;VALUE=DATE:20120710
+SUMMARY:FRAM | Island karikas | Veerandfinaalid | ✈️ | Stjarnan 🇮
+ 🇸
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120709-stjarnan-fram@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120709
+DTEND;VALUE=DATE:20120710
+SUMMARY:Stjarnan 2-1 Fram
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130530-valur-fram-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130530
+DTEND;VALUE=DATE:20130531
+SUMMARY:FRAM | Island karikas | Kolmas ring | ✈️ | Valur 🇮🇸
+DESCRIPTION:Mängu algus: 22:00 (Europe/Madrid) · Island karikas\nStaadion
+ : Hlíðarendi\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130530-valur-fram@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130530T200000Z
+DTEND:20130530T214500Z
+SUMMARY:Valur 1-2 Fram
+DESCRIPTION:Island karikas
+LOCATION:Hlíðarendi\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130619-vikingur-o-fram-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130619
+DTEND;VALUE=DATE:20130620
+SUMMARY:FRAM | Island karikas | Kaheksandikfinaal | ✈️ | Víkingur Ó. 
+ 🇮🇸
+DESCRIPTION:Mängu algus: 21:15 (Europe/Madrid) · Island karikas\nStaadion
+ : Ólafsvíkurvöllur\, Ólafsvík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130619-vikingur-o-fram@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130619T191500Z
+DTEND:20130619T210000Z
+SUMMARY:Víkingur Ó. 1-1 Fram
+DESCRIPTION:Island karikas\nFram won 5–4 on penalties.
+LOCATION:Ólafsvíkurvöllur\, Ólafsvík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130708-grotta-fram-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130708
+DTEND;VALUE=DATE:20130709
+SUMMARY:FRAM | Island karikas | Veerandfinaalid | ✈️ | Grótta 🇮🇸
+DESCRIPTION:Mängu algus: 21:15 (Europe/Madrid) · Island karikas\nStaadion
+ : Gróttuvöllur\, Seltjarnarnes
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130708-grotta-fram@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130708T191500Z
+DTEND:20130708T210000Z
+SUMMARY:Grótta 1-2 Fram
+DESCRIPTION:Island karikas
+LOCATION:Gróttuvöllur\, Seltjarnarnes
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130804-fram-brei-ablik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130804
+DTEND;VALUE=DATE:20130805
+SUMMARY:FRAM | Island karikas | Poolfinaalid | 🏟️ | Breiðablik 🇮
+ 🇸
+DESCRIPTION:Mängu algus: 22:00 (Europe/Madrid) · Island karikas\nStaadion
+ : Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130804-fram-brei-ablik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130804T200000Z
+DTEND:20130804T214500Z
+SUMMARY:Fram 2-1 Breiðablik
+DESCRIPTION:Island karikas
+LOCATION:Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130817-stjarnan-fram-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130817
+DTEND;VALUE=DATE:20130818
+SUMMARY:FRAM | Island karikas | Finaal | ✈️ | Stjarnan 🇮🇸
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Island karikas\nStaadion
+ : Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130817-stjarnan-fram@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130817T160000Z
+DTEND:20130817T174500Z
+SUMMARY:Stjarnan 3-3 Fram
+DESCRIPTION:Island karikas\nFram won 3–1 on penalties.
+LOCATION:Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140527-fram-ka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140527
+DTEND;VALUE=DATE:20140528
+SUMMARY:FRAM | Island karikas | Kolmas ring | 🏟️ | KA 🇮🇸
+DESCRIPTION:Mängu algus: 21:30 (Europe/Madrid) · Island karikas\nStaadion
+ : Framvöllur Úlfarsárdal\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140527-fram-ka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140527T193000Z
+DTEND:20140527T211500Z
+SUMMARY:Fram 1-0 KA
+DESCRIPTION:Island karikas
+LOCATION:Framvöllur Úlfarsárdal\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150519-grotta-fram-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150519
+DTEND;VALUE=DATE:20150520
+SUMMARY:FRAM | Island karikas | Teine ring | ✈️ | Grótta 🇮🇸
+DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · Island karikas\nStaadion
+ : Vivaldivöllurinn\, Seltjarnarnes
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150519-grotta-fram@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150519T190000Z
+DTEND:20150519T204500Z
+SUMMARY:Grótta 0-2 Fram
+DESCRIPTION:Island karikas
+LOCATION:Vivaldivöllurinn\, Seltjarnarnes
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150602-kv-fram-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150602
+DTEND;VALUE=DATE:20150603
+SUMMARY:FRAM | Island karikas | Kolmas ring | ✈️ | KV 🇮🇸
+DESCRIPTION:Mängu algus: 23:15 (Europe/Madrid) · Island karikas\nStaadion
+ : KR-völlur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150602-kv-fram@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150602T211500Z
+DTEND:20150602T230000Z
+SUMMARY:KV 2-1 Fram
+DESCRIPTION:Island karikas
+LOCATION:KR-völlur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170428-hk-fram-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170428
+DTEND;VALUE=DATE:20170429
+SUMMARY:FRAM | Island karikas | Teine ring | ✈️ | HK 🇮🇸
+DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · Island karikas\nStaadion
+ : Kórinn\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170428-hk-fram@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170428T190000Z
+DTEND:20170428T204500Z
+SUMMARY:HK 0-1 Fram
+DESCRIPTION:Island karikas
+LOCATION:Kórinn\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170517-ia-fram-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170517
+DTEND;VALUE=DATE:20170518
+SUMMARY:FRAM | Island karikas | Kuueteistkümnendikfinaal | ✈️ | ÍA 
+ 🇮🇸
+DESCRIPTION:Mängu algus: 21:15 (Europe/Madrid) · Island karikas\nStaadion
+ : Norðurálsvöllurinn\, Akranes
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170517-ia-fram@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170517T191500Z
+DTEND:20170517T210000Z
+SUMMARY:ÍA 4-3 Fram
+DESCRIPTION:Island karikas
+LOCATION:Norðurálsvöllurinn\, Akranes
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180414-fram-armann-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180414
+DTEND;VALUE=DATE:20180415
+SUMMARY:FRAM | Island karikas | Esimene ring | 🏟️ | Ármann 🇮🇸
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180414-fram-armann@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180414
+DTEND;VALUE=DATE:20180415
+SUMMARY:Fram 6-0 Ármann
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180421-fram-gg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180421
+DTEND;VALUE=DATE:20180422
+SUMMARY:FRAM | Island karikas | Teine ring | 🏟️ | GG 🇮🇸
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180421-fram-gg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180421
+DTEND;VALUE=DATE:20180422
+SUMMARY:Fram 10-0 GG
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180501-volsungur-fram-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180501
+DTEND;VALUE=DATE:20180502
+SUMMARY:FRAM | Island karikas | Kuueteistkümnendikfinaal | ✈️ | Völsu
+ ngur 🇮🇸
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180501-volsungur-fram@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180501
+DTEND;VALUE=DATE:20180502
+SUMMARY:Völsungur 1-2 Fram
+DESCRIPTION:Island karikas\nPärast lisaaega.
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180530-fram-vikingur-o-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180530
+DTEND;VALUE=DATE:20180531
+SUMMARY:FRAM | Island karikas | Kaheksandikfinaal | 🏟️ | Víkingur Ó.
+  🇮🇸
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180530-fram-vikingur-o@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180530
+DTEND;VALUE=DATE:20180531
+SUMMARY:Fram 0-1 Víkingur Ó.
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20190411-fram-gg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190411
+DTEND;VALUE=DATE:20190412
+SUMMARY:FRAM | Island karikas | Esimene ring | 🏟️ | GG 🇮🇸
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20190411-fram-gg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190411
+DTEND;VALUE=DATE:20190412
+SUMMARY:Fram 2-1 GG
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20190417-fram-ymir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190417
+DTEND;VALUE=DATE:20190418
+SUMMARY:FRAM | Island karikas | Teine ring | 🏟️ | Ýmir 🇮🇸
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20190417-fram-ymir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190417
+DTEND;VALUE=DATE:20190418
+SUMMARY:Fram 6-0 Ýmir
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20190430-fram-njar-vik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190430
+DTEND;VALUE=DATE:20190501
+SUMMARY:FRAM | Island karikas | Kuueteistkümnendikfinaal | 🏟️ | Njar
+ ðvík 🇮🇸
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20190430-fram-njar-vik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190430
+DTEND;VALUE=DATE:20190501
+SUMMARY:Fram 1-3 Njarðvík
+DESCRIPTION:Island karikas\nPärast lisaaega.
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200623-fram-ir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200623
+DTEND;VALUE=DATE:20200624
+SUMMARY:FRAM | Island karikas | Third round (round of 32) | 🏟️ | ÍR 
+ 🇮🇸
+DESCRIPTION:Mängu algus: 20:00 (Europe/Madrid) · Island karikas\nStaadion
+ : Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200623-fram-ir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200623T180000Z
+DTEND:20200623T194500Z
+SUMMARY:Fram 3-1 ÍR
+DESCRIPTION:Island karikas
+LOCATION:Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200730-fram-fylkir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200730
+DTEND;VALUE=DATE:20200731
+SUMMARY:FRAM | Island karikas | Fourth round (round of 16) | 🏟️ | Fylk
+ ir 🇮🇸
+DESCRIPTION:Mängu algus: 21:15 (Europe/Madrid) · Island karikas\nStaadion
+ : Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200730-fram-fylkir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200730T191500Z
+DTEND:20200730T210000Z
+SUMMARY:Fram 1-1 Fylkir
+DESCRIPTION:Island karikas\nFram won 4–3 on penalties.
+LOCATION:Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200825-ibv-fram-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200825
+DTEND;VALUE=DATE:20200826
+SUMMARY:FRAM | Island karikas | Quarter-finals (round of 8) | ✈️ | ÍBV
+  🇮🇸
+DESCRIPTION:Mängu algus: 19:15 (Europe/Madrid) · Island karikas\nStaadion
+ : Hásteinsvöllur\, Vestmannaeyjar
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200825-ibv-fram@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200825T171500Z
+DTEND:20200825T190000Z
+SUMMARY:ÍBV 2-1 Fram
+DESCRIPTION:Island karikas
+LOCATION:Hásteinsvöllur\, Vestmannaeyjar
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20240425-arb-r-fram-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240425
+DTEND;VALUE=DATE:20240426
+SUMMARY:FRAM | Island karikas | Kuueteistkümnendikfinaal | ✈️ | Árbæ
+ r 🇮🇸
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20240425-arb-r-fram@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240425
+DTEND;VALUE=DATE:20240426
+SUMMARY:Árbær 0-3 Fram
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20240517-fram-ih-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240517
+DTEND;VALUE=DATE:20240518
+SUMMARY:FRAM | Island karikas | Kaheksandikfinaal | 🏟️ | ÍH 🇮🇸
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20240517-fram-ih@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240517
+DTEND;VALUE=DATE:20240518
+SUMMARY:Fram 3-0 ÍH
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20240613-ka-fram-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240613
+DTEND;VALUE=DATE:20240614
+SUMMARY:FRAM | Island karikas | Veerandfinaalid | ✈️ | KA 🇮🇸
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20240613-ka-fram@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240613
+DTEND;VALUE=DATE:20240614
+SUMMARY:KA 3-0 Fram
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250419-fram-fh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250419
+DTEND;VALUE=DATE:20250420
+SUMMARY:FRAM | Island karikas | Kuueteistkümnendikfinaal | 🏟️ | FH 
+ 🇮🇸
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250419-fram-fh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250419
+DTEND;VALUE=DATE:20250420
+SUMMARY:Fram 1-0 FH
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250515-ka-fram-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250515
+DTEND;VALUE=DATE:20250516
+SUMMARY:FRAM | Island karikas | Kaheksandikfinaal | ✈️ | KA 🇮🇸
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250515-ka-fram@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250515
+DTEND;VALUE=DATE:20250516
+SUMMARY:KA 2-4 Fram
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250619-afturelding-fram-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250619
+DTEND;VALUE=DATE:20250620
+SUMMARY:FRAM | Island karikas | Veerandfinaalid | ✈️ | Afturelding 🇮
+ 🇸
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250619-afturelding-fram@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250619
+DTEND;VALUE=DATE:20250620
+SUMMARY:Afturelding 0-1 Fram
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250712-vestri-fram-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250712
+DTEND;VALUE=DATE:20250713
+SUMMARY:FRAM | Island karikas | Poolfinaalid | ✈️ | Vestri 🇮🇸
+DESCRIPTION:Island karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250712-vestri-fram@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250712
+DTEND;VALUE=DATE:20250713
+SUMMARY:Vestri 0-0 Fram
+DESCRIPTION:Island karikas\nVestri won 5–3 on penalties.
+END:VEVENT
+BEGIN:VEVENT
 UID:icelandiccup-20260404-fram-vikingur-r-dia@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260404
 DTEND;VALUE=DATE:20260405
 SUMMARY:FRAM | Island karikas | Kuueteistkümnendikfinaal | 🏟️ | Víki
@@ -18,7 +537,7 @@ DESCRIPTION:Mängu algus: 19:00 (Europe/Madrid) · Island karikas\nStaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20260404-fram-vikingur-r@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260404T170000Z
 DTEND:20260404T184500Z
 SUMMARY:Fram 2-4 Víkingur R.

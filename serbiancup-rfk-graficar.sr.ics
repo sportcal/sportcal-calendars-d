@@ -7,8 +7,133 @@ X-WR-CALNAME:RFK Grafičar · Kup Srbije
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:serbiancup-20221101-rfk-graficar-vojvodina-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221101
+DTEND;VALUE=DATE:20221102
+SUMMARY:GRAFIČAR | Kup Srbije | Šesnaestina finala | 🏟️ | Vojvodina 
+ 🇷🇸
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Kup Srbije\nStadion: Rajko M
+ itić Stadium\, Belgrade\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20221101-rfk-graficar-vojvodina@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221101T150000Z
+DTEND:20221101T164500Z
+SUMMARY:RFK Grafičar 1-1 Vojvodina
+DESCRIPTION:Kup Srbije\nVojvodina won 3–0 on penalties.
+LOCATION:Rajko Mitić Stadium\, Belgrade\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20231101-rfk-graficar-spartak-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:GRAFIČAR | Kup Srbije | Šesnaestina finala | 🏟️ | Spartak 
+ 🇷🇸
+DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Kup Srbije\nStadion: Stadion
+  Rajko Mitić - Jug\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20231101-rfk-graficar-spartak@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231101T120000Z
+DTEND:20231101T134500Z
+SUMMARY:RFK Grafičar 2-0 Spartak
+DESCRIPTION:Kup Srbije
+LOCATION:Stadion Rajko Mitić - Jug\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20231207-partizan-rfk-graficar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231207
+DTEND;VALUE=DATE:20231208
+SUMMARY:GRAFIČAR | Kup Srbije | Osmina finala | ✈️ | Partizan 🇷🇸
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Kup Srbije\nStadion: Partiza
+ n Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20231207-partizan-rfk-graficar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231207T150000Z
+DTEND:20231207T164500Z
+SUMMARY:Partizan 1-1 RFK Grafičar
+DESCRIPTION:Kup Srbije\nPartizan won 5–4 on penalties.
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20251029-rfk-graficar-tsc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:GRAFIČAR | Kup Srbije | Šesnaestina finala | 🏟️ | TSC 🇷
+ 🇸
+DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Kup Srbije\nStadion: Stadion
+  Rajko Mitić - Pomoćni teren\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20251029-rfk-graficar-tsc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251029T120000Z
+DTEND:20251029T134500Z
+SUMMARY:RFK Grafičar 2-0 TSC
+DESCRIPTION:Kup Srbije
+LOCATION:Stadion Rajko Mitić - Pomoćni teren\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20251203-rfk-graficar-radnicki-nis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251203
+DTEND;VALUE=DATE:20251204
+SUMMARY:GRAFIČAR | Kup Srbije | Osmina finala | 🏟️ | Radnički Niš 
+ 🇷🇸
+DESCRIPTION:Kup Srbije
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20251203-rfk-graficar-radnicki-nis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251203
+DTEND;VALUE=DATE:20251204
+SUMMARY:RFK Grafičar 3-0 Radnički Niš
+DESCRIPTION:Kup Srbije
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20260304-rfk-graficar-macva-sabac-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
+SUMMARY:GRAFIČAR | Kup Srbije | Četvrtfinala | 🏟️ | Mačva Šabac 
+ 🇷🇸
+DESCRIPTION:Kup Srbije
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20260304-rfk-graficar-macva-sabac@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
+SUMMARY:RFK Grafičar 1-1 Mačva Šabac
+DESCRIPTION:Kup Srbije\nRFK Grafičar won 4–3 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20260429-rfk-graficar-vojvodina-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:GRAFIČAR | Kup Srbije | Polufinala | 🏟️ | Vojvodina 🇷🇸
+DESCRIPTION:Kup Srbije
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20260429-rfk-graficar-vojvodina@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:RFK Grafičar 1-2 Vojvodina
+DESCRIPTION:Kup Srbije
+END:VEVENT
+BEGIN:VEVENT
 UID:serbiancup-20261028-rfk-graficar-imt-mrbit-dia@sportcal
-DTSTAMP:20261211T191458Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:GRAFIČAR | Kup Srbije | Šesnaestina finala | 🏟️ | IMT MrBit 
@@ -18,7 +143,7 @@ DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Kup Srbije\nStadion: Rajko M
 END:VEVENT
 BEGIN:VEVENT
 UID:serbiancup-20261028-rfk-graficar-imt-mrbit@sportcal
-DTSTAMP:20261211T191458Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T120000Z
 DTEND:20261028T134500Z
 SUMMARY:RFK Grafičar 2-0 IMT MrBit
@@ -27,7 +152,7 @@ LOCATION:Rajko Mitić pomoćni teren\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:serbiancup-20261202-radnik-surdulica-rfk-graficar-dia@sportcal
-DTSTAMP:20261211T191458Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:GRAFIČAR | Kup Srbije | Osmina finala | ✈️ | Radnik Surdulica 
@@ -37,7 +162,7 @@ DESCRIPTION:Početak: 15:30 (Europe/Madrid) · Kup Srbije\nStadion: Surduli
 END:VEVENT
 BEGIN:VEVENT
 UID:serbiancup-20261202-radnik-surdulica-rfk-graficar@sportcal
-DTSTAMP:20261211T191458Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261202T143000Z
 DTEND:20261202T161500Z
 SUMMARY:Radnik Surdulica 2-1 RFK Grafičar

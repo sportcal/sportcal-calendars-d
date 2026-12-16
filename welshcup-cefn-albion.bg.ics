@@ -3,81 +3,24 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Cefn Albion · Купа Wales
+X-WR-CALNAME:Cefn Albion] · Купа Wales
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:welshcup-20260725-cefn-albion-mynydd-llandegai-dia@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20260725
-DTEND;VALUE=DATE:20260726
-SUMMARY:CEFN ALBION | Купа Wales | Първи квалификацио
- нен кръг | 🏟️ | Mynydd Llandegai 🇬🇧
-DESCRIPTION:Начален час в очакване на потвържд
- ение · Купа Wales
-END:VEVENT
-BEGIN:VEVENT
-UID:welshcup-20260725-cefn-albion-mynydd-llandegai@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20260725
-DTEND;VALUE=DATE:20260726
-SUMMARY:Cefn Albion - Mynydd Llandegai · TBD
-DESCRIPTION:Очаква се потвърждение: началният 
- час все още не е официален. · Купа Wales
-LOCATION:Clywedog ParkWrexham
-END:VEVENT
-BEGIN:VEVENT
-UID:welshcup-20260822-rhos-aelwyd-cefn-albion-dia@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20260822
-DTEND;VALUE=DATE:20260823
-SUMMARY:CEFN ALBION | Купа Wales | Втори квалификацио
- нен кръг | ✈️ | Rhos Aelwyd 🇬🇧
-DESCRIPTION:Купа Wales\nСтадион: Ponciau Park\, Ponciau
-END:VEVENT
-BEGIN:VEVENT
-UID:welshcup-20260822-rhos-aelwyd-cefn-albion@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20260822
-DTEND;VALUE=DATE:20260823
-SUMMARY:Rhos Aelwyd 0-4 Cefn Albion
+UID:welshcup-20180929-cefn-albion-fc-queens-park-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180929
+DTEND;VALUE=DATE:20180930
+SUMMARY:CEFN ALBION] | Купа Wales | Втори квалификацио
+ нен кръг | 🏟️ | FC Queens Park 🇬🇧
 DESCRIPTION:Купа Wales
-LOCATION:Ponciau Park\, Ponciau
 END:VEVENT
 BEGIN:VEVENT
-UID:welshcup-20260919-cefn-albion-gresford-athletic-dia@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20260919
-DTEND;VALUE=DATE:20260920
-SUMMARY:CEFN ALBION | Купа Wales | Първи кръг | 🏟️ | Gres
- ford Athletic 🇬🇧
-DESCRIPTION:Купа Wales\nСтадион: Clywedog ParkWrexham
-END:VEVENT
-BEGIN:VEVENT
-UID:welshcup-20260919-cefn-albion-gresford-athletic@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20260919
-DTEND;VALUE=DATE:20260920
-SUMMARY:Cefn Albion 1-0 Gresford Athletic
+UID:welshcup-20180929-cefn-albion-fc-queens-park@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180929
+DTEND;VALUE=DATE:20180930
+SUMMARY:Cefn Albion] 3-2 FC Queens Park
 DESCRIPTION:Купа Wales
-LOCATION:Clywedog ParkWrexham
-END:VEVENT
-BEGIN:VEVENT
-UID:welshcup-20261017-cefn-albion-y-felinheli-dia@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20261017
-DTEND;VALUE=DATE:20261018
-SUMMARY:CEFN ALBION | Купа Wales | Втори кръг | 🏟️ | Y Fe
- linheli 🇬🇧
-DESCRIPTION:Купа Wales\nСтадион: Clywedog ParkWrexham
-END:VEVENT
-BEGIN:VEVENT
-UID:welshcup-20261017-cefn-albion-y-felinheli@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20261017
-DTEND;VALUE=DATE:20261018
-SUMMARY:Cefn Albion 2-3 Y Felinheli
-DESCRIPTION:Купа Wales
-LOCATION:Clywedog ParkWrexham
 END:VEVENT
 END:VCALENDAR

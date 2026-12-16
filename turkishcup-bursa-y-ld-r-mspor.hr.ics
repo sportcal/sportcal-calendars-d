@@ -7,8 +7,158 @@ X-WR-CALNAME:Bursa Yıldırımspor · Turski kup
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:turkishcup-20201014-belediye-kutahyaspor-bursa-y-ld-r-mspor-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201014
+DTEND;VALUE=DATE:20201015
+SUMMARY:YILDIRIMSPOR | Turski kup | Prvo kolo | ✈️ | Belediye Kütahyas
+ por 🇹🇷
+DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Turski kup\nStadion: Kütahy
+ a Dumlupınar\, Kutahya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201014-belediye-kutahyaspor-bursa-y-ld-r-mspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201014T120000Z
+DTEND:20201014T134500Z
+SUMMARY:Belediye Kütahyaspor 1-0 Bursa Yıldırımspor
+DESCRIPTION:Turski kup
+LOCATION:Kütahya Dumlupınar\, Kutahya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20210929-alanya-kestelspor-bursa-y-ld-r-mspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210929
+DTEND;VALUE=DATE:20210930
+SUMMARY:YILDIRIMSPOR | Turski kup | Drugo kolo | ✈️ | Alanya Kestelspor
+  🇹🇷
+DESCRIPTION:Početak: 13:30 (Europe/Madrid) · Turski kup\nStadion: Alanya 
+ Milli Egemenlik\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20210929-alanya-kestelspor-bursa-y-ld-r-mspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210929T113000Z
+DTEND:20210929T131500Z
+SUMMARY:Alanya Kestelspor 2-0 Bursa Yıldırımspor
+DESCRIPTION:Turski kup
+LOCATION:Alanya Milli Egemenlik\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221020-tuzlaspor-bursa-y-ld-r-mspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221020
+DTEND;VALUE=DATE:20221021
+SUMMARY:YILDIRIMSPOR | Turski kup | Treće kolo | ✈️ | Tuzlaspor 🇹
+ 🇷
+DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Turski kup\nStadion: -\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221020-tuzlaspor-bursa-y-ld-r-mspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221020T110000Z
+DTEND:20221020T124500Z
+SUMMARY:Tuzlaspor 2-1 Bursa Yıldırımspor
+DESCRIPTION:Turski kup
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20230927-bursa-y-ld-r-mspor-inegol-kafkas-gk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230927
+DTEND;VALUE=DATE:20230928
+SUMMARY:YILDIRIMSPOR | Turski kup | Prvo kolo | 🏟️ | İnegöl Kafkas G
+ K 🇹🇷
+DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Turski kup\nStadion: Minarel
+ i Çavuş Yıldırım\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20230927-bursa-y-ld-r-mspor-inegol-kafkas-gk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230927T120000Z
+DTEND:20230927T134500Z
+SUMMARY:Bursa Yıldırımspor 2-0 İnegöl Kafkas GK
+DESCRIPTION:Turski kup
+LOCATION:Minareli Çavuş Yıldırım\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231011-menemen-bursa-y-ld-r-mspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231011
+DTEND;VALUE=DATE:20231012
+SUMMARY:YILDIRIMSPOR | Turski kup | Drugo kolo | ✈️ | Menemen 🇹🇷
+DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Turski kup\nStadion: Menemen
+  İlçe\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231011-menemen-bursa-y-ld-r-mspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231011T110000Z
+DTEND:20231011T124500Z
+SUMMARY:Menemen 1-0 Bursa Yıldırımspor
+DESCRIPTION:Turski kup
+LOCATION:Menemen İlçe\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250902-bursa-y-ld-r-mspor-altay-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250902
+DTEND;VALUE=DATE:20250903
+SUMMARY:YILDIRIMSPOR | Turski kup | Prvo kolo | 🏟️ | Altay 🇹🇷
+DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Turski kup\nStadion: Minarel
+ i Çavuş Spor\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250902-bursa-y-ld-r-mspor-altay@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250902T120000Z
+DTEND:20250902T134500Z
+SUMMARY:Bursa Yıldırımspor 2-0 Altay
+DESCRIPTION:Turski kup
+LOCATION:Minareli Çavuş Spor\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250917-kars-yaka-bursa-y-ld-r-mspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:YILDIRIMSPOR | Turski kup | Drugo kolo | ✈️ | Karşıyaka 🇹
+ 🇷
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Turski kup\nStadion: Alsanca
+ k Mustafa Denizli Stadium\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250917-kars-yaka-bursa-y-ld-r-mspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250917T160000Z
+DTEND:20250917T174500Z
+SUMMARY:Karşıyaka 0-1 Bursa Yıldırımspor
+DESCRIPTION:Turski kup
+LOCATION:Alsancak Mustafa Denizli Stadium\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251029-bursa-y-ld-r-mspor-alanyaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:YILDIRIMSPOR | Turski kup | Treće kolo | 🏟️ | Alanyaspor 🇹
+ 🇷
+DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Turski kup\nStadion: Minarel
+ i Çavuş\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251029-bursa-y-ld-r-mspor-alanyaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251029T120000Z
+DTEND:20251029T134500Z
+SUMMARY:Bursa Yıldırımspor 1-2 Alanyaspor
+DESCRIPTION:Turski kup
+LOCATION:Minareli Çavuş\, Bursa
+END:VEVENT
+BEGIN:VEVENT
 UID:turkishcup-20261007-bursa-y-ld-r-mspor-amasyaspor-dia@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:YILDIRIMSPOR | Turski kup | Drugo kolo | 🏟️ | Amasyaspor 🇹
@@ -18,7 +168,7 @@ DESCRIPTION:Početak: 13:30 (Europe/Madrid) · Turski kup\nStadion: Minarel
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261007-bursa-y-ld-r-mspor-amasyaspor@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261007T113000Z
 DTEND:20261007T131500Z
 SUMMARY:Bursa Yıldırımspor 2-0 Amasyaspor
@@ -27,7 +177,7 @@ LOCATION:Minareli Çavuş\, Bursa
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261028-sakaryaspor-bursa-y-ld-r-mspor-dia@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:YILDIRIMSPOR | Turski kup | Treće kolo | ✈️ | Sakaryaspor 🇹
@@ -37,7 +187,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Turski kup\nStadion: Yeni Sa
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261028-sakaryaspor-bursa-y-ld-r-mspor@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T150000Z
 DTEND:20261028T164500Z
 SUMMARY:Sakaryaspor 2-3 Bursa Yıldırımspor
@@ -46,7 +196,7 @@ LOCATION:Yeni Sakarya Atatürk\, Sakarya
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261202-antalyaspor-bursa-y-ld-r-mspor-dia@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:YILDIRIMSPOR | Turski kup | Četvrto kolo | ✈️ | Antalyaspor 
@@ -56,7 +206,7 @@ DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Turski kup\nStadion: Antalya
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261202-antalyaspor-bursa-y-ld-r-mspor@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261202T120000Z
 DTEND:20261202T134500Z
 SUMMARY:Antalyaspor 3-2 Bursa Yıldırımspor

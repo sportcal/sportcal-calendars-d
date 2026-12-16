@@ -7,8 +7,47 @@ X-WR-CALNAME:Mamelodi Sundowns · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Club World Cup\, Intercontinental Cup.
 X-SPORTCAL-COMBINED:clubworldcup,intercontinental
 BEGIN:VEVENT
+UID:clubworldcup-20161211-mamelodi-sundowns-kashima-antlers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161211
+DTEND;VALUE=DATE:20161212
+SUMMARY:SUNDOWNS | Klubų pasaulio čempionatas | Antrasis etapas | 🏟️
+  | Kashima Antlers
+DESCRIPTION:Rungtynių pradžia: 11:30 (Europe/Madrid) · FIFA Klubų pasau
+ lio čempionatas\nStadionas: Suita City Football Stadium\, Osaka
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20161211-mamelodi-sundowns-kashima-antlers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161211T103000Z
+DTEND:20161211T121500Z
+SUMMARY:Mamelodi Sundowns 0-2 Kashima Antlers
+DESCRIPTION:FIFA Klubų pasaulio čempionatas
+LOCATION:Suita City Football Stadium\, Osaka
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20161214-jeonbuk-hyundai-motors-mamelodi-sundowns-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161214
+DTEND;VALUE=DATE:20161215
+SUMMARY:SUNDOWNS | Klubų pasaulio čempionatas | Match for fifth place | 
+ ✈️ | Jeonbuk Hyundai Motors
+DESCRIPTION:Rungtynių pradžia: 08:30 (Europe/Madrid) · FIFA Klubų pasau
+ lio čempionatas\nStadionas: Suita City Football Stadium\, Osaka
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20161214-jeonbuk-hyundai-motors-mamelodi-sundowns@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161214T073000Z
+DTEND:20161214T091500Z
+SUMMARY:Jeonbuk Hyundai Motors 4-1 Mamelodi Sundowns
+DESCRIPTION:FIFA Klubų pasaulio čempionatas
+LOCATION:Suita City Football Stadium\, Osaka
+END:VEVENT
+BEGIN:VEVENT
 UID:clubworldcup-20250618-ulsan-hd-mamelodi-sundowns@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250617T230500Z
 DTEND:20250618T005000Z
 SUMMARY:Ulsan HD 0-1 Mamelodi Sundowns
@@ -17,7 +56,7 @@ LOCATION:Inter&Co Stadium\, Orlando
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250618-ulsan-hd-mamelodi-sundowns-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250618
 DTEND;VALUE=DATE:20250619
 SUMMARY:SUNDOWNS | Klubų pasaulio čempionatas | F grupė | ✈️ | Ulsan
@@ -27,7 +66,7 @@ DESCRIPTION:Rungtynių pradžia: 01:05 (Europe/Madrid) · FIFA Klubų pasau
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250621-mamelodi-sundowns-borussia-dortmund-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250621
 DTEND;VALUE=DATE:20250622
 SUMMARY:SUNDOWNS | Klubų pasaulio čempionatas | F grupė | 🏟️ | Boru
@@ -37,7 +76,7 @@ DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · FIFA Klubų pasau
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250621-mamelodi-sundowns-borussia-dortmund@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250621T160000Z
 DTEND:20250621T174500Z
 SUMMARY:Mamelodi Sundowns 3-4 Borussia Dortmund
@@ -46,7 +85,7 @@ LOCATION:TQL Stadium\, Cincinnati
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250625-mamelodi-sundowns-fluminense-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250625
 DTEND;VALUE=DATE:20250626
 SUMMARY:SUNDOWNS | Klubų pasaulio čempionatas | F grupė | 🏟️ | Flum
@@ -56,7 +95,7 @@ DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · FIFA Klubų pasau
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250625-mamelodi-sundowns-fluminense@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250625T190000Z
 DTEND:20250625T204500Z
 SUMMARY:Mamelodi Sundowns 0-0 Fluminense
@@ -65,7 +104,7 @@ LOCATION:Hard Rock Stadium\, Miami Gardens
 END:VEVENT
 BEGIN:VEVENT
 UID:intercontinental-20260919-mamelodi-sundowns-al-ahli-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:SUNDOWNS | Tarpžemyninė taurė | Antrasis etapas | 🏟️ | Al-A
@@ -75,7 +114,7 @@ DESCRIPTION:Rungtynių pradžia: 15:00 (Europe/Madrid) · FIFA Tarpžemynin
 END:VEVENT
 BEGIN:VEVENT
 UID:intercontinental-20260919-mamelodi-sundowns-al-ahli@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260919T130000Z
 DTEND:20260919T144500Z
 SUMMARY:Mamelodi Sundowns 2-1 Al-Ahli
@@ -84,7 +123,7 @@ LOCATION:Loftus Versfeld Stadium\, Pretoria
 END:VEVENT
 BEGIN:VEVENT
 UID:intercontinental-20261212-palmeiras-mamelodi-sundowns-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:SUNDOWNS | Tarpžemyninė taurė | Atkrintamosios rungtynės | ✈
@@ -94,7 +133,7 @@ DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · FIFA Tarpžemynin
 END:VEVENT
 BEGIN:VEVENT
 UID:intercontinental-20261212-palmeiras-mamelodi-sundowns@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261212T170000Z
 DTEND:20261212T184500Z
 SUMMARY:Palmeiras 0-0 Mamelodi Sundowns
@@ -104,7 +143,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:intercontinental-20261216-paris-saint-germain-mamelodi-sundowns-dia@spo
  rtcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:SUNDOWNS | Tarpžemyninė taurė | Finalas | ✈️ | Paris Saint-G
@@ -115,7 +154,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:intercontinental-20261216-paris-saint-germain-mamelodi-sundowns@sportca
  l
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261216T160000Z
 DTEND:20261216T174500Z
 SUMMARY:Paris Saint-Germain - Mamelodi Sundowns

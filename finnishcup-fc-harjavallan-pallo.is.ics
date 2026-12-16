@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Harjavallan Pallo · Bikar Finnland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220227-mantan-valo-fc-harjavallan-pallo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220227
+DTEND;VALUE=DATE:20220228
+SUMMARY:FC HARJAVALLAN PALLO | Bikar Finnland | Ronda 0 | ✈️ | Mäntän
+  Valo 🇫🇮
+DESCRIPTION:Upphaf leiks: 11:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Kauppi 1\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220227-mantan-valo-fc-harjavallan-pallo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220227T100000Z
+DTEND:20220227T114500Z
+SUMMARY:Mäntän Valo 1-4 FC Harjavallan Pallo
+DESCRIPTION:Bikar Finnland
+LOCATION:Kauppi 1\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220312-fc-harjavallan-pallo-pp-70-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220312
+DTEND;VALUE=DATE:20220313
+SUMMARY:FC HARJAVALLAN PALLO | Bikar Finnland | Fyrsta umferð - Grup 5 | 
+ 🏟️ | PP-70 🇫🇮
+DESCRIPTION:Upphaf leiks: 18:15 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Urheilukeskus\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220312-fc-harjavallan-pallo-pp-70@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220312T171500Z
+DTEND:20220312T190000Z
+SUMMARY:FC Harjavallan Pallo 1-3 PP-70
+DESCRIPTION:Bikar Finnland
+LOCATION:Urheilukeskus\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230304-porin-palloilijat-fc-harjavallan-pallo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230304
+DTEND;VALUE=DATE:20230305
+SUMMARY:FC HARJAVALLAN PALLO | Bikar Finnland | Ronda 0 - Grup 4 | ✈️ |
+  Porin Palloilijat 🇫🇮
+DESCRIPTION:Bikar Finnland\nLeikvangur: Urheilukeskus\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230304-porin-palloilijat-fc-harjavallan-pallo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230304
+DTEND;VALUE=DATE:20230305
+SUMMARY:Porin Palloilijat 3-3 FC Harjavallan Pallo
+DESCRIPTION:Bikar Finnland\nFC Harjavallan Pallo won 5–4 on penalties.
+LOCATION:Urheilukeskus\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230325-fc-harjavallan-pallo-nokian-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230325
+DTEND;VALUE=DATE:20230326
+SUMMARY:FC HARJAVALLAN PALLO | Bikar Finnland | 1. umferð - Grup 4 | 🏟
+ ️ | Nokian Palloseura 🇫🇮
+DESCRIPTION:Bikar Finnland\nLeikvangur: Liikuntakeskus\, Nakkila
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230325-fc-harjavallan-pallo-nokian-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230325
+DTEND;VALUE=DATE:20230326
+SUMMARY:FC Harjavallan Pallo 1-10 Nokian Palloseura
+DESCRIPTION:Bikar Finnland
+LOCATION:Liikuntakeskus\, Nakkila
+END:VEVENT
+END:VCALENDAR

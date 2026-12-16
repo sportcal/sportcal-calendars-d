@@ -1,0 +1,200 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Grănicerul Glodeni · Moldova kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:moldovancup-20170812-riscani-granicerul-glodeni-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170812
+DTEND;VALUE=DATE:20170813
+SUMMARY:GRĂNICERUL GLODENI | Moldova kauss | Pirmā kārta | ✈️ | Rî
+ șcani 🇲🇩
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Moldova kauss\nStadio
+ ns: Rîșcani Stadium\, Rîșcani
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20170812-riscani-granicerul-glodeni@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170812T140000Z
+DTEND:20170812T154500Z
+SUMMARY:Rîșcani 1-2 Grănicerul Glodeni
+DESCRIPTION:Moldova kauss
+LOCATION:Rîșcani Stadium\, Rîșcani
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20170919-granicerul-glodeni-intersport-sanatauca-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:GRĂNICERUL GLODENI | Moldova kauss | Otrā kārta | 🏟️ | Inte
+ rsport Sănătăuca 🇲🇩
+DESCRIPTION:Spēles sākums: 14:30 (Europe/Madrid) · Moldova kauss\nStadio
+ ns: Glodeni Stadium\, Glodeni
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20170919-granicerul-glodeni-intersport-sanatauca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170919T123000Z
+DTEND:20170919T141500Z
+SUMMARY:Grănicerul Glodeni 3-0 Intersport Sănătăuca
+DESCRIPTION:Moldova kauss
+LOCATION:Glodeni Stadium\, Glodeni
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20171024-dacia-chisinau-granicerul-glodeni-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171024
+DTEND;VALUE=DATE:20171025
+SUMMARY:GRĂNICERUL GLODENI | Moldova kauss | Astotdaļfināls | ✈️ | D
+ acia Chișinău 🇲🇩
+DESCRIPTION:Spēles sākums: 12:30 (Europe/Madrid) · Moldova kauss\nStadio
+ ns: Stadionul Dacia\, Speia
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20171024-dacia-chisinau-granicerul-glodeni@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171024T103000Z
+DTEND:20171024T121500Z
+SUMMARY:Dacia Chișinău 6-1 Grănicerul Glodeni
+DESCRIPTION:Moldova kauss
+LOCATION:Stadionul Dacia\, Speia
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20200815-singerei-granicerul-glodeni-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200815
+DTEND;VALUE=DATE:20200816
+SUMMARY:GRĂNICERUL GLODENI | Moldova kauss | Pirmā kārta | ✈️ | Sîn
+ gerei 🇲🇩
+DESCRIPTION:Spēles sākums: 16:30 (Europe/Madrid) · Moldova kauss\nStadio
+ ns: Sîngerei Stadium\, Sîngerei
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20200815-singerei-granicerul-glodeni@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200815T143000Z
+DTEND:20200815T161500Z
+SUMMARY:Sîngerei 2-0 Grănicerul Glodeni
+DESCRIPTION:Moldova kauss
+LOCATION:Sîngerei Stadium\, Sîngerei
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20210824-olimpia-balti-granicerul-glodeni-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210824
+DTEND;VALUE=DATE:20210825
+SUMMARY:GRĂNICERUL GLODENI | Moldova kauss | Pirmā kārta | ✈️ | Olim
+ pia Bălți 🇲🇩
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Moldova kauss\nStadio
+ ns: Natalievca Stadium\, Natalievca
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20210824-olimpia-balti-granicerul-glodeni@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210824T140000Z
+DTEND:20210824T154500Z
+SUMMARY:Olimpia Bălți 2-1 Grănicerul Glodeni
+DESCRIPTION:Moldova kauss
+LOCATION:Natalievca Stadium\, Natalievca
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20220830-granicerul-glodeni-speranta-drochia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220830
+DTEND;VALUE=DATE:20220831
+SUMMARY:GRĂNICERUL GLODENI | Moldova kauss | Pirmā kārta | 🏟️ | Spe
+ ranța Drochia 🇲🇩
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Moldova kauss\nStadio
+ ns: Glodeni Stadium\, Glodeni
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20220830-granicerul-glodeni-speranta-drochia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220830T140000Z
+DTEND:20220830T154500Z
+SUMMARY:Grănicerul Glodeni 1-2 Speranța Drochia
+DESCRIPTION:Moldova kauss
+LOCATION:Glodeni Stadium\, Glodeni
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20230829-riscani-granicerul-glodeni-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230829
+DTEND;VALUE=DATE:20230830
+SUMMARY:GRĂNICERUL GLODENI | Moldova kauss | Pirmā kārta | ✈️ | Rî
+ șcani 🇲🇩
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Moldova kauss\nStadio
+ ns: Rîșcani Stadium\, Rîșcani
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20230829-riscani-granicerul-glodeni@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230829T140000Z
+DTEND:20230829T154500Z
+SUMMARY:Rîșcani 0-3 Grănicerul Glodeni
+DESCRIPTION:Moldova kauss
+LOCATION:Rîșcani Stadium\, Rîșcani
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20231003-granicerul-glodeni-locomotiva-ocnita-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231003
+DTEND;VALUE=DATE:20231004
+SUMMARY:GRĂNICERUL GLODENI | Moldova kauss | Otrā kārta | 🏟️ | Loco
+ motiva Ocnița 🇲🇩
+DESCRIPTION:Spēles sākums: 14:00 (Europe/Madrid) · Moldova kauss\nStadio
+ ns: Glodeni Stadium\, Glodeni
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20231003-granicerul-glodeni-locomotiva-ocnita@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231003T120000Z
+DTEND:20231003T134500Z
+SUMMARY:Grănicerul Glodeni 0-1 Locomotiva Ocnița
+DESCRIPTION:Moldova kauss
+LOCATION:Glodeni Stadium\, Glodeni
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20240924-granicerul-glodeni-fcm-ungheni-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240924
+DTEND;VALUE=DATE:20240925
+SUMMARY:GRĂNICERUL GLODENI | Moldova kauss | Pirmā kārta | 🏟️ | FCM
+  Ungheni 🇲🇩
+DESCRIPTION:Spēles sākums: 14:00 (Europe/Madrid) · Moldova kauss\nStadio
+ ns: Glodeni Stadium\, Glodeni
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20240924-granicerul-glodeni-fcm-ungheni@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240924T120000Z
+DTEND:20240924T134500Z
+SUMMARY:Grănicerul Glodeni 1-4 FCM Ungheni
+DESCRIPTION:Moldova kauss
+LOCATION:Glodeni Stadium\, Glodeni
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20250903-chisinau-granicerul-glodeni-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:GRĂNICERUL GLODENI | Moldova kauss | Pirmā priekšsacīkšu kārt
+ a | ✈️ | Chișinău 🇲🇩
+DESCRIPTION:Spēles sākums: 15:30 (Europe/Madrid) · Moldova kauss\nStadio
+ ns: Petru Zadnipru\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20250903-chisinau-granicerul-glodeni@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250903T133000Z
+DTEND:20250903T151500Z
+SUMMARY:Chișinău 7-3 Grănicerul Glodeni
+DESCRIPTION:Moldova kauss
+LOCATION:Petru Zadnipru\, Chișinău
+END:VEVENT
+END:VCALENDAR

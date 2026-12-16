@@ -1,0 +1,148 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Roho · Купа на Словения
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20220824-fuzinar-roho-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220824
+DTEND;VALUE=DATE:20220825
+SUMMARY:ROHO | Купа на Словения | MNZ Maribor | ✈️ | Fuž
+ inar 🇸🇮
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Купа на Слове
+ ния\nСтадион: Ravne City Stadium\, Ravne na Koroškem
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220824-fuzinar-roho@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220824T150000Z
+DTEND:20220824T164500Z
+SUMMARY:Fužinar 10-0 Roho
+DESCRIPTION:Купа на Словения
+LOCATION:Ravne City Stadium\, Ravne na Koroškem
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231004-roho-dobrovce-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231004
+DTEND;VALUE=DATE:20231005
+SUMMARY:ROHO | Купа на Словения | Първи кръг | 🏟
+ ️ | Dobrovce 🇸🇮
+DESCRIPTION:Купа на Словения
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231004-roho-dobrovce@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231004
+DTEND;VALUE=DATE:20231005
+SUMMARY:Roho 4-1 Dobrovce
+DESCRIPTION:Купа на Словения
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231031-marjeta-na-dravskem-polju-roho-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231031
+DTEND;VALUE=DATE:20231101
+SUMMARY:ROHO | Купа на Словения | Втори кръг | ✈
+ ️ | Marjeta na Dravskem polju 🇸🇮
+DESCRIPTION:Купа на Словения
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231031-marjeta-na-dravskem-polju-roho@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231031
+DTEND;VALUE=DATE:20231101
+SUMMARY:Marjeta na Dravskem polju 2-3 Roho
+DESCRIPTION:Купа на Словения
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231125-roho-ilirija-1911-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231125
+DTEND;VALUE=DATE:20231126
+SUMMARY:ROHO | Купа на Словения | 1/16 финал | 🏟️ |
+  Ilirija 1911 🇸🇮
+DESCRIPTION:Купа на Словения
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231125-roho-ilirija-1911@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231125
+DTEND;VALUE=DATE:20231126
+SUMMARY:Roho 0-5 Ilirija 1911
+DESCRIPTION:Купа на Словения
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240824-pesnica-roho-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240824
+DTEND;VALUE=DATE:20240825
+SUMMARY:ROHO | Купа на Словения | Предварителен 
+ кръг | ✈️ | Pesnica 🇸🇮
+DESCRIPTION:Купа на Словения
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240824-pesnica-roho@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240824
+DTEND;VALUE=DATE:20240825
+SUMMARY:Pesnica 2-1 Roho
+DESCRIPTION:Купа на Словения
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250822-roho-marjeta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250822
+DTEND;VALUE=DATE:20250823
+SUMMARY:ROHO | Купа на Словения | MNZ Maribor | 🏟️ | Mar
+ jeta 🇸🇮
+DESCRIPTION:Купа на Словения
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250822-roho-marjeta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250822
+DTEND;VALUE=DATE:20250823
+SUMMARY:Roho 2-2 Marjeta
+DESCRIPTION:Купа на Словения\nRoho won 6–5 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250903-roho-miklavz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:ROHO | Купа на Словения | MNZ Maribor | 🏟️ | Mik
+ lavž 🇸🇮
+DESCRIPTION:Купа на Словения
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250903-roho-miklavz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:Roho 4-0 Miklavž
+DESCRIPTION:Купа на Словения
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250917-roho-malecnik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:ROHO | Купа на Словения | MNZ Maribor | 🏟️ | Mal
+ ečnik 🇸🇮
+DESCRIPTION:Купа на Словения
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250917-roho-malecnik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:Roho 2-2 Malečnik
+DESCRIPTION:Купа на Словения\nMalečnik won 6–5 on penaltie
+ s.
+END:VEVENT
+END:VCALENDAR

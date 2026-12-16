@@ -1,0 +1,126 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Piikkiön Palloseura · Купа Финландия
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220313-qppis-piikkion-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220313
+DTEND;VALUE=DATE:20220314
+SUMMARY:PIIKKIÖN PALLOSEURA | Купа Финландия | Първи к
+ ръг - Grup 1 | ✈️ | Qppis 🇫🇮
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Купа Финланд
+ ия\nСтадион: Kupittaa 5\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220313-qppis-piikkion-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220313T170000Z
+DTEND:20220313T184500Z
+SUMMARY:Qppis 0-3 Piikkiön Palloseura
+DESCRIPTION:Купа Финландия
+LOCATION:Kupittaa 5\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220330-piikkion-palloseura-afc-campus-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220330
+DTEND;VALUE=DATE:20220331
+SUMMARY:PIIKKIÖN PALLOSEURA | Купа Финландия | Втори к
+ ръг - Grup 1 | 🏟️ | AFC Campus 🇫🇮
+DESCRIPTION:Начало: 18:30 (Europe/Madrid) · Купа Финланд
+ ия\nСтадион: POP-Areena\, Piikkiö
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220330-piikkion-palloseura-afc-campus@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220330T163000Z
+DTEND:20220330T181500Z
+SUMMARY:Piikkiön Palloseura 0-0 AFC Campus
+DESCRIPTION:Купа Финландия\nPiikkiön Palloseura won 4–2 on 
+ penalties.
+LOCATION:POP-Areena\, Piikkiö
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220412-fc-inter-m35-35-piikkion-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220412
+DTEND;VALUE=DATE:20220413
+SUMMARY:PIIKKIÖN PALLOSEURA | Купа Финландия | Трети к
+ ръг - Grup 1 | ✈️ | FC Inter M35 (+35) 🇫🇮
+DESCRIPTION:Начало: 19:15 (Europe/Madrid) · Купа Финланд
+ ия\nСтадион: Turku Energia Areena\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220412-fc-inter-m35-35-piikkion-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220412T171500Z
+DTEND:20220412T190000Z
+SUMMARY:FC Inter M35 (+35) 0-5 Piikkiön Palloseura
+DESCRIPTION:Купа Финландия
+LOCATION:Turku Energia Areena\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220503-piikkion-palloseura-hameenlinnan-jalkapalloseura-di
+ a@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220503
+DTEND;VALUE=DATE:20220504
+SUMMARY:PIIKKIÖN PALLOSEURA | Купа Финландия | Четвърт
+ и кръг - Grup 1 | 🏟️ | Hämeenlinnan Jalkapalloseura 🇫🇮
+DESCRIPTION:Начало: 17:30 (Europe/Madrid) · Купа Финланд
+ ия\nСтадион: POP-Areena\, Piikkiö\, Kaarina
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220503-piikkion-palloseura-hameenlinnan-jalkapalloseura@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220503T153000Z
+DTEND:20220503T171500Z
+SUMMARY:Piikkiön Palloseura 1-1 Hämeenlinnan Jalkapalloseura
+DESCRIPTION:Купа Финландия\nHämeenlinnan Jalkapalloseura won 
+ 5–3 on penalties.
+LOCATION:POP-Areena\, Piikkiö\, Kaarina
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230316-qppis-piikkion-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230316
+DTEND;VALUE=DATE:20230317
+SUMMARY:PIIKKIÖN PALLOSEURA | Купа Финландия | Кръг 1 - G
+ rup 3 | ✈️ | Qppis 🇫🇮
+DESCRIPTION:Купа Финландия\nСтадион: Kupittaa\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230316-qppis-piikkion-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230316
+DTEND;VALUE=DATE:20230317
+SUMMARY:Qppis 0-4 Piikkiön Palloseura
+DESCRIPTION:Купа Финландия
+LOCATION:Kupittaa\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230330-turake-piikkion-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230330
+DTEND;VALUE=DATE:20230331
+SUMMARY:PIIKKIÖN PALLOSEURA | Купа Финландия | Кръг 2 - G
+ rup 2 | ✈️ | TuRaKe 🇫🇮
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Купа Финланд
+ ия\nСтадион: Kupittaa\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230330-turake-piikkion-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230330T150000Z
+DTEND:20230330T164500Z
+SUMMARY:TuRaKe 2-0 Piikkiön Palloseura
+DESCRIPTION:Купа Финландия
+LOCATION:Kupittaa\, Turku
+END:VEVENT
+END:VCALENDAR

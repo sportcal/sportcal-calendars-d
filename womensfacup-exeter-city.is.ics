@@ -1,0 +1,396 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exeter City · FA-bikar kvenna
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20121209-exeter-city-brislington-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121209
+DTEND;VALUE=DATE:20121210
+SUMMARY:EXETER | FA-bikar kvenna | First round proper | 🏟️ | Brislingt
+ on 🇬🇧
+DESCRIPTION:FA-bikar kvenna\nLeikvangur: St James Park\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20121209-exeter-city-brislington@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121209
+DTEND;VALUE=DATE:20121210
+SUMMARY:Exeter City 7-0 Brislington
+DESCRIPTION:FA-bikar kvenna
+LOCATION:St James Park\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130106-exeter-city-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130106
+DTEND;VALUE=DATE:20130107
+SUMMARY:EXETER | FA-bikar kvenna | Second round proper | 🏟️ | Swindon 
+ Town 🇬🇧
+DESCRIPTION:FA-bikar kvenna\nLeikvangur: Coach Road\, Newton Abbot
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130106-exeter-city-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130106
+DTEND;VALUE=DATE:20130107
+SUMMARY:Exeter City 2-3 Swindon Town
+DESCRIPTION:FA-bikar kvenna
+LOCATION:Coach Road\, Newton Abbot
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20131201-exeter-city-gosport-borough-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131201
+DTEND;VALUE=DATE:20131202
+SUMMARY:EXETER | FA-bikar kvenna | First round proper | 🏟️ | Gosport B
+ orough 🇬🇧
+DESCRIPTION:FA-bikar kvenna\nLeikvangur: Topsham Sports Ground\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20131201-exeter-city-gosport-borough@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131201
+DTEND;VALUE=DATE:20131202
+SUMMARY:Exeter City 3-1 Gosport Borough
+DESCRIPTION:FA-bikar kvenna
+LOCATION:Topsham Sports Ground\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140202-plymouth-argyle-exeter-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140202
+DTEND;VALUE=DATE:20140203
+SUMMARY:EXETER | FA-bikar kvenna | Second round proper | ✈️ | Plymouth 
+ Argyle 🇬🇧
+DESCRIPTION:FA-bikar kvenna\nLeikvangur: Ivybridge Community College\, Ivyb
+ ridge
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140202-plymouth-argyle-exeter-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140202
+DTEND;VALUE=DATE:20140203
+SUMMARY:Plymouth Argyle 6-1 Exeter City
+DESCRIPTION:FA-bikar kvenna
+LOCATION:Ivybridge Community College\, Ivybridge
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20141207-cheltenham-town-exeter-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141207
+DTEND;VALUE=DATE:20141208
+SUMMARY:EXETER | FA-bikar kvenna | First round proper | ✈️ | Cheltenham
+  Town 🇬🇧
+DESCRIPTION:FA-bikar kvenna\nLeikvangur: Newlands Park\, Cheltenham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20141207-cheltenham-town-exeter-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141207
+DTEND;VALUE=DATE:20141208
+SUMMARY:Cheltenham Town 1-2 Exeter City
+DESCRIPTION:FA-bikar kvenna
+LOCATION:Newlands Park\, Cheltenham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20150111-exeter-city-lewes-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150111
+DTEND;VALUE=DATE:20150112
+SUMMARY:EXETER | FA-bikar kvenna | Second round proper | 🏟️ | Lewes 
+ 🇬🇧
+DESCRIPTION:FA-bikar kvenna\nLeikvangur: Minster Park\, Exminster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20150111-exeter-city-lewes@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150111
+DTEND;VALUE=DATE:20150112
+SUMMARY:Exeter City 1-3 Lewes
+DESCRIPTION:FA-bikar kvenna
+LOCATION:Minster Park\, Exminster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20201213-exeter-city-cheltenham-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201213
+DTEND;VALUE=DATE:20201214
+SUMMARY:EXETER | FA-bikar kvenna | First round proper | 🏟️ | Cheltenha
+ m Town 🇬🇧
+DESCRIPTION:FA-bikar kvenna\nLeikvangur: The Hub\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20201213-exeter-city-cheltenham-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201213
+DTEND;VALUE=DATE:20201214
+SUMMARY:Exeter City 1-1 Cheltenham Town
+DESCRIPTION:FA-bikar kvenna\nCheltenham Town won 4–3 on penalties.
+LOCATION:The Hub\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-exeter-city-cardiff-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:EXETER | FA-bikar kvenna | First round proper | 🏟️ | Cardiff C
+ ity 🇬🇧
+DESCRIPTION:FA-bikar kvenna\nLeikvangur: Speeds Meadow\, Cullompton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-exeter-city-cardiff-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Exeter City 3-1 Cardiff City
+DESCRIPTION:FA-bikar kvenna
+LOCATION:Speeds Meadow\, Cullompton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211128-eastleigh-in-the-community-exeter-city-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211128
+DTEND;VALUE=DATE:20211129
+SUMMARY:EXETER | FA-bikar kvenna | Second round proper | ✈️ | Eastleigh
+  In The Community 🇬🇧
+DESCRIPTION:FA-bikar kvenna\nLeikvangur: Ten Acres\, Eastleigh
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211128-eastleigh-in-the-community-exeter-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211128
+DTEND;VALUE=DATE:20211129
+SUMMARY:Eastleigh In The Community 0-5 Exeter City
+DESCRIPTION:FA-bikar kvenna
+LOCATION:Ten Acres\, Eastleigh
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211219-southampton-women-exeter-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211219
+DTEND;VALUE=DATE:20211220
+SUMMARY:EXETER | FA-bikar kvenna | Third round proper | ✈️ | Southampto
+ n Women 🇬🇧
+DESCRIPTION:FA-bikar kvenna\nLeikvangur: Alrebury Park\, New Alresford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211219-southampton-women-exeter-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211219
+DTEND;VALUE=DATE:20211220
+SUMMARY:Southampton Women 0-3 Exeter City
+DESCRIPTION:FA-bikar kvenna
+LOCATION:Alrebury Park\, New Alresford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20220130-west-bromwich-albion-exeter-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220130
+DTEND;VALUE=DATE:20220131
+SUMMARY:EXETER | FA-bikar kvenna | Fourth round proper | ✈️ | West Brom
+ wich Albion 🇬🇧
+DESCRIPTION:Upphaf leiks: 15:00 (Europe/Madrid) · FA-bikar kvenna\nLeikvan
+ gur: Coles Lane\, Sutton Coldfield
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20220130-west-bromwich-albion-exeter-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220130T140000Z
+DTEND:20220130T154500Z
+SUMMARY:West Bromwich Albion 0-0 Exeter City
+DESCRIPTION:FA-bikar kvenna\nWest Bromwich Albion won 4–2 on penalties.
+LOCATION:Coles Lane\, Sutton Coldfield
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-exeter-city-afc-bournemouth-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:EXETER | FA-bikar kvenna | First round proper | 🏟️ | AFC Bourn
+ emouth 🇬🇧
+DESCRIPTION:FA-bikar kvenna\nLeikvangur: Exwick Sports Hub\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-exeter-city-afc-bournemouth@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Exeter City 4-2 AFC Bournemouth
+DESCRIPTION:FA-bikar kvenna
+LOCATION:Exwick Sports Hub\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-portishead-town-exeter-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:EXETER | FA-bikar kvenna | Second round proper | ✈️ | Portishea
+ d Town 🇬🇧
+DESCRIPTION:FA-bikar kvenna\nLeikvangur: Bristol Road\, Portishead
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-portishead-town-exeter-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:Portishead Town 2-0 Exeter City
+DESCRIPTION:FA-bikar kvenna
+LOCATION:Bristol Road\, Portishead
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-helston-athletic-exeter-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:EXETER | FA-bikar kvenna | First round proper | ✈️ | Helston At
+ hletic 🇬🇧
+DESCRIPTION:FA-bikar kvenna\nLeikvangur: Kellaway Park\, Helston
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-helston-athletic-exeter-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:Helston Athletic 0-8 Exeter City
+DESCRIPTION:FA-bikar kvenna
+LOCATION:Kellaway Park\, Helston
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-cheltenham-town-exeter-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:EXETER | FA-bikar kvenna | Second round proper | ✈️ | Cheltenha
+ m Town 🇬🇧
+DESCRIPTION:FA-bikar kvenna\nLeikvangur: Kayte Lane\, Bishop's Cleeve
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-cheltenham-town-exeter-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:Cheltenham Town 3-2 Exeter City
+DESCRIPTION:FA-bikar kvenna
+LOCATION:Kayte Lane\, Bishop's Cleeve
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-exeter-city-keynsham-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:EXETER | FA-bikar kvenna | First round proper | 🏟️ | Keynsham 
+ Town 🇬🇧
+DESCRIPTION:Upphaf leiks: 14:00 (Europe/Madrid) · FA-bikar kvenna\nLeikvan
+ gur: Exwick Sports Hub\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-exeter-city-keynsham-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241103T130000Z
+DTEND:20241103T144500Z
+SUMMARY:Exeter City 4-0 Keynsham Town
+DESCRIPTION:FA-bikar kvenna
+LOCATION:Exwick Sports Hub\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241124-plymouth-argyle-exeter-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241124
+DTEND;VALUE=DATE:20241125
+SUMMARY:EXETER | FA-bikar kvenna | Second round proper | ✈️ | Plymouth 
+ Argyle 🇬🇧
+DESCRIPTION:Upphaf leiks: 14:00 (Europe/Madrid) · FA-bikar kvenna\nLeikvan
+ gur: Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241124-plymouth-argyle-exeter-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241124T130000Z
+DTEND:20241124T144500Z
+SUMMARY:Plymouth Argyle 1-5 Exeter City
+DESCRIPTION:FA-bikar kvenna
+LOCATION:Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241208-exeter-city-worthing-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241208
+DTEND;VALUE=DATE:20241209
+SUMMARY:EXETER | FA-bikar kvenna | Third round proper | 🏟️ | Worthing 
+ 🇬🇧
+DESCRIPTION:Upphaf leiks: 15:00 (Europe/Madrid) · FA-bikar kvenna\nLeikvan
+ gur: Coach Road\, Newton Abbot
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241208-exeter-city-worthing@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241208T140000Z
+DTEND:20241208T154500Z
+SUMMARY:Exeter City 3-1 Worthing
+DESCRIPTION:FA-bikar kvenna
+LOCATION:Coach Road\, Newton Abbot
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20250112-exeter-city-sunderland-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250112
+DTEND;VALUE=DATE:20250113
+SUMMARY:EXETER | FA-bikar kvenna | Fjórða umferð | 🏟️ | Sunderland 
+ 🇬🇧
+DESCRIPTION:Upphaf leiks: 14:00 (Europe/Madrid) · FA-bikar kvenna\nLeikvan
+ gur: Coach Road\, Newton Abbot
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20250112-exeter-city-sunderland@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250112T130000Z
+DTEND:20250112T144500Z
+SUMMARY:Exeter City 1-7 Sunderland
+DESCRIPTION:FA-bikar kvenna
+LOCATION:Coach Road\, Newton Abbot
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-torquay-united-exeter-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:EXETER | FA-bikar kvenna | First round proper | ✈️ | Torquay Un
+ ited 🇬🇧
+DESCRIPTION:Upphaf leiks: 15:00 (Europe/Madrid) · FA-bikar kvenna\nLeikvan
+ gur: Plainmoor\, Torquay
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-torquay-united-exeter-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:Torquay United 0-6 Exeter City
+DESCRIPTION:FA-bikar kvenna
+LOCATION:Plainmoor\, Torquay
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251123-exeter-city-chatham-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251123
+DTEND;VALUE=DATE:20251124
+SUMMARY:EXETER | FA-bikar kvenna | Second round proper | 🏟️ | Chatham 
+ Town 🇬🇧
+DESCRIPTION:Upphaf leiks: 15:00 (Europe/Madrid) · FA-bikar kvenna\nLeikvan
+ gur: Coach Road\, Newton Abbot
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251123-exeter-city-chatham-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251123T140000Z
+DTEND:20251123T154500Z
+SUMMARY:Exeter City 2-2 Chatham Town
+DESCRIPTION:FA-bikar kvenna\nChatham Town won 4–2 on penalties.
+LOCATION:Coach Road\, Newton Abbot
+END:VEVENT
+END:VCALENDAR

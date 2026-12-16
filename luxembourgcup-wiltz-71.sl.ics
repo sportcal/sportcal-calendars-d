@@ -7,8 +7,44 @@ X-WR-CALNAME:Wiltz 71 · Pokal Luksemburg
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:luxembourgcup-20231001-jeunesse-junglinster-wiltz-71-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:WILTZ 71 | Pokal Luksemburg | Drugi krog | ✈️ | Jeunesse Jungli
+ nster 🇱🇺
+DESCRIPTION:Pokal Luksemburg\nStadion: Terrain Route de Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231001-jeunesse-junglinster-wiltz-71@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Jeunesse Junglinster 0-4 Wiltz 71
+DESCRIPTION:Pokal Luksemburg
+LOCATION:Terrain Route de Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231029-jeunesse-canach-wiltz-71-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231029
+DTEND;VALUE=DATE:20231030
+SUMMARY:WILTZ 71 | Pokal Luksemburg | Šestnajstina finala | ✈️ | Jeune
+ sse Canach 🇱🇺
+DESCRIPTION:Pokal Luksemburg\nStadion: Stade Rue de Lenningen
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231029-jeunesse-canach-wiltz-71@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231029
+DTEND;VALUE=DATE:20231030
+SUMMARY:Jeunesse Canach 4-3 Wiltz 71
+DESCRIPTION:Pokal Luksemburg\nPo podaljšku.
+LOCATION:Stade Rue de Lenningen
+END:VEVENT
+BEGIN:VEVENT
 UID:luxembourgcup-20260920-sandweiler-wiltz-71-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:WILTZ 71 | Pokal Luksemburg | Drugi krog | ✈️ | Sandweiler 🇱
@@ -17,7 +53,7 @@ DESCRIPTION:Pokal Luksemburg\nStadion: Stade Norbert Hübsch
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-sandweiler-wiltz-71@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Sandweiler 2-6 Wiltz 71
@@ -26,7 +62,7 @@ LOCATION:Stade Norbert Hübsch
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261107-progres-niederkorn-wiltz-71-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:WILTZ 71 | Pokal Luksemburg | Šestnajstina finala | ✈️ | Progr
@@ -35,7 +71,7 @@ DESCRIPTION:Pokal Luksemburg\nStadion: Stade Jos Haupert
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261107-progres-niederkorn-wiltz-71@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Progrès Niederkorn 4-5 Wiltz 71
@@ -44,7 +80,7 @@ LOCATION:Stade Jos Haupert
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-mondorf-les-bains-wiltz-71-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:WILTZ 71 | Pokal Luksemburg | Osmina finala | ✈️ | Mondorf-les-
@@ -53,7 +89,7 @@ DESCRIPTION:Pokal Luksemburg\nStadion: Stade John Grün
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-mondorf-les-bains-wiltz-71@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Mondorf-les-Bains 4-3 Wiltz 71

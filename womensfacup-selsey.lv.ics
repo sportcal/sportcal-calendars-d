@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Selsey · Sieviešu FA kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20221113-selsey-afc-wimbledon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:SELSEY | Sieviešu FA kauss | First round proper | 🏟️ | AFC Wi
+ mbledon 🇬🇧
+DESCRIPTION:Sieviešu FA kauss\nStadions: Seal Bay Resort Stadium\, Selsey
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-selsey-afc-wimbledon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Selsey 1-5 AFC Wimbledon
+DESCRIPTION:Sieviešu FA kauss
+LOCATION:Seal Bay Resort Stadium\, Selsey
+END:VEVENT
+END:VCALENDAR

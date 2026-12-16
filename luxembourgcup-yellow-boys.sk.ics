@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Yellow Boys · Pohár Luxembursko
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:luxembourgcup-20231001-young-boys-diekirch-yellow-boys-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:YELLOW BOYS | Pohár Luxembursko | Druhé kolo | ✈️ | Young Boy
+ s Diekirch 🇱🇺
+DESCRIPTION:Pohár Luxembursko\nŠtadión: Stade Municipal
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231001-young-boys-diekirch-yellow-boys@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Young Boys Diekirch 0-4 Yellow Boys
+DESCRIPTION:Pohár Luxembursko
+LOCATION:Stade Municipal
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231028-grevenmacher-yellow-boys-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231028
+DTEND;VALUE=DATE:20231029
+SUMMARY:YELLOW BOYS | Pohár Luxembursko | Šestnásťfinále | ✈️ | Gr
+ evenmacher 🇱🇺
+DESCRIPTION:Pohár Luxembursko\nŠtadión: Op Flohr StadionGrevenmacher
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231028-grevenmacher-yellow-boys@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231028
+DTEND;VALUE=DATE:20231029
+SUMMARY:Grevenmacher 2-4 Yellow Boys
+DESCRIPTION:Pohár Luxembursko\nPo predĺžení.
+LOCATION:Op Flohr StadionGrevenmacher
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20240403-yellow-boys-jeunesse-canach-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240403
+DTEND;VALUE=DATE:20240404
+SUMMARY:YELLOW BOYS | Pohár Luxembursko | Osemfinále | 🏟️ | Jeunesse
+  Canach 🇱🇺
+DESCRIPTION:Pohár Luxembursko
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20240403-yellow-boys-jeunesse-canach@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240403
+DTEND;VALUE=DATE:20240404
+SUMMARY:Yellow Boys 3-2 Jeunesse Canach
+DESCRIPTION:Pohár Luxembursko\nPo predĺžení.
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20240424-yellow-boys-una-strassen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240424
+DTEND;VALUE=DATE:20240425
+SUMMARY:YELLOW BOYS | Pohár Luxembursko | Štvrťfinále | 🏟️ | UNA S
+ trassen 🇱🇺
+DESCRIPTION:Pohár Luxembursko\nŠtadión: Stade Am Dieltchen\, Weiler-la-T
+ our
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20240424-yellow-boys-una-strassen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240424
+DTEND;VALUE=DATE:20240425
+SUMMARY:Yellow Boys 0-2 UNA Strassen
+DESCRIPTION:Pohár Luxembursko
+LOCATION:Stade Am Dieltchen\, Weiler-la-Tour
+END:VEVENT
+END:VCALENDAR

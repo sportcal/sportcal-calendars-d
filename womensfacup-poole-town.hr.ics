@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Poole Town · Ženski FA kup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20181111-poole-town-southampton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181111
+DTEND;VALUE=DATE:20181112
+SUMMARY:POOLE TOWN | Ženski FA kup | First round proper | 🏟️ | Southa
+ mpton 🇬🇧
+DESCRIPTION:Ženski FA kup\nStadion: Milborne St Andrew Sports Ground\, Mil
+ borne St Andrew
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20181111-poole-town-southampton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181111
+DTEND;VALUE=DATE:20181112
+SUMMARY:Poole Town 0-3 Southampton
+DESCRIPTION:Ženski FA kup
+LOCATION:Milborne St Andrew Sports Ground\, Milborne St Andrew
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-plymouth-argyle-poole-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:POOLE TOWN | Ženski FA kup | First round proper | ✈️ | Plymout
+ h Argyle 🇬🇧
+DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Ženski FA kup\nStadion: Hom
+ e Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-plymouth-argyle-poole-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241103T130000Z
+DTEND:20241103T144500Z
+SUMMARY:Plymouth Argyle 6-0 Poole Town
+DESCRIPTION:Ženski FA kup
+LOCATION:Home Park\, Plymouth
+END:VEVENT
+END:VCALENDAR

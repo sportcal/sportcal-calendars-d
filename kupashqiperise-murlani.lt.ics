@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Murlani · Albanija taurė
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupashqiperise-20220915-veleciku-murlani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220915
+DTEND;VALUE=DATE:20220916
+SUMMARY:MURLANI | Albanija taurė | Preliminarus etapas | ✈️ | Veleçik
+ u 🇦🇱
+DESCRIPTION:Rungtynių pradžia: 15:00 (Europe/Madrid) · Albanija taurė\n
+ Stadionas: Kompleksi Vëllezërit Duli\, Koplik
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20220915-veleciku-murlani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220915T130000Z
+DTEND:20220915T144500Z
+SUMMARY:Veleçiku 3-0 Murlani
+DESCRIPTION:Albanija taurė
+LOCATION:Kompleksi Vëllezërit Duli\, Koplik
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20230927-murlani-gramshi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230927
+DTEND;VALUE=DATE:20230928
+SUMMARY:MURLANI | Albanija taurė | Preliminarus etapas | 🏟️ | Gramshi
+  🇦🇱
+DESCRIPTION:Rungtynių pradžia: 15:00 (Europe/Madrid) · Albanija taurė\n
+ Stadionas: Barbullush Stadium\, Barbullush
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20230927-murlani-gramshi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230927T130000Z
+DTEND:20230927T144500Z
+SUMMARY:Murlani 2-2 Gramshi
+DESCRIPTION:Albanija taurė\nMurlani won 8–7 on penalties.
+LOCATION:Barbullush Stadium\, Barbullush
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20231018-bylis-murlani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231018
+DTEND;VALUE=DATE:20231019
+SUMMARY:MURLANI | Albanija taurė | 1/32 finalo | ✈️ | Bylis 🇦🇱
+DESCRIPTION:Rungtynių pradžia: 13:30 (Europe/Madrid) · Albanija taurė\n
+ Stadionas: Adush Muça Stadium\, Ballsh
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20231018-bylis-murlani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231018T113000Z
+DTEND:20231018T131500Z
+SUMMARY:Bylis 4-1 Murlani
+DESCRIPTION:Albanija taurė
+LOCATION:Adush Muça Stadium\, Ballsh
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20240925-murlani-albanet-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240925
+DTEND;VALUE=DATE:20240926
+SUMMARY:MURLANI | Albanija taurė | Preliminarus etapas | 🏟️ | Albanë
+ t 🇦🇱
+DESCRIPTION:Rungtynių pradžia: 14:00 (Europe/Madrid) · Albanija taurė\n
+ Stadionas: Barbullush Stadium\, Barbullush
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20240925-murlani-albanet@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240925T120000Z
+DTEND:20240925T134500Z
+SUMMARY:Murlani 3-5 Albanët
+DESCRIPTION:Albanija taurė
+LOCATION:Barbullush Stadium\, Barbullush
+END:VEVENT
+END:VCALENDAR

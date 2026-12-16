@@ -7,8 +7,146 @@ X-WR-CALNAME:Atmosfera · Kup Litvanija
 X-WR-CALDESC:Data from Wikipedia (lt.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:lithuaniancup-20170429-minija-atmosfera-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170429
+DTEND;VALUE=DATE:20170430
+SUMMARY:ATMOSFERA | Kup Litvanija | Prvo kolo | ✈️ | Minija 🇱🇹
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Kup Litvanija\nStadion: Kret
+ inga Stadium\, Kretinga\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170429-minija-atmosfera@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170429T130000Z
+DTEND:20170429T144500Z
+SUMMARY:Minija 0-1 Atmosfera
+DESCRIPTION:Kup Litvanija
+LOCATION:Kretinga Stadium\, Kretinga\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170527-garliava-atmosfera-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170527
+DTEND;VALUE=DATE:20170528
+SUMMARY:ATMOSFERA | Kup Litvanija | Šesnaestina finala | ✈️ | Garliava
+  🇱🇹
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Kup Litvanija\nStadion: KTU 
+ Stadium\, Kaunas\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170527-garliava-atmosfera@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170527T140000Z
+DTEND:20170527T154500Z
+SUMMARY:Garliava 1-0 Atmosfera
+DESCRIPTION:Kup Litvanija
+LOCATION:KTU Stadium\, Kaunas\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230426-futboliukas-sfl-c-atmosfera-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230426
+DTEND;VALUE=DATE:20230427
+SUMMARY:ATMOSFERA | Kup Litvanija | Round I | ✈️ | Futboliukas (SFL C) 
+ 🇱🇹
+DESCRIPTION:Kup Litvanija
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230426-futboliukas-sfl-c-atmosfera@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230426
+DTEND;VALUE=DATE:20230427
+SUMMARY:Futboliukas (SFL C) 1-8 Atmosfera
+DESCRIPTION:Kup Litvanija
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230509-atmosfera-hegelmann-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230509
+DTEND;VALUE=DATE:20230510
+SUMMARY:ATMOSFERA | Kup Litvanija | Šesnaestina finala | 🏟️ | Hegelma
+ nn 🇱🇹
+DESCRIPTION:Kup Litvanija
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230509-atmosfera-hegelmann@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230509
+DTEND;VALUE=DATE:20230510
+SUMMARY:Atmosfera 0-4 Hegelmann
+DESCRIPTION:Kup Litvanija
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240420-silute-atmosfera-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240420
+DTEND;VALUE=DATE:20240421
+SUMMARY:ATMOSFERA | Kup Litvanija | Round I | ✈️ | Šilutė 🇱🇹
+DESCRIPTION:Kup Litvanija
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240420-silute-atmosfera@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240420
+DTEND;VALUE=DATE:20240421
+SUMMARY:Šilutė 1-2 Atmosfera
+DESCRIPTION:Kup Litvanija\nNakon produžetaka.
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240507-atmosfera-bfa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240507
+DTEND;VALUE=DATE:20240508
+SUMMARY:ATMOSFERA | Kup Litvanija | Šesnaestina finala | 🏟️ | BFA 
+ 🇱🇹
+DESCRIPTION:Kup Litvanija
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240507-atmosfera-bfa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240507
+DTEND;VALUE=DATE:20240508
+SUMMARY:Atmosfera 6-0 BFA
+DESCRIPTION:Kup Litvanija
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240522-jonava-atmosfera-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240522
+DTEND;VALUE=DATE:20240523
+SUMMARY:ATMOSFERA | Kup Litvanija | Osmina finala | ✈️ | Jonava 🇱
+ 🇹
+DESCRIPTION:Kup Litvanija
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240522-jonava-atmosfera@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240522
+DTEND;VALUE=DATE:20240523
+SUMMARY:Jonava 0-2 Atmosfera
+DESCRIPTION:Kup Litvanija
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240806-atmosfera-hegelmann-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240806
+DTEND;VALUE=DATE:20240807
+SUMMARY:ATMOSFERA | Kup Litvanija | Četvrtfinala | 🏟️ | Hegelmann 
+ 🇱🇹
+DESCRIPTION:Kup Litvanija
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240806-atmosfera-hegelmann@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240806
+DTEND;VALUE=DATE:20240807
+SUMMARY:Atmosfera 0-4 Hegelmann
+DESCRIPTION:Kup Litvanija
+END:VEVENT
+BEGIN:VEVENT
 UID:lithuaniancup-20260411-salcininku-ketera-atmosfera-dia@sportcal
-DTSTAMP:20261212T025229Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260412
 SUMMARY:ATMOSFERA | Kup Litvanija | Prvo kolo | ✈️ | Šalčininkų Kete
@@ -18,7 +156,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Kup Litvanija\nStadion: Žir
 END:VEVENT
 BEGIN:VEVENT
 UID:lithuaniancup-20260411-salcininku-ketera-atmosfera@sportcal
-DTSTAMP:20261212T025229Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260411T140000Z
 DTEND:20260411T154500Z
 SUMMARY:Šalčininkų Ketera 0-2 Atmosfera
@@ -27,7 +165,7 @@ LOCATION:Žirmūnų futbolo maniežas\, Vilnius
 END:VEVENT
 BEGIN:VEVENT
 UID:lithuaniancup-20260421-atmosfera-zalgiris-dia@sportcal
-DTSTAMP:20261212T025229Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260421
 DTEND;VALUE=DATE:20260422
 SUMMARY:ATMOSFERA | Kup Litvanija | Šesnaestina finala | 🏟️ | Žalgir
@@ -37,7 +175,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Kup Litvanija\nStadion: Maž
 END:VEVENT
 BEGIN:VEVENT
 UID:lithuaniancup-20260421-atmosfera-zalgiris@sportcal
-DTSTAMP:20261212T025229Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260421T160000Z
 DTEND:20260421T174500Z
 SUMMARY:Atmosfera 2-1 Žalgiris
@@ -46,7 +184,7 @@ LOCATION:Mažeikių centrinio stadiono dirbtinės dangos aikštė
 END:VEVENT
 BEGIN:VEVENT
 UID:lithuaniancup-20260520-atmosfera-panevezys-dia@sportcal
-DTSTAMP:20261212T025229Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
 SUMMARY:ATMOSFERA | Kup Litvanija | Osmina finala | 🏟️ | Panevėžys 
@@ -56,7 +194,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Kup Litvanija\nStadion: Maž
 END:VEVENT
 BEGIN:VEVENT
 UID:lithuaniancup-20260520-atmosfera-panevezys@sportcal
-DTSTAMP:20261212T025229Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260520T160000Z
 DTEND:20260520T174500Z
 SUMMARY:Atmosfera 0-3 Panevėžys

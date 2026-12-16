@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Altrincham · Ženski FA pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20251026-penrith-altrincham-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:ALTRINCHAM | Ženski FA pokal | First round proper | ✈️ | Penri
+ th 🇬🇧
+DESCRIPTION:Začetek: 15:00 (Europe/Madrid) · Ženski FA pokal\nStadion: F
+ renchfield Park\, Penrith
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-penrith-altrincham@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:Penrith 2-3 Altrincham
+DESCRIPTION:Ženski FA pokal
+LOCATION:Frenchfield Park\, Penrith
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251123-ponteland-united-altrincham-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251123
+DTEND;VALUE=DATE:20251124
+SUMMARY:ALTRINCHAM | Ženski FA pokal | Second round proper | ✈️ | Pont
+ eland United 🇬🇧
+DESCRIPTION:Začetek: 14:00 (Europe/Madrid) · Ženski FA pokal\nStadion: P
+ onteland Leisure Centre\, Ponteland
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251123-ponteland-united-altrincham@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251123T130000Z
+DTEND:20251123T144500Z
+SUMMARY:Ponteland United 0-1 Altrincham
+DESCRIPTION:Ženski FA pokal
+LOCATION:Ponteland Leisure Centre\, Ponteland
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251214-altrincham-york-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251214
+DTEND;VALUE=DATE:20251215
+SUMMARY:ALTRINCHAM | Ženski FA pokal | Third round proper | 🏟️ | York
+  City 🇬🇧
+DESCRIPTION:Začetek: 15:00 (Europe/Madrid) · Ženski FA pokal\nStadion: M
+ oss Lane\, Altrincham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251214-altrincham-york-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251214T140000Z
+DTEND:20251214T154500Z
+SUMMARY:Altrincham 0-3 York City
+DESCRIPTION:Ženski FA pokal
+LOCATION:Moss Lane\, Altrincham
+END:VEVENT
+END:VCALENDAR

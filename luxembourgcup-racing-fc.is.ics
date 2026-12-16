@@ -1,0 +1,135 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Racing FC · Bikar Lúxemborg
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:luxembourgcup-20241006-cs-oberkorn-racing-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+SUMMARY:RACING FC | Bikar Lúxemborg | Önnur umferð | ✈️ | CS Oberkor
+ n 🇱🇺
+DESCRIPTION:Bikar Lúxemborg\nLeikvangur: Stade Municipal
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241006-cs-oberkorn-racing-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+SUMMARY:CS Oberkorn 0-1 Racing FC
+DESCRIPTION:Bikar Lúxemborg\nEftir framlengingu.
+LOCATION:Stade Municipal
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241109-racing-fc-swift-hesperange-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241109
+DTEND;VALUE=DATE:20241110
+SUMMARY:RACING FC | Bikar Lúxemborg | 32-liða úrslit | 🏟️ | Swift H
+ esperange 🇱🇺
+DESCRIPTION:Bikar Lúxemborg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241109-racing-fc-swift-hesperange@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241109
+DTEND;VALUE=DATE:20241110
+SUMMARY:Racing FC 2-0 Swift Hesperange
+DESCRIPTION:Bikar Lúxemborg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250312-racing-fc-victoria-rosport-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250312
+DTEND;VALUE=DATE:20250313
+SUMMARY:RACING FC | Bikar Lúxemborg | 16-liða úrslit | 🏟️ | Victori
+ a Rosport 🇱🇺
+DESCRIPTION:Bikar Lúxemborg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250312-racing-fc-victoria-rosport@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250312
+DTEND;VALUE=DATE:20250313
+SUMMARY:Racing FC 3-1 Victoria Rosport
+DESCRIPTION:Bikar Lúxemborg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250423-minerva-lintgen-racing-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250423
+DTEND;VALUE=DATE:20250424
+SUMMARY:RACING FC | Bikar Lúxemborg | Fjórðungsúrslit | ✈️ | Minerv
+ a Lintgen 🇱🇺
+DESCRIPTION:Upphaf leiks: 20:00 (Europe/Madrid) · Bikar Lúxemborg\nLeikva
+ ngur: Stade Jean Donnersbach\, Lintgen
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250423-minerva-lintgen-racing-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250423T180000Z
+DTEND:20250423T194500Z
+SUMMARY:Minerva Lintgen 0-4 Racing FC
+DESCRIPTION:Bikar Lúxemborg
+LOCATION:Stade Jean Donnersbach\, Lintgen
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250514-racing-fc-f91-dudelange-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250514
+DTEND;VALUE=DATE:20250515
+SUMMARY:RACING FC | Bikar Lúxemborg | Undanúrslit | 🏟️ | F91 Dudelan
+ ge 🇱🇺
+DESCRIPTION:Upphaf leiks: 20:00 (Europe/Madrid) · Bikar Lúxemborg\nLeikva
+ ngur: Stade Achille Hammerel\, Luxembourg City
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250514-racing-fc-f91-dudelange@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250514T180000Z
+DTEND:20250514T194500Z
+SUMMARY:Racing FC 2-3 F91 Dudelange
+DESCRIPTION:Bikar Lúxemborg
+LOCATION:Stade Achille Hammerel\, Luxembourg City
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250921-daring-echternach-racing-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:RACING FC | Bikar Lúxemborg | Önnur umferð | ✈️ | Daring Ech
+ ternach 🇱🇺
+DESCRIPTION:Bikar Lúxemborg\nLeikvangur: Terrain Bréil
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250921-daring-echternach-racing-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:Daring Echternach 0-7 Racing FC
+DESCRIPTION:Bikar Lúxemborg
+LOCATION:Terrain Bréil
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20251109-etzella-ettelbruck-racing-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251109
+DTEND;VALUE=DATE:20251110
+SUMMARY:RACING FC | Bikar Lúxemborg | 32-liða úrslit | ✈️ | Etzella 
+ Ettelbruck 🇱🇺
+DESCRIPTION:Bikar Lúxemborg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20251109-etzella-ettelbruck-racing-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251109
+DTEND;VALUE=DATE:20251110
+SUMMARY:Etzella Ettelbruck 2-2 Racing FC
+DESCRIPTION:Bikar Lúxemborg\nRacing FC won 4–2 on penalties. After extra
+  time.
+END:VEVENT
+END:VCALENDAR

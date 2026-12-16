@@ -1,0 +1,161 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Airdrie United · Totes les competicions
+X-WR-CALDESC:Totes les competicions: League Cup\, Scottish Cup.
+X-SPORTCAL-COMBINED:scotleaguecup,scottishcup
+BEGIN:VEVENT
+UID:scotleaguecup-20110730-airdrie-united-stirling-albion-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110730
+DTEND;VALUE=DATE:20110731
+SUMMARY:AIRDRIE UNITED | Ligový pohár | Prvé kolo | 🏟️ | Stirling A
+ lbion 🇬🇧
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Škótsky ligový pohár\n
+ Štadión: New Broomfield
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110730-airdrie-united-stirling-albion@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110730T140000Z
+DTEND:20110730T154500Z
+SUMMARY:Airdrie United 5-0 Stirling Albion
+DESCRIPTION:Škótsky ligový pohár
+LOCATION:New Broomfield
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110823-airdrie-united-raith-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110823
+DTEND;VALUE=DATE:20110824
+SUMMARY:AIRDRIE UNITED | Ligový pohár | Druhé kolo | 🏟️ | Raith Rov
+ ers 🇬🇧
+DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Škótsky ligový pohár\n
+ Štadión: New Broomfield\, Airdrie
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110823-airdrie-united-raith-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110823T184500Z
+DTEND:20110823T203000Z
+SUMMARY:Airdrie United 2-0 Raith Rovers
+DESCRIPTION:Škótsky ligový pohár
+LOCATION:New Broomfield\, Airdrie
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110920-airdrie-united-dundee-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110920
+DTEND;VALUE=DATE:20110921
+SUMMARY:AIRDRIE UNITED | Ligový pohár | Tretie kolo | 🏟️ | Dundee Un
+ ited 🇬🇧
+DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Škótsky ligový pohár\n
+ Štadión: Excelsior Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110920-airdrie-united-dundee-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110920T184500Z
+DTEND:20110920T203000Z
+SUMMARY:Airdrie United 0-2 Dundee United
+DESCRIPTION:Škótsky ligový pohár
+LOCATION:Excelsior Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111119-airdrie-united-gala-fairydean-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111119
+DTEND;VALUE=DATE:20111120
+SUMMARY:AIRDRIE UNITED | Škótsky pohár | Tretie kolo | 🏟️ | Gala Fa
+ irydean 🇬🇧
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Škótsky pohár\nŠtadión
+ : New Broomfield\, Airdrie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111119-airdrie-united-gala-fairydean@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111119T150000Z
+DTEND:20111119T164500Z
+SUMMARY:Airdrie United 11-0 Gala Fairydean
+DESCRIPTION:Škótsky pohár
+LOCATION:New Broomfield\, Airdrie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120107-airdrie-united-dundee-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120107
+DTEND;VALUE=DATE:20120108
+SUMMARY:AIRDRIE UNITED | Škótsky pohár | Štvrté kolo | 🏟️ | Dunde
+ e United 🇬🇧
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Škótsky pohár\nŠtadión
+ : Excelsior Stadium\, Airdrie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120107-airdrie-united-dundee-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120107T150000Z
+DTEND:20120107T164500Z
+SUMMARY:Airdrie United 2-6 Dundee United
+DESCRIPTION:Škótsky pohár
+LOCATION:Excelsior Stadium\, Airdrie
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120804-queen-s-park-airdrie-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120804
+DTEND;VALUE=DATE:20120805
+SUMMARY:AIRDRIE UNITED | Ligový pohár | Prvé kolo | ✈️ | Queen's Par
+ k 🇬🇧
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Škótsky ligový pohár\n
+ Štadión: Firhill Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120804-queen-s-park-airdrie-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120804T140000Z
+DTEND:20120804T154500Z
+SUMMARY:Queen's Park 3-2 Airdrie United
+DESCRIPTION:Škótsky ligový pohár
+LOCATION:Firhill Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121103-airdrie-united-raith-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121103
+DTEND;VALUE=DATE:20121104
+SUMMARY:AIRDRIE UNITED | Škótsky pohár | Tretie kolo | 🏟️ | Raith R
+ overs 🇬🇧
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Škótsky pohár\nŠtadión
+ : Excelsior Stadium\, Airdrie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121103-airdrie-united-raith-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121103T150000Z
+DTEND:20121103T164500Z
+SUMMARY:Airdrie United 2-2 Raith Rovers
+DESCRIPTION:Škótsky pohár
+LOCATION:Excelsior Stadium\, Airdrie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121113-raith-rovers-airdrie-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121113
+DTEND;VALUE=DATE:20121114
+SUMMARY:AIRDRIE UNITED | Škótsky pohár | Third round Replays | ✈️ | 
+ Raith Rovers 🇬🇧
+DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Škótsky pohár\nŠtadión
+ : Starks Park\, Kirkcaldy
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121113-raith-rovers-airdrie-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121113T194500Z
+DTEND:20121113T213000Z
+SUMMARY:Raith Rovers 4-3 Airdrie United
+DESCRIPTION:Škótsky pohár
+LOCATION:Starks Park\, Kirkcaldy
+END:VEVENT
+END:VCALENDAR

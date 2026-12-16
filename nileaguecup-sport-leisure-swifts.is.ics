@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sport & Leisure Swifts · Bikar Northern Ireland
+X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
+  CC0 compilation)
+BEGIN:VEVENT
+UID:nileaguecup-20130813-limavady-united-sport-leisure-swifts-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130813
+DTEND;VALUE=DATE:20130814
+SUMMARY:SPORT & LEISURE SWIFTS | Bikar Northern Ireland | Fyrsta umferð | 
+ ✈️ | Limavady United 🇬🇧
+DESCRIPTION:Bikar Northern Ireland\nLeikvangur: The Showgrounds\, Limavady 
+ County Londonderry
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20130813-limavady-united-sport-leisure-swifts@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130813
+DTEND;VALUE=DATE:20130814
+SUMMARY:Limavady United 1-1 Sport & Leisure Swifts
+DESCRIPTION:Bikar Northern Ireland
+LOCATION:The Showgrounds\, Limavady County Londonderry
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20130826-portadown-sport-leisure-swifts-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130826
+DTEND;VALUE=DATE:20130827
+SUMMARY:SPORT & LEISURE SWIFTS | Bikar Northern Ireland | Önnur umferð | 
+ ✈️ | Portadown 🇬🇧
+DESCRIPTION:Bikar Northern Ireland\nLeikvangur: Shamrock Park\, Portadown
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20130826-portadown-sport-leisure-swifts@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130826
+DTEND;VALUE=DATE:20130827
+SUMMARY:Portadown 4-0 Sport & Leisure Swifts
+DESCRIPTION:Bikar Northern Ireland
+LOCATION:Shamrock Park\, Portadown
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20140812-moyola-park-sport-leisure-swifts-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140812
+DTEND;VALUE=DATE:20140813
+SUMMARY:SPORT & LEISURE SWIFTS | Bikar Northern Ireland | Fyrsta umferð | 
+ ✈️ | Moyola Park 🇬🇧
+DESCRIPTION:Bikar Northern Ireland\nLeikvangur: Mill Meadow
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20140812-moyola-park-sport-leisure-swifts@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140812
+DTEND;VALUE=DATE:20140813
+SUMMARY:Moyola Park 1-1 Sport & Leisure Swifts
+DESCRIPTION:Bikar Northern Ireland
+LOCATION:Mill Meadow
+END:VEVENT
+END:VCALENDAR

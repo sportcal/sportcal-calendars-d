@@ -7,8 +7,803 @@ X-WR-CALNAME:Aalesund · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Eliteserien\, Norwegian Cup.
 X-SPORTCAL-COMBINED:eliteserienno,norwegiancup
 BEGIN:VEVENT
+UID:norwegiancup-20120501-herd-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120501
+DTEND;VALUE=DATE:20120502
+SUMMARY:AALESUND | Nórsky pohár | Prvé kolo | ✈️ | Herd 🇳🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Sparebanken Møre Arena\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120501-herd-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120501T160000Z
+DTEND:20120501T174500Z
+SUMMARY:Herd 0-1 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Sparebanken Møre Arena\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120510-skarb-vik-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120510
+DTEND;VALUE=DATE:20120511
+SUMMARY:AALESUND | Nórsky pohár | Druhé kolo | ✈️ | Skarbøvik 🇳
+ 🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Skarbøvik stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120510-skarb-vik-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120510T160000Z
+DTEND:20120510T174500Z
+SUMMARY:Skarbøvik 0-1 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Skarbøvik stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120620-aalesund-byasen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120620
+DTEND;VALUE=DATE:20120621
+SUMMARY:AALESUND | Nórsky pohár | Tretie kolo | 🏟️ | Byåsen 🇳
+ 🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120620-aalesund-byasen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120620T160000Z
+DTEND:20120620T174500Z
+SUMMARY:Aalesund 4-0 Byåsen
+DESCRIPTION:Nórsky pohár
+LOCATION:Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120705-sandefjord-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120705
+DTEND;VALUE=DATE:20120706
+SUMMARY:AALESUND | Nórsky pohár | Štvrté kolo | ✈️ | Sandefjord 
+ 🇳🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Komplett.no Arena\, Sandefjord
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120705-sandefjord-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120705T160000Z
+DTEND:20120705T174500Z
+SUMMARY:Sandefjord 2-1 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Komplett.no Arena\, Sandefjord
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-larsnes-gursken-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:AALESUND | Nórsky pohár | Prvé kolo | ✈️ | Larsnes/Gursken 
+ 🇳🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ River Plate Stadion\, Gursken
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-larsnes-gursken-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130417T160000Z
+DTEND:20130417T174500Z
+SUMMARY:Larsnes/Gursken 0-5 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:River Plate Stadion\, Gursken
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130501-flor-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130501
+DTEND;VALUE=DATE:20130502
+SUMMARY:AALESUND | Nórsky pohár | Druhé kolo | ✈️ | Florø 🇳🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Florø Stadion\, Florø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130501-flor-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130501T160000Z
+DTEND:20130501T174500Z
+SUMMARY:Florø 0-5 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Florø Stadion\, Florø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130529-ranheim-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130529
+DTEND;VALUE=DATE:20130530
+SUMMARY:AALESUND | Nórsky pohár | Tretie kolo | ✈️ | Ranheim 🇳🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ DNB Arena\, Ranheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130529-ranheim-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130529T160000Z
+DTEND:20130529T174500Z
+SUMMARY:Ranheim 4-2 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:DNB Arena\, Ranheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-bergs-y-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140424
+DTEND;VALUE=DATE:20140425
+SUMMARY:AALESUND | Nórsky pohár | Prvé kolo | ✈️ | Bergsøy 🇳🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Havila Stadion\, Fosnavåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-bergs-y-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140424T160000Z
+DTEND:20140424T174500Z
+SUMMARY:Bergsøy 0-5 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Havila Stadion\, Fosnavåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140507-tr-ff-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140507
+DTEND;VALUE=DATE:20140508
+SUMMARY:AALESUND | Nórsky pohár | Druhé kolo | ✈️ | Træff 🇳🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Reknesbanen\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140507-tr-ff-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140507T160000Z
+DTEND:20140507T174500Z
+SUMMARY:Træff 0-3 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Reknesbanen\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140604-kristiansund-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140604
+DTEND;VALUE=DATE:20140605
+SUMMARY:AALESUND | Nórsky pohár | Tretie kolo | ✈️ | Kristiansund 
+ 🇳🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Atlanten Stadion\, Kristiansund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140604-kristiansund-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140604T160000Z
+DTEND:20140604T174500Z
+SUMMARY:Kristiansund 0-1 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Atlanten Stadion\, Kristiansund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140627-aalesund-lillestr-m-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140627
+DTEND;VALUE=DATE:20140628
+SUMMARY:AALESUND | Nórsky pohár | Štvrté kolo | 🏟️ | Lillestrøm 
+ 🇳🇴
+DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140627-aalesund-lillestr-m@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140627T170000Z
+DTEND:20140627T184500Z
+SUMMARY:Aalesund 1-3 Lillestrøm
+DESCRIPTION:Nórsky pohár
+LOCATION:Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-stryn-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150422
+DTEND;VALUE=DATE:20150423
+SUMMARY:AALESUND | Nórsky pohár | Prvé kolo | ✈️ | Stryn 🇳🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Stryn krøllgras\, Stryn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-stryn-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150422T160000Z
+DTEND:20150422T174500Z
+SUMMARY:Stryn 1-3 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Stryn krøllgras\, Stryn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150506-strindheim-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150506
+DTEND;VALUE=DATE:20150507
+SUMMARY:AALESUND | Nórsky pohár | Druhé kolo | ✈️ | Strindheim 🇳
+ 🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Strindheim kunstgress\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150506-strindheim-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150506T160000Z
+DTEND:20150506T174500Z
+SUMMARY:Strindheim 2-5 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Strindheim kunstgress\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150603-h-dd-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150603
+DTEND;VALUE=DATE:20150604
+SUMMARY:AALESUND | Nórsky pohár | Tretie kolo | ✈️ | Hødd 🇳🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Høddvoll Stadion\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150603-h-dd-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150603T160000Z
+DTEND:20150603T174500Z
+SUMMARY:Hødd 1-0 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Høddvoll Stadion\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-spjelkavik-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160413
+DTEND;VALUE=DATE:20160414
+SUMMARY:AALESUND | Nórsky pohár | Prvé kolo | ✈️ | Spjelkavik 🇳
+ 🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Spjelkavik stadion\, Spjelkavik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-spjelkavik-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160413T160000Z
+DTEND:20160413T174500Z
+SUMMARY:Spjelkavik 0-1 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Spjelkavik stadion\, Spjelkavik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160427-herd-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160427
+DTEND;VALUE=DATE:20160428
+SUMMARY:AALESUND | Nórsky pohár | Druhé kolo | ✈️ | Herd 🇳🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Amfi Moa Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160427-herd-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160427T160000Z
+DTEND:20160427T174500Z
+SUMMARY:Herd 3-4 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Amfi Moa Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160503-brattvag-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160503
+DTEND;VALUE=DATE:20160504
+SUMMARY:AALESUND | Nórsky pohár | Tretie kolo | ✈️ | Brattvåg 🇳
+ 🇴
+DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Brattvåg Stadion\, Brattvåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160503-brattvag-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160503T170000Z
+DTEND:20160503T184500Z
+SUMMARY:Brattvåg 1-1 Aalesund
+DESCRIPTION:Nórsky pohár\nBrattvåg won 5–4 on penalties.
+LOCATION:Brattvåg Stadion\, Brattvåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-herd-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170426
+DTEND;VALUE=DATE:20170427
+SUMMARY:AALESUND | Nórsky pohár | Prvé kolo | ✈️ | Herd 🇳🇴
+DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Amfi Moa Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-herd-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170426T163000Z
+DTEND:20170426T181500Z
+SUMMARY:Herd 3-5 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Amfi Moa Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170524-byasen-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170524
+DTEND;VALUE=DATE:20170525
+SUMMARY:AALESUND | Nórsky pohár | Druhé kolo | ✈️ | Byåsen 🇳🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Byåsen Arena\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170524-byasen-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170524T160000Z
+DTEND:20170524T174500Z
+SUMMARY:Byåsen 0-2 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Byåsen Arena\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170531-kjelsas-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170531
+DTEND;VALUE=DATE:20170601
+SUMMARY:AALESUND | Nórsky pohár | Tretie kolo | ✈️ | Kjelsås 🇳
+ 🇴
+DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Grefsen Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170531-kjelsas-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170531T163000Z
+DTEND:20170531T181500Z
+SUMMARY:Kjelsås 0-1 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Grefsen Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170810-stab-k-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170810
+DTEND;VALUE=DATE:20170811
+SUMMARY:AALESUND | Nórsky pohár | Štvrté kolo | ✈️ | Stabæk 🇳
+ 🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Nadderud Stadion\, Bærum
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170810-stab-k-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170810T160000Z
+DTEND:20170810T174500Z
+SUMMARY:Stabæk 3-0 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Nadderud Stadion\, Bærum
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-bergs-y-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:AALESUND | Nórsky pohár | Prvé kolo | ✈️ | Bergsøy 🇳🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Havila Stadium\, Bergsøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-bergs-y-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T160000Z
+DTEND:20180418T174500Z
+SUMMARY:Bergsøy 2-1 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Havila Stadium\, Bergsøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-bergs-y-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190501
+DTEND;VALUE=DATE:20190502
+SUMMARY:AALESUND | Nórsky pohár | Prvé kolo | ✈️ | Bergsøy 🇳🇴
+DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Havila Stadion Fosnavåg\, Bergsøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-bergs-y-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190501T150000Z
+DTEND:20190501T164500Z
+SUMMARY:Bergsøy 0-3 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Havila Stadion Fosnavåg\, Bergsøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190522-flor-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190522
+DTEND;VALUE=DATE:20190523
+SUMMARY:AALESUND | Nórsky pohár | Druhé kolo | ✈️ | Florø 🇳🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Florø Stadion\, Florø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190522-flor-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190522T160000Z
+DTEND:20190522T174500Z
+SUMMARY:Florø 0-1 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Florø Stadion\, Florø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190619-aalesund-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190619
+DTEND;VALUE=DATE:20190620
+SUMMARY:AALESUND | Nórsky pohár | Tretie kolo | 🏟️ | Molde 🇳🇴
+DESCRIPTION:Začiatok: 20:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190619-aalesund-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190619T180000Z
+DTEND:20190619T194500Z
+SUMMARY:Aalesund 4-0 Molde
+DESCRIPTION:Nórsky pohár
+LOCATION:Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190626-rosenborg-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190626
+DTEND;VALUE=DATE:20190627
+SUMMARY:AALESUND | Nórsky pohár | Štvrté kolo | ✈️ | Rosenborg 🇳
+ 🇴
+DESCRIPTION:Začiatok: 20:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190626-rosenborg-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190626T180000Z
+DTEND:20190626T194500Z
+SUMMARY:Rosenborg 1-1 Aalesund
+DESCRIPTION:Nórsky pohár\nAalesund won 5–4 on penalties.
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190926-aalesund-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190926
+DTEND;VALUE=DATE:20190927
+SUMMARY:AALESUND | Nórsky pohár | Štvrťfinále | 🏟️ | Viking 🇳
+ 🇴
+DESCRIPTION:Začiatok: 20:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190926-aalesund-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190926T180000Z
+DTEND:20190926T194500Z
+SUMMARY:Aalesund 1-1 Viking
+DESCRIPTION:Nórsky pohár\nViking won 5–3 on penalties.
+LOCATION:Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-tr-ff-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210725
+DTEND;VALUE=DATE:20210726
+SUMMARY:AALESUND | Nórsky pohár | Prvé kolo | ✈️ | Træff 🇳🇴
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Reknesbanen\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-tr-ff-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210725T140000Z
+DTEND:20210725T154500Z
+SUMMARY:Træff 0-4 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Reknesbanen\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210731-brattvag-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210731
+DTEND;VALUE=DATE:20210801
+SUMMARY:AALESUND | Nórsky pohár | Druhé kolo | ✈️ | Brattvåg 🇳
+ 🇴
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Brattvåg Stadion\, Brattvåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210731-brattvag-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210731T140000Z
+DTEND:20210731T154500Z
+SUMMARY:Brattvåg 2-3 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Brattvåg Stadion\, Brattvåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210922-ranheim-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210922
+DTEND;VALUE=DATE:20210923
+SUMMARY:AALESUND | Nórsky pohár | Tretie kolo | ✈️ | Ranheim 🇳🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ EXTRA Arena\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210922-ranheim-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210922T160000Z
+DTEND:20210922T174500Z
+SUMMARY:Ranheim 1-1 Aalesund
+DESCRIPTION:Nórsky pohár\nAalesund won 3–1 on penalties.
+LOCATION:EXTRA Arena\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220519-fj-ra-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220519
+DTEND;VALUE=DATE:20220520
+SUMMARY:AALESUND | Nórsky pohár | Prvé kolo | ✈️ | Fjøra 🇳🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Fosshaugane Campus\, Sogndalsfjøra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220519-fj-ra-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220519T160000Z
+DTEND:20220519T174500Z
+SUMMARY:Fjøra 0-3 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Fosshaugane Campus\, Sogndalsfjøra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220622-h-dd-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220622
+DTEND;VALUE=DATE:20220623
+SUMMARY:AALESUND | Nórsky pohár | Druhé kolo | ✈️ | Hødd 🇳🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Høddvoll\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220622-h-dd-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220622T160000Z
+DTEND:20220622T174500Z
+SUMMARY:Hødd 0-3 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Høddvoll\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220629-lillestr-m-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220629
+DTEND;VALUE=DATE:20220630
+SUMMARY:AALESUND | Nórsky pohár | Tretie kolo | ✈️ | Lillestrøm 🇳
+ 🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Åråsen Stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220629-lillestr-m-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220629T160000Z
+DTEND:20220629T174500Z
+SUMMARY:Lillestrøm 1-0 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Åråsen Stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-eid-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230524
+DTEND;VALUE=DATE:20230525
+SUMMARY:AALESUND | Nórsky pohár | Prvé kolo | ✈️ | Eid 🇳🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Eid Stadion\, Nordfjordeid
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-eid-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230524T160000Z
+DTEND:20230524T174500Z
+SUMMARY:Eid 0-4 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Eid Stadion\, Nordfjordeid
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-byasen-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230601
+DTEND;VALUE=DATE:20230602
+SUMMARY:AALESUND | Nórsky pohár | Druhé kolo | ✈️ | Byåsen 🇳🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Byåsen Arena\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-byasen-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230601T160000Z
+DTEND:20230601T174500Z
+SUMMARY:Byåsen 1-6 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Byåsen Arena\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230607-aalesund-sk-brann-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230607
+DTEND;VALUE=DATE:20230608
+SUMMARY:AALESUND | Nórsky pohár | Tretie kolo | 🏟️ | SK Brann 🇳
+ 🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230607-aalesund-sk-brann@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230607T160000Z
+DTEND:20230607T174500Z
+SUMMARY:Aalesund 3-3 SK Brann
+DESCRIPTION:Nórsky pohár\nSK Brann won 6–5 on penalties.
+LOCATION:Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-spjelkavik-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240410
+DTEND;VALUE=DATE:20240411
+SUMMARY:AALESUND | Nórsky pohár | Prvé kolo | ✈️ | Spjelkavik 🇳
+ 🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Spjelkavik kunstgress\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-spjelkavik-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240410T160000Z
+DTEND:20240410T174500Z
+SUMMARY:Spjelkavik 0-2 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Spjelkavik kunstgress\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240424-h-dd-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240424
+DTEND;VALUE=DATE:20240425
+SUMMARY:AALESUND | Nórsky pohár | Druhé kolo | ✈️ | Hødd 🇳🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Høddvoll\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240424-h-dd-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240424T160000Z
+DTEND:20240424T174500Z
+SUMMARY:Hødd 1-0 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Høddvoll\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250412-rollon-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250412
+DTEND;VALUE=DATE:20250413
+SUMMARY:AALESUND | Nórsky pohár | Prvé kolo | ✈️ | Rollon 🇳🇴
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Fjordlaks Arena\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250412-rollon-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250412T140000Z
+DTEND:20250412T154500Z
+SUMMARY:Rollon 0-3 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Fjordlaks Arena\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250424-ull-kisa-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250424
+DTEND;VALUE=DATE:20250425
+SUMMARY:AALESUND | Nórsky pohár | Druhé kolo | ✈️ | Ull/Kisa 🇳
+ 🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Jessheim Stadion\, Jessheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250424-ull-kisa-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250424T160000Z
+DTEND:20250424T174500Z
+SUMMARY:Ull/Kisa 2-3 Aalesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Jessheim Stadion\, Jessheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250512-aalesund-bod-glimt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250512
+DTEND;VALUE=DATE:20250513
+SUMMARY:AALESUND | Nórsky pohár | Tretie kolo | 🏟️ | Bodø/Glimt 
+ 🇳🇴
+DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250512-aalesund-bod-glimt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250512T170000Z
+DTEND:20250512T184500Z
+SUMMARY:Aalesund 1-0 Bodø/Glimt
+DESCRIPTION:Nórsky pohár
+LOCATION:Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250520-aalesund-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250520
+DTEND;VALUE=DATE:20250521
+SUMMARY:AALESUND | Nórsky pohár | Štvrté kolo | 🏟️ | HamKam 🇳
+ 🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250520-aalesund-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250520T160000Z
+DTEND:20250520T174500Z
+SUMMARY:Aalesund 2-2 HamKam
+DESCRIPTION:Nórsky pohár\nAalesund won 6–5 on penalties.
+LOCATION:Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250625-aalesund-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250625
+DTEND;VALUE=DATE:20250626
+SUMMARY:AALESUND | Nórsky pohár | Štvrťfinále | 🏟️ | Viking 🇳
+ 🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250625-aalesund-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250625T160000Z
+DTEND:20250625T174500Z
+SUMMARY:Aalesund 0-1 Viking
+DESCRIPTION:Nórsky pohár
+LOCATION:Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
 UID:eliteserienno-20260315-aalesund-lillestr-m-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260315
 DTEND;VALUE=DATE:20260316
 SUMMARY:AALESUND | Eliteserien | K1 | 🏟️ | Lillestrøm 🇳🇴
@@ -17,7 +812,7 @@ DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260315-aalesund-lillestr-m@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260315T160000Z
 DTEND:20260315T174500Z
 SUMMARY:Aalesund 1-3 Lillestrøm
@@ -26,7 +821,7 @@ LOCATION:Color Line Stadion\, Ålesund
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260321-start-aalesund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
 SUMMARY:AALESUND | Eliteserien | K2 | ✈️ | Start 🇳🇴
@@ -35,7 +830,7 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260321-start-aalesund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260321T150000Z
 DTEND:20260321T164500Z
 SUMMARY:Start 1-1 Aalesund
@@ -44,7 +839,7 @@ LOCATION:Sør Arena\, Kristiansand
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260407-aalesund-fredrikstad-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260407
 DTEND;VALUE=DATE:20260408
 SUMMARY:AALESUND | Eliteserien | K3 | 🏟️ | Fredrikstad 🇳🇴
@@ -53,7 +848,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260407-aalesund-fredrikstad@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260407T170000Z
 DTEND:20260407T184500Z
 SUMMARY:Aalesund 2-3 Fredrikstad
@@ -62,7 +857,7 @@ LOCATION:Color Line Stadion\, Ålesund
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260412-aalesund-kfum-oslo-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260412
 DTEND;VALUE=DATE:20260413
 SUMMARY:AALESUND | Eliteserien | K4 | 🏟️ | KFUM Oslo 🇳🇴
@@ -71,7 +866,7 @@ DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260412-aalesund-kfum-oslo@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260412T150000Z
 DTEND:20260412T164500Z
 SUMMARY:Aalesund 2-2 KFUM Oslo
@@ -80,7 +875,7 @@ LOCATION:Color Line Stadion\, Ålesund
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260418-bod-glimt-aalesund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260418
 DTEND;VALUE=DATE:20260419
 SUMMARY:AALESUND | Eliteserien | K5 | ✈️ | Bodø/Glimt 🇳🇴
@@ -89,7 +884,7 @@ DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260418-bod-glimt-aalesund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260418T120000Z
 DTEND:20260418T134500Z
 SUMMARY:Bodø/Glimt 3-0 Aalesund
@@ -98,7 +893,7 @@ LOCATION:Aspmyra Stadion\, Bodø
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260426-aalesund-kristiansund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260426
 DTEND;VALUE=DATE:20260427
 SUMMARY:AALESUND | Eliteserien | K6 | 🏟️ | Kristiansund 🇳🇴
@@ -107,7 +902,7 @@ DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260426-aalesund-kristiansund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260426T150000Z
 DTEND:20260426T164500Z
 SUMMARY:Aalesund 1-1 Kristiansund
@@ -116,7 +911,7 @@ LOCATION:Color Line Stadion\, Ålesund
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260503-sandefjord-aalesund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260503
 DTEND;VALUE=DATE:20260504
 SUMMARY:AALESUND | Eliteserien | K7 | ✈️ | Sandefjord 🇳🇴
@@ -125,7 +920,7 @@ DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260503-sandefjord-aalesund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260503T150000Z
 DTEND:20260503T164500Z
 SUMMARY:Sandefjord 1-0 Aalesund
@@ -134,7 +929,7 @@ LOCATION:Jotun Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260516-rosenborg-aalesund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260516
 DTEND;VALUE=DATE:20260517
 SUMMARY:AALESUND | Eliteserien | K9 | ✈️ | Rosenborg 🇳🇴
@@ -143,7 +938,7 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260516-rosenborg-aalesund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260516T140000Z
 DTEND:20260516T154500Z
 SUMMARY:Rosenborg 2-3 Aalesund
@@ -152,7 +947,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260520-aalesund-sk-brann-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
 SUMMARY:AALESUND | Eliteserien | K8 | 🏟️ | SK Brann 🇳🇴
@@ -161,7 +956,7 @@ DESCRIPTION:Začiatok: 20:00 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260520-aalesund-sk-brann@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260520T180000Z
 DTEND:20260520T194500Z
 SUMMARY:Aalesund 2-1 SK Brann
@@ -170,7 +965,7 @@ LOCATION:Color Line Stadion\, Ålesund
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260525-troms-aalesund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260525
 DTEND;VALUE=DATE:20260526
 SUMMARY:AALESUND | Eliteserien | K10 | ✈️ | Tromsø 🇳🇴
@@ -179,7 +974,7 @@ DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260525-troms-aalesund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260525T150000Z
 DTEND:20260525T164500Z
 SUMMARY:Tromsø 1-1 Aalesund
@@ -188,7 +983,7 @@ LOCATION:Romssa Arena\, Tromsø
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260529-aalesund-hamkam-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:AALESUND | Eliteserien | K11 | 🏟️ | HamKam 🇳🇴
@@ -197,7 +992,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260529-aalesund-hamkam@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260529T170000Z
 DTEND:20260529T184500Z
 SUMMARY:Aalesund 2-2 HamKam
@@ -206,7 +1001,7 @@ LOCATION:Color Line Stadion\, Ålesund
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260711-aalesund-molde-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260711
 DTEND;VALUE=DATE:20260712
 SUMMARY:AALESUND | Eliteserien | K13 | 🏟️ | Molde 🇳🇴
@@ -215,7 +1010,7 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260711-aalesund-molde@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260711T140000Z
 DTEND:20260711T154500Z
 SUMMARY:Aalesund 2-2 Molde
@@ -224,7 +1019,7 @@ LOCATION:Color Line Stadion\, Ålesund
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260716-valerenga-aalesund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260716
 DTEND;VALUE=DATE:20260717
 SUMMARY:AALESUND | Eliteserien | K14 | ✈️ | Vålerenga 🇳🇴
@@ -233,7 +1028,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260716-valerenga-aalesund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260716T170000Z
 DTEND:20260716T184500Z
 SUMMARY:Vålerenga 6-1 Aalesund
@@ -242,7 +1037,7 @@ LOCATION:Intility Arena\, Oslo
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260726-aalesund-viking-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:AALESUND | Eliteserien | K15 | 🏟️ | Viking 🇳🇴
@@ -251,7 +1046,7 @@ DESCRIPTION:Začiatok: 19:15 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260726-aalesund-viking@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260726T171500Z
 DTEND:20260726T190000Z
 SUMMARY:Aalesund 1-1 Viking
@@ -260,7 +1055,7 @@ LOCATION:Color Line Stadion\, Ålesund
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260802-aalesund-troms-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:AALESUND | Eliteserien | K16 | 🏟️ | Tromsø 🇳🇴
@@ -269,7 +1064,7 @@ DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260802-aalesund-troms@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260802T150000Z
 DTEND:20260802T164500Z
 SUMMARY:Aalesund 2-6 Tromsø
@@ -278,7 +1073,7 @@ LOCATION:Color Line Stadion\, Ålesund
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260809-hamkam-aalesund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:AALESUND | Eliteserien | K17 | ✈️ | HamKam 🇳🇴
@@ -287,7 +1082,7 @@ DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260809-hamkam-aalesund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260809T150000Z
 DTEND:20260809T164500Z
 SUMMARY:HamKam 1-1 Aalesund
@@ -296,7 +1091,7 @@ LOCATION:Briskeby Arena\, Hamar
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260816-aalesund-valerenga-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:AALESUND | Eliteserien | K18 | 🏟️ | Vålerenga 🇳🇴
@@ -305,7 +1100,7 @@ DESCRIPTION:Začiatok: 14:30 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260816-aalesund-valerenga@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260816T123000Z
 DTEND:20260816T141500Z
 SUMMARY:Aalesund 5-5 Vålerenga
@@ -314,7 +1109,7 @@ LOCATION:Color Line Stadion\, Ålesund
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260822-langevag-aalesund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:AALESUND | Nórsky pohár | Prvé kolo | ✈️ | Langevåg 🇳
@@ -324,7 +1119,7 @@ DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Nórsky pohár\nŠtadión:
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260822-langevag-aalesund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T120000Z
 DTEND:20260822T134500Z
 SUMMARY:Langevåg 0-13 Aalesund
@@ -333,7 +1128,7 @@ LOCATION:Langevåg Stadion\, Langevåg
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260830-viking-aalesund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:AALESUND | Eliteserien | K19 | ✈️ | Viking 🇳🇴
@@ -342,7 +1137,7 @@ DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260830-viking-aalesund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260830T150000Z
 DTEND:20260830T164500Z
 SUMMARY:Viking 2-1 Aalesund
@@ -351,7 +1146,7 @@ LOCATION:Øster Hus Arena\, Sandnes
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260904-aalesund-start-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:AALESUND | Eliteserien | K20 | 🏟️ | Start 🇳🇴
@@ -360,7 +1155,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260904-aalesund-start@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260904T170000Z
 DTEND:20260904T184500Z
 SUMMARY:Aalesund 2-0 Start
@@ -369,7 +1164,7 @@ LOCATION:Color Line Stadion\, Ålesund
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260913-kfum-oslo-aalesund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:AALESUND | Eliteserien | K21 | ✈️ | KFUM Oslo 🇳🇴
@@ -378,7 +1173,7 @@ DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260913-kfum-oslo-aalesund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260913T150000Z
 DTEND:20260913T164500Z
 SUMMARY:KFUM Oslo 2-1 Aalesund
@@ -387,7 +1182,7 @@ LOCATION:KFUM Arena\, Oslo
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260916-f-rde-aalesund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:AALESUND | Nórsky pohár | Druhé kolo | ✈️ | Førde 🇳🇴
@@ -396,7 +1191,7 @@ DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Nórsky pohár\nŠtadión:
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260916-f-rde-aalesund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260916T150000Z
 DTEND:20260916T164500Z
 SUMMARY:Førde 3-4 Aalesund
@@ -405,7 +1200,7 @@ LOCATION:Førde Stadion\, Førde
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260919-molde-aalesund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:AALESUND | Eliteserien | K22 | ✈️ | Molde 🇳🇴
@@ -414,7 +1209,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260919-molde-aalesund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260919T160000Z
 DTEND:20260919T174500Z
 SUMMARY:Molde 1-2 Aalesund
@@ -423,7 +1218,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261011-aalesund-sarpsborg-08-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:AALESUND | Eliteserien | K23 | 🏟️ | Sarpsborg 08 🇳🇴
@@ -432,7 +1227,7 @@ DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261011-aalesund-sarpsborg-08@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261011T150000Z
 DTEND:20261011T164500Z
 SUMMARY:Aalesund 2-4 Sarpsborg 08
@@ -441,7 +1236,7 @@ LOCATION:Color Line Stadion\, Ålesund
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261017-kristiansund-aalesund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:AALESUND | Eliteserien | K24 | ✈️ | Kristiansund 🇳🇴
@@ -450,7 +1245,7 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261017-kristiansund-aalesund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261017T140000Z
 DTEND:20261017T154500Z
 SUMMARY:Kristiansund 1-4 Aalesund
@@ -459,7 +1254,7 @@ LOCATION:Kristiansund Stadion\, Kristiansund
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261025-sarpsborg-08-aalesund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:AALESUND | Eliteserien | K12 | ✈️ | Sarpsborg 08 🇳🇴
@@ -468,7 +1263,7 @@ DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261025-sarpsborg-08-aalesund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261025T160000Z
 DTEND:20261025T174500Z
 SUMMARY:Sarpsborg 08 2-1 Aalesund
@@ -477,7 +1272,7 @@ LOCATION:Sarpsborg Stadion\, Sarpsborg
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261028-kristiansund-aalesund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:AALESUND | Nórsky pohár | Tretie kolo | ✈️ | Kristiansund 
@@ -487,7 +1282,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión:
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261028-kristiansund-aalesund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T170000Z
 DTEND:20261028T184500Z
 SUMMARY:Kristiansund 0-2 Aalesund
@@ -496,7 +1291,7 @@ LOCATION:Kristiansund Stadion\, Kristiansund
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261031-aalesund-sandefjord-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:AALESUND | Eliteserien | K25 | 🏟️ | Sandefjord 🇳🇴
@@ -505,7 +1300,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261031-aalesund-sandefjord@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261031T170000Z
 DTEND:20261031T184500Z
 SUMMARY:Aalesund 3-4 Sandefjord
@@ -514,7 +1309,7 @@ LOCATION:Color Line Stadion\, Ålesund
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261108-lillestr-m-aalesund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:AALESUND | Eliteserien | K26 | ✈️ | Lillestrøm 🇳🇴
@@ -523,7 +1318,7 @@ DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261108-lillestr-m-aalesund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261108T160000Z
 DTEND:20261108T174500Z
 SUMMARY:Lillestrøm 3-2 Aalesund
@@ -532,7 +1327,7 @@ LOCATION:Åråsen Stadion\, Lillestrøm
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261122-aalesund-rosenborg-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:AALESUND | Eliteserien | K27 | 🏟️ | Rosenborg 🇳🇴
@@ -541,7 +1336,7 @@ DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261122-aalesund-rosenborg@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261122T160000Z
 DTEND:20261122T174500Z
 SUMMARY:Aalesund 2-2 Rosenborg
@@ -550,7 +1345,7 @@ LOCATION:Color Line Stadion\, Ålesund
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261129-fredrikstad-aalesund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:AALESUND | Eliteserien | K28 | ✈️ | Fredrikstad 🇳🇴
@@ -559,7 +1354,7 @@ DESCRIPTION:Začiatok: 14:30 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261129-fredrikstad-aalesund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261129T133000Z
 DTEND:20261129T151500Z
 SUMMARY:Fredrikstad 4-3 Aalesund
@@ -568,7 +1363,7 @@ LOCATION:Fredrikstad Stadion\, Fredrikstad
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261205-aalesund-bod-glimt-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:AALESUND | Eliteserien | K29 | 🏟️ | Bodø/Glimt 🇳🇴
@@ -577,7 +1372,7 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261205-aalesund-bod-glimt@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Aalesund 1-4 Bodø/Glimt
@@ -586,7 +1381,7 @@ LOCATION:Color Line Stadion\, Ålesund
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261213-sk-brann-aalesund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:AALESUND | Eliteserien | K30 | ✈️ | SK Brann 🇳🇴
@@ -595,7 +1390,7 @@ DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Nórska Eliteserien\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261213-sk-brann-aalesund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261213T160000Z
 DTEND:20261213T174500Z
 SUMMARY:SK Brann 0-2 Aalesund
@@ -604,7 +1399,7 @@ LOCATION:Brann Stadion\, Bergen
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20270307-hamkam-aalesund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:AALESUND | Nórsky pohár | Štvrté kolo | ✈️ | HamKam 🇳
@@ -613,7 +1408,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Nórsky pohár
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20270307-hamkam-aalesund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:HamKam - Aalesund · TBD

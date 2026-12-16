@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Karhulan Pojat · Куп Финска
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220227-karhulan-pojat-japs-47-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220227
+DTEND;VALUE=DATE:20220228
+SUMMARY:KARHULAN POJAT | Куп Финска | Prvo kolo - Grup 4 | 🏟️
+  | JäPS/47 🇫🇮
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Куп Финска\nStadion
+ : Urheiluhalli\, Kotka
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220227-karhulan-pojat-japs-47@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220227T150000Z
+DTEND:20220227T164500Z
+SUMMARY:Karhulan Pojat 0-11 JäPS/47
+DESCRIPTION:Куп Финска
+LOCATION:Urheiluhalli\, Kotka
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230305-karhulan-pojat-lautp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230305
+DTEND;VALUE=DATE:20230306
+SUMMARY:KARHULAN POJAT | Куп Финска | 1. kolo - Grup 6 | 🏟️ |
+  LAUTP 🇫🇮
+DESCRIPTION:Куп Финска\nStadion: Arto Tolsa Areena\, Kotka
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230305-karhulan-pojat-lautp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230305
+DTEND;VALUE=DATE:20230306
+SUMMARY:Karhulan Pojat 0-2 LAUTP
+DESCRIPTION:Куп Финска
+LOCATION:Arto Tolsa Areena\, Kotka
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,121 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dalian Pro · FA Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20200918-shandong-luneng-taishan-dalian-pro-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200918
+DTEND;VALUE=DATE:20200919
+SUMMARY:DALIAN PRO | FA Cup | Prvo kolo | ✈️ | Shandong Luneng Taishan 
+ 🇨🇳
+DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Kineski FA kup\nStadion: Jin
+ zhou Stadium\, Dalian
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20200918-shandong-luneng-taishan-dalian-pro@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200918T120000Z
+DTEND:20200918T134500Z
+SUMMARY:Shandong Luneng Taishan 4-0 Dalian Pro
+DESCRIPTION:Kineski FA kup
+LOCATION:Jinzhou Stadium\, Dalian
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20221118-dalian-pro-zhejiang-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221118
+DTEND;VALUE=DATE:20221119
+SUMMARY:DALIAN PRO | FA Cup | Drugo kolo | 🏟️ | Zhejiang 🇨🇳
+DESCRIPTION:Početak: 08:30 (Europe/Madrid) · Kineski FA kup\nStadion: Dal
+ ian Sports Centre Stadium\, Dalian
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20221118-dalian-pro-zhejiang@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221118T073000Z
+DTEND:20221118T091500Z
+SUMMARY:Dalian Pro 0-1 Zhejiang
+DESCRIPTION:Kineski FA kup
+LOCATION:Dalian Sports Centre Stadium\, Dalian
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230622-yanbian-longding-dalian-pro-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230622
+DTEND;VALUE=DATE:20230623
+SUMMARY:DALIAN PRO | FA Cup | Treće kolo | ✈️ | Yanbian Longding 🇨
+ 🇳
+DESCRIPTION:Početak: 09:30 (Europe/Madrid) · Kineski FA kup\nStadion: Yan
+ ji Nationwide Fitness Centre Stadium\, Yanji
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230622-yanbian-longding-dalian-pro@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230622T073000Z
+DTEND:20230622T091500Z
+SUMMARY:Yanbian Longding 0-2 Dalian Pro
+DESCRIPTION:Kineski FA kup
+LOCATION:Yanji Nationwide Fitness Centre Stadium\, Yanji
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230725-dalian-pro-henan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230725
+DTEND;VALUE=DATE:20230726
+SUMMARY:DALIAN PRO | FA Cup | Četvrto kolo | 🏟️ | Henan 🇨🇳
+DESCRIPTION:Početak: 12:30 (Europe/Madrid) · Kineski FA kup\nStadion: Jin
+ zhou Stadium\, Dalian
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230725-dalian-pro-henan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230725T103000Z
+DTEND:20230725T121500Z
+SUMMARY:Dalian Pro 1-1 Henan
+DESCRIPTION:Kineski FA kup\nDalian Pro won 5–3 on penalties.
+LOCATION:Jinzhou Stadium\, Dalian
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230830-dalian-pro-tianjin-jinmen-tiger-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230830
+DTEND;VALUE=DATE:20230831
+SUMMARY:DALIAN PRO | FA Cup | Četvrtfinala | 🏟️ | Tianjin Jinmen Tige
+ r 🇨🇳
+DESCRIPTION:Početak: 12:30 (Europe/Madrid) · Kineski FA kup\nStadion: Jin
+ zhou Stadium\, Dalian
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230830-dalian-pro-tianjin-jinmen-tiger@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230830T103000Z
+DTEND:20230830T121500Z
+SUMMARY:Dalian Pro 2-0 Tianjin Jinmen Tiger
+DESCRIPTION:Kineski FA kup
+LOCATION:Jinzhou Stadium\, Dalian
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230926-dalian-pro-shandong-taishan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230926
+DTEND;VALUE=DATE:20230927
+SUMMARY:DALIAN PRO | FA Cup | Polufinala | 🏟️ | Shandong Taishan 🇨
+ 🇳
+DESCRIPTION:Početak: 12:30 (Europe/Madrid) · Kineski FA kup\nStadion: Jin
+ zhou Stadium\, Dalian
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230926-dalian-pro-shandong-taishan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230926T103000Z
+DTEND:20230926T121500Z
+SUMMARY:Dalian Pro 0-2 Shandong Taishan
+DESCRIPTION:Kineski FA kup
+LOCATION:Jinzhou Stadium\, Dalian
+END:VEVENT
+END:VCALENDAR

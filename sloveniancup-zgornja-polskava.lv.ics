@@ -1,0 +1,130 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zgornja Polskava · Slovēnijas kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20220824-zgornja-polskava-stojnci-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220824
+DTEND;VALUE=DATE:20220825
+SUMMARY:ZGORNJA POLSKAVA | Slovēnijas kauss | MNZ Ptuj | 🏟️ | Stojnci
+  🇸🇮
+DESCRIPTION:Spēles sākums: 17:30 (Europe/Madrid) · Slovēnijas kauss\nSt
+ adions: Igrišče ob Gradu\, Zgornja Polskava
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220824-zgornja-polskava-stojnci@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220824T153000Z
+DTEND:20220824T171500Z
+SUMMARY:Zgornja Polskava 1-2 Stojnci
+DESCRIPTION:Slovēnijas kauss
+LOCATION:Igrišče ob Gradu\, Zgornja Polskava
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230826-zgornja-polskava-gorisnica-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230826
+DTEND;VALUE=DATE:20230827
+SUMMARY:ZGORNJA POLSKAVA | Slovēnijas kauss | Priekšsacīkšu kārta | 
+ 🏟️ | Gorišnica 🇸🇮
+DESCRIPTION:Slovēnijas kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230826-zgornja-polskava-gorisnica@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230826
+DTEND;VALUE=DATE:20230827
+SUMMARY:Zgornja Polskava 1-1 Gorišnica
+DESCRIPTION:Slovēnijas kauss\nZgornja Polskava won 4–3 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231003-zgornja-polskava-dornava-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231003
+DTEND;VALUE=DATE:20231004
+SUMMARY:ZGORNJA POLSKAVA | Slovēnijas kauss | Pirmā kārta | 🏟️ | Do
+ rnava 🇸🇮
+DESCRIPTION:Slovēnijas kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231003-zgornja-polskava-dornava@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231003
+DTEND;VALUE=DATE:20231004
+SUMMARY:Zgornja Polskava 3-1 Dornava
+DESCRIPTION:Slovēnijas kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231024-zgornja-polskava-videm-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231024
+DTEND;VALUE=DATE:20231025
+SUMMARY:ZGORNJA POLSKAVA | Slovēnijas kauss | Otrā kārta | 🏟️ | Vid
+ em 🇸🇮
+DESCRIPTION:Slovēnijas kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231024-zgornja-polskava-videm@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231024
+DTEND;VALUE=DATE:20231025
+SUMMARY:Zgornja Polskava 0-4 Videm
+DESCRIPTION:Slovēnijas kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240822-zgornja-polskava-slovenja-vas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240822
+DTEND;VALUE=DATE:20240823
+SUMMARY:ZGORNJA POLSKAVA | Slovēnijas kauss | Priekšsacīkšu kārta | 
+ 🏟️ | Slovenja vas 🇸🇮
+DESCRIPTION:Slovēnijas kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240822-zgornja-polskava-slovenja-vas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240822
+DTEND;VALUE=DATE:20240823
+SUMMARY:Zgornja Polskava 4-0 Slovenja vas
+DESCRIPTION:Slovēnijas kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240904-zgornja-polskava-stojnci-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240904
+DTEND;VALUE=DATE:20240905
+SUMMARY:ZGORNJA POLSKAVA | Slovēnijas kauss | Pirmā kārta | 🏟️ | St
+ ojnci 🇸🇮
+DESCRIPTION:Slovēnijas kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240904-zgornja-polskava-stojnci@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240904
+DTEND;VALUE=DATE:20240905
+SUMMARY:Zgornja Polskava 0-1 Stojnci
+DESCRIPTION:Slovēnijas kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250827-zgornja-polskava-rogoznica-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250827
+DTEND;VALUE=DATE:20250828
+SUMMARY:ZGORNJA POLSKAVA | Slovēnijas kauss | MNZ Ptuj | 🏟️ | Rogozni
+ ca 🇸🇮
+DESCRIPTION:Slovēnijas kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250827-zgornja-polskava-rogoznica@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250827
+DTEND;VALUE=DATE:20250828
+SUMMARY:Zgornja Polskava 0-9 Rogoznica
+DESCRIPTION:Slovēnijas kauss
+END:VEVENT
+END:VCALENDAR

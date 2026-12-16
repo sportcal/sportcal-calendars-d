@@ -7,8 +7,59 @@ X-WR-CALNAME:Rae Spordikool · Pohár Estónsko
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:estoniancup-20250611-jk-arsenal-rae-spordikool-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250611
+DTEND;VALUE=DATE:20250612
+SUMMARY:RAE SPORDIKOOL | Pohár Estónsko | Prvé kolo | ✈️ | JK Arsena
+ l 🇪🇪
+DESCRIPTION:Pohár Estónsko
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250611-jk-arsenal-rae-spordikool@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250611
+DTEND;VALUE=DATE:20250612
+SUMMARY:JK Arsenal 2-4 Rae Spordikool
+DESCRIPTION:Pohár Estónsko\nPo predĺžení.
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250802-kohtla-jarve-lootus-rae-spordikool-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250802
+DTEND;VALUE=DATE:20250803
+SUMMARY:RAE SPORDIKOOL | Pohár Estónsko | 1/32 finále | ✈️ | Kohtla-
+ Järve Lootus 🇪🇪
+DESCRIPTION:Pohár Estónsko
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250802-kohtla-jarve-lootus-rae-spordikool@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250802
+DTEND;VALUE=DATE:20250803
+SUMMARY:Kohtla-Järve Lootus 1-10 Rae Spordikool
+DESCRIPTION:Pohár Estónsko
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250827-rae-spordikool-tallinn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250827
+DTEND;VALUE=DATE:20250828
+SUMMARY:RAE SPORDIKOOL | Pohár Estónsko | Šestnásťfinále | 🏟️ | 
+ Tallinn 🇪🇪
+DESCRIPTION:Pohár Estónsko
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250827-rae-spordikool-tallinn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250827
+DTEND;VALUE=DATE:20250828
+SUMMARY:Rae Spordikool 0-9 Tallinn
+DESCRIPTION:Pohár Estónsko
+END:VEVENT
+BEGIN:VEVENT
 UID:estoniancup-20260723-harju-rae-spordikool-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260723
 DTEND;VALUE=DATE:20260724
 SUMMARY:RAE SPORDIKOOL | Pohár Estónsko | 1/32 finále | ✈️ | Harju 
@@ -17,7 +68,7 @@ DESCRIPTION:Pohár Estónsko\nŠtadión: Laagri kunstmurustaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260723-harju-rae-spordikool@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260723
 DTEND;VALUE=DATE:20260724
 SUMMARY:Harju 8-0 Rae Spordikool

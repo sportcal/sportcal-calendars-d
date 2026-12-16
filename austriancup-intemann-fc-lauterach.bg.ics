@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Intemann FC Lauterach · Купа на Австрия
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20210716-intemann-fc-lauterach-st-polten-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210716
+DTEND;VALUE=DATE:20210717
+SUMMARY:INTEMANN FC LAUTERACH | Купа на Австрия | Първи 
+ кръг | 🏟️ | St. Pölten 🇦🇹
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Купа на Австр
+ ия\nСтадион: Sportanlage Ried
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20210716-intemann-fc-lauterach-st-polten@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210716T150000Z
+DTEND:20210716T164500Z
+SUMMARY:Intemann FC Lauterach 0-5 St. Pölten
+DESCRIPTION:Купа на Австрия
+LOCATION:Sportanlage Ried
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250725-intemann-fc-lauterach-sc-schwaz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250725
+DTEND;VALUE=DATE:20250726
+SUMMARY:INTEMANN FC LAUTERACH | Купа на Австрия | Първи 
+ кръг | 🏟️ | SC Schwaz 🇦🇹
+DESCRIPTION:Купа на Австрия\nСтадион: Bruno Pezzey Stad
+ ium\, Lauterach
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250725-intemann-fc-lauterach-sc-schwaz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250725
+DTEND;VALUE=DATE:20250726
+SUMMARY:Intemann FC Lauterach 0-5 SC Schwaz
+DESCRIPTION:Купа на Австрия
+LOCATION:Bruno Pezzey Stadium\, Lauterach
+END:VEVENT
+END:VCALENDAR

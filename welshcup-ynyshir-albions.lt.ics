@@ -7,8 +7,115 @@ X-WR-CALNAME:Ynyshir Albions · Wales taurė
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:welshcup-20210709-blaenrhondda-ynyshir-albions-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210709
+DTEND;VALUE=DATE:20210710
+SUMMARY:YNYSHIR ALBIONS | Wales taurė | South | ✈️ | Blaenrhondda 🇬
+ 🇧
+DESCRIPTION:Wales taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210709-blaenrhondda-ynyshir-albions@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210709
+DTEND;VALUE=DATE:20210710
+SUMMARY:Blaenrhondda 0-4 Ynyshir Albions
+DESCRIPTION:Wales taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210723-ynyshir-albions-cwmbach-royal-stars-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210723
+DTEND;VALUE=DATE:20210724
+SUMMARY:YNYSHIR ALBIONS | Wales taurė | South | 🏟️ | Cwmbach Royal St
+ ars 🇬🇧
+DESCRIPTION:Wales taurė\nStadionas: The Oval
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210723-ynyshir-albions-cwmbach-royal-stars@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210723
+DTEND;VALUE=DATE:20210724
+SUMMARY:Ynyshir Albions 2-0 Cwmbach Royal Stars
+DESCRIPTION:Wales taurė
+LOCATION:The Oval
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210814-aberaeron-ynyshir-albions-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210814
+DTEND;VALUE=DATE:20210815
+SUMMARY:YNYSHIR ALBIONS | Wales taurė | Southern | ✈️ | Aberaeron 🇬
+ 🇧
+DESCRIPTION:Wales taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210814-aberaeron-ynyshir-albions@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210814
+DTEND;VALUE=DATE:20210815
+SUMMARY:Aberaeron 1-3 Ynyshir Albions
+DESCRIPTION:Wales taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210904-penrhyncoch-ynyshir-albions-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210904
+DTEND;VALUE=DATE:20210905
+SUMMARY:YNYSHIR ALBIONS | Wales taurė | Southern | ✈️ | Penrhyncoch 
+ 🇬🇧
+DESCRIPTION:Wales taurė\nStadionas: Cae BakerPenrhyn-coch
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210904-penrhyncoch-ynyshir-albions@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210904
+DTEND;VALUE=DATE:20210905
+SUMMARY:Penrhyncoch 4-1 Ynyshir Albions
+DESCRIPTION:Wales taurė
+LOCATION:Cae BakerPenrhyn-coch
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20220916-penydarren-bgc-ynyshir-albions-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220916
+DTEND;VALUE=DATE:20220917
+SUMMARY:YNYSHIR ALBIONS | Wales taurė | South | ✈️ | Penydarren BGC 
+ 🇬🇧
+DESCRIPTION:Rungtynių pradžia: 20:30 (Europe/Madrid) · Wales taurė\nSta
+ dionas: The Bont Playing Fields\, Penydarren
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20220916-penydarren-bgc-ynyshir-albions@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220916T183000Z
+DTEND:20220916T201500Z
+SUMMARY:Penydarren BGC 4-0 Ynyshir Albions
+DESCRIPTION:Wales taurė
+LOCATION:The Bont Playing Fields\, Penydarren
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230819-pontyclun-ynyshir-albions-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230819
+DTEND;VALUE=DATE:20230820
+SUMMARY:YNYSHIR ALBIONS | Wales taurė | South West | ✈️ | Pontyclun 
+ 🇬🇧
+DESCRIPTION:Wales taurė\nStadionas: Ivor Park\, Pontyclun
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230819-pontyclun-ynyshir-albions@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230819
+DTEND;VALUE=DATE:20230820
+SUMMARY:Pontyclun 1-1 Ynyshir Albions
+DESCRIPTION:Wales taurė\nPontyclun won 4–2 on penalties.
+LOCATION:Ivor Park\, Pontyclun
+END:VEVENT
+BEGIN:VEVENT
 UID:welshcup-20260919-ynyshir-albions-pontypridd-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:YNYSHIR ALBIONS | Wales taurė | Pirmasis etapas | 🏟️ | Pontyp
@@ -17,7 +124,7 @@ DESCRIPTION:Wales taurė\nStadionas: The Oval
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260919-ynyshir-albions-pontypridd-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Ynyshir Albions 2-1 Pontypridd United
@@ -26,7 +133,7 @@ LOCATION:The Oval
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261016-cardiff-met-ynyshir-albions-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:YNYSHIR ALBIONS | Wales taurė | Antrasis etapas | ✈️ | Cardiff
@@ -35,7 +142,7 @@ DESCRIPTION:Wales taurė\nStadionas: Cyncoed Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261016-cardiff-met-ynyshir-albions@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:Cardiff Met 4-0 Ynyshir Albions

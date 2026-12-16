@@ -7,8 +7,139 @@ X-WR-CALNAME:Salthill Devon · Iirimaa karikas
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:faicup-20110603-salthill-devon-sheriff-y-c-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110603
+DTEND;VALUE=DATE:20110604
+SUMMARY:SALTHILL DEVON | Iirimaa karikas | Kolmas ring | 🏟️ | Sheriff 
+ Y.C. 🇮🇪
+DESCRIPTION:Iirimaa karikas\nStaadion: Drom Clubhouse
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110603-salthill-devon-sheriff-y-c@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110603
+DTEND;VALUE=DATE:20110604
+SUMMARY:Salthill Devon 1-2 Sheriff Y.C.
+DESCRIPTION:Iirimaa karikas
+LOCATION:Drom Clubhouse
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130531-salthill-devon-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130531
+DTEND;VALUE=DATE:20130601
+SUMMARY:SALTHILL DEVON | Iirimaa karikas | Teine ring | 🏟️ | Shamrock 
+ Rovers 🇮🇪
+DESCRIPTION:Mängu algus: 20:45 (Europe/Madrid) · Iirimaa karikas\nStaadio
+ n: Eamonn Deacy Park\, Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130531-salthill-devon-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130531T184500Z
+DTEND:20130531T203000Z
+SUMMARY:Salthill Devon 0-2 Shamrock Rovers
+DESCRIPTION:Iirimaa karikas
+LOCATION:Eamonn Deacy Park\, Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220508-liffey-wanderers-salthill-devon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220508
+DTEND;VALUE=DATE:20220509
+SUMMARY:SALTHILL DEVON | Iirimaa karikas | Eelring | ✈️ | Liffey Wander
+ ers 🇮🇪
+DESCRIPTION:Iirimaa karikas\nStaadion: Irishtown Stadium\, Dublin\, Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220508-liffey-wanderers-salthill-devon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220508
+DTEND;VALUE=DATE:20220509
+SUMMARY:Liffey Wanderers 0-1 Salthill Devon
+DESCRIPTION:Iirimaa karikas
+LOCATION:Irishtown Stadium\, Dublin\, Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220731-salthill-devon-malahide-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220731
+DTEND;VALUE=DATE:20220801
+SUMMARY:SALTHILL DEVON | Iirimaa karikas | Esimene ring | 🏟️ | Malahid
+ e United 🇮🇪
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Iirimaa karikas\nStaadio
+ n: Drom Soccer Park\, Drom East\, County Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220731-salthill-devon-malahide-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220731T130000Z
+DTEND:20220731T144500Z
+SUMMARY:Salthill Devon 2-2 Malahide United
+DESCRIPTION:Iirimaa karikas\nMalahide United won 6–5 on penalties.
+LOCATION:Drom Soccer Park\, Drom East\, County Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250518-salthill-devon-liffey-wanderers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250518
+DTEND;VALUE=DATE:20250519
+SUMMARY:SALTHILL DEVON | Iirimaa karikas | Esimene ring | 🏟️ | Liffey 
+ Wanderers 🇮🇪
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Iirimaa karikas\nStaadio
+ n: Drom Soccer Park\, Salthill\, County Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250518-salthill-devon-liffey-wanderers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250518T130000Z
+DTEND:20250518T144500Z
+SUMMARY:Salthill Devon 2-1 Liffey Wanderers
+DESCRIPTION:Iirimaa karikas
+LOCATION:Drom Soccer Park\, Salthill\, County Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250719-salthill-devon-st-michael-s-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250719
+DTEND;VALUE=DATE:20250720
+SUMMARY:SALTHILL DEVON | Iirimaa karikas | Teine ring | 🏟️ | St Michae
+ l's 🇮🇪
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Iirimaa karikas\nStaadio
+ n: Drom Soccer Park\, Salthill\, County Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250719-salthill-devon-st-michael-s@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250719T130000Z
+DTEND:20250719T144500Z
+SUMMARY:Salthill Devon 1-0 St Michael's
+DESCRIPTION:Iirimaa karikas
+LOCATION:Drom Soccer Park\, Salthill\, County Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250815-salthill-devon-galway-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250815
+DTEND;VALUE=DATE:20250816
+SUMMARY:SALTHILL DEVON | Iirimaa karikas | Kolmas ring | 🏟️ | Galway U
+ nited 🇮🇪
+DESCRIPTION:Mängu algus: 20:45 (Europe/Madrid) · Iirimaa karikas\nStaadio
+ n: Eamonn Deacy Park\, Galway\, County Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250815-salthill-devon-galway-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250815T184500Z
+DTEND:20250815T203000Z
+SUMMARY:Salthill Devon 0-4 Galway United
+DESCRIPTION:Iirimaa karikas
+LOCATION:Eamonn Deacy Park\, Galway\, County Galway
+END:VEVENT
+BEGIN:VEVENT
 UID:faicup-20260523-crumlin-united-salthill-devon-dia@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:SALTHILL DEVON | Iirimaa karikas | Esimene ring | ✈️ | Crumlin 
@@ -18,7 +149,7 @@ DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Iirimaa karikas\nStaadio
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260523-crumlin-united-salthill-devon@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260523T160000Z
 DTEND:20260523T174500Z
 SUMMARY:Crumlin United 4-0 Salthill Devon

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KY-Sport · Corn an Fhionlainn
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20170807-ky-sport-aifk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170807
+DTEND;VALUE=DATE:20170808
+SUMMARY:KY-SPORT | Corn an Fhionlainn | Céad babhta | 🏟️ | ÅIFK 🇫
+ 🇮
+DESCRIPTION:Tús an chluiche: 19:15 (Europe/Madrid) · Corn an Fhionlainn\n
+ Staid: Yläkenttä KHT\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170807-ky-sport-aifk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170807T171500Z
+DTEND:20170807T190000Z
+SUMMARY:KY-Sport 2-3 ÅIFK
+DESCRIPTION:Corn an Fhionlainn
+LOCATION:Yläkenttä KHT\, Turku
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oxford City · Купа на Англия за жени
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20251026-oxford-city-sherborne-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:OXFORD CITY | Купа на Англия за жени | First roun
+ d proper | 🏟️ | Sherborne Town 🇬🇧
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа на Англи
+ я за жени\nСтадион: The MGroup Stadium\, Oxford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-oxford-city-sherborne-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:Oxford City 4-2 Sherborne Town
+DESCRIPTION:Купа на Англия за жени
+LOCATION:The MGroup Stadium\, Oxford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251123-oxford-city-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251123
+DTEND;VALUE=DATE:20251124
+SUMMARY:OXFORD CITY | Купа на Англия за жени | Second rou
+ nd proper | 🏟️ | Swindon Town 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Англи
+ я за жени\nСтадион: Court Place Farm\, Oxford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251123-oxford-city-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251123T150000Z
+DTEND:20251123T164500Z
+SUMMARY:Oxford City 0-3 Swindon Town
+DESCRIPTION:Купа на Англия за жени
+LOCATION:Court Place Farm\, Oxford
+END:VEVENT
+END:VCALENDAR

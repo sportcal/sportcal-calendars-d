@@ -5,11 +5,738 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Shelbourne · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Conference League\, FAI Cup\, LOI Prem
- ier.
-X-SPORTCAL-COMBINED:conference,faicup,irelandprem
+ ier\, President's Cup.
+X-SPORTCAL-COMBINED:conference,faicup,irelandprem,presidentscup
+BEGIN:VEVENT
+UID:faicup-20110605-greystones-shelbourne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110605
+DTEND;VALUE=DATE:20110606
+SUMMARY:SHELBOURNE | Airija taurė | Trečiasis etapas | ✈️ | Greystone
+ s 🇮🇪
+DESCRIPTION:Airija taurė\nStadionas: Archfield
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110605-greystones-shelbourne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110605
+DTEND;VALUE=DATE:20110606
+SUMMARY:Greystones 1-3 Shelbourne
+DESCRIPTION:Airija taurė
+LOCATION:Archfield
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110826-sheriff-y-c-shelbourne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110826
+DTEND;VALUE=DATE:20110827
+SUMMARY:SHELBOURNE | Airija taurė | Ketvirtasis etapas | ✈️ | Sheriff 
+ Y.C. 🇮🇪
+DESCRIPTION:Airija taurė\nStadionas: Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110826-sheriff-y-c-shelbourne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110826
+DTEND;VALUE=DATE:20110827
+SUMMARY:Sheriff Y.C. 0-3 Shelbourne
+DESCRIPTION:Airija taurė
+LOCATION:Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20111003-shelbourne-limerick-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111003
+DTEND;VALUE=DATE:20111004
+SUMMARY:SHELBOURNE | Airija taurė | Ketvirtfinaliai | 🏟️ | Limerick 
+ 🇮🇪
+DESCRIPTION:Airija taurė\nStadionas: Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20111003-shelbourne-limerick@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111003
+DTEND;VALUE=DATE:20111004
+SUMMARY:Shelbourne 4-3 Limerick
+DESCRIPTION:Airija taurė
+LOCATION:Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20111014-shelbourne-st-patrick-s-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111014
+DTEND;VALUE=DATE:20111015
+SUMMARY:SHELBOURNE | Airija taurė | Pusfinaliai | 🏟️ | St Patrick's A
+ thletic 🇮🇪
+DESCRIPTION:Airija taurė\nStadionas: Tolka Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20111014-shelbourne-st-patrick-s-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111014
+DTEND;VALUE=DATE:20111015
+SUMMARY:Shelbourne 1-1 St Patrick's Athletic
+DESCRIPTION:Airija taurė
+LOCATION:Tolka Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20111017-st-patrick-s-athletic-shelbourne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111017
+DTEND;VALUE=DATE:20111018
+SUMMARY:SHELBOURNE | Airija taurė | Pusfinaliai | ✈️ | St Patrick's At
+ hletic 🇮🇪
+DESCRIPTION:Airija taurė\nStadionas: Richmond Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20111017-st-patrick-s-athletic-shelbourne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111017
+DTEND;VALUE=DATE:20111018
+SUMMARY:St Patrick's Athletic 1-3 Shelbourne
+DESCRIPTION:Airija taurė
+LOCATION:Richmond Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20111106-shelbourne-sligo-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111106
+DTEND;VALUE=DATE:20111107
+SUMMARY:SHELBOURNE | Airija taurė | Finalas | 🏟️ | Sligo Rovers 🇮
+ 🇪
+DESCRIPTION:Rungtynių pradžia: 16:30 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Aviva Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20111106-shelbourne-sligo-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111106T153000Z
+DTEND:20111106T171500Z
+SUMMARY:Shelbourne 1-1 Sligo Rovers
+DESCRIPTION:Airija taurė\nSligo Rovers won 4–1 on penalties.
+LOCATION:Aviva Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120525-bray-wanderers-shelbourne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120525
+DTEND;VALUE=DATE:20120526
+SUMMARY:SHELBOURNE | Airija taurė | Antrasis etapas | ✈️ | Bray Wander
+ ers 🇮🇪
+DESCRIPTION:Airija taurė\nStadionas: Carlisle Grounds
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120525-bray-wanderers-shelbourne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120525
+DTEND;VALUE=DATE:20120526
+SUMMARY:Bray Wanderers 1-1 Shelbourne
+DESCRIPTION:Airija taurė
+LOCATION:Carlisle Grounds
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120528-shelbourne-bray-wanderers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120528
+DTEND;VALUE=DATE:20120529
+SUMMARY:SHELBOURNE | Airija taurė | Second round Replays | 🏟️ | Bray 
+ Wanderers 🇮🇪
+DESCRIPTION:Airija taurė\nStadionas: Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120528-shelbourne-bray-wanderers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120528
+DTEND;VALUE=DATE:20120529
+SUMMARY:Shelbourne 1-0 Bray Wanderers
+DESCRIPTION:Airija taurė
+LOCATION:Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120824-shelbourne-cherry-orchard-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120824
+DTEND;VALUE=DATE:20120825
+SUMMARY:SHELBOURNE | Airija taurė | Trečiasis etapas | 🏟️ | Cherry O
+ rchard 🇮🇪
+DESCRIPTION:Airija taurė\nStadionas: Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120824-shelbourne-cherry-orchard@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120824
+DTEND;VALUE=DATE:20120825
+SUMMARY:Shelbourne 3-2 Cherry Orchard
+DESCRIPTION:Airija taurė
+LOCATION:Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120914-shelbourne-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120914
+DTEND;VALUE=DATE:20120915
+SUMMARY:SHELBOURNE | Airija taurė | Ketvirtfinaliai | 🏟️ | Shamrock R
+ overs 🇮🇪
+DESCRIPTION:Airija taurė\nStadionas: Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120914-shelbourne-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120914
+DTEND;VALUE=DATE:20120915
+SUMMARY:Shelbourne 2-1 Shamrock Rovers
+DESCRIPTION:Airija taurė
+LOCATION:Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20121007-derry-city-shelbourne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121007
+DTEND;VALUE=DATE:20121008
+SUMMARY:SHELBOURNE | Airija taurė | Pusfinaliai | ✈️ | Derry City 🇮
+ 🇪
+DESCRIPTION:Airija taurė\nStadionas: Brandywell Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20121007-derry-city-shelbourne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121007
+DTEND;VALUE=DATE:20121008
+SUMMARY:Derry City 1-1 Shelbourne
+DESCRIPTION:Airija taurė
+LOCATION:Brandywell Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20121010-shelbourne-derry-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121010
+DTEND;VALUE=DATE:20121011
+SUMMARY:SHELBOURNE | Airija taurė | Semi-finals replays | 🏟️ | Derry 
+ City 🇮🇪
+DESCRIPTION:Airija taurė\nStadionas: Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20121010-shelbourne-derry-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121010
+DTEND;VALUE=DATE:20121011
+SUMMARY:Shelbourne 0-3 Derry City
+DESCRIPTION:Airija taurė
+LOCATION:Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130531-shelbourne-bandon-a-f-c-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130531
+DTEND;VALUE=DATE:20130601
+SUMMARY:SHELBOURNE | Airija taurė | Antrasis etapas | 🏟️ | Bandon A.F
+ .C. 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Tolka Park\, Drumcondra
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130531-shelbourne-bandon-a-f-c@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130531T190000Z
+DTEND:20130531T204500Z
+SUMMARY:Shelbourne 3-0 Bandon A.F.C.
+DESCRIPTION:Airija taurė
+LOCATION:Tolka Park\, Drumcondra
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130823-shelbourne-college-corinthians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130823
+DTEND;VALUE=DATE:20130824
+SUMMARY:SHELBOURNE | Airija taurė | Trečiasis etapas | 🏟️ | College 
+ Corinthians 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Tolka Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130823-shelbourne-college-corinthians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130823T190000Z
+DTEND:20130823T204500Z
+SUMMARY:Shelbourne 1-0 College Corinthians
+DESCRIPTION:Airija taurė
+LOCATION:Tolka Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130913-shelbourne-dundalk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130913
+DTEND;VALUE=DATE:20130914
+SUMMARY:SHELBOURNE | Airija taurė | Ketvirtfinaliai | 🏟️ | Dundalk 
+ 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Tolka Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130913-shelbourne-dundalk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130913T190000Z
+DTEND:20130913T204500Z
+SUMMARY:Shelbourne 1-5 Dundalk
+DESCRIPTION:Airija taurė
+LOCATION:Tolka Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20140822-st-patrick-s-athletic-shelbourne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140822
+DTEND;VALUE=DATE:20140823
+SUMMARY:SHELBOURNE | Airija taurė | Trečiasis etapas | ✈️ | St Patric
+ k's Athletic 🇮🇪
+DESCRIPTION:Airija taurė\nStadionas: Richmond Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20140822-st-patrick-s-athletic-shelbourne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140822
+DTEND;VALUE=DATE:20140823
+SUMMARY:St Patrick's Athletic 1-1 Shelbourne
+DESCRIPTION:Airija taurė
+LOCATION:Richmond Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20140901-shelbourne-st-patrick-s-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140901
+DTEND;VALUE=DATE:20140902
+SUMMARY:SHELBOURNE | Airija taurė | Replays | 🏟️ | St Patrick's Athle
+ tic 🇮🇪
+DESCRIPTION:Airija taurė\nStadionas: Tolka Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20140901-shelbourne-st-patrick-s-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140901
+DTEND;VALUE=DATE:20140902
+SUMMARY:Shelbourne 0-1 St Patrick's Athletic
+DESCRIPTION:Airija taurė
+LOCATION:Tolka Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150606-shelbourne-waterford-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150606
+DTEND;VALUE=DATE:20150607
+SUMMARY:SHELBOURNE | Airija taurė | Antrasis etapas | 🏟️ | Waterford 
+ United 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150606-shelbourne-waterford-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150606T190000Z
+DTEND:20150606T204500Z
+SUMMARY:Shelbourne 1-0 Waterford United
+DESCRIPTION:Airija taurė
+LOCATION:Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170520-dundalk-shelbourne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170520
+DTEND;VALUE=DATE:20170521
+SUMMARY:SHELBOURNE | Airija taurė | Antrasis etapas | ✈️ | Dundalk 
+ 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Oriel Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170520-dundalk-shelbourne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170520T184500Z
+DTEND:20170520T203000Z
+SUMMARY:Dundalk 2-0 Shelbourne
+DESCRIPTION:Airija taurė
+LOCATION:Oriel Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170811-waterford-shelbourne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170811
+DTEND;VALUE=DATE:20170812
+SUMMARY:SHELBOURNE | Airija taurė | Pirmasis etapas | ✈️ | Waterford 
+ 🇮🇪
+DESCRIPTION:Airija taurė\nStadionas: Waterford Regional Sports Centre\, Wa
+ terford
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170811-waterford-shelbourne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170811
+DTEND;VALUE=DATE:20170812
+SUMMARY:Waterford 0-3 Shelbourne
+DESCRIPTION:Airija taurė
+LOCATION:Waterford Regional Sports Centre\, Waterford
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170825-shelbourne-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170825
+DTEND;VALUE=DATE:20170826
+SUMMARY:SHELBOURNE | Airija taurė | Antrasis etapas | 🏟️ | Shamrock R
+ overs 🇮🇪
+DESCRIPTION:Airija taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170825-shelbourne-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170825
+DTEND;VALUE=DATE:20170826
+SUMMARY:Shelbourne 0-3 Shamrock Rovers
+DESCRIPTION:Airija taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180810-shelbourne-athlone-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180810
+DTEND;VALUE=DATE:20180811
+SUMMARY:SHELBOURNE | Airija taurė | Pirmasis etapas | 🏟️ | Athlone To
+ wn 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Tolka Park\, Drumcondra
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180810-shelbourne-athlone-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180810T184500Z
+DTEND:20180810T203000Z
+SUMMARY:Shelbourne 4-0 Athlone Town
+DESCRIPTION:Airija taurė
+LOCATION:Tolka Park\, Drumcondra
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180825-longford-town-shelbourne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180825
+DTEND;VALUE=DATE:20180826
+SUMMARY:SHELBOURNE | Airija taurė | Antrasis etapas | ✈️ | Longford To
+ wn 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 20:30 (Europe/Madrid) · Airija taurė\nSt
+ adionas: City Calling Stadium\, Longford
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180825-longford-town-shelbourne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180825T183000Z
+DTEND:20180825T201500Z
+SUMMARY:Longford Town 2-0 Shelbourne
+DESCRIPTION:Airija taurė
+LOCATION:City Calling Stadium\, Longford
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190809-bohemians-shelbourne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190809
+DTEND;VALUE=DATE:20190810
+SUMMARY:SHELBOURNE | Airija taurė | Pirmasis etapas | ✈️ | Bohemians 
+ 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Dalymount Park\, Phibsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190809-bohemians-shelbourne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190809T184500Z
+DTEND:20190809T203000Z
+SUMMARY:Bohemians 3-2 Shelbourne
+DESCRIPTION:Airija taurė
+LOCATION:Dalymount Park\, Phibsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20200828-galway-united-shelbourne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200828
+DTEND;VALUE=DATE:20200829
+SUMMARY:SHELBOURNE | Airija taurė | Antrasis etapas | ✈️ | Galway Unit
+ ed 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 21:45 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Eamonn Deacy Park\, Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20200828-galway-united-shelbourne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200828T194500Z
+DTEND:20200828T213000Z
+SUMMARY:Galway United 2-5 Shelbourne
+DESCRIPTION:Airija taurė
+LOCATION:Eamonn Deacy Park\, Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20201031-athlone-town-shelbourne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201031
+DTEND;VALUE=DATE:20201101
+SUMMARY:SHELBOURNE | Airija taurė | Ketvirtfinaliai | ✈️ | Athlone Tow
+ n 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Athlone Town Stadium\, Athlone
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20201031-athlone-town-shelbourne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201031T150000Z
+DTEND:20201031T164500Z
+SUMMARY:Athlone Town 4-1 Shelbourne
+DESCRIPTION:Airija taurė
+LOCATION:Athlone Town Stadium\, Athlone
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20210723-ucd-shelbourne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210723
+DTEND;VALUE=DATE:20210724
+SUMMARY:SHELBOURNE | Airija taurė | Pirmasis etapas | ✈️ | UCD 🇮
+ 🇪
+DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · Airija taurė\nSt
+ adionas: UCD Bowl\, Belfield\, Dublin 4
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20210723-ucd-shelbourne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210723T184500Z
+DTEND:20210723T203000Z
+SUMMARY:UCD 2-0 Shelbourne
+DESCRIPTION:Airija taurė
+LOCATION:UCD Bowl\, Belfield\, Dublin 4
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220729-bray-wanderers-shelbourne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220729
+DTEND;VALUE=DATE:20220730
+SUMMARY:SHELBOURNE | Airija taurė | Pirmasis etapas | ✈️ | Bray Wander
+ ers 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Carlisle Grounds\, Bray\, County Wicklow
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220729-bray-wanderers-shelbourne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220729T184500Z
+DTEND:20220729T203000Z
+SUMMARY:Bray Wanderers 0-3 Shelbourne
+DESCRIPTION:Airija taurė
+LOCATION:Carlisle Grounds\, Bray\, County Wicklow
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220826-bonagee-united-shelbourne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220826
+DTEND;VALUE=DATE:20220827
+SUMMARY:SHELBOURNE | Airija taurė | Antrasis etapas | ✈️ | Bonagee Uni
+ ted 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Dry Arch Park\, Letterkenny\, County Donegal
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220826-bonagee-united-shelbourne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220826T190000Z
+DTEND:20220826T204500Z
+SUMMARY:Bonagee United 0-4 Shelbourne
+DESCRIPTION:Airija taurė
+LOCATION:Dry Arch Park\, Letterkenny\, County Donegal
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220918-shelbourne-bohemians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220918
+DTEND;VALUE=DATE:20220919
+SUMMARY:SHELBOURNE | Airija taurė | Quarter-final | 🏟️ | Bohemians 
+ 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 15:00 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Tolka Park\, Drumcondra\, Dublin 3
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220918-shelbourne-bohemians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220918T130000Z
+DTEND:20220918T144500Z
+SUMMARY:Shelbourne 3-0 Bohemians
+DESCRIPTION:Airija taurė
+LOCATION:Tolka Park\, Drumcondra\, Dublin 3
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20221016-waterford-shelbourne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221016
+DTEND;VALUE=DATE:20221017
+SUMMARY:SHELBOURNE | Airija taurė | Semi-final | ✈️ | Waterford 🇮
+ 🇪
+DESCRIPTION:Rungtynių pradžia: 17:45 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Waterford Regional Sports Centre\, Waterford City\, County Waterf
+ ord
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20221016-waterford-shelbourne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221016T154500Z
+DTEND:20221016T173000Z
+SUMMARY:Waterford 0-1 Shelbourne
+DESCRIPTION:Airija taurė
+LOCATION:Waterford Regional Sports Centre\, Waterford City\, County Waterfo
+ rd
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20221113-derry-city-shelbourne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:SHELBOURNE | Airija taurė | Finalas | ✈️ | Derry City 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Aviva Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20221113-derry-city-shelbourne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221113T150000Z
+DTEND:20221113T164500Z
+SUMMARY:Derry City 4-0 Shelbourne
+DESCRIPTION:Airija taurė
+LOCATION:Aviva Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230721-bohemians-shelbourne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230721
+DTEND;VALUE=DATE:20230722
+SUMMARY:SHELBOURNE | Airija taurė | Pirmasis etapas | ✈️ | Bohemians 
+ 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Dalymount Park\, Phibsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230721-bohemians-shelbourne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230721T184500Z
+DTEND:20230721T203000Z
+SUMMARY:Bohemians 1-0 Shelbourne
+DESCRIPTION:Airija taurė
+LOCATION:Dalymount Park\, Phibsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240721-bray-wanderers-shelbourne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240721
+DTEND;VALUE=DATE:20240722
+SUMMARY:SHELBOURNE | Airija taurė | Antrasis etapas | ✈️ | Bray Wander
+ ers 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Carlisle Grounds\, Bray\, County Wicklow
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240721-bray-wanderers-shelbourne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240721T140000Z
+DTEND:20240721T154500Z
+SUMMARY:Bray Wanderers 0-1 Shelbourne
+DESCRIPTION:Airija taurė
+LOCATION:Carlisle Grounds\, Bray\, County Wicklow
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240816-shelbourne-galway-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240816
+DTEND;VALUE=DATE:20240817
+SUMMARY:SHELBOURNE | Airija taurė | Trečiasis etapas | 🏟️ | Galway U
+ nited 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Tolka Park\, Drumcondra\, County Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240816-shelbourne-galway-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240816T184500Z
+DTEND:20240816T203000Z
+SUMMARY:Shelbourne 1-1 Galway United
+DESCRIPTION:Airija taurė\nShelbourne won 5–3 on penalties.
+LOCATION:Tolka Park\, Drumcondra\, County Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240914-derry-city-shelbourne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240914
+DTEND;VALUE=DATE:20240915
+SUMMARY:SHELBOURNE | Airija taurė | Ketvirtfinaliai | ✈️ | Derry City 
+ 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 18:45 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Brandywell Stadium\, Derry\, Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240914-derry-city-shelbourne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240914T164500Z
+DTEND:20240914T183000Z
+SUMMARY:Derry City 2-0 Shelbourne
+DESCRIPTION:Airija taurė
+LOCATION:Brandywell Stadium\, Derry\, Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:presidentscup-20250207-shelbourne-drogheda-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250207
+DTEND;VALUE=DATE:20250208
+SUMMARY:SHELBOURNE | Airija supertaurė | Details | 🏟️ | Drogheda Unit
+ ed 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · Airija supertaur
+ ė\nStadionas: Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:presidentscup-20250207-shelbourne-drogheda-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250207T194500Z
+DTEND:20250207T213000Z
+SUMMARY:Shelbourne 2-0 Drogheda United
+DESCRIPTION:Airija supertaurė
+LOCATION:Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250719-fairview-rangers-shelbourne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250719
+DTEND;VALUE=DATE:20250720
+SUMMARY:SHELBOURNE | Airija taurė | Antrasis etapas | ✈️ | Fairview Ra
+ ngers 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 19:00 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Singland Park\, Garryowen\, County Limerick
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250719-fairview-rangers-shelbourne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250719T170000Z
+DTEND:20250719T184500Z
+SUMMARY:Fairview Rangers 0-4 Shelbourne
+DESCRIPTION:Airija taurė
+LOCATION:Singland Park\, Garryowen\, County Limerick
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250817-st-patrick-s-athletic-shelbourne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250817
+DTEND;VALUE=DATE:20250818
+SUMMARY:SHELBOURNE | Airija taurė | Trečiasis etapas | ✈️ | St Patric
+ k's Athletic 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Richmond Park\, Inchicore\, Dublin 8
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250817-st-patrick-s-athletic-shelbourne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250817T160000Z
+DTEND:20250817T174500Z
+SUMMARY:St Patrick's Athletic 2-0 Shelbourne
+DESCRIPTION:Airija taurė
+LOCATION:Richmond Park\, Inchicore\, Dublin 8
+END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251002-shelbourne-hacken-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251002
 DTEND;VALUE=DATE:20251003
 SUMMARY:SHELBOURNE | Konferencijų lyga | T1 | 🏟️ | Häcken
@@ -18,7 +745,7 @@ DESCRIPTION:Rungtynių pradžia: 22:00 (Europe/Madrid) · UEFA Konferencij
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251002-shelbourne-hacken@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251002T200000Z
 DTEND:20251002T214500Z
 SUMMARY:Shelbourne 0-0 Häcken
@@ -27,7 +754,7 @@ LOCATION:Tallaght Stadium\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251023-shkendija-shelbourne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251023
 DTEND;VALUE=DATE:20251024
 SUMMARY:SHELBOURNE | Konferencijų lyga | T2 | ✈️ | Shkëndija
@@ -36,7 +763,7 @@ DESCRIPTION:Rungtynių pradžia: 18:45 (Europe/Madrid) · UEFA Konferencij
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251023-shkendija-shelbourne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251023T164500Z
 DTEND:20251023T183000Z
 SUMMARY:Shkëndija 1-0 Shelbourne
@@ -45,7 +772,7 @@ LOCATION:Toše Proeski Arena\, Skopje
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251106-shelbourne-drita-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251106
 DTEND;VALUE=DATE:20251107
 SUMMARY:SHELBOURNE | Konferencijų lyga | T3 | 🏟️ | Drita
@@ -54,7 +781,7 @@ DESCRIPTION:Rungtynių pradžia: 22:00 (Europe/Madrid) · UEFA Konferencij
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251106-shelbourne-drita@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251106T210000Z
 DTEND:20251106T224500Z
 SUMMARY:Shelbourne 0-1 Drita
@@ -63,7 +790,7 @@ LOCATION:Tallaght Stadium\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251127-az-shelbourne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251127
 DTEND;VALUE=DATE:20251128
 SUMMARY:SHELBOURNE | Konferencijų lyga | T4 | ✈️ | AZ 🇳🇱
@@ -72,7 +799,7 @@ DESCRIPTION:Rungtynių pradžia: 18:45 (Europe/Madrid) · UEFA Konferencij
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251127-az-shelbourne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251127T174500Z
 DTEND:20251127T193000Z
 SUMMARY:AZ 2-0 Shelbourne
@@ -81,7 +808,7 @@ LOCATION:AFAS Stadion\, Alkmaar
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251211-shelbourne-crystal-palace-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251211
 DTEND;VALUE=DATE:20251212
 SUMMARY:SHELBOURNE | Konferencijų lyga | T5 | 🏟️ | Crystal Palace 
@@ -91,7 +818,7 @@ DESCRIPTION:Rungtynių pradžia: 22:00 (Europe/Madrid) · UEFA Konferencij
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251211-shelbourne-crystal-palace@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251211T210000Z
 DTEND:20251211T224500Z
 SUMMARY:Shelbourne 0-3 Crystal Palace
@@ -100,7 +827,7 @@ LOCATION:Tallaght Stadium\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251218-celje-shelbourne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251218
 DTEND;VALUE=DATE:20251219
 SUMMARY:SHELBOURNE | Konferencijų lyga | T6 | ✈️ | Celje 🇸🇮
@@ -109,7 +836,7 @@ DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · UEFA Konferencij
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251218-celje-shelbourne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251218T200000Z
 DTEND:20251218T214500Z
 SUMMARY:Celje 0-0 Shelbourne
@@ -118,7 +845,7 @@ LOCATION:Stadion Z'dežele\, Celje
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260206-waterford-shelbourne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260206
 DTEND;VALUE=DATE:20260207
 SUMMARY:SHELBOURNE | Airija Premier lyga | T1 | ✈️ | Waterford 🇮🇪
@@ -126,7 +853,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Regional Sports Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260206-waterford-shelbourne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260206
 DTEND;VALUE=DATE:20260207
 SUMMARY:Waterford 1-1 Shelbourne
@@ -135,7 +862,7 @@ LOCATION:Regional Sports Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260220-shelbourne-galway-united-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260220
 DTEND;VALUE=DATE:20260221
 SUMMARY:SHELBOURNE | Airija Premier lyga | T2 | 🏟️ | Galway United 
@@ -144,7 +871,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260220-shelbourne-galway-united@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260220
 DTEND;VALUE=DATE:20260221
 SUMMARY:Shelbourne 1-1 Galway United
@@ -153,7 +880,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260227-drogheda-united-shelbourne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260227
 DTEND;VALUE=DATE:20260228
 SUMMARY:SHELBOURNE | Airija Premier lyga | T4 | ✈️ | Drogheda United 
@@ -162,7 +889,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Weavers Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260227-drogheda-united-shelbourne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260227
 DTEND;VALUE=DATE:20260228
 SUMMARY:Drogheda United 1-2 Shelbourne
@@ -171,7 +898,7 @@ LOCATION:Weavers Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260306-shelbourne-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
 SUMMARY:SHELBOURNE | Airija Premier lyga | T5 | 🏟️ | St Patrick's Athl
@@ -180,7 +907,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260306-shelbourne-st-patrick-s-athletic@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
 SUMMARY:Shelbourne 2-3 St Patrick's Athletic
@@ -189,7 +916,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260309-shelbourne-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260309
 DTEND;VALUE=DATE:20260310
 SUMMARY:SHELBOURNE | Airija Premier lyga | T3 | 🏟️ | Shamrock Rovers 
@@ -198,7 +925,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260309-shelbourne-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260309
 DTEND;VALUE=DATE:20260310
 SUMMARY:Shelbourne 2-2 Shamrock Rovers
@@ -207,7 +934,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260313-derry-city-shelbourne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
 SUMMARY:SHELBOURNE | Airija Premier lyga | T6 | ✈️ | Derry City 🇮
@@ -216,7 +943,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Ryan McBride Brandywell
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260313-derry-city-shelbourne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
 SUMMARY:Derry City 1-2 Shelbourne
@@ -225,7 +952,7 @@ LOCATION:Ryan McBride Brandywell
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260316-shelbourne-bohemians-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:SHELBOURNE | Airija Premier lyga | T7 | 🏟️ | Bohemians 🇮
@@ -234,7 +961,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260316-shelbourne-bohemians@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:Shelbourne 0-0 Bohemians
@@ -243,7 +970,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260321-sligo-rovers-shelbourne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
 SUMMARY:SHELBOURNE | Airija Premier lyga | T8 | ✈️ | Sligo Rovers 🇮
@@ -252,7 +979,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: The Showgrounds
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260321-sligo-rovers-shelbourne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
 SUMMARY:Sligo Rovers 0-1 Shelbourne
@@ -261,7 +988,7 @@ LOCATION:The Showgrounds
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260403-shelbourne-dundalk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:SHELBOURNE | Airija Premier lyga | T9 | 🏟️ | Dundalk 🇮🇪
@@ -269,7 +996,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260403-shelbourne-dundalk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:Shelbourne 2-3 Dundalk
@@ -278,7 +1005,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260406-shamrock-rovers-shelbourne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260406
 DTEND;VALUE=DATE:20260407
 SUMMARY:SHELBOURNE | Airija Premier lyga | T10 | ✈️ | Shamrock Rovers 
@@ -287,7 +1014,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260406-shamrock-rovers-shelbourne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260406
 DTEND;VALUE=DATE:20260407
 SUMMARY:Shamrock Rovers 3-2 Shelbourne
@@ -296,7 +1023,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260417-shelbourne-derry-city-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
 SUMMARY:SHELBOURNE | Airija Premier lyga | T12 | 🏟️ | Derry City 🇮
@@ -305,7 +1032,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260417-shelbourne-derry-city@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
 SUMMARY:Shelbourne 1-2 Derry City
@@ -314,7 +1041,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260424-shelbourne-drogheda-united-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 SUMMARY:SHELBOURNE | Airija Premier lyga | T11 | 🏟️ | Drogheda United 
@@ -323,7 +1050,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260424-shelbourne-drogheda-united@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 SUMMARY:Shelbourne 3-4 Drogheda United
@@ -332,7 +1059,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260501-dundalk-shelbourne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:SHELBOURNE | Airija Premier lyga | T14 | ✈️ | Dundalk 🇮🇪
@@ -340,7 +1067,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Oriel Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260501-dundalk-shelbourne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:Dundalk 1-2 Shelbourne
@@ -349,7 +1076,7 @@ LOCATION:Oriel Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260504-bohemians-shelbourne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260504
 DTEND;VALUE=DATE:20260505
 SUMMARY:SHELBOURNE | Airija Premier lyga | T15 | ✈️ | Bohemians 🇮
@@ -358,7 +1085,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260504-bohemians-shelbourne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260504
 DTEND;VALUE=DATE:20260505
 SUMMARY:Bohemians 2-2 Shelbourne
@@ -367,7 +1094,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260508-shelbourne-sligo-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
 SUMMARY:SHELBOURNE | Airija Premier lyga | T16 | 🏟️ | Sligo Rovers 
@@ -376,7 +1103,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260508-shelbourne-sligo-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
 SUMMARY:Shelbourne 0-0 Sligo Rovers
@@ -385,7 +1112,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260515-st-patrick-s-athletic-shelbourne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:SHELBOURNE | Airija Premier lyga | T17 | ✈️ | St Patrick's Athl
@@ -394,7 +1121,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260515-st-patrick-s-athletic-shelbourne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:St Patrick's Athletic 0-1 Shelbourne
@@ -403,7 +1130,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260522-shelbourne-waterford-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 SUMMARY:SHELBOURNE | Airija Premier lyga | T18 | 🏟️ | Waterford 🇮
@@ -412,7 +1139,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260522-shelbourne-waterford@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 SUMMARY:Shelbourne 2-1 Waterford
@@ -421,7 +1148,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260525-derry-city-shelbourne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260525
 DTEND;VALUE=DATE:20260526
 SUMMARY:SHELBOURNE | Airija Premier lyga | T19 | ✈️ | Derry City 🇮
@@ -430,7 +1157,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Ryan McBride Brandywell
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260525-derry-city-shelbourne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260525
 DTEND;VALUE=DATE:20260526
 SUMMARY:Derry City 0-0 Shelbourne
@@ -439,7 +1166,7 @@ LOCATION:Ryan McBride Brandywell
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260529-shelbourne-galway-united-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:SHELBOURNE | Airija Premier lyga | T13 | 🏟️ | Galway United 
@@ -448,7 +1175,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260529-shelbourne-galway-united@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:Shelbourne 1-1 Galway United
@@ -457,7 +1184,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260612-shelbourne-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:SHELBOURNE | Airija Premier lyga | T21 | 🏟️ | Shamrock Rovers 
@@ -466,7 +1193,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260612-shelbourne-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:Shelbourne 2-1 Shamrock Rovers
@@ -475,7 +1202,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260619-drogheda-united-shelbourne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:SHELBOURNE | Airija Premier lyga | T20 | ✈️ | Drogheda United 
@@ -484,7 +1211,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Weavers Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260619-drogheda-united-shelbourne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:Drogheda United 2-2 Shelbourne
@@ -493,7 +1220,7 @@ LOCATION:Weavers Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260622-shelbourne-bohemians-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260622
 DTEND;VALUE=DATE:20260623
 SUMMARY:SHELBOURNE | Airija Premier lyga | T23 | 🏟️ | Bohemians 🇮
@@ -502,7 +1229,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260622-shelbourne-bohemians@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260622
 DTEND;VALUE=DATE:20260623
 SUMMARY:Shelbourne 0-3 Bohemians
@@ -511,7 +1238,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260627-sligo-rovers-shelbourne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:SHELBOURNE | Airija Premier lyga | T22 | ✈️ | Sligo Rovers 🇮
@@ -520,7 +1247,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: The Showgrounds
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260627-sligo-rovers-shelbourne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:Sligo Rovers 2-2 Shelbourne
@@ -529,7 +1256,7 @@ LOCATION:The Showgrounds
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260703-shelbourne-dundalk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:SHELBOURNE | Airija Premier lyga | T24 | 🏟️ | Dundalk 🇮🇪
@@ -537,7 +1264,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260703-shelbourne-dundalk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:Shelbourne 2-1 Dundalk
@@ -546,7 +1273,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260717-kerry-shelbourne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260717
 DTEND;VALUE=DATE:20260718
 SUMMARY:SHELBOURNE | Airija taurė | Antrasis etapas | ✈️ | Kerry 🇮
@@ -556,7 +1283,7 @@ DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · Airija taurė\nSt
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260717-kerry-shelbourne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260717T184500Z
 DTEND:20260717T203000Z
 SUMMARY:Kerry 2-2 Shelbourne
@@ -565,7 +1292,7 @@ LOCATION:Mounthawk Park\, Tralee\, County Kerry
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260802-waterford-shelbourne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:SHELBOURNE | Airija Premier lyga | T27 | ✈️ | Waterford 🇮
@@ -574,7 +1301,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Regional Sports Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260802-waterford-shelbourne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:Waterford 1-0 Shelbourne
@@ -583,7 +1310,7 @@ LOCATION:Regional Sports Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260809-shelbourne-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:SHELBOURNE | Airija Premier lyga | T28 | 🏟️ | St Patrick's Ath
@@ -592,7 +1319,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260809-shelbourne-st-patrick-s-athletic@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:Shelbourne 1-2 St Patrick's Athletic
@@ -601,7 +1328,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260828-galway-united-shelbourne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:SHELBOURNE | Airija Premier lyga | T25 | ✈️ | Galway United 
@@ -610,7 +1337,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Eamonn Deacy Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260828-galway-united-shelbourne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:Galway United 1-1 Shelbourne
@@ -619,7 +1346,7 @@ LOCATION:Eamonn Deacy Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260904-shamrock-rovers-shelbourne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:SHELBOURNE | Airija Premier lyga | T26 | ✈️ | Shamrock Rovers 
@@ -628,7 +1355,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260904-shamrock-rovers-shelbourne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:Shamrock Rovers 0-0 Shelbourne
@@ -637,7 +1364,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260911-shelbourne-derry-city-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:SHELBOURNE | Airija Premier lyga | T30 | 🏟️ | Derry City 🇮
@@ -646,7 +1373,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260911-shelbourne-derry-city@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:Shelbourne 0-1 Derry City
@@ -655,7 +1382,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260914-shelbourne-drogheda-united-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:SHELBOURNE | Airija Premier lyga | T31 | 🏟️ | Drogheda United 
@@ -664,7 +1391,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260914-shelbourne-drogheda-united@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:Shelbourne 1-2 Drogheda United
@@ -673,7 +1400,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260918-dundalk-shelbourne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:SHELBOURNE | Airija Premier lyga | T32 | ✈️ | Dundalk 🇮🇪
@@ -681,7 +1408,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Oriel Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260918-dundalk-shelbourne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Dundalk 2-3 Shelbourne
@@ -690,7 +1417,7 @@ LOCATION:Oriel Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260925-galway-united-shelbourne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260926
 SUMMARY:SHELBOURNE | Airija Premier lyga | T29 | ✈️ | Galway United 
@@ -699,7 +1426,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Eamonn Deacy Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260925-galway-united-shelbourne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260926
 SUMMARY:Galway United 1-1 Shelbourne
@@ -708,7 +1435,7 @@ LOCATION:Eamonn Deacy Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261009-shelbourne-sligo-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:SHELBOURNE | Airija Premier lyga | T33 | 🏟️ | Sligo Rovers 
@@ -717,7 +1444,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261009-shelbourne-sligo-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:Shelbourne 5-1 Sligo Rovers
@@ -726,7 +1453,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261016-st-patrick-s-athletic-shelbourne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:SHELBOURNE | Airija Premier lyga | T34 | ✈️ | St Patrick's Athl
@@ -735,7 +1462,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261016-st-patrick-s-athletic-shelbourne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:St Patrick's Athletic 1-2 Shelbourne
@@ -744,7 +1471,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261023-bohemians-shelbourne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:SHELBOURNE | Airija Premier lyga | T35 | ✈️ | Bohemians 🇮
@@ -753,7 +1480,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261023-bohemians-shelbourne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:Bohemians 0-1 Shelbourne
@@ -762,7 +1489,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261030-shelbourne-waterford-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:SHELBOURNE | Airija Premier lyga | T36 | 🏟️ | Waterford 🇮
@@ -771,7 +1498,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261030-shelbourne-waterford@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:Shelbourne 2-3 Waterford

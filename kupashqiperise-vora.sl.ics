@@ -7,8 +7,191 @@ X-WR-CALNAME:Vora · Pokal Albanija
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:kupashqiperise-20201101-laci-vora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201101
+DTEND;VALUE=DATE:20201102
+SUMMARY:VORA | Pokal Albanija | Prvi krog | ✈️ | Laçi 🇦🇱
+DESCRIPTION:Začetek: 13:30 (Europe/Madrid) · Pokal Albanija\nStadion: La
+ çi Stadium\, Laç
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20201101-laci-vora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201101T123000Z
+DTEND:20201101T141500Z
+SUMMARY:Laçi 3-0 Vora
+DESCRIPTION:Pokal Albanija
+LOCATION:Laçi Stadium\, Laç
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20210922-vora-korabi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210922
+DTEND;VALUE=DATE:20210923
+SUMMARY:VORA | Pokal Albanija | Prvi krog | 🏟️ | Korabi 🇦🇱
+DESCRIPTION:Začetek: 16:00 (Europe/Madrid) · Pokal Albanija\nStadion: Int
+ ernacional Complex\, Pezë Helmës
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20210922-vora-korabi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210922T140000Z
+DTEND:20210922T154500Z
+SUMMARY:Vora 2-1 Korabi
+DESCRIPTION:Pokal Albanija
+LOCATION:Internacional Complex\, Pezë Helmës
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20211013-korabi-vora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211013
+DTEND;VALUE=DATE:20211014
+SUMMARY:VORA | Pokal Albanija | Prvi krog | ✈️ | Korabi 🇦🇱
+DESCRIPTION:Začetek: 13:30 (Europe/Madrid) · Pokal Albanija\nStadion: Kor
+ abi Stadium\, Peshkopi
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20211013-korabi-vora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211013T113000Z
+DTEND:20211013T131500Z
+SUMMARY:Korabi 4-1 Vora
+DESCRIPTION:Pokal Albanija
+LOCATION:Korabi Stadium\, Peshkopi
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20220926-kastrioti-vora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220926
+DTEND;VALUE=DATE:20220927
+SUMMARY:VORA | Pokal Albanija | Prvi krog | ✈️ | Kastrioti 🇦🇱
+DESCRIPTION:Začetek: 15:00 (Europe/Madrid) · Pokal Albanija\nStadion: Red
+ i Maloku Stadium\, Fushë-Krujë
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20220926-kastrioti-vora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220926T130000Z
+DTEND:20220926T144500Z
+SUMMARY:Kastrioti 1-0 Vora
+DESCRIPTION:Pokal Albanija
+LOCATION:Redi Maloku Stadium\, Fushë-Krujë
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20221012-vora-kastrioti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221012
+DTEND;VALUE=DATE:20221013
+SUMMARY:VORA | Pokal Albanija | Prvi krog | 🏟️ | Kastrioti 🇦🇱
+DESCRIPTION:Začetek: 14:00 (Europe/Madrid) · Pokal Albanija\nStadion: Int
+ ernacional Complex\, Pezë Helmës
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20221012-vora-kastrioti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221012T120000Z
+DTEND:20221012T134500Z
+SUMMARY:Vora 0-0 Kastrioti
+DESCRIPTION:Pokal Albanija
+LOCATION:Internacional Complex\, Pezë Helmës
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20231018-terbuni-vora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231018
+DTEND;VALUE=DATE:20231019
+SUMMARY:VORA | Pokal Albanija | 1/32 finala | ✈️ | Tërbuni 🇦🇱
+DESCRIPTION:Začetek: 13:30 (Europe/Madrid) · Pokal Albanija\nStadion: Ism
+ ail Xhemali Stadium\, Pukë
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20231018-terbuni-vora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231018T113000Z
+DTEND:20231018T131500Z
+SUMMARY:Tërbuni 2-4 Vora
+DESCRIPTION:Pokal Albanija
+LOCATION:Ismail Xhemali Stadium\, Pukë
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20231206-bylis-vora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231206
+DTEND;VALUE=DATE:20231207
+SUMMARY:VORA | Pokal Albanija | Šestnajstina finala | ✈️ | Bylis 🇦
+ 🇱
+DESCRIPTION:Začetek: 13:00 (Europe/Madrid) · Pokal Albanija\nStadion: Adu
+ sh Muça Stadium\, Ballsh
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20231206-bylis-vora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231206T120000Z
+DTEND:20231206T134500Z
+SUMMARY:Bylis 2-2 Vora
+DESCRIPTION:Pokal Albanija\nBylis won 3–2 on penalties.
+LOCATION:Adush Muça Stadium\, Ballsh
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20241016-vora-gramshi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241016
+DTEND;VALUE=DATE:20241017
+SUMMARY:VORA | Pokal Albanija | 1/32 finala | 🏟️ | Gramshi 🇦🇱
+DESCRIPTION:Začetek: 13:30 (Europe/Madrid) · Pokal Albanija\nStadion: Vor
+ ë Stadium\, Vorë
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20241016-vora-gramshi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241016T113000Z
+DTEND:20241016T131500Z
+SUMMARY:Vora 6-1 Gramshi
+DESCRIPTION:Pokal Albanija
+LOCATION:Vorë Stadium\, Vorë
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20241120-vora-oriku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241120
+DTEND;VALUE=DATE:20241121
+SUMMARY:VORA | Pokal Albanija | Šestnajstina finala | 🏟️ | Oriku 🇦
+ 🇱
+DESCRIPTION:Začetek: 13:00 (Europe/Madrid) · Pokal Albanija\nStadion: Vor
+ ë Stadium\, Vorë
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20241120-vora-oriku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241120T120000Z
+DTEND:20241120T134500Z
+SUMMARY:Vora 3-1 Oriku
+DESCRIPTION:Pokal Albanija
+LOCATION:Vorë Stadium\, Vorë
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20250115-skenderbeu-vora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250115
+DTEND;VALUE=DATE:20250116
+SUMMARY:VORA | Pokal Albanija | Osmina finala | ✈️ | Skënderbeu 🇦
+ 🇱
+DESCRIPTION:Začetek: 13:00 (Europe/Madrid) · Pokal Albanija\nStadion: Dev
+ olli Stadium\, Bilisht
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20250115-skenderbeu-vora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250115T120000Z
+DTEND:20250115T134500Z
+SUMMARY:Skënderbeu 1-0 Vora
+DESCRIPTION:Pokal Albanija
+LOCATION:Devolli Stadium\, Bilisht
+END:VEVENT
+BEGIN:VEVENT
 UID:kupashqiperise-20270109-vora-flamurtari-dia@sportcal
-DTSTAMP:20261212T025315Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:VORA | Pokal Albanija | Osmina finala | 🏟️ | Flamurtari 🇦
@@ -17,7 +200,7 @@ DESCRIPTION:Čas začetka čaka potrditev · Pokal Albanija
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20270109-vora-flamurtari@sportcal
-DTSTAMP:20261212T025315Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Vora - Flamurtari · TBD

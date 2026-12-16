@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Baoding Yingli ETS · FA Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20170326-baoding-yingli-ets-nantong-zhiyun-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170326
+DTEND;VALUE=DATE:20170327
+SUMMARY:BAODING YINGLI ETS | FA Cup | Esimene ring | 🏟️ | Nantong Zhiy
+ un 🇨🇳
+DESCRIPTION:Mängu algus: 09:00 (Europe/Madrid) · Hiina FA karikas\nStaadi
+ on: Baoding People's Stadium\, Baoding
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170326-baoding-yingli-ets-nantong-zhiyun@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170326T070000Z
+DTEND:20170326T084500Z
+SUMMARY:Baoding Yingli ETS 2-2 Nantong Zhiyun
+DESCRIPTION:Hiina FA karikas\nBaoding Yingli ETS won 4–3 on penalties.
+LOCATION:Baoding People's Stadium\, Baoding
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170413-baoding-yingli-ets-dalian-yifang-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170413
+DTEND;VALUE=DATE:20170414
+SUMMARY:BAODING YINGLI ETS | FA Cup | Teine ring | 🏟️ | Dalian Yifang 
+ 🇨🇳
+DESCRIPTION:Mängu algus: 09:30 (Europe/Madrid) · Hiina FA karikas\nStaadi
+ on: Baoding People's Stadium\, Baoding
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170413-baoding-yingli-ets-dalian-yifang@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170413T073000Z
+DTEND:20170413T091500Z
+SUMMARY:Baoding Yingli ETS 0-2 Dalian Yifang
+DESCRIPTION:Hiina FA karikas
+LOCATION:Baoding People's Stadium\, Baoding
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170418-heilongjiang-lava-spring-baoding-yingli-ets-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170418
+DTEND;VALUE=DATE:20170419
+SUMMARY:BAODING YINGLI ETS | FA Cup | Teine ring | ✈️ | Heilongjiang La
+ va Spring 🇨🇳
+DESCRIPTION:Mängu algus: 09:00 (Europe/Madrid) · Hiina FA karikas\nStaadi
+ on: Shenyang Urban Construction University Stadium\, Shenyang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170418-heilongjiang-lava-spring-baoding-yingli-ets@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART:20170418T070000Z
+DTEND:20170418T084500Z
+SUMMARY:Heilongjiang Lava Spring 1-0 Baoding Yingli ETS
+DESCRIPTION:Hiina FA karikas
+LOCATION:Shenyang Urban Construction University Stadium\, Shenyang
+END:VEVENT
+END:VCALENDAR

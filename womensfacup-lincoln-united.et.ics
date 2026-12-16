@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lincoln United · Naiste FA karikas
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20211114-shifnal-town-lincoln-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:LINCOLN UNITED | Naiste FA karikas | First round proper | ✈️ | 
+ Shifnal Town 🇬🇧
+DESCRIPTION:Naiste FA karikas\nStaadion: Acoustafoam Stadium\, Shifnal
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-shifnal-town-lincoln-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Shifnal Town 0-4 Lincoln United
+DESCRIPTION:Naiste FA karikas
+LOCATION:Acoustafoam Stadium\, Shifnal
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211128-west-bromwich-albion-lincoln-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211128
+DTEND;VALUE=DATE:20211129
+SUMMARY:LINCOLN UNITED | Naiste FA karikas | Second round proper | ✈️ |
+  West Bromwich Albion 🇬🇧
+DESCRIPTION:Naiste FA karikas\nStaadion: Coles Lane\, Sutton Coldfield
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211128-west-bromwich-albion-lincoln-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211128
+DTEND;VALUE=DATE:20211129
+SUMMARY:West Bromwich Albion 4-1 Lincoln United
+DESCRIPTION:Naiste FA karikas
+LOCATION:Coles Lane\, Sutton Coldfield
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-lincoln-united-loughborough-lightning-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:LINCOLN UNITED | Naiste FA karikas | First round proper | 🏟️ |
+  Loughborough Lightning 🇬🇧
+DESCRIPTION:Naiste FA karikas\nStaadion: Ashby Avenue\, Lincoln
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-lincoln-united-loughborough-lightning@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:Lincoln United 1-2 Loughborough Lightning
+DESCRIPTION:Naiste FA karikas
+LOCATION:Ashby Avenue\, Lincoln
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-lincoln-united-stourbridge-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:LINCOLN UNITED | Naiste FA karikas | First round proper | 🏟️ |
+  Stourbridge 🇬🇧
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Naiste FA karikas\nStaad
+ ion: Ashby Avenue\, Lincoln
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-lincoln-united-stourbridge@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:Lincoln United 1-3 Stourbridge
+DESCRIPTION:Naiste FA karikas
+LOCATION:Ashby Avenue\, Lincoln
+END:VEVENT
+END:VCALENDAR

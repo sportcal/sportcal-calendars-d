@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Galeb Ankaran · Slóveníubikarinn
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20220824-galeb-ankaran-komen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220824
+DTEND;VALUE=DATE:20220825
+SUMMARY:GALEB ANKARAN | Slóveníubikarinn | MNZ Koper | 🏟️ | Komen 
+ 🇸🇮
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Slóveníubikarinn\nLeik
+ vangur: ŠRC Ankaran\, Ankaran
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220824-galeb-ankaran-komen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220824T160000Z
+DTEND:20220824T174500Z
+SUMMARY:Galeb Ankaran 0-1 Komen
+DESCRIPTION:Slóveníubikarinn
+LOCATION:ŠRC Ankaran\, Ankaran
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231004-galeb-ankaran-komen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231004
+DTEND;VALUE=DATE:20231005
+SUMMARY:GALEB ANKARAN | Slóveníubikarinn | Fyrsta umferð | 🏟️ | Kom
+ en 🇸🇮
+DESCRIPTION:Slóveníubikarinn
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231004-galeb-ankaran-komen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231004
+DTEND;VALUE=DATE:20231005
+SUMMARY:Galeb Ankaran 0-1 Komen
+DESCRIPTION:Slóveníubikarinn
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240828-galeb-ankaran-koper-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240828
+DTEND;VALUE=DATE:20240829
+SUMMARY:GALEB ANKARAN | Slóveníubikarinn | Fyrsta umferð | 🏟️ | Kop
+ er 🇸🇮
+DESCRIPTION:Slóveníubikarinn
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240828-galeb-ankaran-koper@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240828
+DTEND;VALUE=DATE:20240829
+SUMMARY:Galeb Ankaran 0-6 Koper
+DESCRIPTION:Slóveníubikarinn
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250813-galeb-ankaran-izola-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250813
+DTEND;VALUE=DATE:20250814
+SUMMARY:GALEB ANKARAN | Slóveníubikarinn | MNZ Koper | 🏟️ | Izola 
+ 🇸🇮
+DESCRIPTION:Slóveníubikarinn
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250813-galeb-ankaran-izola@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250813
+DTEND;VALUE=DATE:20250814
+SUMMARY:Galeb Ankaran 0-5 Izola
+DESCRIPTION:Slóveníubikarinn
+END:VEVENT
+END:VCALENDAR

@@ -7,8 +7,99 @@ X-WR-CALNAME:Ready · Norra karikas
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:norwegiancup-20190501-ready-skeid-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190501
+DTEND;VALUE=DATE:20190502
+SUMMARY:READY | Norra karikas | Esimene ring | 🏟️ | Skeid 🇳🇴
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Norra karikas\nStaadion:
+  Gressbanen Kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-ready-skeid@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190501T160000Z
+DTEND:20190501T174500Z
+SUMMARY:Ready 0-9 Skeid
+DESCRIPTION:Norra karikas
+LOCATION:Gressbanen Kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-ready-grei-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210725
+DTEND;VALUE=DATE:20210726
+SUMMARY:READY | Norra karikas | Esimene ring | 🏟️ | Grei 🇳🇴
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Norra karikas\nStaadion:
+  Gressbanen\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-ready-grei@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210725T160000Z
+DTEND:20210725T174500Z
+SUMMARY:Ready 4-0 Grei
+DESCRIPTION:Norra karikas
+LOCATION:Gressbanen\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210801-ready-str-msgodset-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210801
+DTEND;VALUE=DATE:20210802
+SUMMARY:READY | Norra karikas | Teine ring | 🏟️ | Strømsgodset 🇳
+ 🇴
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Norra karikas\nStaadion:
+  Gressbanen\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210801-ready-str-msgodset@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210801T160000Z
+DTEND:20210801T174500Z
+SUMMARY:Ready 0-1 Strømsgodset
+DESCRIPTION:Norra karikas
+LOCATION:Gressbanen\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250413-ready-asker-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250413
+DTEND;VALUE=DATE:20250414
+SUMMARY:READY | Norra karikas | Esimene ring | 🏟️ | Asker 🇳🇴
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Norra karikas\nStaadion:
+  Gressbanen\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250413-ready-asker@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250413T140000Z
+DTEND:20250413T154500Z
+SUMMARY:Ready 3-3 Asker
+DESCRIPTION:Norra karikas\nReady won 4–3 on penalties.
+LOCATION:Gressbanen\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250424-ready-kfum-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250424
+DTEND;VALUE=DATE:20250425
+SUMMARY:READY | Norra karikas | Teine ring | 🏟️ | KFUM 🇳🇴
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Norra karikas\nStaadion:
+  Gressbanen\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250424-ready-kfum@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250424T160000Z
+DTEND:20250424T174500Z
+SUMMARY:Ready 0-3 KFUM
+DESCRIPTION:Norra karikas
+LOCATION:Gressbanen\, Oslo
+END:VEVENT
+BEGIN:VEVENT
 UID:norwegiancup-20260822-ready-kfum-oslo-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:READY | Norra karikas | Esimene ring | 🏟️ | KFUM Oslo 🇳🇴
@@ -17,7 +108,7 @@ DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Norra karikas\nStaadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260822-ready-kfum-oslo@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T140000Z
 DTEND:20260822T154500Z
 SUMMARY:Ready 0-4 KFUM Oslo

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Long Itchington · Corn FA na mBan
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20241103-river-city-long-itchington-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:LONG ITCHINGTON | Corn FA na mBan | First round proper | ✈️ | R
+ iver City 🇬🇧
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Corn FA na mBan\nSta
+ id: Riverside Football Ground\, Braunstone Town
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-river-city-long-itchington@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241103T140000Z
+DTEND:20241103T154500Z
+SUMMARY:River City 2-3 Long Itchington
+DESCRIPTION:Corn FA na mBan
+LOCATION:Riverside Football Ground\, Braunstone Town
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241201-long-itchington-nottingham-forest-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241201
+DTEND;VALUE=DATE:20241202
+SUMMARY:LONG ITCHINGTON | Corn FA na mBan | Second round proper | 🏟️ |
+  Nottingham Forest 🇬🇧
+DESCRIPTION:Tús an chluiche: 14:00 (Europe/Madrid) · Corn FA na mBan\nSta
+ id: Kenilworth Sporting Ground\, Kenilworth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241201-long-itchington-nottingham-forest@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241201T130000Z
+DTEND:20241201T144500Z
+SUMMARY:Long Itchington 0-19 Nottingham Forest
+DESCRIPTION:Corn FA na mBan
+LOCATION:Kenilworth Sporting Ground\, Kenilworth
+END:VEVENT
+END:VCALENDAR

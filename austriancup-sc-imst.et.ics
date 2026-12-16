@@ -7,8 +7,82 @@ X-WR-CALNAME:SC Imst · Austria karikas
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:austriancup-20230721-sc-imst-schwarz-wei-bregenz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230721
+DTEND;VALUE=DATE:20230722
+SUMMARY:IMST | Austria karikas | Esimene ring | 🏟️ | Schwarz-Weiß Bre
+ genz 🇦🇹
+DESCRIPTION:Mängu algus: 11:00 (Europe/Madrid) · Austria karikas\nStaadio
+ n: Velly Arena\, Imst
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20230721-sc-imst-schwarz-wei-bregenz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230721T090000Z
+DTEND:20230721T104500Z
+SUMMARY:SC Imst 2-0 Schwarz-Weiß Bregenz
+DESCRIPTION:Austria karikas
+LOCATION:Velly Arena\, Imst
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20230927-sc-imst-lask-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230927
+DTEND;VALUE=DATE:20230928
+SUMMARY:IMST | Austria karikas | Teine ring | 🏟️ | LASK 🇦🇹
+DESCRIPTION:Mängu algus: 11:30 (Europe/Madrid) · Austria karikas\nStaadio
+ n: Velly Arena Imst\, Imst
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20230927-sc-imst-lask@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230927T093000Z
+DTEND:20230927T111500Z
+SUMMARY:SC Imst 0-3 LASK
+DESCRIPTION:Austria karikas
+LOCATION:Velly Arena Imst\, Imst
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20240728-sc-imst-wsg-tirol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240728
+DTEND;VALUE=DATE:20240729
+SUMMARY:IMST | Austria karikas | Esimene ring | 🏟️ | WSG Tirol 🇦
+ 🇹
+DESCRIPTION:Mängu algus: 16:30 (Europe/Madrid) · Austria karikas\nStaadio
+ n: Velly Arena\, Imst
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20240728-sc-imst-wsg-tirol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240728T143000Z
+DTEND:20240728T161500Z
+SUMMARY:SC Imst 0-3 WSG Tirol
+DESCRIPTION:Austria karikas
+LOCATION:Velly Arena\, Imst
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250725-sc-imst-fc-hertha-wels-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250725
+DTEND;VALUE=DATE:20250726
+SUMMARY:IMST | Austria karikas | Esimene ring | 🏟️ | FC Hertha Wels 
+ 🇦🇹
+DESCRIPTION:Austria karikas\nStaadion: Velly Arena\, Imst
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250725-sc-imst-fc-hertha-wels@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250725
+DTEND;VALUE=DATE:20250726
+SUMMARY:SC Imst 3-3 FC Hertha Wels
+DESCRIPTION:Austria karikas\nFC Hertha Wels won 3–1 on penalties.
+LOCATION:Velly Arena\, Imst
+END:VEVENT
+BEGIN:VEVENT
 UID:austriancup-20260726-sc-imst-tsv-hartberg-dia@sportcal
-DTSTAMP:20261211T190045Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:IMST | Austria karikas | Esimene ring | 🏟️ | TSV Hartberg 🇦
@@ -18,7 +92,7 @@ DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Austria karikas\nStaadio
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20260726-sc-imst-tsv-hartberg@sportcal
-DTSTAMP:20261211T190045Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260726T150000Z
 DTEND:20260726T164500Z
 SUMMARY:SC Imst 1-3 TSV Hartberg

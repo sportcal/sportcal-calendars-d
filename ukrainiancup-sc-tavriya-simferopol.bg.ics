@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SC Tavriya Simferopol · Купа на Украйна
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ukrainiancup-20170920-sc-tavriya-simferopol-zirka-kropyvnytskyi-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:SC TAVRIYA SIMFEROPOL | Купа на Украйна | 1/16 фин
+ ал | 🏟️ | Zirka Kropyvnytskyi 🇺🇦
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа на Украй
+ на\nСтадион: Mashynobudivnyk\, Beryslav\, Kherson Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20170920-sc-tavriya-simferopol-zirka-kropyvnytskyi@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART:20170920T130000Z
+DTEND:20170920T144500Z
+SUMMARY:SC Tavriya Simferopol 3-2 Zirka Kropyvnytskyi
+DESCRIPTION:Купа на Украйна
+LOCATION:Mashynobudivnyk\, Beryslav\, Kherson Oblast
+END:VEVENT
+END:VCALENDAR

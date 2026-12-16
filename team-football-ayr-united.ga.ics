@@ -8,8 +8,1019 @@ X-WR-CALDESC:Totes les competicions: Championship\, League Cup\, Scottish C
  up.
 X-SPORTCAL-COMBINED:scotchamp,scotleaguecup,scottishcup
 BEGIN:VEVENT
+UID:scotleaguecup-20110730-east-stirlingshire-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110730
+DTEND;VALUE=DATE:20110731
+SUMMARY:AYR | Corn na Sraithe | Céad babhta | ✈️ | East Stirlingshire 
+ 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn Sraithe na hAlb
+ an\nStaid: Ochilview Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110730-east-stirlingshire-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110730T140000Z
+DTEND:20110730T154500Z
+SUMMARY:East Stirlingshire 0-3 Ayr United
+DESCRIPTION:Corn Sraithe na hAlban
+LOCATION:Ochilview Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110824-ayr-united-inverness-caledonian-thistle-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110824
+DTEND;VALUE=DATE:20110825
+SUMMARY:AYR | Corn na Sraithe | Dara babhta | 🏟️ | Inverness Caledonia
+ n Thistle 🇬🇧
+DESCRIPTION:Tús an chluiche: 20:30 (Europe/Madrid) · Corn Sraithe na hAlb
+ an\nStaid: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110824-ayr-united-inverness-caledonian-thistle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110824T183000Z
+DTEND:20110824T201500Z
+SUMMARY:Ayr United 1-0 Inverness Caledonian Thistle
+DESCRIPTION:Corn Sraithe na hAlban
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110921-ayr-united-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:AYR | Corn na Sraithe | Tríú babhta | 🏟️ | Heart of Midlothi
+ an 🇬🇧
+DESCRIPTION:Tús an chluiche: 20:45 (Europe/Madrid) · Corn Sraithe na hAlb
+ an\nStaid: Somerset Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110921-ayr-united-heart-of-midlothian@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110921T184500Z
+DTEND:20110921T203000Z
+SUMMARY:Ayr United 1-1 Heart of Midlothian
+DESCRIPTION:Corn Sraithe na hAlban\nAyr United won 4–1 on penalties.
+LOCATION:Somerset Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20111025-st-mirren-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111025
+DTEND;VALUE=DATE:20111026
+SUMMARY:AYR | Corn na Sraithe | Cluichí ceathrú ceannais | ✈️ | St Mi
+ rren 🇬🇧
+DESCRIPTION:Tús an chluiche: 20:45 (Europe/Madrid) · Corn Sraithe na hAlb
+ an\nStaid: St Mirren Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20111025-st-mirren-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111025T184500Z
+DTEND:20111025T203000Z
+SUMMARY:St Mirren 0-1 Ayr United
+DESCRIPTION:Corn Sraithe na hAlban
+LOCATION:St Mirren Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111119-ayr-united-montrose-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111119
+DTEND;VALUE=DATE:20111120
+SUMMARY:AYR | Corn na hAlban | Tríú babhta | 🏟️ | Montrose 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111119-ayr-united-montrose@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111119T150000Z
+DTEND:20111119T164500Z
+SUMMARY:Ayr United 2-2 Montrose
+DESCRIPTION:Corn na hAlban
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111122-montrose-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111122
+DTEND;VALUE=DATE:20111123
+SUMMARY:AYR | Corn na hAlban | Third round replays | ✈️ | Montrose 🇬
+ 🇧
+DESCRIPTION:Tús an chluiche: 20:45 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Links Park\, Montrose
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111122-montrose-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111122T194500Z
+DTEND:20111122T213000Z
+SUMMARY:Montrose 1-2 Ayr United
+DESCRIPTION:Corn na hAlban
+LOCATION:Links Park\, Montrose
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120107-livingston-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120107
+DTEND;VALUE=DATE:20120108
+SUMMARY:AYR | Corn na hAlban | Ceathrú babhta | ✈️ | Livingston 🇬
+ 🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120107-livingston-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120107T150000Z
+DTEND:20120107T164500Z
+SUMMARY:Livingston 1-2 Ayr United
+DESCRIPTION:Corn na hAlban
+LOCATION:Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120128-ayr-united-kilmarnock-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120128
+DTEND;VALUE=DATE:20120129
+SUMMARY:AYR | Corn na Sraithe | Cluichí leathcheannais | 🏟️ | Kilmarn
+ ock 🇬🇧
+DESCRIPTION:Tús an chluiche: 14:00 (Europe/Madrid) · Corn Sraithe na hAlb
+ an\nStaid: Hampden Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120128-ayr-united-kilmarnock@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120128T130000Z
+DTEND:20120128T144500Z
+SUMMARY:Ayr United 0-1 Kilmarnock
+DESCRIPTION:Corn Sraithe na hAlban
+LOCATION:Hampden Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120215-ayr-united-falkirk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120215
+DTEND;VALUE=DATE:20120216
+SUMMARY:AYR | Corn na hAlban | Cúigiú babhta | 🏟️ | Falkirk 🇬🇧
+DESCRIPTION:Tús an chluiche: 20:45 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120215-ayr-united-falkirk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120215T194500Z
+DTEND:20120215T213000Z
+SUMMARY:Ayr United 2-1 Falkirk
+DESCRIPTION:Corn na hAlban
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120310-ayr-united-hibernian-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120310
+DTEND;VALUE=DATE:20120311
+SUMMARY:AYR | Corn na hAlban | Cluichí ceathrú ceannais | 🏟️ | Hiber
+ nian 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120310-ayr-united-hibernian@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120310T150000Z
+DTEND:20120310T164500Z
+SUMMARY:Ayr United 0-2 Hibernian
+DESCRIPTION:Corn na hAlban
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120804-ayr-united-clyde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120804
+DTEND;VALUE=DATE:20120805
+SUMMARY:AYR | Corn na Sraithe | Céad babhta | 🏟️ | Clyde 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn Sraithe na hAlb
+ an\nStaid: Somerset Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120804-ayr-united-clyde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120804T140000Z
+DTEND:20120804T154500Z
+SUMMARY:Ayr United 6-1 Clyde
+DESCRIPTION:Corn Sraithe na hAlban
+LOCATION:Somerset Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120829-st-mirren-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120829
+DTEND;VALUE=DATE:20120830
+SUMMARY:AYR | Corn na Sraithe | Dara babhta | ✈️ | St Mirren 🇬🇧
+DESCRIPTION:Tús an chluiche: 20:45 (Europe/Madrid) · Corn Sraithe na hAlb
+ an\nStaid: St Mirren Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120829-st-mirren-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120829T184500Z
+DTEND:20120829T203000Z
+SUMMARY:St Mirren 5-1 Ayr United
+DESCRIPTION:Corn Sraithe na hAlban
+LOCATION:St Mirren Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121103-ayr-united-clachnacuddin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121103
+DTEND;VALUE=DATE:20121104
+SUMMARY:AYR | Corn na hAlban | Tríú babhta | 🏟️ | Clachnacuddin 🇬
+ 🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121103-ayr-united-clachnacuddin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121103T150000Z
+DTEND:20121103T164500Z
+SUMMARY:Ayr United 2-1 Clachnacuddin
+DESCRIPTION:Corn na hAlban
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121201-forfar-athletic-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121201
+DTEND;VALUE=DATE:20121202
+SUMMARY:AYR | Corn na hAlban | Ceathrú babhta | ✈️ | Forfar Athletic 
+ 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Station Park\, Forfar
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121201-forfar-athletic-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121201T150000Z
+DTEND:20121201T164500Z
+SUMMARY:Forfar Athletic 2-1 Ayr United
+DESCRIPTION:Corn na hAlban
+LOCATION:Station Park\, Forfar
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130806-partick-thistle-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130806
+DTEND;VALUE=DATE:20130807
+SUMMARY:AYR | Corn na Sraithe | Céad babhta | ✈️ | Partick Thistle 
+ 🇬🇧
+DESCRIPTION:Tús an chluiche: 20:45 (Europe/Madrid) · Corn Sraithe na hAlb
+ an\nStaid: Firhill Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130806-partick-thistle-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130806T184500Z
+DTEND:20130806T203000Z
+SUMMARY:Partick Thistle 2-1 Ayr United
+DESCRIPTION:Corn Sraithe na hAlban
+LOCATION:Firhill Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131102-ayr-united-queen-s-park-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131102
+DTEND;VALUE=DATE:20131103
+SUMMARY:AYR | Corn na hAlban | Tríú babhta | 🏟️ | Queen's Park 🇬
+ 🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131102-ayr-united-queen-s-park@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131102T150000Z
+DTEND:20131102T164500Z
+SUMMARY:Ayr United 3-2 Queen's Park
+DESCRIPTION:Corn na hAlban
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131130-ayr-united-dunfermline-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131130
+DTEND;VALUE=DATE:20131201
+SUMMARY:AYR | Corn na hAlban | Ceathrú babhta | 🏟️ | Dunfermline Athl
+ etic 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131130-ayr-united-dunfermline-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131130T150000Z
+DTEND:20131130T164500Z
+SUMMARY:Ayr United 1-1 Dunfermline Athletic
+DESCRIPTION:Corn na hAlban
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131204-dunfermline-athletic-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131204
+DTEND;VALUE=DATE:20131205
+SUMMARY:AYR | Corn na hAlban | Replays | ✈️ | Dunfermline Athletic 🇬
+ 🇧
+DESCRIPTION:Tús an chluiche: 20:45 (Europe/Madrid) · Corn na hAlban\nStai
+ d: East End Park\, Dunfermline
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131204-dunfermline-athletic-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131204T194500Z
+DTEND:20131204T213000Z
+SUMMARY:Dunfermline Athletic 1-0 Ayr United
+DESCRIPTION:Corn na hAlban
+LOCATION:East End Park\, Dunfermline
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140802-east-stirlingshire-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140802
+DTEND;VALUE=DATE:20140803
+SUMMARY:AYR | Corn na Sraithe | Céad babhta | ✈️ | East Stirlingshire 
+ 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn Sraithe na hAlb
+ an\nStaid: Ochilview Park\, Stenhousemuir
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140802-east-stirlingshire-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140802T140000Z
+DTEND:20140802T154500Z
+SUMMARY:East Stirlingshire 0-4 Ayr United
+DESCRIPTION:Corn Sraithe na hAlban
+LOCATION:Ochilview Park\, Stenhousemuir
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140826-kilmarnock-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140826
+DTEND;VALUE=DATE:20140827
+SUMMARY:AYR | Corn na Sraithe | Dara babhta | ✈️ | Kilmarnock 🇬🇧
+DESCRIPTION:Tús an chluiche: 20:45 (Europe/Madrid) · Corn Sraithe na hAlb
+ an\nStaid: Rugby Park\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140826-kilmarnock-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140826T184500Z
+DTEND:20140826T203000Z
+SUMMARY:Kilmarnock 1-0 Ayr United
+DESCRIPTION:Corn Sraithe na hAlban
+LOCATION:Rugby Park\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141101-ayr-united-alloa-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141101
+DTEND;VALUE=DATE:20141102
+SUMMARY:AYR | Corn na hAlban | Tríú babhta | 🏟️ | Alloa Athletic 
+ 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141101-ayr-united-alloa-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141101T150000Z
+DTEND:20141101T164500Z
+SUMMARY:Ayr United 1-1 Alloa Athletic
+DESCRIPTION:Corn na hAlban
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141111-alloa-athletic-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141111
+DTEND;VALUE=DATE:20141112
+SUMMARY:AYR | Corn na hAlban | Replays | ✈️ | Alloa Athletic 🇬🇧
+DESCRIPTION:Tús an chluiche: 20:45 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Indodrill Stadium\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141111-alloa-athletic-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141111T194500Z
+DTEND:20141111T213000Z
+SUMMARY:Alloa Athletic 4-0 Ayr United
+DESCRIPTION:Corn na hAlban
+LOCATION:Indodrill Stadium\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150801-ayr-united-brechin-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150801
+DTEND;VALUE=DATE:20150802
+SUMMARY:AYR | Corn na Sraithe | Céad babhta | 🏟️ | Brechin City 🇬
+ 🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn Sraithe na hAlb
+ an\nStaid: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150801-ayr-united-brechin-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150801T140000Z
+DTEND:20150801T154500Z
+SUMMARY:Ayr United 2-0 Brechin City
+DESCRIPTION:Corn Sraithe na hAlban
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150825-ross-county-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150825
+DTEND;VALUE=DATE:20150826
+SUMMARY:AYR | Corn na Sraithe | Dara babhta | ✈️ | Ross County 🇬🇧
+DESCRIPTION:Tús an chluiche: 20:45 (Europe/Madrid) · Corn Sraithe na hAlb
+ an\nStaid: Global Energy Stadium\, Dingwall
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150825-ross-county-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150825T184500Z
+DTEND:20150825T203000Z
+SUMMARY:Ross County 2-0 Ayr United
+DESCRIPTION:Corn Sraithe na hAlban
+LOCATION:Global Energy Stadium\, Dingwall
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151128-ayr-united-dunfermline-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151128
+DTEND;VALUE=DATE:20151129
+SUMMARY:AYR | Corn na hAlban | Tríú babhta | 🏟️ | Dunfermline Athlet
+ ic 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151128-ayr-united-dunfermline-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151128T150000Z
+DTEND:20151128T164500Z
+SUMMARY:Ayr United 0-1 Dunfermline Athletic
+DESCRIPTION:Corn na hAlban
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161129-brechin-city-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161129
+DTEND;VALUE=DATE:20161130
+SUMMARY:AYR | Corn na hAlban | Tríú babhta | ✈️ | Brechin City 🇬
+ 🇧
+DESCRIPTION:Tús an chluiche: 20:45 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Glebe Park\, Brechin
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161129-brechin-city-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161129T194500Z
+DTEND:20161129T213000Z
+SUMMARY:Brechin City 0-1 Ayr United
+DESCRIPTION:Corn na hAlban
+LOCATION:Glebe Park\, Brechin
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170121-ayr-united-queen-s-park-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170121
+DTEND;VALUE=DATE:20170122
+SUMMARY:AYR | Corn na hAlban | Ceathrú babhta | 🏟️ | Queen's Park 
+ 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170121-ayr-united-queen-s-park@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170121T150000Z
+DTEND:20170121T164500Z
+SUMMARY:Ayr United 0-0 Queen's Park
+DESCRIPTION:Corn na hAlban
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170124-queen-s-park-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170124
+DTEND;VALUE=DATE:20170125
+SUMMARY:AYR | Corn na hAlban | Replays | ✈️ | Queen's Park 🇬🇧
+DESCRIPTION:Tús an chluiche: 20:45 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Hampden Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170124-queen-s-park-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170124T194500Z
+DTEND:20170124T213000Z
+SUMMARY:Queen's Park 2-2 Ayr United
+DESCRIPTION:Corn na hAlban\nAyr United won 5–4 on penalties.
+LOCATION:Hampden Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170211-ayr-united-clyde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170211
+DTEND;VALUE=DATE:20170212
+SUMMARY:AYR | Corn na hAlban | Cúigiú babhta | 🏟️ | Clyde 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170211-ayr-united-clyde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170211T150000Z
+DTEND:20170211T164500Z
+SUMMARY:Ayr United 1-1 Clyde
+DESCRIPTION:Corn na hAlban
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170214-clyde-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170214
+DTEND;VALUE=DATE:20170215
+SUMMARY:AYR | Corn na hAlban | Replays | ✈️ | Clyde 🇬🇧
+DESCRIPTION:Tús an chluiche: 20:45 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Broadwood Stadium\, Cumbernauld
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170214-clyde-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170214T194500Z
+DTEND:20170214T213000Z
+SUMMARY:Clyde 1-2 Ayr United
+DESCRIPTION:Corn na hAlban
+LOCATION:Broadwood Stadium\, Cumbernauld
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170304-hibernian-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170304
+DTEND;VALUE=DATE:20170305
+SUMMARY:AYR | Corn na hAlban | Cluichí ceathrú ceannais | ✈️ | Hibern
+ ian 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Easter Road Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170304-hibernian-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170304T150000Z
+DTEND:20170304T164500Z
+SUMMARY:Hibernian 3-1 Ayr United
+DESCRIPTION:Corn na hAlban
+LOCATION:Easter Road Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171118-banks-o-dee-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171118
+DTEND;VALUE=DATE:20171119
+SUMMARY:AYR | Corn na hAlban | Tríú babhta | ✈️ | Banks O'Dee 🇬
+ 🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Spain Park\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171118-banks-o-dee-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171118T150000Z
+DTEND:20171118T164500Z
+SUMMARY:Banks O'Dee 2-6 Ayr United
+DESCRIPTION:Corn na hAlban
+LOCATION:Spain Park\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180120-ayr-united-arbroath-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180120
+DTEND;VALUE=DATE:20180121
+SUMMARY:AYR | Corn na hAlban | Ceathrú babhta | 🏟️ | Arbroath 🇬
+ 🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180120-ayr-united-arbroath@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180120T150000Z
+DTEND:20180120T164500Z
+SUMMARY:Ayr United 4-1 Arbroath
+DESCRIPTION:Corn na hAlban
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180211-ayr-united-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180211
+DTEND;VALUE=DATE:20180212
+SUMMARY:AYR | Corn na hAlban | Cúigiú babhta | 🏟️ | Rangers 🇬🇧
+DESCRIPTION:Tús an chluiche: 15:30 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180211-ayr-united-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180211T143000Z
+DTEND:20180211T161500Z
+SUMMARY:Ayr United 1-6 Rangers
+DESCRIPTION:Corn na hAlban
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181124-beith-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181124
+DTEND;VALUE=DATE:20181125
+SUMMARY:AYR | Corn na hAlban | Tríú babhta | ✈️ | Beith 🇬🇧
+DESCRIPTION:Tús an chluiche: 14:30 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Bellsdale Park\, Beith
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181124-beith-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181124T133000Z
+DTEND:20181124T151500Z
+SUMMARY:Beith 0-3 Ayr United
+DESCRIPTION:Corn na hAlban
+LOCATION:Bellsdale Park\, Beith
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20190119-auchinleck-talbot-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190119
+DTEND;VALUE=DATE:20190120
+SUMMARY:AYR | Corn na hAlban | Ceathrú babhta | ✈️ | Auchinleck Talbot
+  🇬🇧
+DESCRIPTION:Tús an chluiche: 13:15 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Beechwood Park\, Auchinleck
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20190119-auchinleck-talbot-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190119T121500Z
+DTEND:20190119T140000Z
+SUMMARY:Auchinleck Talbot 1-0 Ayr United
+DESCRIPTION:Corn na hAlban
+LOCATION:Beechwood Park\, Auchinleck
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20200118-ayr-united-ross-county-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200118
+DTEND;VALUE=DATE:20200119
+SUMMARY:AYR | Corn na hAlban | Ceathrú babhta | 🏟️ | Ross County 🇬
+ 🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20200118-ayr-united-ross-county@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200118T150000Z
+DTEND:20200118T164500Z
+SUMMARY:Ayr United 1-0 Ross County
+DESCRIPTION:Corn na hAlban
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20200208-ayr-united-st-johnstone-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200208
+DTEND;VALUE=DATE:20200209
+SUMMARY:AYR | Corn na hAlban | Cúigiú babhta | 🏟️ | St Johnstone 
+ 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:01 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20200208-ayr-united-st-johnstone@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200208T150100Z
+DTEND:20200208T164600Z
+SUMMARY:Ayr United 1-2 St Johnstone
+DESCRIPTION:Corn na hAlban
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210323-elgin-city-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210323
+DTEND;VALUE=DATE:20210324
+SUMMARY:AYR | Corn na hAlban | Postponed ties | ✈️ | Elgin City 🇬
+ 🇧
+DESCRIPTION:Tús an chluiche: 20:45 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Borough Briggs\, Elgin
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210323-elgin-city-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210323T194500Z
+DTEND:20210323T213000Z
+SUMMARY:Elgin City 0-4 Ayr United
+DESCRIPTION:Corn na hAlban
+LOCATION:Borough Briggs\, Elgin
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210403-ayr-united-clyde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210403
+DTEND;VALUE=DATE:20210404
+SUMMARY:AYR | Corn na hAlban | Tríú babhta | 🏟️ | Clyde 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210403-ayr-united-clyde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210403T140000Z
+DTEND:20210403T154500Z
+SUMMARY:Ayr United 0-1 Clyde
+DESCRIPTION:Corn na hAlban
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211127-ayr-united-albion-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211127
+DTEND;VALUE=DATE:20211128
+SUMMARY:AYR | Corn na hAlban | Tríú babhta | 🏟️ | Albion Rovers 🇬
+ 🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211127-ayr-united-albion-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211127T150000Z
+DTEND:20211127T164500Z
+SUMMARY:Ayr United 2-1 Albion Rovers
+DESCRIPTION:Corn na hAlban
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220122-ayr-united-st-mirren-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220122
+DTEND;VALUE=DATE:20220123
+SUMMARY:AYR | Corn na hAlban | Ceathrú babhta | 🏟️ | St Mirren 🇬
+ 🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220122-ayr-united-st-mirren@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220122T150000Z
+DTEND:20220122T164500Z
+SUMMARY:Ayr United 0-2 St Mirren
+DESCRIPTION:Corn na hAlban
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20221128-ayr-united-pollok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221128
+DTEND;VALUE=DATE:20221129
+SUMMARY:AYR | Corn na hAlban | Tríú babhta | 🏟️ | Pollok 🇬🇧
+DESCRIPTION:Tús an chluiche: 20:45 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20221128-ayr-united-pollok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221128T194500Z
+DTEND:20221128T213000Z
+SUMMARY:Ayr United 1-0 Pollok
+DESCRIPTION:Corn na hAlban
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230131-cove-rangers-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230131
+DTEND;VALUE=DATE:20230201
+SUMMARY:AYR | Corn na hAlban | Ceathrú babhta | ✈️ | Cove Rangers 🇬
+ 🇧
+DESCRIPTION:Tús an chluiche: 20:45 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Balmoral Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230131-cove-rangers-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230131T194500Z
+DTEND:20230131T213000Z
+SUMMARY:Cove Rangers 0-3 Ayr United
+DESCRIPTION:Corn na hAlban
+LOCATION:Balmoral Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230211-ayr-united-elgin-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230211
+DTEND;VALUE=DATE:20230212
+SUMMARY:AYR | Corn na hAlban | Cúigiú babhta | 🏟️ | Elgin City 🇬
+ 🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230211-ayr-united-elgin-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230211T150000Z
+DTEND:20230211T164500Z
+SUMMARY:Ayr United 4-1 Elgin City
+DESCRIPTION:Corn na hAlban
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230313-falkirk-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230313
+DTEND;VALUE=DATE:20230314
+SUMMARY:AYR | Corn na hAlban | Cluichí ceathrú ceannais | ✈️ | Falkir
+ k 🇬🇧
+DESCRIPTION:Tús an chluiche: 20:45 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Falkirk Stadium\, Falkirk
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230313-falkirk-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230313T194500Z
+DTEND:20230313T213000Z
+SUMMARY:Falkirk 2-1 Ayr United
+DESCRIPTION:Corn na hAlban
+LOCATION:Falkirk Stadium\, Falkirk
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20231125-peterhead-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231125
+DTEND;VALUE=DATE:20231126
+SUMMARY:AYR | Corn na hAlban | Tríú babhta | ✈️ | Peterhead 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Balmoor Stadium\, Peterhead
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20231125-peterhead-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231125T150000Z
+DTEND:20231125T164500Z
+SUMMARY:Peterhead 1-2 Ayr United
+DESCRIPTION:Corn na hAlban
+LOCATION:Balmoor Stadium\, Peterhead
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240120-ayr-united-kelty-hearts-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240120
+DTEND;VALUE=DATE:20240121
+SUMMARY:AYR | Corn na hAlban | Ceathrú babhta | 🏟️ | Kelty Hearts 
+ 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240120-ayr-united-kelty-hearts@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240120T150000Z
+DTEND:20240120T164500Z
+SUMMARY:Ayr United 3-0 Kelty Hearts
+DESCRIPTION:Corn na hAlban
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240210-rangers-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240210
+DTEND;VALUE=DATE:20240211
+SUMMARY:AYR | Corn na hAlban | Cúigiú babhta | ✈️ | Rangers 🇬🇧
+DESCRIPTION:Tús an chluiche: 18:30 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240210-rangers-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240210T173000Z
+DTEND:20240210T191500Z
+SUMMARY:Rangers 2-0 Ayr United
+DESCRIPTION:Corn na hAlban
+LOCATION:Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20241130-ayr-united-greenock-morton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241130
+DTEND;VALUE=DATE:20241201
+SUMMARY:AYR | Corn na hAlban | Tríú babhta | 🏟️ | Greenock Morton 
+ 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20241130-ayr-united-greenock-morton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241130T150000Z
+DTEND:20241130T164500Z
+SUMMARY:Ayr United 2-0 Greenock Morton
+DESCRIPTION:Corn na hAlban
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250118-broxburn-athletic-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250118
+DTEND;VALUE=DATE:20250119
+SUMMARY:AYR | Corn na hAlban | Ceathrú babhta | ✈️ | Broxburn Athletic
+  🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Albyn Park\, Broxburn
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250118-broxburn-athletic-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250118T150000Z
+DTEND:20250118T164500Z
+SUMMARY:Broxburn Athletic 0-8 Ayr United
+DESCRIPTION:Corn na hAlban
+LOCATION:Albyn Park\, Broxburn
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250207-ayr-united-hibernian-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250207
+DTEND;VALUE=DATE:20250208
+SUMMARY:AYR | Corn na hAlban | Cúigiú babhta | 🏟️ | Hibernian 🇬
+ 🇧
+DESCRIPTION:Tús an chluiche: 20:45 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250207-ayr-united-hibernian@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250207T194500Z
+DTEND:20250207T213000Z
+SUMMARY:Ayr United 0-1 Hibernian
+DESCRIPTION:Corn na hAlban
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20251129-ayr-united-turriff-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251129
+DTEND;VALUE=DATE:20251130
+SUMMARY:AYR | Corn na hAlban | Tríú babhta | 🏟️ | Turriff United 
+ 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20251129-ayr-united-turriff-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251129T150000Z
+DTEND:20251129T164500Z
+SUMMARY:Ayr United 3-0 Turriff United
+DESCRIPTION:Corn na hAlban
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20260117-dundee-united-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260117
+DTEND;VALUE=DATE:20260118
+SUMMARY:AYR | Corn na hAlban | Ceathrú babhta | ✈️ | Dundee United 
+ 🇬🇧
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
+ d: Tannadice Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20260117-dundee-united-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260117T150000Z
+DTEND:20260117T164500Z
+SUMMARY:Dundee United 2-0 Ayr United
+DESCRIPTION:Corn na hAlban
+LOCATION:Tannadice Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
 UID:scotleaguecup-20260814-kilmarnock-ayr-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260815
 SUMMARY:AYR | Corn na Sraithe | Dara babhta | ✈️ | Kilmarnock 🇬🇧
@@ -18,7 +1029,7 @@ DESCRIPTION:Tús an chluiche: 20:45 (Europe/Madrid) · Corn Sraithe na hAlb
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20260814-kilmarnock-ayr-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260814T184500Z
 DTEND:20260814T203000Z
 SUMMARY:Kilmarnock 3-2 Ayr United
@@ -27,7 +1038,7 @@ LOCATION:Rugby Park\, Kilmarnock
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20261127-largs-thistle-ayr-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:AYR | Corn na hAlban | Tríú babhta | ✈️ | Largs Thistle 🇬
@@ -37,7 +1048,7 @@ DESCRIPTION:Tús an chluiche: 20:30 (Europe/Madrid) · Corn na hAlban\nStai
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20261127-largs-thistle-ayr-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261127T193000Z
 DTEND:20261127T211500Z
 SUMMARY:Largs Thistle 0-3 Ayr United
@@ -46,7 +1057,7 @@ LOCATION:Barrfields Park\, Largs
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20261212-ayr-united-livingston-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:AYR | Championship | 🏟️ | Livingston 🇬🇧
@@ -54,7 +1065,7 @@ DESCRIPTION:Championship na hAlban\nStaid: Somerset Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20261212-ayr-united-livingston@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Ayr United 2-0 Livingston
@@ -63,7 +1074,7 @@ LOCATION:Somerset Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20261219-partick-thistle-ayr-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:AYR | Championship | ✈️ | Partick Thistle 🇬🇧
@@ -71,7 +1082,7 @@ DESCRIPTION:Am le deimhniú · Championship na hAlban
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20261219-partick-thistle-ayr-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Partick Thistle - Ayr United · TBD
@@ -81,7 +1092,7 @@ LOCATION:Firhill Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20261223-ayr-united-greenock-morton-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:AYR | Championship | 🏟️ | Greenock Morton 🇬🇧
@@ -89,7 +1100,7 @@ DESCRIPTION:Am le deimhniú · Championship na hAlban
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20261223-ayr-united-greenock-morton@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Ayr United - Greenock Morton · TBD
@@ -99,7 +1110,7 @@ LOCATION:Somerset Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270102-queen-s-park-ayr-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:AYR | Championship | ✈️ | Queen's Park 🇬🇧
@@ -107,7 +1118,7 @@ DESCRIPTION:Am le deimhniú · Championship na hAlban
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270102-queen-s-park-ayr-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Queen's Park - Ayr United · TBD
@@ -117,7 +1128,7 @@ LOCATION:Lesser Hampden
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270105-greenock-morton-ayr-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:AYR | Championship | ✈️ | Greenock Morton 🇬🇧
@@ -125,7 +1136,7 @@ DESCRIPTION:Am le deimhniú · Championship na hAlban
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270105-greenock-morton-ayr-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Greenock Morton - Ayr United · TBD
@@ -135,7 +1146,7 @@ LOCATION:Cappielow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270109-ayr-united-arbroath-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:AYR | Championship | 🏟️ | Arbroath 🇬🇧
@@ -143,7 +1154,7 @@ DESCRIPTION:Am le deimhniú · Championship na hAlban
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270109-ayr-united-arbroath@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Ayr United - Arbroath · TBD
@@ -153,7 +1164,7 @@ LOCATION:Somerset Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20270116-arbroath-ayr-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:AYR | Corn na hAlban | Ceathrú babhta | ✈️ | Arbroath 🇬🇧
@@ -162,7 +1173,7 @@ DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hAlban\nStai
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20270116-arbroath-ayr-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:Arbroath - Ayr United
@@ -171,7 +1182,7 @@ LOCATION:Gayfield Park\, Arbroath
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270123-raith-rovers-ayr-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:AYR | Championship | ✈️ | Raith Rovers 🇬🇧
@@ -179,7 +1190,7 @@ DESCRIPTION:Am le deimhniú · Championship na hAlban
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270123-raith-rovers-ayr-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Raith Rovers - Ayr United · TBD
@@ -189,7 +1200,7 @@ LOCATION:Stark's Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270130-dunfermline-athletic-ayr-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:AYR | Championship | ✈️ | Dunfermline Athletic 🇬🇧
@@ -197,7 +1208,7 @@ DESCRIPTION:Am le deimhniú · Championship na hAlban
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270130-dunfermline-athletic-ayr-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Dunfermline Athletic - Ayr United · TBD
@@ -207,7 +1218,7 @@ LOCATION:East End Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270213-ayr-united-inverness-caledonian-thistle-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:AYR | Championship | 🏟️ | Inverness Caledonian Thistle 🇬
@@ -216,7 +1227,7 @@ DESCRIPTION:Am le deimhniú · Championship na hAlban
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270213-ayr-united-inverness-caledonian-thistle@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Ayr United - Inverness Caledonian Thistle · TBD
@@ -226,7 +1237,7 @@ LOCATION:Somerset Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270220-ayr-united-stenhousemuir-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:AYR | Championship | 🏟️ | Stenhousemuir 🇬🇧
@@ -234,7 +1245,7 @@ DESCRIPTION:Am le deimhniú · Championship na hAlban
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270220-ayr-united-stenhousemuir@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Ayr United - Stenhousemuir · TBD
@@ -244,7 +1255,7 @@ LOCATION:Somerset Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270227-livingston-ayr-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:AYR | Championship | ✈️ | Livingston 🇬🇧
@@ -252,7 +1263,7 @@ DESCRIPTION:Am le deimhniú · Championship na hAlban
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270227-livingston-ayr-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Livingston - Ayr United · TBD
@@ -261,7 +1272,7 @@ DESCRIPTION:Ag fanacht le deimhniú: níl am tosaithe oifigiúil go fóill.
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270306-ayr-united-partick-thistle-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:AYR | Championship | 🏟️ | Partick Thistle 🇬🇧
@@ -269,7 +1280,7 @@ DESCRIPTION:Am le deimhniú · Championship na hAlban
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270306-ayr-united-partick-thistle@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Ayr United - Partick Thistle · TBD
@@ -279,7 +1290,7 @@ LOCATION:Somerset Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270313-greenock-morton-ayr-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:AYR | Championship | ✈️ | Greenock Morton 🇬🇧
@@ -287,7 +1298,7 @@ DESCRIPTION:Am le deimhniú · Championship na hAlban
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270313-greenock-morton-ayr-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Greenock Morton - Ayr United · TBD
@@ -297,7 +1308,7 @@ LOCATION:Cappielow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270320-ayr-united-queen-s-park-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:AYR | Championship | 🏟️ | Queen's Park 🇬🇧
@@ -305,7 +1316,7 @@ DESCRIPTION:Am le deimhniú · Championship na hAlban
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270320-ayr-united-queen-s-park@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Ayr United - Queen's Park · TBD
@@ -315,7 +1326,7 @@ LOCATION:Somerset Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270327-arbroath-ayr-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:AYR | Championship | ✈️ | Arbroath 🇬🇧
@@ -323,7 +1334,7 @@ DESCRIPTION:Am le deimhniú · Championship na hAlban
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270327-arbroath-ayr-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Arbroath - Ayr United · TBD
@@ -333,7 +1344,7 @@ LOCATION:Gayfield Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270403-ayr-united-raith-rovers-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:AYR | Championship | 🏟️ | Raith Rovers 🇬🇧
@@ -341,7 +1352,7 @@ DESCRIPTION:Am le deimhniú · Championship na hAlban
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270403-ayr-united-raith-rovers@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Ayr United - Raith Rovers · TBD
@@ -351,7 +1362,7 @@ LOCATION:Somerset Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270410-ayr-united-dunfermline-athletic-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:AYR | Championship | 🏟️ | Dunfermline Athletic 🇬🇧
@@ -359,7 +1370,7 @@ DESCRIPTION:Am le deimhniú · Championship na hAlban
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270410-ayr-united-dunfermline-athletic@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Ayr United - Dunfermline Athletic · TBD
@@ -369,7 +1380,7 @@ LOCATION:Somerset Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270417-inverness-caledonian-thistle-ayr-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:AYR | Championship | ✈️ | Inverness Caledonian Thistle 🇬🇧
@@ -377,7 +1388,7 @@ DESCRIPTION:Am le deimhniú · Championship na hAlban
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270417-inverness-caledonian-thistle-ayr-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Inverness Caledonian Thistle - Ayr United · TBD
@@ -387,7 +1398,7 @@ LOCATION:Caledonian Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270424-stenhousemuir-ayr-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:AYR | Championship | ✈️ | Stenhousemuir 🇬🇧
@@ -395,7 +1406,7 @@ DESCRIPTION:Am le deimhniú · Championship na hAlban
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270424-stenhousemuir-ayr-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Stenhousemuir - Ayr United · TBD
@@ -405,7 +1416,7 @@ LOCATION:Ochilview Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270430-ayr-united-livingston-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:AYR | Championship | 🏟️ | Livingston 🇬🇧
@@ -413,7 +1424,7 @@ DESCRIPTION:Am le deimhniú · Championship na hAlban
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270430-ayr-united-livingston@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Ayr United - Livingston · TBD

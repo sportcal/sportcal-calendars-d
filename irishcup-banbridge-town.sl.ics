@@ -7,8 +7,169 @@ X-WR-CALNAME:Banbridge Town · Pokal Northern Ireland
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:irishcup-20121208-queen-s-university-banbridge-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121208
+DTEND;VALUE=DATE:20121209
+SUMMARY:BANBRIDGE TOWN | Pokal Northern Ireland | Četrti krog | ✈️ | Q
+ ueen's University 🇬🇧
+DESCRIPTION:Pokal Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20121208-queen-s-university-banbridge-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121208
+DTEND;VALUE=DATE:20121209
+SUMMARY:Queen's University 3-1 Banbridge Town
+DESCRIPTION:Pokal Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131207-banbridge-town-rathfriland-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131207
+DTEND;VALUE=DATE:20131208
+SUMMARY:BANBRIDGE TOWN | Pokal Northern Ireland | Četrti krog | 🏟️ | 
+ Rathfriland Rangers 🇬🇧
+DESCRIPTION:Pokal Northern Ireland\nStadion: Crystal Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131207-banbridge-town-rathfriland-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131207
+DTEND;VALUE=DATE:20131208
+SUMMARY:Banbridge Town 4-2 Rathfriland Rangers
+DESCRIPTION:Pokal Northern Ireland
+LOCATION:Crystal Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20140111-ballymoney-united-banbridge-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140111
+DTEND;VALUE=DATE:20140112
+SUMMARY:BANBRIDGE TOWN | Pokal Northern Ireland | Peti krog | ✈️ | Ball
+ ymoney United 🇬🇧
+DESCRIPTION:Začetek: 16:00 (Europe/Madrid) · Pokal Northern Ireland\nStad
+ ion: Riada Stadium\, Ballymoney
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20140111-ballymoney-united-banbridge-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140111T150000Z
+DTEND:20140111T164500Z
+SUMMARY:Ballymoney United 1-0 Banbridge Town
+DESCRIPTION:Pokal Northern Ireland
+LOCATION:Riada Stadium\, Ballymoney
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20230812-banbridge-town-cookstown-youth-nl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230812
+DTEND;VALUE=DATE:20230813
+SUMMARY:BANBRIDGE TOWN | Pokal Northern Ireland | Prvi krog | 🏟️ | Coo
+ kstown Youth (NL) 🇬🇧
+DESCRIPTION:Pokal Northern Ireland\nStadion: Crystal Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20230812-banbridge-town-cookstown-youth-nl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230812
+DTEND;VALUE=DATE:20230813
+SUMMARY:Banbridge Town 8-1 Cookstown Youth (NL)
+DESCRIPTION:Pokal Northern Ireland
+LOCATION:Crystal Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20230916-banbridge-town-moyola-park-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230916
+DTEND;VALUE=DATE:20230917
+SUMMARY:BANBRIDGE TOWN | Pokal Northern Ireland | Drugi krog | 🏟️ | Mo
+ yola Park 🇬🇧
+DESCRIPTION:Pokal Northern Ireland\nStadion: Crystal Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20230916-banbridge-town-moyola-park@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230916
+DTEND;VALUE=DATE:20230917
+SUMMARY:Banbridge Town 0-1 Moyola Park
+DESCRIPTION:Pokal Northern Ireland
+LOCATION:Crystal Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240914-banbridge-town-psni-nl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240914
+DTEND;VALUE=DATE:20240915
+SUMMARY:BANBRIDGE TOWN | Pokal Northern Ireland | Drugi krog | 🏟️ | PS
+ NI (NL) 🇬🇧
+DESCRIPTION:Pokal Northern Ireland\nStadion: Crystal Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240914-banbridge-town-psni-nl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240914
+DTEND;VALUE=DATE:20240915
+SUMMARY:Banbridge Town 3-0 PSNI (NL)
+DESCRIPTION:Pokal Northern Ireland
+LOCATION:Crystal Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20241026-banbridge-town-coagh-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241026
+DTEND;VALUE=DATE:20241027
+SUMMARY:BANBRIDGE TOWN | Pokal Northern Ireland | Tretji krog | 🏟️ | C
+ oagh United 🇬🇧
+DESCRIPTION:Pokal Northern Ireland\nStadion: Crystal Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20241026-banbridge-town-coagh-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241026
+DTEND;VALUE=DATE:20241027
+SUMMARY:Banbridge Town 3-0 Coagh United
+DESCRIPTION:Pokal Northern Ireland
+LOCATION:Crystal Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20241130-knockbreda-banbridge-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241130
+DTEND;VALUE=DATE:20241201
+SUMMARY:BANBRIDGE TOWN | Pokal Northern Ireland | Četrti krog | ✈️ | K
+ nockbreda 🇬🇧
+DESCRIPTION:Pokal Northern Ireland\nStadion: Breda Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20241130-knockbreda-banbridge-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241130
+DTEND;VALUE=DATE:20241201
+SUMMARY:Knockbreda 3-0 Banbridge Town
+DESCRIPTION:Pokal Northern Ireland
+LOCATION:Breda Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250809-holywood-nl-banbridge-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250809
+DTEND;VALUE=DATE:20250810
+SUMMARY:BANBRIDGE TOWN | Pokal Northern Ireland | Prvi krog | ✈️ | Holy
+ wood (NL) 🇬🇧
+DESCRIPTION:Pokal Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250809-holywood-nl-banbridge-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250809
+DTEND;VALUE=DATE:20250810
+SUMMARY:Holywood (NL) 3-1 Banbridge Town
+DESCRIPTION:Pokal Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
 UID:irishcup-20260912-banbridge-town-ards-rangers-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:BANBRIDGE TOWN | Pokal Northern Ireland | Drugi krog | 🏟️ | Ar
@@ -17,7 +178,7 @@ DESCRIPTION:Pokal Northern Ireland\nStadion: Crystal Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-banbridge-town-ards-rangers@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Banbridge Town 0-3 Ards Rangers

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shotts Bon Accord · Škotijos taurė
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scottishcup-20120825-shotts-bon-accord-edinburgh-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120825
+DTEND;VALUE=DATE:20120826
+SUMMARY:SHOTTS BON ACCORD | Škotijos taurė | Pirmasis etapas | 🏟️ | 
+ Edinburgh City 🇬🇧
+DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Škotijos taurė\
+ nStadionas: Hannah Park\, Shotts
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120825-shotts-bon-accord-edinburgh-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120825T140000Z
+DTEND:20120825T154500Z
+SUMMARY:Shotts Bon Accord 1-1 Edinburgh City
+DESCRIPTION:Škotijos taurė
+LOCATION:Hannah Park\, Shotts
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120901-edinburgh-city-shotts-bon-accord-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120901
+DTEND;VALUE=DATE:20120902
+SUMMARY:SHOTTS BON ACCORD | Škotijos taurė | First round Replays | ✈️
+  | Edinburgh City 🇬🇧
+DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Škotijos taurė\
+ nStadionas: Meadowbank Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120901-edinburgh-city-shotts-bon-accord@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120901T140000Z
+DTEND:20120901T154500Z
+SUMMARY:Edinburgh City 4-1 Shotts Bon Accord
+DESCRIPTION:Škotijos taurė
+LOCATION:Meadowbank Stadium\, Edinburgh
+END:VEVENT
+END:VCALENDAR

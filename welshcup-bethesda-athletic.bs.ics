@@ -7,8 +7,26 @@ X-WR-CALNAME:Bethesda Athletic · Kup Wales
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:welshcup-20230729-bethesda-athletic-llanrwst-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230729
+DTEND;VALUE=DATE:20230730
+SUMMARY:BETHESDA ATHLETIC | Kup Wales | North Central | 🏟️ | Llanrwst 
+ United 🇬🇧
+DESCRIPTION:Kup Wales\nStadion: Parc Meurig[[Bethesda\, Gwynedd|Bethesda]]
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230729-bethesda-athletic-llanrwst-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230729
+DTEND;VALUE=DATE:20230730
+SUMMARY:Bethesda Athletic 1-4 Llanrwst United
+DESCRIPTION:Kup Wales
+LOCATION:Parc Meurig[[Bethesda\, Gwynedd|Bethesda]]
+END:VEVENT
+BEGIN:VEVENT
 UID:welshcup-20260725-llansantffraid-village-bethesda-athletic-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:BETHESDA ATHLETIC | Kup Wales | Prvo kvalifikacijsko kolo | ✈️ 
@@ -18,7 +36,7 @@ DESCRIPTION:Kup Wales\nStadion: Recreation Ground\, Llansanffraid-ym-Mechai
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260725-llansantffraid-village-bethesda-athletic@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Llansantffraid Village 2-2 Bethesda Athletic
@@ -27,7 +45,7 @@ LOCATION:Recreation Ground\, Llansanffraid-ym-Mechain
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260822-bethesda-athletic-nantlle-vale-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:BETHESDA ATHLETIC | Kup Wales | Drugo kvalifikacijsko kolo | 🏟
@@ -36,7 +54,7 @@ DESCRIPTION:Kup Wales\nStadion: Parc Meurig[[Bethesda\, Gwynedd|Bethesda]]
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260822-bethesda-athletic-nantlle-vale@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Bethesda Athletic 1-6 Nantlle Vale

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Basingstoke Town · Ženski FA kup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20171112-plymouth-argyle-basingstoke-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171112
+DTEND;VALUE=DATE:20171113
+SUMMARY:BASINGSTOKE TOWN | Ženski FA kup | First round proper | ✈️ | P
+ lymouth Argyle 🇬🇧
+DESCRIPTION:Vrijeme početka čeka potvrdu · Ženski FA kup
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171112-plymouth-argyle-basingstoke-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171112
+DTEND;VALUE=DATE:20171113
+SUMMARY:Plymouth Argyle - Basingstoke Town · TBD
+DESCRIPTION:Čeka se potvrda: vrijeme početka još nije zvanično. · Žen
+ ski FA kup
+END:VEVENT
+END:VCALENDAR

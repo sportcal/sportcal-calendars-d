@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Turun Weikot · Somija kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220305-tukv-2-turun-weikot-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220305
+DTEND;VALUE=DATE:20220306
+SUMMARY:TURUN WEIKOT | Somija kauss | Pirmā kārta - Grup 1 | ✈️ | TuK
+ V 2 🇫🇮
+DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Somija kauss\nStadion
+ s: Kupittaa 5\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220305-tukv-2-turun-weikot@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220305T160000Z
+DTEND:20220305T174500Z
+SUMMARY:TuKV 2 0-4 Turun Weikot
+DESCRIPTION:Somija kauss
+LOCATION:Kupittaa 5\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220320-turun-weikot-fc-aland-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220320
+DTEND;VALUE=DATE:20220321
+SUMMARY:TURUN WEIKOT | Somija kauss | Otrā kārta - Grup 1 | 🏟️ | FC 
+ Åland 🇫🇮
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Somija kauss\nStadion
+ s: Kupittaan liikuntakeskus 5\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220320-turun-weikot-fc-aland@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220320T150000Z
+DTEND:20220320T164500Z
+SUMMARY:Turun Weikot 1-5 FC Åland
+DESCRIPTION:Somija kauss
+LOCATION:Kupittaan liikuntakeskus 5\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230325-turun-weikot-maskun-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230325
+DTEND;VALUE=DATE:20230326
+SUMMARY:TURUN WEIKOT | Somija kauss | 1. kārta - Grup 3 | 🏟️ | Maskun
+  Palloseura 🇫🇮
+DESCRIPTION:Somija kauss\nStadions: Kupittaa\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230325-turun-weikot-maskun-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230325
+DTEND;VALUE=DATE:20230326
+SUMMARY:Turun Weikot 1-1 Maskun Palloseura
+DESCRIPTION:Somija kauss\nMaskun Palloseura won 4–3 on penalties.
+LOCATION:Kupittaa\, Turku
+END:VEVENT
+END:VCALENDAR

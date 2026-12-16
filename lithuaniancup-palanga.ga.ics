@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Palanga · Corn an Liotuáin
+X-WR-CALDESC:Data from Wikipedia (lt.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:lithuaniancup-20130924-kupsc-palanga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130924
+DTEND;VALUE=DATE:20130925
+SUMMARY:PALANGA | Corn an Liotuáin | Tríú babhta | ✈️ | Kupsc 🇱
+ 🇹
+DESCRIPTION:Corn an Liotuáin
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20130924-kupsc-palanga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130924
+DTEND;VALUE=DATE:20130925
+SUMMARY:Kupsc 0-5 Palanga
+DESCRIPTION:Corn an Liotuáin
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20131002-palanga-kruoja-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131002
+DTEND;VALUE=DATE:20131003
+SUMMARY:PALANGA | Corn an Liotuáin | Ceathrú babhta | 🏟️ | Kruoja 
+ 🇱🇹
+DESCRIPTION:Corn an Liotuáin
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20131002-palanga-kruoja@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131002
+DTEND;VALUE=DATE:20131003
+SUMMARY:Palanga 1-4 Kruoja
+DESCRIPTION:Corn an Liotuáin
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170429-prienai-palanga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170429
+DTEND;VALUE=DATE:20170430
+SUMMARY:PALANGA | Corn an Liotuáin | Céad babhta | ✈️ | Prienai 🇱
+ 🇹
+DESCRIPTION:Tús an chluiche: 14:00 (Europe/Madrid) · Corn an Liotuáin\nS
+ taid: Birštonas Stadium\, Birštonas\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170429-prienai-palanga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170429T120000Z
+DTEND:20170429T134500Z
+SUMMARY:Prienai 2-5 Palanga
+DESCRIPTION:Corn an Liotuáin
+LOCATION:Birštonas Stadium\, Birštonas\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170528-palanga-utenis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170528
+DTEND;VALUE=DATE:20170529
+SUMMARY:PALANGA | Corn an Liotuáin | Babhta na 32 | 🏟️ | Utenis 🇱
+ 🇹
+DESCRIPTION:Tús an chluiche: 17:30 (Europe/Madrid) · Corn an Liotuáin\nS
+ taid: Palanga Stadium\, Palanga\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170528-palanga-utenis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170528T153000Z
+DTEND:20170528T171500Z
+SUMMARY:Palanga 1-0 Utenis
+DESCRIPTION:Corn an Liotuáin
+LOCATION:Palanga Stadium\, Palanga\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170623-panerys-palanga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170623
+DTEND;VALUE=DATE:20170624
+SUMMARY:PALANGA | Corn an Liotuáin | Babhta na 16 | ✈️ | Panerys 🇱
+ 🇹
+DESCRIPTION:Tús an chluiche: 19:00 (Europe/Madrid) · Corn an Liotuáin\nS
+ taid: Senvagė Stadium\, Vilnius\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170623-panerys-palanga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170623T170000Z
+DTEND:20170623T184500Z
+SUMMARY:Panerys 3-2 Palanga
+DESCRIPTION:Corn an Liotuáin
+LOCATION:Senvagė Stadium\, Vilnius\, Lithuania
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,250 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kolkheti-1913 Poti · Gruzija taurė
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:georgiancup-20110817-kolkheti-khobi-kolkheti-1913-poti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110817
+DTEND;VALUE=DATE:20110818
+SUMMARY:KOLKHETI-1913 POTI | Gruzija taurė | First Legs | ✈️ | Kolkhet
+ i Khobi 🇬🇪
+DESCRIPTION:Gruzija taurė\nStadionas: Central Stadium\, Khobi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20110817-kolkheti-khobi-kolkheti-1913-poti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110817
+DTEND;VALUE=DATE:20110818
+SUMMARY:Kolkheti Khobi 2-1 Kolkheti-1913 Poti
+DESCRIPTION:Gruzija taurė
+LOCATION:Central Stadium\, Khobi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20110913-kolkheti-1913-poti-kolkheti-khobi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110913
+DTEND;VALUE=DATE:20110914
+SUMMARY:KOLKHETI-1913 POTI | Gruzija taurė | Second Legs | 🏟️ | Kolkh
+ eti Khobi 🇬🇪
+DESCRIPTION:Gruzija taurė\nStadionas: Evgrapi Shevardnadze Stadium\, Lanch
+ khuti
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20110913-kolkheti-1913-poti-kolkheti-khobi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110913
+DTEND;VALUE=DATE:20110914
+SUMMARY:Kolkheti-1913 Poti 1-0 Kolkheti Khobi
+DESCRIPTION:Gruzija taurė
+LOCATION:Evgrapi Shevardnadze Stadium\, Lanchkhuti
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20110928-zestaponi-kolkheti-1913-poti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110928
+DTEND;VALUE=DATE:20110929
+SUMMARY:KOLKHETI-1913 POTI | Gruzija taurė | First Legs | ✈️ | Zestapo
+ ni 🇬🇪
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Gruzija taurė\nS
+ tadionas: David Abashidze Stadium\, Zestaponi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20110928-zestaponi-kolkheti-1913-poti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110928T160000Z
+DTEND:20110928T174500Z
+SUMMARY:Zestaponi 2-1 Kolkheti-1913 Poti
+DESCRIPTION:Gruzija taurė
+LOCATION:David Abashidze Stadium\, Zestaponi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20111102-kolkheti-1913-poti-zestaponi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111102
+DTEND;VALUE=DATE:20111103
+SUMMARY:KOLKHETI-1913 POTI | Gruzija taurė | Second Legs | 🏟️ | Zesta
+ poni 🇬🇪
+DESCRIPTION:Gruzija taurė\nStadionas: Evgrapi Shevardnadze Stadium\, Lanch
+ khuti
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20111102-kolkheti-1913-poti-zestaponi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111102
+DTEND;VALUE=DATE:20111103
+SUMMARY:Kolkheti-1913 Poti 0-0 Zestaponi
+DESCRIPTION:Gruzija taurė
+LOCATION:Evgrapi Shevardnadze Stadium\, Lanchkhuti
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20120829-samgurali-kolkheti-1913-poti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120829
+DTEND;VALUE=DATE:20120830
+SUMMARY:KOLKHETI-1913 POTI | Gruzija taurė | First Legs | ✈️ | Samgura
+ li 🇬🇪
+DESCRIPTION:Rungtynių pradžia: 11:40 (Europe/Madrid) · Gruzija taurė\nS
+ tadionas: Stadioni 26 Maisi\, Tskaltubo
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20120829-samgurali-kolkheti-1913-poti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120829T094000Z
+DTEND:20120829T112500Z
+SUMMARY:Samgurali 0-2 Kolkheti-1913 Poti
+DESCRIPTION:Gruzija taurė
+LOCATION:Stadioni 26 Maisi\, Tskaltubo
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20120918-kolkheti-1913-poti-samgurali-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120918
+DTEND;VALUE=DATE:20120919
+SUMMARY:KOLKHETI-1913 POTI | Gruzija taurė | Second Legs | 🏟️ | Samgu
+ rali 🇬🇪
+DESCRIPTION:Rungtynių pradžia: 10:30 (Europe/Madrid) · Gruzija taurė\nS
+ tadionas: Fazisi Stadium\, Poti
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20120918-kolkheti-1913-poti-samgurali@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120918T083000Z
+DTEND:20120918T101500Z
+SUMMARY:Kolkheti-1913 Poti 3-1 Samgurali
+DESCRIPTION:Gruzija taurė
+LOCATION:Fazisi Stadium\, Poti
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20130226-kolkheti-1913-poti-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130226
+DTEND;VALUE=DATE:20130227
+SUMMARY:KOLKHETI-1913 POTI | Gruzija taurė | First Legs | 🏟️ | Dinamo
+  Tbilisi 🇬🇪
+DESCRIPTION:Gruzija taurė\nStadionas: Fazisi Stadium\, Poti
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20130226-kolkheti-1913-poti-dinamo-tbilisi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130226
+DTEND;VALUE=DATE:20130227
+SUMMARY:Kolkheti-1913 Poti 0-1 Dinamo Tbilisi
+DESCRIPTION:Gruzija taurė
+LOCATION:Fazisi Stadium\, Poti
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20130302-dinamo-tbilisi-kolkheti-1913-poti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130302
+DTEND;VALUE=DATE:20130303
+SUMMARY:KOLKHETI-1913 POTI | Gruzija taurė | Second Legs | ✈️ | Dinamo
+  Tbilisi 🇬🇪
+DESCRIPTION:Gruzija taurė\nStadionas: Dinamo Arena\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20130302-dinamo-tbilisi-kolkheti-1913-poti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130302
+DTEND;VALUE=DATE:20130303
+SUMMARY:Dinamo Tbilisi 3-0 Kolkheti-1913 Poti
+DESCRIPTION:Gruzija taurė
+LOCATION:Dinamo Arena\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20130822-samgurali-tskaltubo-kolkheti-1913-poti-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130822
+DTEND;VALUE=DATE:20130823
+SUMMARY:KOLKHETI-1913 POTI | Gruzija taurė | First legs | ✈️ | Samgura
+ li Tskaltubo 🇬🇪
+DESCRIPTION:Gruzija taurė\nStadionas: 26 May Stadium\, Tsqaltubo
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20130822-samgurali-tskaltubo-kolkheti-1913-poti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130822
+DTEND;VALUE=DATE:20130823
+SUMMARY:Samgurali Tskaltubo 1-2 Kolkheti-1913 Poti
+DESCRIPTION:Gruzija taurė
+LOCATION:26 May Stadium\, Tsqaltubo
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20130917-kolkheti-1913-poti-samgurali-tskaltubo-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130917
+DTEND;VALUE=DATE:20130918
+SUMMARY:KOLKHETI-1913 POTI | Gruzija taurė | Second legs | 🏟️ | Samgu
+ rali Tskaltubo 🇬🇪
+DESCRIPTION:Gruzija taurė\nStadionas: Fazisi Stadium\, Poti
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20130917-kolkheti-1913-poti-samgurali-tskaltubo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130917
+DTEND;VALUE=DATE:20130918
+SUMMARY:Kolkheti-1913 Poti 1-0 Samgurali Tskaltubo
+DESCRIPTION:Gruzija taurė
+LOCATION:Fazisi Stadium\, Poti
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160823-chiatura-kolkheti-1913-poti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160823
+DTEND;VALUE=DATE:20160824
+SUMMARY:KOLKHETI-1913 POTI | Gruzija taurė | Pirmasis etapas | ✈️ | Ch
+ iatura 🇬🇪
+DESCRIPTION:Gruzija taurė\nStadionas: Stadioni Temur Maghradze\, Chiatura
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160823-chiatura-kolkheti-1913-poti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160823
+DTEND;VALUE=DATE:20160824
+SUMMARY:Chiatura 0-3 Kolkheti-1913 Poti
+DESCRIPTION:Gruzija taurė
+LOCATION:Stadioni Temur Maghradze\, Chiatura
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160921-sioni-bolnisi-kolkheti-1913-poti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:KOLKHETI-1913 POTI | Gruzija taurė | Antrasis etapas | ✈️ | Si
+ oni Bolnisi 🇬🇪
+DESCRIPTION:Gruzija taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160921-sioni-bolnisi-kolkheti-1913-poti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:Sioni Bolnisi 0-1 Kolkheti-1913 Poti
+DESCRIPTION:Gruzija taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20161019-merani-martvili-kolkheti-1913-poti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161019
+DTEND;VALUE=DATE:20161020
+SUMMARY:KOLKHETI-1913 POTI | Gruzija taurė | Ketvirtfinaliai | ✈️ | Me
+ rani Martvili 🇬🇪
+DESCRIPTION:Rungtynių pradžia: 13:00 (Europe/Madrid) · Gruzija taurė\nS
+ tadionas: Tsentraluri Stadioni\, Martvili
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20161019-merani-martvili-kolkheti-1913-poti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161019T110000Z
+DTEND:20161019T124500Z
+SUMMARY:Merani Martvili 1-0 Kolkheti-1913 Poti
+DESCRIPTION:Gruzija taurė
+LOCATION:Tsentraluri Stadioni\, Martvili
+END:VEVENT
+END:VCALENDAR

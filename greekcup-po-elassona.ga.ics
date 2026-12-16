@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PO Elassona · Corn na Gréige
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20190825-po-elassona-souli-paramythia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190825
+DTEND;VALUE=DATE:20190826
+SUMMARY:PO ELASSONA | Corn na Gréige | Qualifying rounds | 🏟️ | Souli
+  Paramythia 🇬🇷
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na Gréige\nSta
+ id: Elassona Municipal Stadium\, Elassona
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190825-po-elassona-souli-paramythia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190825T140000Z
+DTEND:20190825T154500Z
+SUMMARY:PO Elassona 0-0 Souli Paramythia
+DESCRIPTION:Corn na Gréige\nPO Elassona won 4–2 on penalties.
+LOCATION:Elassona Municipal Stadium\, Elassona
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190831-po-elassona-tilikratis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190831
+DTEND;VALUE=DATE:20190901
+SUMMARY:PO ELASSONA | Corn na Gréige | Qualifying rounds | 🏟️ | Tilik
+ ratis 🇬🇷
+DESCRIPTION:Tús an chluiche: 15:30 (Europe/Madrid) · Corn na Gréige\nSta
+ id: Elassona Municipal Stadium\, Elassona
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190831-po-elassona-tilikratis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190831T133000Z
+DTEND:20190831T151500Z
+SUMMARY:PO Elassona 1-1 Tilikratis
+DESCRIPTION:Corn na Gréige\nPO Elassona won 5–3 on penalties.
+LOCATION:Elassona Municipal Stadium\, Elassona
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190914-po-elassona-enosis-aspropyrgos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190914
+DTEND;VALUE=DATE:20190915
+SUMMARY:PO ELASSONA | Corn na Gréige | Qualifying rounds | 🏟️ | Enosi
+ s Aspropyrgos 🇬🇷
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Corn na Gréige\nSta
+ id: Elassona Municipal Stadium\, Elassona
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190914-po-elassona-enosis-aspropyrgos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190914T130000Z
+DTEND:20190914T144500Z
+SUMMARY:PO Elassona 0-1 Enosis Aspropyrgos
+DESCRIPTION:Corn na Gréige
+LOCATION:Elassona Municipal Stadium\, Elassona
+END:VEVENT
+END:VCALENDAR

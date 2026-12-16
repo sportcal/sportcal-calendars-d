@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Širvėna · Pohár Litva
+X-WR-CALDESC:Data from Wikipedia (lt.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:lithuaniancup-20170429-sirvena-akmenes-cementas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170429
+DTEND;VALUE=DATE:20170430
+SUMMARY:ŠIRVĖNA | Pohár Litva | Prvé kolo | 🏟️ | Akmenės Cementas
+  🇱🇹
+DESCRIPTION:Začiatok: 12:00 (Europe/Madrid) · Pohár Litva\nŠtadión: Bi
+ ržai Stadium\, Biržai\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170429-sirvena-akmenes-cementas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170429T100000Z
+DTEND:20170429T114500Z
+SUMMARY:Širvėna 2-3 Akmenės Cementas
+DESCRIPTION:Pohár Litva
+LOCATION:Biržai Stadium\, Biržai\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240420-sirvena-babrungas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240420
+DTEND;VALUE=DATE:20240421
+SUMMARY:ŠIRVĖNA | Pohár Litva | Round I | 🏟️ | Babrungas 🇱🇹
+DESCRIPTION:Pohár Litva
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240420-sirvena-babrungas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240420
+DTEND;VALUE=DATE:20240421
+SUMMARY:Širvėna 0-5 Babrungas
+DESCRIPTION:Pohár Litva
+END:VEVENT
+END:VCALENDAR

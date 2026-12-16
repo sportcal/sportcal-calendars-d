@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Unia Swarzędz · Poľský pohár
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:pucharpolski-20100721-unia-swarzedz-polonia-s-ubice-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100721
+DTEND;VALUE=DATE:20100722
+SUMMARY:UNIA SWARZĘDZ | Poľský pohár | Extra Preliminary round | 🏟
+ ️ | Polonia Słubice 🇵🇱
+DESCRIPTION:Poľský pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20100721-unia-swarzedz-polonia-s-ubice@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100721
+DTEND;VALUE=DATE:20100722
+SUMMARY:Unia Swarzędz 1-0 Polonia Słubice
+DESCRIPTION:Poľský pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20100804-lech-rypin-unia-swarzedz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100804
+DTEND;VALUE=DATE:20100805
+SUMMARY:UNIA SWARZĘDZ | Poľský pohár | Predkolo | ✈️ | Lech Rypin 
+ 🇵🇱
+DESCRIPTION:Poľský pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20100804-lech-rypin-unia-swarzedz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100804
+DTEND;VALUE=DATE:20100805
+SUMMARY:Lech Rypin 2-2 Unia Swarzędz
+DESCRIPTION:Poľský pohár\nUnia Swarzędz won 3–2 on penalties. After e
+ xtra time.
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20100825-unia-swarzedz-pogon-szczecin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100825
+DTEND;VALUE=DATE:20100826
+SUMMARY:UNIA SWARZĘDZ | Poľský pohár | 1. kolo | 🏟️ | Pogoń Szcze
+ cin 🇵🇱
+DESCRIPTION:Poľský pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20100825-unia-swarzedz-pogon-szczecin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100825
+DTEND;VALUE=DATE:20100826
+SUMMARY:Unia Swarzędz 0-4 Pogoń Szczecin
+DESCRIPTION:Poľský pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20240925-mks-kluczbork-unia-swarzedz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240925
+DTEND;VALUE=DATE:20240926
+SUMMARY:UNIA SWARZĘDZ | Poľský pohár | Prvé kolo | ✈️ | MKS Kluczb
+ ork 🇵🇱
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Poľský pohár\nŠtadión:
+  Stadion Miejski\, Kluczbork
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20240925-mks-kluczbork-unia-swarzedz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240925T160000Z
+DTEND:20240925T174500Z
+SUMMARY:MKS Kluczbork 2-1 Unia Swarzędz
+DESCRIPTION:Poľský pohár
+LOCATION:Stadion Miejski\, Kluczbork
+END:VEVENT
+END:VCALENDAR

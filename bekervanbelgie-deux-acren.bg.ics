@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Deux Acren · Купа на Белгия
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-deux-acren-hamoir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:DEUX ACREN | Купа на Белгия | Пети кръг | 🏟
+ ️ | Hamoir 🇧🇪
+DESCRIPTION:Купа на Белгия\nСтадион: Stade des Camomille
+ s\, Deux-Acren
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-deux-acren-hamoir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:Deux Acren 2-0 Hamoir
+DESCRIPTION:Купа на Белгия
+LOCATION:Stade des Camomilles\, Deux-Acren
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150923-lokeren-deux-acren-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150923
+DTEND;VALUE=DATE:20150924
+SUMMARY:DEUX ACREN | Купа на Белгия | 6th Round | ✈️ | Loke
+ ren 🇧🇪
+DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Купа на Белги
+ я\nСтадион: Daknamstadion\, Lokeren
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150923-lokeren-deux-acren@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150923T180000Z
+DTEND:20150923T194500Z
+SUMMARY:Lokeren 6-2 Deux Acren
+DESCRIPTION:Купа на Белгия
+LOCATION:Daknamstadion\, Lokeren
+END:VEVENT
+END:VCALENDAR

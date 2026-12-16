@@ -7,8 +7,100 @@ X-WR-CALNAME:Glentoran · Kup Northern Ireland
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
+UID:nileaguecup-20130826-ballyclare-comrades-glentoran-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130826
+DTEND;VALUE=DATE:20130827
+SUMMARY:GLENTORAN | Kup Northern Ireland | Drugo kolo | ✈️ | Ballyclare
+  Comrades 🇬🇧
+DESCRIPTION:Kup Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20130826-ballyclare-comrades-glentoran@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130826
+DTEND;VALUE=DATE:20130827
+SUMMARY:Ballyclare Comrades 0-2 Glentoran
+DESCRIPTION:Kup Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20131008-glentoran-linfield-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131008
+DTEND;VALUE=DATE:20131009
+SUMMARY:GLENTORAN | Kup Northern Ireland | Treće kolo | 🏟️ | Linfield
+  🇬🇧
+DESCRIPTION:Kup Northern Ireland\nStadion: The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20131008-glentoran-linfield@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131008
+DTEND;VALUE=DATE:20131009
+SUMMARY:Glentoran 0-0 Linfield
+DESCRIPTION:Kup Northern Ireland
+LOCATION:The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20140825-moyola-park-glentoran-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140825
+DTEND;VALUE=DATE:20140826
+SUMMARY:GLENTORAN | Kup Northern Ireland | Drugo kolo | ✈️ | Moyola Par
+ k 🇬🇧
+DESCRIPTION:Kup Northern Ireland\nStadion: Mill Meadow
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20140825-moyola-park-glentoran@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140825
+DTEND;VALUE=DATE:20140826
+SUMMARY:Moyola Park 1-2 Glentoran
+DESCRIPTION:Kup Northern Ireland
+LOCATION:Mill Meadow
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20141007-glenavon-glentoran-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141007
+DTEND;VALUE=DATE:20141008
+SUMMARY:GLENTORAN | Kup Northern Ireland | Treće kolo | ✈️ | Glenavon 
+ 🇬🇧
+DESCRIPTION:Početak: 21:45 (Europe/Madrid) · Kup Northern Ireland\nStadio
+ n: Mourneview Park\, Lurgan
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20141007-glenavon-glentoran@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141007T194500Z
+DTEND:20141007T213000Z
+SUMMARY:Glenavon 1-5 Glentoran
+DESCRIPTION:Kup Northern Ireland
+LOCATION:Mourneview Park\, Lurgan
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20141111-ballinamallard-united-glentoran-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141111
+DTEND;VALUE=DATE:20141112
+SUMMARY:GLENTORAN | Kup Northern Ireland | Četvrtfinala | ✈️ | Ballina
+ mallard United 🇬🇧
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Northern Ireland\nStadio
+ n: Ferney Park\, Ballinamallard
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20141111-ballinamallard-united-glentoran@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141111T194500Z
+DTEND:20141111T213000Z
+SUMMARY:Ballinamallard United 1-1 Glentoran
+DESCRIPTION:Kup Northern Ireland\nBallinamallard United won 4–1 on penalt
+ ies.
+LOCATION:Ferney Park\, Ballinamallard
+END:VEVENT
+BEGIN:VEVENT
 UID:nileaguecup-20261124-glentoran-larne-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:GLENTORAN | Kup Northern Ireland | Osmina finala | 🏟️ | Larne 
@@ -18,7 +110,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Northern Ireland\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-glentoran-larne@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261124T194500Z
 DTEND:20261124T213000Z
 SUMMARY:Glentoran 2-3 Larne

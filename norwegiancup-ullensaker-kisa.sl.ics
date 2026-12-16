@@ -7,8 +7,139 @@ X-WR-CALNAME:Ullensaker/Kisa · Norveški pokal
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:norwegiancup-20170426-skedsmo-ullensaker-kisa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170426
+DTEND;VALUE=DATE:20170427
+SUMMARY:ULL/KISA | Norveški pokal | Prvi krog | ✈️ | Skedsmo 🇳🇴
+DESCRIPTION:Začetek: 18:00 (Europe/Madrid) · Norveški pokal\nStadion: Sk
+ edsmo stadion\, Skedsmokorset
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-skedsmo-ullensaker-kisa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170426T160000Z
+DTEND:20170426T174500Z
+SUMMARY:Skedsmo 1-4 Ullensaker/Kisa
+DESCRIPTION:Norveški pokal
+LOCATION:Skedsmo stadion\, Skedsmokorset
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170524-ullensaker-kisa-alta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170524
+DTEND;VALUE=DATE:20170525
+SUMMARY:ULL/KISA | Norveški pokal | Drugi krog | 🏟️ | Alta 🇳🇴
+DESCRIPTION:Začetek: 18:00 (Europe/Madrid) · Norveški pokal\nStadion: UK
+ I Arena\, Jessheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170524-ullensaker-kisa-alta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170524T160000Z
+DTEND:20170524T174500Z
+SUMMARY:Ullensaker/Kisa 2-0 Alta
+DESCRIPTION:Norveški pokal
+LOCATION:UKI Arena\, Jessheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-gjellerasen-ullensaker-kisa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:ULL/KISA | Norveški pokal | Prvi krog | ✈️ | Gjelleråsen 🇳
+ 🇴
+DESCRIPTION:Začetek: 18:00 (Europe/Madrid) · Norveški pokal\nStadion: Li
+  kunstgress\, Slattum (Nittedal)
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-gjellerasen-ullensaker-kisa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T160000Z
+DTEND:20180418T174500Z
+SUMMARY:Gjelleråsen 0-3 Ullensaker/Kisa
+DESCRIPTION:Norveški pokal
+LOCATION:Li kunstgress\, Slattum (Nittedal)
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180502-kjelsas-ullensaker-kisa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180502
+DTEND;VALUE=DATE:20180503
+SUMMARY:ULL/KISA | Norveški pokal | Drugi krog | ✈️ | Kjelsås 🇳
+ 🇴
+DESCRIPTION:Začetek: 18:00 (Europe/Madrid) · Norveški pokal\nStadion: Gr
+ efsen Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180502-kjelsas-ullensaker-kisa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180502T160000Z
+DTEND:20180502T174500Z
+SUMMARY:Kjelsås 0-3 Ullensaker/Kisa
+DESCRIPTION:Norveški pokal
+LOCATION:Grefsen Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180509-ullensaker-kisa-kongsvinger-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180509
+DTEND;VALUE=DATE:20180510
+SUMMARY:ULL/KISA | Norveški pokal | Tretji krog | 🏟️ | Kongsvinger 
+ 🇳🇴
+DESCRIPTION:Začetek: 18:00 (Europe/Madrid) · Norveški pokal\nStadion: Je
+ ssheim Stadion\, Jessheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180509-ullensaker-kisa-kongsvinger@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180509T160000Z
+DTEND:20180509T174500Z
+SUMMARY:Ullensaker/Kisa 3-2 Kongsvinger
+DESCRIPTION:Norveški pokal
+LOCATION:Jessheim Stadion\, Jessheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180613-ullensaker-kisa-bryne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180613
+DTEND;VALUE=DATE:20180614
+SUMMARY:ULL/KISA | Norveški pokal | Četrti krog | 🏟️ | Bryne 🇳
+ 🇴
+DESCRIPTION:Začetek: 18:30 (Europe/Madrid) · Norveški pokal\nStadion: Je
+ ssheim Stadion\, Jessheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180613-ullensaker-kisa-bryne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180613T163000Z
+DTEND:20180613T181500Z
+SUMMARY:Ullensaker/Kisa 0-0 Bryne
+DESCRIPTION:Norveški pokal\nBryne won 4–3 on penalties.
+LOCATION:Jessheim Stadion\, Jessheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190502-gj-vik-lyn-ullensaker-kisa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190502
+DTEND;VALUE=DATE:20190503
+SUMMARY:ULL/KISA | Norveški pokal | Prvi krog | ✈️ | Gjøvik-Lyn 🇳
+ 🇴
+DESCRIPTION:Začetek: 18:00 (Europe/Madrid) · Norveški pokal\nStadion: Gj
+ øvik Stadion\, Gjøvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190502-gj-vik-lyn-ullensaker-kisa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190502T160000Z
+DTEND:20190502T174500Z
+SUMMARY:Gjøvik-Lyn 2-3 Ullensaker/Kisa
+DESCRIPTION:Norveški pokal
+LOCATION:Gjøvik Stadion\, Gjøvik
+END:VEVENT
+BEGIN:VEVENT
 UID:norwegiancup-20260822-elverum-ullensaker-kisa-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:ULL/KISA | Norveški pokal | Prvi krog | ✈️ | Elverum 🇳🇴
@@ -17,7 +148,7 @@ DESCRIPTION:Začetek: 16:00 (Europe/Madrid) · Norveški pokal\nStadion: El
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260822-elverum-ullensaker-kisa@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T140000Z
 DTEND:20260822T154500Z
 SUMMARY:Elverum 7-6 Ullensaker/Kisa

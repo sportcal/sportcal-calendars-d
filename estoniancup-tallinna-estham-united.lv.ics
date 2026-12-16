@@ -7,8 +7,44 @@ X-WR-CALNAME:Tallinna EstHam United · Igaunija kauss
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:estoniancup-20240728-tallinna-estham-united-tartu-inter-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240728
+DTEND;VALUE=DATE:20240729
+SUMMARY:TALLINNA ESTHAM UNITED | Igaunija kauss | 1/32 fināls | 🏟️ | 
+ Tartu Inter 🇪🇪
+DESCRIPTION:Igaunija kauss\nStadions: Lilleküla Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240728-tallinna-estham-united-tartu-inter@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240728
+DTEND;VALUE=DATE:20240729
+SUMMARY:Tallinna EstHam United 0-4 Tartu Inter
+DESCRIPTION:Igaunija kauss
+LOCATION:Lilleküla Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250726-tallinna-kalev-iii-tallinna-estham-united-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250726
+DTEND;VALUE=DATE:20250727
+SUMMARY:TALLINNA ESTHAM UNITED | Igaunija kauss | 1/32 fināls | ✈️ | T
+ allinna Kalev III 🇪🇪
+DESCRIPTION:Igaunija kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250726-tallinna-kalev-iii-tallinna-estham-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250726
+DTEND;VALUE=DATE:20250727
+SUMMARY:Tallinna Kalev III 9-0 Tallinna EstHam United
+DESCRIPTION:Igaunija kauss
+END:VEVENT
+BEGIN:VEVENT
 UID:estoniancup-20260725-tallinna-estham-united-kose-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:TALLINNA ESTHAM UNITED | Igaunija kauss | 1/32 fināls | 🏟️ | 
@@ -17,7 +53,7 @@ DESCRIPTION:Igaunija kauss\nStadions: Lilleküla Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260725-tallinna-estham-united-kose@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Tallinna EstHam United 1-5 Kose

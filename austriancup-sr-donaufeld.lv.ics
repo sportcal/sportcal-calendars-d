@@ -7,8 +7,83 @@ X-WR-CALNAME:SR Donaufeld · Austrijas kauss
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:austriancup-20220715-sr-donaufeld-sku-ertl-glas-amstetten-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220715
+DTEND;VALUE=DATE:20220716
+SUMMARY:DONAUFELD | Austrijas kauss | Pirmā kārta | 🏟️ | SKU Ertl Gl
+ as Amstetten 🇦🇹
+DESCRIPTION:Spēles sākums: 17:30 (Europe/Madrid) · Austrijas kauss\nStad
+ ions: Sportsplatz Donaufield\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20220715-sr-donaufeld-sku-ertl-glas-amstetten@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220715T153000Z
+DTEND:20220715T171500Z
+SUMMARY:SR Donaufeld 0-4 SKU Ertl Glas Amstetten
+DESCRIPTION:Austrijas kauss
+LOCATION:Sportsplatz Donaufield\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20230723-sr-donaufeld-sk-rapid-wien-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230723
+DTEND;VALUE=DATE:20230724
+SUMMARY:DONAUFELD | Austrijas kauss | Pirmā kārta | 🏟️ | SK Rapid Wi
+ en 🇦🇹
+DESCRIPTION:Spēles sākums: 09:45 (Europe/Madrid) · Austrijas kauss\nStad
+ ions: Sportplatz Donaufeld\, Wien
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20230723-sr-donaufeld-sk-rapid-wien@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230723T074500Z
+DTEND:20230723T093000Z
+SUMMARY:SR Donaufeld 0-7 SK Rapid Wien
+DESCRIPTION:Austrijas kauss
+LOCATION:Sportplatz Donaufeld\, Wien
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20240727-sr-donaufeld-scr-altach-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240727
+DTEND;VALUE=DATE:20240728
+SUMMARY:DONAUFELD | Austrijas kauss | Pirmā kārta | 🏟️ | SCR Altach 
+ 🇦🇹
+DESCRIPTION:Austrijas kauss\nStadions: Sportplatz Donaufeld\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20240727-sr-donaufeld-scr-altach@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240727
+DTEND;VALUE=DATE:20240728
+SUMMARY:SR Donaufeld 2-0 SCR Altach
+DESCRIPTION:Austrijas kauss
+LOCATION:Sportplatz Donaufeld\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20240925-sr-donaufeld-rapid-wien-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240925
+DTEND;VALUE=DATE:20240926
+SUMMARY:DONAUFELD | Austrijas kauss | Otrā kārta | 🏟️ | Rapid Wien 
+ 🇦🇹
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Austrijas kauss\nStad
+ ions: Sportplatz Donaufeld\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20240925-sr-donaufeld-rapid-wien@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240925T160000Z
+DTEND:20240925T174500Z
+SUMMARY:SR Donaufeld 1-3 Rapid Wien
+DESCRIPTION:Austrijas kauss
+LOCATION:Sportplatz Donaufeld\, Vienna
+END:VEVENT
+BEGIN:VEVENT
 UID:austriancup-20260725-sr-donaufeld-grazer-ak-dia@sportcal
-DTSTAMP:20261211T190045Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:DONAUFELD | Austrijas kauss | Pirmā kārta | 🏟️ | Grazer AK 
@@ -18,7 +93,7 @@ DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Austrijas kauss\nStad
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20260725-sr-donaufeld-grazer-ak@sportcal
-DTSTAMP:20261211T190045Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260725T150000Z
 DTEND:20260725T164500Z
 SUMMARY:SR Donaufeld 0-4 Grazer AK

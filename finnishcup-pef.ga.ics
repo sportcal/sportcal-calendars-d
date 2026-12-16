@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PEF · Corn an Fhionlainn
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20150209-pef-fc-spede-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150209
+DTEND;VALUE=DATE:20150210
+SUMMARY:PEF | Corn an Fhionlainn | Dara babhta | 🏟️ | FC Spede 🇫
+ 🇮
+DESCRIPTION:Tús an chluiche: 21:00 (Europe/Madrid) · Corn an Fhionlainn\n
+ Staid: Myyrmäki-halli\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150209-pef-fc-spede@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150209T200000Z
+DTEND:20150209T214500Z
+SUMMARY:PEF 1-1 FC Spede
+DESCRIPTION:Corn an Fhionlainn\nPEF won 7–6 on penalties.
+LOCATION:Myyrmäki-halli\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150303-pef-sexypoxyt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150303
+DTEND;VALUE=DATE:20150304
+SUMMARY:PEF | Corn an Fhionlainn | Tríú babhta | 🏟️ | SexyPöxyt 
+ 🇫🇮
+DESCRIPTION:Tús an chluiche: 18:30 (Europe/Madrid) · Corn an Fhionlainn\n
+ Staid: Laaksolahti TN\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150303-pef-sexypoxyt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150303T173000Z
+DTEND:20150303T191500Z
+SUMMARY:PEF 0-6 SexyPöxyt
+DESCRIPTION:Corn an Fhionlainn
+LOCATION:Laaksolahti TN\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160129-ppj-taalerit-pef-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160129
+DTEND;VALUE=DATE:20160130
+SUMMARY:PEF | Corn an Fhionlainn | Dara babhta | ✈️ | PPJ/Taalerit 🇫
+ 🇮
+DESCRIPTION:Tús an chluiche: 19:30 (Europe/Madrid) · Corn an Fhionlainn\n
+ Staid: Tali halli TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160129-ppj-taalerit-pef@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160129T183000Z
+DTEND:20160129T201500Z
+SUMMARY:PPJ/Taalerit 0-2 PEF
+DESCRIPTION:Corn an Fhionlainn
+LOCATION:Tali halli TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160218-pef-nups-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160218
+DTEND;VALUE=DATE:20160219
+SUMMARY:PEF | Corn an Fhionlainn | Tríú babhta | 🏟️ | NuPS 🇫🇮
+DESCRIPTION:Tús an chluiche: 18:00 (Europe/Madrid) · Corn an Fhionlainn\n
+ Staid: Ratapuisto TN\, Vihti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160218-pef-nups@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160218T170000Z
+DTEND:20160218T184500Z
+SUMMARY:PEF 2-3 NuPS
+DESCRIPTION:Corn an Fhionlainn
+LOCATION:Ratapuisto TN\, Vihti
+END:VEVENT
+END:VCALENDAR

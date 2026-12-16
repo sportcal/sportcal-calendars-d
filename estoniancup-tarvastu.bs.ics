@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tarvastu · Kup Estonija
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:estoniancup-20100720-tarvastu-kose-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100720
+DTEND;VALUE=DATE:20100721
+SUMMARY:TARVASTU | Kup Estonija | Prvo kolo | 🏟️ | Kose 🇪🇪
+DESCRIPTION:Početak: 17:45 (Europe/Madrid) · Kup Estonija\nStadion: Soe k
+ eskasula staadion\, Soe
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20100720-tarvastu-kose@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100720T154500Z
+DTEND:20100720T173000Z
+SUMMARY:Tarvastu 3-2 Kose
+DESCRIPTION:Kup Estonija
+LOCATION:Soe keskasula staadion\, Soe
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20100818-rannamoisa-tarvastu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100818
+DTEND;VALUE=DATE:20100819
+SUMMARY:TARVASTU | Kup Estonija | Drugo kolo | ✈️ | Rannamõisa 🇪
+ 🇪
+DESCRIPTION:Kup Estonija
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20100818-rannamoisa-tarvastu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100818
+DTEND;VALUE=DATE:20100819
+SUMMARY:Rannamõisa 0-4 Tarvastu
+DESCRIPTION:Kup Estonija
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20100908-tammeka-ii-tarvastu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100908
+DTEND;VALUE=DATE:20100909
+SUMMARY:TARVASTU | Kup Estonija | Treće kolo | ✈️ | Tammeka II 🇪
+ 🇪
+DESCRIPTION:Kup Estonija
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20100908-tammeka-ii-tarvastu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100908
+DTEND;VALUE=DATE:20100909
+SUMMARY:Tammeka II 4-3 Tarvastu
+DESCRIPTION:Kup Estonija\nNakon produžetaka.
+END:VEVENT
+END:VCALENDAR

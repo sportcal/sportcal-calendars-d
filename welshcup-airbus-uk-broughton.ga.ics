@@ -7,8 +7,238 @@ X-WR-CALNAME:Airbus UK Broughton · Corn Wales
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:welshcup-20161203-pen-y-bont-airbus-uk-broughton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161203
+DTEND;VALUE=DATE:20161204
+SUMMARY:AIRBUS | Corn Wales | Tríú babhta | ✈️ | Pen-y-Bont 🇬🇧
+DESCRIPTION:Corn Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20161203-pen-y-bont-airbus-uk-broughton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161203
+DTEND;VALUE=DATE:20161204
+SUMMARY:Pen-y-Bont 4-1 Airbus UK Broughton
+DESCRIPTION:Corn Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20181020-penycae-airbus-uk-broughton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181020
+DTEND;VALUE=DATE:20181021
+SUMMARY:AIRBUS | Corn Wales | Céad babhta | ✈️ | Penycae 🇬🇧
+DESCRIPTION:Corn Wales\nStaid: The Riverside Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20181020-penycae-airbus-uk-broughton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181020
+DTEND;VALUE=DATE:20181021
+SUMMARY:Penycae 0-4 Airbus UK Broughton
+DESCRIPTION:Corn Wales
+LOCATION:The Riverside Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20181117-airbus-uk-broughton-llay-welfare-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181117
+DTEND;VALUE=DATE:20181118
+SUMMARY:AIRBUS | Corn Wales | Dara babhta | 🏟️ | Llay Welfare 🇬🇧
+DESCRIPTION:Corn Wales\nStaid: The Airfield\, Broughton
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20181117-airbus-uk-broughton-llay-welfare@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181117
+DTEND;VALUE=DATE:20181118
+SUMMARY:Airbus UK Broughton 9-1 Llay Welfare
+DESCRIPTION:Corn Wales
+LOCATION:The Airfield\, Broughton
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20190126-airbus-uk-broughton-porthmadog-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190126
+DTEND;VALUE=DATE:20190127
+SUMMARY:AIRBUS | Corn Wales | Tríú babhta | 🏟️ | Porthmadog 🇬🇧
+DESCRIPTION:Corn Wales\nStaid: The Airfield\, Broughton
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20190126-airbus-uk-broughton-porthmadog@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190126
+DTEND;VALUE=DATE:20190127
+SUMMARY:Airbus UK Broughton 1-1 Porthmadog
+DESCRIPTION:Corn Wales
+LOCATION:The Airfield\, Broughton
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20190126-airbus-uk-broughton-the-new-saints-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190126
+DTEND;VALUE=DATE:20190127
+SUMMARY:AIRBUS | Corn Wales | Ceathrú babhta | 🏟️ | The New Saints 
+ 🇬🇧
+DESCRIPTION:Corn Wales\nStaid: The Airfield\, Broughton
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20190126-airbus-uk-broughton-the-new-saints@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190126
+DTEND;VALUE=DATE:20190127
+SUMMARY:Airbus UK Broughton 2-5 The New Saints
+DESCRIPTION:Corn Wales
+LOCATION:The Airfield\, Broughton
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210903-llandudno-airbus-uk-broughton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210903
+DTEND;VALUE=DATE:20210904
+SUMMARY:AIRBUS | Corn Wales | Northern | ✈️ | Llandudno 🇬🇧
+DESCRIPTION:Corn Wales\nStaid: Maesdu Park[[Llandudno\, Wales|Llandudno]]
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210903-llandudno-airbus-uk-broughton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210903
+DTEND;VALUE=DATE:20210904
+SUMMARY:Llandudno 1-2 Airbus UK Broughton
+DESCRIPTION:Corn Wales
+LOCATION:Maesdu Park[[Llandudno\, Wales|Llandudno]]
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210925-airbus-uk-broughton-haverfordwest-county-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210925
+DTEND;VALUE=DATE:20210926
+SUMMARY:AIRBUS | Corn Wales | Tríú babhta | 🏟️ | Haverfordwest Count
+ y 🇬🇧
+DESCRIPTION:Corn Wales\nStaid: The Airfield\, Broughton
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210925-airbus-uk-broughton-haverfordwest-county@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210925
+DTEND;VALUE=DATE:20210926
+SUMMARY:Airbus UK Broughton 1-2 Haverfordwest County
+DESCRIPTION:Corn Wales
+LOCATION:The Airfield\, Broughton
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20221008-fc-queens-park-airbus-uk-broughton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221008
+DTEND;VALUE=DATE:20221009
+SUMMARY:AIRBUS | Corn Wales | North | ✈️ | FC Queens Park 🇬🇧
+DESCRIPTION:Tús an chluiche: 15:30 (Europe/Madrid) · Corn Wales\nStaid: T
+ he Dunks\, Wrexham
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20221008-fc-queens-park-airbus-uk-broughton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221008T133000Z
+DTEND:20221008T151500Z
+SUMMARY:FC Queens Park 0-3 Airbus UK Broughton
+DESCRIPTION:Corn Wales
+LOCATION:The Dunks\, Wrexham
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20221112-airbus-uk-broughton-trefelin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221112
+DTEND;VALUE=DATE:20221113
+SUMMARY:AIRBUS | Corn Wales | Tríú babhta | 🏟️ | Trefelin 🇬🇧
+DESCRIPTION:Tús an chluiche: 15:30 (Europe/Madrid) · Corn Wales\nStaid: T
+ he Airfield\, Broughton
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20221112-airbus-uk-broughton-trefelin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221112T143000Z
+DTEND:20221112T161500Z
+SUMMARY:Airbus UK Broughton 2-1 Trefelin
+DESCRIPTION:Corn Wales
+LOCATION:The Airfield\, Broughton
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230114-pontardawe-town-airbus-uk-broughton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230114
+DTEND;VALUE=DATE:20230115
+SUMMARY:AIRBUS | Corn Wales | Ceathrú babhta | ✈️ | Pontardawe Town 
+ 🇬🇧
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Corn Wales\nStaid: P
+ arc Ynysderw\, Pontardawe
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230114-pontardawe-town-airbus-uk-broughton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230114T140000Z
+DTEND:20230114T154500Z
+SUMMARY:Pontardawe Town 1-1 Airbus UK Broughton
+DESCRIPTION:Corn Wales\nAirbus UK Broughton won 5–4 on penalties.
+LOCATION:Parc Ynysderw\, Pontardawe
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230204-connah-s-quay-nomads-airbus-uk-broughton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230204
+DTEND;VALUE=DATE:20230205
+SUMMARY:AIRBUS | Corn Wales | Cúigiú babhta | ✈️ | Connah's Quay Noma
+ ds 🇬🇧
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Corn Wales\nStaid: D
+ eeside Stadium\, Connah's Quay
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230204-connah-s-quay-nomads-airbus-uk-broughton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230204T140000Z
+DTEND:20230204T154500Z
+SUMMARY:Connah's Quay Nomads 5-0 Airbus UK Broughton
+DESCRIPTION:Corn Wales
+LOCATION:Deeside Stadium\, Connah's Quay
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20231014-airbus-uk-broughton-rhos-aelwyd-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231014
+DTEND;VALUE=DATE:20231015
+SUMMARY:AIRBUS | Corn Wales | North | 🏟️ | Rhos Aelwyd 🇬🇧
+DESCRIPTION:Corn Wales\nStaid: The Airfield\, Broughton
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20231014-airbus-uk-broughton-rhos-aelwyd@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231014
+DTEND;VALUE=DATE:20231015
+SUMMARY:Airbus UK Broughton 4-0 Rhos Aelwyd
+DESCRIPTION:Corn Wales
+LOCATION:The Airfield\, Broughton
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20231111-airbus-uk-broughton-briton-ferry-llansawel-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231111
+DTEND;VALUE=DATE:20231112
+SUMMARY:AIRBUS | Corn Wales | Tríú babhta | 🏟️ | Briton Ferry Llansa
+ wel 🇬🇧
+DESCRIPTION:Corn Wales\nStaid: The Airfield\, Broughton
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20231111-airbus-uk-broughton-briton-ferry-llansawel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231111
+DTEND;VALUE=DATE:20231112
+SUMMARY:Airbus UK Broughton 1-2 Briton Ferry Llansawel
+DESCRIPTION:Corn Wales
+LOCATION:The Airfield\, Broughton
+END:VEVENT
+BEGIN:VEVENT
 UID:welshcup-20261016-airbus-uk-broughton-the-new-saints-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:AIRBUS | Corn Wales | Dara babhta | 🏟️ | The New Saints 🇬
@@ -17,7 +247,7 @@ DESCRIPTION:Corn Wales\nStaid: The Airfield\, Broughton
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261016-airbus-uk-broughton-the-new-saints@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:Airbus UK Broughton 1-2 The New Saints

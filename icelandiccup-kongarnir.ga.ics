@@ -1,0 +1,138 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kóngarnir · Corn an Íoslainn
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20130504-kongarnir-grundarfjor-ur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130504
+DTEND;VALUE=DATE:20130505
+SUMMARY:KÓNGARNIR | Corn an Íoslainn | Céad babhta | 🏟️ | Grundarfj
+ örður 🇮🇸
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn an Íoslainn\nS
+ taid: Framvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130504-kongarnir-grundarfjor-ur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130504T140000Z
+DTEND:20130504T154500Z
+SUMMARY:Kóngarnir 1-4 Grundarfjörður
+DESCRIPTION:Corn an Íoslainn
+LOCATION:Framvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140503-kh-kongarnir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140503
+DTEND;VALUE=DATE:20140504
+SUMMARY:KÓNGARNIR | Corn an Íoslainn | Céad babhta | ✈️ | KH 🇮
+ 🇸
+DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Corn an Íoslainn\nS
+ taid: Hlíðarendi\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140503-kh-kongarnir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140503T150000Z
+DTEND:20140503T164500Z
+SUMMARY:KH 6-3 Kóngarnir
+DESCRIPTION:Corn an Íoslainn
+LOCATION:Hlíðarendi\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150501-arborg-kongarnir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150501
+DTEND;VALUE=DATE:20150502
+SUMMARY:KÓNGARNIR | Corn an Íoslainn | Céad babhta | ✈️ | Árborg 
+ 🇮🇸
+DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Corn an Íoslainn\nS
+ taid: Jáverk-völlurinn\, Selfoss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150501-arborg-kongarnir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150501T150000Z
+DTEND:20150501T164500Z
+SUMMARY:Árborg 9-0 Kóngarnir
+DESCRIPTION:Corn an Íoslainn
+LOCATION:Jáverk-völlurinn\, Selfoss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160430-kongarnir-kfr-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160430
+DTEND;VALUE=DATE:20160501
+SUMMARY:KÓNGARNIR | Corn an Íoslainn | Céad babhta | 🏟️ | KFR 🇮
+ 🇸
+DESCRIPTION:Tús an chluiche: 18:00 (Europe/Madrid) · Corn an Íoslainn\nS
+ taid: Leiknisvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160430-kongarnir-kfr@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160430T160000Z
+DTEND:20160430T174500Z
+SUMMARY:Kóngarnir 0-2 KFR
+DESCRIPTION:Corn an Íoslainn
+LOCATION:Leiknisvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170423-kongarnir-afrika-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170423
+DTEND;VALUE=DATE:20170424
+SUMMARY:KÓNGARNIR | Corn an Íoslainn | Céad babhta | 🏟️ | Afríka 
+ 🇮🇸
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn an Íoslainn\nS
+ taid: Eimskipsvöllurinn\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170423-kongarnir-afrika@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170423T140000Z
+DTEND:20170423T154500Z
+SUMMARY:Kóngarnir 1-3 Afríka
+DESCRIPTION:Corn an Íoslainn
+LOCATION:Eimskipsvöllurinn\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180414-vestri-kongarnir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180414
+DTEND;VALUE=DATE:20180415
+SUMMARY:KÓNGARNIR | Corn an Íoslainn | Céad babhta | ✈️ | Vestri 
+ 🇮🇸
+DESCRIPTION:Corn an Íoslainn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180414-vestri-kongarnir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180414
+DTEND;VALUE=DATE:20180415
+SUMMARY:Vestri 18-2 Kóngarnir
+DESCRIPTION:Corn an Íoslainn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20190412-v-ngir-jupiters-kongarnir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190412
+DTEND;VALUE=DATE:20190413
+SUMMARY:KÓNGARNIR | Corn an Íoslainn | Céad babhta | ✈️ | Vængir J
+ úpiters 🇮🇸
+DESCRIPTION:Corn an Íoslainn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20190412-v-ngir-jupiters-kongarnir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190412
+DTEND;VALUE=DATE:20190413
+SUMMARY:Vængir Júpiters 9-0 Kóngarnir
+DESCRIPTION:Corn an Íoslainn
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jedinstvo · Srbski pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:serbiancup-20200909-jedinstvo-zemun-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200909
+DTEND;VALUE=DATE:20200910
+SUMMARY:JEDINSTVO | Srbski pokal | Predkrog | 🏟️ | Zemun 🇷🇸
+DESCRIPTION:Začetek: 16:00 (Europe/Madrid) · Srbski pokal\nStadion: FK Je
+ dinstvo Stadium\, Rumenka\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20200909-jedinstvo-zemun@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200909T140000Z
+DTEND:20200909T154500Z
+SUMMARY:Jedinstvo 4-1 Zemun
+DESCRIPTION:Srbski pokal
+LOCATION:FK Jedinstvo Stadium\, Rumenka\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20231101-jedinstvo-partizan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:JEDINSTVO | Srbski pokal | Šestnajstina finala | 🏟️ | Partiza
+ n 🇷🇸
+DESCRIPTION:Začetek: 13:00 (Europe/Madrid) · Srbski pokal\nStadion: Stadi
+ on Dragan Džajić\, Ub
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20231101-jedinstvo-partizan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231101T120000Z
+DTEND:20231101T134500Z
+SUMMARY:Jedinstvo 0-1 Partizan
+DESCRIPTION:Srbski pokal
+LOCATION:Stadion Dragan Džajić\, Ub
+END:VEVENT
+END:VCALENDAR

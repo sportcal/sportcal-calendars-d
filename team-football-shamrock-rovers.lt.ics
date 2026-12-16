@@ -8,8 +8,62 @@ X-WR-CALDESC:Totes les competicions: Conference League\, Europa League\, FA
  I Cup\, LOI Premier\, President's Cup.
 X-SPORTCAL-COMBINED:conference,europa,faicup,irelandprem,presidentscup
 BEGIN:VEVENT
+UID:faicup-20110603-shamrock-rovers-athlone-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110603
+DTEND;VALUE=DATE:20110604
+SUMMARY:SHAMROCK | Airija taurė | Trečiasis etapas | 🏟️ | Athlone To
+ wn 🇮🇪
+DESCRIPTION:Airija taurė\nStadionas: Tallaght Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110603-shamrock-rovers-athlone-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110603
+DTEND;VALUE=DATE:20110604
+SUMMARY:Shamrock Rovers 4-0 Athlone Town
+DESCRIPTION:Airija taurė
+LOCATION:Tallaght Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110829-shamrock-rovers-ucd-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110829
+DTEND;VALUE=DATE:20110830
+SUMMARY:SHAMROCK | Airija taurė | Ketvirtasis etapas | 🏟️ | UCD 🇮
+ 🇪
+DESCRIPTION:Airija taurė\nStadionas: Tallaght Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110829-shamrock-rovers-ucd@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110829
+DTEND;VALUE=DATE:20110830
+SUMMARY:Shamrock Rovers 2-2 UCD
+DESCRIPTION:Airija taurė
+LOCATION:Tallaght Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110905-ucd-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110905
+DTEND;VALUE=DATE:20110906
+SUMMARY:SHAMROCK | Airija taurė | Ketvirtasis etapas | ✈️ | UCD 🇮
+ 🇪
+DESCRIPTION:Airija taurė\nStadionas: UCD Bowl
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110905-ucd-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110905
+DTEND;VALUE=DATE:20110906
+SUMMARY:UCD 0-6 Shamrock Rovers
+DESCRIPTION:Airija taurė
+LOCATION:UCD Bowl
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20110915-shamrock-rovers-rubin-kazan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20110915
 DTEND;VALUE=DATE:20110916
 SUMMARY:SHAMROCK | Europos lyga | T1 | 🏟️ | Rubin Kazan
@@ -18,7 +72,7 @@ DESCRIPTION:Rungtynių pradžia: 19:00 (Europe/Madrid) · UEFA Europos lyga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110915-shamrock-rovers-rubin-kazan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20110915T170000Z
 DTEND:20110915T184500Z
 SUMMARY:Shamrock Rovers 0-3 Rubin Kazan
@@ -26,8 +80,26 @@ DESCRIPTION:UEFA Europos lyga
 LOCATION:Tallaght Stadium\, Tallaght
 END:VEVENT
 BEGIN:VEVENT
+UID:faicup-20110919-sligo-rovers-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110919
+DTEND;VALUE=DATE:20110920
+SUMMARY:SHAMROCK | Airija taurė | Ketvirtfinaliai | ✈️ | Sligo Rovers 
+ 🇮🇪
+DESCRIPTION:Airija taurė\nStadionas: Showgrounds
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110919-sligo-rovers-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110919
+DTEND;VALUE=DATE:20110920
+SUMMARY:Sligo Rovers 1-0 Shamrock Rovers
+DESCRIPTION:Airija taurė
+LOCATION:Showgrounds
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20110929-tottenham-hotspur-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20110929
 DTEND;VALUE=DATE:20110930
 SUMMARY:SHAMROCK | Europos lyga | T2 | ✈️ | Tottenham Hotspur
@@ -36,7 +108,7 @@ DESCRIPTION:Rungtynių pradžia: 21:05 (Europe/Madrid) · UEFA Europos lyga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110929-tottenham-hotspur-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20110929T190500Z
 DTEND:20110929T205000Z
 SUMMARY:Tottenham Hotspur 3-1 Shamrock Rovers
@@ -45,7 +117,7 @@ LOCATION:White Hart Lane\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111020-paok-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20111020
 DTEND;VALUE=DATE:20111021
 SUMMARY:SHAMROCK | Europos lyga | T3 | ✈️ | PAOK 🇬🇷
@@ -54,7 +126,7 @@ DESCRIPTION:Rungtynių pradžia: 21:05 (Europe/Madrid) · UEFA Europos lyga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111020-paok-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20111020T190500Z
 DTEND:20111020T205000Z
 SUMMARY:PAOK 2-1 Shamrock Rovers
@@ -63,7 +135,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111103-shamrock-rovers-paok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20111103
 DTEND;VALUE=DATE:20111104
 SUMMARY:SHAMROCK | Europos lyga | T4 | 🏟️ | PAOK 🇬🇷
@@ -72,7 +144,7 @@ DESCRIPTION:Rungtynių pradžia: 19:00 (Europe/Madrid) · UEFA Europos lyga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111103-shamrock-rovers-paok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20111103T180000Z
 DTEND:20111103T194500Z
 SUMMARY:Shamrock Rovers 1-3 PAOK
@@ -81,7 +153,7 @@ LOCATION:Tallaght Stadium\, Tallaght
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111130-rubin-kazan-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20111130
 DTEND;VALUE=DATE:20111201
 SUMMARY:SHAMROCK | Europos lyga | T5 | ✈️ | Rubin Kazan
@@ -90,7 +162,7 @@ DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · UEFA Europos lyga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111130-rubin-kazan-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20111130T170000Z
 DTEND:20111130T184500Z
 SUMMARY:Rubin Kazan 4-1 Shamrock Rovers
@@ -99,7 +171,7 @@ LOCATION:Central Stadium\, Kazan
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111215-shamrock-rovers-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20111215
 DTEND;VALUE=DATE:20111216
 SUMMARY:SHAMROCK | Europos lyga | T6 | 🏟️ | Tottenham Hotspur
@@ -108,7 +180,7 @@ DESCRIPTION:Rungtynių pradžia: 19:00 (Europe/Madrid) · UEFA Europos lyga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111215-shamrock-rovers-tottenham-hotspur@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20111215T180000Z
 DTEND:20111215T194500Z
 SUMMARY:Shamrock Rovers 0-4 Tottenham Hotspur
@@ -116,8 +188,581 @@ DESCRIPTION:UEFA Europos lyga
 LOCATION:Tallaght Stadium\, Tallaght
 END:VEVENT
 BEGIN:VEVENT
+UID:faicup-20120525-shamrock-rovers-limerick-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120525
+DTEND;VALUE=DATE:20120526
+SUMMARY:SHAMROCK | Airija taurė | Antrasis etapas | 🏟️ | Limerick 
+ 🇮🇪
+DESCRIPTION:Airija taurė\nStadionas: Tallaght Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120525-shamrock-rovers-limerick@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120525
+DTEND;VALUE=DATE:20120526
+SUMMARY:Shamrock Rovers 1-0 Limerick
+DESCRIPTION:Airija taurė
+LOCATION:Tallaght Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120824-shamrock-rovers-cork-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120824
+DTEND;VALUE=DATE:20120825
+SUMMARY:SHAMROCK | Airija taurė | Trečiasis etapas | 🏟️ | Cork City 
+ 🇮🇪
+DESCRIPTION:Airija taurė\nStadionas: Tallaght Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120824-shamrock-rovers-cork-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120824
+DTEND;VALUE=DATE:20120825
+SUMMARY:Shamrock Rovers 2-0 Cork City
+DESCRIPTION:Airija taurė
+LOCATION:Tallaght Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120914-shelbourne-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120914
+DTEND;VALUE=DATE:20120915
+SUMMARY:SHAMROCK | Airija taurė | Ketvirtfinaliai | ✈️ | Shelbourne 
+ 🇮🇪
+DESCRIPTION:Airija taurė\nStadionas: Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120914-shelbourne-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120914
+DTEND;VALUE=DATE:20120915
+SUMMARY:Shelbourne 2-1 Shamrock Rovers
+DESCRIPTION:Airija taurė
+LOCATION:Tolka Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130531-salthill-devon-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130531
+DTEND;VALUE=DATE:20130601
+SUMMARY:SHAMROCK | Airija taurė | Antrasis etapas | ✈️ | Salthill Devo
+ n 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Eamonn Deacy Park\, Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130531-salthill-devon-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130531T184500Z
+DTEND:20130531T203000Z
+SUMMARY:Salthill Devon 0-2 Shamrock Rovers
+DESCRIPTION:Airija taurė
+LOCATION:Eamonn Deacy Park\, Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130823-shamrock-rovers-sheriff-y-c-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130823
+DTEND;VALUE=DATE:20130824
+SUMMARY:SHAMROCK | Airija taurė | Trečiasis etapas | 🏟️ | Sheriff Y.
+ C. 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Tallaght Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130823-shamrock-rovers-sheriff-y-c@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130823T190000Z
+DTEND:20130823T204500Z
+SUMMARY:Shamrock Rovers 3-1 Sheriff Y.C.
+DESCRIPTION:Airija taurė
+LOCATION:Tallaght Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130913-st-patrick-s-athletic-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130913
+DTEND;VALUE=DATE:20130914
+SUMMARY:SHAMROCK | Airija taurė | Ketvirtfinaliai | ✈️ | St. Patrick's
+  Athletic 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Richmond Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130913-st-patrick-s-athletic-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130913T184500Z
+DTEND:20130913T203000Z
+SUMMARY:St. Patrick's Athletic 0-2 Shamrock Rovers
+DESCRIPTION:Airija taurė
+LOCATION:Richmond Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20131006-sligo-rovers-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131006
+DTEND;VALUE=DATE:20131007
+SUMMARY:SHAMROCK | Airija taurė | Pusfinaliai | ✈️ | Sligo Rovers 🇮
+ 🇪
+DESCRIPTION:Rungtynių pradžia: 16:55 (Europe/Madrid) · Airija taurė\nSt
+ adionas: The Showgrounds\, Sligo
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20131006-sligo-rovers-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131006T145500Z
+DTEND:20131006T164000Z
+SUMMARY:Sligo Rovers 3-0 Shamrock Rovers
+DESCRIPTION:Airija taurė
+LOCATION:The Showgrounds\, Sligo
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20160819-athlone-town-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160819
+DTEND;VALUE=DATE:20160820
+SUMMARY:SHAMROCK | Airija taurė | Trečiasis etapas | ✈️ | Athlone Tow
+ n 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Athlone Town Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20160819-athlone-town-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160819T184500Z
+DTEND:20160819T203000Z
+SUMMARY:Athlone Town 0-5 Shamrock Rovers
+DESCRIPTION:Airija taurė
+LOCATION:Athlone Town Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20160909-shamrock-rovers-cork-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160909
+DTEND;VALUE=DATE:20160910
+SUMMARY:SHAMROCK | Airija taurė | Ketvirtfinaliai | 🏟️ | Cork City 
+ 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Tallaght Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20160909-shamrock-rovers-cork-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160909T184500Z
+DTEND:20160909T203000Z
+SUMMARY:Shamrock Rovers 0-5 Cork City
+DESCRIPTION:Airija taurė
+LOCATION:Tallaght Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170520-shamrock-rovers-midleton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170520
+DTEND;VALUE=DATE:20170521
+SUMMARY:SHAMROCK | Airija taurė | Antrasis etapas | 🏟️ | Midleton 
+ 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Tallaght Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170520-shamrock-rovers-midleton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170520T190000Z
+DTEND:20170520T204500Z
+SUMMARY:Shamrock Rovers 4-0 Midleton
+DESCRIPTION:Airija taurė
+LOCATION:Tallaght Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170811-shamrock-rovers-glenville-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170811
+DTEND;VALUE=DATE:20170812
+SUMMARY:SHAMROCK | Airija taurė | Pirmasis etapas | 🏟️ | Glenville 
+ 🇮🇪
+DESCRIPTION:Airija taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170811-shamrock-rovers-glenville@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170811
+DTEND;VALUE=DATE:20170812
+SUMMARY:Shamrock Rovers 1-0 Glenville
+DESCRIPTION:Airija taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170825-shelbourne-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170825
+DTEND;VALUE=DATE:20170826
+SUMMARY:SHAMROCK | Airija taurė | Antrasis etapas | ✈️ | Shelbourne 
+ 🇮🇪
+DESCRIPTION:Airija taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170825-shelbourne-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170825
+DTEND;VALUE=DATE:20170826
+SUMMARY:Shelbourne 0-3 Shamrock Rovers
+DESCRIPTION:Airija taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170908-bluebell-united-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170908
+DTEND;VALUE=DATE:20170909
+SUMMARY:SHAMROCK | Airija taurė | Quarter–finals | ✈️ | Bluebell Uni
+ ted 🇮🇪
+DESCRIPTION:Airija taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170908-bluebell-united-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170908
+DTEND;VALUE=DATE:20170909
+SUMMARY:Bluebell United 2-4 Shamrock Rovers
+DESCRIPTION:Airija taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20171001-dundalk-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171001
+DTEND;VALUE=DATE:20171002
+SUMMARY:SHAMROCK | Airija taurė | Semi–finals | ✈️ | Dundalk 🇮
+ 🇪
+DESCRIPTION:Rungtynių pradžia: 17:45 (Europe/Madrid) · Airija taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20171001-dundalk-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171001T154500Z
+DTEND:20171001T173000Z
+SUMMARY:Dundalk 1-1 Shamrock Rovers
+DESCRIPTION:Airija taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20171010-shamrock-rovers-dundalk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171010
+DTEND;VALUE=DATE:20171011
+SUMMARY:SHAMROCK | Airija taurė | Replay | 🏟️ | Dundalk 🇮🇪
+DESCRIPTION:Airija taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20171010-shamrock-rovers-dundalk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171010
+DTEND;VALUE=DATE:20171011
+SUMMARY:Shamrock Rovers 2-4 Dundalk
+DESCRIPTION:Airija taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180810-drogheda-united-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180810
+DTEND;VALUE=DATE:20180811
+SUMMARY:SHAMROCK | Airija taurė | Pirmasis etapas | ✈️ | Drogheda Unit
+ ed 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · Airija taurė\nSt
+ adionas: United Park\, Drogheda
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180810-drogheda-united-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180810T184500Z
+DTEND:20180810T203000Z
+SUMMARY:Drogheda United 1-0 Shamrock Rovers
+DESCRIPTION:Airija taurė
+LOCATION:United Park\, Drogheda
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190809-shamrock-rovers-finn-harps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190809
+DTEND;VALUE=DATE:20190810
+SUMMARY:SHAMROCK | Airija taurė | Pirmasis etapas | 🏟️ | Finn Harps 
+ 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Tallaght Stadium\, Tallaght
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190809-shamrock-rovers-finn-harps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190809T190000Z
+DTEND:20190809T204500Z
+SUMMARY:Shamrock Rovers 1-0 Finn Harps
+DESCRIPTION:Airija taurė
+LOCATION:Tallaght Stadium\, Tallaght
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190823-shamrock-rovers-drogheda-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190823
+DTEND;VALUE=DATE:20190824
+SUMMARY:SHAMROCK | Airija taurė | Antrasis etapas | 🏟️ | Drogheda Uni
+ ted 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Tallaght Stadium\, Tallaght
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190823-shamrock-rovers-drogheda-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190823T190000Z
+DTEND:20190823T204500Z
+SUMMARY:Shamrock Rovers 4-0 Drogheda United
+DESCRIPTION:Airija taurė
+LOCATION:Tallaght Stadium\, Tallaght
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190906-galway-united-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190906
+DTEND;VALUE=DATE:20190907
+SUMMARY:SHAMROCK | Airija taurė | Ketvirtfinaliai | ✈️ | Galway United
+  🇮🇪
+DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Eamonn Deacy Park\, Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190906-galway-united-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190906T184500Z
+DTEND:20190906T203000Z
+SUMMARY:Galway United 1-2 Shamrock Rovers
+DESCRIPTION:Airija taurė
+LOCATION:Eamonn Deacy Park\, Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190927-bohemians-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190927
+DTEND;VALUE=DATE:20190928
+SUMMARY:SHAMROCK | Airija taurė | Pusfinaliai | ✈️ | Bohemians 🇮
+ 🇪
+DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Dalymount Park\, Phibsborough\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190927-bohemians-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190927T184500Z
+DTEND:20190927T203000Z
+SUMMARY:Bohemians 0-2 Shamrock Rovers
+DESCRIPTION:Airija taurė
+LOCATION:Dalymount Park\, Phibsborough\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20191103-dundalk-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191103
+DTEND;VALUE=DATE:20191104
+SUMMARY:SHAMROCK | Airija taurė | Finalas | ✈️ | Dundalk 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 16:30 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Aviva Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20191103-dundalk-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191103T153000Z
+DTEND:20191103T171500Z
+SUMMARY:Dundalk 1-1 Shamrock Rovers
+DESCRIPTION:Airija taurė\nShamrock Rovers won 4–2 on penalties.
+LOCATION:Aviva Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20200831-shamrock-rovers-cork-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200831
+DTEND;VALUE=DATE:20200901
+SUMMARY:SHAMROCK | Airija taurė | Antrasis etapas | 🏟️ | Cork City 
+ 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 19:45 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Tallaght Stadium\, Tallaght\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20200831-shamrock-rovers-cork-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200831T174500Z
+DTEND:20200831T193000Z
+SUMMARY:Shamrock Rovers 2-1 Cork City
+DESCRIPTION:Airija taurė
+LOCATION:Tallaght Stadium\, Tallaght\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20201120-finn-harps-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201120
+DTEND;VALUE=DATE:20201121
+SUMMARY:SHAMROCK | Airija taurė | Ketvirtfinaliai | ✈️ | Finn Harps 
+ 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 18:30 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Finn Park\, Ballybofey
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20201120-finn-harps-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201120T173000Z
+DTEND:20201120T191500Z
+SUMMARY:Finn Harps 2-3 Shamrock Rovers
+DESCRIPTION:Airija taurė
+LOCATION:Finn Park\, Ballybofey
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20201129-shamrock-rovers-sligo-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201129
+DTEND;VALUE=DATE:20201130
+SUMMARY:SHAMROCK | Airija taurė | Pusfinaliai | 🏟️ | Sligo Rovers 
+ 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 15:00 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Tallaght Stadium\, Tallaght\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20201129-shamrock-rovers-sligo-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201129T140000Z
+DTEND:20201129T154500Z
+SUMMARY:Shamrock Rovers 2-0 Sligo Rovers
+DESCRIPTION:Airija taurė
+LOCATION:Tallaght Stadium\, Tallaght\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20201206-shamrock-rovers-dundalk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201206
+DTEND;VALUE=DATE:20201207
+SUMMARY:SHAMROCK | Airija taurė | Finalas | 🏟️ | Dundalk 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 19:40 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Aviva Stadium\, Ballsbridge\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20201206-shamrock-rovers-dundalk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201206T184000Z
+DTEND:20201206T202500Z
+SUMMARY:Shamrock Rovers 2-4 Dundalk
+DESCRIPTION:Airija taurė
+LOCATION:Aviva Stadium\, Ballsbridge\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:presidentscup-20210312-shamrock-rovers-dundalk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210312
+DTEND;VALUE=DATE:20210313
+SUMMARY:SHAMROCK | Airija supertaurė | Match | 🏟️ | Dundalk 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · Airija supertaur
+ ė\nStadionas: Tallaght Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:presidentscup-20210312-shamrock-rovers-dundalk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210312T194500Z
+DTEND:20210312T213000Z
+SUMMARY:Shamrock Rovers 1-1 Dundalk
+DESCRIPTION:Airija supertaurė\nDundalk won 4–3 on penalties.
+LOCATION:Tallaght Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20210723-shamrock-rovers-galway-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210723
+DTEND;VALUE=DATE:20210724
+SUMMARY:SHAMROCK | Airija taurė | Pirmasis etapas | 🏟️ | Galway Unite
+ d 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Tallaght Stadium\, Tallaght\, Dublin 24
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20210723-shamrock-rovers-galway-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210723T190000Z
+DTEND:20210723T204500Z
+SUMMARY:Shamrock Rovers 2-0 Galway United
+DESCRIPTION:Airija taurė
+LOCATION:Tallaght Stadium\, Tallaght\, Dublin 24
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20210829-bohemians-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210829
+DTEND;VALUE=DATE:20210830
+SUMMARY:SHAMROCK | Airija taurė | Antrasis etapas | ✈️ | Bohemians 
+ 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 17:00 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Dalymount Park\, Phibsborough\, Dublin 7
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20210829-bohemians-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210829T150000Z
+DTEND:20210829T164500Z
+SUMMARY:Bohemians 2-1 Shamrock Rovers
+DESCRIPTION:Airija taurė
+LOCATION:Dalymount Park\, Phibsborough\, Dublin 7
+END:VEVENT
+BEGIN:VEVENT
+UID:presidentscup-20220211-shamrock-rovers-st-patrick-s-athletic-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220211
+DTEND;VALUE=DATE:20220212
+SUMMARY:SHAMROCK | Airija supertaurė | Match | 🏟️ | St Patrick's Athl
+ etic 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · Airija supertaur
+ ė\nStadionas: Tallaght Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:presidentscup-20220211-shamrock-rovers-st-patrick-s-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220211T200000Z
+DTEND:20220211T214500Z
+SUMMARY:Shamrock Rovers 1-1 St Patrick's Athletic
+DESCRIPTION:Airija supertaurė\nShamrock Rovers won 5–4 on penalties.
+LOCATION:Tallaght Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220729-bangor-celtic-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220729
+DTEND;VALUE=DATE:20220730
+SUMMARY:SHAMROCK | Airija taurė | Pirmasis etapas | ✈️ | Bangor Celtic
+  🇮🇪
+DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Tallaght Stadium\, Tallaght\, Dublin 24
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220729-bangor-celtic-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220729T190000Z
+DTEND:20220729T204500Z
+SUMMARY:Bangor Celtic 0-4 Shamrock Rovers
+DESCRIPTION:Airija taurė
+LOCATION:Tallaght Stadium\, Tallaght\, Dublin 24
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220828-drogheda-united-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220828
+DTEND;VALUE=DATE:20220829
+SUMMARY:SHAMROCK | Airija taurė | Antrasis etapas | ✈️ | Drogheda Unit
+ ed 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Head In The Game Park\, Drogheda\, County Louth
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220828-drogheda-united-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220828T160000Z
+DTEND:20220828T174500Z
+SUMMARY:Drogheda United 1-2 Shamrock Rovers
+DESCRIPTION:Airija taurė
+LOCATION:Head In The Game Park\, Drogheda\, County Louth
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20220908-shamrock-rovers-djurgarden-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20220908
 DTEND;VALUE=DATE:20220909
 SUMMARY:SHAMROCK | Konferencijų lyga | T1 | 🏟️ | Djurgården
@@ -126,7 +771,7 @@ DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · UEFA Konferencij
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220908-shamrock-rovers-djurgarden@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20220908T190000Z
 DTEND:20220908T204500Z
 SUMMARY:Shamrock Rovers 0-0 Djurgården
@@ -134,7 +779,7 @@ DESCRIPTION:UEFA Konferencijų lyga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220915-kaa-gent-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20220915
 DTEND;VALUE=DATE:20220916
 SUMMARY:SHAMROCK | Konferencijų lyga | T2 | ✈️ | KAA Gent 🇧🇪
@@ -143,7 +788,7 @@ DESCRIPTION:Rungtynių pradžia: 18:45 (Europe/Madrid) · UEFA Konferencij
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220915-kaa-gent-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20220915T164500Z
 DTEND:20220915T183000Z
 SUMMARY:KAA Gent 3-0 Shamrock Rovers
@@ -151,8 +796,27 @@ DESCRIPTION:UEFA Konferencijų lyga
 LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
+UID:faicup-20220918-derry-city-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220918
+DTEND;VALUE=DATE:20220919
+SUMMARY:SHAMROCK | Airija taurė | Quarter-final | ✈️ | Derry City 🇮
+ 🇪
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Ryan McBride Brandywell Stadium\, Derry\, Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220918-derry-city-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220918T160000Z
+DTEND:20220918T174500Z
+SUMMARY:Derry City 3-1 Shamrock Rovers
+DESCRIPTION:Airija taurė
+LOCATION:Ryan McBride Brandywell Stadium\, Derry\, Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20221006-molde-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221006
 DTEND;VALUE=DATE:20221007
 SUMMARY:SHAMROCK | Konferencijų lyga | T3 | ✈️ | Molde
@@ -161,7 +825,7 @@ DESCRIPTION:Rungtynių pradžia: 18:45 (Europe/Madrid) · UEFA Konferencij
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221006-molde-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221006T164500Z
 DTEND:20221006T183000Z
 SUMMARY:Molde 3-0 Shamrock Rovers
@@ -169,7 +833,7 @@ DESCRIPTION:UEFA Konferencijų lyga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221013-shamrock-rovers-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221013
 DTEND;VALUE=DATE:20221014
 SUMMARY:SHAMROCK | Konferencijų lyga | T4 | 🏟️ | Molde
@@ -178,7 +842,7 @@ DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · UEFA Konferencij
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221013-shamrock-rovers-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221013T190000Z
 DTEND:20221013T204500Z
 SUMMARY:Shamrock Rovers 0-2 Molde
@@ -186,7 +850,7 @@ DESCRIPTION:UEFA Konferencijų lyga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221027-shamrock-rovers-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221027
 DTEND;VALUE=DATE:20221028
 SUMMARY:SHAMROCK | Konferencijų lyga | T5 | 🏟️ | KAA Gent 🇧🇪
@@ -195,7 +859,7 @@ DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · UEFA Konferencij
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221027-shamrock-rovers-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221027T190000Z
 DTEND:20221027T204500Z
 SUMMARY:Shamrock Rovers 1-1 KAA Gent
@@ -203,7 +867,7 @@ DESCRIPTION:UEFA Konferencijų lyga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221103-djurgarden-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221103
 DTEND;VALUE=DATE:20221104
 SUMMARY:SHAMROCK | Konferencijų lyga | T6 | ✈️ | Djurgården
@@ -212,15 +876,92 @@ DESCRIPTION:Rungtynių pradžia: 18:45 (Europe/Madrid) · UEFA Konferencij
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221103-djurgarden-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221103T174500Z
 DTEND:20221103T193000Z
 SUMMARY:Djurgården 1-0 Shamrock Rovers
 DESCRIPTION:UEFA Konferencijų lyga
 END:VEVENT
 BEGIN:VEVENT
+UID:presidentscup-20230210-derry-city-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230210
+DTEND;VALUE=DATE:20230211
+SUMMARY:SHAMROCK | Airija supertaurė | Finalas | ✈️ | Derry City 🇮
+ 🇪
+DESCRIPTION:Airija supertaurė\nStadionas: Ryan McBride Brandywell Stadium\
+ , Derry
+END:VEVENT
+BEGIN:VEVENT
+UID:presidentscup-20230210-derry-city-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230210
+DTEND;VALUE=DATE:20230211
+SUMMARY:Derry City 2-0 Shamrock Rovers
+DESCRIPTION:Airija supertaurė
+LOCATION:Ryan McBride Brandywell Stadium\, Derry
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230723-dundalk-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230723
+DTEND;VALUE=DATE:20230724
+SUMMARY:SHAMROCK | Airija taurė | Pirmasis etapas | ✈️ | Dundalk 🇮
+ 🇪
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Oriel Park\, Dundalk
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230723-dundalk-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230723T160000Z
+DTEND:20230723T174500Z
+SUMMARY:Dundalk 1-0 Shamrock Rovers
+DESCRIPTION:Airija taurė
+LOCATION:Oriel Park\, Dundalk
+END:VEVENT
+BEGIN:VEVENT
+UID:presidentscup-20240209-shamrock-rovers-st-patrick-s-athletic-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240209
+DTEND;VALUE=DATE:20240210
+SUMMARY:SHAMROCK | Airija supertaurė | Details | 🏟️ | St Patrick's At
+ hletic 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · Airija supertaur
+ ė\nStadionas: Tallaght Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:presidentscup-20240209-shamrock-rovers-st-patrick-s-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240209T200000Z
+DTEND:20240209T214500Z
+SUMMARY:Shamrock Rovers 3-1 St Patrick's Athletic
+DESCRIPTION:Airija supertaurė
+LOCATION:Tallaght Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240719-bohemians-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240719
+DTEND;VALUE=DATE:20240720
+SUMMARY:SHAMROCK | Airija taurė | Antrasis etapas | ✈️ | Bohemians 
+ 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Dalymount Park\, Phibsborough\, County Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240719-bohemians-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240719T184500Z
+DTEND:20240719T203000Z
+SUMMARY:Bohemians 1-0 Shamrock Rovers
+DESCRIPTION:Airija taurė
+LOCATION:Dalymount Park\, Phibsborough\, County Dublin
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20241003-shamrock-rovers-apoel-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241003
 DTEND;VALUE=DATE:20241004
 SUMMARY:SHAMROCK | Konferencijų lyga | T1 | 🏟️ | APOEL
@@ -229,7 +970,7 @@ DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · UEFA Konferencij
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241003-shamrock-rovers-apoel@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241003T190000Z
 DTEND:20241003T204500Z
 SUMMARY:Shamrock Rovers 1-1 APOEL
@@ -237,7 +978,7 @@ DESCRIPTION:UEFA Konferencijų lyga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241024-larne-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241024
 DTEND;VALUE=DATE:20241025
 SUMMARY:SHAMROCK | Konferencijų lyga | T2 | ✈️ | Larne
@@ -246,7 +987,7 @@ DESCRIPTION:Rungtynių pradžia: 18:45 (Europe/Madrid) · UEFA Konferencij
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241024-larne-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241024T164500Z
 DTEND:20241024T183000Z
 SUMMARY:Larne 1-4 Shamrock Rovers
@@ -254,7 +995,7 @@ DESCRIPTION:UEFA Konferencijų lyga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241107-shamrock-rovers-the-new-saints-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241107
 DTEND;VALUE=DATE:20241108
 SUMMARY:SHAMROCK | Konferencijų lyga | T3 | 🏟️ | The New Saints
@@ -263,7 +1004,7 @@ DESCRIPTION:Rungtynių pradžia: 18:45 (Europe/Madrid) · UEFA Konferencij
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241107-shamrock-rovers-the-new-saints@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241107T174500Z
 DTEND:20241107T193000Z
 SUMMARY:Shamrock Rovers 2-1 The New Saints
@@ -271,7 +1012,7 @@ DESCRIPTION:UEFA Konferencijų lyga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241128-rapid-wien-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241128
 DTEND;VALUE=DATE:20241129
 SUMMARY:SHAMROCK | Konferencijų lyga | T4 | ✈️ | Rapid Wien
@@ -280,7 +1021,7 @@ DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · UEFA Konferencij
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241128-rapid-wien-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241128T200000Z
 DTEND:20241128T214500Z
 SUMMARY:Rapid Wien 1-1 Shamrock Rovers
@@ -288,7 +1029,7 @@ DESCRIPTION:UEFA Konferencijų lyga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241212-shamrock-rovers-borac-banja-luka-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241212
 DTEND;VALUE=DATE:20241213
 SUMMARY:SHAMROCK | Konferencijų lyga | T5 | 🏟️ | Borac Banja Luka 
@@ -298,7 +1039,7 @@ DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · UEFA Konferencij
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241212-shamrock-rovers-borac-banja-luka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241212T200000Z
 DTEND:20241212T214500Z
 SUMMARY:Shamrock Rovers 3-0 Borac Banja Luka
@@ -306,7 +1047,7 @@ DESCRIPTION:UEFA Konferencijų lyga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241219-chelsea-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241219
 DTEND;VALUE=DATE:20241220
 SUMMARY:SHAMROCK | Konferencijų lyga | T6 | ✈️ | Chelsea
@@ -315,7 +1056,7 @@ DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · UEFA Konferencij
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241219-chelsea-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241219T200000Z
 DTEND:20241219T214500Z
 SUMMARY:Chelsea 5-1 Shamrock Rovers
@@ -323,7 +1064,7 @@ DESCRIPTION:UEFA Konferencijų lyga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250213-molde-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250213
 DTEND;VALUE=DATE:20250214
 SUMMARY:SHAMROCK | Konferencijų lyga | Atkrintamosios varžybos | ✈️ |
@@ -333,7 +1074,7 @@ DESCRIPTION:Rungtynių pradžia: 18:45 (Europe/Madrid) · UEFA Konferencij
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250213-molde-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250213T174500Z
 DTEND:20250213T193000Z
 SUMMARY:Molde 0-1 Shamrock Rovers
@@ -341,7 +1082,7 @@ DESCRIPTION:UEFA Konferencijų lyga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250220-shamrock-rovers-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250220
 DTEND;VALUE=DATE:20250221
 SUMMARY:SHAMROCK | Konferencijų lyga | Atkrintamosios varžybos | 🏟️ 
@@ -351,15 +1092,72 @@ DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · UEFA Konferencij
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250220-shamrock-rovers-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250220T200000Z
 DTEND:20250220T214500Z
 SUMMARY:Shamrock Rovers 0-1 Molde
 DESCRIPTION:UEFA Konferencijų lyga
 END:VEVENT
 BEGIN:VEVENT
+UID:faicup-20250718-shamrock-rovers-wexford-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250718
+DTEND;VALUE=DATE:20250719
+SUMMARY:SHAMROCK | Airija taurė | Antrasis etapas | 🏟️ | Wexford 🇮
+ 🇪
+DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Tallaght Stadium\, Tallaght\, Dublin 24
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250718-shamrock-rovers-wexford@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250718T190000Z
+DTEND:20250718T204500Z
+SUMMARY:Shamrock Rovers 4-0 Wexford
+DESCRIPTION:Airija taurė
+LOCATION:Tallaght Stadium\, Tallaght\, Dublin 24
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250817-shamrock-rovers-longford-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250817
+DTEND;VALUE=DATE:20250818
+SUMMARY:SHAMROCK | Airija taurė | Trečiasis etapas | 🏟️ | Longford T
+ own 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 20:00 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Tallaght Stadium\, Tallaght\, Dublin 24
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250817-shamrock-rovers-longford-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250817T180000Z
+DTEND:20250817T194500Z
+SUMMARY:Shamrock Rovers 2-1 Longford Town
+DESCRIPTION:Airija taurė
+LOCATION:Tallaght Stadium\, Tallaght\, Dublin 24
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250912-drogheda-united-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250912
+DTEND;VALUE=DATE:20250913
+SUMMARY:SHAMROCK | Airija taurė | Quarter Final | ✈️ | Drogheda United
+  🇮🇪
+DESCRIPTION:Rungtynių pradžia: 20:30 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Sullivan and Lambe Park\, Drogheda\, County Louth
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250912-drogheda-united-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250912T183000Z
+DTEND:20250912T201500Z
+SUMMARY:Drogheda United 1-1 Shamrock Rovers
+DESCRIPTION:Airija taurė\nShamrock Rovers won 5–4 on penalties.
+LOCATION:Sullivan and Lambe Park\, Drogheda\, County Louth
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20251002-sparta-praag-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251002
 DTEND;VALUE=DATE:20251003
 SUMMARY:SHAMROCK | Konferencijų lyga | T1 | ✈️ | Sparta Praag 🇨🇿
@@ -368,7 +1166,7 @@ DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · UEFA Konferencij
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251002-sparta-praag-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251002T190000Z
 DTEND:20251002T204500Z
 SUMMARY:Sparta Praag 4-1 Shamrock Rovers
@@ -376,8 +1174,26 @@ DESCRIPTION:UEFA Konferencijų lyga
 LOCATION:Stadion Letná\, Prague
 END:VEVENT
 BEGIN:VEVENT
+UID:faicup-20251005-shamrock-rovers-kerry-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251005
+DTEND;VALUE=DATE:20251006
+SUMMARY:SHAMROCK | Airija taurė | Pusfinaliai | 🏟️ | Kerry 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 19:00 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Tallaght Stadium\, Tallaght\, Dublin 24
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20251005-shamrock-rovers-kerry@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251005T170000Z
+DTEND:20251005T184500Z
+SUMMARY:Shamrock Rovers 6-1 Kerry
+DESCRIPTION:Airija taurė
+LOCATION:Tallaght Stadium\, Tallaght\, Dublin 24
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20251023-shamrock-rovers-celje-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251023
 DTEND;VALUE=DATE:20251024
 SUMMARY:SHAMROCK | Konferencijų lyga | T2 | 🏟️ | Celje 🇸🇮
@@ -386,7 +1202,7 @@ DESCRIPTION:Rungtynių pradžia: 22:00 (Europe/Madrid) · UEFA Konferencij
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251023-shamrock-rovers-celje@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251023T200000Z
 DTEND:20251023T214500Z
 SUMMARY:Shamrock Rovers 0-2 Celje
@@ -395,7 +1211,7 @@ LOCATION:Tallaght Stadium\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251106-aek-athene-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251106
 DTEND;VALUE=DATE:20251107
 SUMMARY:SHAMROCK | Konferencijų lyga | T3 | ✈️ | AEK Athene 🇬🇷
@@ -404,7 +1220,7 @@ DESCRIPTION:Rungtynių pradžia: 17:45 (Europe/Madrid) · UEFA Konferencij
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251106-aek-athene-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251106T164500Z
 DTEND:20251106T183000Z
 SUMMARY:AEK Athene 1-1 Shamrock Rovers
@@ -412,8 +1228,25 @@ DESCRIPTION:UEFA Konferencijų lyga
 LOCATION:Agia Sophia Stadium\, Athens
 END:VEVENT
 BEGIN:VEVENT
+UID:faicup-20251109-shamrock-rovers-cork-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251109
+DTEND;VALUE=DATE:20251110
+SUMMARY:SHAMROCK | Airija taurė | Finalas | 🏟️ | Cork City 🇮🇪
+DESCRIPTION:Airija taurė\nStadionas: Aviva Stadium\, Dublin 4
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20251109-shamrock-rovers-cork-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251109
+DTEND;VALUE=DATE:20251110
+SUMMARY:Shamrock Rovers 2-0 Cork City
+DESCRIPTION:Airija taurė
+LOCATION:Aviva Stadium\, Dublin 4
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20251127-shamrock-rovers-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251127
 DTEND;VALUE=DATE:20251128
 SUMMARY:SHAMROCK | Konferencijų lyga | T4 | 🏟️ | Shakhtar Donetsk 
@@ -423,7 +1256,7 @@ DESCRIPTION:Rungtynių pradžia: 22:00 (Europe/Madrid) · UEFA Konferencij
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251127-shamrock-rovers-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251127T210000Z
 DTEND:20251127T224500Z
 SUMMARY:Shamrock Rovers 1-2 Shakhtar Donetsk
@@ -432,7 +1265,7 @@ LOCATION:Tallaght Stadium\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251211-brei-ablik-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251211
 DTEND;VALUE=DATE:20251212
 SUMMARY:SHAMROCK | Konferencijų lyga | T5 | ✈️ | Breiðablik
@@ -441,7 +1274,7 @@ DESCRIPTION:Rungtynių pradžia: 19:45 (Europe/Madrid) · UEFA Konferencij
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251211-brei-ablik-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251211T184500Z
 DTEND:20251211T203000Z
 SUMMARY:Breiðablik 3-1 Shamrock Rovers
@@ -450,7 +1283,7 @@ LOCATION:Laugardalsvöllur\, Reykjavík
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251218-shamrock-rovers-amrun-spartans-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251218
 DTEND;VALUE=DATE:20251219
 SUMMARY:SHAMROCK | Konferencijų lyga | T6 | 🏟️ | Ħamrun Spartans
@@ -459,7 +1292,7 @@ DESCRIPTION:Rungtynių pradžia: 22:00 (Europe/Madrid) · UEFA Konferencij
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251218-shamrock-rovers-amrun-spartans@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251218T210000Z
 DTEND:20251218T224500Z
 SUMMARY:Shamrock Rovers 3-1 Ħamrun Spartans
@@ -468,7 +1301,7 @@ LOCATION:Tallaght Stadium\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:presidentscup-20260131-shamrock-rovers-derry-city-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260131
 DTEND;VALUE=DATE:20260201
 SUMMARY:SHAMROCK | Airija supertaurė | Finalas | 🏟️ | Derry City 🇮
@@ -478,7 +1311,7 @@ DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Airija supertaur
 END:VEVENT
 BEGIN:VEVENT
 UID:presidentscup-20260131-shamrock-rovers-derry-city@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260131T170000Z
 DTEND:20260131T184500Z
 SUMMARY:Shamrock Rovers 0-1 Derry City
@@ -487,7 +1320,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260220-shamrock-rovers-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260220
 DTEND;VALUE=DATE:20260221
 SUMMARY:SHAMROCK | Airija Premier lyga | T2 | 🏟️ | St Patrick's Athlet
@@ -496,7 +1329,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260220-shamrock-rovers-st-patrick-s-athletic@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260220
 DTEND;VALUE=DATE:20260221
 SUMMARY:Shamrock Rovers 2-0 St Patrick's Athletic
@@ -505,7 +1338,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260223-shamrock-rovers-dundalk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260223
 DTEND;VALUE=DATE:20260224
 SUMMARY:SHAMROCK | Airija Premier lyga | T1 | 🏟️ | Dundalk 🇮🇪
@@ -513,7 +1346,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260223-shamrock-rovers-dundalk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260223
 DTEND;VALUE=DATE:20260224
 SUMMARY:Shamrock Rovers 1-1 Dundalk
@@ -522,7 +1355,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260227-bohemians-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260227
 DTEND;VALUE=DATE:20260228
 SUMMARY:SHAMROCK | Airija Premier lyga | T4 | ✈️ | Bohemians 🇮🇪
@@ -530,7 +1363,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260227-bohemians-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260227
 DTEND;VALUE=DATE:20260228
 SUMMARY:Bohemians 3-2 Shamrock Rovers
@@ -539,7 +1372,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260306-shamrock-rovers-derry-city-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
 SUMMARY:SHAMROCK | Airija Premier lyga | T5 | 🏟️ | Derry City 🇮🇪
@@ -547,7 +1380,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260306-shamrock-rovers-derry-city@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
 SUMMARY:Shamrock Rovers 1-0 Derry City
@@ -556,7 +1389,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260309-shelbourne-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260309
 DTEND;VALUE=DATE:20260310
 SUMMARY:SHAMROCK | Airija Premier lyga | T3 | ✈️ | Shelbourne 🇮🇪
@@ -564,7 +1397,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260309-shelbourne-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260309
 DTEND;VALUE=DATE:20260310
 SUMMARY:Shelbourne 2-2 Shamrock Rovers
@@ -573,7 +1406,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260313-sligo-rovers-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
 SUMMARY:SHAMROCK | Airija Premier lyga | T6 | ✈️ | Sligo Rovers 🇮
@@ -582,7 +1415,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: The Showgrounds
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260313-sligo-rovers-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
 SUMMARY:Sligo Rovers 0-2 Shamrock Rovers
@@ -591,7 +1424,7 @@ LOCATION:The Showgrounds
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260316-drogheda-united-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:SHAMROCK | Airija Premier lyga | T7 | ✈️ | Drogheda United 🇮
@@ -600,7 +1433,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Weavers Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260316-drogheda-united-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:Drogheda United 0-0 Shamrock Rovers
@@ -609,7 +1442,7 @@ LOCATION:Weavers Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260320-shamrock-rovers-galway-united-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:SHAMROCK | Airija Premier lyga | T8 | 🏟️ | Galway United 🇮
@@ -618,7 +1451,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260320-shamrock-rovers-galway-united@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:Shamrock Rovers 2-0 Galway United
@@ -627,7 +1460,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260403-waterford-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:SHAMROCK | Airija Premier lyga | T9 | ✈️ | Waterford 🇮🇪
@@ -635,7 +1468,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Regional Sports Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260403-waterford-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:Waterford 1-1 Shamrock Rovers
@@ -644,7 +1477,7 @@ LOCATION:Regional Sports Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260406-shamrock-rovers-shelbourne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260406
 DTEND;VALUE=DATE:20260407
 SUMMARY:SHAMROCK | Airija Premier lyga | T10 | 🏟️ | Shelbourne 🇮
@@ -653,7 +1486,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260406-shamrock-rovers-shelbourne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260406
 DTEND;VALUE=DATE:20260407
 SUMMARY:Shamrock Rovers 3-2 Shelbourne
@@ -662,7 +1495,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260410-st-patrick-s-athletic-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:SHAMROCK | Airija Premier lyga | T11 | ✈️ | St Patrick's Athlet
@@ -671,7 +1504,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260410-st-patrick-s-athletic-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:St Patrick's Athletic 0-1 Shamrock Rovers
@@ -680,7 +1513,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260417-shamrock-rovers-bohemians-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
 SUMMARY:SHAMROCK | Airija Premier lyga | T12 | 🏟️ | Bohemians 🇮🇪
@@ -688,7 +1521,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260417-shamrock-rovers-bohemians@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
 SUMMARY:Shamrock Rovers 2-1 Bohemians
@@ -697,7 +1530,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260424-derry-city-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 SUMMARY:SHAMROCK | Airija Premier lyga | T13 | ✈️ | Derry City 🇮🇪
@@ -705,7 +1538,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Ryan McBride Brandywell
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260424-derry-city-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 SUMMARY:Derry City 1-0 Shamrock Rovers
@@ -714,7 +1547,7 @@ LOCATION:Ryan McBride Brandywell
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260501-shamrock-rovers-waterford-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:SHAMROCK | Airija Premier lyga | T14 | 🏟️ | Waterford 🇮🇪
@@ -722,7 +1555,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260501-shamrock-rovers-waterford@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:Shamrock Rovers 1-0 Waterford
@@ -731,7 +1564,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260504-shamrock-rovers-drogheda-united-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260504
 DTEND;VALUE=DATE:20260505
 SUMMARY:SHAMROCK | Airija Premier lyga | T15 | 🏟️ | Drogheda United 
@@ -740,7 +1573,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260504-shamrock-rovers-drogheda-united@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260504
 DTEND;VALUE=DATE:20260505
 SUMMARY:Shamrock Rovers 4-1 Drogheda United
@@ -749,7 +1582,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260508-galway-united-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
 SUMMARY:SHAMROCK | Airija Premier lyga | T16 | ✈️ | Galway United 🇮
@@ -758,7 +1591,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Eamonn Deacy Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260508-galway-united-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
 SUMMARY:Galway United 1-3 Shamrock Rovers
@@ -767,7 +1600,7 @@ LOCATION:Eamonn Deacy Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260515-dundalk-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:SHAMROCK | Airija Premier lyga | T17 | ✈️ | Dundalk 🇮🇪
@@ -775,7 +1608,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Oriel Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260515-dundalk-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:Dundalk 1-0 Shamrock Rovers
@@ -784,7 +1617,7 @@ LOCATION:Oriel Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260522-shamrock-rovers-sligo-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 SUMMARY:SHAMROCK | Airija Premier lyga | T18 | 🏟️ | Sligo Rovers 🇮
@@ -793,7 +1626,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260522-shamrock-rovers-sligo-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 SUMMARY:Shamrock Rovers 1-2 Sligo Rovers
@@ -802,7 +1635,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260525-bohemians-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260525
 DTEND;VALUE=DATE:20260526
 SUMMARY:SHAMROCK | Airija Premier lyga | T19 | ✈️ | Bohemians 🇮🇪
@@ -810,7 +1643,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260525-bohemians-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260525
 DTEND;VALUE=DATE:20260526
 SUMMARY:Bohemians 1-2 Shamrock Rovers
@@ -819,7 +1652,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260529-shamrock-rovers-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:SHAMROCK | Airija Premier lyga | T20 | 🏟️ | St Patrick's Athle
@@ -828,7 +1661,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260529-shamrock-rovers-st-patrick-s-athletic@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:Shamrock Rovers 1-0 St Patrick's Athletic
@@ -837,7 +1670,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260612-shelbourne-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:SHAMROCK | Airija Premier lyga | T21 | ✈️ | Shelbourne 🇮🇪
@@ -845,7 +1678,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260612-shelbourne-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:Shelbourne 2-1 Shamrock Rovers
@@ -854,7 +1687,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260619-waterford-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:SHAMROCK | Airija Premier lyga | T22 | ✈️ | Waterford 🇮🇪
@@ -862,7 +1695,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Regional Sports Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260619-waterford-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:Waterford 0-2 Shamrock Rovers
@@ -871,7 +1704,7 @@ LOCATION:Regional Sports Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260622-shamrock-rovers-derry-city-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260622
 DTEND;VALUE=DATE:20260623
 SUMMARY:SHAMROCK | Airija Premier lyga | T23 | 🏟️ | Derry City 🇮
@@ -880,7 +1713,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260622-shamrock-rovers-derry-city@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260622
 DTEND;VALUE=DATE:20260623
 SUMMARY:Shamrock Rovers 1-1 Derry City
@@ -889,7 +1722,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260626-shamrock-rovers-galway-united-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260627
 SUMMARY:SHAMROCK | Airija Premier lyga | T24 | 🏟️ | Galway United 🇮
@@ -898,7 +1731,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260626-shamrock-rovers-galway-united@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260627
 SUMMARY:Shamrock Rovers 3-1 Galway United
@@ -907,7 +1740,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260703-sligo-rovers-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:SHAMROCK | Airija Premier lyga | T25 | ✈️ | Sligo Rovers 🇮
@@ -916,7 +1749,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: The Showgrounds
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260703-sligo-rovers-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:Sligo Rovers 1-2 Shamrock Rovers
@@ -925,7 +1758,7 @@ LOCATION:The Showgrounds
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260717-shamrock-rovers-cork-city-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260717
 DTEND;VALUE=DATE:20260718
 SUMMARY:SHAMROCK | Airija taurė | Antrasis etapas | 🏟️ | Cork City 
@@ -935,7 +1768,7 @@ DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · Airija taurė\nSt
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260717-shamrock-rovers-cork-city@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260717T190000Z
 DTEND:20260717T204500Z
 SUMMARY:Shamrock Rovers 4-1 Cork City
@@ -944,7 +1777,7 @@ LOCATION:Tallaght Stadium\, Tallaght\, Dublin 24
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260731-drogheda-united-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:SHAMROCK | Airija Premier lyga | T27 | ✈️ | Drogheda United 
@@ -953,7 +1786,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Weavers Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260731-drogheda-united-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:Drogheda United 0-0 Shamrock Rovers
@@ -962,7 +1795,7 @@ LOCATION:Weavers Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260807-shamrock-rovers-dundalk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:SHAMROCK | Airija Premier lyga | T28 | 🏟️ | Dundalk 🇮🇪
@@ -970,7 +1803,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260807-shamrock-rovers-dundalk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:Shamrock Rovers 3-2 Dundalk
@@ -979,7 +1812,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260816-st-patrick-s-athletic-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:SHAMROCK | Airija taurė | Trečiasis etapas | ✈️ | St Patrick'
@@ -989,7 +1822,7 @@ DESCRIPTION:Rungtynių pradžia: 15:00 (Europe/Madrid) · Airija taurė\nSt
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260816-st-patrick-s-athletic-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260816T130000Z
 DTEND:20260816T144500Z
 SUMMARY:St Patrick's Athletic 3-2 Shamrock Rovers
@@ -998,7 +1831,7 @@ LOCATION:Richmond Park\, Inchicore\, Dublin 8
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260830-derry-city-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:SHAMROCK | Airija Premier lyga | T29 | ✈️ | Derry City 🇮🇪
@@ -1006,7 +1839,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Ryan McBride Brandywell
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260830-derry-city-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Derry City 3-3 Shamrock Rovers
@@ -1015,7 +1848,7 @@ LOCATION:Ryan McBride Brandywell
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260904-shamrock-rovers-shelbourne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:SHAMROCK | Airija Premier lyga | T26 | 🏟️ | Shelbourne 🇮
@@ -1024,7 +1857,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260904-shamrock-rovers-shelbourne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:Shamrock Rovers 0-0 Shelbourne
@@ -1033,7 +1866,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260911-st-patrick-s-athletic-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:SHAMROCK | Airija Premier lyga | T30 | ✈️ | St Patrick's Athlet
@@ -1042,7 +1875,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260911-st-patrick-s-athletic-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:St Patrick's Athletic 2-0 Shamrock Rovers
@@ -1051,7 +1884,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260918-shamrock-rovers-waterford-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:SHAMROCK | Airija Premier lyga | T32 | 🏟️ | Waterford 🇮🇪
@@ -1059,7 +1892,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260918-shamrock-rovers-waterford@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Shamrock Rovers 3-2 Waterford
@@ -1068,7 +1901,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261008-shamrock-rovers-drogheda-united-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261008
 DTEND;VALUE=DATE:20261009
 SUMMARY:SHAMROCK | Airija Premier lyga | T33 | 🏟️ | Drogheda United 
@@ -1077,7 +1910,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261008-shamrock-rovers-drogheda-united@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261008
 DTEND;VALUE=DATE:20261009
 SUMMARY:Shamrock Rovers 3-1 Drogheda United
@@ -1086,7 +1919,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261012-shamrock-rovers-bohemians-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:SHAMROCK | Airija Premier lyga | T31 | 🏟️ | Bohemians 🇮🇪
@@ -1094,7 +1927,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261012-shamrock-rovers-bohemians@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:Shamrock Rovers 2-1 Bohemians
@@ -1103,7 +1936,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261016-galway-united-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:SHAMROCK | Airija Premier lyga | T34 | ✈️ | Galway United 🇮
@@ -1112,7 +1945,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Eamonn Deacy Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261016-galway-united-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:Galway United 2-0 Shamrock Rovers
@@ -1121,7 +1954,7 @@ LOCATION:Eamonn Deacy Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261023-shamrock-rovers-sligo-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:SHAMROCK | Airija Premier lyga | T35 | 🏟️ | Sligo Rovers 🇮
@@ -1130,7 +1963,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261023-shamrock-rovers-sligo-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:Shamrock Rovers 4-0 Sligo Rovers
@@ -1139,7 +1972,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261030-dundalk-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:SHAMROCK | Airija Premier lyga | T36 | ✈️ | Dundalk 🇮🇪
@@ -1147,7 +1980,7 @@ DESCRIPTION:Airija Premier lyga\nStadionas: Oriel Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261030-dundalk-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:Dundalk 3-1 Shamrock Rovers

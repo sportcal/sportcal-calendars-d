@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rotherham United · Ženski FA pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20141214-chorley-rotherham-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141214
+DTEND;VALUE=DATE:20141215
+SUMMARY:ROTHERHAM | Ženski FA pokal | First round proper | ✈️ | Chorle
+ y 🇬🇧
+DESCRIPTION:Ženski FA pokal\nStadion: Bishop Rawstorne Church of England A
+ cademy\, Croston
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20141214-chorley-rotherham-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141214
+DTEND;VALUE=DATE:20141215
+SUMMARY:Chorley 5-2 Rotherham United
+DESCRIPTION:Ženski FA pokal
+LOCATION:Bishop Rawstorne Church of England Academy\, Croston
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-rotherham-united-worcester-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:ROTHERHAM | Ženski FA pokal | First round proper | 🏟️ | Worce
+ ster City 🇬🇧
+DESCRIPTION:Ženski FA pokal\nStadion: Roundwood Pavilion\, Parkgate
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-rotherham-united-worcester-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:Rotherham United 0-5 Worcester City
+DESCRIPTION:Ženski FA pokal
+LOCATION:Roundwood Pavilion\, Parkgate
+END:VEVENT
+END:VCALENDAR

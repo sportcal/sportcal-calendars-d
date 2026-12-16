@@ -1,0 +1,158 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rockmount · Купа Ирландия
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20110415-rockmount-new-ross-celtic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110415
+DTEND;VALUE=DATE:20110416
+SUMMARY:ROCKMOUNT | Купа Ирландия | Втори кръг | 🏟
+ ️ | New Ross Celtic 🇮🇪
+DESCRIPTION:Купа Ирландия\nСтадион: Rockmount Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110415-rockmount-new-ross-celtic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110415
+DTEND;VALUE=DATE:20110416
+SUMMARY:Rockmount 1-4 New Ross Celtic
+DESCRIPTION:Купа Ирландия
+LOCATION:Rockmount Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170403-pike-rovers-rockmount-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170403
+DTEND;VALUE=DATE:20170404
+SUMMARY:ROCKMOUNT | Купа Ирландия | Първи кръг | ✈
+ ️ | Pike Rovers 🇮🇪
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа Ирланди
+ я\nСтадион: Pike Rovers Complex
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170403-pike-rovers-rockmount@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170403T130000Z
+DTEND:20170403T144500Z
+SUMMARY:Pike Rovers 1-0 Rockmount
+DESCRIPTION:Купа Ирландия
+LOCATION:Pike Rovers Complex
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190419-maynooth-university-town-rockmount-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190419
+DTEND;VALUE=DATE:20190420
+SUMMARY:ROCKMOUNT | Купа Ирландия | Квалификацион
+ ен кръг | ✈️ | Maynooth University Town 🇮🇪
+DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Купа Ирланди
+ я\nСтадион: Rathcoffey Road\, Maynooth
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190419-maynooth-university-town-rockmount@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190419T180000Z
+DTEND:20190419T194500Z
+SUMMARY:Maynooth University Town 5-1 Rockmount
+DESCRIPTION:Купа Ирландия
+LOCATION:Rathcoffey Road\, Maynooth
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220424-bluebell-united-rockmount-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220424
+DTEND;VALUE=DATE:20220425
+SUMMARY:ROCKMOUNT | Купа Ирландия | Предварителен 
+ кръг | ✈️ | Bluebell United 🇮🇪
+DESCRIPTION:Купа Ирландия
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220424-bluebell-united-rockmount@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220424
+DTEND;VALUE=DATE:20220425
+SUMMARY:Bluebell United 3-1 Rockmount
+DESCRIPTION:Купа Ирландия
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230409-home-farm-rockmount-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230409
+DTEND;VALUE=DATE:20230410
+SUMMARY:ROCKMOUNT | Купа Ирландия | Предварителен 
+ кръг | ✈️ | Home Farm 🇮🇪
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа Ирланди
+ я\nСтадион: Whitehall Stadium\, Whitehall
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230409-home-farm-rockmount@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230409T130000Z
+DTEND:20230409T144500Z
+SUMMARY:Home Farm 0-0 Rockmount
+DESCRIPTION:Купа Ирландия\nRockmount won 4–1 on penalties.
+LOCATION:Whitehall Stadium\, Whitehall
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230722-gorey-rangers-rockmount-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230722
+DTEND;VALUE=DATE:20230723
+SUMMARY:ROCKMOUNT | Купа Ирландия | Първи кръг | ✈
+ ️ | Gorey Rangers 🇮🇪
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа Ирланди
+ я\nСтадион: Ramstown\, Gorey
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230722-gorey-rangers-rockmount@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230722T140000Z
+DTEND:20230722T154500Z
+SUMMARY:Gorey Rangers 1-2 Rockmount
+DESCRIPTION:Купа Ирландия
+LOCATION:Ramstown\, Gorey
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230818-bohemians-rockmount-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230818
+DTEND;VALUE=DATE:20230819
+SUMMARY:ROCKMOUNT | Купа Ирландия | Втори кръг | ✈
+ ️ | Bohemians 🇮🇪
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Купа Ирланди
+ я\nСтадион: Dalymount Park\, Phibsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230818-bohemians-rockmount@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230818T184500Z
+DTEND:20230818T203000Z
+SUMMARY:Bohemians 6-0 Rockmount
+DESCRIPTION:Купа Ирландия
+LOCATION:Dalymount Park\, Phibsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240519-ballyfermot-united-rockmount-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240519
+DTEND;VALUE=DATE:20240520
+SUMMARY:ROCKMOUNT | Купа Ирландия | Първи кръг | ✈
+ ️ | Ballyfermot United 🇮🇪
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа Ирланди
+ я\nСтадион: Cloverhill Road\, Clondalkin\, County Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240519-ballyfermot-united-rockmount@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240519T130000Z
+DTEND:20240519T144500Z
+SUMMARY:Ballyfermot United 3-0 Rockmount
+DESCRIPTION:Купа Ирландия
+LOCATION:Cloverhill Road\, Clondalkin\, County Dublin
+END:VEVENT
+END:VCALENDAR

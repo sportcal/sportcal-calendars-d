@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Postojna · Slovėnijos taurė
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20100825-postojna-triglav-kranj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100825
+DTEND;VALUE=DATE:20100826
+SUMMARY:POSTOJNA | Slovėnijos taurė | Pirmasis etapas | 🏟️ | Triglav
+  Kranj 🇸🇮
+DESCRIPTION:Rungtynių pradžia: 16:30 (Europe/Madrid) · Slovėnijos taur
+ ė\nStadionas: Postojna Sports Park\, Postojna
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20100825-postojna-triglav-kranj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100825T143000Z
+DTEND:20100825T161500Z
+SUMMARY:Postojna 0-3 Triglav Kranj
+DESCRIPTION:Slovėnijos taurė
+LOCATION:Postojna Sports Park\, Postojna
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20160817-postojna-radomlje-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160817
+DTEND;VALUE=DATE:20160818
+SUMMARY:POSTOJNA | Slovėnijos taurė | Pirmasis etapas | 🏟️ | Radomlj
+ e 🇸🇮
+DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Slovėnijos taur
+ ė\nStadionas: Postojna Sports Park\, Postojna
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20160817-postojna-radomlje@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160817T140000Z
+DTEND:20160817T154500Z
+SUMMARY:Postojna 0-8 Radomlje
+DESCRIPTION:Slovėnijos taurė
+LOCATION:Postojna Sports Park\, Postojna
+END:VEVENT
+END:VCALENDAR

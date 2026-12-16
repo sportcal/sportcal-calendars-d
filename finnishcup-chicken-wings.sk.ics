@@ -1,0 +1,121 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chicken Wings · Pohár Fínsko
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220225-chicken-wings-hifk-2-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220225
+DTEND;VALUE=DATE:20220226
+SUMMARY:CHICKEN WINGS | Pohár Fínsko | Ronda 0 | 🏟️ | HIFK/2 🇫
+ 🇮
+DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Pohár Fínsko\nŠtadión: 
+ Kartano 2\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220225-chicken-wings-hifk-2@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220225T180000Z
+DTEND:20220225T194500Z
+SUMMARY:Chicken Wings 0-4 HIFK/2
+DESCRIPTION:Pohár Fínsko
+LOCATION:Kartano 2\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230317-chicken-wings-valtti-2-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230317
+DTEND;VALUE=DATE:20230318
+SUMMARY:CHICKEN WINGS | Pohár Fínsko | 1. kolo - Grup 2 | 🏟️ | Valtt
+ i/2 🇫🇮
+DESCRIPTION:Pohár Fínsko\nŠtadión: Kartano\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230317-chicken-wings-valtti-2@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230317
+DTEND;VALUE=DATE:20230318
+SUMMARY:Chicken Wings 1-0 Valtti/2
+DESCRIPTION:Pohár Fínsko
+LOCATION:Kartano\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230401-chicken-wings-toukolan-teras-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230401
+DTEND;VALUE=DATE:20230402
+SUMMARY:CHICKEN WINGS | Pohár Fínsko | 2. kolo - Grup 1 | 🏟️ | Touko
+ lan Teräs 🇫🇮
+DESCRIPTION:Pohár Fínsko\nŠtadión: Töölön Pallokenttä\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230401-chicken-wings-toukolan-teras@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230401
+DTEND;VALUE=DATE:20230402
+SUMMARY:Chicken Wings 0-5 Toukolan Teräs
+DESCRIPTION:Pohár Fínsko
+LOCATION:Töölön Pallokenttä\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240224-espa-united-chicken-wings-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240224
+DTEND;VALUE=DATE:20240225
+SUMMARY:CHICKEN WINGS | Pohár Fínsko | Ronda 0 - Grup 1 | ✈️ | EsPa/U
+ nited 🇫🇮
+DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Pohár Fínsko\nŠtadión: 
+ Matinkylä 1\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240224-espa-united-chicken-wings@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240224T173000Z
+DTEND:20240224T191500Z
+SUMMARY:EsPa/United 0-3 Chicken Wings
+DESCRIPTION:Pohár Fínsko
+LOCATION:Matinkylä 1\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240322-chicken-wings-ponnistajat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240322
+DTEND;VALUE=DATE:20240323
+SUMMARY:CHICKEN WINGS | Pohár Fínsko | 1. kolo - Grup 1 | 🏟️ | Ponni
+ stajat 🇫🇮
+DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Pohár Fínsko\nŠtadión: 
+ Töölö PK 6\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240322-chicken-wings-ponnistajat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240322T180000Z
+DTEND:20240322T194500Z
+SUMMARY:Chicken Wings 1-1 Ponnistajat
+DESCRIPTION:Pohár Fínsko\nChicken Wings won 10–9 on penalties.
+LOCATION:Töölö PK 6\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240407-millbrook-fc-chicken-wings-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240407
+DTEND;VALUE=DATE:20240408
+SUMMARY:CHICKEN WINGS | Pohár Fínsko | 2. kolo - Grup 1 | ✈️ | Millbr
+ ook FC 🇫🇮
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Pohár Fínsko\nŠtadión: 
+ Töölö PK 1\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240407-millbrook-fc-chicken-wings@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240407T140000Z
+DTEND:20240407T154500Z
+SUMMARY:Millbrook FC 2-2 Chicken Wings
+DESCRIPTION:Pohár Fínsko\nMillbrook FC won 4–2 on penalties.
+LOCATION:Töölö PK 1\, Helsinki
+END:VEVENT
+END:VCALENDAR

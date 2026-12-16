@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hackney · Ženski FA kup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20221113-hackney-london-bees-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:HACKNEY | Ženski FA kup | First round proper | 🏟️ | London Be
+ es 🇬🇧
+DESCRIPTION:Ženski FA kup\nStadion: Douglas Eyre Sports Hub\, Walthamstow
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-hackney-london-bees@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Hackney 0-4 London Bees
+DESCRIPTION:Ženski FA kup
+LOCATION:Douglas Eyre Sports Hub\, Walthamstow
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-london-seaward-hackney-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:HACKNEY | Ženski FA kup | First round proper | ✈️ | London Sea
+ ward 🇬🇧
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Ženski FA kup\nStadion: Oak
+ side Stadium\, Barkingside
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-london-seaward-hackney@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241103T140000Z
+DTEND:20241103T154500Z
+SUMMARY:London Seaward 3-1 Hackney
+DESCRIPTION:Ženski FA kup
+LOCATION:Oakside Stadium\, Barkingside
+END:VEVENT
+END:VCALENDAR

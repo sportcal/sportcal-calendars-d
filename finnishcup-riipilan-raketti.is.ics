@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Riipilän Raketti · Bikar Finnland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220228-riipilan-raketti-malmin-ponnistajat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220228
+DTEND;VALUE=DATE:20220301
+SUMMARY:RIIPILÄN RAKETTI | Bikar Finnland | Fyrsta umferð - Grup 3 | 🏟
+ ️ | Malmin Ponnistajat 🇫🇮
+DESCRIPTION:Upphaf leiks: 19:15 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Myyrmäen jalkapallostadion\, Myyrmäki\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220228-riipilan-raketti-malmin-ponnistajat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220228T181500Z
+DTEND:20220228T200000Z
+SUMMARY:Riipilän Raketti 0-2 Malmin Ponnistajat
+DESCRIPTION:Bikar Finnland
+LOCATION:Myyrmäen jalkapallostadion\, Myyrmäki\, Vantaa
+END:VEVENT
+END:VCALENDAR

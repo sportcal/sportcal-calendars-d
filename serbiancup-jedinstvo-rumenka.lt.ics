@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jedinstvo Rumenka · Serbijos taurė
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:serbiancup-20201021-jedinstvo-rumenka-vojvodina-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201021
+DTEND;VALUE=DATE:20201022
+SUMMARY:JEDINSTVO RUMENKA | Serbijos taurė | Šešioliktfinalis | 🏟️ 
+ | Vojvodina 🇷🇸
+DESCRIPTION:Rungtynių pradžia: 14:30 (Europe/Madrid) · Serbijos taurė\n
+ Stadionas: FK Jedinstvo Rumenka Stadium\, Rumenka\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20201021-jedinstvo-rumenka-vojvodina@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201021T123000Z
+DTEND:20201021T141500Z
+SUMMARY:Jedinstvo Rumenka 0-2 Vojvodina
+DESCRIPTION:Serbijos taurė
+LOCATION:FK Jedinstvo Rumenka Stadium\, Rumenka\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20210908-jedinstvo-rumenka-loznica-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210908
+DTEND;VALUE=DATE:20210909
+SUMMARY:JEDINSTVO RUMENKA | Serbijos taurė | Preliminarus etapas | 🏟️
+  | Loznica 🇷🇸
+DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Serbijos taurė\n
+ Stadionas: FK Jedinstvo Stadium\, Rumenka\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20210908-jedinstvo-rumenka-loznica@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210908T140000Z
+DTEND:20210908T154500Z
+SUMMARY:Jedinstvo Rumenka 0-3 Loznica
+DESCRIPTION:Serbijos taurė
+LOCATION:FK Jedinstvo Stadium\, Rumenka\, Serbia
+END:VEVENT
+END:VCALENDAR

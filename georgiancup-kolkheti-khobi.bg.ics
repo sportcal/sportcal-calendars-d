@@ -7,8 +7,83 @@ X-WR-CALNAME:Kolkheti Khobi · Купа Грузия
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:georgiancup-20110817-kolkheti-khobi-kolkheti-1913-poti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110817
+DTEND;VALUE=DATE:20110818
+SUMMARY:KOLKHETI KHOBI | Купа Грузия | First Legs | 🏟️ | Kol
+ kheti-1913 Poti 🇬🇪
+DESCRIPTION:Купа Грузия\nСтадион: Central Stadium\, Khobi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20110817-kolkheti-khobi-kolkheti-1913-poti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110817
+DTEND;VALUE=DATE:20110818
+SUMMARY:Kolkheti Khobi 2-1 Kolkheti-1913 Poti
+DESCRIPTION:Купа Грузия
+LOCATION:Central Stadium\, Khobi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20110913-kolkheti-1913-poti-kolkheti-khobi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110913
+DTEND;VALUE=DATE:20110914
+SUMMARY:KOLKHETI KHOBI | Купа Грузия | Second Legs | ✈️ | Kol
+ kheti-1913 Poti 🇬🇪
+DESCRIPTION:Купа Грузия\nСтадион: Evgrapi Shevardnadze Sta
+ dium\, Lanchkhuti
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20110913-kolkheti-1913-poti-kolkheti-khobi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110913
+DTEND;VALUE=DATE:20110914
+SUMMARY:Kolkheti-1913 Poti 1-0 Kolkheti Khobi
+DESCRIPTION:Купа Грузия
+LOCATION:Evgrapi Shevardnadze Stadium\, Lanchkhuti
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20120829-chikhura-sachkhere-kolkheti-khobi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120829
+DTEND;VALUE=DATE:20120830
+SUMMARY:KOLKHETI KHOBI | Купа Грузия | First Legs | ✈️ | Chik
+ hura Sachkhere 🇬🇪
+DESCRIPTION:Начало: 12:00 (Europe/Madrid) · Купа Грузия\n
+ Стадион: Tsentraluri Stadioni\, Sachkhere
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20120829-chikhura-sachkhere-kolkheti-khobi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120829T100000Z
+DTEND:20120829T114500Z
+SUMMARY:Chikhura Sachkhere 2-0 Kolkheti Khobi
+DESCRIPTION:Купа Грузия
+LOCATION:Tsentraluri Stadioni\, Sachkhere
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20120918-kolkheti-khobi-chikhura-sachkhere-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120918
+DTEND;VALUE=DATE:20120919
+SUMMARY:KOLKHETI KHOBI | Купа Грузия | Second Legs | 🏟️ | Ch
+ ikhura Sachkhere 🇬🇪
+DESCRIPTION:Начало: 10:30 (Europe/Madrid) · Купа Грузия\n
+ Стадион: Tsentraluri Stadioni\, Khobi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20120918-kolkheti-khobi-chikhura-sachkhere@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120918T083000Z
+DTEND:20120918T101500Z
+SUMMARY:Kolkheti Khobi 0-2 Chikhura Sachkhere
+DESCRIPTION:Купа Грузия
+LOCATION:Tsentraluri Stadioni\, Khobi
+END:VEVENT
+BEGIN:VEVENT
 UID:georgiancup-20260524-torpedo-2-kolkheti-khobi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260524
 DTEND;VALUE=DATE:20260525
 SUMMARY:KOLKHETI KHOBI | Купа Грузия | Първи кръг | ✈
@@ -19,7 +94,7 @@ DESCRIPTION:Купа Грузия\nСтадион: ეროსი მა
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260524-torpedo-2-kolkheti-khobi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260524
 DTEND;VALUE=DATE:20260525
 SUMMARY:Torpedo-2 4-1 Kolkheti Khobi

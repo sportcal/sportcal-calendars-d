@@ -7,8 +7,141 @@ X-WR-CALNAME:Shamkir · Bikar Aserbaídsjan
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:azerbaijancup-20151014-shahdag-shamkir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151014
+DTEND;VALUE=DATE:20151015
+SUMMARY:SHAMKIR | Bikar Aserbaídsjan | Fyrsta umferð | ✈️ | Shahdag 
+ 🇦🇿
+DESCRIPTION:Upphaf leiks: 11:00 (Europe/Madrid) · Bikar Aserbaídsjan\nLei
+ kvangur: Shovkat Ordukhanov Stadium\, Qusar
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20151014-shahdag-shamkir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151014T090000Z
+DTEND:20151014T104500Z
+SUMMARY:Shahdag 1-3 Shamkir
+DESCRIPTION:Bikar Aserbaídsjan
+LOCATION:Shovkat Ordukhanov Stadium\, Qusar
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20151202-qarabag-shamkir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151202
+DTEND;VALUE=DATE:20151203
+SUMMARY:SHAMKIR | Bikar Aserbaídsjan | Önnur umferð | ✈️ | Qarabağ 
+ 🇦🇿
+DESCRIPTION:Upphaf leiks: 15:00 (Europe/Madrid) · Bikar Aserbaídsjan\nLei
+ kvangur: Tofiq Bahramov Stadium 1\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20151202-qarabag-shamkir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151202T140000Z
+DTEND:20151202T154500Z
+SUMMARY:Qarabağ 2-0 Shamkir
+DESCRIPTION:Bikar Aserbaídsjan
+LOCATION:Tofiq Bahramov Stadium 1\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20161012-shamkir-qaradag-lokbatan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161012
+DTEND;VALUE=DATE:20161013
+SUMMARY:SHAMKIR | Bikar Aserbaídsjan | Fyrsta umferð | 🏟️ | Qaradağ
+  Lökbatan 🇦🇿
+DESCRIPTION:Upphaf leiks: 12:00 (Europe/Madrid) · Bikar Aserbaídsjan\nLei
+ kvangur: Shamkir Olympic Sport Complex Stadium\, Şəmkir
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20161012-shamkir-qaradag-lokbatan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161012T100000Z
+DTEND:20161012T114500Z
+SUMMARY:Shamkir 1-2 Qaradağ Lökbatan
+DESCRIPTION:Bikar Aserbaídsjan
+LOCATION:Shamkir Olympic Sport Complex Stadium\, Şəmkir
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20231120-shafa-baku-shamkir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231120
+DTEND;VALUE=DATE:20231121
+SUMMARY:SHAMKIR | Bikar Aserbaídsjan | Fyrsta umferð | ✈️ | Shafa Bak
+ u 🇦🇿
+DESCRIPTION:Upphaf leiks: 11:30 (Europe/Madrid) · Bikar Aserbaídsjan\nLei
+ kvangur: Bine Stadium\, Binə
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20231120-shafa-baku-shamkir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231120T103000Z
+DTEND:20231120T121500Z
+SUMMARY:Shafa Baku 1-1 Shamkir
+DESCRIPTION:Bikar Aserbaídsjan\nShafa Baku won 5–3 on penalties.
+LOCATION:Bine Stadium\, Binə
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20241013-sheky-city-shamkir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241013
+DTEND;VALUE=DATE:20241014
+SUMMARY:SHAMKIR | Bikar Aserbaídsjan | Fyrsta umferð | ✈️ | Sheky Cit
+ y 🇦🇿
+DESCRIPTION:Upphaf leiks: 12:00 (Europe/Madrid) · Bikar Aserbaídsjan\nLei
+ kvangur: City Stadium\, Shaki
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20241013-sheky-city-shamkir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241013T100000Z
+DTEND:20241013T114500Z
+SUMMARY:Sheky City 0-1 Shamkir
+DESCRIPTION:Bikar Aserbaídsjan
+LOCATION:City Stadium\, Shaki
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20241030-shamakhi-shamkir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:SHAMKIR | Bikar Aserbaídsjan | Önnur umferð | ✈️ | Shamakhi 
+ 🇦🇿
+DESCRIPTION:Upphaf leiks: 11:00 (Europe/Madrid) · Bikar Aserbaídsjan\nLei
+ kvangur: Shamakhi City Stadium\, Shamakhi
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20241030-shamakhi-shamkir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241030T100000Z
+DTEND:20241030T114500Z
+SUMMARY:Shamakhi 6-1 Shamkir
+DESCRIPTION:Bikar Aserbaídsjan
+LOCATION:Shamakhi City Stadium\, Shamakhi
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20251010-goygol-shamkir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251010
+DTEND;VALUE=DATE:20251011
+SUMMARY:SHAMKIR | Bikar Aserbaídsjan | Fyrsta umferð | ✈️ | Goygol 
+ 🇦🇿
+DESCRIPTION:Upphaf leiks: 12:00 (Europe/Madrid) · Bikar Aserbaídsjan\nLei
+ kvangur: Goygol OİK stadium\, Goygol
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20251010-goygol-shamkir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251010T100000Z
+DTEND:20251010T114500Z
+SUMMARY:Goygol 1-0 Shamkir
+DESCRIPTION:Bikar Aserbaídsjan
+LOCATION:Goygol OİK stadium\, Goygol
+END:VEVENT
+BEGIN:VEVENT
 UID:azerbaijancup-20261007-shamkir-agstafa-g-ncl-ri-dia@sportcal
-DTSTAMP:20261212T025257Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:SHAMKIR | Bikar Aserbaídsjan | Fyrsta umferð | 🏟️ | Ağstafa
@@ -18,7 +151,7 @@ DESCRIPTION:Upphaf leiks: 12:30 (Europe/Madrid) · Bikar Aserbaídsjan\nLei
 END:VEVENT
 BEGIN:VEVENT
 UID:azerbaijancup-20261007-shamkir-agstafa-g-ncl-ri@sportcal
-DTSTAMP:20261212T025257Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261007T103000Z
 DTEND:20261007T121500Z
 SUMMARY:Shamkir 1-5 Ağstafa Gəncləri

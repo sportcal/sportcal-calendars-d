@@ -7,8 +7,422 @@ X-WR-CALNAME:KH · Купа Исландия
 X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
+UID:icelandiccup-20120508-kari-kh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120508
+DTEND;VALUE=DATE:20120509
+SUMMARY:KH | Купа Исландия | Първи кръг | ✈️ | Ká
+ ri 🇮🇸
+DESCRIPTION:Купа Исландия
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120508-kari-kh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120508
+DTEND;VALUE=DATE:20120509
+SUMMARY:Kári 6-1 KH
+DESCRIPTION:Купа Исландия
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130503-grotta-kh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130503
+DTEND;VALUE=DATE:20130504
+SUMMARY:KH | Купа Исландия | Първи кръг | ✈️ | Gr
+ ótta 🇮🇸
+DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Купа Исланди
+ я\nСтадион: Gróttuvöllur\, Seltjarnarnes
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130503-grotta-kh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130503T190000Z
+DTEND:20130503T204500Z
+SUMMARY:Grótta 3-0 KH
+DESCRIPTION:Купа Исландия
+LOCATION:Gróttuvöllur\, Seltjarnarnes
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140503-kh-kongarnir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140503
+DTEND;VALUE=DATE:20140504
+SUMMARY:KH | Купа Исландия | Първи кръг | 🏟️ | K
+ óngarnir 🇮🇸
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Купа Исланди
+ я\nСтадион: Hlíðarendi\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140503-kh-kongarnir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140503T150000Z
+DTEND:20140503T164500Z
+SUMMARY:KH 6-3 Kóngarnir
+DESCRIPTION:Купа Исландия
+LOCATION:Hlíðarendi\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140513-kh-selfoss-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140513
+DTEND;VALUE=DATE:20140514
+SUMMARY:KH | Купа Исландия | Втори кръг | 🏟️ | Se
+ lfoss 🇮🇸
+DESCRIPTION:Начало: 21:15 (Europe/Madrid) · Купа Исланди
+ я\nСтадион: Hlíðarendi\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140513-kh-selfoss@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140513T191500Z
+DTEND:20140513T210000Z
+SUMMARY:KH 1-3 Selfoss
+DESCRIPTION:Купа Исландия
+LOCATION:Hlíðarendi\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150502-sn-fell-kh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150502
+DTEND;VALUE=DATE:20150503
+SUMMARY:KH | Купа Исландия | Първи кръг | ✈️ | Sn
+ æfell 🇮🇸
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Купа Исланди
+ я\nСтадион: Stykkishólmsvöllur\, Stykkishólmur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150502-sn-fell-kh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150502T150000Z
+DTEND:20150502T164500Z
+SUMMARY:Snæfell 1-7 KH
+DESCRIPTION:Купа Исландия
+LOCATION:Stykkishólmsvöllur\, Stykkishólmur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150518-kh-hk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150518
+DTEND;VALUE=DATE:20150519
+SUMMARY:KH | Купа Исландия | Втори кръг | 🏟️ | HK
+  🇮🇸
+DESCRIPTION:Начало: 23:00 (Europe/Madrid) · Купа Исланди
+ я\nСтадион: Hlíðarendi\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150518-kh-hk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150518T210000Z
+DTEND:20150518T224500Z
+SUMMARY:KH 0-3 HK
+DESCRIPTION:Купа Исландия
+LOCATION:Hlíðarendi\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160427-kh-sn-fell-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160427
+DTEND;VALUE=DATE:20160428
+SUMMARY:KH | Купа Исландия | Първи кръг | 🏟️ | Sn
+ æfell 🇮🇸
+DESCRIPTION:Начало: 21:30 (Europe/Madrid) · Купа Исланди
+ я\nСтадион: Hlíðarendi\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160427-kh-sn-fell@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160427T193000Z
+DTEND:20160427T211500Z
+SUMMARY:KH 8-0 Snæfell
+DESCRIPTION:Купа Исландия
+LOCATION:Hlíðarendi\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160501-vestri-kh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160501
+DTEND;VALUE=DATE:20160502
+SUMMARY:KH | Купа Исландия | Втори кръг | ✈️ | Ves
+ tri 🇮🇸
+DESCRIPTION:Начало: 17:30 (Europe/Madrid) · Купа Исланди
+ я\nСтадион: Torfnesvöllur\, Ísafjörður
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160501-vestri-kh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160501T153000Z
+DTEND:20160501T171500Z
+SUMMARY:Vestri 4-0 KH
+DESCRIPTION:Купа Исландия
+LOCATION:Torfnesvöllur\, Ísafjörður
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170423-kh-hviti-riddarinn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170423
+DTEND;VALUE=DATE:20170424
+SUMMARY:KH | Купа Исландия | Първи кръг | 🏟️ | Hv
+ íti riddarinn 🇮🇸
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа Исланди
+ я\nСтадион: Valsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170423-kh-hviti-riddarinn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170423T140000Z
+DTEND:20170423T154500Z
+SUMMARY:KH 1-0 Hvíti riddarinn
+DESCRIPTION:Купа Исландия
+LOCATION:Valsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170429-ih-kh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170429
+DTEND;VALUE=DATE:20170430
+SUMMARY:KH | Купа Исландия | Втори кръг | ✈️ | ÍH
+  🇮🇸
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Купа Исланди
+ я\nСтадион: Hertz völlurinn\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170429-ih-kh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170429T160000Z
+DTEND:20170429T174500Z
+SUMMARY:ÍH 0-1 KH
+DESCRIPTION:Купа Исландия
+LOCATION:Hertz völlurinn\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170517-ibv-kh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170517
+DTEND;VALUE=DATE:20170518
+SUMMARY:KH | Купа Исландия | 1/16 финал | ✈️ | ÍBV 
+ 🇮🇸
+DESCRIPTION:Начало: 20:20 (Europe/Madrid) · Купа Исланди
+ я\nСтадион: Hásteinsvöllur\, Vestmannaeyjar
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170517-ibv-kh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170517T182000Z
+DTEND:20170517T200500Z
+SUMMARY:ÍBV 4-1 KH
+DESCRIPTION:Купа Исландия
+LOCATION:Hásteinsvöllur\, Vestmannaeyjar
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180413-kh-kria-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180413
+DTEND;VALUE=DATE:20180414
+SUMMARY:KH | Купа Исландия | Първи кръг | 🏟️ | Kr
+ ía 🇮🇸
+DESCRIPTION:Купа Исландия
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180413-kh-kria@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180413
+DTEND;VALUE=DATE:20180414
+SUMMARY:KH 6-2 Kría
+DESCRIPTION:Купа Исландия
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180420-kh-leiknir-r-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180420
+DTEND;VALUE=DATE:20180421
+SUMMARY:KH | Купа Исландия | Втори кръг | 🏟️ | Le
+ iknir R. 🇮🇸
+DESCRIPTION:Купа Исландия
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180420-kh-leiknir-r@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180420
+DTEND;VALUE=DATE:20180421
+SUMMARY:KH 2-3 Leiknir R.
+DESCRIPTION:Купа Исландия
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20190413-kfr-kh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190413
+DTEND;VALUE=DATE:20190414
+SUMMARY:KH | Купа Исландия | Първи кръг | ✈️ | KFR
+  🇮🇸
+DESCRIPTION:Купа Исландия
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20190413-kfr-kh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190413
+DTEND;VALUE=DATE:20190414
+SUMMARY:KFR 1-0 KH
+DESCRIPTION:Купа Исландия
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200606-v-ngir-jupiters-kh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200606
+DTEND;VALUE=DATE:20200607
+SUMMARY:KH | Купа Исландия | Първи кръг | ✈️ | Væ
+ ngir Júpiters 🇮🇸
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа Исланди
+ я\nСтадион: Fjölnisvöllur\, Grafarvogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200606-v-ngir-jupiters-kh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200606T130000Z
+DTEND:20200606T144500Z
+SUMMARY:Vængir Júpiters 3-1 KH
+DESCRIPTION:Купа Исландия
+LOCATION:Fjölnisvöllur\, Grafarvogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210422-njar-vik-kh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210422
+DTEND;VALUE=DATE:20210423
+SUMMARY:KH | Купа Исландия | Първи кръг | ✈️ | Nja
+ rðvík 🇮🇸
+DESCRIPTION:Купа Исландия
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210422-njar-vik-kh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210422
+DTEND;VALUE=DATE:20210423
+SUMMARY:Njarðvík 3-0 KH
+DESCRIPTION:Купа Исландия
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20220408-grotta-kh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220408
+DTEND;VALUE=DATE:20220409
+SUMMARY:KH | Купа Исландия | Първи кръг | ✈️ | Gr
+ ótta 🇮🇸
+DESCRIPTION:Купа Исландия
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20220408-grotta-kh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220408
+DTEND;VALUE=DATE:20220409
+SUMMARY:Grótta 8-0 KH
+DESCRIPTION:Купа Исландия
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20230330-v-ngir-jupiters-kh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230330
+DTEND;VALUE=DATE:20230331
+SUMMARY:KH | Купа Исландия | Първи кръг | ✈️ | Væ
+ ngir Júpiters 🇮🇸
+DESCRIPTION:Купа Исландия
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20230330-v-ngir-jupiters-kh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230330
+DTEND;VALUE=DATE:20230331
+SUMMARY:Vængir Júpiters 4-4 KH
+DESCRIPTION:Купа Исландия\nKH won 6–5 on penalties. After ext
+ ra time.
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20230408-kfr-kh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230408
+DTEND;VALUE=DATE:20230409
+SUMMARY:KH | Купа Исландия | Втори кръг | ✈️ | KFR
+  🇮🇸
+DESCRIPTION:Купа Исландия
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20230408-kfr-kh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230408
+DTEND;VALUE=DATE:20230409
+SUMMARY:KFR 0-1 KH
+DESCRIPTION:Купа Исландия\nСлед продължения.
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20230420-grotta-kh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230420
+DTEND;VALUE=DATE:20230421
+SUMMARY:KH | Купа Исландия | Трети кръг | ✈️ | Gr
+ ótta 🇮🇸
+DESCRIPTION:Купа Исландия
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20230420-grotta-kh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230420
+DTEND;VALUE=DATE:20230421
+SUMMARY:Grótta 4-3 KH
+DESCRIPTION:Купа Исландия
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20240405-kh-reynir-sandger-i-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240405
+DTEND;VALUE=DATE:20240406
+SUMMARY:KH | Купа Исландия | Първи кръг | 🏟️ | Re
+ ynir Sandgerði 🇮🇸
+DESCRIPTION:Купа Исландия
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20240405-kh-reynir-sandger-i@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240405
+DTEND;VALUE=DATE:20240406
+SUMMARY:KH 5-1 Reynir Sandgerði
+DESCRIPTION:Купа Исландия
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20240413-kh-fjolnir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240413
+DTEND;VALUE=DATE:20240414
+SUMMARY:KH | Купа Исландия | Втори кръг | 🏟️ | Fj
+ ölnir 🇮🇸
+DESCRIPTION:Купа Исландия
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20240413-kh-fjolnir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240413
+DTEND;VALUE=DATE:20240414
+SUMMARY:KH 2-4 Fjölnir
+DESCRIPTION:Купа Исландия\nСлед продължения.
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250329-ih-kh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250329
+DTEND;VALUE=DATE:20250330
+SUMMARY:KH | Купа Исландия | Първи кръг | ✈️ | ÍH
+  🇮🇸
+DESCRIPTION:Купа Исландия
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250329-ih-kh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250329
+DTEND;VALUE=DATE:20250330
+SUMMARY:ÍH 4-1 KH
+DESCRIPTION:Купа Исландия
+END:VEVENT
+BEGIN:VEVENT
 UID:icelandiccup-20260317-kh-hviti-riddarinn-dia@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260317
 DTEND;VALUE=DATE:20260318
 SUMMARY:KH | Купа Исландия | Предварителен кръ
@@ -18,7 +432,7 @@ DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Купа Исланди
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20260317-kh-hviti-riddarinn@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260317T200000Z
 DTEND:20260317T214500Z
 SUMMARY:KH 1-2 Hvíti riddarinn

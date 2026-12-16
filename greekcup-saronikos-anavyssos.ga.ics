@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Saronikos Anavyssos · Corn na Gréige
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20240901-aer-afantou-saronikos-anavyssos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240901
+DTEND;VALUE=DATE:20240902
+SUMMARY:SARONIKOS ANAVYSSOS | Corn na Gréige | Qualifying rounds | ✈️ 
+ | AER Afantou 🇬🇷
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na Gréige\nSta
+ id: Afantou Municipal Stadium\, Afantou
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240901-aer-afantou-saronikos-anavyssos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240901T140000Z
+DTEND:20240901T154500Z
+SUMMARY:AER Afantou 1-1 Saronikos Anavyssos
+DESCRIPTION:Corn na Gréige\nAER Afantou won 3–2 on penalties.
+LOCATION:Afantou Municipal Stadium\, Afantou
+END:VEVENT
+END:VCALENDAR

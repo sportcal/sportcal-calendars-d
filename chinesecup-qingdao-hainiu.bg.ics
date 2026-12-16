@@ -7,8 +7,319 @@ X-WR-CALNAME:Qingdao Hainiu · FA Cup
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:chinesecup-20140715-qingdao-hainiu-tianjin-teda-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140715
+DTEND;VALUE=DATE:20140716
+SUMMARY:QINGDAO HAINIU | FA Cup | Трети кръг | 🏟️ | Tianjin T
+ eda 🇨🇳
+DESCRIPTION:Начало: 13:30 (Europe/Madrid) · Купа на Китай
+ \nСтадион: Guoxin Stadium\, Qingdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140715-qingdao-hainiu-tianjin-teda@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140715T113000Z
+DTEND:20140715T131500Z
+SUMMARY:Qingdao Hainiu 4-1 Tianjin Teda
+DESCRIPTION:Купа на Китай
+LOCATION:Guoxin Stadium\, Qingdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140724-wuhan-hongxing-a-qingdao-hainiu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140724
+DTEND;VALUE=DATE:20140725
+SUMMARY:QINGDAO HAINIU | FA Cup | Четвърти кръг | ✈️ | Wuha
+ n Hongxing (A) 🇨🇳
+DESCRIPTION:Начало: 10:05 (Europe/Madrid) · Купа на Китай
+ \nСтадион: Hankou Cultural Sports Centre\, Wuhan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140724-wuhan-hongxing-a-qingdao-hainiu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140724T080500Z
+DTEND:20140724T095000Z
+SUMMARY:Wuhan Hongxing (A) 2-2 Qingdao Hainiu
+DESCRIPTION:Купа на Китай\nQingdao Hainiu won 6–5 on penalties
+ .
+LOCATION:Hankou Cultural Sports Centre\, Wuhan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140806-qingdao-hainiu-henan-jianye-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140806
+DTEND;VALUE=DATE:20140807
+SUMMARY:QINGDAO HAINIU | FA Cup | Четвъртфинали | 🏟️ | He
+ nan Jianye 🇨🇳
+DESCRIPTION:Начало: 13:30 (Europe/Madrid) · Купа на Китай
+ \nСтадион: Guoxin Stadium\, Qingdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140806-qingdao-hainiu-henan-jianye@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140806T113000Z
+DTEND:20140806T131500Z
+SUMMARY:Qingdao Hainiu 1-1 Henan Jianye
+DESCRIPTION:Купа на Китай\nQingdao Hainiu won 5–4 on penalties
+ .
+LOCATION:Guoxin Stadium\, Qingdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20141001-shandong-luneng-taishan-qingdao-hainiu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141001
+DTEND;VALUE=DATE:20141002
+SUMMARY:QINGDAO HAINIU | FA Cup | Полуфинали - Първи мач 
+ | ✈️ | Shandong Luneng Taishan 🇨🇳
+DESCRIPTION:Начало: 13:30 (Europe/Madrid) · Купа на Китай
+ \nСтадион: Jinan Olympic Sports Center Stadium\, Jinan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20141001-shandong-luneng-taishan-qingdao-hainiu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141001T113000Z
+DTEND:20141001T131500Z
+SUMMARY:Shandong Luneng Taishan 3-0 Qingdao Hainiu
+DESCRIPTION:Купа на Китай
+LOCATION:Jinan Olympic Sports Center Stadium\, Jinan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20141022-qingdao-hainiu-shandong-luneng-taishan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141022
+DTEND;VALUE=DATE:20141023
+SUMMARY:QINGDAO HAINIU | FA Cup | Полуфинали - Реванш | 
+ 🏟️ | Shandong Luneng Taishan 🇨🇳
+DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Купа на Китай
+ \nСтадион: Guoxin Stadium\, Qingdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20141022-qingdao-hainiu-shandong-luneng-taishan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141022T110000Z
+DTEND:20141022T124500Z
+SUMMARY:Qingdao Hainiu 0-3 Shandong Luneng Taishan
+DESCRIPTION:Купа на Китай
+LOCATION:Guoxin Stadium\, Qingdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20150415-dalianwan-qianguan-a-qingdao-hainiu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150415
+DTEND;VALUE=DATE:20150416
+SUMMARY:QINGDAO HAINIU | FA Cup | Втори кръг | ✈️ | Dalianwan 
+ Qianguan (A) 🇨🇳
+DESCRIPTION:Начало: 08:00 (Europe/Madrid) · Купа на Китай
+ \nСтадион: Jinzhou Stadium\, Dalian
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20150415-dalianwan-qianguan-a-qingdao-hainiu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150415T060000Z
+DTEND:20150415T074500Z
+SUMMARY:Dalianwan Qianguan (A) 2-3 Qingdao Hainiu
+DESCRIPTION:Купа на Китай
+LOCATION:Jinzhou Stadium\, Dalian
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20160415-wuhan-new-era-a-qingdao-hainiu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160415
+DTEND;VALUE=DATE:20160416
+SUMMARY:QINGDAO HAINIU | FA Cup | Втори кръг | ✈️ | Wuhan New 
+ Era (A) 🇨🇳
+DESCRIPTION:Начало: 09:30 (Europe/Madrid) · Купа на Китай
+ \nСтадион: Zhongnan University of Economics and Law Football Stadiu
+ m\, Wuhan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20160415-wuhan-new-era-a-qingdao-hainiu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160415T073000Z
+DTEND:20160415T091500Z
+SUMMARY:Wuhan New Era (A) 1-0 Qingdao Hainiu
+DESCRIPTION:Купа на Китай
+LOCATION:Zhongnan University of Economics and Law Football Stadium\, Wuhan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20220821-heilongjiang-ice-city-qingdao-hainiu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220821
+DTEND;VALUE=DATE:20220822
+SUMMARY:QINGDAO HAINIU | FA Cup | Първи кръг | ✈️ | Heilongjia
+ ng Ice City 🇨🇳
+DESCRIPTION:Начало: 09:30 (Europe/Madrid) · Купа на Китай
+ \nСтадион: Dalian Sports Centre Stadium Field No.3\, Dalian
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20220821-heilongjiang-ice-city-qingdao-hainiu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220821T073000Z
+DTEND:20220821T091500Z
+SUMMARY:Heilongjiang Ice City 2-2 Qingdao Hainiu
+DESCRIPTION:Купа на Китай\nQingdao Hainiu won 8–7 on penalties
+ .
+LOCATION:Dalian Sports Centre Stadium Field No.3\, Dalian
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20221117-qingdao-hainiu-shandong-taishan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221117
+DTEND;VALUE=DATE:20221118
+SUMMARY:QINGDAO HAINIU | FA Cup | Втори кръг | 🏟️ | Shandong 
+ Taishan 🇨🇳
+DESCRIPTION:Начало: 07:00 (Europe/Madrid) · Купа на Китай
+ \nСтадион: Tangshan Nanhu City Football Training Base Field No.1\, 
+ Tangshan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20221117-qingdao-hainiu-shandong-taishan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221117T060000Z
+DTEND:20221117T074500Z
+SUMMARY:Qingdao Hainiu 0-2 Shandong Taishan
+DESCRIPTION:Купа на Китай
+LOCATION:Tangshan Nanhu City Football Training Base Field No.1\, Tangshan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230623-dandong-tengyue-qingdao-hainiu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230623
+DTEND;VALUE=DATE:20230624
+SUMMARY:QINGDAO HAINIU | FA Cup | Трети кръг | ✈️ | Dandong Te
+ ngyue 🇨🇳
+DESCRIPTION:Начало: 13:30 (Europe/Madrid) · Купа на Китай
+ \nСтадион: Huludao City Sports Centre Stadium\, Huludao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230623-dandong-tengyue-qingdao-hainiu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230623T113000Z
+DTEND:20230623T131500Z
+SUMMARY:Dandong Tengyue 1-1 Qingdao Hainiu
+DESCRIPTION:Купа на Китай\nQingdao Hainiu won 4–2 on penalties
+ .
+LOCATION:Huludao City Sports Centre Stadium\, Huludao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230725-qingdao-hainiu-changchun-yatai-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230725
+DTEND;VALUE=DATE:20230726
+SUMMARY:QINGDAO HAINIU | FA Cup | Четвърти кръг | 🏟️ | Cha
+ ngchun Yatai 🇨🇳
+DESCRIPTION:Начало: 13:35 (Europe/Madrid) · Купа на Китай
+ \nСтадион: Qingdao Youth Football Stadium\, Qingdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230725-qingdao-hainiu-changchun-yatai@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230725T113500Z
+DTEND:20230725T132000Z
+SUMMARY:Qingdao Hainiu 1-0 Changchun Yatai
+DESCRIPTION:Купа на Китай
+LOCATION:Qingdao Youth Football Stadium\, Qingdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230831-nantong-zhiyun-qingdao-hainiu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230831
+DTEND;VALUE=DATE:20230901
+SUMMARY:QINGDAO HAINIU | FA Cup | Четвъртфинали | ✈️ | Nan
+ tong Zhiyun 🇨🇳
+DESCRIPTION:Начало: 13:35 (Europe/Madrid) · Купа на Китай
+ \nСтадион: Rugao Olympic Sports Center\, Rugao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230831-nantong-zhiyun-qingdao-hainiu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230831T113500Z
+DTEND:20230831T132000Z
+SUMMARY:Nantong Zhiyun 0-3 Qingdao Hainiu
+DESCRIPTION:Купа на Китай
+LOCATION:Rugao Olympic Sports Center\, Rugao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20231107-qingdao-hainiu-shanghai-shenhua-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231107
+DTEND;VALUE=DATE:20231108
+SUMMARY:QINGDAO HAINIU | FA Cup | Полуфинали | 🏟️ | Shanghai
+  Shenhua 🇨🇳
+DESCRIPTION:Начало: 12:35 (Europe/Madrid) · Купа на Китай
+ \nСтадион: Qingdao Youth Football Stadium\, Qingdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20231107-qingdao-hainiu-shanghai-shenhua@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231107T113500Z
+DTEND:20231107T132000Z
+SUMMARY:Qingdao Hainiu 0-1 Shanghai Shenhua
+DESCRIPTION:Купа на Китай
+LOCATION:Qingdao Youth Football Stadium\, Qingdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20250521-liaoning-tieren-qingdao-hainiu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250521
+DTEND;VALUE=DATE:20250522
+SUMMARY:QINGDAO HAINIU | FA Cup | Трети кръг | ✈️ | Liaoning T
+ ieren 🇨🇳
+DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Купа на Китай
+ \nСтадион: Shenyang Urban Stadium\, Shenyang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20250521-liaoning-tieren-qingdao-hainiu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250521T110000Z
+DTEND:20250521T124500Z
+SUMMARY:Liaoning Tieren 0-0 Qingdao Hainiu
+DESCRIPTION:Купа на Китай\nQingdao Hainiu won 4–2 on penalties
+ .
+LOCATION:Shenyang Urban Stadium\, Shenyang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20250621-qingdao-hainiu-guangxi-hengchen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250621
+DTEND;VALUE=DATE:20250622
+SUMMARY:QINGDAO HAINIU | FA Cup | Четвърти кръг | 🏟️ | Gua
+ ngxi Hengchen 🇨🇳
+DESCRIPTION:Начало: 13:35 (Europe/Madrid) · Купа на Китай
+ \nСтадион: Qingdao Youth Football Stadium\, Qingdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20250621-qingdao-hainiu-guangxi-hengchen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250621T113500Z
+DTEND:20250621T132000Z
+SUMMARY:Qingdao Hainiu 2-1 Guangxi Hengchen
+DESCRIPTION:Купа на Китай
+LOCATION:Qingdao Youth Football Stadium\, Qingdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20250723-qingdao-hainiu-chengdu-rongcheng-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250723
+DTEND;VALUE=DATE:20250724
+SUMMARY:QINGDAO HAINIU | FA Cup | Четвъртфинали | 🏟️ | Ch
+ engdu Rongcheng 🇨🇳
+DESCRIPTION:Начало: 13:35 (Europe/Madrid) · Купа на Китай
+ \nСтадион: Qingdao Youth Football Stadium\, Qingdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20250723-qingdao-hainiu-chengdu-rongcheng@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250723T113500Z
+DTEND:20250723T132000Z
+SUMMARY:Qingdao Hainiu 1-2 Chengdu Rongcheng
+DESCRIPTION:Купа на Китай
+LOCATION:Qingdao Youth Football Stadium\, Qingdao
+END:VEVENT
+BEGIN:VEVENT
 UID:chinesecup-20260620-wuxi-wugo-qingdao-hainiu-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260620
 DTEND;VALUE=DATE:20260621
 SUMMARY:QINGDAO HAINIU | FA Cup | Четвърти кръг | ✈️ | Wuxi
@@ -18,7 +329,7 @@ DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Купа на Китай
 END:VEVENT
 BEGIN:VEVENT
 UID:chinesecup-20260620-wuxi-wugo-qingdao-hainiu@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260620T110000Z
 DTEND:20260620T124500Z
 SUMMARY:Wuxi Wugo 2-2 Qingdao Hainiu
@@ -27,7 +338,7 @@ LOCATION:Yixing Sports Center\, Yixing
 END:VEVENT
 BEGIN:VEVENT
 UID:chinesecup-20260721-shanghai-shenhua-qingdao-hainiu-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260721
 DTEND;VALUE=DATE:20260722
 SUMMARY:QINGDAO HAINIU | FA Cup | Пети кръг | ✈️ | Shanghai She
@@ -37,7 +348,7 @@ DESCRIPTION:Начало: 13:35 (Europe/Madrid) · Купа на Китай
 END:VEVENT
 BEGIN:VEVENT
 UID:chinesecup-20260721-shanghai-shenhua-qingdao-hainiu@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260721T113500Z
 DTEND:20260721T132000Z
 SUMMARY:Shanghai Shenhua 4-1 Qingdao Hainiu

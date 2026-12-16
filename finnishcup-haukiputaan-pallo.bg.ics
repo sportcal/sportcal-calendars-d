@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Haukiputaan Pallo · Купа Финландия
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20230226-fc-santa-claus-juniorit-haukiputaan-pallo-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230226
+DTEND;VALUE=DATE:20230227
+SUMMARY:HAUKIPUTAAN PALLO | Купа Финландия | Кръг 1 - Grup
+  10 | ✈️ | FC Santa Claus-juniorit 🇫🇮
+DESCRIPTION:Купа Финландия\nСтадион: Ounashalli\, Rovan
+ iemi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230226-fc-santa-claus-juniorit-haukiputaan-pallo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230226
+DTEND;VALUE=DATE:20230227
+SUMMARY:FC Santa Claus-juniorit 2-4 Haukiputaan Pallo
+DESCRIPTION:Купа Финландия
+LOCATION:Ounashalli\, Rovaniemi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230407-villan-pojat-haukiputaan-pallo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230407
+DTEND;VALUE=DATE:20230408
+SUMMARY:HAUKIPUTAAN PALLO | Купа Финландия | Кръг 2 - Grup
+  8 | ✈️ | Villan Pojat 🇫🇮
+DESCRIPTION:Купа Финландия\nСтадион: Heinäpään halli
+ \, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230407-villan-pojat-haukiputaan-pallo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230407
+DTEND;VALUE=DATE:20230408
+SUMMARY:Villan Pojat 3-4 Haukiputaan Pallo
+DESCRIPTION:Купа Финландия
+LOCATION:Heinäpään halli\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230426-haukiputaan-pallo-rovaniemen-palloseura-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230426
+DTEND;VALUE=DATE:20230427
+SUMMARY:HAUKIPUTAAN PALLO | Купа Финландия | Кръг 3 - Grup
+  4 | 🏟️ | Rovaniemen Palloseura 🇫🇮
+DESCRIPTION:Купа Финландия\nСтадион: Länsituuli\, Hauk
+ ipudas
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230426-haukiputaan-pallo-rovaniemen-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230426
+DTEND;VALUE=DATE:20230427
+SUMMARY:Haukiputaan Pallo 0-2 Rovaniemen Palloseura
+DESCRIPTION:Купа Финландия
+LOCATION:Länsituuli\, Haukipudas
+END:VEVENT
+END:VCALENDAR

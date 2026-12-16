@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gleisdorf · Rakúsky pohár
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20110723-gleisdorf-leoben-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110723
+DTEND;VALUE=DATE:20110724
+SUMMARY:GLEISDORF | Rakúsky pohár | Predkolo | 🏟️ | Leoben 🇦🇹
+DESCRIPTION:Rakúsky pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110723-gleisdorf-leoben@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110723
+DTEND;VALUE=DATE:20110724
+SUMMARY:Gleisdorf 1-3 Leoben
+DESCRIPTION:Rakúsky pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140713-gleisdorf-kufstein-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140713
+DTEND;VALUE=DATE:20140714
+SUMMARY:GLEISDORF | Rakúsky pohár | Prvé kolo | 🏟️ | Kufstein 🇦
+ 🇹
+DESCRIPTION:Začiatok: 10:30 (Europe/Madrid) · Rakúsky pohár\nŠtadión:
+  Solarstadion\, Gleisdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140713-gleisdorf-kufstein@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140713T083000Z
+DTEND:20140713T101500Z
+SUMMARY:Gleisdorf 1-2 Kufstein
+DESCRIPTION:Rakúsky pohár
+LOCATION:Solarstadion\, Gleisdorf
+END:VEVENT
+END:VCALENDAR

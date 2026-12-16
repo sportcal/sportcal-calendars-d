@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Maskun Palloseura · Pokal Finska
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20120325-maskun-palloseura-eif-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120325
+DTEND;VALUE=DATE:20120326
+SUMMARY:MASKUN PALLOSEURA | Pokal Finska | 5. krog | 🏟️ | EIF 🇫🇮
+DESCRIPTION:Začetek: 17:45 (Europe/Madrid) · Pokal Finska
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20120325-maskun-palloseura-eif@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120325T154500Z
+DTEND:20120325T173000Z
+SUMMARY:Maskun Palloseura 2-3 EIF
+DESCRIPTION:Pokal Finska
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220306-maskun-palloseura-abo-ifk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220306
+DTEND;VALUE=DATE:20220307
+SUMMARY:MASKUN PALLOSEURA | Pokal Finska | Prvi krog - Grup 1 | 🏟️ | 
+ Åbo IFK 🇫🇮
+DESCRIPTION:Začetek: 12:00 (Europe/Madrid) · Pokal Finska\nStadion: Karve
+ tti\, Naantali
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220306-maskun-palloseura-abo-ifk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220306T110000Z
+DTEND:20220306T124500Z
+SUMMARY:Maskun Palloseura 0-1 Åbo IFK
+DESCRIPTION:Pokal Finska
+LOCATION:Karvetti\, Naantali
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230325-turun-weikot-maskun-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230325
+DTEND;VALUE=DATE:20230326
+SUMMARY:MASKUN PALLOSEURA | Pokal Finska | 1. krog - Grup 3 | ✈️ | Turu
+ n Weikot 🇫🇮
+DESCRIPTION:Pokal Finska\nStadion: Kupittaa\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230325-turun-weikot-maskun-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230325
+DTEND;VALUE=DATE:20230326
+SUMMARY:Turun Weikot 1-1 Maskun Palloseura
+DESCRIPTION:Pokal Finska\nMaskun Palloseura won 4–3 on penalties.
+LOCATION:Kupittaa\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230404-tps-m35-35-maskun-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230404
+DTEND;VALUE=DATE:20230405
+SUMMARY:MASKUN PALLOSEURA | Pokal Finska | 2. krog - Grup 2 | ✈️ | TPS/
+ M35 (+35) 🇫🇮
+DESCRIPTION:Pokal Finska\nStadion: Kupittaa\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230404-tps-m35-35-maskun-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230404
+DTEND;VALUE=DATE:20230405
+SUMMARY:TPS/M35 (+35) 1-1 Maskun Palloseura
+DESCRIPTION:Pokal Finska\nTPS/M35 (+35) won 9–8 on penalties.
+LOCATION:Kupittaa\, Turku
+END:VEVENT
+END:VCALENDAR

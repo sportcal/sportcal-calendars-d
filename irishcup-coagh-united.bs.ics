@@ -7,8 +7,148 @@ X-WR-CALNAME:Coagh United · Kup Northern Ireland
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:irishcup-20121208-moyola-park-coagh-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121208
+DTEND;VALUE=DATE:20121209
+SUMMARY:COAGH UNITED | Kup Northern Ireland | Četvrto kolo | ✈️ | Moyo
+ la Park 🇬🇧
+DESCRIPTION:Kup Northern Ireland\nStadion: Mill Meadow
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20121208-moyola-park-coagh-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121208
+DTEND;VALUE=DATE:20121209
+SUMMARY:Moyola Park 0-2 Coagh United
+DESCRIPTION:Kup Northern Ireland
+LOCATION:Mill Meadow
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130112-lisburn-distillery-coagh-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130112
+DTEND;VALUE=DATE:20130113
+SUMMARY:COAGH UNITED | Kup Northern Ireland | Peto kolo | ✈️ | Lisburn 
+ Distillery 🇬🇧
+DESCRIPTION:Kup Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130112-lisburn-distillery-coagh-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130112
+DTEND;VALUE=DATE:20130113
+SUMMARY:Lisburn Distillery 5-1 Coagh United
+DESCRIPTION:Kup Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131207-coagh-united-carrick-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131207
+DTEND;VALUE=DATE:20131208
+SUMMARY:COAGH UNITED | Kup Northern Ireland | Četvrto kolo | 🏟️ | Car
+ rick Rangers 🇬🇧
+DESCRIPTION:Kup Northern Ireland\nStadion: Hagan Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131207-coagh-united-carrick-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131207
+DTEND;VALUE=DATE:20131208
+SUMMARY:Coagh United 0-2 Carrick Rangers
+DESCRIPTION:Kup Northern Ireland\nNakon produžetaka.
+LOCATION:Hagan Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20230812-strabane-athletic-nl-coagh-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230812
+DTEND;VALUE=DATE:20230813
+SUMMARY:COAGH UNITED | Kup Northern Ireland | Prvo kolo | ✈️ | Strabane
+  Athletic (NL) 🇬🇧
+DESCRIPTION:Kup Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20230812-strabane-athletic-nl-coagh-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230812
+DTEND;VALUE=DATE:20230813
+SUMMARY:Strabane Athletic (NL) 5-1 Coagh United
+DESCRIPTION:Kup Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240810-bryansburn-rangers-nl-coagh-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240810
+DTEND;VALUE=DATE:20240811
+SUMMARY:COAGH UNITED | Kup Northern Ireland | Prvo kolo | ✈️ | Bryansbu
+ rn Rangers (NL) 🇬🇧
+DESCRIPTION:Kup Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240810-bryansburn-rangers-nl-coagh-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240810
+DTEND;VALUE=DATE:20240811
+SUMMARY:Bryansburn Rangers (NL) 0-3 Coagh United
+DESCRIPTION:Kup Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240914-coagh-united-bourneview-mill-nl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240914
+DTEND;VALUE=DATE:20240915
+SUMMARY:COAGH UNITED | Kup Northern Ireland | Drugo kolo | 🏟️ | Bourne
+ view Mill (NL) 🇬🇧
+DESCRIPTION:Kup Northern Ireland\nStadion: Hagan Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240914-coagh-united-bourneview-mill-nl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240914
+DTEND;VALUE=DATE:20240915
+SUMMARY:Coagh United 5-0 Bourneview Mill (NL)
+DESCRIPTION:Kup Northern Ireland
+LOCATION:Hagan Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20241026-banbridge-town-coagh-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241026
+DTEND;VALUE=DATE:20241027
+SUMMARY:COAGH UNITED | Kup Northern Ireland | Treće kolo | ✈️ | Banbri
+ dge Town 🇬🇧
+DESCRIPTION:Kup Northern Ireland\nStadion: Crystal Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20241026-banbridge-town-coagh-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241026
+DTEND;VALUE=DATE:20241027
+SUMMARY:Banbridge Town 3-0 Coagh United
+DESCRIPTION:Kup Northern Ireland
+LOCATION:Crystal Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250913-abbey-villa-nl-coagh-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250913
+DTEND;VALUE=DATE:20250914
+SUMMARY:COAGH UNITED | Kup Northern Ireland | Drugo kolo | ✈️ | Abbey V
+ illa (NL) 🇬🇧
+DESCRIPTION:Kup Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250913-abbey-villa-nl-coagh-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250913
+DTEND;VALUE=DATE:20250914
+SUMMARY:Abbey Villa (NL) 4-0 Coagh United
+DESCRIPTION:Kup Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
 UID:irishcup-20260912-newbuildings-united-coagh-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:COAGH UNITED | Kup Northern Ireland | Drugo kolo | ✈️ | Newbuil
@@ -17,7 +157,7 @@ DESCRIPTION:Kup Northern Ireland\nStadion: 4 Duncastle Road\, Newbuildings
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-newbuildings-united-coagh-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Newbuildings United 1-2 Coagh United
@@ -26,7 +166,7 @@ LOCATION:4 Duncastle Road\, Newbuildings
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261031-coagh-united-sirocco-works-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:COAGH UNITED | Kup Northern Ireland | Treće kolo | 🏟️ | Siroc
@@ -35,7 +175,7 @@ DESCRIPTION:Kup Northern Ireland\nStadion: Hagan Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261031-coagh-united-sirocco-works@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Coagh United 2-1 Sirocco Works
@@ -44,7 +184,7 @@ LOCATION:Hagan Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261121-shankill-united-coagh-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:COAGH UNITED | Kup Northern Ireland | Četvrto kolo | ✈️ | Shan
@@ -53,7 +193,7 @@ DESCRIPTION:Kup Northern Ireland\nStadion: Hammer Playing Fields\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261121-shankill-united-coagh-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Shankill United 1-0 Coagh United

@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OPedot · Somija kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20150130-opedot-lopa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150130
+DTEND;VALUE=DATE:20150131
+SUMMARY:OPEDOT | Somija kauss | Otrā kārta | 🏟️ | LoPa 🇫🇮
+DESCRIPTION:Spēles sākums: 19:00 (Europe/Madrid) · Somija kauss\nStadion
+ s: Pajulahden halli\, Nastola
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150130-opedot-lopa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150130T180000Z
+DTEND:20150130T194500Z
+SUMMARY:OPedot 2-0 LoPa
+DESCRIPTION:Somija kauss
+LOCATION:Pajulahden halli\, Nastola
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150225-opedot-hps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150225
+DTEND;VALUE=DATE:20150226
+SUMMARY:OPEDOT | Somija kauss | Trešā kārta | 🏟️ | HPS 🇫🇮
+DESCRIPTION:Spēles sākums: 18:30 (Europe/Madrid) · Somija kauss\nStadion
+ s: Pajulahti halli\, Nastola
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150225-opedot-hps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150225T173000Z
+DTEND:20150225T191500Z
+SUMMARY:OPedot 1-4 HPS
+DESCRIPTION:Somija kauss
+LOCATION:Pajulahti halli\, Nastola
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Imatran Palloseura · Pokal Finska
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220219-pallo-peikot-imatran-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220219
+DTEND;VALUE=DATE:20220220
+SUMMARY:IMATRAN PALLOSEURA | Pokal Finska | Prvi krog - Grup 4 | ✈️ | P
+ allo-Peikot 🇫🇮
+DESCRIPTION:Začetek: 19:00 (Europe/Madrid) · Pokal Finska\nStadion: Sami 
+ Hyypiä Areena\, Kuusankoski
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220219-pallo-peikot-imatran-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220219T180000Z
+DTEND:20220219T194500Z
+SUMMARY:Pallo-Peikot 1-17 Imatran Palloseura
+DESCRIPTION:Pokal Finska
+LOCATION:Sami Hyypiä Areena\, Kuusankoski
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220319-askolan-urheilijat-imatran-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220319
+DTEND;VALUE=DATE:20220320
+SUMMARY:IMATRAN PALLOSEURA | Pokal Finska | Drugi krog - Grup 3 | ✈️ | 
+ Askolan Urheilijat 🇫🇮
+DESCRIPTION:Začetek: 15:00 (Europe/Madrid) · Pokal Finska\nStadion: Ukonn
+ iemi-Areena\, Imatra
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220319-askolan-urheilijat-imatran-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220319T140000Z
+DTEND:20220319T154500Z
+SUMMARY:Askolan Urheilijat 1-7 Imatran Palloseura
+DESCRIPTION:Pokal Finska
+LOCATION:Ukonniemi-Areena\, Imatra
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220415-imatran-palloseura-komeetat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220415
+DTEND;VALUE=DATE:20220416
+SUMMARY:IMATRAN PALLOSEURA | Pokal Finska | Tretji krog - Grup 4 | 🏟️ 
+ | Komeetat 🇫🇮
+DESCRIPTION:Začetek: 11:15 (Europe/Madrid) · Pokal Finska\nStadion: Ukonn
+ iemi Areena\, Imatra
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220415-imatran-palloseura-komeetat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220415T091500Z
+DTEND:20220415T110000Z
+SUMMARY:Imatran Palloseura 0-6 Komeetat
+DESCRIPTION:Pokal Finska
+LOCATION:Ukonniemi Areena\, Imatra
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230311-kotajarven-pallo-imatran-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230311
+DTEND;VALUE=DATE:20230312
+SUMMARY:IMATRAN PALLOSEURA | Pokal Finska | 1. krog - Grup 6 | ✈️ | Kot
+ ajärven Pallo 🇫🇮
+DESCRIPTION:Pokal Finska\nStadion: Ukonniemi-areena\, Imatra
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230311-kotajarven-pallo-imatran-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230311
+DTEND;VALUE=DATE:20230312
+SUMMARY:Kotajärven Pallo 1-3 Imatran Palloseura
+DESCRIPTION:Pokal Finska
+LOCATION:Ukonniemi-areena\, Imatra
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230326-imatran-palloseura-peli-karhut-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230326
+DTEND;VALUE=DATE:20230327
+SUMMARY:IMATRAN PALLOSEURA | Pokal Finska | 2. krog - Grup 5 | 🏟️ | Pe
+ li-Karhut 🇫🇮
+DESCRIPTION:Začetek: 18:45 (Europe/Madrid) · Pokal Finska\nStadion: Ukonn
+ iemi-areena\, Imatra
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230326-imatran-palloseura-peli-karhut@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230326T164500Z
+DTEND:20230326T183000Z
+SUMMARY:Imatran Palloseura 5-0 Peli-Karhut
+DESCRIPTION:Pokal Finska
+LOCATION:Ukonniemi-areena\, Imatra
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230426-imatran-palloseura-jyvaskylan-jalkapalloklubi-dia@s
+ portcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230426
+DTEND;VALUE=DATE:20230427
+SUMMARY:IMATRAN PALLOSEURA | Pokal Finska | 3. krog - Grup 3 | 🏟️ | Jy
+ väskylän Jalkapalloklubi 🇫🇮
+DESCRIPTION:Pokal Finska\nStadion: Ukonniemi-areena\, Imatra
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230426-imatran-palloseura-jyvaskylan-jalkapalloklubi@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230426
+DTEND;VALUE=DATE:20230427
+SUMMARY:Imatran Palloseura 0-2 Jyväskylän Jalkapalloklubi
+DESCRIPTION:Pokal Finska
+LOCATION:Ukonniemi-areena\, Imatra
+END:VEVENT
+END:VCALENDAR

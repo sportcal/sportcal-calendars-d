@@ -7,8 +7,45 @@ X-WR-CALNAME:Merelbeke · Belgijos taurė
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:bekervanbelgie-20150823-coxyde-merelbeke-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:MERELBEKE | Belgijos taurė | Penktasis etapas | ✈️ | Coxyde 
+ 🇧🇪
+DESCRIPTION:Belgijos taurė\nStadionas: Henri Houtsaegerstadion\, Koksijde
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-coxyde-merelbeke@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:Coxyde 1-0 Merelbeke
+DESCRIPTION:Belgijos taurė
+LOCATION:Henri Houtsaegerstadion\, Koksijde
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20250907-merelbeke-lierse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250907
+DTEND;VALUE=DATE:20250908
+SUMMARY:MERELBEKE | Belgijos taurė | Šeštasis etapas | 🏟️ | Lierse 
+ 🇧🇪
+DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Belgijos taurė\n
+ Stadionas: Sportpark Molenkouter\, Merelbeke
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20250907-merelbeke-lierse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250907T140000Z
+DTEND:20250907T154500Z
+SUMMARY:Merelbeke 0-2 Lierse
+DESCRIPTION:Belgijos taurė
+LOCATION:Sportpark Molenkouter\, Merelbeke
+END:VEVENT
+BEGIN:VEVENT
 UID:bekervanbelgie-20260927-merelbeke-eupen-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
 SUMMARY:MERELBEKE | Belgijos taurė | Šeštasis etapas | 🏟️ | Eupen 
@@ -18,7 +55,7 @@ DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Belgijos taurė\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20260927-merelbeke-eupen@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260927T140000Z
 DTEND:20260927T154500Z
 SUMMARY:Merelbeke 0-1 Eupen

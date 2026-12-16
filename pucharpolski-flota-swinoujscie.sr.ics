@@ -1,0 +1,248 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flota Świnoujście · Poljski kup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:pucharpolski-20100824-jarota-jarocin-flota-swinoujscie-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100824
+DTEND;VALUE=DATE:20100825
+SUMMARY:FLOTA ŚWINOUJŚCIE | Poljski kup | 1. kolo | ✈️ | Jarota Jaroc
+ in 🇵🇱
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20100824-jarota-jarocin-flota-swinoujscie@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100824
+DTEND;VALUE=DATE:20100825
+SUMMARY:Jarota Jarocin 1-1 Flota Świnoujście
+DESCRIPTION:Poljski kup\nFlota Świnoujście won 5–4 on penalties. After 
+ extra time.
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20100922-flota-swinoujscie-jagiellonia-bia-ystok-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:FLOTA ŚWINOUJŚCIE | Poljski kup | 2. kolo | 🏟️ | Jagiellonia
+  Białystok 🇵🇱
+DESCRIPTION:Početak: 15:30 (Europe/Madrid) · Poljski kup\nStadion: Świno
+ ujście City Stadium\, Świnoujście
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20100922-flota-swinoujscie-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100922T133000Z
+DTEND:20100922T151500Z
+SUMMARY:Flota Świnoujście 0-1 Jagiellonia Białystok
+DESCRIPTION:Poljski kup
+LOCATION:Świnoujście City Stadium\, Świnoujście
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110816-elana-torun-flota-swinoujscie-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110816
+DTEND;VALUE=DATE:20110817
+SUMMARY:FLOTA ŚWINOUJŚCIE | Poljski kup | 1. kolo | ✈️ | Elana Toruń
+  🇵🇱
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110816-elana-torun-flota-swinoujscie@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110816
+DTEND;VALUE=DATE:20110817
+SUMMARY:Elana Toruń 1-3 Flota Świnoujście
+DESCRIPTION:Poljski kup\nPosle produžetaka.
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110922-flota-swinoujscie-wis-a-krakow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110922
+DTEND;VALUE=DATE:20110923
+SUMMARY:FLOTA ŚWINOUJŚCIE | Poljski kup | 2. kolo | 🏟️ | Wisła Krak
+ ów 🇵🇱
+DESCRIPTION:Početak: 15:30 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n OSiR Wyspiarz\, Świnoujście
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110922-flota-swinoujscie-wis-a-krakow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110922T133000Z
+DTEND:20110922T151500Z
+SUMMARY:Flota Świnoujście 2-4 Wisła Kraków
+DESCRIPTION:Poljski kup
+LOCATION:Stadion OSiR Wyspiarz\, Świnoujście
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120801-ruch-zdzieszowice-flota-swinoujscie-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120801
+DTEND;VALUE=DATE:20120802
+SUMMARY:FLOTA ŚWINOUJŚCIE | Poljski kup | Prvo kolo | ✈️ | Ruch Zdzie
+ szowice 🇵🇱
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120801-ruch-zdzieszowice-flota-swinoujscie@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120801
+DTEND;VALUE=DATE:20120802
+SUMMARY:Ruch Zdzieszowice 0-5 Flota Świnoujście
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120811-flota-swinoujscie-gornik-zabrze-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120811
+DTEND;VALUE=DATE:20120812
+SUMMARY:FLOTA ŚWINOUJŚCIE | Poljski kup | Šesnaestina finala | 🏟️ |
+  Górnik Zabrze 🇵🇱
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n OSiR Wyspiarz\, Świnoujście
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120811-flota-swinoujscie-gornik-zabrze@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120811T150000Z
+DTEND:20120811T164500Z
+SUMMARY:Flota Świnoujście 2-1 Górnik Zabrze
+DESCRIPTION:Poljski kup
+LOCATION:Stadion OSiR Wyspiarz\, Świnoujście
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20121003-flota-swinoujscie-cracovia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121003
+DTEND;VALUE=DATE:20121004
+SUMMARY:FLOTA ŚWINOUJŚCIE | Poljski kup | Osmina finala | 🏟️ | Craco
+ via 🇵🇱
+DESCRIPTION:Početak: 15:30 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n OSiR Wyspiarz\, Świnoujście
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20121003-flota-swinoujscie-cracovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121003T133000Z
+DTEND:20121003T151500Z
+SUMMARY:Flota Świnoujście 2-2 Cracovia
+DESCRIPTION:Poljski kup\nFlota Świnoujście won 8–7 on penalties.
+LOCATION:Stadion OSiR Wyspiarz\, Świnoujście
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130227-slask-wroc-aw-flota-swinoujscie-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130227
+DTEND;VALUE=DATE:20130228
+SUMMARY:FLOTA ŚWINOUJŚCIE | Poljski kup | Četvrtfinala - Prva utakmica |
+  ✈️ | Śląsk Wrocław 🇵🇱
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Miejski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130227-slask-wroc-aw-flota-swinoujscie@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130227T160000Z
+DTEND:20130227T174500Z
+SUMMARY:Śląsk Wrocław 3-2 Flota Świnoujście
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Miejski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130327-flota-swinoujscie-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130327
+DTEND;VALUE=DATE:20130328
+SUMMARY:FLOTA ŚWINOUJŚCIE | Poljski kup | Četvrtfinala - Revanš utakmic
+ a | 🏟️ | Śląsk Wrocław 🇵🇱
+DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n OSiR Wyspiarz\, Świnoujście
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130327-flota-swinoujscie-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130327T130000Z
+DTEND:20130327T144500Z
+SUMMARY:Flota Świnoujście 0-2 Śląsk Wrocław
+DESCRIPTION:Poljski kup
+LOCATION:Stadion OSiR Wyspiarz\, Świnoujście
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130724-ks-polkowice-flota-swinoujscie-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130724
+DTEND;VALUE=DATE:20130725
+SUMMARY:FLOTA ŚWINOUJŚCIE | Poljski kup | Prvo kolo | ✈️ | KS Polkowi
+ ce 🇵🇱
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130724-ks-polkowice-flota-swinoujscie@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130724
+DTEND;VALUE=DATE:20130725
+SUMMARY:KS Polkowice 0-3 Flota Świnoujście
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130817-sandecja-nowy-sacz-flota-swinoujscie-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130817
+DTEND;VALUE=DATE:20130818
+SUMMARY:FLOTA ŚWINOUJŚCIE | Poljski kup | Šesnaestina finala | ✈️ | 
+ Sandecja Nowy Sącz 🇵🇱
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n im. Ojca W. Augustynka\, Nowy Sącz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130817-sandecja-nowy-sacz-flota-swinoujscie@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130817T160000Z
+DTEND:20130817T174500Z
+SUMMARY:Sandecja Nowy Sącz 4-2 Flota Świnoujście
+DESCRIPTION:Poljski kup
+LOCATION:Stadion im. Ojca W. Augustynka\, Nowy Sącz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140813-flota-swinoujscie-wigry-suwa-ki-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140813
+DTEND;VALUE=DATE:20140814
+SUMMARY:FLOTA ŚWINOUJŚCIE | Poljski kup | Prvo kolo | 🏟️ | Wigry Suw
+ ałki 🇵🇱
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140813-flota-swinoujscie-wigry-suwa-ki@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140813
+DTEND;VALUE=DATE:20140814
+SUMMARY:Flota Świnoujście 2-0 Wigry Suwałki
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140924-flota-swinoujscie-gks-be-chatow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140924
+DTEND;VALUE=DATE:20140925
+SUMMARY:FLOTA ŚWINOUJŚCIE | Poljski kup | Šesnaestina finala | 🏟️ |
+  GKS Bełchatów 🇵🇱
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Miejski\, Świnoujście
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140924-flota-swinoujscie-gks-be-chatow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140924T130000Z
+DTEND:20140924T144500Z
+SUMMARY:Flota Świnoujście 1-2 GKS Bełchatów
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Miejski\, Świnoujście
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kemin Palloseura · Pohár Fínsko
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220227-oujk-kemin-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220227
+DTEND;VALUE=DATE:20220228
+SUMMARY:KEMIN PALLOSEURA | Pohár Fínsko | Prvé kolo - Grup 9 | ✈️ | 
+ OuJK 🇫🇮
+DESCRIPTION:Začiatok: 12:00 (Europe/Madrid) · Pohár Fínsko\nŠtadión: 
+ Heinäpää\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220227-oujk-kemin-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220227T110000Z
+DTEND:20220227T124500Z
+SUMMARY:OuJK 1-0 Kemin Palloseura
+DESCRIPTION:Pohár Fínsko
+LOCATION:Heinäpää\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230410-keminmaan-pallo-kemin-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230410
+DTEND;VALUE=DATE:20230411
+SUMMARY:KEMIN PALLOSEURA | Pohár Fínsko | 2. kolo - Grup 8 | ✈️ | Kem
+ inmaan Pallo 🇫🇮
+DESCRIPTION:Pohár Fínsko\nŠtadión: Junko\, Kemi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230410-keminmaan-pallo-kemin-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230410
+DTEND;VALUE=DATE:20230411
+SUMMARY:Keminmaan Pallo 0-3 Kemin Palloseura
+DESCRIPTION:Pohár Fínsko
+LOCATION:Junko\, Kemi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230506-sjk-j-kemin-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230506
+DTEND;VALUE=DATE:20230507
+SUMMARY:KEMIN PALLOSEURA | Pohár Fínsko | 3. kolo - Grup 4 | ✈️ | SJK
+ -j 🇫🇮
+DESCRIPTION:Pohár Fínsko\nŠtadión: OmaSP Stadion\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230506-sjk-j-kemin-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230506
+DTEND;VALUE=DATE:20230507
+SUMMARY:SJK-j 1-3 Kemin Palloseura
+DESCRIPTION:Pohár Fínsko
+LOCATION:OmaSP Stadion\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230517-kemin-palloseura-kokkolan-palloveikot-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230517
+DTEND;VALUE=DATE:20230518
+SUMMARY:KEMIN PALLOSEURA | Pohár Fínsko | 4. kolo - Grup 4 | 🏟️ | Ko
+ kkolan Palloveikot 🇫🇮
+DESCRIPTION:Pohár Fínsko\nŠtadión: Junko\, Kemi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230517-kemin-palloseura-kokkolan-palloveikot@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230517
+DTEND;VALUE=DATE:20230518
+SUMMARY:Kemin Palloseura 1-2 Kokkolan Palloveikot
+DESCRIPTION:Pohár Fínsko
+LOCATION:Junko\, Kemi
+END:VEVENT
+END:VCALENDAR

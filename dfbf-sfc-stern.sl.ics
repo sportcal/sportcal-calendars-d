@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SFC Stern · Ženski DFB-Pokal
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbf-20150823-sv-union-meppen-sfc-stern-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:SFC STERN | Ženski DFB-Pokal | Prvi krog | ✈️ | SV Union Meppe
+ n 🇩🇪
+DESCRIPTION:Začetek: 11:00 (Europe/Madrid) · Ženski DFB-Pokal\nStadion: 
+ Waldstadion Meppen-Esterfeld\, Meppen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20150823-sv-union-meppen-sfc-stern@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150823T090000Z
+DTEND:20150823T104500Z
+SUMMARY:SV Union Meppen 6-0 SFC Stern
+DESCRIPTION:Ženski DFB-Pokal
+LOCATION:Waldstadion Meppen-Esterfeld\, Meppen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20230813-grun-weiss-brieselang-sfc-stern-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230813
+DTEND;VALUE=DATE:20230814
+SUMMARY:SFC STERN | Ženski DFB-Pokal | Prvi krog | ✈️ | Grün-Weiss Br
+ ieselang 🇩🇪
+DESCRIPTION:Začetek: 14:00 (Europe/Madrid) · Ženski DFB-Pokal\nStadion: 
+ Fichte-Sportplatz\, Brieselang
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20230813-grun-weiss-brieselang-sfc-stern@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230813T120000Z
+DTEND:20230813T134500Z
+SUMMARY:Grün-Weiss Brieselang 0-1 SFC Stern
+DESCRIPTION:Ženski DFB-Pokal
+LOCATION:Fichte-Sportplatz\, Brieselang
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20230909-sfc-stern-1-fc-koln-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230909
+DTEND;VALUE=DATE:20230910
+SUMMARY:SFC STERN | Ženski DFB-Pokal | Drugi krog | 🏟️ | 1. FC Köln 
+ 🇩🇪
+DESCRIPTION:Začetek: 13:00 (Europe/Madrid) · Ženski DFB-Pokal\nStadion: 
+ Stadion Lichterfelde\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20230909-sfc-stern-1-fc-koln@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230909T110000Z
+DTEND:20230909T124500Z
+SUMMARY:SFC Stern 0-10 1. FC Köln
+DESCRIPTION:Ženski DFB-Pokal
+LOCATION:Stadion Lichterfelde\, Berlin
+END:VEVENT
+END:VCALENDAR

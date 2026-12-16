@@ -7,8 +7,27 @@ X-WR-CALNAME:Modum · Norvegijos taurė
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:norwegiancup-20140424-modum-h-nefoss-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140424
+DTEND;VALUE=DATE:20140425
+SUMMARY:MODUM | Norvegijos taurė | Pirmasis etapas | 🏟️ | Hønefoss 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Åmot Stadion\, Åmot
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-modum-h-nefoss@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140424T160000Z
+DTEND:20140424T174500Z
+SUMMARY:Modum 0-3 Hønefoss
+DESCRIPTION:Norvegijos taurė
+LOCATION:Åmot Stadion\, Åmot
+END:VEVENT
+BEGIN:VEVENT
 UID:norwegiancup-20260823-modum-str-msgodset-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:MODUM | Norvegijos taurė | Pirmasis etapas | 🏟️ | Strømsgods
@@ -18,7 +37,7 @@ DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Norvegijos taurė
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260823-modum-str-msgodset@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260823T140000Z
 DTEND:20260823T154500Z
 SUMMARY:Modum 0-6 Strømsgodset

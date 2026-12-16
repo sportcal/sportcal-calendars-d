@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Øystese · Nórsky pohár
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20120502-ystese-vard-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120502
+DTEND;VALUE=DATE:20120503
+SUMMARY:ØYSTESE | Nórsky pohár | Prvé kolo | 🏟️ | Vard Haugesund 
+ 🇳🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Øystese idrettsplass\, Øystese
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120502-ystese-vard-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120502T160000Z
+DTEND:20120502T174500Z
+SUMMARY:Øystese 2-5 Vard Haugesund
+DESCRIPTION:Nórsky pohár
+LOCATION:Øystese idrettsplass\, Øystese
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-ystese-arna-bj-rnar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:ØYSTESE | Nórsky pohár | Prvé kolo | 🏟️ | Arna-Bjørnar 
+ 🇳🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Øystese Idrettsplass\, Øystese
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-ystese-arna-bj-rnar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130417T160000Z
+DTEND:20130417T174500Z
+SUMMARY:Øystese 3-2 Arna-Bjørnar
+DESCRIPTION:Nórsky pohár
+LOCATION:Øystese Idrettsplass\, Øystese
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130501-ystese-sk-brann-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130501
+DTEND;VALUE=DATE:20130502
+SUMMARY:ØYSTESE | Nórsky pohár | Druhé kolo | 🏟️ | SK Brann 🇳
+ 🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Øystese idrettsplass\, Øystese
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130501-ystese-sk-brann@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130501T160000Z
+DTEND:20130501T174500Z
+SUMMARY:Øystese 1-6 SK Brann
+DESCRIPTION:Nórsky pohár
+LOCATION:Øystese idrettsplass\, Øystese
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-ystese-asane-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150422
+DTEND;VALUE=DATE:20150423
+SUMMARY:ØYSTESE | Nórsky pohár | Prvé kolo | 🏟️ | Åsane 🇳🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Øystese Idrettsplass\, Øystese
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-ystese-asane@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150422T160000Z
+DTEND:20150422T174500Z
+SUMMARY:Øystese 0-2 Åsane
+DESCRIPTION:Nórsky pohár
+LOCATION:Øystese Idrettsplass\, Øystese
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-ystese-sogndal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:ØYSTESE | Nórsky pohár | Prvé kolo | 🏟️ | Sogndal 🇳🇴
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Nórsky pohár\nŠtadión: 
+ Norheimsund stadion kunstgress\, Øystese
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-ystese-sogndal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T160000Z
+DTEND:20180418T174500Z
+SUMMARY:Øystese 1-4 Sogndal
+DESCRIPTION:Nórsky pohár
+LOCATION:Norheimsund stadion kunstgress\, Øystese
+END:VEVENT
+END:VCALENDAR

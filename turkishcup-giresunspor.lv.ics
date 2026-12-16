@@ -1,0 +1,459 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Giresunspor · Turcijas kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20170920-giresunspor-cizrespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:GIRESUNSPOR | Turcijas kauss | Trešā kārta | 🏟️ | Cizrespor
+  🇹🇷
+DESCRIPTION:Turcijas kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20170920-giresunspor-cizrespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:Giresunspor 3-1 Cizrespor
+DESCRIPTION:Turcijas kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171026-giresunspor-menemen-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171026
+DTEND;VALUE=DATE:20171027
+SUMMARY:GIRESUNSPOR | Turcijas kauss | Ceturtā kārta | 🏟️ | Menemen 
+ Belediyespor 🇹🇷
+DESCRIPTION:Turcijas kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171026-giresunspor-menemen-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171026
+DTEND;VALUE=DATE:20171027
+SUMMARY:Giresunspor 2-1 Menemen Belediyespor
+DESCRIPTION:Turcijas kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171130-giresunspor-alanyaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171130
+DTEND;VALUE=DATE:20171201
+SUMMARY:GIRESUNSPOR | Turcijas kauss | Piektā kārta - Pirmā spēle | 
+ 🏟️ | Alanyaspor 🇹🇷
+DESCRIPTION:Spēles sākums: 13:30 (Europe/Madrid) · Turcijas kauss\nStadi
+ ons: Atatürk\, Giresun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171130-giresunspor-alanyaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171130T123000Z
+DTEND:20171130T141500Z
+SUMMARY:Giresunspor 4-2 Alanyaspor
+DESCRIPTION:Turcijas kauss
+LOCATION:Atatürk\, Giresun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171213-alanyaspor-giresunspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171213
+DTEND;VALUE=DATE:20171214
+SUMMARY:GIRESUNSPOR | Turcijas kauss | Piektā kārta - Atbildes spēle | 
+ ✈️ | Alanyaspor 🇹🇷
+DESCRIPTION:Spēles sākums: 16:45 (Europe/Madrid) · Turcijas kauss\nStadi
+ ons: Bahçeşehir Okulları\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171213-alanyaspor-giresunspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171213T154500Z
+DTEND:20171213T173000Z
+SUMMARY:Alanyaspor 2-2 Giresunspor
+DESCRIPTION:Turcijas kauss
+LOCATION:Bahçeşehir Okulları\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171227-giresunspor-istanbul-basaksehir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171227
+DTEND;VALUE=DATE:20171228
+SUMMARY:GIRESUNSPOR | Turcijas kauss | Astotdaļfināls - Pirmā spēle | 
+ 🏟️ | İstanbul Başakşehir 🇹🇷
+DESCRIPTION:Spēles sākums: 13:00 (Europe/Madrid) · Turcijas kauss\nStadi
+ ons: Atatürk\, Giresun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171227-giresunspor-istanbul-basaksehir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171227T120000Z
+DTEND:20171227T134500Z
+SUMMARY:Giresunspor 3-1 İstanbul Başakşehir
+DESCRIPTION:Turcijas kauss
+LOCATION:Atatürk\, Giresun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180117-istanbul-basaksehir-giresunspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180117
+DTEND;VALUE=DATE:20180118
+SUMMARY:GIRESUNSPOR | Turcijas kauss | Astotdaļfināls - Atbildes spēle |
+  ✈️ | İstanbul Başakşehir 🇹🇷
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Turcijas kauss\nStadi
+ ons: 3. İstanbul Başakşehir Fatih Terim\, İstanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180117-istanbul-basaksehir-giresunspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180117T150000Z
+DTEND:20180117T164500Z
+SUMMARY:İstanbul Başakşehir 2-1 Giresunspor
+DESCRIPTION:Turcijas kauss
+LOCATION:3. İstanbul Başakşehir Fatih Terim\, İstanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180131-giresunspor-fenerbahce-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180131
+DTEND;VALUE=DATE:20180201
+SUMMARY:GIRESUNSPOR | Turcijas kauss | Ceturtdaļfināli - Pirmā spēle | 
+ 🏟️ | Fenerbahçe 🇹🇷
+DESCRIPTION:Spēles sākums: 18:30 (Europe/Madrid) · Turcijas kauss\nStadi
+ ons: Atatürk\, Giresun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180131-giresunspor-fenerbahce@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180131T173000Z
+DTEND:20180131T191500Z
+SUMMARY:Giresunspor 1-2 Fenerbahçe
+DESCRIPTION:Turcijas kauss
+LOCATION:Atatürk\, Giresun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180207-fenerbahce-giresunspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180207
+DTEND;VALUE=DATE:20180208
+SUMMARY:GIRESUNSPOR | Turcijas kauss | Ceturtdaļfināli - Atbildes spēle 
+ | ✈️ | Fenerbahçe 🇹🇷
+DESCRIPTION:Spēles sākums: 18:30 (Europe/Madrid) · Turcijas kauss\nStadi
+ ons: Ülker Şükrü Saracoğlu\, İstanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180207-fenerbahce-giresunspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180207T173000Z
+DTEND:20180207T191500Z
+SUMMARY:Fenerbahçe 2-1 Giresunspor
+DESCRIPTION:Turcijas kauss
+LOCATION:Ülker Şükrü Saracoğlu\, İstanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180927-giresunspor-kocaelispor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180927
+DTEND;VALUE=DATE:20180928
+SUMMARY:GIRESUNSPOR | Turcijas kauss | Trešā kārta | 🏟️ | Kocaelisp
+ or 🇹🇷
+DESCRIPTION:Turcijas kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180927-giresunspor-kocaelispor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180927
+DTEND;VALUE=DATE:20180928
+SUMMARY:Giresunspor 3-2 Kocaelispor
+DESCRIPTION:Turcijas kauss\nPēc papildlaika.
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181101-gumushanespor-giresunspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181101
+DTEND;VALUE=DATE:20181102
+SUMMARY:GIRESUNSPOR | Turcijas kauss | Ceturtā kārta | ✈️ | Gümüşh
+ anespor 🇹🇷
+DESCRIPTION:Turcijas kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181101-gumushanespor-giresunspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181101
+DTEND;VALUE=DATE:20181102
+SUMMARY:Gümüşhanespor 2-2 Giresunspor
+DESCRIPTION:Turcijas kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181206-fenerbahce-giresunspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181206
+DTEND;VALUE=DATE:20181207
+SUMMARY:GIRESUNSPOR | Turcijas kauss | Piektā kārta - Pirmā spēle | ✈
+ ️ | Fenerbahçe 🇹🇷
+DESCRIPTION:Spēles sākums: 18:30 (Europe/Madrid) · Turcijas kauss\nStadi
+ ons: Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181206-fenerbahce-giresunspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181206T173000Z
+DTEND:20181206T191500Z
+SUMMARY:Fenerbahçe 1-0 Giresunspor
+DESCRIPTION:Turcijas kauss
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181220-giresunspor-fenerbahce-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181220
+DTEND;VALUE=DATE:20181221
+SUMMARY:GIRESUNSPOR | Turcijas kauss | Piektā kārta - Atbildes spēle | 
+ 🏟️ | Fenerbahçe 🇹🇷
+DESCRIPTION:Spēles sākums: 18:30 (Europe/Madrid) · Turcijas kauss\nStadi
+ ons: Giresun Atatürk\, Giresun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181220-giresunspor-fenerbahce@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181220T173000Z
+DTEND:20181220T191500Z
+SUMMARY:Giresunspor 2-5 Fenerbahçe
+DESCRIPTION:Turcijas kauss
+LOCATION:Giresun Atatürk\, Giresun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201104-giresunspor-tekirdagspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201104
+DTEND;VALUE=DATE:20201105
+SUMMARY:GIRESUNSPOR | Turcijas kauss | Trešā kārta | 🏟️ | Tekirdağ
+ spor 🇹🇷
+DESCRIPTION:Spēles sākums: 11:00 (Europe/Madrid) · Turcijas kauss\nStadi
+ ons: Giresun Atatürk\, Giresun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201104-giresunspor-tekirdagspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201104T100000Z
+DTEND:20201104T114500Z
+SUMMARY:Giresunspor 2-0 Tekirdağspor
+DESCRIPTION:Turcijas kauss
+LOCATION:Giresun Atatürk\, Giresun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201124-giresunspor-nigde-anadolu-fk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201124
+DTEND;VALUE=DATE:20201125
+SUMMARY:GIRESUNSPOR | Turcijas kauss | Ceturtā kārta | 🏟️ | Niğde A
+ nadolu FK 🇹🇷
+DESCRIPTION:Spēles sākums: 12:30 (Europe/Madrid) · Turcijas kauss\nStadi
+ ons: Giresun Atatürk\, Giresun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201124-giresunspor-nigde-anadolu-fk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201124T113000Z
+DTEND:20201124T131500Z
+SUMMARY:Giresunspor 1-1 Niğde Anadolu FK
+DESCRIPTION:Turcijas kauss\nGiresunspor won 8–7 on penalties.
+LOCATION:Giresun Atatürk\, Giresun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201217-sivasspor-giresunspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201217
+DTEND;VALUE=DATE:20201218
+SUMMARY:GIRESUNSPOR | Turcijas kauss | Piektā kārta | ✈️ | Sivasspor 
+ 🇹🇷
+DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Turcijas kauss\nStadi
+ ons: Yeni 4 Eylül\, Sivas
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201217-sivasspor-giresunspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201217T140000Z
+DTEND:20201217T154500Z
+SUMMARY:Sivasspor 1-0 Giresunspor
+DESCRIPTION:Turcijas kauss
+LOCATION:Yeni 4 Eylül\, Sivas
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211202-giresunspor-ankara-demirspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211202
+DTEND;VALUE=DATE:20211203
+SUMMARY:GIRESUNSPOR | Turcijas kauss | Ceturtā kārta | 🏟️ | Ankara D
+ emirspor 🇹🇷
+DESCRIPTION:Spēles sākums: 11:00 (Europe/Madrid) · Turcijas kauss\nStadi
+ ons: Çotanak Spor Kompleksi\, Giresun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211202-giresunspor-ankara-demirspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211202T100000Z
+DTEND:20211202T114500Z
+SUMMARY:Giresunspor 4-2 Ankara Demirspor
+DESCRIPTION:Turcijas kauss
+LOCATION:Çotanak Spor Kompleksi\, Giresun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211228-antalyaspor-giresunspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211228
+DTEND;VALUE=DATE:20211229
+SUMMARY:GIRESUNSPOR | Turcijas kauss | Piektā kārta | ✈️ | Antalyaspo
+ r 🇹🇷
+DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Turcijas kauss\nStadi
+ ons: Antalya\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211228-antalyaspor-giresunspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211228T140000Z
+DTEND:20211228T154500Z
+SUMMARY:Antalyaspor 2-1 Giresunspor
+DESCRIPTION:Turcijas kauss
+LOCATION:Antalya\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221020-giresunspor-amasyaspor-1968-futbol-kulubu-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221020
+DTEND;VALUE=DATE:20221021
+SUMMARY:GIRESUNSPOR | Turcijas kauss | Trešā kārta | 🏟️ | Amasyaspo
+ r 1968 Futbol Kulübü 🇹🇷
+DESCRIPTION:Spēles sākums: 16:30 (Europe/Madrid) · Turcijas kauss\nStadi
+ ons: -\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221020-giresunspor-amasyaspor-1968-futbol-kulubu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221020T143000Z
+DTEND:20221020T161500Z
+SUMMARY:Giresunspor 3-1 Amasyaspor 1968 Futbol Kulübü
+DESCRIPTION:Turcijas kauss
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221109-giresunspor-ankaraspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221109
+DTEND;VALUE=DATE:20221110
+SUMMARY:GIRESUNSPOR | Turcijas kauss | Ceturtā kārta | 🏟️ | Ankarasp
+ or 🇹🇷
+DESCRIPTION:Spēles sākums: 11:00 (Europe/Madrid) · Turcijas kauss\nStadi
+ ons: -\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221109-giresunspor-ankaraspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221109T100000Z
+DTEND:20221109T114500Z
+SUMMARY:Giresunspor 3-2 Ankaraspor
+DESCRIPTION:Turcijas kauss
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221221-giresunspor-karacabey-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221221
+DTEND;VALUE=DATE:20221222
+SUMMARY:GIRESUNSPOR | Turcijas kauss | Piektā kārta | 🏟️ | Karacabey
+  Belediyespor 🇹🇷
+DESCRIPTION:Spēles sākums: 11:00 (Europe/Madrid) · Turcijas kauss\nStadi
+ ons: Çotanak\, Giresun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221221-giresunspor-karacabey-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221221T100000Z
+DTEND:20221221T114500Z
+SUMMARY:Giresunspor 0-5 Karacabey Belediyespor
+DESCRIPTION:Turcijas kauss
+LOCATION:Çotanak\, Giresun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231101-giresunspor-beyoglu-yenicars-spor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:GIRESUNSPOR | Turcijas kauss | Trešā kārta | 🏟️ | Beyoğlu 
+ Yeniçarşıspor 🇹🇷
+DESCRIPTION:Spēles sākums: 12:00 (Europe/Madrid) · Turcijas kauss\nStadi
+ ons: Çotanak\, Giresun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231101-giresunspor-beyoglu-yenicars-spor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231101T110000Z
+DTEND:20231101T124500Z
+SUMMARY:Giresunspor 1-1 Beyoğlu Yeniçarşıspor
+DESCRIPTION:Turcijas kauss\nBeyoğlu Yeniçarşıspor won 5–4 on penaltie
+ s.
+LOCATION:Çotanak\, Giresun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241009-giresunspor-viransehir-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241009
+DTEND;VALUE=DATE:20241010
+SUMMARY:GIRESUNSPOR | Turcijas kauss | Otrā kārta | 🏟️ | Viranşehir
+  Belediyespor 🇹🇷
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Turcijas kauss\nStadi
+ ons: Çotanak\, Giresun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241009-giresunspor-viransehir-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241009T160000Z
+DTEND:20241009T174500Z
+SUMMARY:Giresunspor 0-1 Viranşehir Belediyespor
+DESCRIPTION:Turcijas kauss
+LOCATION:Çotanak\, Giresun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250903-bayburt-ozel-idare-spor-giresunspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:GIRESUNSPOR | Turcijas kauss | Pirmā kārta | ✈️ | Bayburt Öz
+ el İdare Spor 🇹🇷
+DESCRIPTION:Spēles sākums: 14:00 (Europe/Madrid) · Turcijas kauss\nStadi
+ ons: Bayburt Genç Osman Stadium\, Bayburt
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250903-bayburt-ozel-idare-spor-giresunspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250903T120000Z
+DTEND:20250903T134500Z
+SUMMARY:Bayburt Özel İdare Spor 0-7 Giresunspor
+DESCRIPTION:Turcijas kauss
+LOCATION:Bayburt Genç Osman Stadium\, Bayburt
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250918-giresunspor-52-orduspor-fk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250918
+DTEND;VALUE=DATE:20250919
+SUMMARY:GIRESUNSPOR | Turcijas kauss | Otrā kārta | 🏟️ | 52 Orduspor
+  FK 🇹🇷
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Turcijas kauss\nStadi
+ ons: Çotanak Sports Complex\, Giresun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250918-giresunspor-52-orduspor-fk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250918T140000Z
+DTEND:20250918T154500Z
+SUMMARY:Giresunspor 1-2 52 Orduspor FK
+DESCRIPTION:Turcijas kauss
+LOCATION:Çotanak Sports Complex\, Giresun
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,214 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oppsal · Noregsbikarinn
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20130417-oppsal-ull-kisa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:OPPSAL | Noregsbikarinn | Fyrsta umferð | 🏟️ | Ull/Kisa 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Trasop matchbane\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-oppsal-ull-kisa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130417T160000Z
+DTEND:20130417T174500Z
+SUMMARY:Oppsal 1-7 Ull/Kisa
+DESCRIPTION:Noregsbikarinn
+LOCATION:Trasop matchbane\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-oppsal-kvik-halden-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150422
+DTEND;VALUE=DATE:20150423
+SUMMARY:OPPSAL | Noregsbikarinn | Fyrsta umferð | 🏟️ | Kvik Halden 
+ 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Trasop kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-oppsal-kvik-halden@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150422T160000Z
+DTEND:20150422T174500Z
+SUMMARY:Oppsal 5-5 Kvik Halden
+DESCRIPTION:Noregsbikarinn\nKvik Halden won 5–4 on penalties.
+LOCATION:Trasop kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-t-nsberg-oppsal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160413
+DTEND;VALUE=DATE:20160414
+SUMMARY:OPPSAL | Noregsbikarinn | Fyrsta umferð | ✈️ | Tønsberg 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Tønsberg Gressbane\, Tønsberg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-t-nsberg-oppsal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160413T160000Z
+DTEND:20160413T174500Z
+SUMMARY:Tønsberg 5-2 Oppsal
+DESCRIPTION:Noregsbikarinn
+LOCATION:Tønsberg Gressbane\, Tønsberg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170427-b-rum-oppsal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170427
+DTEND;VALUE=DATE:20170428
+SUMMARY:OPPSAL | Noregsbikarinn | Fyrsta umferð | ✈️ | Bærum 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Sandvika Stadion\, Sandvika
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170427-b-rum-oppsal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170427T160000Z
+DTEND:20170427T174500Z
+SUMMARY:Bærum 1-0 Oppsal
+DESCRIPTION:Noregsbikarinn
+LOCATION:Sandvika Stadion\, Sandvika
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-oppsal-kongsvinger-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:OPPSAL | Noregsbikarinn | Fyrsta umferð | 🏟️ | Kongsvinger 
+ 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Oppsal Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-oppsal-kongsvinger@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T160000Z
+DTEND:20180418T174500Z
+SUMMARY:Oppsal 0-4 Kongsvinger
+DESCRIPTION:Noregsbikarinn
+LOCATION:Oppsal Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-oppsal-ullern-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190501
+DTEND;VALUE=DATE:20190502
+SUMMARY:OPPSAL | Noregsbikarinn | Fyrsta umferð | 🏟️ | Ullern 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 15:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: KFUM Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-oppsal-ullern@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190501T130000Z
+DTEND:20190501T144500Z
+SUMMARY:Oppsal 3-5 Ullern
+DESCRIPTION:Noregsbikarinn
+LOCATION:KFUM Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-oppsal-skeid-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210725
+DTEND;VALUE=DATE:20210726
+SUMMARY:OPPSAL | Noregsbikarinn | Fyrsta umferð | 🏟️ | Skeid 🇳🇴
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Trasop Kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-oppsal-skeid@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210725T140000Z
+DTEND:20210725T154500Z
+SUMMARY:Oppsal 0-2 Skeid
+DESCRIPTION:Noregsbikarinn
+LOCATION:Trasop Kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220519-oppsal-skeid-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220519
+DTEND;VALUE=DATE:20220520
+SUMMARY:OPPSAL | Noregsbikarinn | Fyrsta umferð | 🏟️ | Skeid 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Trasop Kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220519-oppsal-skeid@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220519T160000Z
+DTEND:20220519T174500Z
+SUMMARY:Oppsal 0-4 Skeid
+DESCRIPTION:Noregsbikarinn
+LOCATION:Trasop Kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-oppsal-follo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240410
+DTEND;VALUE=DATE:20240411
+SUMMARY:OPPSAL | Noregsbikarinn | Fyrsta umferð | 🏟️ | Follo 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Trasop idrettspark\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-oppsal-follo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240410T160000Z
+DTEND:20240410T174500Z
+SUMMARY:Oppsal 3-1 Follo
+DESCRIPTION:Noregsbikarinn
+LOCATION:Trasop idrettspark\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240425-oppsal-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240425
+DTEND;VALUE=DATE:20240426
+SUMMARY:OPPSAL | Noregsbikarinn | Önnur umferð | 🏟️ | Vålerenga 
+ 🇳🇴
+DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Trasop idrettspark\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240425-oppsal-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240425T150000Z
+DTEND:20240425T164500Z
+SUMMARY:Oppsal 0-4 Vålerenga
+DESCRIPTION:Noregsbikarinn
+LOCATION:Trasop idrettspark\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250412-oppsal-kjelsas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250412
+DTEND;VALUE=DATE:20250413
+SUMMARY:OPPSAL | Noregsbikarinn | Fyrsta umferð | 🏟️ | Kjelsås 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 14:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Trasop idrettspark\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250412-oppsal-kjelsas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250412T120000Z
+DTEND:20250412T134500Z
+SUMMARY:Oppsal 0-1 Kjelsås
+DESCRIPTION:Noregsbikarinn
+LOCATION:Trasop idrettspark\, Oslo
+END:VEVENT
+END:VCALENDAR

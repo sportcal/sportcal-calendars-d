@@ -7,8 +7,42 @@ X-WR-CALNAME:Gronant · Pohár Wales
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:welshcup-20230729-rhydymwyn-gronant-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230729
+DTEND;VALUE=DATE:20230730
+SUMMARY:GRONANT | Pohár Wales | North East | ✈️ | Rhydymwyn 🇬🇧
+DESCRIPTION:Pohár Wales\nŠtadión: The Print Place StadiumRhydymwyn
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230729-rhydymwyn-gronant@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230729
+DTEND;VALUE=DATE:20230730
+SUMMARY:Rhydymwyn 1-4 Gronant
+DESCRIPTION:Pohár Wales
+LOCATION:The Print Place StadiumRhydymwyn
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230819-penycae-gronant-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230819
+DTEND;VALUE=DATE:20230820
+SUMMARY:GRONANT | Pohár Wales | North East | ✈️ | Penycae 🇬🇧
+DESCRIPTION:Pohár Wales\nŠtadión: The Riverside Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230819-penycae-gronant@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230819
+DTEND;VALUE=DATE:20230820
+SUMMARY:Penycae 2-1 Gronant
+DESCRIPTION:Pohár Wales
+LOCATION:The Riverside Arena
+END:VEVENT
+BEGIN:VEVENT
 UID:welshcup-20260725-sychdyn-united-gronant-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:GRONANT | Pohár Wales | Prvé kvalifikačné kolo | ✈️ | Sychd
@@ -17,7 +51,7 @@ DESCRIPTION:Pohár Wales\nŠtadión: Maes Bodlonfa\, [[Mold
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260725-sychdyn-united-gronant@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Sychdyn United 3-0 Gronant

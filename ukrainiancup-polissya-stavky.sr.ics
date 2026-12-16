@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Polissya Stavky · Ukrajinski kup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ukrainiancup-20250808-lehiya-kyiv-polissya-stavky-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250808
+DTEND;VALUE=DATE:20250809
+SUMMARY:POLISSYA STAVKY | Ukrajinski kup | Kvalifikaciono kolo | ✈️ | L
+ ehiya Kyiv 🇺🇦
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Ukrajinski kup\nStadion: Zmi
+ na\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250808-lehiya-kyiv-polissya-stavky@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250808T150000Z
+DTEND:20250808T164500Z
+SUMMARY:Lehiya Kyiv 0-4 Polissya Stavky
+DESCRIPTION:Ukrajinski kup
+LOCATION:Zmina\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250825-polissya-stavky-rebel-kyiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250825
+DTEND;VALUE=DATE:20250826
+SUMMARY:POLISSYA STAVKY | Ukrajinski kup | 1/32 finala | 🏟️ | Rebel Ky
+ iv 🇺🇦
+DESCRIPTION:Početak: 14:30 (Europe/Madrid) · Ukrajinski kup\nStadion: Tem
+ p\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250825-polissya-stavky-rebel-kyiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250825T123000Z
+DTEND:20250825T141500Z
+SUMMARY:Polissya Stavky 3-0 Rebel Kyiv
+DESCRIPTION:Ukrajinski kup
+LOCATION:Temp\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250917-polissya-stavky-shakhtar-donetsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:POLISSYA STAVKY | Ukrajinski kup | Šesnaestina finala | 🏟️ | 
+ Shakhtar Donetsk 🇺🇦
+DESCRIPTION:Početak: 14:30 (Europe/Madrid) · Ukrajinski kup\nStadion: Sta
+ dion Yuvileinyi\, Bucha\, Kyiv Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250917-polissya-stavky-shakhtar-donetsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250917T123000Z
+DTEND:20250917T141500Z
+SUMMARY:Polissya Stavky 0-1 Shakhtar Donetsk
+DESCRIPTION:Ukrajinski kup
+LOCATION:Stadion Yuvileinyi\, Bucha\, Kyiv Oblast
+END:VEVENT
+END:VCALENDAR

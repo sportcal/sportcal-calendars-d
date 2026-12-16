@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dalian Yifang · FA Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20170413-baoding-yingli-ets-dalian-yifang-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170413
+DTEND;VALUE=DATE:20170414
+SUMMARY:DALIAN YIFANG | FA Cup | Dara babhta | ✈️ | Baoding Yingli ETS 
+ 🇨🇳
+DESCRIPTION:Tús an chluiche: 09:30 (Europe/Madrid) · Corn FA na Síne\nSt
+ aid: Baoding People's Stadium\, Baoding
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170413-baoding-yingli-ets-dalian-yifang@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170413T073000Z
+DTEND:20170413T091500Z
+SUMMARY:Baoding Yingli ETS 0-2 Dalian Yifang
+DESCRIPTION:Corn FA na Síne
+LOCATION:Baoding People's Stadium\, Baoding
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170420-jiangsu-yancheng-dingli-dalian-yifang-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170420
+DTEND;VALUE=DATE:20170421
+SUMMARY:DALIAN YIFANG | FA Cup | Dara babhta | ✈️ | Jiangsu Yancheng Di
+ ngli 🇨🇳
+DESCRIPTION:Tús an chluiche: 09:00 (Europe/Madrid) · Corn FA na Síne\nSt
+ aid: Yancheng Dafeng Olympic Sports Centre\, Yancheng
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170420-jiangsu-yancheng-dingli-dalian-yifang@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170420T070000Z
+DTEND:20170420T084500Z
+SUMMARY:Jiangsu Yancheng Dingli 0-0 Dalian Yifang
+DESCRIPTION:Corn FA na Síne\nDalian Yifang won 5–4 on penalties.
+LOCATION:Yancheng Dafeng Olympic Sports Centre\, Yancheng
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170503-dalian-yifang-tianjin-quanjian-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170503
+DTEND;VALUE=DATE:20170504
+SUMMARY:DALIAN YIFANG | FA Cup | Tríú babhta | 🏟️ | Tianjin Quanjian
+  🇨🇳
+DESCRIPTION:Tús an chluiche: 09:30 (Europe/Madrid) · Corn FA na Síne\nSt
+ aid: Dalian Sports Center Stadium\, Dalian
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170503-dalian-yifang-tianjin-quanjian@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170503T073000Z
+DTEND:20170503T091500Z
+SUMMARY:Dalian Yifang 0-2 Tianjin Quanjian
+DESCRIPTION:Corn FA na Síne
+LOCATION:Dalian Sports Center Stadium\, Dalian
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170511-dalian-yifang-henan-jianye-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170511
+DTEND;VALUE=DATE:20170512
+SUMMARY:DALIAN YIFANG | FA Cup | Tríú babhta | 🏟️ | Henan Jianye 
+ 🇨🇳
+DESCRIPTION:Tús an chluiche: 09:30 (Europe/Madrid) · Corn FA na Síne\nSt
+ aid: Dalian Sports Center Stadium\, Dalian
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170511-dalian-yifang-henan-jianye@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170511T073000Z
+DTEND:20170511T091500Z
+SUMMARY:Dalian Yifang 2-2 Henan Jianye
+DESCRIPTION:Corn FA na Síne\nHenan Jianye won 4–2 on penalties.
+LOCATION:Dalian Sports Center Stadium\, Dalian
+END:VEVENT
+END:VCALENDAR

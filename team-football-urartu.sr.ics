@@ -4,11 +4,412 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Urartu · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Armenian Cup\, Premier League.
-X-SPORTCAL-COMBINED:armeniancup,premierleagueam
+X-WR-CALDESC:Totes les competicions: Armenian Cup\, Armenian Supercup\, Pre
+ mier League.
+X-SPORTCAL-COMBINED:armeniancup,armeniansupercup,premierleagueam
+BEGIN:VEVENT
+UID:armeniancup-20191102-pyunik-urartu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191102
+DTEND;VALUE=DATE:20191103
+SUMMARY:URARTU | Куп Јерменија | Drugo kolo | ✈️ | Pyunik 
+ 🇦🇲
+DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Куп Јерменија\nS
+ tadion: Vazgen Sargsyan Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20191102-pyunik-urartu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191102T120000Z
+DTEND:20191102T134500Z
+SUMMARY:Pyunik 0-0 Urartu
+DESCRIPTION:Куп Јерменија\nUrartu won 5–3 on penalties.
+LOCATION:Vazgen Sargsyan Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20191127-lori-urartu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191127
+DTEND;VALUE=DATE:20191128
+SUMMARY:URARTU | Куп Јерменија | Quarter–finals | ✈️ | Lo
+ ri 🇦🇲
+DESCRIPTION:Početak: 11:30 (Europe/Madrid) · Куп Јерменија\nS
+ tadion: Vanadzor Football Academy\, Vanadzor
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20191127-lori-urartu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191127T103000Z
+DTEND:20191127T121500Z
+SUMMARY:Lori 0-1 Urartu
+DESCRIPTION:Куп Јерменија
+LOCATION:Vanadzor Football Academy\, Vanadzor
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20200311-urartu-noah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200311
+DTEND;VALUE=DATE:20200312
+SUMMARY:URARTU | Куп Јерменија | Semi–finals | 🏟️ | Noah
+  🇦🇲
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Куп Јерменија\nS
+ tadion: Urartu Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20200311-urartu-noah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200311T140000Z
+DTEND:20200311T154500Z
+SUMMARY:Urartu 0-1 Noah
+DESCRIPTION:Куп Јерменија
+LOCATION:Urartu Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20200624-noah-urartu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200624
+DTEND;VALUE=DATE:20200625
+SUMMARY:URARTU | Куп Јерменија | Semi–finals | ✈️ | Noah 
+ 🇦🇲
+DESCRIPTION:Početak: 15:30 (Europe/Madrid) · Куп Јерменија\nS
+ tadion: Alashkert Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20200624-noah-urartu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200624T133000Z
+DTEND:20200624T151500Z
+SUMMARY:Noah 2-1 Urartu
+DESCRIPTION:Куп Јерменија
+LOCATION:Alashkert Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20200918-urartu-pyunik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200918
+DTEND;VALUE=DATE:20200919
+SUMMARY:URARTU | Куп Јерменија | Prvo kolo | 🏟️ | Pyunik 
+ 🇦🇲
+DESCRIPTION:Početak: 17:30 (Europe/Madrid) · Куп Јерменија\nS
+ tadion: Urartu Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20200918-urartu-pyunik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200918T153000Z
+DTEND:20200918T171500Z
+SUMMARY:Urartu 2-1 Pyunik
+DESCRIPTION:Куп Јерменија
+LOCATION:Urartu Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210225-pyunik-urartu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210225
+DTEND;VALUE=DATE:20210226
+SUMMARY:URARTU | Куп Јерменија | Prvo kolo | ✈️ | Pyunik 
+ 🇦🇲
+DESCRIPTION:Početak: 11:00 (Europe/Madrid) · Куп Јерменија\nS
+ tadion: Pyunik Training Centre\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210225-pyunik-urartu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210225T100000Z
+DTEND:20210225T114500Z
+SUMMARY:Pyunik 0-0 Urartu
+DESCRIPTION:Куп Јерменија
+LOCATION:Pyunik Training Centre\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210312-urartu-noah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210312
+DTEND;VALUE=DATE:20210313
+SUMMARY:URARTU | Куп Јерменија | Četvrtfinala | 🏟️ | Noah
+  🇦🇲
+DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Куп Јерменија\nS
+ tadion: Urartu Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210312-urartu-noah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210312T130000Z
+DTEND:20210312T144500Z
+SUMMARY:Urartu 0-2 Noah
+DESCRIPTION:Куп Јерменија
+LOCATION:Urartu Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210403-noah-urartu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210403
+DTEND;VALUE=DATE:20210404
+SUMMARY:URARTU | Куп Јерменија | Četvrtfinala | ✈️ | Noah 
+ 🇦🇲
+DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Куп Јерменија\nS
+ tadion: FFA Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210403-noah-urartu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210403T110000Z
+DTEND:20210403T124500Z
+SUMMARY:Noah 2-2 Urartu
+DESCRIPTION:Куп Јерменија
+LOCATION:FFA Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20211121-urartu-alashkert-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211121
+DTEND;VALUE=DATE:20211122
+SUMMARY:URARTU | Куп Јерменија | Četvrtfinala | 🏟️ | Alas
+ hkert 🇦🇲
+DESCRIPTION:Početak: 15:30 (Europe/Madrid) · Куп Јерменија\nS
+ tadion: Urartu Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20211121-urartu-alashkert@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211121T143000Z
+DTEND:20211121T161500Z
+SUMMARY:Urartu 2-0 Alashkert
+DESCRIPTION:Куп Јерменија
+LOCATION:Urartu Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20220403-urartu-van-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220403
+DTEND;VALUE=DATE:20220404
+SUMMARY:URARTU | Куп Јерменија | Semi–finals | 🏟️ | Van 
+ 🇦🇲
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Куп Јерменија\nS
+ tadion: Urartu Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20220403-urartu-van@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220403T140000Z
+DTEND:20220403T154500Z
+SUMMARY:Urartu 3-0 Van
+DESCRIPTION:Куп Јерменија
+LOCATION:Urartu Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20220508-noravank-urartu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220508
+DTEND;VALUE=DATE:20220509
+SUMMARY:URARTU | Куп Јерменија | Finale | ✈️ | Noravank 
+ 🇦🇲
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Куп Јерменија\nS
+ tadion: Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20220508-noravank-urartu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220508T150000Z
+DTEND:20220508T164500Z
+SUMMARY:Noravank 2-0 Urartu
+DESCRIPTION:Куп Јерменија
+LOCATION:Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20221126-ararat-armenia-urartu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221126
+DTEND;VALUE=DATE:20221127
+SUMMARY:URARTU | Куп Јерменија | Četvrtfinala | ✈️ | Arara
+ t-Armenia 🇦🇲
+DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Куп Јерменија\nS
+ tadion: FFA Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20221126-ararat-armenia-urartu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221126T130000Z
+DTEND:20221126T144500Z
+SUMMARY:Ararat-Armenia 0-4 Urartu
+DESCRIPTION:Куп Јерменија
+LOCATION:FFA Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20230406-urartu-gandzasar-kapan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230406
+DTEND;VALUE=DATE:20230407
+SUMMARY:URARTU | Куп Јерменија | Semi–finals | 🏟️ | Gand
+ zasar Kapan 🇦🇲
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Куп Јерменија\nS
+ tadion: Urartu Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20230406-urartu-gandzasar-kapan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230406T150000Z
+DTEND:20230406T164500Z
+SUMMARY:Urartu 4-0 Gandzasar Kapan
+DESCRIPTION:Куп Јерменија
+LOCATION:Urartu Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20230513-shirak-urartu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230513
+DTEND;VALUE=DATE:20230514
+SUMMARY:URARTU | Куп Јерменија | Finale | ✈️ | Shirak 🇦
+ 🇲
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Куп Јерменија\nS
+ tadion: Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20230513-shirak-urartu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230513T150000Z
+DTEND:20230513T164500Z
+SUMMARY:Shirak 1-2 Urartu
+DESCRIPTION:Куп Јерменија
+LOCATION:Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniansupercup-20231007-shirak-urartu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231007
+DTEND;VALUE=DATE:20231008
+SUMMARY:URARTU | Суперкуп Јерменија | Finale | ✈️ | Sh
+ irak 🇦🇲
+DESCRIPTION:Суперкуп Јерменија\nStadion: Armavir City Stad
+ ium
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniansupercup-20231007-shirak-urartu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231007
+DTEND;VALUE=DATE:20231008
+SUMMARY:Shirak 0-0 Urartu
+DESCRIPTION:Суперкуп Јерменија
+LOCATION:Armavir City Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240312-urartu-bkma-yerevan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240312
+DTEND;VALUE=DATE:20240313
+SUMMARY:URARTU | Куп Јерменија | Četvrtfinala | 🏟️ | BKMA
+  Yerevan 🇦🇲
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Куп Јерменија\nS
+ tadion: Urartu Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240312-urartu-bkma-yerevan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240312T140000Z
+DTEND:20240312T154500Z
+SUMMARY:Urartu 4-0 BKMA Yerevan
+DESCRIPTION:Куп Јерменија
+LOCATION:Urartu Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240409-shirak-urartu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240409
+DTEND;VALUE=DATE:20240410
+SUMMARY:URARTU | Куп Јерменија | Semi–finals | ✈️ | Shira
+ k 🇦🇲
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Куп Јерменија\nS
+ tadion: City Stadium\, Gyumri
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240409-shirak-urartu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240409T150000Z
+DTEND:20240409T164500Z
+SUMMARY:Shirak 1-2 Urartu
+DESCRIPTION:Куп Јерменија
+LOCATION:City Stadium\, Gyumri
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240512-ararat-armenia-urartu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240512
+DTEND;VALUE=DATE:20240513
+SUMMARY:URARTU | Куп Јерменија | Finale | ✈️ | Ararat-Armen
+ ia 🇦🇲
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Куп Јерменија\nS
+ tadion: Vazgen Sargsyan Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240512-ararat-armenia-urartu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240512T140000Z
+DTEND:20240512T154500Z
+SUMMARY:Ararat-Armenia 1-1 Urartu
+DESCRIPTION:Куп Јерменија\nArarat-Armenia won 5–3 on penaltie
+ s.
+LOCATION:Vazgen Sargsyan Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20241003-bkma-yerevan-urartu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241003
+DTEND;VALUE=DATE:20241004
+SUMMARY:URARTU | Куп Јерменија | Drugo kolo | ✈️ | BKMA Yer
+ evan 🇦🇲
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Куп Јерменија\nS
+ tadion: Abovyan City Stadium\, Abovyan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20241003-bkma-yerevan-urartu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241003T140000Z
+DTEND:20241003T154500Z
+SUMMARY:BKMA Yerevan 0-4 Urartu
+DESCRIPTION:Куп Јерменија
+LOCATION:Abovyan City Stadium\, Abovyan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250305-urartu-ararat-armenia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250305
+DTEND;VALUE=DATE:20250306
+SUMMARY:URARTU | Куп Јерменија | Četvrtfinala | 🏟️ | Arar
+ at-Armenia 🇦🇲
+DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Куп Јерменија\nS
+ tadion: Charentsavan City Stadium\, Charentsavan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250305-urartu-ararat-armenia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250305T120000Z
+DTEND:20250305T134500Z
+SUMMARY:Urartu 0-1 Ararat-Armenia
+DESCRIPTION:Куп Јерменија
+LOCATION:Charentsavan City Stadium\, Charentsavan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250401-ararat-armenia-urartu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250401
+DTEND;VALUE=DATE:20250402
+SUMMARY:URARTU | Куп Јерменија | Četvrtfinala | ✈️ | Arara
+ t-Armenia 🇦🇲
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Куп Јерменија\nS
+ tadion: Yerevan Football Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250401-ararat-armenia-urartu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250401T150000Z
+DTEND:20250401T164500Z
+SUMMARY:Ararat-Armenia 2-1 Urartu
+DESCRIPTION:Куп Јерменија
+LOCATION:Yerevan Football Academy Stadium\, Yerevan
+END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260802-urartu-pyunik-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:URARTU | Премијер лига Белорусија | K1 | 🏟
@@ -18,7 +419,7 @@ DESCRIPTION:Премијер лига Јерменија\nStadion: Urartu S
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260802-urartu-pyunik@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:Urartu 2-2 Pyunik
@@ -27,7 +428,7 @@ LOCATION:Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260807-fc-ararat-armenia-urartu-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:URARTU | Премијер лига Белорусија | K2 | ✈
@@ -37,7 +438,7 @@ DESCRIPTION:Премијер лига Јерменија\nStadion: Football
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260807-fc-ararat-armenia-urartu@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:FC Ararat-Armenia 2-1 Urartu
@@ -46,7 +447,7 @@ LOCATION:Football Academy Stadium (Yerevan)\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260813-urartu-syunik-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260813
 DTEND;VALUE=DATE:20260814
 SUMMARY:URARTU | Премијер лига Белорусија | K3 | 🏟
@@ -56,7 +457,7 @@ DESCRIPTION:Премијер лига Јерменија\nStadion: Urartu S
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260813-urartu-syunik@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260813
 DTEND;VALUE=DATE:20260814
 SUMMARY:Urartu 3-0 Syunik
@@ -65,7 +466,7 @@ LOCATION:Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260822-shirak-urartu-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:URARTU | Премијер лига Белорусија | K4 | ✈
@@ -75,7 +476,7 @@ DESCRIPTION:Премијер лига Јерменија\nStadion: Gyumri C
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260822-shirak-urartu@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Shirak 0-1 Urartu
@@ -84,7 +485,7 @@ LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260828-urartu-alashkert-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:URARTU | Премијер лига Белорусија | K5 | 🏟
@@ -94,7 +495,7 @@ DESCRIPTION:Премијер лига Јерменија\nStadion: Urartu S
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260828-urartu-alashkert@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:Urartu 1-1 Alashkert
@@ -103,7 +504,7 @@ LOCATION:Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260906-bkma-yerevan-urartu-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:URARTU | Премијер лига Белорусија | K6 | ✈
@@ -113,7 +514,7 @@ DESCRIPTION:Премијер лига Јерменија\nStadion: Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260906-bkma-yerevan-urartu@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:BKMA Yerevan 2-1 Urartu
@@ -122,7 +523,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260912-urartu-noah-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:URARTU | Премијер лига Белорусија | K7 | 🏟
@@ -132,7 +533,7 @@ DESCRIPTION:Премијер лига Јерменија\nStadion: Urartu S
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260912-urartu-noah@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Urartu 0-3 Noah
@@ -141,7 +542,7 @@ LOCATION:Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260918-gandzasar-urartu-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:URARTU | Премијер лига Белорусија | K8 | ✈
@@ -151,7 +552,7 @@ DESCRIPTION:Премијер лига Јерменија\nStadion: Gandzasa
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260918-gandzasar-urartu@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Gandzasar 0-3 Urartu
@@ -160,7 +561,7 @@ LOCATION:Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261011-urartu-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:URARTU | Премијер лига Белорусија | K9 | 🏟
@@ -170,7 +571,7 @@ DESCRIPTION:Премијер лига Јерменија\nStadion: Urartu S
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261011-urartu-ararat-yerevan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Urartu 2-2 Ararat Yerevan
@@ -179,7 +580,7 @@ LOCATION:Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261017-urartu-van-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:URARTU | Премијер лига Белорусија | K10 | 
@@ -189,7 +590,7 @@ DESCRIPTION:Премијер лига Јерменија\nStadion: Urartu S
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261017-urartu-van@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Urartu 5-2 Van
@@ -198,7 +599,7 @@ LOCATION:Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261022-sardarapat-urartu-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:URARTU | Премијер лига Белорусија | K11 | ✈
@@ -208,7 +609,7 @@ DESCRIPTION:Премијер лига Јерменија\nStadion: Academy
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261022-sardarapat-urartu@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:Sardarapat 0-0 Urartu
@@ -217,7 +618,7 @@ LOCATION:Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniancup-20261027-urartu-andranik-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:URARTU | Куп Јерменија | Osmina finala | 🏟️ | Andr
@@ -227,7 +628,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Куп Јерменија\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniancup-20261027-urartu-andranik@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261027T150000Z
 DTEND:20261027T164500Z
 SUMMARY:Urartu 3-2 Andranik
@@ -236,7 +637,7 @@ LOCATION:Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261030-pyunik-urartu-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:URARTU | Премијер лига Белорусија | K12 | ✈
@@ -246,7 +647,7 @@ DESCRIPTION:Премијер лига Јерменија\nStadion: Freedom
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261030-pyunik-urartu@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:Pyunik 1-0 Urartu
@@ -255,7 +656,7 @@ LOCATION:Freedom Arena\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261121-syunik-urartu-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:URARTU | Премијер лига Белорусија | K14 | ✈
@@ -265,7 +666,7 @@ DESCRIPTION:Премијер лига Јерменија\nStadion: Gandzasa
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261121-syunik-urartu@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Syunik 1-2 Urartu
@@ -274,7 +675,7 @@ LOCATION:Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261128-urartu-shirak-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:URARTU | Премијер лига Белорусија | K15 | 
@@ -284,7 +685,7 @@ DESCRIPTION:Премијер лига Јерменија\nStadion: Urartu S
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261128-urartu-shirak@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Urartu 2-4 Shirak
@@ -293,7 +694,7 @@ LOCATION:Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261205-alashkert-urartu-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:URARTU | Премијер лига Белорусија | K16 | ✈
@@ -303,7 +704,7 @@ DESCRIPTION:Премијер лига Јерменија\nStadion: Academy
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261205-alashkert-urartu@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Alashkert 0-1 Urartu
@@ -312,7 +713,7 @@ LOCATION:Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270220-noah-urartu-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:URARTU | Премијер лига Белорусија | K18 | ✈
@@ -322,7 +723,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270220-noah-urartu@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Noah - Urartu · TBD
@@ -332,7 +733,7 @@ LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270227-urartu-gandzasar-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:URARTU | Премијер лига Белорусија | K19 | 
@@ -342,7 +743,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270227-urartu-gandzasar@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Urartu - Gandzasar · TBD
@@ -352,7 +753,7 @@ LOCATION:Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270305-ararat-yerevan-urartu-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:URARTU | Премијер лига Белорусија | K20 | ✈
@@ -362,7 +763,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270305-ararat-yerevan-urartu@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Ararat Yerevan - Urartu · TBD
@@ -372,7 +773,7 @@ LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270311-van-urartu-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:URARTU | Премијер лига Белорусија | K21 | ✈
@@ -382,7 +783,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270311-van-urartu@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Van - Urartu · TBD
@@ -392,7 +793,7 @@ LOCATION:City Stadium\, Charentsavan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270319-urartu-sardarapat-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:URARTU | Премијер лига Белорусија | K22 | 
@@ -402,7 +803,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270319-urartu-sardarapat@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Urartu - Sardarapat · TBD
@@ -412,7 +813,7 @@ LOCATION:Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270402-urartu-pyunik-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:URARTU | Премијер лига Белорусија | K23 | 
@@ -422,7 +823,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270402-urartu-pyunik@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Urartu - Pyunik · TBD
@@ -432,7 +833,7 @@ LOCATION:Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270408-fc-ararat-armenia-urartu-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:URARTU | Премијер лига Белорусија | K24 | ✈
@@ -442,7 +843,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270408-fc-ararat-armenia-urartu@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:FC Ararat-Armenia - Urartu · TBD
@@ -452,7 +853,7 @@ LOCATION:Football Academy Stadium (Yerevan)\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270416-urartu-syunik-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:URARTU | Премијер лига Белорусија | K25 | 
@@ -462,7 +863,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270416-urartu-syunik@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Urartu - Syunik · TBD
@@ -472,7 +873,7 @@ LOCATION:Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270421-shirak-urartu-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:URARTU | Премијер лига Белорусија | K26 | ✈
@@ -482,7 +883,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270421-shirak-urartu@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:Shirak - Urartu · TBD
@@ -492,7 +893,7 @@ LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270426-urartu-alashkert-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:URARTU | Премијер лига Белорусија | K27 | 
@@ -502,7 +903,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270426-urartu-alashkert@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:Urartu - Alashkert · TBD
@@ -512,7 +913,7 @@ LOCATION:Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270501-bkma-yerevan-urartu-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:URARTU | Премијер лига Белорусија | K28 | ✈
@@ -522,7 +923,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270501-bkma-yerevan-urartu@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:BKMA Yerevan - Urartu · TBD
@@ -532,7 +933,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270506-urartu-noah-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:URARTU | Премијер лига Белорусија | K29 | 
@@ -542,7 +943,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270506-urartu-noah@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:Urartu - Noah · TBD
@@ -552,7 +953,7 @@ LOCATION:Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270513-gandzasar-urartu-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:URARTU | Премијер лига Белорусија | K30 | ✈
@@ -562,7 +963,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270513-gandzasar-urartu@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Gandzasar - Urartu · TBD
@@ -572,7 +973,7 @@ LOCATION:Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270518-urartu-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:URARTU | Премијер лига Белорусија | K31 | 
@@ -582,7 +983,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270518-urartu-ararat-yerevan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:Urartu - Ararat Yerevan · TBD
@@ -592,7 +993,7 @@ LOCATION:Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270523-urartu-van-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:URARTU | Премијер лига Белорусија | K32 | 
@@ -602,7 +1003,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270523-urartu-van@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Urartu - Van · TBD
@@ -612,7 +1013,7 @@ LOCATION:Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270528-sardarapat-urartu-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:URARTU | Премијер лига Белорусија | K33 | ✈
@@ -622,7 +1023,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Премијер лига Је
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270528-sardarapat-urartu@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:Sardarapat - Urartu · TBD

@@ -7,8 +7,98 @@ X-WR-CALNAME:Ostrovets · Corn an Bhealarúis
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:belarusiancup-20200606-energetik-bgatu-minsk-ostrovets-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200606
+DTEND;VALUE=DATE:20200607
+SUMMARY:OSTROVETS | Corn an Bhealarúis | Dara babhta | ✈️ | Energetik-
+ BGATU Minsk 🇧🇾
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Corn an Bhealarúis\
+ nStaid: Lokomotiv Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200606-energetik-bgatu-minsk-ostrovets@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200606T130000Z
+DTEND:20200606T144500Z
+SUMMARY:Energetik-BGATU Minsk 2-6 Ostrovets
+DESCRIPTION:Corn an Bhealarúis
+LOCATION:Lokomotiv Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200905-ostrovets-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200905
+DTEND;VALUE=DATE:20200906
+SUMMARY:OSTROVETS | Corn an Bhealarúis | Babhta na 32 | 🏟️ | Minsk 
+ 🇧🇾
+DESCRIPTION:Corn an Bhealarúis\nStaid: City Stadium\, Ostrovets
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200905-ostrovets-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200905
+DTEND;VALUE=DATE:20200906
+SUMMARY:Ostrovets 0-3 Minsk
+DESCRIPTION:Corn an Bhealarúis
+LOCATION:City Stadium\, Ostrovets
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210509-ostrovets-slonim-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210509
+DTEND;VALUE=DATE:20210510
+SUMMARY:OSTROVETS | Corn an Bhealarúis | Babhta tosaigh | 🏟️ | Slonim
+  City 🇧🇾
+DESCRIPTION:Tús an chluiche: 13:00 (Europe/Madrid) · Corn an Bhealarúis
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210509-ostrovets-slonim-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210509T110000Z
+DTEND:20210509T124500Z
+SUMMARY:Ostrovets 11-0 Slonim City
+DESCRIPTION:Corn an Bhealarúis
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210523-zhkkh-grodno-ostrovets-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210523
+DTEND;VALUE=DATE:20210524
+SUMMARY:OSTROVETS | Corn an Bhealarúis | Céad babhta | ✈️ | ZhKKh Gro
+ dno 🇧🇾
+DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Corn an Bhealarúis
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210523-zhkkh-grodno-ostrovets@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210523T150000Z
+DTEND:20210523T164500Z
+SUMMARY:ZhKKh Grodno 0-2 Ostrovets
+DESCRIPTION:Corn an Bhealarúis
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210529-ostrovets-baranovichi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210529
+DTEND;VALUE=DATE:20210530
+SUMMARY:OSTROVETS | Corn an Bhealarúis | Dara babhta | 🏟️ | Baranovic
+ hi 🇧🇾
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Corn an Bhealarúis\
+ nStaid: City Stadium\, Ostrovets
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210529-ostrovets-baranovichi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210529T130000Z
+DTEND:20210529T144500Z
+SUMMARY:Ostrovets 1-1 Baranovichi
+DESCRIPTION:Corn an Bhealarúis\nBaranovichi won 4–1 on penalties.
+LOCATION:City Stadium\, Ostrovets
+END:VEVENT
+BEGIN:VEVENT
 UID:belarusiancup-20260527-krechet-bereza-ostrovets-dia@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260527
 DTEND;VALUE=DATE:20260528
 SUMMARY:OSTROVETS | Corn an Bhealarúis | Tríú babhta | ✈️ | Krechet 
@@ -18,7 +108,7 @@ DESCRIPTION:Tús an chluiche: 05:00 (Europe/Madrid) · Corn an Bhealarúis\
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260527-krechet-bereza-ostrovets@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260527T030000Z
 DTEND:20260527T044500Z
 SUMMARY:Krechet Bereza 0-8 Ostrovets
@@ -27,7 +117,7 @@ LOCATION:Youth Sports School Stadium\, Byaroza
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260718-ostrovets-vitebsk-dia@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260718
 DTEND;VALUE=DATE:20260719
 SUMMARY:OSTROVETS | Corn an Bhealarúis | Babhta na 32 | 🏟️ | Vitebsk 
@@ -37,7 +127,7 @@ DESCRIPTION:Tús an chluiche: 05:00 (Europe/Madrid) · Corn an Bhealarúis\
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260718-ostrovets-vitebsk@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260718T030000Z
 DTEND:20260718T044500Z
 SUMMARY:Ostrovets 2-3 Vitebsk

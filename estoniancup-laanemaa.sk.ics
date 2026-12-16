@@ -7,8 +7,168 @@ X-WR-CALNAME:Läänemaa · Pohár Estónsko
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:estoniancup-20230729-raplamaa-laanemaa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230729
+DTEND;VALUE=DATE:20230730
+SUMMARY:LÄÄNEMAA | Pohár Estónsko | 1/32 finále | ✈️ | Raplamaa 
+ 🇪🇪
+DESCRIPTION:Pohár Estónsko
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230729-raplamaa-laanemaa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230729
+DTEND;VALUE=DATE:20230730
+SUMMARY:Raplamaa 1-5 Läänemaa
+DESCRIPTION:Pohár Estónsko
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230829-tallinna-maksatransport-laanemaa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230829
+DTEND;VALUE=DATE:20230830
+SUMMARY:LÄÄNEMAA | Pohár Estónsko | Šestnásťfinále | ✈️ | Talli
+ nna Maksatransport 🇪🇪
+DESCRIPTION:Pohár Estónsko
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230829-tallinna-maksatransport-laanemaa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230829
+DTEND;VALUE=DATE:20230830
+SUMMARY:Tallinna Maksatransport 0-3 Läänemaa
+DESCRIPTION:Pohár Estónsko
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20231018-laanemaa-arukula-vigri-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231018
+DTEND;VALUE=DATE:20231019
+SUMMARY:LÄÄNEMAA | Pohár Estónsko | Osemfinále | 🏟️ | Aruküla Vi
+ gri 🇪🇪
+DESCRIPTION:Pohár Estónsko\nŠtadión: Haapsalu linnastaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20231018-laanemaa-arukula-vigri@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231018
+DTEND;VALUE=DATE:20231019
+SUMMARY:Läänemaa 9-1 Aruküla Vigri
+DESCRIPTION:Pohár Estónsko
+LOCATION:Haapsalu linnastaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240410-laanemaa-viimsi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240410
+DTEND;VALUE=DATE:20240411
+SUMMARY:LÄÄNEMAA | Pohár Estónsko | Štvrťfinále | 🏟️ | Viimsi 
+ 🇪🇪
+DESCRIPTION:Pohár Estónsko\nŠtadión: Haapsalu linnastaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240410-laanemaa-viimsi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240410
+DTEND;VALUE=DATE:20240411
+SUMMARY:Läänemaa 0-3 Viimsi
+DESCRIPTION:Pohár Estónsko
+LOCATION:Haapsalu linnastaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240723-laanemaa-rumori-calcio-tallinn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240723
+DTEND;VALUE=DATE:20240724
+SUMMARY:LÄÄNEMAA | Pohár Estónsko | 1/32 finále | 🏟️ | Rumori Cal
+ cio Tallinn 🇪🇪
+DESCRIPTION:Pohár Estónsko\nŠtadión: Haapsalu linnastaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240723-laanemaa-rumori-calcio-tallinn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240723
+DTEND;VALUE=DATE:20240724
+SUMMARY:Läänemaa 5-1 Rumori Calcio Tallinn
+DESCRIPTION:Pohár Estónsko
+LOCATION:Haapsalu linnastaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20241009-tabasalu-ulasabat-laanemaa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241009
+DTEND;VALUE=DATE:20241010
+SUMMARY:LÄÄNEMAA | Pohár Estónsko | Šestnásťfinále | ✈️ | Tabas
+ alu Ulasabat 🇪🇪
+DESCRIPTION:Pohár Estónsko\nŠtadión: Pärnu Rannastaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20241009-tabasalu-ulasabat-laanemaa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241009
+DTEND;VALUE=DATE:20241010
+SUMMARY:Tabasalu Ulasabat 1-6 Läänemaa
+DESCRIPTION:Pohár Estónsko
+LOCATION:Pärnu Rannastaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20241030-vaprus-laanemaa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:LÄÄNEMAA | Pohár Estónsko | Osemfinále | ✈️ | Vaprus 🇪
+ 🇪
+DESCRIPTION:Pohár Estónsko
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20241030-vaprus-laanemaa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:Vaprus 3-0 Läänemaa
+DESCRIPTION:Pohár Estónsko
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250717-laanemaa-kohtla-jarve-linnameeskond-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250717
+DTEND;VALUE=DATE:20250718
+SUMMARY:LÄÄNEMAA | Pohár Estónsko | Prvé kolo | 🏟️ | Kohtla-Järv
+ e Linnameeskond 🇪🇪
+DESCRIPTION:Pohár Estónsko\nŠtadión: Haapsalu linnastaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250717-laanemaa-kohtla-jarve-linnameeskond@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250717
+DTEND;VALUE=DATE:20250718
+SUMMARY:Läänemaa 2-1 Kohtla-Järve Linnameeskond
+DESCRIPTION:Pohár Estónsko
+LOCATION:Haapsalu linnastaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250813-tallinna-kalev-u21-laanemaa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250813
+DTEND;VALUE=DATE:20250814
+SUMMARY:LÄÄNEMAA | Pohár Estónsko | 1/32 finále | ✈️ | Tallinna Ka
+ lev U21 🇪🇪
+DESCRIPTION:Pohár Estónsko\nŠtadión: Kalevi Keskstaadioni kunstmuruväl
+ jak
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250813-tallinna-kalev-u21-laanemaa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250813
+DTEND;VALUE=DATE:20250814
+SUMMARY:Tallinna Kalev U21 2-0 Läänemaa
+DESCRIPTION:Pohár Estónsko
+LOCATION:Kalevi Keskstaadioni kunstmuruväljak
+END:VEVENT
+BEGIN:VEVENT
 UID:estoniancup-20260722-laanemaa-elva-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260722
 DTEND;VALUE=DATE:20260723
 SUMMARY:LÄÄNEMAA | Pohár Estónsko | 1/32 finále | 🏟️ | Elva 🇪
@@ -17,7 +177,7 @@ DESCRIPTION:Pohár Estónsko\nŠtadión: Haapsalu linnastaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260722-laanemaa-elva@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260722
 DTEND;VALUE=DATE:20260723
 SUMMARY:Läänemaa 0-6 Elva

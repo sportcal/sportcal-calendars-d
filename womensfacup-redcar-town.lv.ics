@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Redcar Town · Sieviešu FA kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20221113-wallsend-boys-club-redcar-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:REDCAR TOWN | Sieviešu FA kauss | First round proper | ✈️ | Wa
+ llsend Boys Club 🇬🇧
+DESCRIPTION:Sieviešu FA kauss\nStadions: Kirkley Park\, Wallsend
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-wallsend-boys-club-redcar-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Wallsend Boys Club 1-2 Redcar Town
+DESCRIPTION:Sieviešu FA kauss
+LOCATION:Kirkley Park\, Wallsend
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-redcar-town-leeds-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:REDCAR TOWN | Sieviešu FA kauss | Second round proper | 🏟️ | 
+ Leeds United 🇬🇧
+DESCRIPTION:Sieviešu FA kauss\nStadions: Mo Mowlam Memorial Park\, Redcar
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-redcar-town-leeds-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:Redcar Town 2-7 Leeds United
+DESCRIPTION:Sieviešu FA kauss
+LOCATION:Mo Mowlam Memorial Park\, Redcar
+END:VEVENT
+END:VCALENDAR

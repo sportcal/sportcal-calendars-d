@@ -7,8 +7,468 @@ X-WR-CALNAME:Hamar · Corn an Íoslainn
 X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
+UID:icelandiccup-20120506-hamar-hond-midasar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120506
+DTEND;VALUE=DATE:20120507
+SUMMARY:HAMAR | Corn an Íoslainn | Céad babhta | 🏟️ | Hönd Mídasar
+  🇮🇸
+DESCRIPTION:Corn an Íoslainn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120506-hamar-hond-midasar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120506
+DTEND;VALUE=DATE:20120507
+SUMMARY:Hamar 1-1 Hönd Mídasar
+DESCRIPTION:Corn an Íoslainn\nTar éis am breise.
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120515-augnablik-hamar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120515
+DTEND;VALUE=DATE:20120516
+SUMMARY:HAMAR | Corn an Íoslainn | Dara babhta | ✈️ | Augnablik 🇮
+ 🇸
+DESCRIPTION:Corn an Íoslainn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120515-augnablik-hamar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120515
+DTEND;VALUE=DATE:20120516
+SUMMARY:Augnablik 2-0 Hamar
+DESCRIPTION:Corn an Íoslainn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130504-isbjorninn-hamar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130504
+DTEND;VALUE=DATE:20130505
+SUMMARY:HAMAR | Corn an Íoslainn | Céad babhta | ✈️ | Ísbjörninn 
+ 🇮🇸
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn an Íoslainn\nS
+ taid: Kórinn\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130504-isbjorninn-hamar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130504T140000Z
+DTEND:20130504T154500Z
+SUMMARY:Ísbjörninn 1-6 Hamar
+DESCRIPTION:Corn an Íoslainn
+LOCATION:Kórinn\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130514-berserkir-hamar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130514
+DTEND;VALUE=DATE:20130515
+SUMMARY:HAMAR | Corn an Íoslainn | Dara babhta | ✈️ | Berserkir 🇮
+ 🇸
+DESCRIPTION:Tús an chluiche: 21:00 (Europe/Madrid) · Corn an Íoslainn\nS
+ taid: Víkingsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130514-berserkir-hamar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130514T190000Z
+DTEND:20130514T204500Z
+SUMMARY:Berserkir 1-2 Hamar
+DESCRIPTION:Corn an Íoslainn
+LOCATION:Víkingsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130529-hamar-tindastoll-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130529
+DTEND;VALUE=DATE:20130530
+SUMMARY:HAMAR | Corn an Íoslainn | Tríú babhta | 🏟️ | Tindastóll 
+ 🇮🇸
+DESCRIPTION:Tús an chluiche: 21:15 (Europe/Madrid) · Corn an Íoslainn\nS
+ taid: Grýluvöllur\, Hveragerði
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130529-hamar-tindastoll@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130529T191500Z
+DTEND:20130529T210000Z
+SUMMARY:Hamar 1-2 Tindastóll
+DESCRIPTION:Corn an Íoslainn
+LOCATION:Grýluvöllur\, Hveragerði
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140503-hamar-umf-sn-fell-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140503
+DTEND;VALUE=DATE:20140504
+SUMMARY:HAMAR | Corn an Íoslainn | Céad babhta | 🏟️ | UMF Snæfell 
+ 🇮🇸
+DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Corn an Íoslainn\nS
+ taid: Grýluvöllur\, Hveragerði
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140503-hamar-umf-sn-fell@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140503T150000Z
+DTEND:20140503T164500Z
+SUMMARY:Hamar 6-1 UMF Snæfell
+DESCRIPTION:Corn an Íoslainn
+LOCATION:Grýluvöllur\, Hveragerði
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140513-hamar-kfr-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140513
+DTEND;VALUE=DATE:20140514
+SUMMARY:HAMAR | Corn an Íoslainn | Dara babhta | 🏟️ | KFR 🇮🇸
+DESCRIPTION:Tús an chluiche: 20:45 (Europe/Madrid) · Corn an Íoslainn\nS
+ taid: Grýluvöllur\, Hveragerði
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140513-hamar-kfr@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140513T184500Z
+DTEND:20140513T203000Z
+SUMMARY:Hamar 1-0 KFR
+DESCRIPTION:Corn an Íoslainn
+LOCATION:Grýluvöllur\, Hveragerði
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140527-hamar-kf-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140527
+DTEND;VALUE=DATE:20140528
+SUMMARY:HAMAR | Corn an Íoslainn | Tríú babhta | 🏟️ | KF 🇮🇸
+DESCRIPTION:Tús an chluiche: 23:15 (Europe/Madrid) · Corn an Íoslainn\nS
+ taid: Grýluvöllur\, Hveragerði
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140527-hamar-kf@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140527T211500Z
+DTEND:20140527T230000Z
+SUMMARY:Hamar 3-2 KF
+DESCRIPTION:Corn an Íoslainn
+LOCATION:Grýluvöllur\, Hveragerði
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140620-keflavik-hamar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140620
+DTEND;VALUE=DATE:20140621
+SUMMARY:HAMAR | Corn an Íoslainn | Ceathrú babhta | ✈️ | Keflavík 
+ 🇮🇸
+DESCRIPTION:Tús an chluiche: 01:00 (Europe/Madrid) · Corn an Íoslainn\nS
+ taid: Nettóvöllurinn\, Keflavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140620-keflavik-hamar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140619T230000Z
+DTEND:20140620T004500Z
+SUMMARY:Keflavík 6-1 Hamar
+DESCRIPTION:Corn an Íoslainn
+LOCATION:Nettóvöllurinn\, Keflavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150502-hamar-kari-akranes-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150502
+DTEND;VALUE=DATE:20150503
+SUMMARY:HAMAR | Corn an Íoslainn | Céad babhta | 🏟️ | Kári Akranes 
+ 🇮🇸
+DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Corn an Íoslainn\nS
+ taid: Jáverk-völlurinn\, Selfoss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150502-hamar-kari-akranes@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150502T150000Z
+DTEND:20150502T164500Z
+SUMMARY:Hamar 0-7 Kári Akranes
+DESCRIPTION:Corn an Íoslainn
+LOCATION:Jáverk-völlurinn\, Selfoss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160501-vatnaliljur-hamar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160501
+DTEND;VALUE=DATE:20160502
+SUMMARY:HAMAR | Corn an Íoslainn | Céad babhta | ✈️ | Vatnaliljur 
+ 🇮🇸
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn an Íoslainn\nS
+ taid: Fagrilundur\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160501-vatnaliljur-hamar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160501T140000Z
+DTEND:20160501T154500Z
+SUMMARY:Vatnaliljur 1-2 Hamar
+DESCRIPTION:Corn an Íoslainn
+LOCATION:Fagrilundur\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160511-hamar-reynir-sandger-i-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160511
+DTEND;VALUE=DATE:20160512
+SUMMARY:HAMAR | Corn an Íoslainn | Dara babhta | 🏟️ | Reynir Sandger
+ ði 🇮🇸
+DESCRIPTION:Corn an Íoslainn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160511-hamar-reynir-sandger-i@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160511
+DTEND;VALUE=DATE:20160512
+SUMMARY:Hamar 1-4 Reynir Sandgerði
+DESCRIPTION:Corn an Íoslainn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170422-kfs-hamar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170422
+DTEND;VALUE=DATE:20170423
+SUMMARY:HAMAR | Corn an Íoslainn | Céad babhta | ✈️ | KFS 🇮🇸
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn an Íoslainn\nS
+ taid: Helgafellsvöllur\, Vestmannaeyjar
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170422-kfs-hamar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170422T140000Z
+DTEND:20170422T154500Z
+SUMMARY:KFS 1-4 Hamar
+DESCRIPTION:Corn an Íoslainn
+LOCATION:Helgafellsvöllur\, Vestmannaeyjar
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170429-arborg-hamar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170429
+DTEND;VALUE=DATE:20170430
+SUMMARY:HAMAR | Corn an Íoslainn | Dara babhta | ✈️ | Árborg 🇮🇸
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Corn an Íoslainn\nS
+ taid: JÁVERK-völlurinn\, Selfoss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170429-arborg-hamar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170429T130000Z
+DTEND:20170429T144500Z
+SUMMARY:Árborg 0-0 Hamar
+DESCRIPTION:Corn an Íoslainn\nÁrborg won 4–3 on penalties.
+LOCATION:JÁVERK-völlurinn\, Selfoss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180413-arborg-hamar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180413
+DTEND;VALUE=DATE:20180414
+SUMMARY:HAMAR | Corn an Íoslainn | Céad babhta | ✈️ | Árborg 🇮
+ 🇸
+DESCRIPTION:Corn an Íoslainn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180413-arborg-hamar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180413
+DTEND;VALUE=DATE:20180414
+SUMMARY:Árborg 0-1 Hamar
+DESCRIPTION:Corn an Íoslainn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180420-lettir-hamar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180420
+DTEND;VALUE=DATE:20180421
+SUMMARY:HAMAR | Corn an Íoslainn | Dara babhta | ✈️ | Léttir 🇮🇸
+DESCRIPTION:Corn an Íoslainn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180420-lettir-hamar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180420
+DTEND;VALUE=DATE:20180421
+SUMMARY:Léttir 0-1 Hamar
+DESCRIPTION:Corn an Íoslainn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180501-hamar-vikingur-o-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180501
+DTEND;VALUE=DATE:20180502
+SUMMARY:HAMAR | Corn an Íoslainn | Babhta na 32 | 🏟️ | Víkingur Ó. 
+ 🇮🇸
+DESCRIPTION:Corn an Íoslainn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180501-hamar-vikingur-o@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180501
+DTEND;VALUE=DATE:20180502
+SUMMARY:Hamar 3-5 Víkingur Ó.
+DESCRIPTION:Corn an Íoslainn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20190410-kari-hamar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190410
+DTEND;VALUE=DATE:20190411
+SUMMARY:HAMAR | Corn an Íoslainn | Céad babhta | ✈️ | Kári 🇮🇸
+DESCRIPTION:Corn an Íoslainn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20190410-kari-hamar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190410
+DTEND;VALUE=DATE:20190411
+SUMMARY:Kári 5-1 Hamar
+DESCRIPTION:Corn an Íoslainn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200606-kria-hamar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200606
+DTEND;VALUE=DATE:20200607
+SUMMARY:HAMAR | Corn an Íoslainn | Céad babhta | ✈️ | Kría 🇮🇸
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn an Íoslainn\nS
+ taid: Vivaldivöllurinn\, Seltjarnarnes
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200606-kria-hamar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200606T140000Z
+DTEND:20200606T154500Z
+SUMMARY:Kría 2-3 Hamar
+DESCRIPTION:Corn an Íoslainn
+LOCATION:Vivaldivöllurinn\, Seltjarnarnes
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200612-kordrengir-hamar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200612
+DTEND;VALUE=DATE:20200613
+SUMMARY:HAMAR | Corn an Íoslainn | Dara babhta | ✈️ | Kórdrengir 🇮
+ 🇸
+DESCRIPTION:Tús an chluiche: 21:15 (Europe/Madrid) · Corn an Íoslainn\nS
+ taid: Framvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200612-kordrengir-hamar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200612T191500Z
+DTEND:20200612T210000Z
+SUMMARY:Kórdrengir 6-0 Hamar
+DESCRIPTION:Corn an Íoslainn
+LOCATION:Framvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210425-hamar-vestri-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210425
+DTEND;VALUE=DATE:20210426
+SUMMARY:HAMAR | Corn an Íoslainn | Céad babhta | 🏟️ | Vestri 🇮
+ 🇸
+DESCRIPTION:Corn an Íoslainn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210425-hamar-vestri@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210425
+DTEND;VALUE=DATE:20210426
+SUMMARY:Hamar 0-3 Vestri
+DESCRIPTION:Corn an Íoslainn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20220411-hamar-kfr-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220411
+DTEND;VALUE=DATE:20220412
+SUMMARY:HAMAR | Corn an Íoslainn | Céad babhta | 🏟️ | KFR 🇮🇸
+DESCRIPTION:Corn an Íoslainn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20220411-hamar-kfr@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220411
+DTEND;VALUE=DATE:20220412
+SUMMARY:Hamar 1-0 KFR
+DESCRIPTION:Corn an Íoslainn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20220423-hamar-umf-selfoss-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220423
+DTEND;VALUE=DATE:20220424
+SUMMARY:HAMAR | Corn an Íoslainn | Dara babhta | 🏟️ | UMF Selfoss 
+ 🇮🇸
+DESCRIPTION:Corn an Íoslainn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20220423-hamar-umf-selfoss@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220423
+DTEND;VALUE=DATE:20220424
+SUMMARY:Hamar 0-2 UMF Selfoss
+DESCRIPTION:Corn an Íoslainn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20230402-uppsveitir-hamar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230402
+DTEND;VALUE=DATE:20230403
+SUMMARY:HAMAR | Corn an Íoslainn | Céad babhta | ✈️ | Uppsveitir 🇮
+ 🇸
+DESCRIPTION:Corn an Íoslainn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20230402-uppsveitir-hamar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230402
+DTEND;VALUE=DATE:20230403
+SUMMARY:Uppsveitir 7-0 Hamar
+DESCRIPTION:Corn an Íoslainn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20240405-hamar-hviti-riddarinn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240405
+DTEND;VALUE=DATE:20240406
+SUMMARY:HAMAR | Corn an Íoslainn | Céad babhta | 🏟️ | Hvíti Riddari
+ nn 🇮🇸
+DESCRIPTION:Corn an Íoslainn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20240405-hamar-hviti-riddarinn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240405
+DTEND;VALUE=DATE:20240406
+SUMMARY:Hamar 2-5 Hvíti Riddarinn
+DESCRIPTION:Corn an Íoslainn\nTar éis am breise.
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250330-hamar-skallagrimur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250330
+DTEND;VALUE=DATE:20250331
+SUMMARY:HAMAR | Corn an Íoslainn | Céad babhta | 🏟️ | Skallagrímur 
+ 🇮🇸
+DESCRIPTION:Corn an Íoslainn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250330-hamar-skallagrimur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250330
+DTEND;VALUE=DATE:20250331
+SUMMARY:Hamar 1-3 Skallagrímur
+DESCRIPTION:Corn an Íoslainn\nTar éis am breise.
+END:VEVENT
+BEGIN:VEVENT
 UID:icelandiccup-20260310-ulfarnir-hamar-dia@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260310
 DTEND;VALUE=DATE:20260311
 SUMMARY:HAMAR | Corn an Íoslainn | Babhta tosaigh | ✈️ | Úlfarnir 
@@ -18,7 +478,7 @@ DESCRIPTION:Tús an chluiche: 21:00 (Europe/Madrid) · Corn an Íoslainn\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20260310-ulfarnir-hamar@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260310T200000Z
 DTEND:20260310T214500Z
 SUMMARY:Úlfarnir 4-2 Hamar

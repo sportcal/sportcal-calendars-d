@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shrewsbury Town · Sieviešu FA kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20211114-shrewsbury-town-lye-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:SHREWSBURY | Sieviešu FA kauss | First round proper | 🏟️ | Ly
+ e Town 🇬🇧
+DESCRIPTION:Sieviešu FA kauss\nStadions: New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-shrewsbury-town-lye-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Shrewsbury Town 1-2 Lye Town
+DESCRIPTION:Sieviešu FA kauss
+LOCATION:New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-shrewsbury-town-wolverhampton-wanderers-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:SHREWSBURY | Sieviešu FA kauss | First round proper | 🏟️ | Wo
+ lverhampton Wanderers 🇬🇧
+DESCRIPTION:Sieviešu FA kauss\nStadions: Community Pitch\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-shrewsbury-town-wolverhampton-wanderers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Shrewsbury Town 2-8 Wolverhampton Wanderers
+DESCRIPTION:Sieviešu FA kauss
+LOCATION:Community Pitch\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-shrewsbury-town-northampton-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:SHREWSBURY | Sieviešu FA kauss | First round proper | 🏟️ | No
+ rthampton Town 🇬🇧
+DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Sieviešu FA kauss\nS
+ tadions: New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-shrewsbury-town-northampton-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241103T140000Z
+DTEND:20241103T154500Z
+SUMMARY:Shrewsbury Town 3-2 Northampton Town
+DESCRIPTION:Sieviešu FA kauss
+LOCATION:New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241124-shrewsbury-town-sheffield-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241124
+DTEND;VALUE=DATE:20241125
+SUMMARY:SHREWSBURY | Sieviešu FA kauss | Second round proper | 🏟️ | S
+ heffield 🇬🇧
+DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Sieviešu FA kauss\nS
+ tadions: New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241124-shrewsbury-town-sheffield@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241124T140000Z
+DTEND:20241124T154500Z
+SUMMARY:Shrewsbury Town 3-3 Sheffield
+DESCRIPTION:Sieviešu FA kauss\nShrewsbury Town won 4–2 on penalties.
+LOCATION:New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241208-wolverhampton-wanderers-shrewsbury-town-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241208
+DTEND;VALUE=DATE:20241209
+SUMMARY:SHREWSBURY | Sieviešu FA kauss | Third round proper | ✈️ | Wol
+ verhampton Wanderers 🇬🇧
+DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Sieviešu FA kauss\nS
+ tadions: New Bucks Head\, Telford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241208-wolverhampton-wanderers-shrewsbury-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241208T140000Z
+DTEND:20241208T154500Z
+SUMMARY:Wolverhampton Wanderers 14-0 Shrewsbury Town
+DESCRIPTION:Sieviešu FA kauss
+LOCATION:New Bucks Head\, Telford
+END:VEVENT
+END:VCALENDAR

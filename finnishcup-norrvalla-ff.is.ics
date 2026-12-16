@@ -7,8 +7,46 @@ X-WR-CALNAME:Norrvalla FF · Bikar Finnland
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:finnishcup-20240313-bk-48-2-norrvalla-ff-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240313
+DTEND;VALUE=DATE:20240314
+SUMMARY:NORRVALLA FF | Bikar Finnland | 1. umferð - Grup 9 | ✈️ | BK-4
+ 8/2 🇫🇮
+DESCRIPTION:Upphaf leiks: 20:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Veo Arena\, Vaasa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240313-bk-48-2-norrvalla-ff@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240313T190000Z
+DTEND:20240313T204500Z
+SUMMARY:BK-48/2 1-1 Norrvalla FF
+DESCRIPTION:Bikar Finnland\nNorrvalla FF won 3–2 on penalties.
+LOCATION:Veo Arena\, Vaasa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240318-virkia-norrvalla-ff-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240318
+DTEND;VALUE=DATE:20240319
+SUMMARY:NORRVALLA FF | Bikar Finnland | 2. umferð - Grup 7 | ✈️ | Virk
+ iä 🇫🇮
+DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Ilkka-Areena\, Kuortane
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240318-virkia-norrvalla-ff@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240318T180000Z
+DTEND:20240318T194500Z
+SUMMARY:Virkiä 3-1 Norrvalla FF
+DESCRIPTION:Bikar Finnland
+LOCATION:Ilkka-Areena\, Kuortane
+END:VEVENT
+BEGIN:VEVENT
 UID:finnishcup-20260306-norrvalla-ff-vifk-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
 SUMMARY:NORRVALLA FF | Bikar Finnland | Group 9 (Ostrobothnia\, South Ostro
@@ -18,7 +56,7 @@ DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260306-norrvalla-ff-vifk@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260306T160000Z
 DTEND:20260306T174500Z
 SUMMARY:Norrvalla FF 1-5 VIFK

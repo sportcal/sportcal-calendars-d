@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Msida Saint-Joseph · Pohár Malta
+X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
+  CC0 compilation)
+BEGIN:VEVENT
+UID:maltesecup-20231213-msida-saint-joseph-xag-ra-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231213
+DTEND;VALUE=DATE:20231214
+SUMMARY:MSIDA SAINT-JOSEPH | Pohár Malta | Predkolo | 🏟️ | Xagħra Un
+ ited 🇲🇹
+DESCRIPTION:Začiatok: 13:45 (Europe/Madrid) · Pohár Malta\nŠtadión: Ch
+ arles Abela Memorial Stadium\, Mosta
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20231213-msida-saint-joseph-xag-ra-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231213T124500Z
+DTEND:20231213T143000Z
+SUMMARY:Msida Saint-Joseph 5-1 Xagħra United
+DESCRIPTION:Pohár Malta
+LOCATION:Charles Abela Memorial Stadium\, Mosta
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20240113-msida-saint-joseph-mgarr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240113
+DTEND;VALUE=DATE:20240114
+SUMMARY:MSIDA SAINT-JOSEPH | Pohár Malta | Šestnásťfinále | 🏟️ | 
+ Mġarr United 🇲🇹
+DESCRIPTION:Začiatok: 16:30 (Europe/Madrid) · Pohár Malta\nŠtadión: Vi
+ ctor Tedesco Stadium\, Ħamrun
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20240113-msida-saint-joseph-mgarr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240113T153000Z
+DTEND:20240113T171500Z
+SUMMARY:Msida Saint-Joseph 1-3 Mġarr United
+DESCRIPTION:Pohár Malta
+LOCATION:Victor Tedesco Stadium\, Ħamrun
+END:VEVENT
+END:VCALENDAR

@@ -7,8 +7,178 @@ X-WR-CALNAME:Chengdu Rongcheng · FA Cup
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:chinesecup-20221116-chengdu-rongcheng-hebei-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221116
+DTEND;VALUE=DATE:20221117
+SUMMARY:CHENGDU RONGCHENG | FA Cup | Drugo kolo | 🏟️ | Hebei 🇨🇳
+DESCRIPTION:Početak: 08:30 (Europe/Madrid) · Kineski FA kup\nStadion: Shu
+ angliu Sports Centre\, Chengdu
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20221116-chengdu-rongcheng-hebei@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221116T073000Z
+DTEND:20221116T091500Z
+SUMMARY:Chengdu Rongcheng 3-0 Hebei
+DESCRIPTION:Kineski FA kup
+LOCATION:Shuangliu Sports Centre\, Chengdu
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20221219-chengdu-rongcheng-meizhou-hakka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221219
+DTEND;VALUE=DATE:20221220
+SUMMARY:CHENGDU RONGCHENG | FA Cup | Treće kolo | 🏟️ | Meizhou Hakka 
+ 🇨🇳
+DESCRIPTION:Početak: 08:30 (Europe/Madrid) · Kineski FA kup\nStadion: Shu
+ angliu Sports Centre\, Chengdu
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20221219-chengdu-rongcheng-meizhou-hakka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221219T073000Z
+DTEND:20221219T091500Z
+SUMMARY:Chengdu Rongcheng 3-0 Meizhou Hakka
+DESCRIPTION:Kineski FA kup
+LOCATION:Shuangliu Sports Centre\, Chengdu
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230105-shanghai-port-chengdu-rongcheng-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230105
+DTEND;VALUE=DATE:20230106
+SUMMARY:CHENGDU RONGCHENG | FA Cup | Četvrtfinala - Prva utakmica | ✈️
+  | Shanghai Port 🇨🇳
+DESCRIPTION:Početak: 07:00 (Europe/Madrid) · Kineski FA kup\nStadion: Suz
+ hou Sports Center\, Suzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230105-shanghai-port-chengdu-rongcheng@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230105T060000Z
+DTEND:20230105T074500Z
+SUMMARY:Shanghai Port 4-0 Chengdu Rongcheng
+DESCRIPTION:Kineski FA kup
+LOCATION:Suzhou Sports Center\, Suzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230108-chengdu-rongcheng-shanghai-port-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230108
+DTEND;VALUE=DATE:20230109
+SUMMARY:CHENGDU RONGCHENG | FA Cup | Četvrtfinala - Uzvratna utakmica | 
+ 🏟️ | Shanghai Port 🇨🇳
+DESCRIPTION:Početak: 09:30 (Europe/Madrid) · Kineski FA kup\nStadion: Suz
+ hou Olympic Sports Centre\, Suzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230108-chengdu-rongcheng-shanghai-port@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230108T083000Z
+DTEND:20230108T101500Z
+SUMMARY:Chengdu Rongcheng 0-4 Shanghai Port
+DESCRIPTION:Kineski FA kup
+LOCATION:Suzhou Olympic Sports Centre\, Suzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230623-chongqing-tonglianglong-chengdu-rongcheng-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230623
+DTEND;VALUE=DATE:20230624
+SUMMARY:CHENGDU RONGCHENG | FA Cup | Treće kolo | ✈️ | Chongqing Tongl
+ ianglong 🇨🇳
+DESCRIPTION:Početak: 13:30 (Europe/Madrid) · Kineski FA kup\nStadion: Ton
+ gliang Long Stadium\, Chongqing
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230623-chongqing-tonglianglong-chengdu-rongcheng@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230623T113000Z
+DTEND:20230623T131500Z
+SUMMARY:Chongqing Tonglianglong 0-0 Chengdu Rongcheng
+DESCRIPTION:Kineski FA kup\nChongqing Tonglianglong won 4–2 on penalties.
+LOCATION:Tongliang Long Stadium\, Chongqing
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20250521-guangxi-pingguo-chengdu-rongcheng-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250521
+DTEND;VALUE=DATE:20250522
+SUMMARY:CHENGDU RONGCHENG | FA Cup | Treće kolo | ✈️ | Guangxi Pingguo
+  🇨🇳
+DESCRIPTION:Početak: 13:30 (Europe/Madrid) · Kineski FA kup\nStadion: Pin
+ gguo Stadium\, Pingguo
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20250521-guangxi-pingguo-chengdu-rongcheng@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250521T113000Z
+DTEND:20250521T131500Z
+SUMMARY:Guangxi Pingguo 0-3 Chengdu Rongcheng
+DESCRIPTION:Kineski FA kup
+LOCATION:Pingguo Stadium\, Pingguo
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20250620-shandong-taishan-chengdu-rongcheng-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250620
+DTEND;VALUE=DATE:20250621
+SUMMARY:CHENGDU RONGCHENG | FA Cup | Četvrto kolo | ✈️ | Shandong Tais
+ han 🇨🇳
+DESCRIPTION:Početak: 13:35 (Europe/Madrid) · Kineski FA kup\nStadion: Jin
+ an Olympic Sports Center Stadium\, Jinan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20250620-shandong-taishan-chengdu-rongcheng@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250620T113500Z
+DTEND:20250620T132000Z
+SUMMARY:Shandong Taishan 1-3 Chengdu Rongcheng
+DESCRIPTION:Kineski FA kup
+LOCATION:Jinan Olympic Sports Center Stadium\, Jinan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20250723-qingdao-hainiu-chengdu-rongcheng-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250723
+DTEND;VALUE=DATE:20250724
+SUMMARY:CHENGDU RONGCHENG | FA Cup | Četvrtfinala | ✈️ | Qingdao Haini
+ u 🇨🇳
+DESCRIPTION:Početak: 13:35 (Europe/Madrid) · Kineski FA kup\nStadion: Qin
+ gdao Youth Football Stadium\, Qingdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20250723-qingdao-hainiu-chengdu-rongcheng@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250723T113500Z
+DTEND:20250723T132000Z
+SUMMARY:Qingdao Hainiu 1-2 Chengdu Rongcheng
+DESCRIPTION:Kineski FA kup
+LOCATION:Qingdao Youth Football Stadium\, Qingdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20250819-chengdu-rongcheng-henan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250819
+DTEND;VALUE=DATE:20250820
+SUMMARY:CHENGDU RONGCHENG | FA Cup | Polufinala | 🏟️ | Henan 🇨🇳
+DESCRIPTION:Početak: 13:35 (Europe/Madrid) · Kineski FA kup\nStadion: Pho
+ enix Hill Football Stadium\, Chengdu
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20250819-chengdu-rongcheng-henan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250819T113500Z
+DTEND:20250819T132000Z
+SUMMARY:Chengdu Rongcheng 0-0 Henan
+DESCRIPTION:Kineski FA kup\nHenan won 4–3 on penalties.
+LOCATION:Phoenix Hill Football Stadium\, Chengdu
+END:VEVENT
+BEGIN:VEVENT
 UID:chinesecup-20260620-shanghai-imair-a-chengdu-rongcheng-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260620
 DTEND;VALUE=DATE:20260621
 SUMMARY:CHENGDU RONGCHENG | FA Cup | Četvrto kolo | ✈️ | Shanghai Imai
@@ -18,7 +188,7 @@ DESCRIPTION:Početak: 13:30 (Europe/Madrid) · Kineski FA kup\nStadion: Yua
 END:VEVENT
 BEGIN:VEVENT
 UID:chinesecup-20260620-shanghai-imair-a-chengdu-rongcheng@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260620T113000Z
 DTEND:20260620T131500Z
 SUMMARY:Shanghai Imair (A) 0-4 Chengdu Rongcheng
@@ -27,7 +197,7 @@ LOCATION:Yuanshen Sports Centre Stadium\, Shanghai
 END:VEVENT
 BEGIN:VEVENT
 UID:chinesecup-20260721-yunnan-yukun-chengdu-rongcheng-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260721
 DTEND;VALUE=DATE:20260722
 SUMMARY:CHENGDU RONGCHENG | FA Cup | Peto kolo | ✈️ | Yunnan Yukun 🇨
@@ -37,7 +207,7 @@ DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Kineski FA kup\nStadion: Yux
 END:VEVENT
 BEGIN:VEVENT
 UID:chinesecup-20260721-yunnan-yukun-chengdu-rongcheng@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260721T120000Z
 DTEND:20260721T134500Z
 SUMMARY:Yunnan Yukun 3-3 Chengdu Rongcheng

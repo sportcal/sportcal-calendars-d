@@ -7,8 +7,568 @@ X-WR-CALNAME:Mladost Lučani · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Serbian Cup\, SuperLiga.
 X-SPORTCAL-COMBINED:serbiancup,superligars
 BEGIN:VEVENT
+UID:serbiancup-20110921-mladost-lucani-red-star-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:MLADOST | Srbský pohár | Šestnásťfinále | 🏟️ | Red Star 
+ 🇷🇸
+DESCRIPTION:Začiatok: 15:30 (Europe/Madrid) · Srbský pohár\nŠtadión: 
+ Stadion Mladost\, Lučani
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20110921-mladost-lucani-red-star@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110921T133000Z
+DTEND:20110921T151500Z
+SUMMARY:Mladost Lučani 1-2 Red Star
+DESCRIPTION:Srbský pohár
+LOCATION:Stadion Mladost\, Lučani
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20120926-mladost-lucani-novi-pazar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120926
+DTEND;VALUE=DATE:20120927
+SUMMARY:MLADOST | Srbský pohár | Šestnásťfinále | 🏟️ | Novi Paza
+ r 🇷🇸
+DESCRIPTION:Srbský pohár\nŠtadión: Stadion Mladost\, Lučani
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20120926-mladost-lucani-novi-pazar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120926
+DTEND;VALUE=DATE:20120927
+SUMMARY:Mladost Lučani 2-2 Novi Pazar
+DESCRIPTION:Srbský pohár\nNovi Pazar won 4–2 on penalties.
+LOCATION:Stadion Mladost\, Lučani
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20130925-mladost-lucani-ofk-beograd-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:MLADOST | Srbský pohár | Šestnásťfinále | 🏟️ | OFK Beogr
+ ad 🇷🇸
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Srbský pohár\nŠtadión: 
+ Stadion Mladost\, Lučani
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20130925-mladost-lucani-ofk-beograd@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130925T140000Z
+DTEND:20130925T154500Z
+SUMMARY:Mladost Lučani 0-0 OFK Beograd
+DESCRIPTION:Srbský pohár\nOFK Beograd won 4–3 on penalties.
+LOCATION:Stadion Mladost\, Lučani
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20140924-cukaricki-mladost-lucani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140924
+DTEND;VALUE=DATE:20140925
+SUMMARY:MLADOST | Srbský pohár | Šestnásťfinále | ✈️ | Čukaričk
+ i 🇷🇸
+DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Srbský pohár\nŠtadión: 
+ Stadion Čukarički\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20140924-cukaricki-mladost-lucani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140924T170000Z
+DTEND:20140924T184500Z
+SUMMARY:Čukarički 3-2 Mladost Lučani
+DESCRIPTION:Srbský pohár
+LOCATION:Stadion Čukarički\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20151028-bsk-borca-mladost-lucani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151028
+DTEND;VALUE=DATE:20151029
+SUMMARY:MLADOST | Srbský pohár | Šestnásťfinále | ✈️ | BSK Borča
+  🇷🇸
+DESCRIPTION:Začiatok: 13:00 (Europe/Madrid) · Srbský pohár\nŠtadión: 
+ Vizelj Park\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20151028-bsk-borca-mladost-lucani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151028T120000Z
+DTEND:20151028T134500Z
+SUMMARY:BSK Borča 3-1 Mladost Lučani
+DESCRIPTION:Srbský pohár
+LOCATION:Vizelj Park\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20160921-kolubara-mladost-lucani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:MLADOST | Srbský pohár | Šestnásťfinále | ✈️ | Kolubara 
+ 🇷🇸
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Srbský pohár\nŠtadión: 
+ Stadion FK Kolubara\, Lazarevac
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20160921-kolubara-mladost-lucani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T140000Z
+DTEND:20160921T154500Z
+SUMMARY:Kolubara 0-4 Mladost Lučani
+DESCRIPTION:Srbský pohár
+LOCATION:Stadion FK Kolubara\, Lazarevac
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20161026-mladost-lucani-rad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161026
+DTEND;VALUE=DATE:20161027
+SUMMARY:MLADOST | Srbský pohár | Osemfinále | 🏟️ | Rad 🇷🇸
+DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Srbský pohár\nŠtadión: 
+ Stadion FK Mladost\, Lučani
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20161026-mladost-lucani-rad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161026T150000Z
+DTEND:20161026T164500Z
+SUMMARY:Mladost Lučani 1-1 Rad
+DESCRIPTION:Srbský pohár\nMladost Lučani won 5–3 on penalties.
+LOCATION:Stadion FK Mladost\, Lučani
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20170405-red-star-belgrade-mladost-lucani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170405
+DTEND;VALUE=DATE:20170406
+SUMMARY:MLADOST | Srbský pohár | Štvrťfinále | ✈️ | Red Star Belgr
+ ade 🇷🇸
+DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Srbský pohár\nŠtadión: 
+ Stadion Rajko Mitić\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20170405-red-star-belgrade-mladost-lucani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170405T170000Z
+DTEND:20170405T184500Z
+SUMMARY:Red Star Belgrade 4-2 Mladost Lučani
+DESCRIPTION:Srbský pohár
+LOCATION:Stadion Rajko Mitić\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20170920-radnicki-beograd-mladost-lucani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:MLADOST | Srbský pohár | Šestnásťfinále | ✈️ | Radnički 
+ Beograd 🇷🇸
+DESCRIPTION:Srbský pohár\nŠtadión: Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20170920-radnicki-beograd-mladost-lucani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:Radnički Beograd 0-1 Mladost Lučani
+DESCRIPTION:Srbský pohár
+LOCATION:Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20171025-mladost-lucani-proleter-novi-sad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:MLADOST | Srbský pohár | Osemfinále | 🏟️ | Proleter Novi Sa
+ d 🇷🇸
+DESCRIPTION:Srbský pohár\nŠtadión: Lučani
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20171025-mladost-lucani-proleter-novi-sad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:Mladost Lučani 4-0 Proleter Novi Sad
+DESCRIPTION:Srbský pohár
+LOCATION:Lučani
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20180314-vojvodina-mladost-lucani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180314
+DTEND;VALUE=DATE:20180315
+SUMMARY:MLADOST | Srbský pohár | Štvrťfinále | ✈️ | Vojvodina 🇷
+ 🇸
+DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Srbský pohár\nŠtadión: 
+ Karađorđe Stadium\, Novi Sad
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20180314-vojvodina-mladost-lucani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180314T160000Z
+DTEND:20180314T174500Z
+SUMMARY:Vojvodina 0-1 Mladost Lučani
+DESCRIPTION:Srbský pohár
+LOCATION:Karađorđe Stadium\, Novi Sad
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20180418-macva-sabac-mladost-lucani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:MLADOST | Srbský pohár | First legs | ✈️ | Mačva Šabac 🇷
+ 🇸
+DESCRIPTION:Srbský pohár\nŠtadión: Gradski stadion Šabac\, Šabac
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20180418-macva-sabac-mladost-lucani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:Mačva Šabac 1-1 Mladost Lučani
+DESCRIPTION:Srbský pohár
+LOCATION:Gradski stadion Šabac\, Šabac
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20180509-mladost-lucani-macva-sabac-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180509
+DTEND;VALUE=DATE:20180510
+SUMMARY:MLADOST | Srbský pohár | Second legs | 🏟️ | Mačva Šabac 
+ 🇷🇸
+DESCRIPTION:Srbský pohár\nŠtadión: Mladost Stadium\, Lučani
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20180509-mladost-lucani-macva-sabac@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180509
+DTEND;VALUE=DATE:20180510
+SUMMARY:Mladost Lučani 4-0 Mačva Šabac
+DESCRIPTION:Srbský pohár
+LOCATION:Mladost Stadium\, Lučani
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20180523-mladost-lucani-partizan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180523
+DTEND;VALUE=DATE:20180524
+SUMMARY:MLADOST | Srbský pohár | Finále | 🏟️ | Partizan 🇷🇸
+DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Srbský pohár\nŠtadión: 
+ City Stadium\, Surdulica
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20180523-mladost-lucani-partizan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180523T170000Z
+DTEND:20180523T184500Z
+SUMMARY:Mladost Lučani 1-2 Partizan
+DESCRIPTION:Srbský pohár
+LOCATION:City Stadium\, Surdulica
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20180926-proleter-novi-sad-mladost-lucani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:MLADOST | Srbský pohár | Šestnásťfinále | ✈️ | Proleter N
+ ovi Sad 🇷🇸
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Srbský pohár\nŠtadión: 
+ Slana Bara\, Novi Sad
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20180926-proleter-novi-sad-mladost-lucani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180926T140000Z
+DTEND:20180926T154500Z
+SUMMARY:Proleter Novi Sad 1-1 Mladost Lučani
+DESCRIPTION:Srbský pohár\nMladost Lučani won 4–3 on penalties.
+LOCATION:Slana Bara\, Novi Sad
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20181024-cukaricki-mladost-lucani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181024
+DTEND;VALUE=DATE:20181025
+SUMMARY:MLADOST | Srbský pohár | Osemfinále | ✈️ | Čukarički 🇷
+ 🇸
+DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Srbský pohár\nŠtadión: 
+ Čukarički Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20181024-cukaricki-mladost-lucani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181024T150000Z
+DTEND:20181024T164500Z
+SUMMARY:Čukarički 1-4 Mladost Lučani
+DESCRIPTION:Srbský pohár
+LOCATION:Čukarički Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20190313-spartak-subotica-mladost-lucani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190313
+DTEND;VALUE=DATE:20190314
+SUMMARY:MLADOST | Srbský pohár | Štvrťfinále | ✈️ | Spartak Suboti
+ ca 🇷🇸
+DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Srbský pohár\nŠtadión: 
+ City Stadium\, Subotica
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20190313-spartak-subotica-mladost-lucani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190313T130000Z
+DTEND:20190313T144500Z
+SUMMARY:Spartak Subotica 1-2 Mladost Lučani
+DESCRIPTION:Srbský pohár
+LOCATION:City Stadium\, Subotica
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20190416-red-star-mladost-lucani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190416
+DTEND;VALUE=DATE:20190417
+SUMMARY:MLADOST | Srbský pohár | First legs | ✈️ | Red Star 🇷🇸
+DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Srbský pohár\nŠtadión: 
+ Rajko Mitić\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20190416-red-star-mladost-lucani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190416T150000Z
+DTEND:20190416T164500Z
+SUMMARY:Red Star 4-1 Mladost Lučani
+DESCRIPTION:Srbský pohár
+LOCATION:Rajko Mitić\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20190515-mladost-lucani-red-star-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190515
+DTEND;VALUE=DATE:20190516
+SUMMARY:MLADOST | Srbský pohár | Second legs | 🏟️ | Red Star 🇷
+ 🇸
+DESCRIPTION:Začiatok: 17:30 (Europe/Madrid) · Srbský pohár\nŠtadión: 
+ Mladost Stadium\, Lučani
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20190515-mladost-lucani-red-star@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190515T153000Z
+DTEND:20190515T171500Z
+SUMMARY:Mladost Lučani 0-0 Red Star
+DESCRIPTION:Srbský pohár
+LOCATION:Mladost Stadium\, Lučani
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20190925-bratstvo-1946-mladost-lucani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190925
+DTEND;VALUE=DATE:20190926
+SUMMARY:MLADOST | Srbský pohár | Šestnásťfinále | ✈️ | Bratstvo 1
+ 946 🇷🇸
+DESCRIPTION:Začiatok: 15:30 (Europe/Madrid) · Srbský pohár\nŠtadión: 
+ Prigrevica Stadion\, Prigrevica\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20190925-bratstvo-1946-mladost-lucani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190925T133000Z
+DTEND:20190925T151500Z
+SUMMARY:Bratstvo 1946 1-3 Mladost Lučani
+DESCRIPTION:Srbský pohár
+LOCATION:Prigrevica Stadion\, Prigrevica\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20191023-mladost-lucani-tsc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191023
+DTEND;VALUE=DATE:20191024
+SUMMARY:MLADOST | Srbský pohár | Osemfinále | 🏟️ | TSC 🇷🇸
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Srbský pohár\nŠtadión: 
+ Mladost Stadium\, Lučani\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20191023-mladost-lucani-tsc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191023T160000Z
+DTEND:20191023T174500Z
+SUMMARY:Mladost Lučani 1-1 TSC
+DESCRIPTION:Srbský pohár\nMladost Lučani won 5–4 on penalties.
+LOCATION:Mladost Stadium\, Lučani\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20200603-vojvodina-mladost-lucani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200603
+DTEND;VALUE=DATE:20200604
+SUMMARY:MLADOST | Srbský pohár | Štvrťfinále | ✈️ | Vojvodina 🇷
+ 🇸
+DESCRIPTION:Začiatok: 20:00 (Europe/Madrid) · Srbský pohár\nŠtadión: 
+ Karađorđe Stadium\, Novi Sad\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20200603-vojvodina-mladost-lucani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200603T180000Z
+DTEND:20200603T194500Z
+SUMMARY:Vojvodina 0-0 Mladost Lučani
+DESCRIPTION:Srbský pohár\nVojvodina won 5–4 on penalties.
+LOCATION:Karađorđe Stadium\, Novi Sad\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20201021-mladost-lucani-dinamo-vranje-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201021
+DTEND;VALUE=DATE:20201022
+SUMMARY:MLADOST | Srbský pohár | Šestnásťfinále | 🏟️ | Dinamo Vr
+ anje 🇷🇸
+DESCRIPTION:Začiatok: 14:30 (Europe/Madrid) · Srbský pohár\nŠtadión: 
+ FK Mladost Lučani Stadium\, Lučani\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20201021-mladost-lucani-dinamo-vranje@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201021T123000Z
+DTEND:20201021T141500Z
+SUMMARY:Mladost Lučani 3-0 Dinamo Vranje
+DESCRIPTION:Srbský pohár
+LOCATION:FK Mladost Lučani Stadium\, Lučani\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20201125-spartak-subotica-mladost-lucani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201125
+DTEND;VALUE=DATE:20201126
+SUMMARY:MLADOST | Srbský pohár | Osemfinále | ✈️ | Spartak Subotica 
+ 🇷🇸
+DESCRIPTION:Začiatok: 13:30 (Europe/Madrid) · Srbský pohár\nŠtadión: 
+ Subotica City Stadium\, Subotica\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20201125-spartak-subotica-mladost-lucani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201125T123000Z
+DTEND:20201125T141500Z
+SUMMARY:Spartak Subotica 1-1 Mladost Lučani
+DESCRIPTION:Srbský pohár\nSpartak Subotica won 5–3 on penalties.
+LOCATION:Subotica City Stadium\, Subotica\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20211027-mladost-lucani-kolubara-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211027
+DTEND;VALUE=DATE:20211028
+SUMMARY:MLADOST | Srbský pohár | Šestnásťfinále | 🏟️ | Kolubara 
+ 🇷🇸
+DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Srbský pohár\nŠtadión: 
+ Mladost Stadium (Lučani)\, Lučani\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20211027-mladost-lucani-kolubara@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211027T150000Z
+DTEND:20211027T164500Z
+SUMMARY:Mladost Lučani 2-3 Kolubara
+DESCRIPTION:Srbský pohár
+LOCATION:Mladost Stadium (Lučani)\, Lučani\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20221019-radnicki-beograd-mladost-lucani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:MLADOST | Srbský pohár | Šestnásťfinále | ✈️ | Radnički 
+ Beograd 🇷🇸
+DESCRIPTION:Začiatok: 14:30 (Europe/Madrid) · Srbský pohár\nŠtadión: 
+ Stadion kraj Studenjaka\, New Belgrade\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20221019-radnicki-beograd-mladost-lucani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221019T123000Z
+DTEND:20221019T141500Z
+SUMMARY:Radnički Beograd 2-1 Mladost Lučani
+DESCRIPTION:Srbský pohár
+LOCATION:Stadion kraj Studenjaka\, New Belgrade\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20231101-ofk-vrsac-mladost-lucani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:MLADOST | Srbský pohár | Šestnásťfinále | ✈️ | OFK Vršac
+  🇷🇸
+DESCRIPTION:Začiatok: 13:00 (Europe/Madrid) · Srbský pohár\nŠtadión: 
+ Gradski stadion Vršac\, Vršac
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20231101-ofk-vrsac-mladost-lucani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231101T120000Z
+DTEND:20231101T134500Z
+SUMMARY:OFK Vršac 3-1 Mladost Lučani
+DESCRIPTION:Srbský pohár
+LOCATION:Gradski stadion Vršac\, Vršac
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20241030-gfk-dubocica-mladost-lucani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:MLADOST | Srbský pohár | Šestnásťfinále | ✈️ | GFK Duboč
+ ica 🇷🇸
+DESCRIPTION:Začiatok: 13:00 (Europe/Madrid) · Srbský pohár\nŠtadión: 
+ Dubočica Stadium\, Leskovac
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20241030-gfk-dubocica-mladost-lucani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241030T120000Z
+DTEND:20241030T134500Z
+SUMMARY:GFK Dubočica 0-2 Mladost Lučani
+DESCRIPTION:Srbský pohár
+LOCATION:Dubočica Stadium\, Leskovac
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20241204-mladost-lucani-imt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+SUMMARY:MLADOST | Srbský pohár | Osemfinále | 🏟️ | IMT 🇷🇸
+DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Srbský pohár\nŠtadión: 
+ Mladost Stadium\, Lučani
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20241204-mladost-lucani-imt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241204T130000Z
+DTEND:20241204T144500Z
+SUMMARY:Mladost Lučani 1-2 IMT
+DESCRIPTION:Srbský pohár
+LOCATION:Mladost Stadium\, Lučani
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20251030-dubocica-mladost-lucani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251030
+DTEND;VALUE=DATE:20251031
+SUMMARY:MLADOST | Srbský pohár | Šestnásťfinále | ✈️ | Dubočica 
+ 🇷🇸
+DESCRIPTION:Začiatok: 13:00 (Europe/Madrid) · Srbský pohár\nŠtadión: 
+ Dubočica Stadium\, Leskovac
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20251030-dubocica-mladost-lucani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251030T120000Z
+DTEND:20251030T134500Z
+SUMMARY:Dubočica 1-1 Mladost Lučani
+DESCRIPTION:Srbský pohár\nDubočica won 4–2 on penalties.
+LOCATION:Dubočica Stadium\, Leskovac
+END:VEVENT
+BEGIN:VEVENT
 UID:superligars-20260719-radnik-surdulica-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260719
 DTEND;VALUE=DATE:20260720
 SUMMARY:MLADOST | SuperLiga | K1 | ✈️ | Radnik Surdulica 🇷🇸
@@ -17,7 +577,7 @@ DESCRIPTION:Srbská SuperLiga\nŠtadión: Surdulica City Stadium\, Surdulic
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260719-radnik-surdulica-mladost-lucani@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260719
 DTEND;VALUE=DATE:20260720
 SUMMARY:Radnik Surdulica 1-1 Mladost Lučani
@@ -26,7 +586,7 @@ LOCATION:Surdulica City Stadium\, Surdulica
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260726-mladost-lucani-novi-pazar-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:MLADOST | SuperLiga | K2 | 🏟️ | Novi Pazar 🇷🇸
@@ -34,7 +594,7 @@ DESCRIPTION:Srbská SuperLiga\nŠtadión: Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260726-mladost-lucani-novi-pazar@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:Mladost Lučani 0-0 Novi Pazar
@@ -43,7 +603,7 @@ LOCATION:Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260803-zeleznicar-pancevo-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260803
 DTEND;VALUE=DATE:20260804
 SUMMARY:MLADOST | SuperLiga | K3 | ✈️ | Železničar Pančevo 🇷🇸
@@ -51,7 +611,7 @@ DESCRIPTION:Srbská SuperLiga\nŠtadión: Stadion SC Mladost
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260803-zeleznicar-pancevo-mladost-lucani@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260803
 DTEND;VALUE=DATE:20260804
 SUMMARY:Železničar Pančevo 0-0 Mladost Lučani
@@ -60,7 +620,7 @@ LOCATION:Stadion SC Mladost
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260809-mladost-lucani-cukaricki-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:MLADOST | SuperLiga | K4 | 🏟️ | Čukarički 🇷🇸
@@ -68,7 +628,7 @@ DESCRIPTION:Srbská SuperLiga\nŠtadión: Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260809-mladost-lucani-cukaricki@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:Mladost Lučani 2-2 Čukarički
@@ -77,7 +637,7 @@ LOCATION:Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260816-zemun-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:MLADOST | SuperLiga | K5 | ✈️ | Zemun 🇷🇸
@@ -85,7 +645,7 @@ DESCRIPTION:Srbská SuperLiga\nŠtadión: Stadium Dragan Džajić\, Ub
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260816-zemun-mladost-lucani@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:Zemun 0-1 Mladost Lučani
@@ -94,7 +654,7 @@ LOCATION:Stadium Dragan Džajić\, Ub
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260823-mladost-lucani-partizan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:MLADOST | SuperLiga | K6 | 🏟️ | Partizan 🇷🇸
@@ -102,7 +662,7 @@ DESCRIPTION:Srbská SuperLiga\nŠtadión: Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260823-mladost-lucani-partizan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:Mladost Lučani 3-1 Partizan
@@ -111,7 +671,7 @@ LOCATION:Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260830-imt-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:MLADOST | SuperLiga | K7 | ✈️ | IMT 🇷🇸
@@ -119,7 +679,7 @@ DESCRIPTION:Srbská SuperLiga\nŠtadión: Lagator Stadium\, Loznica
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260830-imt-mladost-lucani@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:IMT 2-0 Mladost Lučani
@@ -128,7 +688,7 @@ LOCATION:Lagator Stadium\, Loznica
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260905-mladost-lucani-radnicki-nis-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:MLADOST | SuperLiga | K8 | 🏟️ | Radnički Niš 🇷🇸
@@ -136,7 +696,7 @@ DESCRIPTION:Srbská SuperLiga\nŠtadión: Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260905-mladost-lucani-radnicki-nis@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Mladost Lučani 1-0 Radnički Niš
@@ -145,7 +705,7 @@ LOCATION:Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260912-radnicki-1923-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:MLADOST | SuperLiga | K9 | ✈️ | Radnički 1923 🇷🇸
@@ -153,7 +713,7 @@ DESCRIPTION:Srbská SuperLiga\nŠtadión: Čika Dača Stadium\, Kragujevac
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260912-radnicki-1923-mladost-lucani@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Radnički 1923 5-0 Mladost Lučani
@@ -162,7 +722,7 @@ LOCATION:Čika Dača Stadium\, Kragujevac
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260920-macva-sabac-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:MLADOST | SuperLiga | K10 | ✈️ | Mačva Šabac 🇷🇸
@@ -170,7 +730,7 @@ DESCRIPTION:Srbská SuperLiga\nŠtadión: FK Mačva Stadium\, Šabac
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260920-macva-sabac-mladost-lucani@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Mačva Šabac 1-2 Mladost Lučani
@@ -179,7 +739,7 @@ LOCATION:FK Mačva Stadium\, Šabac
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261012-mladost-lucani-ofk-beograd-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:MLADOST | SuperLiga | K11 | 🏟️ | OFK Beograd 🇷🇸
@@ -187,7 +747,7 @@ DESCRIPTION:Srbská SuperLiga\nŠtadión: Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261012-mladost-lucani-ofk-beograd@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:Mladost Lučani 0-0 OFK Beograd
@@ -196,7 +756,7 @@ LOCATION:Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261018-red-star-belgrade-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:MLADOST | SuperLiga | K12 | ✈️ | Red Star Belgrade 🇷🇸
@@ -204,7 +764,7 @@ DESCRIPTION:Srbská SuperLiga\nŠtadión: Rajko Mitić Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261018-red-star-belgrade-mladost-lucani@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Red Star Belgrade 5-1 Mladost Lučani
@@ -213,7 +773,7 @@ LOCATION:Rajko Mitić Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261024-mladost-lucani-vojvodina-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:MLADOST | SuperLiga | K13 | 🏟️ | Vojvodina 🇷🇸
@@ -221,7 +781,7 @@ DESCRIPTION:Srbská SuperLiga\nŠtadión: Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261024-mladost-lucani-vojvodina@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Mladost Lučani 1-1 Vojvodina
@@ -230,7 +790,7 @@ LOCATION:Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:serbiancup-20261028-teleoptik-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:MLADOST | Srbský pohár | Šestnásťfinále | ✈️ | Teleoptik 
@@ -240,7 +800,7 @@ DESCRIPTION:Začiatok: 13:00 (Europe/Madrid) · Srbský pohár\nŠtadión:
 END:VEVENT
 BEGIN:VEVENT
 UID:serbiancup-20261028-teleoptik-mladost-lucani@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T120000Z
 DTEND:20261028T134500Z
 SUMMARY:Teleoptik 1-1 Mladost Lučani
@@ -249,7 +809,7 @@ LOCATION:SC Teleoptik\, Zemun
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261102-mladost-lucani-radnik-surdulica-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:MLADOST | SuperLiga | K14 | 🏟️ | Radnik Surdulica 🇷🇸
@@ -257,7 +817,7 @@ DESCRIPTION:Srbská SuperLiga\nŠtadión: Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261102-mladost-lucani-radnik-surdulica@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:Mladost Lučani 0-1 Radnik Surdulica
@@ -266,7 +826,7 @@ LOCATION:Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261108-novi-pazar-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:MLADOST | SuperLiga | K15 | ✈️ | Novi Pazar 🇷🇸
@@ -274,7 +834,7 @@ DESCRIPTION:Srbská SuperLiga\nŠtadión: Novi Pazar City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261108-novi-pazar-mladost-lucani@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Novi Pazar 2-0 Mladost Lučani
@@ -283,7 +843,7 @@ LOCATION:Novi Pazar City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261121-mladost-lucani-zeleznicar-pancevo-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:MLADOST | SuperLiga | K16 | 🏟️ | Železničar Pančevo 🇷
@@ -292,7 +852,7 @@ DESCRIPTION:Srbská SuperLiga\nŠtadión: Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261121-mladost-lucani-zeleznicar-pancevo@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Mladost Lučani 0-4 Železničar Pančevo
@@ -301,7 +861,7 @@ LOCATION:Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261128-cukaricki-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:MLADOST | SuperLiga | K17 | ✈️ | Čukarički 🇷🇸
@@ -309,7 +869,7 @@ DESCRIPTION:Srbská SuperLiga\nŠtadión: Čukarički Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261128-cukaricki-mladost-lucani@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Čukarički 3-1 Mladost Lučani
@@ -318,7 +878,7 @@ LOCATION:Čukarički Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261206-mladost-lucani-zemun-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:MLADOST | SuperLiga | K18 | 🏟️ | Zemun 🇷🇸
@@ -326,7 +886,7 @@ DESCRIPTION:Srbská SuperLiga\nŠtadión: Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261206-mladost-lucani-zemun@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Mladost Lučani 0-2 Zemun
@@ -335,7 +895,7 @@ LOCATION:Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270206-partizan-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:MLADOST | SuperLiga | K19 | ✈️ | Partizan 🇷🇸
@@ -343,7 +903,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Srbská SuperLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270206-partizan-mladost-lucani@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Partizan - Mladost Lučani · TBD
@@ -353,7 +913,7 @@ LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270213-mladost-lucani-imt-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:MLADOST | SuperLiga | K20 | 🏟️ | IMT 🇷🇸
@@ -361,7 +921,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Srbská SuperLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270213-mladost-lucani-imt@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Mladost Lučani - IMT · TBD
@@ -371,7 +931,7 @@ LOCATION:Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270220-radnicki-nis-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:MLADOST | SuperLiga | K21 | ✈️ | Radnički Niš 🇷🇸
@@ -379,7 +939,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Srbská SuperLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270220-radnicki-nis-mladost-lucani@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Radnički Niš - Mladost Lučani · TBD
@@ -389,7 +949,7 @@ LOCATION:Čair Stadium\, Niš
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270227-mladost-lucani-radnicki-1923-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:MLADOST | SuperLiga | K22 | 🏟️ | Radnički 1923 🇷🇸
@@ -397,7 +957,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Srbská SuperLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270227-mladost-lucani-radnicki-1923@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Mladost Lučani - Radnički 1923 · TBD
@@ -407,7 +967,7 @@ LOCATION:Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270307-mladost-lucani-macva-sabac-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:MLADOST | SuperLiga | K23 | 🏟️ | Mačva Šabac 🇷🇸
@@ -415,7 +975,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Srbská SuperLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270307-mladost-lucani-macva-sabac@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Mladost Lučani - Mačva Šabac · TBD
@@ -425,7 +985,7 @@ LOCATION:Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270313-ofk-beograd-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:MLADOST | SuperLiga | K24 | ✈️ | OFK Beograd 🇷🇸
@@ -433,7 +993,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Srbská SuperLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270313-ofk-beograd-mladost-lucani@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:OFK Beograd - Mladost Lučani · TBD
@@ -443,7 +1003,7 @@ LOCATION:Omladinski stadion\, Karaburma
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270320-mladost-lucani-red-star-belgrade-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:MLADOST | SuperLiga | K25 | 🏟️ | Red Star Belgrade 🇷🇸
@@ -451,7 +1011,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Srbská SuperLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270320-mladost-lucani-red-star-belgrade@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Mladost Lučani - Red Star Belgrade · TBD
@@ -461,7 +1021,7 @@ LOCATION:Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270403-vojvodina-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:MLADOST | SuperLiga | K26 | ✈️ | Vojvodina 🇷🇸
@@ -469,7 +1029,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Srbská SuperLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270403-vojvodina-mladost-lucani@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Vojvodina - Mladost Lučani · TBD

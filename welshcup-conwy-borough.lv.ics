@@ -7,8 +7,166 @@ X-WR-CALNAME:Conwy Borough · Wales kauss
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:welshcup-20160930-conwy-borough-caernarfon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160930
+DTEND;VALUE=DATE:20161001
+SUMMARY:CONWY BOROUGH | Wales kauss | Pirmā kārta | 🏟️ | Caernarfon 
+ Town 🇬🇧
+DESCRIPTION:Wales kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20160930-conwy-borough-caernarfon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160930
+DTEND;VALUE=DATE:20161001
+SUMMARY:Conwy Borough 1-5 Caernarfon Town
+DESCRIPTION:Wales kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20181020-conwy-borough-rhyl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181020
+DTEND;VALUE=DATE:20181021
+SUMMARY:CONWY BOROUGH | Wales kauss | Pirmā kārta | 🏟️ | Rhyl 🇬
+ 🇧
+DESCRIPTION:Wales kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20181020-conwy-borough-rhyl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181020
+DTEND;VALUE=DATE:20181021
+SUMMARY:Conwy Borough 1-2 Rhyl
+DESCRIPTION:Wales kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210904-conwy-borough-cefn-albion-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210904
+DTEND;VALUE=DATE:20210905
+SUMMARY:CONWY BOROUGH | Wales kauss | Northern | 🏟️ | Cefn Albion 🇬
+ 🇧
+DESCRIPTION:Wales kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210904-conwy-borough-cefn-albion@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210904
+DTEND;VALUE=DATE:20210905
+SUMMARY:Conwy Borough 3-2 Cefn Albion
+DESCRIPTION:Wales kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210924-conwy-borough-the-new-saints-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210924
+DTEND;VALUE=DATE:20210925
+SUMMARY:CONWY BOROUGH | Wales kauss | Trešā kārta | 🏟️ | The New Sa
+ ints 🇬🇧
+DESCRIPTION:Wales kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210924-conwy-borough-the-new-saints@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210924
+DTEND;VALUE=DATE:20210925
+SUMMARY:Conwy Borough 0-1 The New Saints
+DESCRIPTION:Wales kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20220916-conwy-borough-kinmel-bay-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220916
+DTEND;VALUE=DATE:20220917
+SUMMARY:CONWY BOROUGH | Wales kauss | North | 🏟️ | Kinmel Bay 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Wales kauss\nStadions
+ : Y Morfa Stadium\, Conwy
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20220916-conwy-borough-kinmel-bay@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220916T184500Z
+DTEND:20220916T203000Z
+SUMMARY:Conwy Borough 3-2 Kinmel Bay
+DESCRIPTION:Wales kauss
+LOCATION:Y Morfa Stadium\, Conwy
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20221008-y-felinheli-conwy-borough-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221008
+DTEND;VALUE=DATE:20221009
+SUMMARY:CONWY BOROUGH | Wales kauss | South | ✈️ | Y Felinheli 🇬🇧
+DESCRIPTION:Spēles sākums: 15:30 (Europe/Madrid) · Wales kauss\nStadions
+ : Cae Seilo\, Y Felinheli
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20221008-y-felinheli-conwy-borough@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221008T133000Z
+DTEND:20221008T151500Z
+SUMMARY:Y Felinheli 1-4 Conwy Borough
+DESCRIPTION:Wales kauss
+LOCATION:Cae Seilo\, Y Felinheli
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20221112-conwy-borough-penybont-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221112
+DTEND;VALUE=DATE:20221113
+SUMMARY:CONWY BOROUGH | Wales kauss | Trešā kārta | 🏟️ | Penybont 
+ 🇬🇧
+DESCRIPTION:Spēles sākums: 15:30 (Europe/Madrid) · Wales kauss\nStadions
+ : Y Morfa Stadium\, Conwy
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20221112-conwy-borough-penybont@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221112T143000Z
+DTEND:20221112T161500Z
+SUMMARY:Conwy Borough 0-3 Penybont
+DESCRIPTION:Wales kauss
+LOCATION:Y Morfa Stadium\, Conwy
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230819-conwy-borough-talysarn-celts-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230819
+DTEND;VALUE=DATE:20230820
+SUMMARY:CONWY BOROUGH | Wales kauss | North West | 🏟️ | Talysarn Celts
+  🇬🇧
+DESCRIPTION:Wales kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230819-conwy-borough-talysarn-celts@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230819
+DTEND;VALUE=DATE:20230820
+SUMMARY:Conwy Borough 2-1 Talysarn Celts
+DESCRIPTION:Wales kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230916-llanrwst-united-conwy-borough-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230916
+DTEND;VALUE=DATE:20230917
+SUMMARY:CONWY BOROUGH | Wales kauss | North West | ✈️ | Llanrwst United
+  🇬🇧
+DESCRIPTION:Wales kauss\nStadions: Gwydir ParkLlanrwst
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230916-llanrwst-united-conwy-borough@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230916
+DTEND;VALUE=DATE:20230917
+SUMMARY:Llanrwst United 1-1 Conwy Borough
+DESCRIPTION:Wales kauss\nLlanrwst United won 4–3 on penalties.
+LOCATION:Gwydir ParkLlanrwst
+END:VEVENT
+BEGIN:VEVENT
 UID:welshcup-20260725-berriew-conwy-borough-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:CONWY BOROUGH | Wales kauss | Pirmā kvalifikācijas kārta | ✈
@@ -18,7 +176,7 @@ DESCRIPTION:Wales kauss\nStadions: Haydn Williams Recreation Field\, Berrie
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260725-berriew-conwy-borough@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Berriew 0-1 Conwy Borough
@@ -27,7 +185,7 @@ LOCATION:Haydn Williams Recreation Field\, Berriew
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260822-holyhead-town-conwy-borough-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:CONWY BOROUGH | Wales kauss | Otrā kvalifikācijas kārta | ✈️
@@ -36,7 +194,7 @@ DESCRIPTION:Wales kauss
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260822-holyhead-town-conwy-borough@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Holyhead Town 1-1 Conwy Borough
@@ -44,7 +202,7 @@ DESCRIPTION:Wales kauss\nPēc papildlaika.
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260919-llannefydd-conwy-borough-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:CONWY BOROUGH | Wales kauss | Pirmā kārta | ✈️ | Llannefydd 
@@ -53,7 +211,7 @@ DESCRIPTION:Wales kauss\nStadions: Cae Llannefydd
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260919-llannefydd-conwy-borough@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Llannefydd 3-2 Conwy Borough

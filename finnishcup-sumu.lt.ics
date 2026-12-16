@@ -7,8 +7,64 @@ X-WR-CALNAME:SUMU · Suomija taurė
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:finnishcup-20160116-sumu-ppj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160116
+DTEND;VALUE=DATE:20160117
+SUMMARY:SUMU | Suomija taurė | Antrasis etapas | 🏟️ | PPJ 🇫🇮
+DESCRIPTION:Rungtynių pradžia: 16:15 (Europe/Madrid) · Suomija taurė\nS
+ tadionas: Tali halli\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160116-sumu-ppj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160116T151500Z
+DTEND:20160116T170000Z
+SUMMARY:SUMU 0-1 PPJ
+DESCRIPTION:Suomija taurė
+LOCATION:Tali halli\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240302-ponnistus-peruskallio-sumu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240302
+DTEND;VALUE=DATE:20240303
+SUMMARY:SUMU | Suomija taurė | Ronda 0 - Grup 1 | ✈️ | Ponnistus/Perus
+ kallio 🇫🇮
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Suomija taurė\nS
+ tadionas: Töölö PK 1\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240302-ponnistus-peruskallio-sumu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240302T170000Z
+DTEND:20240302T184500Z
+SUMMARY:Ponnistus/Peruskallio 0-5 SUMU
+DESCRIPTION:Suomija taurė
+LOCATION:Töölö PK 1\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240324-sumu-gnistan-m35-35-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240324
+DTEND;VALUE=DATE:20240325
+SUMMARY:SUMU | Suomija taurė | Etapas 1 - Grup 1 | 🏟️ | Gnistan/M35 (
+ +35) 🇫🇮
+DESCRIPTION:Rungtynių pradžia: 19:00 (Europe/Madrid) · Suomija taurė\nS
+ tadionas: Oulunkylä 1\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240324-sumu-gnistan-m35-35@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240324T180000Z
+DTEND:20240324T194500Z
+SUMMARY:SUMU 1-7 Gnistan/M35 (+35)
+DESCRIPTION:Suomija taurė
+LOCATION:Oulunkylä 1\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
 UID:finnishcup-20260320-pita-ii-sumu-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:SUMU | Suomija taurė | Group 1 (Capital region) | ✈️ | PiTa/II
@@ -18,7 +74,7 @@ DESCRIPTION:Rungtynių pradžia: 19:00 (Europe/Madrid) · Suomija taurė\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260320-pita-ii-sumu@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260320T180000Z
 DTEND:20260320T194500Z
 SUMMARY:PiTa/II 1-5 SUMU
@@ -27,7 +83,7 @@ LOCATION:Töölö PK 3 TN\, Helsinki
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260328-sumu-sumu-sob-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260328
 DTEND;VALUE=DATE:20260329
 SUMMARY:SUMU | Suomija taurė | Etapas 2 - Grup 1 | 🏟️ | SUMU/sob 🇫
@@ -37,7 +93,7 @@ DESCRIPTION:Rungtynių pradžia: 14:00 (Europe/Madrid) · Suomija taurė\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260328-sumu-sumu-sob@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260328T130000Z
 DTEND:20260328T144500Z
 SUMMARY:SUMU 0-4 SUMU/sob

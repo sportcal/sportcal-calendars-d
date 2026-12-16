@@ -4,12 +4,253 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Antwerp · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Belgian Cup\, Champions\, Europa Leagu
- e\, Belgian Pro League.
-X-SPORTCAL-COMBINED:bekervanbelgie,champions,europa,proleaguebe
+X-WR-CALDESC:Totes les competicions: Belgian Cup\, Belgian Super Cup\, Cham
+ pions\, Europa League\, Belgian Pro League.
+X-SPORTCAL-COMBINED:bekervanbelgie,belgiansupercup,champions,europa,proleag
+ uebe
+BEGIN:VEVENT
+UID:bekervanbelgie-20110920-kortrijk-antwerp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110920
+DTEND;VALUE=DATE:20110921
+SUMMARY:ANTWERP | Belgijski pokal | 6. krog | ✈️ | Kortrijk 🇧🇪
+DESCRIPTION:Začetek: 20:30 (Europe/Madrid) · Belgijski pokal\nStadion: Gu
+ ldensporen Stadion\, Kortrijk
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110920-kortrijk-antwerp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110920T183000Z
+DTEND:20110920T201500Z
+SUMMARY:Kortrijk 1-1 Antwerp
+DESCRIPTION:Belgijski pokal\nKortrijk won 6–5 on penalties.
+LOCATION:Guldensporen Stadion\, Kortrijk
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-antwerp-seraing-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:ANTWERP | Belgijski pokal | Peti krog | 🏟️ | Seraing United 
+ 🇧🇪
+DESCRIPTION:Belgijski pokal\nStadion: Bosuilstadion\, Deurne
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-antwerp-seraing-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:Antwerp 2-1 Seraing United
+DESCRIPTION:Belgijski pokal
+LOCATION:Bosuilstadion\, Deurne
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150923-kv-oostende-antwerp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150923
+DTEND;VALUE=DATE:20150924
+SUMMARY:ANTWERP | Belgijski pokal | 6th Round | ✈️ | KV Oostende 🇧
+ 🇪
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Belgijski pokal\nStadion: Al
+ bertpark\, Ostend
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150923-kv-oostende-antwerp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150923T184500Z
+DTEND:20150923T203000Z
+SUMMARY:KV Oostende 0-2 Antwerp
+DESCRIPTION:Belgijski pokal
+LOCATION:Albertpark\, Ostend
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20151202-westerlo-antwerp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151202
+DTEND;VALUE=DATE:20151203
+SUMMARY:ANTWERP | Belgijski pokal | 7th Round | ✈️ | Westerlo 🇧🇪
+DESCRIPTION:Začetek: 20:30 (Europe/Madrid) · Belgijski pokal\nStadion: He
+ t Kuipje\, Westerlo
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20151202-westerlo-antwerp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151202T193000Z
+DTEND:20151202T211500Z
+SUMMARY:Westerlo 1-1 Antwerp
+DESCRIPTION:Belgijski pokal\nWesterlo won 5–4 on penalties.
+LOCATION:Het Kuipje\, Westerlo
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20160921-antwerp-oostende-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:ANTWERP | Belgijski pokal | Šesti krog | 🏟️ | Oostende 🇧
+ 🇪
+DESCRIPTION:Začetek: 20:30 (Europe/Madrid) · Belgijski pokal\nStadion: Bo
+ suilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20160921-antwerp-oostende@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T183000Z
+DTEND:20160921T201500Z
+SUMMARY:Antwerp 0-2 Oostende
+DESCRIPTION:Belgijski pokal
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20170919-antwerp-lierse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:ANTWERP | Belgijski pokal | Šesti krog | 🏟️ | Lierse 🇧🇪
+DESCRIPTION:Začetek: 20:30 (Europe/Madrid) · Belgijski pokal\nStadion: Bo
+ suilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20170919-antwerp-lierse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170919T183000Z
+DTEND:20170919T201500Z
+SUMMARY:Antwerp 2-0 Lierse
+DESCRIPTION:Belgijski pokal
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20171129-kortrijk-antwerp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171129
+DTEND;VALUE=DATE:20171130
+SUMMARY:ANTWERP | Belgijski pokal | Sedmi krog | ✈️ | Kortrijk 🇧🇪
+DESCRIPTION:Začetek: 20:00 (Europe/Madrid) · Belgijski pokal\nStadion: Gu
+ ldensporen Stadion\, Kortrijk
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20171129-kortrijk-antwerp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171129T190000Z
+DTEND:20171129T204500Z
+SUMMARY:Kortrijk 4-2 Antwerp
+DESCRIPTION:Belgijski pokal
+LOCATION:Guldensporen Stadion\, Kortrijk
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190926-antwerp-lokeren-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190926
+DTEND;VALUE=DATE:20190927
+SUMMARY:ANTWERP | Belgijski pokal | Šesti krog | 🏟️ | Lokeren 🇧
+ 🇪
+DESCRIPTION:Začetek: 20:30 (Europe/Madrid) · Belgijski pokal\nStadion: Bo
+ suilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190926-antwerp-lokeren@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190926T183000Z
+DTEND:20190926T201500Z
+SUMMARY:Antwerp 4-2 Lokeren
+DESCRIPTION:Belgijski pokal
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20191203-antwerp-genk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191203
+DTEND;VALUE=DATE:20191204
+SUMMARY:ANTWERP | Belgijski pokal | Sedmi krog | 🏟️ | Genk 🇧🇪
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Belgijski pokal\nStadion: Bo
+ suilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20191203-antwerp-genk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191203T194500Z
+DTEND:20191203T213000Z
+SUMMARY:Antwerp 3-3 Genk
+DESCRIPTION:Belgijski pokal\nAntwerp won 4–3 on penalties.
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20191218-standard-liege-antwerp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191218
+DTEND;VALUE=DATE:20191219
+SUMMARY:ANTWERP | Belgijski pokal | Četrtfinala | ✈️ | Standard Liège
+  🇧🇪
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Belgijski pokal\nStadion: St
+ ade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20191218-standard-liege-antwerp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191218T194500Z
+DTEND:20191218T213000Z
+SUMMARY:Standard Liège 1-3 Antwerp
+DESCRIPTION:Belgijski pokal
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20200123-antwerp-kortrijk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200123
+DTEND;VALUE=DATE:20200124
+SUMMARY:ANTWERP | Belgijski pokal | First Legs | 🏟️ | Kortrijk 🇧
+ 🇪
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Belgijski pokal\nStadion: Bo
+ suilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20200123-antwerp-kortrijk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200123T194500Z
+DTEND:20200123T213000Z
+SUMMARY:Antwerp 1-1 Kortrijk
+DESCRIPTION:Belgijski pokal
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20200206-kortrijk-antwerp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200206
+DTEND;VALUE=DATE:20200207
+SUMMARY:ANTWERP | Belgijski pokal | Second Legs | ✈️ | Kortrijk 🇧
+ 🇪
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Belgijski pokal\nStadion: Gu
+ ldensporen Stadion\, Kortrijk
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20200206-kortrijk-antwerp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200206T194500Z
+DTEND:20200206T213000Z
+SUMMARY:Kortrijk 0-1 Antwerp
+DESCRIPTION:Belgijski pokal
+LOCATION:Guldensporen Stadion\, Kortrijk
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20200801-club-brugge-antwerp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200801
+DTEND;VALUE=DATE:20200802
+SUMMARY:ANTWERP | Belgijski pokal | Finale | ✈️ | Club Brugge 🇧🇪
+DESCRIPTION:Začetek: 20:30 (Europe/Madrid) · Belgijski pokal\nStadion: Ki
+ ng Baudouin Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20200801-club-brugge-antwerp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200801T183000Z
+DTEND:20200801T201500Z
+SUMMARY:Club Brugge 0-1 Antwerp
+DESCRIPTION:Belgijski pokal
+LOCATION:King Baudouin Stadium\, Brussels
+END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201022-ludogorets-razgrad-antwerp-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201022
 DTEND;VALUE=DATE:20201023
 SUMMARY:ANTWERP | Evropska liga | K1 | ✈️ | Ludogorets Razgrad
@@ -17,7 +258,7 @@ DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Evropska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201022-ludogorets-razgrad-antwerp@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201022T190000Z
 DTEND:20201022T204500Z
 SUMMARY:Ludogorets Razgrad 1-2 Antwerp
@@ -25,7 +266,7 @@ DESCRIPTION:Evropska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201029-antwerp-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201029
 DTEND;VALUE=DATE:20201030
 SUMMARY:ANTWERP | Evropska liga | K2 | 🏟️ | Tottenham Hotspur
@@ -33,7 +274,7 @@ DESCRIPTION:Začetek: 18:55 (Europe/Madrid) · Evropska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201029-antwerp-tottenham-hotspur@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201029T175500Z
 DTEND:20201029T194000Z
 SUMMARY:Antwerp 1-0 Tottenham Hotspur
@@ -41,7 +282,7 @@ DESCRIPTION:Evropska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201105-antwerp-lask-linz-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201105
 DTEND;VALUE=DATE:20201106
 SUMMARY:ANTWERP | Evropska liga | K3 | 🏟️ | LASK Linz 🇦🇹
@@ -49,7 +290,7 @@ DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Evropska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201105-antwerp-lask-linz@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201105T200000Z
 DTEND:20201105T214500Z
 SUMMARY:Antwerp 0-1 LASK Linz
@@ -57,7 +298,7 @@ DESCRIPTION:Evropska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201126-lask-linz-antwerp-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201126
 DTEND;VALUE=DATE:20201127
 SUMMARY:ANTWERP | Evropska liga | K4 | ✈️ | LASK Linz 🇦🇹
@@ -65,7 +306,7 @@ DESCRIPTION:Začetek: 18:55 (Europe/Madrid) · Evropska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201126-lask-linz-antwerp@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201126T175500Z
 DTEND:20201126T194000Z
 SUMMARY:LASK Linz 0-2 Antwerp
@@ -73,7 +314,7 @@ DESCRIPTION:Evropska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201203-antwerp-ludogorets-razgrad-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201203
 DTEND;VALUE=DATE:20201204
 SUMMARY:ANTWERP | Evropska liga | K5 | 🏟️ | Ludogorets Razgrad
@@ -81,7 +322,7 @@ DESCRIPTION:Začetek: 18:55 (Europe/Madrid) · Evropska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201203-antwerp-ludogorets-razgrad@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201203T175500Z
 DTEND:20201203T194000Z
 SUMMARY:Antwerp 3-1 Ludogorets Razgrad
@@ -89,7 +330,7 @@ DESCRIPTION:Evropska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201210-tottenham-hotspur-antwerp-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201210
 DTEND;VALUE=DATE:20201211
 SUMMARY:ANTWERP | Evropska liga | K6 | ✈️ | Tottenham Hotspur
@@ -97,15 +338,53 @@ DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Evropska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201210-tottenham-hotspur-antwerp@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201210T200000Z
 DTEND:20201210T214500Z
 SUMMARY:Tottenham Hotspur 2-0 Antwerp
 DESCRIPTION:Evropska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20210202-antwerp-raal-la-louviere-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210202
+DTEND;VALUE=DATE:20210203
+SUMMARY:ANTWERP | Belgijski pokal | Šesti krog | 🏟️ | RAAL La Louviè
+ re 🇧🇪
+DESCRIPTION:Začetek: 18:00 (Europe/Madrid) · Belgijski pokal\nStadion: Bo
+ suilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20210202-antwerp-raal-la-louviere@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210202T170000Z
+DTEND:20210202T184500Z
+SUMMARY:Antwerp 2-1 RAAL La Louvière
+DESCRIPTION:Belgijski pokal
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20210210-club-brugge-antwerp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210210
+DTEND;VALUE=DATE:20210211
+SUMMARY:ANTWERP | Belgijski pokal | Sedmi krog | ✈️ | Club Brugge 🇧
+ 🇪
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Belgijski pokal\nStadion: Ja
+ n Breydel Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20210210-club-brugge-antwerp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210210T194500Z
+DTEND:20210210T213000Z
+SUMMARY:Club Brugge 3-1 Antwerp
+DESCRIPTION:Belgijski pokal
+LOCATION:Jan Breydel Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20210218-antwerp-rangers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210218
 DTEND;VALUE=DATE:20210219
 SUMMARY:ANTWERP | Evropska liga | Šestnajstina finala | 🏟️ | Rangers
@@ -113,7 +392,7 @@ DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Evropska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210218-antwerp-rangers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210218T200000Z
 DTEND:20210218T214500Z
 SUMMARY:Antwerp 3-4 Rangers
@@ -121,7 +400,7 @@ DESCRIPTION:Evropska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210225-rangers-antwerp-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210225
 DTEND;VALUE=DATE:20210226
 SUMMARY:ANTWERP | Evropska liga | Šestnajstina finala | ✈️ | Rangers
@@ -129,7 +408,7 @@ DESCRIPTION:Začetek: 18:55 (Europe/Madrid) · Evropska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210225-rangers-antwerp@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210225T175500Z
 DTEND:20210225T194000Z
 SUMMARY:Rangers 5-2 Antwerp
@@ -137,7 +416,7 @@ DESCRIPTION:Evropska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210916-olympiakos-piraeus-antwerp-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210916
 DTEND;VALUE=DATE:20210917
 SUMMARY:ANTWERP | Evropska liga | K1 | ✈️ | Olympiakos Piraeus 🇬🇷
@@ -146,7 +425,7 @@ DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210916-olympiakos-piraeus-antwerp@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210916T190000Z
 DTEND:20210916T204500Z
 SUMMARY:Olympiakos Piraeus 2-1 Antwerp
@@ -155,7 +434,7 @@ LOCATION:Karaiskakis Stadium\, Piraeus
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210930-antwerp-eintracht-frankfurt-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210930
 DTEND;VALUE=DATE:20211001
 SUMMARY:ANTWERP | Evropska liga | K2 | 🏟️ | Eintracht Frankfurt 🇩
@@ -164,7 +443,7 @@ DESCRIPTION:Začetek: 18:45 (Europe/Madrid) · Evropska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210930-antwerp-eintracht-frankfurt@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210930T164500Z
 DTEND:20210930T183000Z
 SUMMARY:Antwerp 0-1 Eintracht Frankfurt
@@ -172,7 +451,7 @@ DESCRIPTION:Evropska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211021-fenerbahce-antwerp-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20211021
 DTEND;VALUE=DATE:20211022
 SUMMARY:ANTWERP | Evropska liga | K3 | ✈️ | Fenerbahçe 🇹🇷
@@ -180,7 +459,7 @@ DESCRIPTION:Začetek: 18:45 (Europe/Madrid) · Evropska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211021-fenerbahce-antwerp@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20211021T164500Z
 DTEND:20211021T183000Z
 SUMMARY:Fenerbahçe 2-2 Antwerp
@@ -188,7 +467,7 @@ DESCRIPTION:Evropska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211104-antwerp-fenerbahce-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20211104
 DTEND;VALUE=DATE:20211105
 SUMMARY:ANTWERP | Evropska liga | K4 | 🏟️ | Fenerbahçe 🇹🇷
@@ -196,7 +475,7 @@ DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Evropska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211104-antwerp-fenerbahce@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20211104T200000Z
 DTEND:20211104T214500Z
 SUMMARY:Antwerp 0-3 Fenerbahçe
@@ -204,7 +483,7 @@ DESCRIPTION:Evropska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211125-eintracht-frankfurt-antwerp-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20211125
 DTEND;VALUE=DATE:20211126
 SUMMARY:ANTWERP | Evropska liga | K5 | ✈️ | Eintracht Frankfurt 🇩
@@ -213,7 +492,7 @@ DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Evropska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211125-eintracht-frankfurt-antwerp@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20211125T200000Z
 DTEND:20211125T214500Z
 SUMMARY:Eintracht Frankfurt 2-2 Antwerp
@@ -221,7 +500,7 @@ DESCRIPTION:Evropska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211209-antwerp-olympiakos-piraeus-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20211209
 DTEND;VALUE=DATE:20211210
 SUMMARY:ANTWERP | Evropska liga | K6 | 🏟️ | Olympiakos Piraeus 🇬
@@ -230,15 +509,144 @@ DESCRIPTION:Začetek: 18:45 (Europe/Madrid) · Evropska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211209-antwerp-olympiakos-piraeus@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20211209T174500Z
 DTEND:20211209T193000Z
 SUMMARY:Antwerp 1-0 Olympiakos Piraeus
 DESCRIPTION:Evropska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20221110-beveren-antwerp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221110
+DTEND;VALUE=DATE:20221111
+SUMMARY:ANTWERP | Belgijski pokal | Šesti krog | ✈️ | Beveren 🇧🇪
+DESCRIPTION:Začetek: 20:00 (Europe/Madrid) · Belgijski pokal\nStadion: Fr
+ eethiel Stadion\, Beveren
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20221110-beveren-antwerp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221110T190000Z
+DTEND:20221110T204500Z
+SUMMARY:Beveren 2-2 Antwerp
+DESCRIPTION:Belgijski pokal\nAntwerp won 4–2 on penalties.
+LOCATION:Freethiel Stadion\, Beveren
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20221220-antwerp-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221220
+DTEND;VALUE=DATE:20221221
+SUMMARY:ANTWERP | Belgijski pokal | Sedmi krog | 🏟️ | Standard Liège 
+ 🇧🇪
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Belgijski pokal\nStadion: Bo
+ suilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20221220-antwerp-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221220T194500Z
+DTEND:20221220T213000Z
+SUMMARY:Antwerp 4-0 Standard Liège
+DESCRIPTION:Belgijski pokal
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20230111-genk-antwerp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230111
+DTEND;VALUE=DATE:20230112
+SUMMARY:ANTWERP | Belgijski pokal | Četrtfinala | ✈️ | Genk 🇧🇪
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Belgijski pokal\nStadion: Ce
+ geka Arena\, Genk
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20230111-genk-antwerp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230111T194500Z
+DTEND:20230111T213000Z
+SUMMARY:Genk 0-3 Antwerp
+DESCRIPTION:Belgijski pokal
+LOCATION:Cegeka Arena\, Genk
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20230201-union-sg-antwerp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230201
+DTEND;VALUE=DATE:20230202
+SUMMARY:ANTWERP | Belgijski pokal | First legs | ✈️ | Union SG 🇧🇪
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Belgijski pokal\nStadion: Jo
+ seph Marien Stadium\, Forest
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20230201-union-sg-antwerp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230201T194500Z
+DTEND:20230201T213000Z
+SUMMARY:Union SG 1-0 Antwerp
+DESCRIPTION:Belgijski pokal
+LOCATION:Joseph Marien Stadium\, Forest
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20230302-antwerp-union-sg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230302
+DTEND;VALUE=DATE:20230303
+SUMMARY:ANTWERP | Belgijski pokal | Second legs | 🏟️ | Union SG 🇧
+ 🇪
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Belgijski pokal\nStadion: Bo
+ suilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20230302-antwerp-union-sg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230302T194500Z
+DTEND:20230302T213000Z
+SUMMARY:Antwerp 1-0 Union SG
+DESCRIPTION:Belgijski pokal
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20230430-kv-mechelen-antwerp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230430
+DTEND;VALUE=DATE:20230501
+SUMMARY:ANTWERP | Belgijski pokal | Finale | ✈️ | KV Mechelen 🇧🇪
+DESCRIPTION:Začetek: 14:30 (Europe/Madrid) · Belgijski pokal\nStadion: Ki
+ ng Baudouin Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20230430-kv-mechelen-antwerp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230430T123000Z
+DTEND:20230430T141500Z
+SUMMARY:KV Mechelen 0-2 Antwerp
+DESCRIPTION:Belgijski pokal
+LOCATION:King Baudouin Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:belgiansupercup-20230723-antwerp-mechelen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230723
+DTEND;VALUE=DATE:20230724
+SUMMARY:ANTWERP | Belgijski superpokal | Finale | 🏟️ | Mechelen 🇧
+ 🇪
+DESCRIPTION:Začetek: 18:00 (Europe/Madrid) · Belgijski superpokal\nStadio
+ n: Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:belgiansupercup-20230723-antwerp-mechelen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230723T160000Z
+DTEND:20230723T174500Z
+SUMMARY:Antwerp 1-1 Mechelen
+DESCRIPTION:Belgijski superpokal\nAntwerp won 5–4 on penalties.
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20230919-fc-barcelona-antwerp-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230919
 DTEND;VALUE=DATE:20230920
 SUMMARY:ANTWERP | Liga prvakov | K1 | ✈️ | FC Barcelona 🇪🇸
@@ -247,7 +655,7 @@ DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Liga prvakov UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20230919-fc-barcelona-antwerp@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230919T190000Z
 DTEND:20230919T204500Z
 SUMMARY:FC Barcelona 5-0 Antwerp
@@ -256,7 +664,7 @@ LOCATION:Spotify Camp Nou\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20231004-antwerp-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231004
 DTEND;VALUE=DATE:20231005
 SUMMARY:ANTWERP | Liga prvakov | K2 | 🏟️ | Shakhtar Donetsk 🇺🇦
@@ -264,7 +672,7 @@ DESCRIPTION:Začetek: 18:45 (Europe/Madrid) · Liga prvakov UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20231004-antwerp-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231004T164500Z
 DTEND:20231004T183000Z
 SUMMARY:Antwerp 2-3 Shakhtar Donetsk
@@ -272,7 +680,7 @@ DESCRIPTION:Liga prvakov UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20231025-antwerp-fc-porto-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231025
 DTEND;VALUE=DATE:20231026
 SUMMARY:ANTWERP | Liga prvakov | K3 | 🏟️ | FC Porto 🇵🇹
@@ -280,15 +688,34 @@ DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Liga prvakov UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20231025-antwerp-fc-porto@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231025T190000Z
 DTEND:20231025T204500Z
 SUMMARY:Antwerp 1-4 FC Porto
 DESCRIPTION:Liga prvakov UEFA
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20231101-lierse-kempenzonen-antwerp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:ANTWERP | Belgijski pokal | Sedmi krog | ✈️ | Lierse Kempenzone
+ n 🇧🇪
+DESCRIPTION:Začetek: 15:45 (Europe/Madrid) · Belgijski pokal\nStadion: He
+ rman Vanderpoortenstadion\, Lier
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20231101-lierse-kempenzonen-antwerp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231101T144500Z
+DTEND:20231101T163000Z
+SUMMARY:Lierse Kempenzonen 1-4 Antwerp
+DESCRIPTION:Belgijski pokal
+LOCATION:Herman Vanderpoortenstadion\, Lier
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20231107-fc-porto-antwerp-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231107
 DTEND;VALUE=DATE:20231108
 SUMMARY:ANTWERP | Liga prvakov | K4 | ✈️ | FC Porto 🇵🇹
@@ -297,7 +724,7 @@ DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Liga prvakov UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20231107-fc-porto-antwerp@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231107T200000Z
 DTEND:20231107T214500Z
 SUMMARY:FC Porto 2-0 Antwerp
@@ -306,7 +733,7 @@ LOCATION:Estádio do Dragão\, Porto
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20231128-shakhtar-donetsk-antwerp-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231128
 DTEND;VALUE=DATE:20231129
 SUMMARY:ANTWERP | Liga prvakov | K5 | ✈️ | Shakhtar Donetsk 🇺🇦
@@ -315,7 +742,7 @@ DESCRIPTION:Začetek: 18:45 (Europe/Madrid) · Liga prvakov UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20231128-shakhtar-donetsk-antwerp@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231128T174500Z
 DTEND:20231128T193000Z
 SUMMARY:Shakhtar Donetsk 1-0 Antwerp
@@ -323,8 +750,27 @@ DESCRIPTION:Liga prvakov UEFA
 LOCATION:Stadion Miejski im. Henryka Reymana\, Kraków
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20231206-antwerp-charleroi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231206
+DTEND;VALUE=DATE:20231207
+SUMMARY:ANTWERP | Belgijski pokal | Osmi krog | 🏟️ | Charleroi 🇧
+ 🇪
+DESCRIPTION:Začetek: 20:30 (Europe/Madrid) · Belgijski pokal\nStadion: Bo
+ suilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20231206-antwerp-charleroi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231206T193000Z
+DTEND:20231206T211500Z
+SUMMARY:Antwerp 5-2 Charleroi
+DESCRIPTION:Belgijski pokal
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20231213-antwerp-fc-barcelona-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231213
 DTEND;VALUE=DATE:20231214
 SUMMARY:ANTWERP | Liga prvakov | K6 | 🏟️ | FC Barcelona 🇪🇸
@@ -332,15 +778,274 @@ DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Liga prvakov UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20231213-antwerp-fc-barcelona@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231213T200000Z
 DTEND:20231213T214500Z
 SUMMARY:Antwerp 3-2 FC Barcelona
 DESCRIPTION:Liga prvakov UEFA
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20240124-oh-leuven-antwerp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240124
+DTEND;VALUE=DATE:20240125
+SUMMARY:ANTWERP | Belgijski pokal | Četrtfinala | ✈️ | OH Leuven 🇧
+ 🇪
+DESCRIPTION:Začetek: 20:30 (Europe/Madrid) · Belgijski pokal\nStadion: De
+ n Dreef\, Leuven
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20240124-oh-leuven-antwerp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240124T193000Z
+DTEND:20240124T211500Z
+SUMMARY:OH Leuven 2-3 Antwerp
+DESCRIPTION:Belgijski pokal
+LOCATION:Den Dreef\, Leuven
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20240208-oostende-antwerp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240208
+DTEND;VALUE=DATE:20240209
+SUMMARY:ANTWERP | Belgijski pokal | First legs | ✈️ | Oostende 🇧🇪
+DESCRIPTION:Belgijski pokal\nStadion: Diaz Arena\, Ostend
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20240208-oostende-antwerp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240208
+DTEND;VALUE=DATE:20240209
+SUMMARY:Oostende 1-1 Antwerp
+DESCRIPTION:Belgijski pokal
+LOCATION:Diaz Arena\, Ostend
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20240229-antwerp-oostende-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240229
+DTEND;VALUE=DATE:20240301
+SUMMARY:ANTWERP | Belgijski pokal | Second legs | 🏟️ | Oostende 🇧
+ 🇪
+DESCRIPTION:Belgijski pokal\nStadion: Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20240229-antwerp-oostende@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240229
+DTEND;VALUE=DATE:20240301
+SUMMARY:Antwerp 3-0 Oostende
+DESCRIPTION:Belgijski pokal
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20240509-union-sg-antwerp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240509
+DTEND;VALUE=DATE:20240510
+SUMMARY:ANTWERP | Belgijski pokal | Finale | ✈️ | Union SG 🇧🇪
+DESCRIPTION:Začetek: 15:30 (Europe/Madrid) · Belgijski pokal\nStadion: Ki
+ ng Baudouin Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20240509-union-sg-antwerp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240509T133000Z
+DTEND:20240509T151500Z
+SUMMARY:Union SG 1-0 Antwerp
+DESCRIPTION:Belgijski pokal
+LOCATION:King Baudouin Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20241031-antwerp-deinze-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241031
+DTEND;VALUE=DATE:20241101
+SUMMARY:ANTWERP | Belgijski pokal | Sedmi krog | 🏟️ | Deinze 🇧🇪
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Belgijski pokal\nStadion: Bo
+ suilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20241031-antwerp-deinze@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241031T194500Z
+DTEND:20241031T213000Z
+SUMMARY:Antwerp 6-1 Deinze
+DESCRIPTION:Belgijski pokal
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20241204-kortrijk-antwerp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+SUMMARY:ANTWERP | Belgijski pokal | Osmi krog | ✈️ | Kortrijk 🇧🇪
+DESCRIPTION:Začetek: 20:30 (Europe/Madrid) · Belgijski pokal\nStadion: Gu
+ ldensporen Stadion\, Kortrijk
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20241204-kortrijk-antwerp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241204T193000Z
+DTEND:20241204T211500Z
+SUMMARY:Kortrijk 0-0 Antwerp
+DESCRIPTION:Belgijski pokal\nAntwerp won 4–3 on penalties.
+LOCATION:Guldensporen Stadion\, Kortrijk
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20250108-antwerp-union-sg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250108
+DTEND;VALUE=DATE:20250109
+SUMMARY:ANTWERP | Belgijski pokal | Četrtfinala | 🏟️ | Union SG 🇧
+ 🇪
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Belgijski pokal\nStadion: Bo
+ suilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20250108-antwerp-union-sg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250108T194500Z
+DTEND:20250108T213000Z
+SUMMARY:Antwerp 5-1 Union SG
+DESCRIPTION:Belgijski pokal
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20250116-anderlecht-antwerp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250116
+DTEND;VALUE=DATE:20250117
+SUMMARY:ANTWERP | Belgijski pokal | First legs | ✈️ | Anderlecht 🇧
+ 🇪
+DESCRIPTION:Belgijski pokal\nStadion: Constant Vanden Stock Stadium\, Ander
+ lecht
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20250116-anderlecht-antwerp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250116
+DTEND;VALUE=DATE:20250117
+SUMMARY:Anderlecht 1-0 Antwerp
+DESCRIPTION:Belgijski pokal
+LOCATION:Constant Vanden Stock Stadium\, Anderlecht
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20250206-antwerp-anderlecht-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250206
+DTEND;VALUE=DATE:20250207
+SUMMARY:ANTWERP | Belgijski pokal | Second legs | 🏟️ | Anderlecht 🇧
+ 🇪
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Belgijski pokal\nStadion: Bo
+ suilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20250206-antwerp-anderlecht@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250206T194500Z
+DTEND:20250206T213000Z
+SUMMARY:Antwerp 2-2 Anderlecht
+DESCRIPTION:Belgijski pokal
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20251029-antwerp-eupen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:ANTWERP | Belgijski pokal | Sedmi krog | 🏟️ | Eupen 🇧🇪
+DESCRIPTION:Začetek: 20:30 (Europe/Madrid) · Belgijski pokal\nStadion: Bo
+ suilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20251029-antwerp-eupen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251029T193000Z
+DTEND:20251029T211500Z
+SUMMARY:Antwerp 3-1 Eupen
+DESCRIPTION:Belgijski pokal
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20251203-antwerp-sint-truiden-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251203
+DTEND;VALUE=DATE:20251204
+SUMMARY:ANTWERP | Belgijski pokal | Osmi krog | 🏟️ | Sint-Truiden 🇧
+ 🇪
+DESCRIPTION:Začetek: 20:30 (Europe/Madrid) · Belgijski pokal\nStadion: Bo
+ suilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20251203-antwerp-sint-truiden@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251203T193000Z
+DTEND:20251203T211500Z
+SUMMARY:Antwerp 3-3 Sint-Truiden
+DESCRIPTION:Belgijski pokal\nAntwerp won 4–3 on penalties.
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20260113-antwerp-la-louviere-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260113
+DTEND;VALUE=DATE:20260114
+SUMMARY:ANTWERP | Belgijski pokal | Četrtfinala | 🏟️ | La Louvière 
+ 🇧🇪
+DESCRIPTION:Začetek: 20:30 (Europe/Madrid) · Belgijski pokal\nStadion: Bo
+ suilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20260113-antwerp-la-louviere@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260113T193000Z
+DTEND:20260113T211500Z
+SUMMARY:Antwerp 2-1 La Louvière
+DESCRIPTION:Belgijski pokal
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20260205-anderlecht-antwerp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260205
+DTEND;VALUE=DATE:20260206
+SUMMARY:ANTWERP | Belgijski pokal | First legs | ✈️ | Anderlecht 🇧
+ 🇪
+DESCRIPTION:Začetek: 20:30 (Europe/Madrid) · Belgijski pokal\nStadion: Co
+ nstant Vanden Stock – Lotto Park\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20260205-anderlecht-antwerp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260205T193000Z
+DTEND:20260205T211500Z
+SUMMARY:Anderlecht 0-1 Antwerp
+DESCRIPTION:Belgijski pokal
+LOCATION:Constant Vanden Stock – Lotto Park\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20260212-antwerp-anderlecht-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260212
+DTEND;VALUE=DATE:20260213
+SUMMARY:ANTWERP | Belgijski pokal | Second legs | 🏟️ | Anderlecht 🇧
+ 🇪
+DESCRIPTION:Začetek: 20:30 (Europe/Madrid) · Belgijski pokal\nStadion: Bo
+ suilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20260212-antwerp-anderlecht@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260212T193000Z
+DTEND:20260212T211500Z
+SUMMARY:Antwerp 0-4 Anderlecht
+DESCRIPTION:Belgijski pokal
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
 UID:proleaguebe-20260809-antwerp-beveren-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:ANTWERP | Belgijska Pro League | K1 | 🏟️ | Beveren 🇧🇪
@@ -349,7 +1054,7 @@ DESCRIPTION:Začetek: 19:15 (Europe/Madrid) · Belgijska Pro League\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20260809-antwerp-beveren@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260809T171500Z
 DTEND:20260809T190000Z
 SUMMARY:Antwerp 2-1 Beveren
@@ -358,7 +1063,7 @@ LOCATION:Bosuilstadion\, Antwerp
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20260815-kortrijk-antwerp-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:ANTWERP | Belgijska Pro League | K2 | ✈️ | Kortrijk 🇧🇪
@@ -367,7 +1072,7 @@ DESCRIPTION:Začetek: 18:15 (Europe/Madrid) · Belgijska Pro League\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20260815-kortrijk-antwerp@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260815T161500Z
 DTEND:20260815T180000Z
 SUMMARY:Kortrijk 0-3 Antwerp
@@ -376,7 +1081,7 @@ LOCATION:Guldensporenstadion\, Kortrijk
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20260822-antwerp-genk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:ANTWERP | Belgijska Pro League | K3 | 🏟️ | Genk 🇧🇪
@@ -385,7 +1090,7 @@ DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Belgijska Pro League\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20260822-antwerp-genk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T184500Z
 DTEND:20260822T203000Z
 SUMMARY:Antwerp 4-4 Genk
@@ -394,7 +1099,7 @@ LOCATION:Bosuilstadion\, Antwerp
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20260830-antwerp-sint-truiden-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:ANTWERP | Belgijska Pro League | K4 | 🏟️ | Sint-Truiden 🇧
@@ -404,7 +1109,7 @@ DESCRIPTION:Začetek: 16:00 (Europe/Madrid) · Belgijska Pro League\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20260830-antwerp-sint-truiden@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260830T140000Z
 DTEND:20260830T154500Z
 SUMMARY:Antwerp 1-4 Sint-Truiden
@@ -413,7 +1118,7 @@ LOCATION:Bosuilstadion\, Antwerp
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20260905-standard-liege-antwerp-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:ANTWERP | Belgijska Pro League | K5 | ✈️ | Standard Liège 🇧
@@ -423,7 +1128,7 @@ DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Belgijska Pro League\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20260905-standard-liege-antwerp@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260905T184500Z
 DTEND:20260905T203000Z
 SUMMARY:Standard Liège 1-0 Antwerp
@@ -432,7 +1137,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20260913-club-brugge-antwerp-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:ANTWERP | Belgijska Pro League | K6 | ✈️ | Club Brugge 🇧🇪
@@ -441,7 +1146,7 @@ DESCRIPTION:Začetek: 13:30 (Europe/Madrid) · Belgijska Pro League\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20260913-club-brugge-antwerp@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260913T113000Z
 DTEND:20260913T131500Z
 SUMMARY:Club Brugge 3-1 Antwerp
@@ -450,7 +1155,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20260920-antwerp-union-sg-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:ANTWERP | Belgijska Pro League | K7 | 🏟️ | Union SG 🇧🇪
@@ -459,7 +1164,7 @@ DESCRIPTION:Začetek: 13:30 (Europe/Madrid) · Belgijska Pro League\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20260920-antwerp-union-sg@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260920T113000Z
 DTEND:20260920T131500Z
 SUMMARY:Antwerp 0-2 Union SG
@@ -468,7 +1173,7 @@ LOCATION:Bosuilstadion\, Antwerp
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261011-westerlo-antwerp-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:ANTWERP | Belgijska Pro League | K8 | ✈️ | Westerlo 🇧🇪
@@ -477,7 +1182,7 @@ DESCRIPTION:Začetek: 18:30 (Europe/Madrid) · Belgijska Pro League\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261011-westerlo-antwerp@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261011T163000Z
 DTEND:20261011T181500Z
 SUMMARY:Westerlo 5-1 Antwerp
@@ -486,7 +1191,7 @@ LOCATION:Het Kuipje\, Westerlo
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20261017-heist-antwerp-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:ANTWERP | Belgijski pokal | Sedmi krog | ✈️ | Heist 🇧🇪
@@ -495,7 +1200,7 @@ DESCRIPTION:Začetek: 17:30 (Europe/Madrid) · Belgijski pokal\nStadion: Om
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20261017-heist-antwerp@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261017T153000Z
 DTEND:20261017T171500Z
 SUMMARY:Heist 0-1 Antwerp
@@ -504,7 +1209,7 @@ LOCATION:Omodo Jaecoo Sportpark\, Heist-op-den-Berg
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261024-antwerp-charleroi-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:ANTWERP | Belgijska Pro League | K9 | 🏟️ | Charleroi 🇧🇪
@@ -513,7 +1218,7 @@ DESCRIPTION:Začetek: 16:00 (Europe/Madrid) · Belgijska Pro League\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261024-antwerp-charleroi@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261024T140000Z
 DTEND:20261024T154500Z
 SUMMARY:Antwerp 3-0 Charleroi
@@ -522,7 +1227,7 @@ LOCATION:Bosuilstadion\, Antwerp
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261107-antwerp-lommel-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:ANTWERP | Belgijska Pro League | K11 | 🏟️ | Lommel 🇧🇪
@@ -531,7 +1236,7 @@ DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Belgijska Pro League\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261107-antwerp-lommel@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261107T194500Z
 DTEND:20261107T213000Z
 SUMMARY:Antwerp 2-2 Lommel
@@ -540,7 +1245,7 @@ LOCATION:Bosuilstadion\, Antwerp
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261121-zulte-waregem-antwerp-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:ANTWERP | Belgijska Pro League | K12 | ✈️ | Zulte Waregem 🇧
@@ -550,7 +1255,7 @@ DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Belgijska Pro League\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261121-zulte-waregem-antwerp@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261121T194500Z
 DTEND:20261121T213000Z
 SUMMARY:Zulte Waregem 2-2 Antwerp
@@ -559,7 +1264,7 @@ LOCATION:Elindus Arena\, Waregem
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261129-antwerp-anderlecht-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:ANTWERP | Belgijska Pro League | K13 | 🏟️ | Anderlecht 🇧
@@ -569,7 +1274,7 @@ DESCRIPTION:Začetek: 16:00 (Europe/Madrid) · Belgijska Pro League\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261129-antwerp-anderlecht@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261129T150000Z
 DTEND:20261129T164500Z
 SUMMARY:Antwerp 0-1 Anderlecht
@@ -578,7 +1283,7 @@ LOCATION:Bosuilstadion\, Antwerp
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20261206-antwerp-oh-leuven-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:ANTWERP | Belgijski pokal | Osmi krog | 🏟️ | OH Leuven 🇧
@@ -588,7 +1293,7 @@ DESCRIPTION:Začetek: 18:30 (Europe/Madrid) · Belgijski pokal\nStadion: Bo
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20261206-antwerp-oh-leuven@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261206T173000Z
 DTEND:20261206T191500Z
 SUMMARY:Antwerp 1-2 OH Leuven
@@ -597,7 +1302,7 @@ LOCATION:Bosuilstadion\, Antwerp
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261212-la-louviere-antwerp-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:ANTWERP | Belgijska Pro League | K14 | ✈️ | La Louvière 🇧
@@ -607,7 +1312,7 @@ DESCRIPTION:Začetek: 18:15 (Europe/Madrid) · Belgijska Pro League\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261212-la-louviere-antwerp@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261212T171500Z
 DTEND:20261212T190000Z
 SUMMARY:La Louvière 2-2 Antwerp
@@ -616,7 +1321,7 @@ LOCATION:Easi Arena\, La Louvière
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261218-antwerp-oh-leuven-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:ANTWERP | Belgijska Pro League | K15 | 🏟️ | OH Leuven 🇧🇪
@@ -625,7 +1330,7 @@ DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Belgijska Pro League\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261218-antwerp-oh-leuven@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261218T194500Z
 DTEND:20261218T213000Z
 SUMMARY:Antwerp - OH Leuven
@@ -634,7 +1339,7 @@ LOCATION:Bosuilstadion\, Antwerp
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261227-gent-antwerp-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:ANTWERP | Belgijska Pro League | K16 | ✈️ | Gent 🇧🇪
@@ -643,7 +1348,7 @@ DESCRIPTION:Začetek: 18:30 (Europe/Madrid) · Belgijska Pro League\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261227-gent-antwerp@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261227T173000Z
 DTEND:20261227T191500Z
 SUMMARY:Gent - Antwerp
@@ -652,7 +1357,7 @@ LOCATION:Planet Group Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270116-antwerp-kv-mechelen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:ANTWERP | Belgijska Pro League | K17 | 🏟️ | KV Mechelen 🇧
@@ -662,7 +1367,7 @@ DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Belgijska Pro League\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270116-antwerp-kv-mechelen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270116T194500Z
 DTEND:20270116T213000Z
 SUMMARY:Antwerp - KV Mechelen
@@ -671,7 +1376,7 @@ LOCATION:Bosuilstadion\, Antwerp
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270123-charleroi-antwerp-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:ANTWERP | Belgijska Pro League | K18 | ✈️ | Charleroi 🇧🇪
@@ -680,7 +1385,7 @@ DESCRIPTION:Začetek: 18:15 (Europe/Madrid) · Belgijska Pro League\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270123-charleroi-antwerp@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270123T171500Z
 DTEND:20270123T190000Z
 SUMMARY:Charleroi - Antwerp
@@ -689,7 +1394,7 @@ LOCATION:Stade du Pays de Charleroi\, Charleroi
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270131-antwerp-club-brugge-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:ANTWERP | Belgijska Pro League | K19 | 🏟️ | Club Brugge 🇧
@@ -699,7 +1404,7 @@ DESCRIPTION:Začetek: 13:30 (Europe/Madrid) · Belgijska Pro League\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270131-antwerp-club-brugge@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270131T123000Z
 DTEND:20270131T141500Z
 SUMMARY:Antwerp - Club Brugge
@@ -708,7 +1413,7 @@ LOCATION:Bosuilstadion\, Antwerp
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270207-genk-antwerp-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:ANTWERP | Belgijska Pro League | K20 | ✈️ | Genk 🇧🇪
@@ -717,7 +1422,7 @@ DESCRIPTION:Začetek: 13:30 (Europe/Madrid) · Belgijska Pro League\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270207-genk-antwerp@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270207T123000Z
 DTEND:20270207T141500Z
 SUMMARY:Genk - Antwerp
@@ -726,7 +1431,7 @@ LOCATION:Cegeka Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270214-antwerp-kortrijk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:ANTWERP | Belgijska Pro League | K21 | 🏟️ | Kortrijk 🇧🇪
@@ -735,7 +1440,7 @@ DESCRIPTION:Začetek: 19:15 (Europe/Madrid) · Belgijska Pro League\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270214-antwerp-kortrijk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270214T181500Z
 DTEND:20270214T200000Z
 SUMMARY:Antwerp - Kortrijk
@@ -744,7 +1449,7 @@ LOCATION:Bosuilstadion\, Antwerp
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270219-oh-leuven-antwerp-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:ANTWERP | Belgijska Pro League | K22 | ✈️ | OH Leuven 🇧🇪
@@ -753,7 +1458,7 @@ DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Belgijska Pro League\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270219-oh-leuven-antwerp@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270219T194500Z
 DTEND:20270219T213000Z
 SUMMARY:OH Leuven - Antwerp
@@ -762,7 +1467,7 @@ LOCATION:Den Dreef\, Leuven
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270227-antwerp-zulte-waregem-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:ANTWERP | Belgijska Pro League | K23 | 🏟️ | Zulte Waregem 🇧
@@ -772,7 +1477,7 @@ DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Belgijska Pro League\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270227-antwerp-zulte-waregem@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270227T194500Z
 DTEND:20270227T213000Z
 SUMMARY:Antwerp - Zulte Waregem
@@ -781,7 +1486,7 @@ LOCATION:Bosuilstadion\, Antwerp
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270305-sint-truiden-antwerp-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:ANTWERP | Belgijska Pro League | K24 | ✈️ | Sint-Truiden 🇧
@@ -791,7 +1496,7 @@ DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Belgijska Pro League\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270305-sint-truiden-antwerp@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270305T194500Z
 DTEND:20270305T213000Z
 SUMMARY:Sint-Truiden - Antwerp
@@ -800,7 +1505,7 @@ LOCATION:Stayen\, Sint-Truiden
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270313-antwerp-la-louviere-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:ANTWERP | Belgijska Pro League | K25 | 🏟️ | La Louvière 🇧
@@ -810,7 +1515,7 @@ DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Belgijska Pro League\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270313-antwerp-la-louviere@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270313T194500Z
 DTEND:20270313T213000Z
 SUMMARY:Antwerp - La Louvière
@@ -819,7 +1524,7 @@ LOCATION:Bosuilstadion\, Antwerp
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270320-lommel-antwerp-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:ANTWERP | Belgijska Pro League | K26 | ✈️ | Lommel 🇧🇪
@@ -828,7 +1533,7 @@ DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Belgijska Pro League\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270320-lommel-antwerp@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270320T194500Z
 DTEND:20270320T213000Z
 SUMMARY:Lommel - Antwerp

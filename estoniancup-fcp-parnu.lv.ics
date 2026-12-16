@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FCP Pärnu · Igaunija kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:estoniancup-20180621-fcp-parnu-turi-ganvix-jk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180621
+DTEND;VALUE=DATE:20180622
+SUMMARY:FCP PÄRNU | Igaunija kauss | First Round (1/64) | 🏟️ | Türi 
+ Ganvix JK 🇪🇪
+DESCRIPTION:Igaunija kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20180621-fcp-parnu-turi-ganvix-jk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180621
+DTEND;VALUE=DATE:20180622
+SUMMARY:FCP Pärnu 1-4 Türi Ganvix JK
+DESCRIPTION:Igaunija kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20220708-fcp-parnu-tallinna-fc-maksatransport-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220708
+DTEND;VALUE=DATE:20220709
+SUMMARY:FCP PÄRNU | Igaunija kauss | First Round (1/64) | 🏟️ | Tallin
+ na FC Maksatransport 🇪🇪
+DESCRIPTION:Spēles sākums: 19:00 (Europe/Madrid) · Igaunija kauss\nStadi
+ ons: Pärnu kunstmurustaadion\, Pärnu
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20220708-fcp-parnu-tallinna-fc-maksatransport@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220708T170000Z
+DTEND:20220708T184500Z
+SUMMARY:FCP Pärnu 0-3 Tallinna FC Maksatransport
+DESCRIPTION:Igaunija kauss
+LOCATION:Pärnu kunstmurustaadion\, Pärnu
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230726-parnu-tervis-fcp-parnu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230726
+DTEND;VALUE=DATE:20230727
+SUMMARY:FCP PÄRNU | Igaunija kauss | 1/32 fināls | ✈️ | Pärnu Tervis
+  🇪🇪
+DESCRIPTION:Igaunija kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230726-parnu-tervis-fcp-parnu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230726
+DTEND;VALUE=DATE:20230727
+SUMMARY:Pärnu Tervis 8-3 FCP Pärnu
+DESCRIPTION:Igaunija kauss\nPēc papildlaika.
+END:VEVENT
+END:VCALENDAR

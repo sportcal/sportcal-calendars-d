@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Valbona · Купа Албания
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupashqiperise-20231018-burreli-valbona-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231018
+DTEND;VALUE=DATE:20231019
+SUMMARY:VALBONA | Купа Албания | 1/32 финал | ✈️ | Burr
+ eli 🇦🇱
+DESCRIPTION:Начало: 13:30 (Europe/Madrid) · Купа Албания\
+ nСтадион: Liri Ballabani Stadium\, Burrel
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20231018-burreli-valbona@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231018T113000Z
+DTEND:20231018T131500Z
+SUMMARY:Burreli 1-1 Valbona
+DESCRIPTION:Купа Албания\nBurreli won 5–4 on penalties.
+LOCATION:Liri Ballabani Stadium\, Burrel
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20241016-valbona-beselidhja-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241016
+DTEND;VALUE=DATE:20241017
+SUMMARY:VALBONA | Купа Албания | 1/32 финал | 🏟️ | Bes
+ ëlidhja 🇦🇱
+DESCRIPTION:Начало: 13:30 (Europe/Madrid) · Купа Албания\
+ nСтадион: Internacional Complex\, Pezë Helmës
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20241016-valbona-beselidhja@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241016T113000Z
+DTEND:20241016T131500Z
+SUMMARY:Valbona 1-0 Besëlidhja
+DESCRIPTION:Купа Албания
+LOCATION:Internacional Complex\, Pezë Helmës
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20241120-erzeni-valbona-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241120
+DTEND;VALUE=DATE:20241121
+SUMMARY:VALBONA | Купа Албания | 1/16 финал | ✈️ | Erze
+ ni 🇦🇱
+DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Купа Албания\
+ nСтадион: Tofik Jashari Stadium\, Shijak
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20241120-erzeni-valbona@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241120T120000Z
+DTEND:20241120T134500Z
+SUMMARY:Erzeni 2-1 Valbona
+DESCRIPTION:Купа Албания
+LOCATION:Tofik Jashari Stadium\, Shijak
+END:VEVENT
+END:VCALENDAR

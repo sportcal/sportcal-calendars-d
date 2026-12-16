@@ -7,8 +7,523 @@ X-WR-CALNAME:Karpaty Lviv · Corn na hÚcráine
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:ukrainiancup-20100922-hirnyk-sport-komsomolsk-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:KARPATY | Corn na hÚcráine | Babhta na 32 | ✈️ | Hirnyk-Sport
+  Komsomolsk 🇺🇦
+DESCRIPTION:Corn na hÚcráine\nStaid: Yunist\, Komsomolsk\, Poltava Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20100922-hirnyk-sport-komsomolsk-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:Hirnyk-Sport Komsomolsk 0-5 Karpaty Lviv
+DESCRIPTION:Corn na hÚcráine
+LOCATION:Yunist\, Komsomolsk\, Poltava Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20101027-karpaty-lviv-vorskla-poltava-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:KARPATY | Corn na hÚcráine | Babhta na 16 | 🏟️ | Vorskla Pol
+ tava 🇺🇦
+DESCRIPTION:Corn na hÚcráine\nStaid: Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20101027-karpaty-lviv-vorskla-poltava@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:Karpaty Lviv 3-0 Vorskla Poltava
+DESCRIPTION:Corn na hÚcráine
+LOCATION:Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20101110-karpaty-lviv-arsenal-kyiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101110
+DTEND;VALUE=DATE:20101111
+SUMMARY:KARPATY | Corn na hÚcráine | Cluichí ceathrú ceannais | 🏟️
+  | Arsenal Kyiv 🇺🇦
+DESCRIPTION:Corn na hÚcráine\nStaid: Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20101110-karpaty-lviv-arsenal-kyiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101110
+DTEND;VALUE=DATE:20101111
+SUMMARY:Karpaty Lviv 0-2 Arsenal Kyiv
+DESCRIPTION:Corn na hÚcráine
+LOCATION:Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20110921-fc-poltava-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:KARPATY | Corn na hÚcráine | Babhta na 32 | ✈️ | FC Poltava 
+ 🇺🇦
+DESCRIPTION:Corn na hÚcráine\nStaid: Lokomotyv\, Poltava
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20110921-fc-poltava-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:FC Poltava 0-1 Karpaty Lviv
+DESCRIPTION:Corn na hÚcráine
+LOCATION:Lokomotyv\, Poltava
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20111026-karpaty-lviv-metalist-kharkiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111026
+DTEND;VALUE=DATE:20111027
+SUMMARY:KARPATY | Corn na hÚcráine | Babhta na 16 | 🏟️ | Metalist Kh
+ arkiv 🇺🇦
+DESCRIPTION:Corn na hÚcráine\nStaid: Ukraina Stadium\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20111026-karpaty-lviv-metalist-kharkiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111026
+DTEND;VALUE=DATE:20111027
+SUMMARY:Karpaty Lviv 1-0 Metalist Kharkiv
+DESCRIPTION:Corn na hÚcráine
+LOCATION:Ukraina Stadium\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120411-karpaty-lviv-chornomorets-odesa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120411
+DTEND;VALUE=DATE:20120412
+SUMMARY:KARPATY | Corn na hÚcráine | Cluichí ceathrú ceannais | 🏟️
+  | Chornomorets Odesa 🇺🇦
+DESCRIPTION:Corn na hÚcráine\nStaid: Ukraina Stadium\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120411-karpaty-lviv-chornomorets-odesa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120411
+DTEND;VALUE=DATE:20120412
+SUMMARY:Karpaty Lviv 2-1 Chornomorets Odesa
+DESCRIPTION:Corn na hÚcráine
+LOCATION:Ukraina Stadium\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120428-metalurh-donetsk-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120428
+DTEND;VALUE=DATE:20120429
+SUMMARY:KARPATY | Corn na hÚcráine | Cluichí leathcheannais | ✈️ | M
+ etalurh Donetsk 🇺🇦
+DESCRIPTION:Corn na hÚcráine\nStaid: Metalurh Stadium\, Donetsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120428-metalurh-donetsk-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120428
+DTEND;VALUE=DATE:20120429
+SUMMARY:Metalurh Donetsk 0-0 Karpaty Lviv
+DESCRIPTION:Corn na hÚcráine\nMetalurh Donetsk won 7–6 on penalties.
+LOCATION:Metalurh Stadium\, Donetsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120923-krymteplytsia-molodizhne-karpaty-lviv-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120923
+DTEND;VALUE=DATE:20120924
+SUMMARY:KARPATY | Corn na hÚcráine | Babhta na 32 | ✈️ | Krymteplytsi
+ a Molodizhne 🇺🇦
+DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Corn na hÚcráine\n
+ Staid: Krymteplytsia\, Simferopol\, Autonomous Republic of Crimea
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120923-krymteplytsia-molodizhne-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120923T150000Z
+DTEND:20120923T164500Z
+SUMMARY:Krymteplytsia Molodizhne 0-2 Karpaty Lviv
+DESCRIPTION:Corn na hÚcráine
+LOCATION:Krymteplytsia\, Simferopol\, Autonomous Republic of Crimea
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20121031-karpaty-lviv-metalist-kharkiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121031
+DTEND;VALUE=DATE:20121101
+SUMMARY:KARPATY | Corn na hÚcráine | Babhta na 16 | 🏟️ | Metalist Kh
+ arkiv 🇺🇦
+DESCRIPTION:Tús an chluiche: 19:30 (Europe/Madrid) · Corn na hÚcráine\n
+ Staid: Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20121031-karpaty-lviv-metalist-kharkiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121031T183000Z
+DTEND:20121031T201500Z
+SUMMARY:Karpaty Lviv 2-1 Metalist Kharkiv
+DESCRIPTION:Corn na hÚcráine
+LOCATION:Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20130417-shakhtar-donetsk-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:KARPATY | Corn na hÚcráine | Cluichí ceathrú ceannais | ✈️ 
+ | Shakhtar Donetsk 🇺🇦
+DESCRIPTION:Tús an chluiche: 18:00 (Europe/Madrid) · Corn na hÚcráine\n
+ Staid: Donbass Arena\, Donetsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20130417-shakhtar-donetsk-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130417T160000Z
+DTEND:20130417T174500Z
+SUMMARY:Shakhtar Donetsk 2-1 Karpaty Lviv
+DESCRIPTION:Corn na hÚcráine
+LOCATION:Donbass Arena\, Donetsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20130925-karpaty-lviv-fc-sevastopol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:KARPATY | Corn na hÚcráine | Babhta na 32 | 🏟️ | FC Sevastop
+ ol 🇺🇦
+DESCRIPTION:Tús an chluiche: 20:00 (Europe/Madrid) · Corn na hÚcráine\n
+ Staid: Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20130925-karpaty-lviv-fc-sevastopol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130925T180000Z
+DTEND:20130925T194500Z
+SUMMARY:Karpaty Lviv 1-0 FC Sevastopol
+DESCRIPTION:Corn na hÚcráine
+LOCATION:Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20131030-karpaty-lviv-metalist-kharkiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131030
+DTEND;VALUE=DATE:20131031
+SUMMARY:KARPATY | Corn na hÚcráine | Babhta na 16 | 🏟️ | Metalist Kh
+ arkiv 🇺🇦
+DESCRIPTION:Tús an chluiche: 19:00 (Europe/Madrid) · Corn na hÚcráine\n
+ Staid: Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20131030-karpaty-lviv-metalist-kharkiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131030T180000Z
+DTEND:20131030T194500Z
+SUMMARY:Karpaty Lviv 0-2 Metalist Kharkiv
+DESCRIPTION:Corn na hÚcráine
+LOCATION:Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20140823-chaika-kyiv-sviatoshyn-raion-karpaty-lviv-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140823
+DTEND;VALUE=DATE:20140824
+SUMMARY:KARPATY | Corn na hÚcráine | Babhta na 32 | ✈️ | Chaika Kyiv-
+ Sviatoshyn Raion 🇺🇦
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hÚcráine\n
+ Staid: National University of State Taxation Service of Ukraine\, Irpin\, 
+ Kyiv Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20140823-chaika-kyiv-sviatoshyn-raion-karpaty-lviv@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART:20140823T140000Z
+DTEND:20140823T154500Z
+SUMMARY:Chaika Kyiv-Sviatoshyn Raion 0-4 Karpaty Lviv
+DESCRIPTION:Corn na hÚcráine
+LOCATION:National University of State Taxation Service of Ukraine\, Irpin\,
+  Kyiv Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20140927-karpaty-lviv-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140927
+DTEND;VALUE=DATE:20140928
+SUMMARY:KARPATY | Corn na hÚcráine | Babhta na 16 - Céad chluiche | 🏟
+ ️ | Dynamo Kyiv 🇺🇦
+DESCRIPTION:Tús an chluiche: 18:30 (Europe/Madrid) · Corn na hÚcráine\n
+ Staid: Ukraina Stadium\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20140927-karpaty-lviv-dynamo-kyiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140927T163000Z
+DTEND:20140927T181500Z
+SUMMARY:Karpaty Lviv 0-1 Dynamo Kyiv
+DESCRIPTION:Corn na hÚcráine
+LOCATION:Ukraina Stadium\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20141028-dynamo-kyiv-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141028
+DTEND;VALUE=DATE:20141029
+SUMMARY:KARPATY | Corn na hÚcráine | Babhta na 16 - Dara cluiche | ✈️
+  | Dynamo Kyiv 🇺🇦
+DESCRIPTION:Tús an chluiche: 18:00 (Europe/Madrid) · Corn na hÚcráine\n
+ Staid: NSC Olimpiyskiy\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20141028-dynamo-kyiv-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141028T170000Z
+DTEND:20141028T184500Z
+SUMMARY:Dynamo Kyiv 1-0 Karpaty Lviv
+DESCRIPTION:Corn na hÚcráine
+LOCATION:NSC Olimpiyskiy\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150822-zirka-kirovohrad-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150822
+DTEND;VALUE=DATE:20150823
+SUMMARY:KARPATY | Corn na hÚcráine | Babhta na 32 | ✈️ | Zirka Kirovo
+ hrad 🇺🇦
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Corn na hÚcráine\n
+ Staid: Zirka Stadium\, Kirovohrad
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150822-zirka-kirovohrad-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150822T130000Z
+DTEND:20150822T144500Z
+SUMMARY:Zirka Kirovohrad 1-1 Karpaty Lviv
+DESCRIPTION:Corn na hÚcráine\nZirka Kirovohrad won 5–4 on penalties.
+LOCATION:Zirka Stadium\, Kirovohrad
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20160921-zhemchuzhyna-odesa-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:KARPATY | Corn na hÚcráine | Babhta na 32 | ✈️ | Zhemchuzhyna
+  Odesa 🇺🇦
+DESCRIPTION:Tús an chluiche: 15:30 (Europe/Madrid) · Corn na hÚcráine\n
+ Staid: Spartak Stadium\, Odesa
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20160921-zhemchuzhyna-odesa-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T133000Z
+DTEND:20160921T151500Z
+SUMMARY:Zhemchuzhyna Odesa 0-0 Karpaty Lviv
+DESCRIPTION:Corn na hÚcráine\nKarpaty Lviv won 5–4 on penalties.
+LOCATION:Spartak Stadium\, Odesa
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20161026-fc-poltava-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161026
+DTEND;VALUE=DATE:20161027
+SUMMARY:KARPATY | Corn na hÚcráine | Babhta na 16 | ✈️ | FC Poltava 
+ 🇺🇦
+DESCRIPTION:Tús an chluiche: 13:00 (Europe/Madrid) · Corn na hÚcráine\n
+ Staid: Lokomotov\, Poltava
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20161026-fc-poltava-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161026T110000Z
+DTEND:20161026T124500Z
+SUMMARY:FC Poltava 2-1 Karpaty Lviv
+DESCRIPTION:Corn na hÚcráine
+LOCATION:Lokomotov\, Poltava
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20170920-prykarpattia-ivano-frankivsk-karpaty-lviv-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:KARPATY | Corn na hÚcráine | Babhta na 32 | ✈️ | Prykarpattia
+  Ivano-Frankivsk 🇺🇦
+DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Corn na hÚcráine\n
+ Staid: Rukh\, Ivano-Frankivsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20170920-prykarpattia-ivano-frankivsk-karpaty-lviv@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART:20170920T150000Z
+DTEND:20170920T164500Z
+SUMMARY:Prykarpattia Ivano-Frankivsk 2-1 Karpaty Lviv
+DESCRIPTION:Corn na hÚcráine
+LOCATION:Rukh\, Ivano-Frankivsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20180925-pfc-sumy-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:KARPATY | Corn na hÚcráine | Babhta na 32 | ✈️ | PFC Sumy 
+ 🇺🇦
+DESCRIPTION:Tús an chluiche: 17:30 (Europe/Madrid) · Corn na hÚcráine\n
+ Staid: Yuvileiny\, Sumy
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20180925-pfc-sumy-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180925T153000Z
+DTEND:20180925T171500Z
+SUMMARY:PFC Sumy 0-3 Karpaty Lviv
+DESCRIPTION:Corn na hÚcráine
+LOCATION:Yuvileiny\, Sumy
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20181031-cherkashchyna-akademiya-bilozirya-karpaty-lviv-di
+ a@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181031
+DTEND;VALUE=DATE:20181101
+SUMMARY:KARPATY | Corn na hÚcráine | Babhta na 16 | ✈️ | Cherkashchyn
+ a-Akademiya Bilozirya 🇺🇦
+DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Corn na hÚcráine\n
+ Staid: Tsentralnyi\, Cherkasy
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20181031-cherkashchyna-akademiya-bilozirya-karpaty-lviv@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181031T160000Z
+DTEND:20181031T174500Z
+SUMMARY:Cherkashchyna-Akademiya Bilozirya 0-1 Karpaty Lviv
+DESCRIPTION:Corn na hÚcráine
+LOCATION:Tsentralnyi\, Cherkasy
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20190407-inhulets-petrove-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190407
+DTEND;VALUE=DATE:20190408
+SUMMARY:KARPATY | Corn na hÚcráine | Cluichí ceathrú ceannais | ✈️ 
+ | Inhulets Petrove 🇺🇦
+DESCRIPTION:Tús an chluiche: 13:00 (Europe/Madrid) · Corn na hÚcráine\n
+ Staid: Nika\, Oleksandriia\, Kirovohrad Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20190407-inhulets-petrove-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190407T110000Z
+DTEND:20190407T124500Z
+SUMMARY:Inhulets Petrove 1-1 Karpaty Lviv
+DESCRIPTION:Corn na hÚcráine\nInhulets Petrove won 5–4 on penalties.
+LOCATION:Nika\, Oleksandriia\, Kirovohrad Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20190925-inhulets-petrove-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190925
+DTEND;VALUE=DATE:20190926
+SUMMARY:KARPATY | Corn na hÚcráine | Round of 32 (1/16 finals) | ✈️ |
+  Inhulets Petrove 🇺🇦
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na hÚcráine\n
+ Staid: Inhulets Stadium\, Petrove\, Kirovohrad Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20190925-inhulets-petrove-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190925T140000Z
+DTEND:20190925T154500Z
+SUMMARY:Inhulets Petrove 0-0 Karpaty Lviv
+DESCRIPTION:Corn na hÚcráine\nInhulets Petrove won 7–6 on penalties.
+LOCATION:Inhulets Stadium\, Petrove\, Kirovohrad Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20240821-karpaty-lviv-chornomorets-odesa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240821
+DTEND;VALUE=DATE:20240822
+SUMMARY:KARPATY | Corn na hÚcráine | Third preliminary round (1/16) | 
+ 🏟️ | Chornomorets Odesa 🇺🇦
+DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Corn na hÚcráine\n
+ Staid: Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20240821-karpaty-lviv-chornomorets-odesa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240821T150000Z
+DTEND:20240821T164500Z
+SUMMARY:Karpaty Lviv 3-0 Chornomorets Odesa
+DESCRIPTION:Corn na hÚcráine
+LOCATION:Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20241029-rukh-lviv-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241029
+DTEND;VALUE=DATE:20241030
+SUMMARY:KARPATY | Corn na hÚcráine | Babhta na 16 | ✈️ | Rukh Lviv 
+ 🇺🇦
+DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Corn na hÚcráine\n
+ Staid: Arena Lviv\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20241029-rukh-lviv-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241029T160000Z
+DTEND:20241029T174500Z
+SUMMARY:Rukh Lviv 1-0 Karpaty Lviv
+DESCRIPTION:Corn na hÚcráine
+LOCATION:Arena Lviv\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250824-penuel-kryvyi-rih-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250824
+DTEND;VALUE=DATE:20250825
+SUMMARY:KARPATY | Corn na hÚcráine | Babhta na 64 | ✈️ | Penuel Kryvy
+ i Rih 🇺🇦
+DESCRIPTION:Tús an chluiche: 12:00 (Europe/Madrid) · Corn na hÚcráine\n
+ Staid: Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250824-penuel-kryvyi-rih-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250824T100000Z
+DTEND:20250824T114500Z
+SUMMARY:Penuel Kryvyi Rih 0-8 Karpaty Lviv
+DESCRIPTION:Corn na hÚcráine
+LOCATION:Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250918-bukovyna-chernivtsi-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250918
+DTEND;VALUE=DATE:20250919
+SUMMARY:KARPATY | Corn na hÚcráine | Babhta na 32 | ✈️ | Bukovyna Che
+ rnivtsi 🇺🇦
+DESCRIPTION:Tús an chluiche: 14:30 (Europe/Madrid) · Corn na hÚcráine\n
+ Staid: Bukovyna\, Chernivtsi
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250918-bukovyna-chernivtsi-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250918T123000Z
+DTEND:20250918T141500Z
+SUMMARY:Bukovyna Chernivtsi 1-0 Karpaty Lviv
+DESCRIPTION:Corn na hÚcráine
+LOCATION:Bukovyna\, Chernivtsi
+END:VEVENT
+BEGIN:VEVENT
 UID:ukrainiancup-20260822-karpaty-lviv-obolon-kyiv-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:KARPATY | Corn na hÚcráine | Babhta na 64 | 🏟️ | Obolon Kyiv
@@ -18,7 +533,7 @@ DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Corn na hÚcráine\n
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260822-karpaty-lviv-obolon-kyiv@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T150000Z
 DTEND:20260822T164500Z
 SUMMARY:Karpaty Lviv 2-0 Obolon Kyiv
@@ -27,7 +542,7 @@ LOCATION:Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260916-kolos-kovalivka-karpaty-lviv-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:KARPATY | Corn na hÚcráine | Babhta na 32 | ✈️ | Kolos Kovali
@@ -37,7 +552,7 @@ DESCRIPTION:Tús an chluiche: 11:00 (Europe/Madrid) · Corn na hÚcráine\n
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260916-kolos-kovalivka-karpaty-lviv@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260916T090000Z
 DTEND:20260916T104500Z
 SUMMARY:Kolos Kovalivka 2-3 Karpaty Lviv
@@ -46,7 +561,7 @@ LOCATION:Kolos\, Kovalivka\, Kyiv Oblast
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20261029-karpaty-lviv-oleksandriya-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:KARPATY | Corn na hÚcráine | Babhta na 16 | 🏟️ | Oleksandriy
@@ -56,7 +571,7 @@ DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Corn na hÚcráine\n
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20261029-karpaty-lviv-oleksandriya@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261029T160000Z
 DTEND:20261029T174500Z
 SUMMARY:Karpaty Lviv 2-1 Oleksandriya

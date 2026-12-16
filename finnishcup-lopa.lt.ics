@@ -7,8 +7,174 @@ X-WR-CALNAME:LoPa · Suomija taurė
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:finnishcup-20110402-lopa-fc-haka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110402
+DTEND;VALUE=DATE:20110403
+SUMMARY:LOPA | Suomija taurė | Etapas 5 | 🏟️ | FC Haka 🇫🇮
+DESCRIPTION:Rungtynių pradžia: 16:30 (Europe/Madrid) · Suomija taurė\nS
+ tadionas: Leppävaaran tekonurmi\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20110402-lopa-fc-haka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110402T143000Z
+DTEND:20110402T161500Z
+SUMMARY:LoPa 0-4 FC Haka
+DESCRIPTION:Suomija taurė
+LOCATION:Leppävaaran tekonurmi\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150130-opedot-lopa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150130
+DTEND;VALUE=DATE:20150131
+SUMMARY:LOPA | Suomija taurė | Antrasis etapas | ✈️ | OPedot 🇫🇮
+DESCRIPTION:Rungtynių pradžia: 19:00 (Europe/Madrid) · Suomija taurė\nS
+ tadionas: Pajulahden halli\, Nastola
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150130-opedot-lopa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150130T180000Z
+DTEND:20150130T194500Z
+SUMMARY:OPedot 2-0 LoPa
+DESCRIPTION:Suomija taurė
+LOCATION:Pajulahden halli\, Nastola
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160130-njs-2-lopa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160130
+DTEND;VALUE=DATE:20160131
+SUMMARY:LOPA | Suomija taurė | Antrasis etapas | ✈️ | NJS/2 🇫🇮
+DESCRIPTION:Rungtynių pradžia: 17:15 (Europe/Madrid) · Suomija taurė\nS
+ tadionas: Ratapuisto halli\, Vihti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160130-njs-2-lopa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160130T161500Z
+DTEND:20160130T180000Z
+SUMMARY:NJS/2 1-3 LoPa
+DESCRIPTION:Suomija taurė
+LOCATION:Ratapuisto halli\, Vihti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160220-lopa-ppj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160220
+DTEND;VALUE=DATE:20160221
+SUMMARY:LOPA | Suomija taurė | Trečiasis etapas | 🏟️ | PPJ 🇫🇮
+DESCRIPTION:Rungtynių pradžia: 18:45 (Europe/Madrid) · Suomija taurė\nS
+ tadionas: Ratapuisto TN\, Vihti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160220-lopa-ppj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160220T174500Z
+DTEND:20160220T193000Z
+SUMMARY:LoPa 3-1 PPJ
+DESCRIPTION:Suomija taurė
+LOCATION:Ratapuisto TN\, Vihti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160313-lopa-honka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160313
+DTEND;VALUE=DATE:20160314
+SUMMARY:LOPA | Suomija taurė | Ketvirtasis etapas | 🏟️ | Honka 🇫
+ 🇮
+DESCRIPTION:Rungtynių pradžia: 17:45 (Europe/Madrid) · Suomija taurė\nS
+ tadionas: Kisakallio TN\, Lohja
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160313-lopa-honka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160313T164500Z
+DTEND:20160313T183000Z
+SUMMARY:LoPa 0-5 Honka
+DESCRIPTION:Suomija taurė
+LOCATION:Kisakallio TN\, Lohja
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240315-fcfj-lopa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240315
+DTEND;VALUE=DATE:20240316
+SUMMARY:LOPA | Suomija taurė | Etapas 1 - Grup 5 | ✈️ | FCFJ 🇫🇮
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Suomija taurė\nS
+ tadionas: Söderkulla\, Sipoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240315-fcfj-lopa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240315T170000Z
+DTEND:20240315T184500Z
+SUMMARY:FCFJ 2-3 LoPa
+DESCRIPTION:Suomija taurė
+LOCATION:Söderkulla\, Sipoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240404-tups-m35-35-lopa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240404
+DTEND;VALUE=DATE:20240405
+SUMMARY:LOPA | Suomija taurė | Etapas 2 - Grup 4 | ✈️ | TuPS/M35 (+35)
+  🇫🇮
+DESCRIPTION:Rungtynių pradžia: 19:30 (Europe/Madrid) · Suomija taurė\nS
+ tadionas: Hyrylä UK\, Tuusula
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240404-tups-m35-35-lopa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240404T173000Z
+DTEND:20240404T191500Z
+SUMMARY:TuPS/M35 (+35) 2-4 LoPa
+DESCRIPTION:Suomija taurė
+LOCATION:Hyrylä UK\, Tuusula
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240421-fc-pohu-hurjin-lopa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240421
+DTEND;VALUE=DATE:20240422
+SUMMARY:LOPA | Suomija taurė | Etapas 3 - Grup 1 | ✈️ | FC POHU/Hurjin
+  🇫🇮
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Suomija taurė\nS
+ tadionas: Pirkkola\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240421-fc-pohu-hurjin-lopa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240421T160000Z
+DTEND:20240421T174500Z
+SUMMARY:FC POHU/Hurjin 0-6 LoPa
+DESCRIPTION:Suomija taurė
+LOCATION:Pirkkola\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240512-lopa-poxyt-tnt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240512
+DTEND;VALUE=DATE:20240513
+SUMMARY:LOPA | Suomija taurė | Etapas 4 - Grup 1 | 🏟️ | Pöxyt/TNT 
+ 🇫🇮
+DESCRIPTION:Rungtynių pradžia: 17:00 (Europe/Madrid) · Suomija taurė\nS
+ tadionas: Ojamo\, Lohja
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240512-lopa-poxyt-tnt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240512T150000Z
+DTEND:20240512T164500Z
+SUMMARY:LoPa 0-1 Pöxyt/TNT
+DESCRIPTION:Suomija taurė
+LOCATION:Ojamo\, Lohja
+END:VEVENT
+BEGIN:VEVENT
 UID:finnishcup-20260313-japs-akatemia-lopa-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
 SUMMARY:LOPA | Suomija taurė | Group 5 (Uusimaa) | ✈️ | JäPS/Akatemia
@@ -18,7 +184,7 @@ DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Suomija taurė\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260313-japs-akatemia-lopa@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260313T170000Z
 DTEND:20260313T184500Z
 SUMMARY:JäPS/Akatemia 0-5 LoPa
@@ -27,7 +193,7 @@ LOCATION:Keskusurheilukenttä TN\, Järvenpää
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260327-lopa-olarin-kiksi-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260327
 DTEND;VALUE=DATE:20260328
 SUMMARY:LOPA | Suomija taurė | Etapas 2 - Grup 1 | 🏟️ | Olarin Kiksi 
@@ -37,7 +203,7 @@ DESCRIPTION:Rungtynių pradžia: 19:00 (Europe/Madrid) · Suomija taurė\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260327-lopa-olarin-kiksi@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260327T180000Z
 DTEND:20260327T194500Z
 SUMMARY:LoPa 1-0 Olarin Kiksi
@@ -46,7 +212,7 @@ LOCATION:Taimisto TN\, Lohja
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260410-vjs-akatemia-lopa-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:LOPA | Suomija taurė | Etapas 3 - Grup 1 | ✈️ | VJS/Akatemia 
@@ -56,7 +222,7 @@ DESCRIPTION:Rungtynių pradžia: 18:30 (Europe/Madrid) · Suomija taurė\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260410-vjs-akatemia-lopa@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260410T163000Z
 DTEND:20260410T181500Z
 SUMMARY:VJS/Akatemia 4-1 LoPa

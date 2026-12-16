@@ -1,0 +1,617 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Slutsk · Baltkrievija kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20110615-neman-mosty-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110615
+DTEND;VALUE=DATE:20110616
+SUMMARY:SLUTSK | Baltkrievija kauss | Pirmā kārta | ✈️ | Neman Mosty 
+ 🇧🇾
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: Neman Stadium\, Mosty
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110615-neman-mosty-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110615T160000Z
+DTEND:20110615T174500Z
+SUMMARY:Neman Mosty 0-4 Slutsk
+DESCRIPTION:Baltkrievija kauss
+LOCATION:Neman Stadium\, Mosty
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110629-slutsk-dinamo-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110629
+DTEND;VALUE=DATE:20110630
+SUMMARY:SLUTSK | Baltkrievija kauss | Sešpadsmitdaļfināls | 🏟️ | Di
+ namo Minsk 🇧🇾
+DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: Shakhtyor Stadium\, Soligorsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110629-slutsk-dinamo-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110629T150000Z
+DTEND:20110629T164500Z
+SUMMARY:Slutsk 1-2 Dinamo Minsk
+DESCRIPTION:Baltkrievija kauss
+LOCATION:Shakhtyor Stadium\, Soligorsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120613-gorki-a-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120613
+DTEND;VALUE=DATE:20120614
+SUMMARY:SLUTSK | Baltkrievija kauss | Pirmā kārta | ✈️ | Gorki (A) 
+ 🇧🇾
+DESCRIPTION:Spēles sākums: 16:30 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: SDYuShOR-7 Stadium\, Mogilev
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120613-gorki-a-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120613T143000Z
+DTEND:20120613T161500Z
+SUMMARY:Gorki (A) 1-4 Slutsk
+DESCRIPTION:Baltkrievija kauss
+LOCATION:SDYuShOR-7 Stadium\, Mogilev
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120721-slutsk-dnepr-mogilev-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120721
+DTEND;VALUE=DATE:20120722
+SUMMARY:SLUTSK | Baltkrievija kauss | Sešpadsmitdaļfināls | 🏟️ | Dn
+ epr Mogilev 🇧🇾
+DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120721-slutsk-dnepr-mogilev@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120721T150000Z
+DTEND:20120721T164500Z
+SUMMARY:Slutsk 1-2 Dnepr Mogilev
+DESCRIPTION:Baltkrievija kauss
+LOCATION:City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130728-gomelzheldortrans-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130728
+DTEND;VALUE=DATE:20130729
+SUMMARY:SLUTSK | Baltkrievija kauss | Otrā kārta | ✈️ | Gomelzheldort
+ rans 🇧🇾
+DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: SDYuSShOR-8 Stadium\, Gomel
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130728-gomelzheldortrans-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130728T150000Z
+DTEND:20130728T164500Z
+SUMMARY:Gomelzheldortrans 0-3 Slutsk
+DESCRIPTION:Baltkrievija kauss
+LOCATION:SDYuSShOR-8 Stadium\, Gomel
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130824-slutsk-dnepr-mogilev-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130824
+DTEND;VALUE=DATE:20130825
+SUMMARY:SLUTSK | Baltkrievija kauss | Astotdaļfināls | 🏟️ | Dnepr Mo
+ gilev 🇧🇾
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130824-slutsk-dnepr-mogilev@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130824T140000Z
+DTEND:20130824T154500Z
+SUMMARY:Slutsk 0-1 Dnepr Mogilev
+DESCRIPTION:Baltkrievija kauss
+LOCATION:City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140725-lida-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140725
+DTEND;VALUE=DATE:20140726
+SUMMARY:SLUTSK | Baltkrievija kauss | Sešpadsmitdaļfināls | ✈️ | Lid
+ a 🇧🇾
+DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: Start Stadium\, Lida
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140725-lida-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140725T150000Z
+DTEND:20140725T164500Z
+SUMMARY:Lida 0-1 Slutsk
+DESCRIPTION:Baltkrievija kauss
+LOCATION:Start Stadium\, Lida
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20141011-bate-borisov-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141011
+DTEND;VALUE=DATE:20141012
+SUMMARY:SLUTSK | Baltkrievija kauss | Astotdaļfināls | ✈️ | BATE Bori
+ sov 🇧🇾
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: City Stadium\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20141011-bate-borisov-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141011T140000Z
+DTEND:20141011T154500Z
+SUMMARY:BATE Borisov 2-1 Slutsk
+DESCRIPTION:Baltkrievija kauss
+LOCATION:City Stadium\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150718-krumkachy-minsk-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150718
+DTEND;VALUE=DATE:20150719
+SUMMARY:SLUTSK | Baltkrievija kauss | Sešpadsmitdaļfināls - Pirmā spēl
+ e | ✈️ | Krumkachy Minsk 🇧🇾
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: SOK Olimpiysky\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150718-krumkachy-minsk-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150718T140000Z
+DTEND:20150718T154500Z
+SUMMARY:Krumkachy Minsk 2-2 Slutsk
+DESCRIPTION:Baltkrievija kauss
+LOCATION:SOK Olimpiysky\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150801-slutsk-krumkachy-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150801
+DTEND;VALUE=DATE:20150802
+SUMMARY:SLUTSK | Baltkrievija kauss | Sešpadsmitdaļfināls - Atbildes sp
+ ēle | 🏟️ | Krumkachy Minsk 🇧🇾
+DESCRIPTION:Spēles sākums: 16:30 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150801-slutsk-krumkachy-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150801T143000Z
+DTEND:20150801T161500Z
+SUMMARY:Slutsk 4-0 Krumkachy Minsk
+DESCRIPTION:Baltkrievija kauss
+LOCATION:City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20151114-gomel-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151114
+DTEND;VALUE=DATE:20151115
+SUMMARY:SLUTSK | Baltkrievija kauss | Astotdaļfināls - Pirmā spēle | 
+ ✈️ | Gomel 🇧🇾
+DESCRIPTION:Spēles sākums: 13:00 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: Central Stadium\, Gomel
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20151114-gomel-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151114T120000Z
+DTEND:20151114T134500Z
+SUMMARY:Gomel 0-3 Slutsk
+DESCRIPTION:Baltkrievija kauss
+LOCATION:Central Stadium\, Gomel
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20151121-slutsk-gomel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151121
+DTEND;VALUE=DATE:20151122
+SUMMARY:SLUTSK | Baltkrievija kauss | Astotdaļfināls - Atbildes spēle | 
+ 🏟️ | Gomel 🇧🇾
+DESCRIPTION:Spēles sākums: 12:00 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20151121-slutsk-gomel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151121T110000Z
+DTEND:20151121T124500Z
+SUMMARY:Slutsk 2-0 Gomel
+DESCRIPTION:Baltkrievija kauss
+LOCATION:City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160319-bate-borisov-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160319
+DTEND;VALUE=DATE:20160320
+SUMMARY:SLUTSK | Baltkrievija kauss | Ceturtdaļfināli - Pirmā spēle | 
+ ✈️ | BATE Borisov 🇧🇾
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160319-bate-borisov-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160319T150000Z
+DTEND:20160319T164500Z
+SUMMARY:BATE Borisov 1-0 Slutsk
+DESCRIPTION:Baltkrievija kauss
+LOCATION:Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160406-slutsk-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160406
+DTEND;VALUE=DATE:20160407
+SUMMARY:SLUTSK | Baltkrievija kauss | Ceturtdaļfināli - Atbildes spēle |
+  🏟️ | BATE Borisov 🇧🇾
+DESCRIPTION:Spēles sākums: 15:30 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160406-slutsk-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160406T133000Z
+DTEND:20160406T151500Z
+SUMMARY:Slutsk 0-2 BATE Borisov
+DESCRIPTION:Baltkrievija kauss
+LOCATION:City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160709-khimik-svetlogorsk-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160709
+DTEND;VALUE=DATE:20160710
+SUMMARY:SLUTSK | Baltkrievija kauss | Sešpadsmitdaļfināls | ✈️ | Khi
+ mik Svetlogorsk 🇧🇾
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: Khimik Stadium\, Svetlogorsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160709-khimik-svetlogorsk-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160709T140000Z
+DTEND:20160709T154500Z
+SUMMARY:Khimik Svetlogorsk 0-4 Slutsk
+DESCRIPTION:Baltkrievija kauss
+LOCATION:Khimik Stadium\, Svetlogorsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160921-slutsk-smorgon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:SLUTSK | Baltkrievija kauss | Astotdaļfināls | 🏟️ | Smorgon 
+ 🇧🇾
+DESCRIPTION:Spēles sākums: 15:30 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160921-slutsk-smorgon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T133000Z
+DTEND:20160921T151500Z
+SUMMARY:Slutsk 3-0 Smorgon
+DESCRIPTION:Baltkrievija kauss
+LOCATION:City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170315-torpedo-belaz-zhodino-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170315
+DTEND;VALUE=DATE:20170316
+SUMMARY:SLUTSK | Baltkrievija kauss | Ceturtdaļfināli - Pirmā spēle | 
+ ✈️ | Torpedo-BelAZ Zhodino 🇧🇾
+DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: Torpedo Stadium\, Zhodino
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170315-torpedo-belaz-zhodino-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170315T140000Z
+DTEND:20170315T154500Z
+SUMMARY:Torpedo-BelAZ Zhodino 1-0 Slutsk
+DESCRIPTION:Baltkrievija kauss
+LOCATION:Torpedo Stadium\, Zhodino
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170319-slutsk-torpedo-belaz-zhodino-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170319
+DTEND;VALUE=DATE:20170320
+SUMMARY:SLUTSK | Baltkrievija kauss | Ceturtdaļfināli - Atbildes spēle |
+  🏟️ | Torpedo-BelAZ Zhodino 🇧🇾
+DESCRIPTION:Spēles sākums: 14:00 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: Aleksandr Prokopenko Stadium\, Bobruisk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170319-slutsk-torpedo-belaz-zhodino@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170319T130000Z
+DTEND:20170319T144500Z
+SUMMARY:Slutsk 2-0 Torpedo-BelAZ Zhodino
+DESCRIPTION:Baltkrievija kauss
+LOCATION:Aleksandr Prokopenko Stadium\, Bobruisk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170405-slutsk-shakhtyor-soligorsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170405
+DTEND;VALUE=DATE:20170406
+SUMMARY:SLUTSK | Baltkrievija kauss | Pusfināli - Pirmā spēle | 🏟️ 
+ | Shakhtyor Soligorsk 🇧🇾
+DESCRIPTION:Spēles sākums: 16:30 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170405-slutsk-shakhtyor-soligorsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170405T143000Z
+DTEND:20170405T161500Z
+SUMMARY:Slutsk 1-2 Shakhtyor Soligorsk
+DESCRIPTION:Baltkrievija kauss
+LOCATION:City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170426-shakhtyor-soligorsk-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170426
+DTEND;VALUE=DATE:20170427
+SUMMARY:SLUTSK | Baltkrievija kauss | Pusfināli - Atbildes spēle | ✈️
+  | Shakhtyor Soligorsk 🇧🇾
+DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: Stroitel Stadium\, Soligorsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170426-shakhtyor-soligorsk-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170426T150000Z
+DTEND:20170426T164500Z
+SUMMARY:Shakhtyor Soligorsk 1-1 Slutsk
+DESCRIPTION:Baltkrievija kauss
+LOCATION:Stroitel Stadium\, Soligorsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170708-uas-dyussh-zhitkovichi-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170708
+DTEND;VALUE=DATE:20170709
+SUMMARY:SLUTSK | Baltkrievija kauss | Sešpadsmitdaļfināls | ✈️ | UAS
+ -DYuSSh-Zhitkovichi 🇧🇾
+DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: City Stadium\, Zhitkovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170708-uas-dyussh-zhitkovichi-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170708T150000Z
+DTEND:20170708T164500Z
+SUMMARY:UAS-DYuSSh-Zhitkovichi 0-3 Slutsk
+DESCRIPTION:Baltkrievija kauss
+LOCATION:City Stadium\, Zhitkovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170723-vitebsk-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170723
+DTEND;VALUE=DATE:20170724
+SUMMARY:SLUTSK | Baltkrievija kauss | Astotdaļfināls | ✈️ | Vitebsk 
+ 🇧🇾
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: Vitebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170723-vitebsk-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170723T140000Z
+DTEND:20170723T154500Z
+SUMMARY:Vitebsk 0-0 Slutsk
+DESCRIPTION:Baltkrievija kauss\nSlutsk won 4–2 on penalties.
+LOCATION:Vitebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180314-dinamo-brest-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180314
+DTEND;VALUE=DATE:20180315
+SUMMARY:SLUTSK | Baltkrievija kauss | Ceturtdaļfināli - Pirmā spēle | 
+ ✈️ | Dinamo Brest 🇧🇾
+DESCRIPTION:Spēles sākums: 14:30 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: Yunost Stadium\, Brest
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180314-dinamo-brest-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180314T133000Z
+DTEND:20180314T151500Z
+SUMMARY:Dinamo Brest 2-0 Slutsk
+DESCRIPTION:Baltkrievija kauss
+LOCATION:Yunost Stadium\, Brest
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180318-slutsk-dinamo-brest-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180318
+DTEND;VALUE=DATE:20180319
+SUMMARY:SLUTSK | Baltkrievija kauss | Ceturtdaļfināli - Atbildes spēle |
+  🏟️ | Dinamo Brest 🇧🇾
+DESCRIPTION:Spēles sākums: 12:30 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: Football Manege\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180318-slutsk-dinamo-brest@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180318T113000Z
+DTEND:20180318T131500Z
+SUMMARY:Slutsk 1-2 Dinamo Brest
+DESCRIPTION:Baltkrievija kauss
+LOCATION:Football Manege\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180728-naftan-novopolotsk-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180728
+DTEND;VALUE=DATE:20180729
+SUMMARY:SLUTSK | Baltkrievija kauss | Sešpadsmitdaļfināls | ✈️ | Naf
+ tan Novopolotsk 🇧🇾
+DESCRIPTION:Spēles sākums: 16:30 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180728-naftan-novopolotsk-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180728T143000Z
+DTEND:20180728T161500Z
+SUMMARY:Naftan Novopolotsk 0-1 Slutsk
+DESCRIPTION:Baltkrievija kauss
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180812-torpedo-minsk-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180812
+DTEND;VALUE=DATE:20180813
+SUMMARY:SLUTSK | Baltkrievija kauss | Astotdaļfināls | ✈️ | Torpedo M
+ insk 🇧🇾
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: Traktor Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180812-torpedo-minsk-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180812T140000Z
+DTEND:20180812T154500Z
+SUMMARY:Torpedo Minsk 0-2 Slutsk
+DESCRIPTION:Baltkrievija kauss
+LOCATION:Traktor Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20190310-dinamo-minsk-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190310
+DTEND;VALUE=DATE:20190311
+SUMMARY:SLUTSK | Baltkrievija kauss | Ceturtdaļfināli - Pirmā spēle | 
+ ✈️ | Dinamo Minsk 🇧🇾
+DESCRIPTION:Spēles sākums: 14:00 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20190310-dinamo-minsk-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190310T130000Z
+DTEND:20190310T144500Z
+SUMMARY:Dinamo Minsk 2-0 Slutsk
+DESCRIPTION:Baltkrievija kauss
+LOCATION:FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20190315-slutsk-dinamo-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190315
+DTEND;VALUE=DATE:20190316
+SUMMARY:SLUTSK | Baltkrievija kauss | Ceturtdaļfināli - Atbildes spēle |
+  🏟️ | Dinamo Minsk 🇧🇾
+DESCRIPTION:Spēles sākums: 11:00 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: Aleksandr Prokopenko Stadium\, Bobruisk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20190315-slutsk-dinamo-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190315T100000Z
+DTEND:20190315T114500Z
+SUMMARY:Slutsk 1-0 Dinamo Minsk
+DESCRIPTION:Baltkrievija kauss
+LOCATION:Aleksandr Prokopenko Stadium\, Bobruisk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200829-lokomotiv-gomel-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200829
+DTEND;VALUE=DATE:20200830
+SUMMARY:SLUTSK | Baltkrievija kauss | Sešpadsmitdaļfināls | ✈️ | Lok
+ omotiv Gomel 🇧🇾
+DESCRIPTION:Spēles sākums: 15:30 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: Lokomotiv Stadium\, Gomel
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200829-lokomotiv-gomel-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200829T133000Z
+DTEND:20200829T151500Z
+SUMMARY:Lokomotiv Gomel 0-2 Slutsk
+DESCRIPTION:Baltkrievija kauss
+LOCATION:Lokomotiv Stadium\, Gomel
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20201002-slutsk-shakhtyor-soligorsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201002
+DTEND;VALUE=DATE:20201003
+SUMMARY:SLUTSK | Baltkrievija kauss | Astotdaļfināls | 🏟️ | Shakhtyo
+ r Soligorsk 🇧🇾
+DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20201002-slutsk-shakhtyor-soligorsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201002T130000Z
+DTEND:20201002T144500Z
+SUMMARY:Slutsk 1-4 Shakhtyor Soligorsk
+DESCRIPTION:Baltkrievija kauss
+LOCATION:City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210623-malorita-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210623
+DTEND;VALUE=DATE:20210624
+SUMMARY:SLUTSK | Baltkrievija kauss | Trešā kārta | ✈️ | Malorita 
+ 🇧🇾
+DESCRIPTION:Spēles sākums: 16:45 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: City Stadium\, Malorita
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210623-malorita-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210623T144500Z
+DTEND:20210623T163000Z
+SUMMARY:Malorita 1-2 Slutsk
+DESCRIPTION:Baltkrievija kauss
+LOCATION:City Stadium\, Malorita
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210807-slutsk-dinamo-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210807
+DTEND;VALUE=DATE:20210808
+SUMMARY:SLUTSK | Baltkrievija kauss | Astotdaļfināls | 🏟️ | Dinamo M
+ insk 🇧🇾
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Baltkrievija kauss\nS
+ tadions: City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210807-slutsk-dinamo-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210807T140000Z
+DTEND:20210807T154500Z
+SUMMARY:Slutsk 0-4 Dinamo Minsk
+DESCRIPTION:Baltkrievija kauss
+LOCATION:City Stadium\, Slutsk
+END:VEVENT
+END:VCALENDAR

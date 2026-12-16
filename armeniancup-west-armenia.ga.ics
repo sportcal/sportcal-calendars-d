@@ -1,0 +1,218 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:West Armenia · Corn an Airméin
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:armeniancup-20190906-west-armenia-ani-yerevan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190906
+DTEND;VALUE=DATE:20190907
+SUMMARY:WEST ARMENIA | Corn an Airméin | Céad babhta | 🏟️ | Ani Yere
+ van 🇦🇲
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Corn an Airméin\nSt
+ aid: Dzoraghbyur Sports Centre\, Dzoraghbyur
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20190906-west-armenia-ani-yerevan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190906T130000Z
+DTEND:20190906T144500Z
+SUMMARY:West Armenia 7-1 Ani Yerevan
+DESCRIPTION:Corn an Airméin
+LOCATION:Dzoraghbyur Sports Centre\, Dzoraghbyur
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20191103-west-armenia-ararat-armenia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191103
+DTEND;VALUE=DATE:20191104
+SUMMARY:WEST ARMENIA | Corn an Airméin | Dara babhta | 🏟️ | Ararat-Ar
+ menia 🇦🇲
+DESCRIPTION:Tús an chluiche: 11:30 (Europe/Madrid) · Corn an Airméin\nSt
+ aid: Dzoraghbyur Training Centre\, Dzoraghbyur
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20191103-west-armenia-ararat-armenia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191103T103000Z
+DTEND:20191103T121500Z
+SUMMARY:West Armenia 0-5 Ararat-Armenia
+DESCRIPTION:Corn an Airméin
+LOCATION:Dzoraghbyur Training Centre\, Dzoraghbyur
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20200918-west-armenia-gandzasar-kapan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200918
+DTEND;VALUE=DATE:20200919
+SUMMARY:WEST ARMENIA | Corn an Airméin | Céad babhta | 🏟️ | Gandzasa
+ r Kapan 🇦🇲
+DESCRIPTION:Tús an chluiche: 14:30 (Europe/Madrid) · Corn an Airméin\nSt
+ aid: Football Academy Stadium\, Vagharshapat
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20200918-west-armenia-gandzasar-kapan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200918T123000Z
+DTEND:20200918T141500Z
+SUMMARY:West Armenia 3-2 Gandzasar Kapan
+DESCRIPTION:Corn an Airméin
+LOCATION:Football Academy Stadium\, Vagharshapat
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210311-west-armenia-ararat-yerevan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210311
+DTEND;VALUE=DATE:20210312
+SUMMARY:WEST ARMENIA | Corn an Airméin | Cluichí ceathrú ceannais | 🏟
+ ️ | Ararat Yerevan 🇦🇲
+DESCRIPTION:Tús an chluiche: 11:00 (Europe/Madrid) · Corn an Airméin\nSt
+ aid: Vagharshapat Football Academy\, Vagharshapat
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210311-west-armenia-ararat-yerevan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210311T100000Z
+DTEND:20210311T114500Z
+SUMMARY:West Armenia 2-0 Ararat Yerevan
+DESCRIPTION:Corn an Airméin
+LOCATION:Vagharshapat Football Academy\, Vagharshapat
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210403-ararat-yerevan-west-armenia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210403
+DTEND;VALUE=DATE:20210404
+SUMMARY:WEST ARMENIA | Corn an Airméin | Cluichí ceathrú ceannais | ✈
+ ️ | Ararat Yerevan 🇦🇲
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn an Airméin\nSt
+ aid: Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210403-ararat-yerevan-west-armenia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210403T140000Z
+DTEND:20210403T154500Z
+SUMMARY:Ararat Yerevan 5-1 West Armenia
+DESCRIPTION:Corn an Airméin
+LOCATION:Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20221005-west-armenia-alashkert-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221005
+DTEND;VALUE=DATE:20221006
+SUMMARY:WEST ARMENIA | Corn an Airméin | Céad babhta | 🏟️ | Alashker
+ t 🇦🇲
+DESCRIPTION:Tús an chluiche: 13:00 (Europe/Madrid) · Corn an Airméin\nSt
+ aid: Football Academy Stadium\, Vagharshapat
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20221005-west-armenia-alashkert@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221005T110000Z
+DTEND:20221005T124500Z
+SUMMARY:West Armenia 1-4 Alashkert
+DESCRIPTION:Corn an Airméin
+LOCATION:Football Academy Stadium\, Vagharshapat
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20231008-lernayin-artsakh-west-armenia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231008
+DTEND;VALUE=DATE:20231009
+SUMMARY:WEST ARMENIA | Corn an Airméin | Céad babhta | ✈️ | Lernayin 
+ Artsakh 🇦🇲
+DESCRIPTION:Tús an chluiche: 12:00 (Europe/Madrid) · Corn an Airméin\nSt
+ aid: Arevik Stadium\, Vayk
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20231008-lernayin-artsakh-west-armenia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231008T100000Z
+DTEND:20231008T114500Z
+SUMMARY:Lernayin Artsakh 0-1 West Armenia
+DESCRIPTION:Corn an Airméin
+LOCATION:Arevik Stadium\, Vayk
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20231123-van-west-armenia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231123
+DTEND;VALUE=DATE:20231124
+SUMMARY:WEST ARMENIA | Corn an Airméin | Dara babhta | ✈️ | Van 🇦
+ 🇲
+DESCRIPTION:Tús an chluiche: 11:00 (Europe/Madrid) · Corn an Airméin\nSt
+ aid: City Stadium\, Charentsavan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20231123-van-west-armenia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231123T100000Z
+DTEND:20231123T114500Z
+SUMMARY:Van 2-1 West Armenia
+DESCRIPTION:Corn an Airméin
+LOCATION:City Stadium\, Charentsavan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20241002-west-armenia-syunik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241002
+DTEND;VALUE=DATE:20241003
+SUMMARY:WEST ARMENIA | Corn an Airméin | Dara babhta | 🏟️ | Syunik 
+ 🇦🇲
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Corn an Airméin\nSt
+ aid: Junior Sport Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20241002-west-armenia-syunik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241002T130000Z
+DTEND:20241002T144500Z
+SUMMARY:West Armenia 2-1 Syunik
+DESCRIPTION:Corn an Airméin
+LOCATION:Junior Sport Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250306-van-west-armenia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250306
+DTEND;VALUE=DATE:20250307
+SUMMARY:WEST ARMENIA | Corn an Airméin | Cluichí ceathrú ceannais | ✈
+ ️ | Van 🇦🇲
+DESCRIPTION:Tús an chluiche: 12:00 (Europe/Madrid) · Corn an Airméin\nSt
+ aid: Charentsavan City Stadium\, Charentsavan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250306-van-west-armenia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250306T110000Z
+DTEND:20250306T124500Z
+SUMMARY:Van 3-0 West Armenia
+DESCRIPTION:Corn an Airméin
+LOCATION:Charentsavan City Stadium\, Charentsavan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250402-west-armenia-van-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250402
+DTEND;VALUE=DATE:20250403
+SUMMARY:WEST ARMENIA | Corn an Airméin | Cluichí ceathrú ceannais | 🏟
+ ️ | Van 🇦🇲
+DESCRIPTION:Tús an chluiche: 14:00 (Europe/Madrid) · Corn an Airméin\nSt
+ aid: Junior Sport Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250402-west-armenia-van@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250402T120000Z
+DTEND:20250402T134500Z
+SUMMARY:West Armenia 2-3 Van
+DESCRIPTION:Corn an Airméin
+LOCATION:Junior Sport Stadium\, Yerevan
+END:VEVENT
+END:VCALENDAR

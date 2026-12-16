@@ -7,8 +7,103 @@ X-WR-CALNAME:Arsimi · Põhja-Makedoonia karikas
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:kupmk-20230920-arsimi-tikvesh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230920
+DTEND;VALUE=DATE:20230921
+SUMMARY:ARSIMI | Põhja-Makedoonia karikas | Esimene ring | 🏟️ | Tikve
+ sh 🇲🇰
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Põhja-Makedoonia karika
+ s\nStaadion: Rechica Stadium\, Golema Rechica
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20230920-arsimi-tikvesh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230920T130000Z
+DTEND:20230920T144500Z
+SUMMARY:Arsimi 1-2 Tikvesh
+DESCRIPTION:Põhja-Makedoonia karikas
+LOCATION:Rechica Stadium\, Golema Rechica
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20240918-kozhuf-arsimi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240918
+DTEND;VALUE=DATE:20240919
+SUMMARY:ARSIMI | Põhja-Makedoonia karikas | Esimene ring | ✈️ | Kozhuf
+  🇲🇰
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Põhja-Makedoonia karika
+ s\nStaadion: Gradski stadion\, Gevgelija
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20240918-kozhuf-arsimi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240918T130000Z
+DTEND:20240918T144500Z
+SUMMARY:Kozhuf 1-2 Arsimi
+DESCRIPTION:Põhja-Makedoonia karikas
+LOCATION:Gradski stadion\, Gevgelija
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20241023-arsimi-voska-sport-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241023
+DTEND;VALUE=DATE:20241024
+SUMMARY:ARSIMI | Põhja-Makedoonia karikas | Teine ring | 🏟️ | Voska S
+ port 🇲🇰
+DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Põhja-Makedoonia karika
+ s\nStaadion: Gradski stadion\, Gostivar
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20241023-arsimi-voska-sport@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241023T120000Z
+DTEND:20241023T134500Z
+SUMMARY:Arsimi 3-1 Voska Sport
+DESCRIPTION:Põhja-Makedoonia karikas
+LOCATION:Gradski stadion\, Gostivar
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20250226-ap-brera-arsimi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250226
+DTEND;VALUE=DATE:20250227
+SUMMARY:ARSIMI | Põhja-Makedoonia karikas | Veerandfinaalid | ✈️ | AP 
+ Brera 🇲🇰
+DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Põhja-Makedoonia karika
+ s\nStaadion: Stadion Blagoj Istatov\, Strumica
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20250226-ap-brera-arsimi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250226T130000Z
+DTEND:20250226T144500Z
+SUMMARY:AP Brera 1-1 Arsimi
+DESCRIPTION:Põhja-Makedoonia karikas\nAP Brera won 4–3 on penalties.
+LOCATION:Stadion Blagoj Istatov\, Strumica
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20250827-belasica-arsimi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250827
+DTEND;VALUE=DATE:20250828
+SUMMARY:ARSIMI | Põhja-Makedoonia karikas | Esimene ring | ✈️ | Belasi
+ ca 🇲🇰
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Põhja-Makedoonia karika
+ s\nStaadion: Stadion Blagoj Istatov\, Strumica
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20250827-belasica-arsimi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250827T140000Z
+DTEND:20250827T154500Z
+SUMMARY:Belasica 2-2 Arsimi
+DESCRIPTION:Põhja-Makedoonia karikas\nBelasica won 3–2 on penalties.
+LOCATION:Stadion Blagoj Istatov\, Strumica
+END:VEVENT
+BEGIN:VEVENT
 UID:kupmk-20260924-mogila-arsimi-dia@sportcal
-DTSTAMP:20261212T025321Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20260925
 SUMMARY:ARSIMI | Põhja-Makedoonia karikas | Esimene ring | ✈️ | Mogila
@@ -18,7 +113,7 @@ DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Põhja-Makedoonia karika
 END:VEVENT
 BEGIN:VEVENT
 UID:kupmk-20260924-mogila-arsimi@sportcal
-DTSTAMP:20261212T025321Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260924T140000Z
 DTEND:20260924T154500Z
 SUMMARY:Mogila 0-12 Arsimi
@@ -27,7 +122,7 @@ LOCATION:Stadion Dimche Sarvanov "Mogilcheto"\, Mogila
 END:VEVENT
 BEGIN:VEVENT
 UID:kupmk-20261125-ap-brera-arsimi-dia@sportcal
-DTSTAMP:20261212T025321Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:ARSIMI | Põhja-Makedoonia karikas | Teine ring | ✈️ | AP Brera
@@ -37,7 +132,7 @@ DESCRIPTION:Mängu algus: 13:00 (Europe/Madrid) · Põhja-Makedoonia karika
 END:VEVENT
 BEGIN:VEVENT
 UID:kupmk-20261125-ap-brera-arsimi@sportcal
-DTSTAMP:20261212T025321Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261125T120000Z
 DTEND:20261125T134500Z
 SUMMARY:AP Brera 1-3 Arsimi

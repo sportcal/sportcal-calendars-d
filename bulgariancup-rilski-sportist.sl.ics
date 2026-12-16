@@ -7,8 +7,63 @@ X-WR-CALNAME:Rilski Sportist · Bolgarski pokal
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:bulgariancup-20241013-rilski-sportist-dunav-ruse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241013
+DTEND;VALUE=DATE:20241014
+SUMMARY:RILSKI | Bolgarski pokal | Predkrog | 🏟️ | Dunav Ruse 🇧🇬
+DESCRIPTION:Začetek: 14:00 (Europe/Madrid) · Bolgarski pokal\nStadion: St
+ adion Iskar\, Samokov
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20241013-rilski-sportist-dunav-ruse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241013T120000Z
+DTEND:20241013T134500Z
+SUMMARY:Rilski Sportist 1-3 Dunav Ruse
+DESCRIPTION:Bolgarski pokal
+LOCATION:Stadion Iskar\, Samokov
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251011-rilski-sportist-belasitsa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251011
+DTEND;VALUE=DATE:20251012
+SUMMARY:RILSKI | Bolgarski pokal | Predkrog | 🏟️ | Belasitsa 🇧🇬
+DESCRIPTION:Začetek: 14:00 (Europe/Madrid) · Bolgarski pokal\nStadion: St
+ adion Iskar\, Samokov
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251011-rilski-sportist-belasitsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251011T120000Z
+DTEND:20251011T134500Z
+SUMMARY:Rilski Sportist 2-1 Belasitsa
+DESCRIPTION:Bolgarski pokal
+LOCATION:Stadion Iskar\, Samokov
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251028-rilski-sportist-lokomotiv-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251028
+DTEND;VALUE=DATE:20251029
+SUMMARY:RILSKI | Bolgarski pokal | Šestnajstina finala | 🏟️ | Lokomot
+ iv Sofia 🇧🇬
+DESCRIPTION:Začetek: 12:30 (Europe/Madrid) · Bolgarski pokal\nStadion: St
+ adion Iskar\, Samokov
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251028-rilski-sportist-lokomotiv-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251028T113000Z
+DTEND:20251028T131500Z
+SUMMARY:Rilski Sportist 2-3 Lokomotiv Sofia
+DESCRIPTION:Bolgarski pokal
+LOCATION:Stadion Iskar\, Samokov
+END:VEVENT
+BEGIN:VEVENT
 UID:bulgariancup-20261004-zagorets-rilski-sportist-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:RILSKI | Bolgarski pokal | Predkrog | ✈️ | Zagorets 🇧🇬
@@ -17,7 +72,7 @@ DESCRIPTION:Začetek: 14:00 (Europe/Madrid) · Bolgarski pokal\nStadion: St
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20261004-zagorets-rilski-sportist@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261004T120000Z
 DTEND:20261004T134500Z
 SUMMARY:Zagorets 0-4 Rilski Sportist
@@ -26,7 +81,7 @@ LOCATION:Stadion Zagorets\, Nova Zagora
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20261017-rilski-sportist-dunav-ruse-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:RILSKI | Bolgarski pokal | Šestnajstina finala | 🏟️ | Dunav R
@@ -36,7 +91,7 @@ DESCRIPTION:Začetek: 14:00 (Europe/Madrid) · Bolgarski pokal\nStadion: St
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20261017-rilski-sportist-dunav-ruse@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261017T120000Z
 DTEND:20261017T134500Z
 SUMMARY:Rilski Sportist 2-3 Dunav Ruse

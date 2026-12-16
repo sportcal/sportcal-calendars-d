@@ -7,8 +7,45 @@ X-WR-CALNAME:PonPa · Pokal Finska
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:finnishcup-20240225-puleward-city-ponpa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240225
+DTEND;VALUE=DATE:20240226
+SUMMARY:PONPA | Pokal Finska | 1. krog - Grup 10 | ✈️ | Puleward City 
+ 🇫🇮
+DESCRIPTION:Začetek: 15:00 (Europe/Madrid) · Pokal Finska\nStadion: Hein
+ äpää PH\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240225-puleward-city-ponpa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240225T140000Z
+DTEND:20240225T154500Z
+SUMMARY:Puleward City 1-6 PonPa
+DESCRIPTION:Pokal Finska
+LOCATION:Heinäpää PH\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240316-kapa-ponpa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240316
+DTEND;VALUE=DATE:20240317
+SUMMARY:PONPA | Pokal Finska | 2. krog - Grup 8 | ✈️ | KaPa 🇫🇮
+DESCRIPTION:Začetek: 13:00 (Europe/Madrid) · Pokal Finska\nStadion: Pallo
+ halli\, Kajaani
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240316-kapa-ponpa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240316T120000Z
+DTEND:20240316T134500Z
+SUMMARY:KaPa 3-0 PonPa
+DESCRIPTION:Pokal Finska
+LOCATION:Pallohalli\, Kajaani
+END:VEVENT
+BEGIN:VEVENT
 UID:finnishcup-20260308-ropo-ponpa-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260308
 DTEND;VALUE=DATE:20260309
 SUMMARY:PONPA | Pokal Finska | Group 10 (North Ostrobothnia\, Lapland\, Kem
@@ -18,7 +55,7 @@ DESCRIPTION:Začetek: 13:10 (Europe/Madrid) · Pokal Finska\nStadion: Ounas
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260308-ropo-ponpa@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260308T121000Z
 DTEND:20260308T135500Z
 SUMMARY:RoPo 6-2 PonPa

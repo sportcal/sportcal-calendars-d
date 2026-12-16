@@ -1,0 +1,121 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tervarit-j · Bikar Finnland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220326-black-eagles-tervarit-j-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220326
+DTEND;VALUE=DATE:20220327
+SUMMARY:TERVARIT-J | Bikar Finnland | Önnur umferð - Grup 8 | ✈️ | Bl
+ ack Eagles 🇫🇮
+DESCRIPTION:Upphaf leiks: 15:30 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Tellushallen\, Jakobstad
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220326-black-eagles-tervarit-j@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220326T143000Z
+DTEND:20220326T161500Z
+SUMMARY:Black Eagles 2-4 Tervarit-j
+DESCRIPTION:Bikar Finnland
+LOCATION:Tellushallen\, Jakobstad
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220413-tervarit-j-vaasan-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220413
+DTEND;VALUE=DATE:20220414
+SUMMARY:TERVARIT-J | Bikar Finnland | Þriðja umferð - Grup 3 | 🏟️ |
+  Vaasan Palloseura 🇫🇮
+DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Heinäpään palloiluhalli\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220413-tervarit-j-vaasan-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220413T150000Z
+DTEND:20220413T164500Z
+SUMMARY:Tervarit-j 0-8 Vaasan Palloseura
+DESCRIPTION:Bikar Finnland
+LOCATION:Heinäpään palloiluhalli\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230319-tervarit-j-roi-utd-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230319
+DTEND;VALUE=DATE:20230320
+SUMMARY:TERVARIT-J | Bikar Finnland | 1. umferð - Grup 10 | 🏟️ | ROI 
+ UTD 🇫🇮
+DESCRIPTION:Bikar Finnland\nLeikvangur: Heinäpää\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230319-tervarit-j-roi-utd@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230319
+DTEND;VALUE=DATE:20230320
+SUMMARY:Tervarit-j 7-0 ROI UTD
+DESCRIPTION:Bikar Finnland
+LOCATION:Heinäpää\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230410-kajaanin-palloilijat-tervarit-j-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230410
+DTEND;VALUE=DATE:20230411
+SUMMARY:TERVARIT-J | Bikar Finnland | 2. umferð - Grup 8 | ✈️ | Kajaan
+ in Palloilijat 🇫🇮
+DESCRIPTION:Bikar Finnland\nLeikvangur: Pallohalli\, Kajaani
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230410-kajaanin-palloilijat-tervarit-j@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230410
+DTEND;VALUE=DATE:20230411
+SUMMARY:Kajaanin Palloilijat 0-2 Tervarit-j
+DESCRIPTION:Bikar Finnland
+LOCATION:Pallohalli\, Kajaani
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240225-ajax-tervarit-j-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240225
+DTEND;VALUE=DATE:20240226
+SUMMARY:TERVARIT-J | Bikar Finnland | 1. umferð - Grup 10 | ✈️ | Ajax 
+ 🇳🇱
+DESCRIPTION:Upphaf leiks: 19:30 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Kempele Areena\, Kempele
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240225-ajax-tervarit-j@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240225T183000Z
+DTEND:20240225T201500Z
+SUMMARY:Ajax 0-3 Tervarit-j
+DESCRIPTION:Bikar Finnland
+LOCATION:Kempele Areena\, Kempele
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240327-tervarit-j-keps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240327
+DTEND;VALUE=DATE:20240328
+SUMMARY:TERVARIT-J | Bikar Finnland | 2. umferð - Grup 8 | 🏟️ | KePS 
+ 🇫🇮
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Heinäpää PH\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240327-tervarit-j-keps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240327T170000Z
+DTEND:20240327T184500Z
+SUMMARY:Tervarit-j 0-1 KePS
+DESCRIPTION:Bikar Finnland
+LOCATION:Heinäpää PH\, Oulu
+END:VEVENT
+END:VCALENDAR

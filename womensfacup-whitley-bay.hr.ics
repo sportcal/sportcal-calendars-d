@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Whitley Bay · Ženski FA kup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20131201-whitley-bay-brighouse-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131201
+DTEND;VALUE=DATE:20131202
+SUMMARY:WHITLEY BAY | Ženski FA kup | First round proper | 🏟️ | Brigh
+ ouse Town 🇬🇧
+DESCRIPTION:Ženski FA kup\nStadion: Hillheads Park\, Whitley Bay
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20131201-whitley-bay-brighouse-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131201
+DTEND;VALUE=DATE:20131202
+SUMMARY:Whitley Bay 2-1 Brighouse Town
+DESCRIPTION:Ženski FA kup
+LOCATION:Hillheads Park\, Whitley Bay
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140112-whitley-bay-blackburn-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140112
+DTEND;VALUE=DATE:20140113
+SUMMARY:WHITLEY BAY | Ženski FA kup | Second round proper | 🏟️ | Blac
+ kburn Rovers 🇬🇧
+DESCRIPTION:Ženski FA kup\nStadion: Hillheads Park\, Whitley Bay
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140112-whitley-bay-blackburn-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140112
+DTEND;VALUE=DATE:20140113
+SUMMARY:Whitley Bay 0-1 Blackburn Rovers
+DESCRIPTION:Ženski FA kup
+LOCATION:Hillheads Park\, Whitley Bay
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20151213-tranmere-rovers-whitley-bay-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151213
+DTEND;VALUE=DATE:20151214
+SUMMARY:WHITLEY BAY | Ženski FA kup | First round proper | ✈️ | Tranme
+ re Rovers 🇬🇧
+DESCRIPTION:Ženski FA kup\nStadion: Ellesmere Port Sports Village\, Ellesm
+ ere Port
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20151213-tranmere-rovers-whitley-bay@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151213
+DTEND;VALUE=DATE:20151214
+SUMMARY:Tranmere Rovers 2-3 Whitley Bay
+DESCRIPTION:Ženski FA kup
+LOCATION:Ellesmere Port Sports Village\, Ellesmere Port
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20160124-whitley-bay-stoke-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160124
+DTEND;VALUE=DATE:20160125
+SUMMARY:WHITLEY BAY | Ženski FA kup | Second round proper | 🏟️ | Stok
+ e City 🇬🇧
+DESCRIPTION:Ženski FA kup\nStadion: Hillheads Park\, Whitley Bay
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20160124-whitley-bay-stoke-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160124
+DTEND;VALUE=DATE:20160125
+SUMMARY:Whitley Bay 0-2 Stoke City
+DESCRIPTION:Ženski FA kup
+LOCATION:Hillheads Park\, Whitley Bay
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Beylerbeyi · Turcijas kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20180829-maltepespor-beylerbeyi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180829
+DTEND;VALUE=DATE:20180830
+SUMMARY:BEYLERBEYI | Turcijas kauss | Pirmā kārta | ✈️ | Maltepespor 
+ 🇹🇷
+DESCRIPTION:Turcijas kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180829-maltepespor-beylerbeyi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180829
+DTEND;VALUE=DATE:20180830
+SUMMARY:Maltepespor 1-0 Beylerbeyi
+DESCRIPTION:Turcijas kauss\nPēc papildlaika.
+END:VEVENT
+END:VCALENDAR

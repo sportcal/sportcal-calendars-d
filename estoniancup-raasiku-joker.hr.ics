@@ -7,8 +7,43 @@ X-WR-CALNAME:Raasiku Joker · Kup Estonija
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:estoniancup-20250727-tallinna-wolves-raasiku-joker-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250727
+DTEND;VALUE=DATE:20250728
+SUMMARY:RAASIKU JOKER | Kup Estonija | 1/32 finala | ✈️ | Tallinna Wolv
+ es 🇪🇪
+DESCRIPTION:Kup Estonija\nStadion: Nike Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250727-tallinna-wolves-raasiku-joker@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250727
+DTEND;VALUE=DATE:20250728
+SUMMARY:Tallinna Wolves 3-4 Raasiku Joker
+DESCRIPTION:Kup Estonija
+LOCATION:Nike Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250820-raasiku-joker-nomme-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250820
+DTEND;VALUE=DATE:20250821
+SUMMARY:RAASIKU JOKER | Kup Estonija | Šesnaestina finala | 🏟️ | Nõm
+ me United 🇪🇪
+DESCRIPTION:Kup Estonija
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250820-raasiku-joker-nomme-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250820
+DTEND;VALUE=DATE:20250821
+SUMMARY:Raasiku Joker 1-4 Nõmme United
+DESCRIPTION:Kup Estonija
+END:VEVENT
+BEGIN:VEVENT
 UID:estoniancup-20260722-arukula-vigri-raasiku-joker-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260722
 DTEND;VALUE=DATE:20260723
 SUMMARY:RAASIKU JOKER | Kup Estonija | 1/32 finala | ✈️ | Aruküla Vigr
@@ -17,7 +52,7 @@ DESCRIPTION:Kup Estonija\nStadion: Lilleküla Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260722-arukula-vigri-raasiku-joker@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260722
 DTEND;VALUE=DATE:20260723
 SUMMARY:Aruküla Vigri 0-1 Raasiku Joker
@@ -26,7 +61,7 @@ LOCATION:Lilleküla Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260812-elva-raasiku-joker-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260812
 DTEND;VALUE=DATE:20260813
 SUMMARY:RAASIKU JOKER | Kup Estonija | Šesnaestina finala | ✈️ | Elva 
@@ -35,7 +70,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Kup Estonija
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260812-elva-raasiku-joker@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260812
 DTEND;VALUE=DATE:20260813
 SUMMARY:Elva - Raasiku Joker · TBD

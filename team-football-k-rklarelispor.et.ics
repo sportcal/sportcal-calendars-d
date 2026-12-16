@@ -7,8 +7,401 @@ X-WR-CALNAME:Kırklarelispor · Totes les competicions
 X-WR-CALDESC:Totes les competicions: TFF 2. Lig\, Turkish Cup.
 X-SPORTCAL-COMBINED:lig2trred,turkishcup
 BEGIN:VEVENT
+UID:turkishcup-20170919-k-rklarelispor-nigde-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:KIRKLARELI | Türgi karikas | Kolmas ring | 🏟️ | Niğde Beledi
+ yespor 🇹🇷
+DESCRIPTION:Türgi karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20170919-k-rklarelispor-nigde-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:Kırklarelispor 1-3 Niğde Belediyespor
+DESCRIPTION:Türgi karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180925-k-rklarelispor-utas-usakspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:KIRKLARELI | Türgi karikas | Kolmas ring | 🏟️ | Utaş Uşaksp
+ or 🇹🇷
+DESCRIPTION:Türgi karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180925-k-rklarelispor-utas-usakspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:Kırklarelispor 4-1 Utaş Uşakspor
+DESCRIPTION:Türgi karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181031-yeni-malatyaspor-k-rklarelispor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181031
+DTEND;VALUE=DATE:20181101
+SUMMARY:KIRKLARELI | Türgi karikas | Neljas ring | ✈️ | Yeni Malatyasp
+ or 🇹🇷
+DESCRIPTION:Türgi karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181031-yeni-malatyaspor-k-rklarelispor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181031
+DTEND;VALUE=DATE:20181101
+SUMMARY:Yeni Malatyaspor 1-0 Kırklarelispor
+DESCRIPTION:Türgi karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201104-umraniyespor-k-rklarelispor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201104
+DTEND;VALUE=DATE:20201105
+SUMMARY:KIRKLARELI | Türgi karikas | Kolmas ring | ✈️ | Ümraniyespor 
+ 🇹🇷
+DESCRIPTION:Mängu algus: 11:00 (Europe/Madrid) · Türgi karikas\nStaadion
+ : Ümraniye Belediyesi Şehir\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201104-umraniyespor-k-rklarelispor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201104T100000Z
+DTEND:20201104T114500Z
+SUMMARY:Ümraniyespor 0-1 Kırklarelispor
+DESCRIPTION:Türgi karikas
+LOCATION:Ümraniye Belediyesi Şehir\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201126-goztepe-k-rklarelispor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201126
+DTEND;VALUE=DATE:20201127
+SUMMARY:KIRKLARELI | Türgi karikas | Neljas ring | ✈️ | Göztepe 🇹
+ 🇷
+DESCRIPTION:Mängu algus: 19:00 (Europe/Madrid) · Türgi karikas\nStaadion
+ : Gürsel Aksel\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201126-goztepe-k-rklarelispor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201126T180000Z
+DTEND:20201126T194500Z
+SUMMARY:Göztepe 2-0 Kırklarelispor
+DESCRIPTION:Türgi karikas
+LOCATION:Gürsel Aksel\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211027-k-rklarelispor-osmaniyespor-fk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211027
+DTEND;VALUE=DATE:20211028
+SUMMARY:KIRKLARELI | Türgi karikas | Kolmas ring | 🏟️ | Osmaniyespor 
+ FK 🇹🇷
+DESCRIPTION:Mängu algus: 13:00 (Europe/Madrid) · Türgi karikas\nStaadion
+ : Kırklareli Atatürk\, Kirklareli
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211027-k-rklarelispor-osmaniyespor-fk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211027T110000Z
+DTEND:20211027T124500Z
+SUMMARY:Kırklarelispor 0-1 Osmaniyespor FK
+DESCRIPTION:Türgi karikas
+LOCATION:Kırklareli Atatürk\, Kirklareli
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20220928-k-rklarelispor-siirt-il-ozel-idare-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220928
+DTEND;VALUE=DATE:20220929
+SUMMARY:KIRKLARELI | Türgi karikas | Teine ring | 🏟️ | Siirt İl Öze
+ l İdare 🇹🇷
+DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Türgi karikas\nStaadion
+ : -\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20220928-k-rklarelispor-siirt-il-ozel-idare@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220928T120000Z
+DTEND:20220928T134500Z
+SUMMARY:Kırklarelispor 5-0 Siirt İl Özel İdare
+DESCRIPTION:Türgi karikas
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221019-k-rklarelispor-52-orduspor-fk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:KIRKLARELI | Türgi karikas | Kolmas ring | 🏟️ | 52 Orduspor F
+ K 🇹🇷
+DESCRIPTION:Mängu algus: 12:00 (Europe/Madrid) · Türgi karikas\nStaadion
+ : -\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221019-k-rklarelispor-52-orduspor-fk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221019T100000Z
+DTEND:20221019T114500Z
+SUMMARY:Kırklarelispor 2-0 52 Orduspor FK
+DESCRIPTION:Türgi karikas
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221110-caykur-rizespor-k-rklarelispor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221110
+DTEND;VALUE=DATE:20221111
+SUMMARY:KIRKLARELI | Türgi karikas | Neljas ring | ✈️ | Çaykur Rizesp
+ or 🇹🇷
+DESCRIPTION:Mängu algus: 13:00 (Europe/Madrid) · Türgi karikas\nStaadion
+ : -\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221110-caykur-rizespor-k-rklarelispor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221110T120000Z
+DTEND:20221110T134500Z
+SUMMARY:Çaykur Rizespor 2-1 Kırklarelispor
+DESCRIPTION:Türgi karikas
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231010-k-rklarelispor-corluspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231010
+DTEND;VALUE=DATE:20231011
+SUMMARY:KIRKLARELI | Türgi karikas | Teine ring | 🏟️ | Çorluspor 
+ 🇹🇷
+DESCRIPTION:Mängu algus: 13:00 (Europe/Madrid) · Türgi karikas\nStaadion
+ : Kırklarelispor Atatürk\, Kirklareli
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231010-k-rklarelispor-corluspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231010T110000Z
+DTEND:20231010T124500Z
+SUMMARY:Kırklarelispor 1-0 Çorluspor
+DESCRIPTION:Türgi karikas
+LOCATION:Kırklarelispor Atatürk\, Kirklareli
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231101-k-rklarelispor-karakopru-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:KIRKLARELI | Türgi karikas | Kolmas ring | 🏟️ | Karaköprü B
+ elediyespor 🇹🇷
+DESCRIPTION:Mängu algus: 12:00 (Europe/Madrid) · Türgi karikas\nStaadion
+ : Kırklareli Atatürk\, Kirklareli
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231101-k-rklarelispor-karakopru-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231101T110000Z
+DTEND:20231101T124500Z
+SUMMARY:Kırklarelispor 1-0 Karaköprü Belediyespor
+DESCRIPTION:Türgi karikas
+LOCATION:Kırklareli Atatürk\, Kirklareli
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231206-altay-k-rklarelispor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231206
+DTEND;VALUE=DATE:20231207
+SUMMARY:KIRKLARELI | Türgi karikas | Neljas ring | ✈️ | Altay 🇹🇷
+DESCRIPTION:Mängu algus: 12:00 (Europe/Madrid) · Türgi karikas\nStaadion
+ : Alsancak Mustafa Denizli\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231206-altay-k-rklarelispor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231206T110000Z
+DTEND:20231206T124500Z
+SUMMARY:Altay 2-3 Kırklarelispor
+DESCRIPTION:Türgi karikas
+LOCATION:Alsancak Mustafa Denizli\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20240116-fatih-karagumruk-k-rklarelispor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240116
+DTEND;VALUE=DATE:20240117
+SUMMARY:KIRKLARELI | Türgi karikas | Viies ring | ✈️ | Fatih Karagümr
+ ük 🇹🇷
+DESCRIPTION:Mängu algus: 11:00 (Europe/Madrid) · Türgi karikas\nStaadion
+ : Atatürk Olimpiyat\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20240116-fatih-karagumruk-k-rklarelispor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240116T100000Z
+DTEND:20240116T114500Z
+SUMMARY:Fatih Karagümrük 2-0 Kırklarelispor
+DESCRIPTION:Türgi karikas
+LOCATION:Atatürk Olimpiyat\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241009-yozgat-belediyesi-bozokspor-k-rklarelispor-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241009
+DTEND;VALUE=DATE:20241010
+SUMMARY:KIRKLARELI | Türgi karikas | Teine ring | ✈️ | Yozgat Belediye
+ si Bozokspor 🇹🇷
+DESCRIPTION:Mängu algus: 13:00 (Europe/Madrid) · Türgi karikas\nStaadion
+ : Sorgun İlçe\, Yozgat
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241009-yozgat-belediyesi-bozokspor-k-rklarelispor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241009T110000Z
+DTEND:20241009T124500Z
+SUMMARY:Yozgat Belediyesi Bozokspor 0-2 Kırklarelispor
+DESCRIPTION:Türgi karikas
+LOCATION:Sorgun İlçe\, Yozgat
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241030-yesil-yalova-k-rklarelispor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:KIRKLARELI | Türgi karikas | Kolmas ring | ✈️ | Yeşil Yalova 
+ 🇹🇷
+DESCRIPTION:Mängu algus: 11:30 (Europe/Madrid) · Türgi karikas\nStaadion
+ : Yalova Atatürk\, Yalova
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241030-yesil-yalova-k-rklarelispor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241030T103000Z
+DTEND:20241030T121500Z
+SUMMARY:Yeşil Yalova 0-4 Kırklarelispor
+DESCRIPTION:Türgi karikas
+LOCATION:Yalova Atatürk\, Yalova
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241204-yeni-mersin-idmanyurdu-k-rklarelispor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+SUMMARY:KIRKLARELI | Türgi karikas | Neljas ring | ✈️ | Yeni Mersin İ
+ dmanyurdu 🇹🇷
+DESCRIPTION:Mängu algus: 11:30 (Europe/Madrid) · Türgi karikas\nStaadion
+ : Mersin\, Mersin
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241204-yeni-mersin-idmanyurdu-k-rklarelispor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241204T103000Z
+DTEND:20241204T121500Z
+SUMMARY:Yeni Mersin İdmanyurdu 0-2 Kırklarelispor
+DESCRIPTION:Türgi karikas
+LOCATION:Mersin\, Mersin
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241219-k-rklarelispor-adana-demirspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241219
+DTEND;VALUE=DATE:20241220
+SUMMARY:KIRKLARELI | Türgi karikas | Viies ring | 🏟️ | Adana Demirspo
+ r 🇹🇷
+DESCRIPTION:Mängu algus: 12:30 (Europe/Madrid) · Türgi karikas\nStaadion
+ : Kırklareli Atatürk\, Kirklareli
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241219-k-rklarelispor-adana-demirspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241219T113000Z
+DTEND:20241219T131500Z
+SUMMARY:Kırklarelispor 2-0 Adana Demirspor
+DESCRIPTION:Türgi karikas
+LOCATION:Kırklareli Atatürk\, Kirklareli
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250108-k-rklarelispor-bodrum-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250108
+DTEND;VALUE=DATE:20250109
+SUMMARY:KIRKLARELI | Türgi karikas | Grupifaas - D-grupp | 🏟️ | Bodru
+ m 🇹🇷
+DESCRIPTION:Mängu algus: 11:00 (Europe/Madrid) · Türgi karikas\nStaadion
+ : Kırklareli Atatürk\, Kirklareli
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250108-k-rklarelispor-bodrum@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250108T100000Z
+DTEND:20250108T114500Z
+SUMMARY:Kırklarelispor 4-4 Bodrum
+DESCRIPTION:Türgi karikas
+LOCATION:Kırklareli Atatürk\, Kirklareli
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250204-besiktas-k-rklarelispor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250204
+DTEND;VALUE=DATE:20250205
+SUMMARY:KIRKLARELI | Türgi karikas | Grupifaas - D-grupp | ✈️ | Beşik
+ taş 🇹🇷
+DESCRIPTION:Mängu algus: 18:30 (Europe/Madrid) · Türgi karikas\nStaadion
+ : Atatürk Olimpiyat\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250204-besiktas-k-rklarelispor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250204T173000Z
+DTEND:20250204T191500Z
+SUMMARY:Beşiktaş 2-0 Kırklarelispor
+DESCRIPTION:Türgi karikas
+LOCATION:Atatürk Olimpiyat\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250225-k-rklarelispor-kocaelispor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250225
+DTEND;VALUE=DATE:20250226
+SUMMARY:KIRKLARELI | Türgi karikas | Grupifaas - D-grupp | 🏟️ | Kocae
+ lispor 🇹🇷
+DESCRIPTION:Mängu algus: 13:00 (Europe/Madrid) · Türgi karikas\nStaadion
+ : Kırklareli Atatürk\, Kirklareli
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250225-k-rklarelispor-kocaelispor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250225T120000Z
+DTEND:20250225T134500Z
+SUMMARY:Kırklarelispor 1-3 Kocaelispor
+DESCRIPTION:Türgi karikas
+LOCATION:Kırklareli Atatürk\, Kirklareli
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250903-k-rklarelispor-galata-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:KIRKLARELI | Türgi karikas | Esimene ring | 🏟️ | Galata 🇹
+ 🇷
+DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Türgi karikas\nStaadion
+ : Kırklareli Atatürk Stadium\, Kırklareli
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250903-k-rklarelispor-galata@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250903T120000Z
+DTEND:20250903T134500Z
+SUMMARY:Kırklarelispor 1-2 Galata
+DESCRIPTION:Türgi karikas
+LOCATION:Kırklareli Atatürk Stadium\, Kırklareli
+END:VEVENT
+BEGIN:VEVENT
 UID:lig2trred-20260913-iskenderunspor-k-rklarelispor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V2 | ✈️ | İskende
@@ -17,7 +410,7 @@ DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Fuat Tosyalı Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20260913-iskenderunspor-k-rklarelispor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:İskenderunspor 0-1 Kırklarelispor
@@ -26,7 +419,7 @@ LOCATION:Fuat Tosyalı Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20260920-k-rklarelispor-beyoglu-yeni-cars-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V3 | 🏟️ | Beyoğl
@@ -36,7 +429,7 @@ DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Kırklareli Atatürk S
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20260920-k-rklarelispor-beyoglu-yeni-cars@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Kırklarelispor 1-2 Beyoğlu Yeni Çarşı
@@ -45,7 +438,7 @@ LOCATION:Kırklareli Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20260927-erzincanspor-k-rklarelispor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V4 | ✈️ | Erzincan
@@ -55,7 +448,7 @@ DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Erzincan 13 Şubat Şe
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20260927-erzincanspor-k-rklarelispor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
 SUMMARY:Erzincanspor 0-0 Kırklarelispor
@@ -64,7 +457,7 @@ LOCATION:Erzincan 13 Şubat Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20261004-k-rklarelispor-sakaryaspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V5 | 🏟️ | Sakarya
@@ -74,7 +467,7 @@ DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Kırklareli Atatürk S
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20261004-k-rklarelispor-sakaryaspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:Kırklarelispor 1-3 Sakaryaspor
@@ -83,7 +476,7 @@ LOCATION:Kırklareli Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261006-k-rklarelispor-bayburtspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20261007
 SUMMARY:KIRKLARELI | Türgi karikas | Teine ring | 🏟️ | Bayburtspor 
@@ -93,7 +486,7 @@ DESCRIPTION:Mängu algus: 13:00 (Europe/Madrid) · Türgi karikas\nStaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261006-k-rklarelispor-bayburtspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261006T110000Z
 DTEND:20261006T124500Z
 SUMMARY:Kırklarelispor 1-0 Bayburtspor
@@ -102,7 +495,7 @@ LOCATION:Kırklareli Atatürk\, Kirklareli
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20261011-52-orduspor-k-rklarelispor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V6 | ✈️ | 52 Ordus
@@ -111,7 +504,7 @@ DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: 19 Eylül Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20261011-52-orduspor-k-rklarelispor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:52 Orduspor 2-1 Kırklarelispor
@@ -120,7 +513,7 @@ LOCATION:19 Eylül Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20261018-k-rklarelispor-ankara-demirspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V7 | 🏟️ | Ankara 
@@ -130,7 +523,7 @@ DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Kırklareli Atatürk S
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20261018-k-rklarelispor-ankara-demirspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Kırklarelispor 2-4 Ankara Demirspor
@@ -139,7 +532,7 @@ LOCATION:Kırklareli Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20261025-12-bingolspor-k-rklarelispor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V8 | ✈️ | 12 Bing
@@ -148,7 +541,7 @@ DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Bingöl Şehir Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20261025-12-bingolspor-k-rklarelispor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:12 Bingölspor 0-0 Kırklarelispor
@@ -157,7 +550,7 @@ LOCATION:Bingöl Şehir Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261028-ankaraspor-k-rklarelispor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:KIRKLARELI | Türgi karikas | Kolmas ring | ✈️ | Ankaraspor 
@@ -167,7 +560,7 @@ DESCRIPTION:Mängu algus: 11:30 (Europe/Madrid) · Türgi karikas\nStaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261028-ankaraspor-k-rklarelispor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T103000Z
 DTEND:20261028T121500Z
 SUMMARY:Ankaraspor 3-2 Kırklarelispor
@@ -176,7 +569,7 @@ LOCATION:Sincan 15 Temmuz Milli Birlik\, Ankara
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20261101-k-rklarelispor-serikspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V9 | 🏟️ | Seriksp
@@ -186,7 +579,7 @@ DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Kırklareli Atatürk S
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20261101-k-rklarelispor-serikspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Kırklarelispor 0-3 Serikspor
@@ -195,7 +588,7 @@ LOCATION:Kırklareli Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20261108-karacabey-belediyespor-k-rklarelispor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V10 | ✈️ | Karacab
@@ -205,7 +598,7 @@ DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Karacabey M. Fehmi Ger
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20261108-karacabey-belediyespor-k-rklarelispor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Karacabey Belediyespor 1-1 Kırklarelispor
@@ -214,7 +607,7 @@ LOCATION:Karacabey M. Fehmi Gerçeker Stadı
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20261114-k-rklarelispor-inegolspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V11 | 🏟️ | İneg
@@ -224,7 +617,7 @@ DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Kırklareli Atatürk S
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20261114-k-rklarelispor-inegolspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Kırklarelispor 1-0 İnegölspor
@@ -233,7 +626,7 @@ LOCATION:Kırklareli Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20261118-ankaragucu-k-rklarelispor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V12 | ✈️ | Ankarag
@@ -242,7 +635,7 @@ DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Eryaman Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20261118-ankaragucu-k-rklarelispor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Ankaragücü 1-1 Kırklarelispor
@@ -251,7 +644,7 @@ LOCATION:Eryaman Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20261122-k-rklarelispor-fethiyespor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V13 | 🏟️ | Fethiy
@@ -261,7 +654,7 @@ DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Kırklareli Atatürk S
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20261122-k-rklarelispor-fethiyespor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Kırklarelispor 5-0 Fethiyespor
@@ -270,7 +663,7 @@ LOCATION:Kırklareli Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20261129-1461-trabzon-k-rklarelispor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V14 | ✈️ | 1461 Tr
@@ -279,7 +672,7 @@ DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Yavuz Selim Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20261129-1461-trabzon-k-rklarelispor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:1461 Trabzon 2-0 Kırklarelispor
@@ -288,7 +681,7 @@ LOCATION:Yavuz Selim Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20261206-k-rklarelispor-adana-01-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V15 | 🏟️ | Adana 
@@ -298,7 +691,7 @@ DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Kırklareli Atatürk S
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20261206-k-rklarelispor-adana-01@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Kırklarelispor 1-1 Adana 01
@@ -308,7 +701,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20261213-kahramanmaras-istiklalspor-k-rklarelispor-dia@sportc
  al
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V16 | ✈️ | Kahrama
@@ -318,7 +711,7 @@ DESCRIPTION:TFF 2. Lig · Kırmızı Grup\nStaadion: Merkez Spor Kompleksi
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20261213-kahramanmaras-istiklalspor-k-rklarelispor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Kahramanmaraş İstiklalspor 6-1 Kırklarelispor
@@ -327,7 +720,7 @@ LOCATION:Merkez Spor Kompleksi Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20261220-k-rklarelispor-kutahyaspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V17 | 🏟️ | Kütah
@@ -336,7 +729,7 @@ DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20261220-k-rklarelispor-kutahyaspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Kırklarelispor - Kütahyaspor · TBD
@@ -346,7 +739,7 @@ LOCATION:Kırklareli Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270124-k-rklarelispor-iskenderunspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V19 | 🏟️ | İsken
@@ -355,7 +748,7 @@ DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270124-k-rklarelispor-iskenderunspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Kırklarelispor - İskenderunspor · TBD
@@ -365,7 +758,7 @@ LOCATION:Kırklareli Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270131-beyoglu-yeni-cars-k-rklarelispor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V20 | ✈️ | Beyoğl
@@ -374,7 +767,7 @@ DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270131-beyoglu-yeni-cars-k-rklarelispor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Beyoğlu Yeni Çarşı - Kırklarelispor · TBD
@@ -384,7 +777,7 @@ LOCATION:Bayrampaşa Çetin Emeç Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270207-k-rklarelispor-erzincanspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V21 | 🏟️ | Erzinc
@@ -393,7 +786,7 @@ DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270207-k-rklarelispor-erzincanspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Kırklarelispor - Erzincanspor · TBD
@@ -403,7 +796,7 @@ LOCATION:Kırklareli Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270214-sakaryaspor-k-rklarelispor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V22 | ✈️ | Sakarya
@@ -412,7 +805,7 @@ DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270214-sakaryaspor-k-rklarelispor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Sakaryaspor - Kırklarelispor · TBD
@@ -422,7 +815,7 @@ LOCATION:Sakarya Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270220-k-rklarelispor-52-orduspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V23 | 🏟️ | 52 Ord
@@ -431,7 +824,7 @@ DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270220-k-rklarelispor-52-orduspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Kırklarelispor - 52 Orduspor · TBD
@@ -441,7 +834,7 @@ LOCATION:Kırklareli Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270224-ankara-demirspor-k-rklarelispor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V24 | ✈️ | Ankara 
@@ -450,7 +843,7 @@ DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270224-ankara-demirspor-k-rklarelispor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Ankara Demirspor - Kırklarelispor · TBD
@@ -460,7 +853,7 @@ LOCATION:TCDD Ankara Demirspor Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270228-k-rklarelispor-12-bingolspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V25 | 🏟️ | 12 Bin
@@ -469,7 +862,7 @@ DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270228-k-rklarelispor-12-bingolspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Kırklarelispor - 12 Bingölspor · TBD
@@ -479,7 +872,7 @@ LOCATION:Kırklareli Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270307-serikspor-k-rklarelispor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V26 | ✈️ | Seriksp
@@ -488,7 +881,7 @@ DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270307-serikspor-k-rklarelispor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Serikspor - Kırklarelispor · TBD
@@ -498,7 +891,7 @@ LOCATION:Serik İsmail Oğan
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270314-k-rklarelispor-karacabey-belediyespor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V27 | 🏟️ | Karaca
@@ -507,7 +900,7 @@ DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270314-k-rklarelispor-karacabey-belediyespor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Kırklarelispor - Karacabey Belediyespor · TBD
@@ -517,7 +910,7 @@ LOCATION:Kırklareli Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270320-inegolspor-k-rklarelispor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V28 | ✈️ | İnegö
@@ -526,7 +919,7 @@ DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270320-inegolspor-k-rklarelispor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:İnegölspor - Kırklarelispor · TBD
@@ -536,7 +929,7 @@ LOCATION:İnegöl İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270324-k-rklarelispor-ankaragucu-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V29 | 🏟️ | Ankara
@@ -545,7 +938,7 @@ DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270324-k-rklarelispor-ankaragucu@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Kırklarelispor - Ankaragücü · TBD
@@ -555,7 +948,7 @@ LOCATION:Kırklareli Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270328-fethiyespor-k-rklarelispor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V30 | ✈️ | Fethiye
@@ -564,7 +957,7 @@ DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270328-fethiyespor-k-rklarelispor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Fethiyespor - Kırklarelispor · TBD
@@ -574,7 +967,7 @@ LOCATION:Fethiye İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270404-k-rklarelispor-1461-trabzon-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V31 | 🏟️ | 1461 T
@@ -583,7 +976,7 @@ DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270404-k-rklarelispor-1461-trabzon@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Kırklarelispor - 1461 Trabzon · TBD
@@ -593,7 +986,7 @@ LOCATION:Kırklareli Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270411-adana-01-k-rklarelispor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V32 | ✈️ | Adana 0
@@ -602,7 +995,7 @@ DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270411-adana-01-k-rklarelispor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Adana 01 - Kırklarelispor · TBD
@@ -613,7 +1006,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270418-k-rklarelispor-kahramanmaras-istiklalspor-dia@sportc
  al
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V33 | 🏟️ | Kahram
@@ -622,7 +1015,7 @@ DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270418-k-rklarelispor-kahramanmaras-istiklalspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Kırklarelispor - Kahramanmaraş İstiklalspor · TBD
@@ -632,7 +1025,7 @@ LOCATION:Kırklareli Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270424-kutahyaspor-k-rklarelispor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:KIRKLARELI | TFF 2. Lig · Kırmızı Grup | V34 | ✈️ | Kütahy
@@ -641,7 +1034,7 @@ DESCRIPTION:Aeg kinnitamata · TFF 2. Lig · Kırmızı Grup
 END:VEVENT
 BEGIN:VEVENT
 UID:lig2trred-20270424-kutahyaspor-k-rklarelispor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Kütahyaspor - Kırklarelispor · TBD

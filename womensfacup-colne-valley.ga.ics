@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Colne Valley · Corn FA na mBan
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20121209-parkwood-rangers-colne-valley-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121209
+DTEND;VALUE=DATE:20121210
+SUMMARY:COLNE VALLEY | Corn FA na mBan | First round proper | ✈️ | Park
+ wood Rangers 🇬🇧
+DESCRIPTION:Corn FA na mBan\nStaid: Bexley Park Sports & Social Club\, Bexl
+ ey
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20121209-parkwood-rangers-colne-valley@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121209
+DTEND;VALUE=DATE:20121210
+SUMMARY:Parkwood Rangers 1-4 Colne Valley
+DESCRIPTION:Corn FA na mBan
+LOCATION:Bexley Park Sports & Social Club\, Bexley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130106-colne-valley-yeovil-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130106
+DTEND;VALUE=DATE:20130107
+SUMMARY:COLNE VALLEY | Corn FA na mBan | Second round proper | 🏟️ | Ye
+ ovil Town 🇬🇧
+DESCRIPTION:Corn FA na mBan\nStaid: Laleham Recreation Ground\, Laleham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130106-colne-valley-yeovil-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130106
+DTEND;VALUE=DATE:20130107
+SUMMARY:Colne Valley 0-8 Yeovil Town
+DESCRIPTION:Corn FA na mBan
+LOCATION:Laleham Recreation Ground\, Laleham
+END:VEVENT
+END:VCALENDAR

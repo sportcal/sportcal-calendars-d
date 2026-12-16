@@ -1,0 +1,120 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Imereti Khoni · Pohár Gruzínsko
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:georgiancup-20120829-baia-zugdidi-imereti-khoni-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120829
+DTEND;VALUE=DATE:20120830
+SUMMARY:IMERETI KHONI | Pohár Gruzínsko | First Legs | ✈️ | Baia Zugd
+ idi 🇬🇪
+DESCRIPTION:Začiatok: 11:30 (Europe/Madrid) · Pohár Gruzínsko\nŠtadió
+ n: Baias satsvrtneli Baza\, Zugdidi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20120829-baia-zugdidi-imereti-khoni@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120829T093000Z
+DTEND:20120829T111500Z
+SUMMARY:Baia Zugdidi 4-1 Imereti Khoni
+DESCRIPTION:Pohár Gruzínsko
+LOCATION:Baias satsvrtneli Baza\, Zugdidi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20120918-imereti-khoni-baia-zugdidi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120918
+DTEND;VALUE=DATE:20120919
+SUMMARY:IMERETI KHONI | Pohár Gruzínsko | Second Legs | 🏟️ | Baia Zu
+ gdidi 🇬🇪
+DESCRIPTION:Začiatok: 10:30 (Europe/Madrid) · Pohár Gruzínsko\nŠtadió
+ n: Tsentraluri Stadioni\, Khoni
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20120918-imereti-khoni-baia-zugdidi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120918T083000Z
+DTEND:20120918T101500Z
+SUMMARY:Imereti Khoni 2-3 Baia Zugdidi
+DESCRIPTION:Pohár Gruzínsko
+LOCATION:Tsentraluri Stadioni\, Khoni
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20150818-fc-zugdidi-imereti-khoni-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150818
+DTEND;VALUE=DATE:20150819
+SUMMARY:IMERETI KHONI | Pohár Gruzínsko | First legs | ✈️ | FC Zugdid
+ i 🇬🇪
+DESCRIPTION:Pohár Gruzínsko\nŠtadión: Baias satsvrtneli Baza\, Zugdidi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20150818-fc-zugdidi-imereti-khoni@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150818
+DTEND;VALUE=DATE:20150819
+SUMMARY:FC Zugdidi 2-1 Imereti Khoni
+DESCRIPTION:Pohár Gruzínsko
+LOCATION:Baias satsvrtneli Baza\, Zugdidi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20150826-imereti-khoni-fc-zugdidi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150826
+DTEND;VALUE=DATE:20150827
+SUMMARY:IMERETI KHONI | Pohár Gruzínsko | Second legs | 🏟️ | FC Zugd
+ idi 🇬🇪
+DESCRIPTION:Pohár Gruzínsko\nŠtadión: Tsentraluri Stadioni\, Martvili
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20150826-imereti-khoni-fc-zugdidi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150826
+DTEND;VALUE=DATE:20150827
+SUMMARY:Imereti Khoni 0-0 FC Zugdidi
+DESCRIPTION:Pohár Gruzínsko
+LOCATION:Tsentraluri Stadioni\, Martvili
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160815-skuri-tsalenjikha-imereti-khoni-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160815
+DTEND;VALUE=DATE:20160816
+SUMMARY:IMERETI KHONI | Pohár Gruzínsko | Predkolo | ✈️ | Skuri Tsale
+ njikha 🇬🇪
+DESCRIPTION:Pohár Gruzínsko\nŠtadión: Stadioni Sasha Kvaratskhelia\, Ts
+ alenjikha
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160815-skuri-tsalenjikha-imereti-khoni@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160815
+DTEND;VALUE=DATE:20160816
+SUMMARY:Skuri Tsalenjikha 0-2 Imereti Khoni
+DESCRIPTION:Pohár Gruzínsko
+LOCATION:Stadioni Sasha Kvaratskhelia\, Tsalenjikha
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160823-imereti-khoni-sioni-bolnisi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160823
+DTEND;VALUE=DATE:20160824
+SUMMARY:IMERETI KHONI | Pohár Gruzínsko | Prvé kolo | 🏟️ | Sioni Bo
+ lnisi 🇬🇪
+DESCRIPTION:Pohár Gruzínsko\nŠtadión: Tsentraluri Stadioni\, Kutaisi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160823-imereti-khoni-sioni-bolnisi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160823
+DTEND;VALUE=DATE:20160824
+SUMMARY:Imereti Khoni 1-2 Sioni Bolnisi
+DESCRIPTION:Pohár Gruzínsko
+LOCATION:Tsentraluri Stadioni\, Kutaisi
+END:VEVENT
+END:VCALENDAR

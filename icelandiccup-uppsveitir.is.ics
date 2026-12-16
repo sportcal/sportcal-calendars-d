@@ -7,8 +7,129 @@ X-WR-CALNAME:Uppsveitir · Bikar Ísland
 X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
+UID:icelandiccup-20200607-sr-uppsveitir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200607
+DTEND;VALUE=DATE:20200608
+SUMMARY:UPPSVEITIR | Bikar Ísland | Fyrsta umferð | ✈️ | SR 🇮🇸
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Bikar Ísland\nLeikvangu
+ r: Eimskipsvöllurinn\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200607-sr-uppsveitir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200607T140000Z
+DTEND:20200607T154500Z
+SUMMARY:SR 2-0 Uppsveitir
+DESCRIPTION:Bikar Ísland
+LOCATION:Eimskipsvöllurinn\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210425-gir-orlakshofn-uppsveitir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210425
+DTEND;VALUE=DATE:20210426
+SUMMARY:UPPSVEITIR | Bikar Ísland | Fyrsta umferð | ✈️ | Ægir Þorl
+ ákshöfn 🇮🇸
+DESCRIPTION:Bikar Ísland
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210425-gir-orlakshofn-uppsveitir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210425
+DTEND;VALUE=DATE:20210426
+SUMMARY:Ægir Þorlákshöfn 4-0 Uppsveitir
+DESCRIPTION:Bikar Ísland
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20220409-kria-uppsveitir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220409
+DTEND;VALUE=DATE:20220410
+SUMMARY:UPPSVEITIR | Bikar Ísland | Fyrsta umferð | ✈️ | Kría 🇮
+ 🇸
+DESCRIPTION:Bikar Ísland
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20220409-kria-uppsveitir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220409
+DTEND;VALUE=DATE:20220410
+SUMMARY:Kría 5-8 Uppsveitir
+DESCRIPTION:Bikar Ísland
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20220421-uppsveitir-reynir-sandger-i-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220421
+DTEND;VALUE=DATE:20220422
+SUMMARY:UPPSVEITIR | Bikar Ísland | Önnur umferð | 🏟️ | Reynir Sand
+ gerði 🇮🇸
+DESCRIPTION:Bikar Ísland
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20220421-uppsveitir-reynir-sandger-i@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220421
+DTEND;VALUE=DATE:20220422
+SUMMARY:Uppsveitir 0-4 Reynir Sandgerði
+DESCRIPTION:Bikar Ísland
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20230402-uppsveitir-hamar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230402
+DTEND;VALUE=DATE:20230403
+SUMMARY:UPPSVEITIR | Bikar Ísland | Fyrsta umferð | 🏟️ | Hamar 🇮
+ 🇸
+DESCRIPTION:Bikar Ísland
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20230402-uppsveitir-hamar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230402
+DTEND;VALUE=DATE:20230403
+SUMMARY:Uppsveitir 7-0 Hamar
+DESCRIPTION:Bikar Ísland
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20230408-uppsveitir-knattspyrnufelagi-asvellir-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230408
+DTEND;VALUE=DATE:20230409
+SUMMARY:UPPSVEITIR | Bikar Ísland | Önnur umferð | 🏟️ | Knattspyrnu
+ félagið Ásvellir 🇮🇸
+DESCRIPTION:Bikar Ísland
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20230408-uppsveitir-knattspyrnufelagi-asvellir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230408
+DTEND;VALUE=DATE:20230409
+SUMMARY:Uppsveitir 4-3 Knattspyrnufélagið Ásvellir
+DESCRIPTION:Bikar Ísland
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20230419-ka-uppsveitir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230419
+DTEND;VALUE=DATE:20230420
+SUMMARY:UPPSVEITIR | Bikar Ísland | Þriðja umferð | ✈️ | KA 🇮
+ 🇸
+DESCRIPTION:Bikar Ísland
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20230419-ka-uppsveitir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230419
+DTEND;VALUE=DATE:20230420
+SUMMARY:KA 5-0 Uppsveitir
+DESCRIPTION:Bikar Ísland
+END:VEVENT
+BEGIN:VEVENT
 UID:icelandiccup-20260322-augnablik-uppsveitir-dia@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260322
 DTEND;VALUE=DATE:20260323
 SUMMARY:UPPSVEITIR | Bikar Ísland | 64-liða úrslit | ✈️ | Augnablik 
@@ -18,7 +139,7 @@ DESCRIPTION:Upphaf leiks: 20:00 (Europe/Madrid) · Bikar Ísland\nLeikvangu
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20260322-augnablik-uppsveitir@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260322T190000Z
 DTEND:20260322T204500Z
 SUMMARY:Augnablik 12-1 Uppsveitir

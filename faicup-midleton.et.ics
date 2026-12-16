@@ -7,8 +7,139 @@ X-WR-CALNAME:Midleton · Iirimaa karikas
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:faicup-20110417-belgrove-midleton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110417
+DTEND;VALUE=DATE:20110418
+SUMMARY:MIDLETON | Iirimaa karikas | Teine ring | ✈️ | Belgrove 🇮
+ 🇪
+DESCRIPTION:Iirimaa karikas\nStaadion: St. Paul's College
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110417-belgrove-midleton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110417
+DTEND;VALUE=DATE:20110418
+SUMMARY:Belgrove 0-1 Midleton
+DESCRIPTION:Iirimaa karikas
+LOCATION:St. Paul's College
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110603-midleton-cork-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110603
+DTEND;VALUE=DATE:20110604
+SUMMARY:MIDLETON | Iirimaa karikas | Kolmas ring | 🏟️ | Cork City 🇮
+ 🇪
+DESCRIPTION:Iirimaa karikas\nStaadion: Knockgriffin Industrial Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110603-midleton-cork-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110603
+DTEND;VALUE=DATE:20110604
+SUMMARY:Midleton 0-2 Cork City
+DESCRIPTION:Iirimaa karikas
+LOCATION:Knockgriffin Industrial Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170520-shamrock-rovers-midleton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170520
+DTEND;VALUE=DATE:20170521
+SUMMARY:MIDLETON | Iirimaa karikas | Teine ring | ✈️ | Shamrock Rovers 
+ 🇮🇪
+DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · Iirimaa karikas\nStaadio
+ n: Tallaght Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170520-shamrock-rovers-midleton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170520T190000Z
+DTEND:20170520T204500Z
+SUMMARY:Shamrock Rovers 4-0 Midleton
+DESCRIPTION:Iirimaa karikas
+LOCATION:Tallaght Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190420-glebe-north-midleton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190420
+DTEND;VALUE=DATE:20190421
+SUMMARY:MIDLETON | Iirimaa karikas | Kvalifikatsiooniring | ✈️ | Glebe 
+ North 🇮🇪
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Iirimaa karikas\nStaadio
+ n: Market Green\, Balbriggan
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190420-glebe-north-midleton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190420T130000Z
+DTEND:20190420T144500Z
+SUMMARY:Glebe North 2-1 Midleton
+DESCRIPTION:Iirimaa karikas
+LOCATION:Market Green\, Balbriggan
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240518-midleton-st-francis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240518
+DTEND;VALUE=DATE:20240519
+SUMMARY:MIDLETON | Iirimaa karikas | Esimene ring | 🏟️ | St. Francis 
+ 🇮🇪
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Iirimaa karikas\nStaadio
+ n: Knockgriffin Park\, Midleton\, County Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240518-midleton-st-francis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240518T130000Z
+DTEND:20240518T144500Z
+SUMMARY:Midleton 3-0 St. Francis
+DESCRIPTION:Iirimaa karikas
+LOCATION:Knockgriffin Park\, Midleton\, County Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240720-pike-rovers-midleton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240720
+DTEND;VALUE=DATE:20240721
+SUMMARY:MIDLETON | Iirimaa karikas | Teine ring | ✈️ | Pike Rovers 🇮
+ 🇪
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Iirimaa karikas\nStaadio
+ n: Pike Rovers Complex\, Limerick\, County Limerick
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240720-pike-rovers-midleton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240720T140000Z
+DTEND:20240720T154500Z
+SUMMARY:Pike Rovers 3-1 Midleton
+DESCRIPTION:Iirimaa karikas
+LOCATION:Pike Rovers Complex\, Limerick\, County Limerick
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250517-midleton-killester-donnycarney-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250517
+DTEND;VALUE=DATE:20250518
+SUMMARY:MIDLETON | Iirimaa karikas | Esimene ring | 🏟️ | Killester Don
+ nycarney 🇮🇪
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Iirimaa karikas\nStaadio
+ n: Knockgriffin Park\, Midleton\, County Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250517-midleton-killester-donnycarney@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250517T130000Z
+DTEND:20250517T144500Z
+SUMMARY:Midleton 0-6 Killester Donnycarney
+DESCRIPTION:Iirimaa karikas
+LOCATION:Knockgriffin Park\, Midleton\, County Cork
+END:VEVENT
+BEGIN:VEVENT
 UID:faicup-20260514-midleton-mayfield-united-dia@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260514
 DTEND;VALUE=DATE:20260515
 SUMMARY:MIDLETON | Iirimaa karikas | Esimene ring | 🏟️ | Mayfield Unit
@@ -18,7 +149,7 @@ DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · Iirimaa karikas\nStaadio
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260514-midleton-mayfield-united@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260514T190000Z
 DTEND:20260514T204500Z
 SUMMARY:Midleton 2-0 Mayfield United
@@ -27,7 +158,7 @@ LOCATION:Knockgriffin Park\, Midleton\, County Cork
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260717-athlone-town-midleton-dia@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260717
 DTEND;VALUE=DATE:20260718
 SUMMARY:MIDLETON | Iirimaa karikas | Teine ring | ✈️ | Athlone Town 
@@ -37,7 +168,7 @@ DESCRIPTION:Mängu algus: 20:45 (Europe/Madrid) · Iirimaa karikas\nStaadio
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260717-athlone-town-midleton@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260717T184500Z
 DTEND:20260717T203000Z
 SUMMARY:Athlone Town 3-0 Midleton

@@ -7,8 +7,177 @@ X-WR-CALNAME:FC Kontu · Bikar Finnland
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:finnishcup-20130316-fc-kontu-fc-kooteepee-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130316
+DTEND;VALUE=DATE:20130317
+SUMMARY:FC KONTU | Bikar Finnland | 4. umferð | 🏟️ | FC KooTeePee 
+ 🇫🇮
+DESCRIPTION:Upphaf leiks: 13:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Talin jalkapallohalli\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130316-fc-kontu-fc-kooteepee@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130316T120000Z
+DTEND:20130316T134500Z
+SUMMARY:FC Kontu 0-3 FC KooTeePee
+DESCRIPTION:Bikar Finnland
+LOCATION:Talin jalkapallohalli\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150212-fc-kontu-lps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150212
+DTEND;VALUE=DATE:20150213
+SUMMARY:FC KONTU | Bikar Finnland | Önnur umferð | 🏟️ | LPS 🇫🇮
+DESCRIPTION:Upphaf leiks: 20:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Pallomylly TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150212-fc-kontu-lps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150212T190000Z
+DTEND:20150212T204500Z
+SUMMARY:FC Kontu 1-1 LPS
+DESCRIPTION:Bikar Finnland\nFC Kontu won 5–3 on penalties.
+LOCATION:Pallomylly TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150307-fc-kontu-fc-myllypuro-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150307
+DTEND;VALUE=DATE:20150308
+SUMMARY:FC KONTU | Bikar Finnland | Þriðja umferð | 🏟️ | FC Myllypu
+ ro 🇫🇮
+DESCRIPTION:Upphaf leiks: 09:45 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Tali halli TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150307-fc-kontu-fc-myllypuro@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150307T084500Z
+DTEND:20150307T103000Z
+SUMMARY:FC Kontu 1-6 FC Myllypuro
+DESCRIPTION:Bikar Finnland
+LOCATION:Tali halli TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220304-fc-kontu-fc-finnkurd-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220304
+DTEND;VALUE=DATE:20220305
+SUMMARY:FC KONTU | Bikar Finnland | Fyrsta umferð - Grup 3 | 🏟️ | FC 
+ FINNKURD 🇫🇮
+DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Kartano\, Vuosaari\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220304-fc-kontu-fc-finnkurd@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220304T180000Z
+DTEND:20220304T194500Z
+SUMMARY:FC Kontu 5-1 FC FINNKURD
+DESCRIPTION:Bikar Finnland
+LOCATION:Kartano\, Vuosaari\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220402-eps-reservi-fc-kontu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220402
+DTEND;VALUE=DATE:20220403
+SUMMARY:FC KONTU | Bikar Finnland | Önnur umferð - Grup 2 | ✈️ | EPS/
+ Reservi 🇫🇮
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Espoonlahden urheilupuisto 2\, Espoonlahti\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220402-eps-reservi-fc-kontu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220402T140000Z
+DTEND:20220402T154500Z
+SUMMARY:EPS/Reservi 4-0 FC Kontu
+DESCRIPTION:Bikar Finnland
+LOCATION:Espoonlahden urheilupuisto 2\, Espoonlahti\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230312-toukolan-teras-fc-kontu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230312
+DTEND;VALUE=DATE:20230313
+SUMMARY:FC KONTU | Bikar Finnland | 1. umferð - Grup 2 | ✈️ | Toukolan
+  Teräs 🇫🇮
+DESCRIPTION:Bikar Finnland\nLeikvangur: Töölön Pallokenttä\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230312-toukolan-teras-fc-kontu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230312
+DTEND;VALUE=DATE:20230313
+SUMMARY:Toukolan Teräs 1-0 FC Kontu
+DESCRIPTION:Bikar Finnland
+LOCATION:Töölön Pallokenttä\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240315-hjk-toolon-ihme-fc-kontu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240315
+DTEND;VALUE=DATE:20240316
+SUMMARY:FC KONTU | Bikar Finnland | 1. umferð - Grup 2 | ✈️ | HJK/Tö
+ ölön Ihme 🇫🇮
+DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Töölö PK 6\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240315-hjk-toolon-ihme-fc-kontu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240315T180000Z
+DTEND:20240315T194500Z
+SUMMARY:HJK/Töölön Ihme 0-29 FC Kontu
+DESCRIPTION:Bikar Finnland
+LOCATION:Töölö PK 6\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240406-fc-kontu-hifk-2-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240406
+DTEND;VALUE=DATE:20240407
+SUMMARY:FC KONTU | Bikar Finnland | 2. umferð - Grup 1 | 🏟️ | HIFK/2 
+ 🇫🇮
+DESCRIPTION:Upphaf leiks: 12:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Tali halli\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240406-fc-kontu-hifk-2@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240406T100000Z
+DTEND:20240406T114500Z
+SUMMARY:FC Kontu 4-0 HIFK/2
+DESCRIPTION:Bikar Finnland
+LOCATION:Tali halli\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240429-fc-kontu-grifk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240429
+DTEND;VALUE=DATE:20240430
+SUMMARY:FC KONTU | Bikar Finnland | 3. umferð - Grup 1 | 🏟️ | GrIFK 
+ 🇫🇮
+DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Kontula\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240429-fc-kontu-grifk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240429T170000Z
+DTEND:20240429T184500Z
+SUMMARY:FC Kontu 0-0 GrIFK
+DESCRIPTION:Bikar Finnland\nGrIFK won 4–3 on penalties.
+LOCATION:Kontula\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
 UID:finnishcup-20260218-espa-fc-kontu-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260218
 DTEND;VALUE=DATE:20260219
 SUMMARY:FC KONTU | Bikar Finnland | Group 1 (Capital region) | ✈️ | EsP
@@ -18,7 +187,7 @@ DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260218-espa-fc-kontu@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260218T180000Z
 DTEND:20260218T194500Z
 SUMMARY:EsPa 0-1 FC Kontu
@@ -27,7 +196,7 @@ LOCATION:Matinkylä 1 TN\, Espoo
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260321-toukolan-teras-fc-kontu-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
 SUMMARY:FC KONTU | Bikar Finnland | 2. umferð - Grup 1 | ✈️ | Toukolan
@@ -37,7 +206,7 @@ DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260321-toukolan-teras-fc-kontu@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260321T150000Z
 DTEND:20260321T164500Z
 SUMMARY:Toukolan Teräs 4-1 FC Kontu

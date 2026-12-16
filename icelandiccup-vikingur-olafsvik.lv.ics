@@ -1,0 +1,273 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Víkingur Ólafsvík · Islande kauss
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20140513-vikingur-olafsvik-hk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140513
+DTEND;VALUE=DATE:20140514
+SUMMARY:VÍKINGUR ÓLAFSVÍK | Islande kauss | Otrā kārta | 🏟️ | HK 
+ 🇮🇸
+DESCRIPTION:Spēles sākums: 22:30 (Europe/Madrid) · Islande kauss\nStadio
+ ns: Ólafsvíkurvöllur\, Ólafsvík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140513-vikingur-olafsvik-hk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140513T203000Z
+DTEND:20140513T221500Z
+SUMMARY:Víkingur Ólafsvík 0-2 HK
+DESCRIPTION:Islande kauss
+LOCATION:Ólafsvíkurvöllur\, Ólafsvík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160525-stjarnan-vikingur-olafsvik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160525
+DTEND;VALUE=DATE:20160526
+SUMMARY:VÍKINGUR ÓLAFSVÍK | Islande kauss | Sešpadsmitdaļfināls | ✈
+ ️ | Stjarnan 🇮🇸
+DESCRIPTION:Islande kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160525-stjarnan-vikingur-olafsvik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160525
+DTEND;VALUE=DATE:20160526
+SUMMARY:Stjarnan 2-2 Víkingur Ólafsvík
+DESCRIPTION:Islande kauss\nStjarnan won 7–6 on penalties. After extra tim
+ e.
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200613-rottur-vogum-vikingur-olafsvik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200613
+DTEND;VALUE=DATE:20200614
+SUMMARY:VÍKINGUR ÓLAFSVÍK | Islande kauss | Otrā kārta | ✈️ | Þr
+ óttur Vogum 🇮🇸
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Islande kauss\nStadio
+ ns: Vogabæjarvöllur\, Vogar
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200613-rottur-vogum-vikingur-olafsvik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200613T160000Z
+DTEND:20200613T174500Z
+SUMMARY:Þróttur Vogum 1-2 Víkingur Ólafsvík
+DESCRIPTION:Islande kauss
+LOCATION:Vogabæjarvöllur\, Vogar
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200625-vikingur-olafsvik-vikingur-reykjavik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200625
+DTEND;VALUE=DATE:20200626
+SUMMARY:VÍKINGUR ÓLAFSVÍK | Islande kauss | Third round (round of 32) | 
+ 🏟️ | Víkingur Reykjavík 🇮🇸
+DESCRIPTION:Spēles sākums: 21:15 (Europe/Madrid) · Islande kauss\nStadio
+ ns: Ólafsvíkurvöllur\, Ólafsvík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200625-vikingur-olafsvik-vikingur-reykjavik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200625T191500Z
+DTEND:20200625T210000Z
+SUMMARY:Víkingur Ólafsvík 1-1 Víkingur Reykjavík
+DESCRIPTION:Islande kauss\nVíkingur Reykjavík won 5–4 on penalties.
+LOCATION:Ólafsvíkurvöllur\, Ólafsvík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210424-vikingur-olafsvik-gullfalkinn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210424
+DTEND;VALUE=DATE:20210425
+SUMMARY:VÍKINGUR ÓLAFSVÍK | Islande kauss | Pirmā kārta | 🏟️ | Gu
+ llfálkinn 🇮🇸
+DESCRIPTION:Islande kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210424-vikingur-olafsvik-gullfalkinn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210424
+DTEND;VALUE=DATE:20210425
+SUMMARY:Víkingur Ólafsvík 18-0 Gullfálkinn
+DESCRIPTION:Islande kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210501-rottur-reykjavik-vikingur-olafsvik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210501
+DTEND;VALUE=DATE:20210502
+SUMMARY:VÍKINGUR ÓLAFSVÍK | Islande kauss | Otrā kārta | ✈️ | Þro
+ ttur Reykjavik 🇮🇸
+DESCRIPTION:Islande kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210501-rottur-reykjavik-vikingur-olafsvik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210501
+DTEND;VALUE=DATE:20210502
+SUMMARY:Þrottur Reykjavik 1-3 Víkingur Ólafsvík
+DESCRIPTION:Islande kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210623-kfs-vikingur-olafsvik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210623
+DTEND;VALUE=DATE:20210624
+SUMMARY:VÍKINGUR ÓLAFSVÍK | Islande kauss | Third round (round of 32) | 
+ ✈️ | KFS 🇮🇸
+DESCRIPTION:Islande kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210623-kfs-vikingur-olafsvik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210623
+DTEND;VALUE=DATE:20210624
+SUMMARY:KFS 4-2 Víkingur Ólafsvík
+DESCRIPTION:Islande kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20220409-knattspyrnufelagi-berserkir-vikingur-olafsvik-dia
+ @sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220409
+DTEND;VALUE=DATE:20220410
+SUMMARY:VÍKINGUR ÓLAFSVÍK | Islande kauss | Pirmā kārta | ✈️ | Kna
+ ttspyrnufélagið Berserkir 🇮🇸
+DESCRIPTION:Islande kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20220409-knattspyrnufelagi-berserkir-vikingur-olafsvik@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220409
+DTEND;VALUE=DATE:20220410
+SUMMARY:Knattspyrnufélagið Berserkir 0-6 Víkingur Ólafsvík
+DESCRIPTION:Islande kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20220423-kari-vikingur-olafsvik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220423
+DTEND;VALUE=DATE:20220424
+SUMMARY:VÍKINGUR ÓLAFSVÍK | Islande kauss | Otrā kārta | ✈️ | Kár
+ i 🇮🇸
+DESCRIPTION:Islande kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20220423-kari-vikingur-olafsvik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220423
+DTEND;VALUE=DATE:20220424
+SUMMARY:Kári 2-0 Víkingur Ólafsvík
+DESCRIPTION:Islande kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20230401-arb-r-vikingur-olafsvik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230401
+DTEND;VALUE=DATE:20230402
+SUMMARY:VÍKINGUR ÓLAFSVÍK | Islande kauss | Pirmā kārta | ✈️ | Ár
+ bær 🇮🇸
+DESCRIPTION:Islande kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20230401-arb-r-vikingur-olafsvik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230401
+DTEND;VALUE=DATE:20230402
+SUMMARY:Árbær 2-1 Víkingur Ólafsvík
+DESCRIPTION:Islande kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20240404-elli-i-vikingur-olafsvik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240404
+DTEND;VALUE=DATE:20240405
+SUMMARY:VÍKINGUR ÓLAFSVÍK | Islande kauss | Pirmā kārta | ✈️ | Ell
+ iði 🇮🇸
+DESCRIPTION:Islande kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20240404-elli-i-vikingur-olafsvik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240404
+DTEND;VALUE=DATE:20240405
+SUMMARY:Elliði 0-3 Víkingur Ólafsvík
+DESCRIPTION:Islande kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20240410-vikingur-olafsvik-keflavik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240410
+DTEND;VALUE=DATE:20240411
+SUMMARY:VÍKINGUR ÓLAFSVÍK | Islande kauss | Otrā kārta | 🏟️ | Kef
+ lavík 🇮🇸
+DESCRIPTION:Islande kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20240410-vikingur-olafsvik-keflavik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240410
+DTEND;VALUE=DATE:20240411
+SUMMARY:Víkingur Ólafsvík 2-3 Keflavík
+DESCRIPTION:Islande kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250409-vikingur-olafsvik-smari-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250409
+DTEND;VALUE=DATE:20250410
+SUMMARY:VÍKINGUR ÓLAFSVÍK | Islande kauss | Otrā kārta | 🏟️ | Sm
+ ári 🇮🇸
+DESCRIPTION:Islande kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250409-vikingur-olafsvik-smari@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250409
+DTEND;VALUE=DATE:20250410
+SUMMARY:Víkingur Ólafsvík 5-1 Smári
+DESCRIPTION:Islande kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250417-vikingur-olafsvik-ulfarnir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250417
+DTEND;VALUE=DATE:20250418
+SUMMARY:VÍKINGUR ÓLAFSVÍK | Islande kauss | Sešpadsmitdaļfināls | 
+ 🏟️ | Úlfarnir 🇮🇸
+DESCRIPTION:Islande kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250417-vikingur-olafsvik-ulfarnir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250417
+DTEND;VALUE=DATE:20250418
+SUMMARY:Víkingur Ólafsvík 7-1 Úlfarnir
+DESCRIPTION:Islande kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250514-keflavik-vikingur-olafsvik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250514
+DTEND;VALUE=DATE:20250515
+SUMMARY:VÍKINGUR ÓLAFSVÍK | Islande kauss | Astotdaļfināls | ✈️ | 
+ Keflavík 🇮🇸
+DESCRIPTION:Islande kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250514-keflavik-vikingur-olafsvik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250514
+DTEND;VALUE=DATE:20250515
+SUMMARY:Keflavík 5-2 Víkingur Ólafsvík
+DESCRIPTION:Islande kauss
+END:VEVENT
+END:VCALENDAR

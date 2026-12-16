@@ -7,8 +7,825 @@ X-WR-CALNAME:Aalesund · Norvegijos taurė
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:norwegiancup-20120501-herd-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120501
+DTEND;VALUE=DATE:20120502
+SUMMARY:AALESUND | Norvegijos taurė | Pirmasis etapas | ✈️ | Herd 🇳
+ 🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Sparebanken Møre Arena\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120501-herd-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120501T160000Z
+DTEND:20120501T174500Z
+SUMMARY:Herd 0-1 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Sparebanken Møre Arena\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120510-skarb-vik-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120510
+DTEND;VALUE=DATE:20120511
+SUMMARY:AALESUND | Norvegijos taurė | Antrasis etapas | ✈️ | Skarbøvi
+ k 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Skarbøvik stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120510-skarb-vik-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120510T160000Z
+DTEND:20120510T174500Z
+SUMMARY:Skarbøvik 0-1 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Skarbøvik stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120620-aalesund-byasen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120620
+DTEND;VALUE=DATE:20120621
+SUMMARY:AALESUND | Norvegijos taurė | Trečiasis etapas | 🏟️ | Byåse
+ n 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120620-aalesund-byasen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120620T160000Z
+DTEND:20120620T174500Z
+SUMMARY:Aalesund 4-0 Byåsen
+DESCRIPTION:Norvegijos taurė
+LOCATION:Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120705-sandefjord-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120705
+DTEND;VALUE=DATE:20120706
+SUMMARY:AALESUND | Norvegijos taurė | Ketvirtasis etapas | ✈️ | Sandef
+ jord 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Komplett.no Arena\, Sandefjord
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120705-sandefjord-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120705T160000Z
+DTEND:20120705T174500Z
+SUMMARY:Sandefjord 2-1 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Komplett.no Arena\, Sandefjord
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-larsnes-gursken-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:AALESUND | Norvegijos taurė | Pirmasis etapas | ✈️ | Larsnes/G
+ ursken 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: River Plate Stadion\, Gursken
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-larsnes-gursken-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130417T160000Z
+DTEND:20130417T174500Z
+SUMMARY:Larsnes/Gursken 0-5 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:River Plate Stadion\, Gursken
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130501-flor-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130501
+DTEND;VALUE=DATE:20130502
+SUMMARY:AALESUND | Norvegijos taurė | Antrasis etapas | ✈️ | Florø 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Florø Stadion\, Florø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130501-flor-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130501T160000Z
+DTEND:20130501T174500Z
+SUMMARY:Florø 0-5 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Florø Stadion\, Florø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130529-ranheim-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130529
+DTEND;VALUE=DATE:20130530
+SUMMARY:AALESUND | Norvegijos taurė | Trečiasis etapas | ✈️ | Ranheim
+  🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: DNB Arena\, Ranheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130529-ranheim-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130529T160000Z
+DTEND:20130529T174500Z
+SUMMARY:Ranheim 4-2 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:DNB Arena\, Ranheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-bergs-y-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140424
+DTEND;VALUE=DATE:20140425
+SUMMARY:AALESUND | Norvegijos taurė | Pirmasis etapas | ✈️ | Bergsøy 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Havila Stadion\, Fosnavåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-bergs-y-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140424T160000Z
+DTEND:20140424T174500Z
+SUMMARY:Bergsøy 0-5 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Havila Stadion\, Fosnavåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140507-tr-ff-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140507
+DTEND;VALUE=DATE:20140508
+SUMMARY:AALESUND | Norvegijos taurė | Antrasis etapas | ✈️ | Træff 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Reknesbanen\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140507-tr-ff-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140507T160000Z
+DTEND:20140507T174500Z
+SUMMARY:Træff 0-3 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Reknesbanen\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140604-kristiansund-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140604
+DTEND;VALUE=DATE:20140605
+SUMMARY:AALESUND | Norvegijos taurė | Trečiasis etapas | ✈️ | Kristia
+ nsund 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Atlanten Stadion\, Kristiansund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140604-kristiansund-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140604T160000Z
+DTEND:20140604T174500Z
+SUMMARY:Kristiansund 0-1 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Atlanten Stadion\, Kristiansund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140627-aalesund-lillestr-m-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140627
+DTEND;VALUE=DATE:20140628
+SUMMARY:AALESUND | Norvegijos taurė | Ketvirtasis etapas | 🏟️ | Lille
+ strøm 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 19:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140627-aalesund-lillestr-m@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140627T170000Z
+DTEND:20140627T184500Z
+SUMMARY:Aalesund 1-3 Lillestrøm
+DESCRIPTION:Norvegijos taurė
+LOCATION:Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-stryn-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150422
+DTEND;VALUE=DATE:20150423
+SUMMARY:AALESUND | Norvegijos taurė | Pirmasis etapas | ✈️ | Stryn 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Stryn krøllgras\, Stryn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-stryn-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150422T160000Z
+DTEND:20150422T174500Z
+SUMMARY:Stryn 1-3 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Stryn krøllgras\, Stryn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150506-strindheim-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150506
+DTEND;VALUE=DATE:20150507
+SUMMARY:AALESUND | Norvegijos taurė | Antrasis etapas | ✈️ | Strindhei
+ m 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Strindheim kunstgress\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150506-strindheim-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150506T160000Z
+DTEND:20150506T174500Z
+SUMMARY:Strindheim 2-5 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Strindheim kunstgress\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150603-h-dd-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150603
+DTEND;VALUE=DATE:20150604
+SUMMARY:AALESUND | Norvegijos taurė | Trečiasis etapas | ✈️ | Hødd 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Høddvoll Stadion\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150603-h-dd-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150603T160000Z
+DTEND:20150603T174500Z
+SUMMARY:Hødd 1-0 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Høddvoll Stadion\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-spjelkavik-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160413
+DTEND;VALUE=DATE:20160414
+SUMMARY:AALESUND | Norvegijos taurė | Pirmasis etapas | ✈️ | Spjelkavi
+ k 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Spjelkavik stadion\, Spjelkavik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-spjelkavik-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160413T160000Z
+DTEND:20160413T174500Z
+SUMMARY:Spjelkavik 0-1 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Spjelkavik stadion\, Spjelkavik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160427-herd-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160427
+DTEND;VALUE=DATE:20160428
+SUMMARY:AALESUND | Norvegijos taurė | Antrasis etapas | ✈️ | Herd 🇳
+ 🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Amfi Moa Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160427-herd-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160427T160000Z
+DTEND:20160427T174500Z
+SUMMARY:Herd 3-4 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Amfi Moa Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160503-brattvag-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160503
+DTEND;VALUE=DATE:20160504
+SUMMARY:AALESUND | Norvegijos taurė | Trečiasis etapas | ✈️ | Brattv
+ åg 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 19:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Brattvåg Stadion\, Brattvåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160503-brattvag-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160503T170000Z
+DTEND:20160503T184500Z
+SUMMARY:Brattvåg 1-1 Aalesund
+DESCRIPTION:Norvegijos taurė\nBrattvåg won 5–4 on penalties.
+LOCATION:Brattvåg Stadion\, Brattvåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-herd-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170426
+DTEND;VALUE=DATE:20170427
+SUMMARY:AALESUND | Norvegijos taurė | Pirmasis etapas | ✈️ | Herd 🇳
+ 🇴
+DESCRIPTION:Rungtynių pradžia: 18:30 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Amfi Moa Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-herd-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170426T163000Z
+DTEND:20170426T181500Z
+SUMMARY:Herd 3-5 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Amfi Moa Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170524-byasen-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170524
+DTEND;VALUE=DATE:20170525
+SUMMARY:AALESUND | Norvegijos taurė | Antrasis etapas | ✈️ | Byåsen 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Byåsen Arena\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170524-byasen-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170524T160000Z
+DTEND:20170524T174500Z
+SUMMARY:Byåsen 0-2 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Byåsen Arena\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170531-kjelsas-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170531
+DTEND;VALUE=DATE:20170601
+SUMMARY:AALESUND | Norvegijos taurė | Trečiasis etapas | ✈️ | Kjelså
+ s 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:30 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Grefsen Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170531-kjelsas-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170531T163000Z
+DTEND:20170531T181500Z
+SUMMARY:Kjelsås 0-1 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Grefsen Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170810-stab-k-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170810
+DTEND;VALUE=DATE:20170811
+SUMMARY:AALESUND | Norvegijos taurė | Ketvirtasis etapas | ✈️ | Stabæ
+ k 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Nadderud Stadion\, Bærum
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170810-stab-k-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170810T160000Z
+DTEND:20170810T174500Z
+SUMMARY:Stabæk 3-0 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Nadderud Stadion\, Bærum
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-bergs-y-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:AALESUND | Norvegijos taurė | Pirmasis etapas | ✈️ | Bergsøy 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Havila Stadium\, Bergsøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-bergs-y-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T160000Z
+DTEND:20180418T174500Z
+SUMMARY:Bergsøy 2-1 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Havila Stadium\, Bergsøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-bergs-y-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190501
+DTEND;VALUE=DATE:20190502
+SUMMARY:AALESUND | Norvegijos taurė | Pirmasis etapas | ✈️ | Bergsøy 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 17:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Havila Stadion Fosnavåg\, Bergsøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-bergs-y-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190501T150000Z
+DTEND:20190501T164500Z
+SUMMARY:Bergsøy 0-3 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Havila Stadion Fosnavåg\, Bergsøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190522-flor-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190522
+DTEND;VALUE=DATE:20190523
+SUMMARY:AALESUND | Norvegijos taurė | Antrasis etapas | ✈️ | Florø 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Florø Stadion\, Florø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190522-flor-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190522T160000Z
+DTEND:20190522T174500Z
+SUMMARY:Florø 0-1 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Florø Stadion\, Florø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190619-aalesund-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190619
+DTEND;VALUE=DATE:20190620
+SUMMARY:AALESUND | Norvegijos taurė | Trečiasis etapas | 🏟️ | Molde 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 20:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190619-aalesund-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190619T180000Z
+DTEND:20190619T194500Z
+SUMMARY:Aalesund 4-0 Molde
+DESCRIPTION:Norvegijos taurė
+LOCATION:Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190626-rosenborg-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190626
+DTEND;VALUE=DATE:20190627
+SUMMARY:AALESUND | Norvegijos taurė | Ketvirtasis etapas | ✈️ | Rosenb
+ org 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 20:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190626-rosenborg-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190626T180000Z
+DTEND:20190626T194500Z
+SUMMARY:Rosenborg 1-1 Aalesund
+DESCRIPTION:Norvegijos taurė\nAalesund won 5–4 on penalties.
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190926-aalesund-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190926
+DTEND;VALUE=DATE:20190927
+SUMMARY:AALESUND | Norvegijos taurė | Ketvirtfinaliai | 🏟️ | Viking 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 20:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190926-aalesund-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190926T180000Z
+DTEND:20190926T194500Z
+SUMMARY:Aalesund 1-1 Viking
+DESCRIPTION:Norvegijos taurė\nViking won 5–3 on penalties.
+LOCATION:Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-tr-ff-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210725
+DTEND;VALUE=DATE:20210726
+SUMMARY:AALESUND | Norvegijos taurė | Pirmasis etapas | ✈️ | Træff 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Reknesbanen\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-tr-ff-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210725T140000Z
+DTEND:20210725T154500Z
+SUMMARY:Træff 0-4 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Reknesbanen\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210731-brattvag-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210731
+DTEND;VALUE=DATE:20210801
+SUMMARY:AALESUND | Norvegijos taurė | Antrasis etapas | ✈️ | Brattvåg
+  🇳🇴
+DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Brattvåg Stadion\, Brattvåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210731-brattvag-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210731T140000Z
+DTEND:20210731T154500Z
+SUMMARY:Brattvåg 2-3 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Brattvåg Stadion\, Brattvåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210922-ranheim-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210922
+DTEND;VALUE=DATE:20210923
+SUMMARY:AALESUND | Norvegijos taurė | Trečiasis etapas | ✈️ | Ranheim
+  🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: EXTRA Arena\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210922-ranheim-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210922T160000Z
+DTEND:20210922T174500Z
+SUMMARY:Ranheim 1-1 Aalesund
+DESCRIPTION:Norvegijos taurė\nAalesund won 3–1 on penalties.
+LOCATION:EXTRA Arena\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220519-fj-ra-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220519
+DTEND;VALUE=DATE:20220520
+SUMMARY:AALESUND | Norvegijos taurė | Pirmasis etapas | ✈️ | Fjøra 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Fosshaugane Campus\, Sogndalsfjøra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220519-fj-ra-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220519T160000Z
+DTEND:20220519T174500Z
+SUMMARY:Fjøra 0-3 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Fosshaugane Campus\, Sogndalsfjøra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220622-h-dd-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220622
+DTEND;VALUE=DATE:20220623
+SUMMARY:AALESUND | Norvegijos taurė | Antrasis etapas | ✈️ | Hødd 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Høddvoll\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220622-h-dd-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220622T160000Z
+DTEND:20220622T174500Z
+SUMMARY:Hødd 0-3 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Høddvoll\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220629-lillestr-m-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220629
+DTEND;VALUE=DATE:20220630
+SUMMARY:AALESUND | Norvegijos taurė | Trečiasis etapas | ✈️ | Lillest
+ røm 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Åråsen Stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220629-lillestr-m-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220629T160000Z
+DTEND:20220629T174500Z
+SUMMARY:Lillestrøm 1-0 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Åråsen Stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-eid-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230524
+DTEND;VALUE=DATE:20230525
+SUMMARY:AALESUND | Norvegijos taurė | Pirmasis etapas | ✈️ | Eid 🇳
+ 🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Eid Stadion\, Nordfjordeid
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-eid-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230524T160000Z
+DTEND:20230524T174500Z
+SUMMARY:Eid 0-4 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Eid Stadion\, Nordfjordeid
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-byasen-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230601
+DTEND;VALUE=DATE:20230602
+SUMMARY:AALESUND | Norvegijos taurė | Antrasis etapas | ✈️ | Byåsen 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Byåsen Arena\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-byasen-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230601T160000Z
+DTEND:20230601T174500Z
+SUMMARY:Byåsen 1-6 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Byåsen Arena\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230607-aalesund-sk-brann-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230607
+DTEND;VALUE=DATE:20230608
+SUMMARY:AALESUND | Norvegijos taurė | Trečiasis etapas | 🏟️ | SK Bra
+ nn 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230607-aalesund-sk-brann@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230607T160000Z
+DTEND:20230607T174500Z
+SUMMARY:Aalesund 3-3 SK Brann
+DESCRIPTION:Norvegijos taurė\nSK Brann won 6–5 on penalties.
+LOCATION:Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-spjelkavik-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240410
+DTEND;VALUE=DATE:20240411
+SUMMARY:AALESUND | Norvegijos taurė | Pirmasis etapas | ✈️ | Spjelkavi
+ k 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Spjelkavik kunstgress\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-spjelkavik-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240410T160000Z
+DTEND:20240410T174500Z
+SUMMARY:Spjelkavik 0-2 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Spjelkavik kunstgress\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240424-h-dd-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240424
+DTEND;VALUE=DATE:20240425
+SUMMARY:AALESUND | Norvegijos taurė | Antrasis etapas | ✈️ | Hødd 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Høddvoll\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240424-h-dd-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240424T160000Z
+DTEND:20240424T174500Z
+SUMMARY:Hødd 1-0 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Høddvoll\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250412-rollon-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250412
+DTEND;VALUE=DATE:20250413
+SUMMARY:AALESUND | Norvegijos taurė | Pirmasis etapas | ✈️ | Rollon 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Fjordlaks Arena\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250412-rollon-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250412T140000Z
+DTEND:20250412T154500Z
+SUMMARY:Rollon 0-3 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Fjordlaks Arena\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250424-ull-kisa-aalesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250424
+DTEND;VALUE=DATE:20250425
+SUMMARY:AALESUND | Norvegijos taurė | Antrasis etapas | ✈️ | Ull/Kisa 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Jessheim Stadion\, Jessheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250424-ull-kisa-aalesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250424T160000Z
+DTEND:20250424T174500Z
+SUMMARY:Ull/Kisa 2-3 Aalesund
+DESCRIPTION:Norvegijos taurė
+LOCATION:Jessheim Stadion\, Jessheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250512-aalesund-bod-glimt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250512
+DTEND;VALUE=DATE:20250513
+SUMMARY:AALESUND | Norvegijos taurė | Trečiasis etapas | 🏟️ | Bodø/
+ Glimt 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 19:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250512-aalesund-bod-glimt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250512T170000Z
+DTEND:20250512T184500Z
+SUMMARY:Aalesund 1-0 Bodø/Glimt
+DESCRIPTION:Norvegijos taurė
+LOCATION:Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250520-aalesund-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250520
+DTEND;VALUE=DATE:20250521
+SUMMARY:AALESUND | Norvegijos taurė | Ketvirtasis etapas | 🏟️ | HamKa
+ m 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250520-aalesund-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250520T160000Z
+DTEND:20250520T174500Z
+SUMMARY:Aalesund 2-2 HamKam
+DESCRIPTION:Norvegijos taurė\nAalesund won 6–5 on penalties.
+LOCATION:Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250625-aalesund-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250625
+DTEND;VALUE=DATE:20250626
+SUMMARY:AALESUND | Norvegijos taurė | Ketvirtfinaliai | 🏟️ | Viking 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250625-aalesund-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250625T160000Z
+DTEND:20250625T174500Z
+SUMMARY:Aalesund 0-1 Viking
+DESCRIPTION:Norvegijos taurė
+LOCATION:Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
 UID:norwegiancup-20260822-langevag-aalesund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:AALESUND | Norvegijos taurė | Pirmasis etapas | ✈️ | Langevåg
@@ -18,7 +835,7 @@ DESCRIPTION:Rungtynių pradžia: 14:00 (Europe/Madrid) · Norvegijos taurė
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260822-langevag-aalesund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T120000Z
 DTEND:20260822T134500Z
 SUMMARY:Langevåg 0-13 Aalesund
@@ -27,7 +844,7 @@ LOCATION:Langevåg Stadion\, Langevåg
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260916-f-rde-aalesund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:AALESUND | Norvegijos taurė | Antrasis etapas | ✈️ | Førde 
@@ -37,7 +854,7 @@ DESCRIPTION:Rungtynių pradžia: 17:00 (Europe/Madrid) · Norvegijos taurė
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260916-f-rde-aalesund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260916T150000Z
 DTEND:20260916T164500Z
 SUMMARY:Førde 3-4 Aalesund
@@ -46,7 +863,7 @@ LOCATION:Førde Stadion\, Førde
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261028-kristiansund-aalesund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:AALESUND | Norvegijos taurė | Trečiasis etapas | ✈️ | Kristia
@@ -56,7 +873,7 @@ DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261028-kristiansund-aalesund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T170000Z
 DTEND:20261028T184500Z
 SUMMARY:Kristiansund 0-2 Aalesund
@@ -65,7 +882,7 @@ LOCATION:Kristiansund Stadion\, Kristiansund
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20270307-hamkam-aalesund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:AALESUND | Norvegijos taurė | Ketvirtasis etapas | ✈️ | HamKam
@@ -74,7 +891,7 @@ DESCRIPTION:Laikas laukia patvirtinimo · Norvegijos taurė
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20270307-hamkam-aalesund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:HamKam - Aalesund · TBD

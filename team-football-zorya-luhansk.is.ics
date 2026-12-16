@@ -8,8 +8,406 @@ X-WR-CALDESC:Totes les competicions: Conference League\, Europa League\, Uk
  rainian Cup\, UPL.
 X-SPORTCAL-COMBINED:conference,europa,ukrainiancup,uplua
 BEGIN:VEVENT
+UID:ukrainiancup-20100922-prykarpattya-ivano-frankivsk-zorya-luhansk-dia@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:ZORYA | Úkraínubikarinn | 32-liða úrslit | ✈️ | Prykarpatty
+ a Ivano-Frankivsk 🇺🇦
+DESCRIPTION:Úkraínubikarinn\nLeikvangur: Rukh\, Ivano-Frankivsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20100922-prykarpattya-ivano-frankivsk-zorya-luhansk@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:Prykarpattya Ivano-Frankivsk 0-1 Zorya Luhansk
+DESCRIPTION:Úkraínubikarinn
+LOCATION:Rukh\, Ivano-Frankivsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20101027-naftovyk-ukrnafta-okhtyrka-zorya-luhansk-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:ZORYA | Úkraínubikarinn | 16-liða úrslit | ✈️ | Naftovyk-Uk
+ rnafta Okhtyrka 🇺🇦
+DESCRIPTION:Úkraínubikarinn\nLeikvangur: Naftovyk\, Okhtyrka\, Sumy Oblas
+ t
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20101027-naftovyk-ukrnafta-okhtyrka-zorya-luhansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:Naftovyk-Ukrnafta Okhtyrka 0-1 Zorya Luhansk
+DESCRIPTION:Úkraínubikarinn
+LOCATION:Naftovyk\, Okhtyrka\, Sumy Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20101110-zorya-luhansk-dnipro-dnipropetrovsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101110
+DTEND;VALUE=DATE:20101111
+SUMMARY:ZORYA | Úkraínubikarinn | Fjórðungsúrslit | 🏟️ | Dnipro D
+ nipropetrovsk 🇺🇦
+DESCRIPTION:Úkraínubikarinn\nLeikvangur: Avanhard\, Luhansk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20101110-zorya-luhansk-dnipro-dnipropetrovsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101110
+DTEND;VALUE=DATE:20101111
+SUMMARY:Zorya Luhansk 1-1 Dnipro Dnipropetrovsk
+DESCRIPTION:Úkraínubikarinn\nDnipro Dnipropetrovsk won 5–4 on penalties
+ .
+LOCATION:Avanhard\, Luhansk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20110921-slovkhlib-slovyansk-zorya-luhansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:ZORYA | Úkraínubikarinn | 32-liða úrslit | ✈️ | Slovkhlib S
+ lovyansk 🇺🇦
+DESCRIPTION:Úkraínubikarinn\nLeikvangur: Khimik\, Sloviansk\, Donetsk Obl
+ ast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20110921-slovkhlib-slovyansk-zorya-luhansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:Slovkhlib Slovyansk 0-2 Zorya Luhansk
+DESCRIPTION:Úkraínubikarinn
+LOCATION:Khimik\, Sloviansk\, Donetsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20111026-fc-sumy-zorya-luhansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111026
+DTEND;VALUE=DATE:20111027
+SUMMARY:ZORYA | Úkraínubikarinn | 16-liða úrslit | ✈️ | FC Sumy 
+ 🇺🇦
+DESCRIPTION:Úkraínubikarinn\nLeikvangur: Yuvileiny Stadium\, Sumy
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20111026-fc-sumy-zorya-luhansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111026
+DTEND;VALUE=DATE:20111027
+SUMMARY:FC Sumy 1-3 Zorya Luhansk
+DESCRIPTION:Úkraínubikarinn
+LOCATION:Yuvileiny Stadium\, Sumy
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120411-zorya-luhansk-metalurh-donetsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120411
+DTEND;VALUE=DATE:20120412
+SUMMARY:ZORYA | Úkraínubikarinn | Fjórðungsúrslit | 🏟️ | Metalurh
+  Donetsk 🇺🇦
+DESCRIPTION:Úkraínubikarinn\nLeikvangur: Avanhard Stadium\, Luhansk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120411-zorya-luhansk-metalurh-donetsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120411
+DTEND;VALUE=DATE:20120412
+SUMMARY:Zorya Luhansk 0-1 Metalurh Donetsk
+DESCRIPTION:Úkraínubikarinn
+LOCATION:Avanhard Stadium\, Luhansk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120923-avanhard-kramatorsk-zorya-luhansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120923
+DTEND;VALUE=DATE:20120924
+SUMMARY:ZORYA | Úkraínubikarinn | 32-liða úrslit | ✈️ | Avanhard Kr
+ amatorsk 🇺🇦
+DESCRIPTION:Upphaf leiks: 14:00 (Europe/Madrid) · Úkraínubikarinn\nLeikv
+ angur: Avanhard\, Kramatorsk\, Donetsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120923-avanhard-kramatorsk-zorya-luhansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120923T120000Z
+DTEND:20120923T134500Z
+SUMMARY:Avanhard Kramatorsk 1-1 Zorya Luhansk
+DESCRIPTION:Úkraínubikarinn\nAvanhard Kramatorsk won 4–3 on penalties.
+LOCATION:Avanhard\, Kramatorsk\, Donetsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20130925-avanhard-kramatorsk-zorya-luhansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:ZORYA | Úkraínubikarinn | 32-liða úrslit | ✈️ | Avanhard Kr
+ amatorsk 🇺🇦
+DESCRIPTION:Upphaf leiks: 15:00 (Europe/Madrid) · Úkraínubikarinn\nLeikv
+ angur: Avanhard (Prapor)\, Kramatorsk\, Donetsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20130925-avanhard-kramatorsk-zorya-luhansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130925T130000Z
+DTEND:20130925T144500Z
+SUMMARY:Avanhard Kramatorsk 3-1 Zorya Luhansk
+DESCRIPTION:Úkraínubikarinn
+LOCATION:Avanhard (Prapor)\, Kramatorsk\, Donetsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20140824-kremin-kremenchuk-zorya-luhansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140824
+DTEND;VALUE=DATE:20140825
+SUMMARY:ZORYA | Úkraínubikarinn | 32-liða úrslit | ✈️ | Kremin Krem
+ enchuk 🇺🇦
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Úkraínubikarinn\nLeikv
+ angur: Kremin Arena\, Kremenchuk\, Poltava Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20140824-kremin-kremenchuk-zorya-luhansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140824T140000Z
+DTEND:20140824T154500Z
+SUMMARY:Kremin Kremenchuk 0-2 Zorya Luhansk
+DESCRIPTION:Úkraínubikarinn
+LOCATION:Kremin Arena\, Kremenchuk\, Poltava Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20140926-oleksandriya-zorya-luhansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140926
+DTEND;VALUE=DATE:20140927
+SUMMARY:ZORYA | Úkraínubikarinn | 16-liða úrslit - Fyrri leikur | ✈
+ ️ | Oleksandriya 🇺🇦
+DESCRIPTION:Upphaf leiks: 17:30 (Europe/Madrid) · Úkraínubikarinn\nLeikv
+ angur: Nika Stadium\, Oleksandriya\, Kirovohrad Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20140926-oleksandriya-zorya-luhansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140926T153000Z
+DTEND:20140926T171500Z
+SUMMARY:Oleksandriya 0-1 Zorya Luhansk
+DESCRIPTION:Úkraínubikarinn
+LOCATION:Nika Stadium\, Oleksandriya\, Kirovohrad Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20141030-zorya-luhansk-oleksandriya-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141030
+DTEND;VALUE=DATE:20141031
+SUMMARY:ZORYA | Úkraínubikarinn | 16-liða úrslit - Seinni leikur | 🏟
+ ️ | Oleksandriya 🇺🇦
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Úkraínubikarinn\nLeikv
+ angur: Slavutych Arena\, Zaporizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20141030-zorya-luhansk-oleksandriya@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141030T150000Z
+DTEND:20141030T164500Z
+SUMMARY:Zorya Luhansk 1-1 Oleksandriya
+DESCRIPTION:Úkraínubikarinn
+LOCATION:Slavutych Arena\, Zaporizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150304-zorya-luhansk-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150304
+DTEND;VALUE=DATE:20150305
+SUMMARY:ZORYA | Úkraínubikarinn | Fjórðungsúrslit - Fyrri leikur | 
+ 🏟️ | Dynamo Kyiv 🇺🇦
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Úkraínubikarinn\nLeikv
+ angur: Slavutych Arena\, Zaporizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150304-zorya-luhansk-dynamo-kyiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150304T150000Z
+DTEND:20150304T164500Z
+SUMMARY:Zorya Luhansk 1-2 Dynamo Kyiv
+DESCRIPTION:Úkraínubikarinn
+LOCATION:Slavutych Arena\, Zaporizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150408-dynamo-kyiv-zorya-luhansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150408
+DTEND;VALUE=DATE:20150409
+SUMMARY:ZORYA | Úkraínubikarinn | Fjórðungsúrslit - Seinni leikur | 
+ ✈️ | Dynamo Kyiv 🇺🇦
+DESCRIPTION:Upphaf leiks: 17:30 (Europe/Madrid) · Úkraínubikarinn\nLeikv
+ angur: VVL Dynamo Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150408-dynamo-kyiv-zorya-luhansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150408T153000Z
+DTEND:20150408T171500Z
+SUMMARY:Dynamo Kyiv 2-0 Zorya Luhansk
+DESCRIPTION:Úkraínubikarinn
+LOCATION:VVL Dynamo Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150823-krystal-kherson-zorya-luhansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:ZORYA | Úkraínubikarinn | 32-liða úrslit | ✈️ | Krystal Khe
+ rson 🇺🇦
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Úkraínubikarinn\nLeikv
+ angur: Krystal Stadium\, Kherson
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150823-krystal-kherson-zorya-luhansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150823T140000Z
+DTEND:20150823T154500Z
+SUMMARY:Krystal Kherson 0-5 Zorya Luhansk
+DESCRIPTION:Úkraínubikarinn
+LOCATION:Krystal Stadium\, Kherson
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150923-helios-kharkiv-zorya-luhansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150923
+DTEND;VALUE=DATE:20150924
+SUMMARY:ZORYA | Úkraínubikarinn | 16-liða úrslit - Fyrri leikur | ✈
+ ️ | Helios Kharkiv 🇺🇦
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Úkraínubikarinn\nLeikv
+ angur: OSC Metalist\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150923-helios-kharkiv-zorya-luhansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150923T160000Z
+DTEND:20150923T174500Z
+SUMMARY:Helios Kharkiv 0-2 Zorya Luhansk
+DESCRIPTION:Úkraínubikarinn
+LOCATION:OSC Metalist\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20151027-zorya-luhansk-helios-kharkiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151027
+DTEND;VALUE=DATE:20151028
+SUMMARY:ZORYA | Úkraínubikarinn | 16-liða úrslit - Seinni leikur | 🏟
+ ️ | Helios Kharkiv 🇺🇦
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Úkraínubikarinn\nLeikv
+ angur: Slavutych-Arena\, Zaporizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20151027-zorya-luhansk-helios-kharkiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151027T150000Z
+DTEND:20151027T164500Z
+SUMMARY:Zorya Luhansk 3-1 Helios Kharkiv
+DESCRIPTION:Úkraínubikarinn
+LOCATION:Slavutych-Arena\, Zaporizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20160302-volyn-lutsk-zorya-luhansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160302
+DTEND;VALUE=DATE:20160303
+SUMMARY:ZORYA | Úkraínubikarinn | Fjórðungsúrslit - Fyrri leikur | ✈
+ ️ | Volyn Lutsk 🇺🇦
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Úkraínubikarinn\nLeikv
+ angur: Avanhard Stadium\, Lutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20160302-volyn-lutsk-zorya-luhansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160302T170000Z
+DTEND:20160302T184500Z
+SUMMARY:Volyn Lutsk 1-1 Zorya Luhansk
+DESCRIPTION:Úkraínubikarinn
+LOCATION:Avanhard Stadium\, Lutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20160406-zorya-luhansk-volyn-lutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160406
+DTEND;VALUE=DATE:20160407
+SUMMARY:ZORYA | Úkraínubikarinn | Fjórðungsúrslit - Seinni leikur | 
+ 🏟️ | Volyn Lutsk 🇺🇦
+DESCRIPTION:Upphaf leiks: 13:00 (Europe/Madrid) · Úkraínubikarinn\nLeikv
+ angur: Slavutych Arena\, Zaporizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20160406-zorya-luhansk-volyn-lutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160406T110000Z
+DTEND:20160406T124500Z
+SUMMARY:Zorya Luhansk 5-0 Volyn Lutsk
+DESCRIPTION:Úkraínubikarinn
+LOCATION:Slavutych Arena\, Zaporizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20160420-dnipro-dnipropetrovsk-zorya-luhansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160420
+DTEND;VALUE=DATE:20160421
+SUMMARY:ZORYA | Úkraínubikarinn | Undanúrslit - Fyrri leikur | ✈️ | 
+ Dnipro Dnipropetrovsk 🇺🇦
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Úkraínubikarinn\nLeikv
+ angur: Dnipro Arena\, Dnipropetrovsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20160420-dnipro-dnipropetrovsk-zorya-luhansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160420T160000Z
+DTEND:20160420T174500Z
+SUMMARY:Dnipro Dnipropetrovsk 1-0 Zorya Luhansk
+DESCRIPTION:Úkraínubikarinn
+LOCATION:Dnipro Arena\, Dnipropetrovsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20160511-zorya-luhansk-dnipro-dnipropetrovsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160511
+DTEND;VALUE=DATE:20160512
+SUMMARY:ZORYA | Úkraínubikarinn | Undanúrslit - Seinni leikur | 🏟️ 
+ | Dnipro Dnipropetrovsk 🇺🇦
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Úkraínubikarinn\nLeikv
+ angur: Slavutych Arena\, Zaporizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20160511-zorya-luhansk-dnipro-dnipropetrovsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160511T140000Z
+DTEND:20160511T154500Z
+SUMMARY:Zorya Luhansk 2-0 Dnipro Dnipropetrovsk
+DESCRIPTION:Úkraínubikarinn
+LOCATION:Slavutych Arena\, Zaporizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20160521-zorya-luhansk-shakhtar-donetsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160521
+DTEND;VALUE=DATE:20160522
+SUMMARY:ZORYA | Úkraínubikarinn | Úrslitaleikur | 🏟️ | Shakhtar Don
+ etsk 🇺🇦
+DESCRIPTION:Úkraínubikarinn\nLeikvangur: Arena Lviv\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20160521-zorya-luhansk-shakhtar-donetsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160521
+DTEND;VALUE=DATE:20160522
+SUMMARY:Zorya Luhansk 0-2 Shakhtar Donetsk
+DESCRIPTION:Úkraínubikarinn
+LOCATION:Arena Lviv\, Lviv
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20160915-zorya-luhansk-fenerbahce-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20160915
 DTEND;VALUE=DATE:20160916
 SUMMARY:ZORYA | Evrópudeildin | U1 | 🏟️ | Fenerbahçe 🇹🇷
@@ -18,7 +416,7 @@ DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160915-zorya-luhansk-fenerbahce@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20160915T170000Z
 DTEND:20160915T184500Z
 SUMMARY:Zorya Luhansk 1-1 Fenerbahçe
@@ -27,7 +425,7 @@ LOCATION:Chornomorets Stadium\, Odesa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160929-manchester-united-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20160929
 DTEND;VALUE=DATE:20160930
 SUMMARY:ZORYA | Evrópudeildin | U2 | ✈️ | Manchester United 🇬🇧
@@ -36,7 +434,7 @@ DESCRIPTION:Upphaf leiks: 21:05 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160929-manchester-united-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20160929T190500Z
 DTEND:20160929T205000Z
 SUMMARY:Manchester United 1-0 Zorya Luhansk
@@ -45,7 +443,7 @@ LOCATION:Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161020-feyenoord-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20161020
 DTEND;VALUE=DATE:20161021
 SUMMARY:ZORYA | Evrópudeildin | U3 | ✈️ | Feyenoord 🇳🇱
@@ -54,7 +452,7 @@ DESCRIPTION:Upphaf leiks: 21:05 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161020-feyenoord-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20161020T190500Z
 DTEND:20161020T205000Z
 SUMMARY:Feyenoord 1-0 Zorya Luhansk
@@ -62,8 +460,27 @@ DESCRIPTION:Evrópudeild UEFA
 LOCATION:De Kuip\, Rotterdam
 END:VEVENT
 BEGIN:VEVENT
+UID:ukrainiancup-20161026-dynamo-kyiv-zorya-luhansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161026
+DTEND;VALUE=DATE:20161027
+SUMMARY:ZORYA | Úkraínubikarinn | 16-liða úrslit | ✈️ | Dynamo Kyiv
+  🇺🇦
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Úkraínubikarinn\nLeikv
+ angur: NSC Olimpiyskiy\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20161026-dynamo-kyiv-zorya-luhansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161026T160000Z
+DTEND:20161026T174500Z
+SUMMARY:Dynamo Kyiv 5-2 Zorya Luhansk
+DESCRIPTION:Úkraínubikarinn
+LOCATION:NSC Olimpiyskiy\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20161103-zorya-luhansk-feyenoord-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20161103
 DTEND;VALUE=DATE:20161104
 SUMMARY:ZORYA | Evrópudeildin | U4 | 🏟️ | Feyenoord 🇳🇱
@@ -72,7 +489,7 @@ DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161103-zorya-luhansk-feyenoord@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20161103T180000Z
 DTEND:20161103T194500Z
 SUMMARY:Zorya Luhansk 1-1 Feyenoord
@@ -81,7 +498,7 @@ LOCATION:Chornomorets Stadium\, Odesa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161124-fenerbahce-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20161124
 DTEND;VALUE=DATE:20161125
 SUMMARY:ZORYA | Evrópudeildin | U5 | ✈️ | Fenerbahçe 🇹🇷
@@ -90,7 +507,7 @@ DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161124-fenerbahce-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20161124T160000Z
 DTEND:20161124T174500Z
 SUMMARY:Fenerbahçe 2-0 Zorya Luhansk
@@ -99,7 +516,7 @@ LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161208-zorya-luhansk-manchester-united-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20161208
 DTEND;VALUE=DATE:20161209
 SUMMARY:ZORYA | Evrópudeildin | U6 | 🏟️ | Manchester United 🇬🇧
@@ -108,7 +525,7 @@ DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161208-zorya-luhansk-manchester-united@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20161208T180000Z
 DTEND:20161208T194500Z
 SUMMARY:Zorya Luhansk 0-2 Manchester United
@@ -117,7 +534,7 @@ LOCATION:Chornomorets Stadium\, Odesa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170914-zorya-luhansk-ostersund-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20170914
 DTEND;VALUE=DATE:20170915
 SUMMARY:ZORYA | Evrópudeildin | U1 | 🏟️ | Östersund
@@ -126,7 +543,7 @@ DESCRIPTION:Upphaf leiks: 21:05 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170914-zorya-luhansk-ostersund@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20170914T190500Z
 DTEND:20170914T205000Z
 SUMMARY:Zorya Luhansk 0-2 Östersund
@@ -135,7 +552,7 @@ LOCATION:Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170928-athletic-bilbao-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20170928
 DTEND;VALUE=DATE:20170929
 SUMMARY:ZORYA | Evrópudeildin | U2 | ✈️ | Athletic Club 🇪🇸
@@ -144,7 +561,7 @@ DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170928-athletic-bilbao-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20170928T170000Z
 DTEND:20170928T184500Z
 SUMMARY:Athletic Club 0-1 Zorya Luhansk
@@ -153,7 +570,7 @@ LOCATION:San Mamés\, Bilbao
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171019-zorya-luhansk-hertha-berlin-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20171019
 DTEND;VALUE=DATE:20171020
 SUMMARY:ZORYA | Evrópudeildin | U3 | 🏟️ | Hertha Berlin
@@ -162,7 +579,7 @@ DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171019-zorya-luhansk-hertha-berlin@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20171019T170000Z
 DTEND:20171019T184500Z
 SUMMARY:Zorya Luhansk 2-1 Hertha Berlin
@@ -170,8 +587,27 @@ DESCRIPTION:Evrópudeild UEFA
 LOCATION:Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
+UID:ukrainiancup-20171025-zorya-luhansk-shakhtar-donetsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:ZORYA | Úkraínubikarinn | 16-liða úrslit | 🏟️ | Shakhtar D
+ onetsk 🇺🇦
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Úkraínubikarinn\nLeikv
+ angur: Slavutych-Arena\, Zaporizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20171025-zorya-luhansk-shakhtar-donetsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171025T160000Z
+DTEND:20171025T174500Z
+SUMMARY:Zorya Luhansk 3-4 Shakhtar Donetsk
+DESCRIPTION:Úkraínubikarinn
+LOCATION:Slavutych-Arena\, Zaporizhia
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20171102-hertha-berlin-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20171102
 DTEND;VALUE=DATE:20171103
 SUMMARY:ZORYA | Evrópudeildin | U4 | ✈️ | Hertha Berlin
@@ -180,7 +616,7 @@ DESCRIPTION:Upphaf leiks: 21:05 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171102-hertha-berlin-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20171102T200500Z
 DTEND:20171102T215000Z
 SUMMARY:Hertha Berlin 2-0 Zorya Luhansk
@@ -189,7 +625,7 @@ LOCATION:Olympiastadion\, Berlin
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171123-ostersund-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20171123
 DTEND;VALUE=DATE:20171124
 SUMMARY:ZORYA | Evrópudeildin | U5 | ✈️ | Östersund
@@ -198,7 +634,7 @@ DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171123-ostersund-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20171123T180000Z
 DTEND:20171123T194500Z
 SUMMARY:Östersund 2-0 Zorya Luhansk
@@ -207,7 +643,7 @@ LOCATION:Jämtkraft Arena\, Östersund
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171207-zorya-luhansk-athletic-bilbao-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20171207
 DTEND;VALUE=DATE:20171208
 SUMMARY:ZORYA | Evrópudeildin | U6 | 🏟️ | Athletic Club 🇪🇸
@@ -216,7 +652,7 @@ DESCRIPTION:Upphaf leiks: 21:05 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171207-zorya-luhansk-athletic-bilbao@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20171207T200500Z
 DTEND:20171207T215000Z
 SUMMARY:Zorya Luhansk 0-2 Athletic Club
@@ -224,8 +660,84 @@ DESCRIPTION:Evrópudeild UEFA
 LOCATION:Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
+UID:ukrainiancup-20181031-desna-chernihiv-zorya-luhansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181031
+DTEND;VALUE=DATE:20181101
+SUMMARY:ZORYA | Úkraínubikarinn | 16-liða úrslit | ✈️ | Desna Chern
+ ihiv 🇺🇦
+DESCRIPTION:Upphaf leiks: 18:30 (Europe/Madrid) · Úkraínubikarinn\nLeikv
+ angur: imeni Yuriya Gagarina\, Chernihiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20181031-desna-chernihiv-zorya-luhansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181031T173000Z
+DTEND:20181031T191500Z
+SUMMARY:Desna Chernihiv 1-1 Zorya Luhansk
+DESCRIPTION:Úkraínubikarinn\nZorya Luhansk won 5–4 on penalties.
+LOCATION:imeni Yuriya Gagarina\, Chernihiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20190407-fc-lviv-zorya-luhansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190407
+DTEND;VALUE=DATE:20190408
+SUMMARY:ZORYA | Úkraínubikarinn | Fjórðungsúrslit | ✈️ | FC Lviv 
+ 🇺🇦
+DESCRIPTION:Upphaf leiks: 13:00 (Europe/Madrid) · Úkraínubikarinn\nLeikv
+ angur: Ukrayina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20190407-fc-lviv-zorya-luhansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190407T110000Z
+DTEND:20190407T124500Z
+SUMMARY:FC Lviv 0-1 Zorya Luhansk
+DESCRIPTION:Úkraínubikarinn
+LOCATION:Ukrayina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20190417-inhulets-petrove-zorya-luhansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190417
+DTEND;VALUE=DATE:20190418
+SUMMARY:ZORYA | Úkraínubikarinn | Undanúrslit | ✈️ | Inhulets Petrov
+ e 🇺🇦
+DESCRIPTION:Úkraínubikarinn\nLeikvangur: Inhulets\, Petrove\, Kirovohrad 
+ Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20190417-inhulets-petrove-zorya-luhansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190417
+DTEND;VALUE=DATE:20190418
+SUMMARY:Inhulets Petrove 2-1 Zorya Luhansk
+DESCRIPTION:Úkraínubikarinn
+LOCATION:Inhulets\, Petrove\, Kirovohrad Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20191030-oleksandriya-zorya-luhansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191030
+DTEND;VALUE=DATE:20191031
+SUMMARY:ZORYA | Úkraínubikarinn | Round of 16 (1/8 finals) | ✈️ | Ole
+ ksandriya 🇺🇦
+DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Úkraínubikarinn\nLeikv
+ angur: CSC Nika Stadium\, Oleksandriia\, Kirovohrad Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20191030-oleksandriya-zorya-luhansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191030T160000Z
+DTEND:20191030T174500Z
+SUMMARY:Oleksandriya 1-1 Zorya Luhansk
+DESCRIPTION:Úkraínubikarinn\nOleksandriya won 5–4 on penalties.
+LOCATION:CSC Nika Stadium\, Oleksandriia\, Kirovohrad Oblast
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20201022-leicester-city-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201022
 DTEND;VALUE=DATE:20201023
 SUMMARY:ZORYA | Evrópudeildin | U1 | ✈️ | Leicester City
@@ -233,7 +745,7 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201022-leicester-city-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201022T190000Z
 DTEND:20201022T204500Z
 SUMMARY:Leicester City 3-0 Zorya Luhansk
@@ -241,7 +753,7 @@ DESCRIPTION:Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201029-zorya-luhansk-sporting-braga-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201029
 DTEND;VALUE=DATE:20201030
 SUMMARY:ZORYA | Evrópudeildin | U2 | 🏟️ | Sporting Braga 🇵🇹
@@ -249,7 +761,7 @@ DESCRIPTION:Upphaf leiks: 18:55 (Europe/Madrid) · Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201029-zorya-luhansk-sporting-braga@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201029T175500Z
 DTEND:20201029T194000Z
 SUMMARY:Zorya Luhansk 1-2 Sporting Braga
@@ -257,7 +769,7 @@ DESCRIPTION:Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201105-zorya-luhansk-aek-athene-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201105
 DTEND;VALUE=DATE:20201106
 SUMMARY:ZORYA | Evrópudeildin | U3 | 🏟️ | AEK Athene 🇬🇷
@@ -265,7 +777,7 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201105-zorya-luhansk-aek-athene@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201105T200000Z
 DTEND:20201105T214500Z
 SUMMARY:Zorya Luhansk 1-4 AEK Athene
@@ -273,7 +785,7 @@ DESCRIPTION:Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201126-aek-athene-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201126
 DTEND;VALUE=DATE:20201127
 SUMMARY:ZORYA | Evrópudeildin | U4 | ✈️ | AEK Athene 🇬🇷
@@ -281,7 +793,7 @@ DESCRIPTION:Upphaf leiks: 18:55 (Europe/Madrid) · Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201126-aek-athene-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201126T175500Z
 DTEND:20201126T194000Z
 SUMMARY:AEK Athene 0-3 Zorya Luhansk
@@ -289,7 +801,7 @@ DESCRIPTION:Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201203-zorya-luhansk-leicester-city-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201203
 DTEND;VALUE=DATE:20201204
 SUMMARY:ZORYA | Evrópudeildin | U5 | 🏟️ | Leicester City
@@ -297,7 +809,7 @@ DESCRIPTION:Upphaf leiks: 18:55 (Europe/Madrid) · Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201203-zorya-luhansk-leicester-city@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201203T175500Z
 DTEND:20201203T194000Z
 SUMMARY:Zorya Luhansk 1-0 Leicester City
@@ -305,7 +817,7 @@ DESCRIPTION:Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201210-sporting-braga-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201210
 DTEND;VALUE=DATE:20201211
 SUMMARY:ZORYA | Evrópudeildin | U6 | ✈️ | Sporting Braga 🇵🇹
@@ -313,7 +825,7 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201210-sporting-braga-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201210T200000Z
 DTEND:20201210T214500Z
 SUMMARY:Sporting Braga 2-0 Zorya Luhansk
@@ -321,7 +833,7 @@ DESCRIPTION:Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210916-bod-glimt-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210916
 DTEND;VALUE=DATE:20210917
 SUMMARY:ZORYA | Sambandsdeildin | U1 | ✈️ | Bodø/Glimt 🇳🇴
@@ -329,7 +841,7 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210916-bod-glimt-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210916T190000Z
 DTEND:20210916T204500Z
 SUMMARY:Bodø/Glimt 3-1 Zorya Luhansk
@@ -337,7 +849,7 @@ DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210930-zorya-luhansk-as-roma-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210930
 DTEND;VALUE=DATE:20211001
 SUMMARY:ZORYA | Sambandsdeildin | U2 | 🏟️ | AS Roma 🇮🇹
@@ -345,7 +857,7 @@ DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210930-zorya-luhansk-as-roma@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210930T164500Z
 DTEND:20210930T183000Z
 SUMMARY:Zorya Luhansk 0-3 AS Roma
@@ -353,7 +865,7 @@ DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211021-cska-sofia-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20211021
 DTEND;VALUE=DATE:20211022
 SUMMARY:ZORYA | Sambandsdeildin | U3 | ✈️ | CSKA Sofia 🇧🇬
@@ -362,7 +874,7 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211021-cska-sofia-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20211021T190000Z
 DTEND:20211021T204500Z
 SUMMARY:CSKA Sofia 0-1 Zorya Luhansk
@@ -371,7 +883,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211104-zorya-luhansk-cska-sofia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20211104
 DTEND;VALUE=DATE:20211105
 SUMMARY:ZORYA | Sambandsdeildin | U4 | 🏟️ | CSKA Sofia 🇧🇬
@@ -379,7 +891,7 @@ DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211104-zorya-luhansk-cska-sofia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20211104T174500Z
 DTEND:20211104T193000Z
 SUMMARY:Zorya Luhansk 2-0 CSKA Sofia
@@ -387,7 +899,7 @@ DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211125-as-roma-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20211125
 DTEND;VALUE=DATE:20211126
 SUMMARY:ZORYA | Sambandsdeildin | U5 | ✈️ | AS Roma 🇮🇹
@@ -395,7 +907,7 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211125-as-roma-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20211125T200000Z
 DTEND:20211125T214500Z
 SUMMARY:AS Roma 4-0 Zorya Luhansk
@@ -403,7 +915,7 @@ DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211209-zorya-luhansk-bod-glimt-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20211209
 DTEND;VALUE=DATE:20211210
 SUMMARY:ZORYA | Sambandsdeildin | U6 | 🏟️ | Bodø/Glimt 🇳🇴
@@ -411,7 +923,7 @@ DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211209-zorya-luhansk-bod-glimt@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20211209T174500Z
 DTEND:20211209T193000Z
 SUMMARY:Zorya Luhansk 1-1 Bodø/Glimt
@@ -419,7 +931,7 @@ DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230921-zorya-luhansk-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230921
 DTEND;VALUE=DATE:20230922
 SUMMARY:ZORYA | Sambandsdeildin | U1 | 🏟️ | KAA Gent 🇧🇪
@@ -427,7 +939,7 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230921-zorya-luhansk-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230921T190000Z
 DTEND:20230921T204500Z
 SUMMARY:Zorya Luhansk 1-1 KAA Gent
@@ -435,7 +947,7 @@ DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231005-brei-ablik-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231005
 DTEND;VALUE=DATE:20231006
 SUMMARY:ZORYA | Sambandsdeildin | U2 | ✈️ | Breiðablik
@@ -443,7 +955,7 @@ DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231005-brei-ablik-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231005T164500Z
 DTEND:20231005T183000Z
 SUMMARY:Breiðablik 0-1 Zorya Luhansk
@@ -451,7 +963,7 @@ DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231109-zorya-luhansk-maccabi-tel-aviv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231109
 DTEND;VALUE=DATE:20231110
 SUMMARY:ZORYA | Sambandsdeildin | U4 | 🏟️ | Maccabi Tel Aviv 🇮🇱
@@ -459,7 +971,7 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231109-zorya-luhansk-maccabi-tel-aviv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231109T200000Z
 DTEND:20231109T214500Z
 SUMMARY:Zorya Luhansk 1-3 Maccabi Tel Aviv
@@ -467,7 +979,7 @@ DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231125-maccabi-tel-aviv-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231125
 DTEND;VALUE=DATE:20231126
 SUMMARY:ZORYA | Sambandsdeildin | U3 | ✈️ | Maccabi Tel Aviv 🇮🇱
@@ -475,7 +987,7 @@ DESCRIPTION:Upphaf leiks: 16:30 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231125-maccabi-tel-aviv-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231125T153000Z
 DTEND:20231125T171500Z
 SUMMARY:Maccabi Tel Aviv 3-2 Zorya Luhansk
@@ -483,7 +995,7 @@ DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231130-kaa-gent-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231130
 DTEND;VALUE=DATE:20231201
 SUMMARY:ZORYA | Sambandsdeildin | U5 | ✈️ | KAA Gent 🇧🇪
@@ -492,7 +1004,7 @@ DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Sambandsdeild UEFA\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231130-kaa-gent-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231130T174500Z
 DTEND:20231130T193000Z
 SUMMARY:KAA Gent 4-1 Zorya Luhansk
@@ -501,7 +1013,7 @@ LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231214-zorya-luhansk-brei-ablik-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231214
 DTEND;VALUE=DATE:20231215
 SUMMARY:ZORYA | Sambandsdeildin | U6 | 🏟️ | Breiðablik
@@ -509,15 +1021,72 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231214-zorya-luhansk-brei-ablik@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231214T200000Z
 DTEND:20231214T214500Z
 SUMMARY:Zorya Luhansk 4-0 Breiðablik
 DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
+UID:ukrainiancup-20240821-olimpiya-savyntsi-zorya-luhansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240821
+DTEND;VALUE=DATE:20240822
+SUMMARY:ZORYA | Úkraínubikarinn | Third preliminary round (1/16) | ✈️
+  | Olimpiya Savyntsi 🇺🇦
+DESCRIPTION:Upphaf leiks: 12:00 (Europe/Madrid) · Úkraínubikarinn\nLeikv
+ angur: Yunist\, Horishni Plavni\, Poltava Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20240821-olimpiya-savyntsi-zorya-luhansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240821T100000Z
+DTEND:20240821T114500Z
+SUMMARY:Olimpiya Savyntsi 1-4 Zorya Luhansk
+DESCRIPTION:Úkraínubikarinn
+LOCATION:Yunist\, Horishni Plavni\, Poltava Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20241030-shakhtar-donetsk-zorya-luhansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:ZORYA | Úkraínubikarinn | 16-liða úrslit | ✈️ | Shakhtar Do
+ netsk 🇺🇦
+DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Úkraínubikarinn\nLeikv
+ angur: Arena Lviv\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20241030-shakhtar-donetsk-zorya-luhansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241030T160000Z
+DTEND:20241030T174500Z
+SUMMARY:Shakhtar Donetsk 1-0 Zorya Luhansk
+DESCRIPTION:Úkraínubikarinn
+LOCATION:Arena Lviv\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250823-chornomorets-odesa-zorya-luhansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250823
+DTEND;VALUE=DATE:20250824
+SUMMARY:ZORYA | Úkraínubikarinn | 64-liða úrslit | ✈️ | Chornomoret
+ s Odesa 🇺🇦
+DESCRIPTION:Upphaf leiks: 12:00 (Europe/Madrid) · Úkraínubikarinn\nLeikv
+ angur: Chornomorets\, Odesa
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250823-chornomorets-odesa-zorya-luhansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250823T100000Z
+DTEND:20250823T114500Z
+SUMMARY:Chornomorets Odesa 2-1 Zorya Luhansk
+DESCRIPTION:Úkraínubikarinn
+LOCATION:Chornomorets\, Odesa
+END:VEVENT
+BEGIN:VEVENT
 UID:uplua-20260731-zorya-luhansk-kolos-kovalivka-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:ZORYA | UPL | U1 | 🏟️ | Kolos Kovalivka 🇺🇦
@@ -526,7 +1095,7 @@ DESCRIPTION:Premier League Úkraínu\nLeikvangur: Dynamo imeni Lobanovskoho
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260731-zorya-luhansk-kolos-kovalivka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:Zorya Luhansk 2-0 Kolos Kovalivka
@@ -535,7 +1104,7 @@ LOCATION:Dynamo imeni Lobanovskoho\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260809-zorya-luhansk-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:ZORYA | UPL | U2 | 🏟️ | Kryvbas Kryvyi Rih 🇺🇦
@@ -544,7 +1113,7 @@ DESCRIPTION:Premier League Úkraínu\nLeikvangur: Dynamo imeni Lobanovskoho
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260809-zorya-luhansk-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:Zorya Luhansk 1-3 Kryvbas Kryvyi Rih
@@ -553,7 +1122,7 @@ LOCATION:Dynamo imeni Lobanovskoho\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260817-polissya-zhytomyr-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
 SUMMARY:ZORYA | UPL | U3 | ✈️ | Polissya Zhytomyr 🇺🇦
@@ -561,7 +1130,7 @@ DESCRIPTION:Premier League Úkraínu\nLeikvangur: Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260817-polissya-zhytomyr-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
 SUMMARY:Polissya Zhytomyr 1-2 Zorya Luhansk
@@ -570,7 +1139,7 @@ LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260822-skala-1911-stryi-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:ZORYA | Úkraínubikarinn | 64-liða úrslit | ✈️ | Skala 1911 
@@ -580,7 +1149,7 @@ DESCRIPTION:Upphaf leiks: 12:00 (Europe/Madrid) · Úkraínubikarinn\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260822-skala-1911-stryi-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T100000Z
 DTEND:20260822T114500Z
 SUMMARY:Skala 1911 Stryi 0-6 Zorya Luhansk
@@ -589,7 +1158,7 @@ LOCATION:Sokil\, Stryi\, Lviv Oblast
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260831-zorya-luhansk-kharkiv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:ZORYA | UPL | U4 | 🏟️ | Kharkiv 🇺🇦
@@ -598,7 +1167,7 @@ DESCRIPTION:Premier League Úkraínu\nLeikvangur: Dynamo imeni Lobanovskoho
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260831-zorya-luhansk-kharkiv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:Zorya Luhansk 0-3 Kharkiv
@@ -607,7 +1176,7 @@ LOCATION:Dynamo imeni Lobanovskoho\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260906-veres-rivne-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:ZORYA | UPL | U5 | ✈️ | Veres Rivne 🇺🇦
@@ -615,7 +1184,7 @@ DESCRIPTION:Premier League Úkraínu\nLeikvangur: Avanhard Stadium\, Rivne
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260906-veres-rivne-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Veres Rivne 1-1 Zorya Luhansk
@@ -624,7 +1193,7 @@ LOCATION:Avanhard Stadium\, Rivne
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260909-feniks-mariupol-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:ZORYA | Úkraínubikarinn | 32-liða úrslit | ✈️ | Feniks-Mari
@@ -634,7 +1203,7 @@ DESCRIPTION:Upphaf leiks: 15:00 (Europe/Madrid) · Úkraínubikarinn\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260909-feniks-mariupol-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260909T130000Z
 DTEND:20260909T144500Z
 SUMMARY:Feniks-Mariupol 0-2 Zorya Luhansk
@@ -643,7 +1212,7 @@ LOCATION:SKIF\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260913-bukovyna-chernivtsi-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:ZORYA | UPL | U6 | ✈️ | Bukovyna Chernivtsi 🇺🇦
@@ -651,7 +1220,7 @@ DESCRIPTION:Premier League Úkraínu\nLeikvangur: Bukovyna\, Chernivtsi
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260913-bukovyna-chernivtsi-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Bukovyna Chernivtsi 1-1 Zorya Luhansk
@@ -660,7 +1229,7 @@ LOCATION:Bukovyna\, Chernivtsi
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260919-zorya-luhansk-dynamo-kyiv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:ZORYA | UPL | U7 | 🏟️ | Dynamo Kyiv 🇺🇦
@@ -669,7 +1238,7 @@ DESCRIPTION:Premier League Úkraínu\nLeikvangur: Dynamo imeni Lobanovskoho
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260919-zorya-luhansk-dynamo-kyiv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Zorya Luhansk 0-2 Dynamo Kyiv
@@ -678,7 +1247,7 @@ LOCATION:Dynamo imeni Lobanovskoho\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261012-livyi-bereh-kyiv-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:ZORYA | UPL | U8 | ✈️ | Livyi Bereh Kyiv 🇺🇦
@@ -687,7 +1256,7 @@ DESCRIPTION:Premier League Úkraínu\nLeikvangur: Arena Livyi Bereh\, Zoloc
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261012-livyi-bereh-kyiv-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:Livyi Bereh Kyiv 1-3 Zorya Luhansk
@@ -696,7 +1265,7 @@ LOCATION:Arena Livyi Bereh\, Zolochivska
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261017-zorya-luhansk-chornomorets-odesa-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:ZORYA | UPL | U9 | 🏟️ | Chornomorets Odesa 🇺🇦
@@ -705,7 +1274,7 @@ DESCRIPTION:Premier League Úkraínu\nLeikvangur: Dynamo imeni Lobanovskoho
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261017-zorya-luhansk-chornomorets-odesa@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Zorya Luhansk 2-1 Chornomorets Odesa
@@ -714,7 +1283,7 @@ LOCATION:Dynamo imeni Lobanovskoho\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261024-shakhtar-donetsk-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:ZORYA | UPL | U10 | ✈️ | Shakhtar Donetsk 🇺🇦
@@ -722,7 +1291,7 @@ DESCRIPTION:Premier League Úkraínu\nLeikvangur: Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261024-shakhtar-donetsk-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Shakhtar Donetsk 0-0 Zorya Luhansk
@@ -731,7 +1300,7 @@ LOCATION:Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20261029-zorya-luhansk-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:ZORYA | Úkraínubikarinn | 16-liða úrslit | 🏟️ | Kryvbas Kr
@@ -741,7 +1310,7 @@ DESCRIPTION:Upphaf leiks: 12:00 (Europe/Madrid) · Úkraínubikarinn\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20261029-zorya-luhansk-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261029T110000Z
 DTEND:20261029T124500Z
 SUMMARY:Zorya Luhansk 1-1 Kryvbas Kryvyi Rih
@@ -750,7 +1319,7 @@ LOCATION:Dynamo imeni Lobanovskoho\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261102-zorya-luhansk-epitsentr-kamianets-podilskyi-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:ZORYA | UPL | U11 | 🏟️ | Epitsentr Kamianets-Podilskyi 🇺
@@ -760,7 +1329,7 @@ DESCRIPTION:Premier League Úkraínu\nLeikvangur: Dynamo imeni Lobanovskoho
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261102-zorya-luhansk-epitsentr-kamianets-podilskyi@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:Zorya Luhansk 1-0 Epitsentr Kamianets-Podilskyi
@@ -769,7 +1338,7 @@ LOCATION:Dynamo imeni Lobanovskoho\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261108-zorya-luhansk-lnz-cherkasy-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:ZORYA | UPL | U12 | 🏟️ | LNZ Cherkasy 🇺🇦
@@ -778,7 +1347,7 @@ DESCRIPTION:Premier League Úkraínu\nLeikvangur: Dynamo imeni Lobanovskoho
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261108-zorya-luhansk-lnz-cherkasy@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Zorya Luhansk 1-2 LNZ Cherkasy
@@ -787,7 +1356,7 @@ LOCATION:Dynamo imeni Lobanovskoho\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261121-karpaty-lviv-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:ZORYA | UPL | U13 | ✈️ | Karpaty Lviv 🇺🇦
@@ -795,7 +1364,7 @@ DESCRIPTION:Premier League Úkraínu\nLeikvangur: Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261121-karpaty-lviv-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Karpaty Lviv 1-0 Zorya Luhansk
@@ -804,7 +1373,7 @@ LOCATION:Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261128-obolon-kyiv-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:ZORYA | UPL | U14 | ✈️ | Obolon Kyiv 🇺🇦
@@ -812,7 +1381,7 @@ DESCRIPTION:Premier League Úkraínu\nLeikvangur: Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261128-obolon-kyiv-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Obolon Kyiv 0-0 Zorya Luhansk
@@ -821,7 +1390,7 @@ LOCATION:Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261207-zorya-luhansk-kudrivka-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:ZORYA | UPL | U15 | 🏟️ | Kudrivka 🇺🇦
@@ -830,7 +1399,7 @@ DESCRIPTION:Premier League Úkraínu\nLeikvangur: Dynamo imeni Lobanovskoho
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261207-zorya-luhansk-kudrivka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Zorya Luhansk 3-0 Kudrivka
@@ -839,7 +1408,7 @@ LOCATION:Dynamo imeni Lobanovskoho\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261213-kolos-kovalivka-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:ZORYA | UPL | U16 | ✈️ | Kolos Kovalivka 🇺🇦
@@ -848,7 +1417,7 @@ DESCRIPTION:Upphaf leiks: 12:00 (Europe/Madrid) · Premier League Úkraínu
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261213-kolos-kovalivka-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261213T110000Z
 DTEND:20261213T124500Z
 SUMMARY:Kolos Kovalivka 0-2 Zorya Luhansk
@@ -857,7 +1426,7 @@ LOCATION:Kolos\, Kovalivka
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270227-kryvbas-kryvyi-rih-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:ZORYA | UPL | U17 | ✈️ | Kryvbas Kryvyi Rih 🇺🇦
@@ -865,7 +1434,7 @@ DESCRIPTION:Tími óstaðfestur · Premier League Úkraínu
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270227-kryvbas-kryvyi-rih-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Kryvbas Kryvyi Rih - Zorya Luhansk · TBD
@@ -875,7 +1444,7 @@ LOCATION:Hirnyk Stadium\, Kryvyi Rih\, Kryvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270306-zorya-luhansk-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:ZORYA | UPL | U18 | 🏟️ | Polissya Zhytomyr 🇺🇦
@@ -883,7 +1452,7 @@ DESCRIPTION:Tími óstaðfestur · Premier League Úkraínu
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270306-zorya-luhansk-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Zorya Luhansk - Polissya Zhytomyr · TBD
@@ -893,7 +1462,7 @@ LOCATION:Dynamo imeni Lobanovskoho\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270313-kharkiv-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:ZORYA | UPL | U19 | ✈️ | Kharkiv 🇺🇦
@@ -901,7 +1470,7 @@ DESCRIPTION:Tími óstaðfestur · Premier League Úkraínu
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270313-kharkiv-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Kharkiv - Zorya Luhansk · TBD
@@ -911,7 +1480,7 @@ LOCATION:OSC Metalist (pre-war)Arena Livyi Bereh (currently)
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270320-zorya-luhansk-veres-rivne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:ZORYA | UPL | U20 | 🏟️ | Veres Rivne 🇺🇦
@@ -919,7 +1488,7 @@ DESCRIPTION:Tími óstaðfestur · Premier League Úkraínu
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270320-zorya-luhansk-veres-rivne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Zorya Luhansk - Veres Rivne · TBD
@@ -929,7 +1498,7 @@ LOCATION:Dynamo imeni Lobanovskoho\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270403-zorya-luhansk-bukovyna-chernivtsi-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:ZORYA | UPL | U21 | 🏟️ | Bukovyna Chernivtsi 🇺🇦
@@ -937,7 +1506,7 @@ DESCRIPTION:Tími óstaðfestur · Premier League Úkraínu
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270403-zorya-luhansk-bukovyna-chernivtsi@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Zorya Luhansk - Bukovyna Chernivtsi · TBD
@@ -947,7 +1516,7 @@ LOCATION:Dynamo imeni Lobanovskoho\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270410-dynamo-kyiv-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:ZORYA | UPL | U22 | ✈️ | Dynamo Kyiv 🇺🇦
@@ -955,7 +1524,7 @@ DESCRIPTION:Tími óstaðfestur · Premier League Úkraínu
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270410-dynamo-kyiv-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Dynamo Kyiv - Zorya Luhansk · TBD
@@ -965,7 +1534,7 @@ LOCATION:Olimpiyskiy National Sports Complex\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270417-zorya-luhansk-livyi-bereh-kyiv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:ZORYA | UPL | U23 | 🏟️ | Livyi Bereh Kyiv 🇺🇦
@@ -973,7 +1542,7 @@ DESCRIPTION:Tími óstaðfestur · Premier League Úkraínu
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270417-zorya-luhansk-livyi-bereh-kyiv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Zorya Luhansk - Livyi Bereh Kyiv · TBD
@@ -983,7 +1552,7 @@ LOCATION:Dynamo imeni Lobanovskoho\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270424-chornomorets-odesa-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:ZORYA | UPL | U24 | ✈️ | Chornomorets Odesa 🇺🇦
@@ -991,7 +1560,7 @@ DESCRIPTION:Tími óstaðfestur · Premier League Úkraínu
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270424-chornomorets-odesa-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Chornomorets Odesa - Zorya Luhansk · TBD
@@ -1001,7 +1570,7 @@ LOCATION:Chornomorets Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270501-zorya-luhansk-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:ZORYA | UPL | U25 | 🏟️ | Shakhtar Donetsk 🇺🇦
@@ -1009,7 +1578,7 @@ DESCRIPTION:Tími óstaðfestur · Premier League Úkraínu
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270501-zorya-luhansk-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Zorya Luhansk - Shakhtar Donetsk · TBD
@@ -1019,7 +1588,7 @@ LOCATION:Dynamo imeni Lobanovskoho\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270508-epitsentr-kamianets-podilskyi-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:ZORYA | UPL | U26 | ✈️ | Epitsentr Kamianets-Podilskyi 🇺🇦
@@ -1027,7 +1596,7 @@ DESCRIPTION:Tími óstaðfestur · Premier League Úkraínu
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270508-epitsentr-kamianets-podilskyi-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Epitsentr Kamianets-Podilskyi - Zorya Luhansk · TBD
@@ -1037,7 +1606,7 @@ LOCATION:Tonkocheyev Stadium\, Kamianets-Podilskyi
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270515-lnz-cherkasy-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:ZORYA | UPL | U27 | ✈️ | LNZ Cherkasy 🇺🇦
@@ -1045,7 +1614,7 @@ DESCRIPTION:Tími óstaðfestur · Premier League Úkraínu
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270515-lnz-cherkasy-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:LNZ Cherkasy - Zorya Luhansk · TBD
@@ -1055,7 +1624,7 @@ LOCATION:Cherkasy Arena\, Cherkasy
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270522-zorya-luhansk-karpaty-lviv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:ZORYA | UPL | U28 | 🏟️ | Karpaty Lviv 🇺🇦
@@ -1063,7 +1632,7 @@ DESCRIPTION:Tími óstaðfestur · Premier League Úkraínu
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270522-zorya-luhansk-karpaty-lviv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Zorya Luhansk - Karpaty Lviv · TBD
@@ -1073,7 +1642,7 @@ LOCATION:Dynamo imeni Lobanovskoho\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270529-zorya-luhansk-obolon-kyiv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:ZORYA | UPL | U29 | 🏟️ | Obolon Kyiv 🇺🇦
@@ -1081,7 +1650,7 @@ DESCRIPTION:Tími óstaðfestur · Premier League Úkraínu
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270529-zorya-luhansk-obolon-kyiv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:Zorya Luhansk - Obolon Kyiv · TBD
@@ -1091,7 +1660,7 @@ LOCATION:Dynamo imeni Lobanovskoho\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270604-kudrivka-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:ZORYA | UPL | U30 | ✈️ | Kudrivka 🇺🇦
@@ -1099,7 +1668,7 @@ DESCRIPTION:Tími óstaðfestur · Premier League Úkraínu
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270604-kudrivka-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:Kudrivka - Zorya Luhansk · TBD

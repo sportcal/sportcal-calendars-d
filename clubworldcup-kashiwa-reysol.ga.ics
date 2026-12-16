@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kashiwa Reysol · Corn Domhanda na gClub
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20111208-kashiwa-reysol-auckland-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111208
+DTEND;VALUE=DATE:20111209
+SUMMARY:KASHIWA REYSOL | Corn Domhanda na gClub | Play-off for quarter-fina
+ ls | 🏟️ | Auckland City
+DESCRIPTION:Tús an chluiche: 11:45 (Europe/Madrid) · Corn Domhanda Club F
+ IFA\nStaid: Toyota Stadium\, Toyota
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20111208-kashiwa-reysol-auckland-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111208T104500Z
+DTEND:20111208T123000Z
+SUMMARY:Kashiwa Reysol 2-0 Auckland City
+DESCRIPTION:Corn Domhanda Club FIFA
+LOCATION:Toyota Stadium\, Toyota
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20111211-kashiwa-reysol-monterrey-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111211
+DTEND;VALUE=DATE:20111212
+SUMMARY:KASHIWA REYSOL | Corn Domhanda na gClub | Cluichí ceathrú ceannai
+ s | 🏟️ | Monterrey
+DESCRIPTION:Tús an chluiche: 11:30 (Europe/Madrid) · Corn Domhanda Club F
+ IFA\nStaid: Toyota Stadium\, Toyota
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20111211-kashiwa-reysol-monterrey@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111211T103000Z
+DTEND:20111211T121500Z
+SUMMARY:Kashiwa Reysol 1-1 Monterrey
+DESCRIPTION:Corn Domhanda Club FIFA\nKashiwa Reysol won 4–3 on penalties.
+LOCATION:Toyota Stadium\, Toyota
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20111214-kashiwa-reysol-santos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111214
+DTEND;VALUE=DATE:20111215
+SUMMARY:KASHIWA REYSOL | Corn Domhanda na gClub | Cluichí leathcheannais |
+  🏟️ | Santos
+DESCRIPTION:Tús an chluiche: 11:30 (Europe/Madrid) · Corn Domhanda Club F
+ IFA\nStaid: Toyota Stadium\, Toyota
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20111214-kashiwa-reysol-santos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111214T103000Z
+DTEND:20111214T121500Z
+SUMMARY:Kashiwa Reysol 1-3 Santos
+DESCRIPTION:Corn Domhanda Club FIFA
+LOCATION:Toyota Stadium\, Toyota
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20111218-kashiwa-reysol-al-sadd-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111218
+DTEND;VALUE=DATE:20111219
+SUMMARY:KASHIWA REYSOL | Corn Domhanda na gClub | Match for third place | 
+ 🏟️ | Al-Sadd
+DESCRIPTION:Tús an chluiche: 08:30 (Europe/Madrid) · Corn Domhanda Club F
+ IFA\nStaid: International Stadium Yokohama\, Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20111218-kashiwa-reysol-al-sadd@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111218T073000Z
+DTEND:20111218T091500Z
+SUMMARY:Kashiwa Reysol 0-0 Al-Sadd
+DESCRIPTION:Corn Domhanda Club FIFA\nAl-Sadd won 5–3 on penalties.
+LOCATION:International Stadium Yokohama\, Yokohama
+END:VEVENT
+END:VCALENDAR

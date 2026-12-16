@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vaasan Palloseura · Pohár Fínsko
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220413-tervarit-j-vaasan-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220413
+DTEND;VALUE=DATE:20220414
+SUMMARY:VAASAN PALLOSEURA | Pohár Fínsko | Tretie kolo - Grup 3 | ✈️ 
+ | Tervarit-j 🇫🇮
+DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Pohár Fínsko\nŠtadión: 
+ Heinäpään palloiluhalli\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220413-tervarit-j-vaasan-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220413T150000Z
+DTEND:20220413T164500Z
+SUMMARY:Tervarit-j 0-8 Vaasan Palloseura
+DESCRIPTION:Pohár Fínsko
+LOCATION:Heinäpään palloiluhalli\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220503-kokkolan-palloveikot-vaasan-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220503
+DTEND;VALUE=DATE:20220504
+SUMMARY:VAASAN PALLOSEURA | Pohár Fínsko | Štvrté kolo - Grup 3 | ✈
+ ️ | Kokkolan Palloveikot 🇫🇮
+DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Pohár Fínsko\nŠtadión: 
+ Kokkolan Keskuskenttä\, Kokkola
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220503-kokkolan-palloveikot-vaasan-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220503T150000Z
+DTEND:20220503T164500Z
+SUMMARY:Kokkolan Palloveikot 1-5 Vaasan Palloseura
+DESCRIPTION:Pohár Fínsko
+LOCATION:Kokkolan Keskuskenttä\, Kokkola
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220525-vaasan-palloseura-vantaan-jalkapalloseura-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220525
+DTEND;VALUE=DATE:20220526
+SUMMARY:VAASAN PALLOSEURA | Pohár Fínsko | Piate kolo | 🏟️ | Vantaan
+  Jalkapalloseura 🇫🇮
+DESCRIPTION:Začiatok: 17:30 (Europe/Madrid) · Pohár Fínsko\nŠtadión: 
+ Elisa Stadion\, Vaasa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220525-vaasan-palloseura-vantaan-jalkapalloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220525T153000Z
+DTEND:20220525T171500Z
+SUMMARY:Vaasan Palloseura 2-0 Vantaan Jalkapalloseura
+DESCRIPTION:Pohár Fínsko
+LOCATION:Elisa Stadion\, Vaasa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230426-tervarit-vaasan-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230426
+DTEND;VALUE=DATE:20230427
+SUMMARY:VAASAN PALLOSEURA | Pohár Fínsko | 3. kolo - Grup 4 | ✈️ | Te
+ rvarit 🇫🇮
+DESCRIPTION:Pohár Fínsko\nŠtadión: Heinäpään Palloiluhalli\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230426-tervarit-vaasan-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230426
+DTEND;VALUE=DATE:20230427
+SUMMARY:Tervarit 0-2 Vaasan Palloseura
+DESCRIPTION:Pohár Fínsko
+LOCATION:Heinäpään Palloiluhalli\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230516-sjk-j-apollo-vaasan-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230516
+DTEND;VALUE=DATE:20230517
+SUMMARY:VAASAN PALLOSEURA | Pohár Fínsko | 4. kolo - Grup 4 | ✈️ | SJ
+ K-j Apollo 🇫🇮
+DESCRIPTION:Pohár Fínsko\nŠtadión: Wallsport-Areena\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230516-sjk-j-apollo-vaasan-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230516
+DTEND;VALUE=DATE:20230517
+SUMMARY:SJK-j Apollo 0-11 Vaasan Palloseura
+DESCRIPTION:Pohár Fínsko
+LOCATION:Wallsport-Areena\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230530-vaasan-palloseura-oulun-tyovaen-palloilijat-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230530
+DTEND;VALUE=DATE:20230531
+SUMMARY:VAASAN PALLOSEURA | Pohár Fínsko | 5. kolo | 🏟️ | Oulun Työ
+ väen Palloilijat 🇫🇮
+DESCRIPTION:Pohár Fínsko\nŠtadión: Lemonsoft Stadion\, Vaasa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230530-vaasan-palloseura-oulun-tyovaen-palloilijat@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230530
+DTEND;VALUE=DATE:20230531
+SUMMARY:Vaasan Palloseura 3-1 Oulun Työväen Palloilijat
+DESCRIPTION:Pohár Fínsko
+LOCATION:Lemonsoft Stadion\, Vaasa
+END:VEVENT
+END:VCALENDAR

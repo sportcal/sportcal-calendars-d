@@ -7,8 +7,867 @@ X-WR-CALNAME:Bohemians · Totes les competicions
 X-WR-CALDESC:Totes les competicions: FAI Cup\, LOI Premier.
 X-SPORTCAL-COMBINED:faicup,irelandprem
 BEGIN:VEVENT
+UID:faicup-20110603-bohemians-douglas-hall-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110603
+DTEND;VALUE=DATE:20110604
+SUMMARY:BOHEMIANS | Īrija kauss | Trešā kārta | 🏟️ | Douglas Hall 
+ 🇮🇪
+DESCRIPTION:Īrija kauss\nStadions: Dalymount Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110603-bohemians-douglas-hall@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110603
+DTEND;VALUE=DATE:20110604
+SUMMARY:Bohemians 3-0 Douglas Hall
+DESCRIPTION:Īrija kauss
+LOCATION:Dalymount Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110827-longford-town-bohemians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110827
+DTEND;VALUE=DATE:20110828
+SUMMARY:BOHEMIANS | Īrija kauss | Ceturtā kārta | ✈️ | Longford Town
+  🇮🇪
+DESCRIPTION:Īrija kauss\nStadions: Flancare Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110827-longford-town-bohemians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110827
+DTEND;VALUE=DATE:20110828
+SUMMARY:Longford Town 1-3 Bohemians
+DESCRIPTION:Īrija kauss
+LOCATION:Flancare Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110916-dundalk-bohemians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110916
+DTEND;VALUE=DATE:20110917
+SUMMARY:BOHEMIANS | Īrija kauss | Ceturtdaļfināli | ✈️ | Dundalk 
+ 🇮🇪
+DESCRIPTION:Īrija kauss\nStadions: Oriel Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110916-dundalk-bohemians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110916
+DTEND;VALUE=DATE:20110917
+SUMMARY:Dundalk 0-0 Bohemians
+DESCRIPTION:Īrija kauss
+LOCATION:Oriel Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110920-bohemians-dundalk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110920
+DTEND;VALUE=DATE:20110921
+SUMMARY:BOHEMIANS | Īrija kauss | Ceturtdaļfināli | 🏟️ | Dundalk 
+ 🇮🇪
+DESCRIPTION:Īrija kauss\nStadions: Dalymount Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110920-bohemians-dundalk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110920
+DTEND;VALUE=DATE:20110921
+SUMMARY:Bohemians 1-0 Dundalk
+DESCRIPTION:Īrija kauss
+LOCATION:Dalymount Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20111016-bohemians-sligo-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111016
+DTEND;VALUE=DATE:20111017
+SUMMARY:BOHEMIANS | Īrija kauss | Pusfināli | 🏟️ | Sligo Rovers 🇮
+ 🇪
+DESCRIPTION:Īrija kauss\nStadions: Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20111016-bohemians-sligo-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111016
+DTEND;VALUE=DATE:20111017
+SUMMARY:Bohemians 0-1 Sligo Rovers
+DESCRIPTION:Īrija kauss
+LOCATION:Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120525-bohemians-drumkeen-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120525
+DTEND;VALUE=DATE:20120526
+SUMMARY:BOHEMIANS | Īrija kauss | Otrā kārta | 🏟️ | Drumkeen United
+  🇮🇪
+DESCRIPTION:Īrija kauss\nStadions: Dalymount Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120525-bohemians-drumkeen-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120525
+DTEND;VALUE=DATE:20120526
+SUMMARY:Bohemians 5-0 Drumkeen United
+DESCRIPTION:Īrija kauss
+LOCATION:Dalymount Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120824-bohemians-avondale-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120824
+DTEND;VALUE=DATE:20120825
+SUMMARY:BOHEMIANS | Īrija kauss | Trešā kārta | 🏟️ | Avondale Unit
+ ed 🇮🇪
+DESCRIPTION:Īrija kauss\nStadions: Dalymount Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120824-bohemians-avondale-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120824
+DTEND;VALUE=DATE:20120825
+SUMMARY:Bohemians 1-0 Avondale United
+DESCRIPTION:Īrija kauss
+LOCATION:Dalymount Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120914-bohemians-dundalk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120914
+DTEND;VALUE=DATE:20120915
+SUMMARY:BOHEMIANS | Īrija kauss | Ceturtdaļfināli | 🏟️ | Dundalk 
+ 🇮🇪
+DESCRIPTION:Īrija kauss\nStadions: Dalymount Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120914-bohemians-dundalk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120914
+DTEND;VALUE=DATE:20120915
+SUMMARY:Bohemians 0-1 Dundalk
+DESCRIPTION:Īrija kauss
+LOCATION:Dalymount Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130531-bohemians-drogheda-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130531
+DTEND;VALUE=DATE:20130601
+SUMMARY:BOHEMIANS | Īrija kauss | Otrā kārta | 🏟️ | Drogheda United
+  🇮🇪
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Dalymount Park\, Phibsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130531-bohemians-drogheda-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130531T184500Z
+DTEND:20130531T203000Z
+SUMMARY:Bohemians 0-3 Drogheda United
+DESCRIPTION:Īrija kauss
+LOCATION:Dalymount Park\, Phibsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20140822-cork-city-bohemians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140822
+DTEND;VALUE=DATE:20140823
+SUMMARY:BOHEMIANS | Īrija kauss | Trešā kārta | ✈️ | Cork City 🇮
+ 🇪
+DESCRIPTION:Īrija kauss\nStadions: Turners Cross\, Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20140822-cork-city-bohemians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140822
+DTEND;VALUE=DATE:20140823
+SUMMARY:Cork City 2-2 Bohemians
+DESCRIPTION:Īrija kauss
+LOCATION:Turners Cross\, Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20140825-bohemians-cork-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140825
+DTEND;VALUE=DATE:20140826
+SUMMARY:BOHEMIANS | Īrija kauss | Replays | 🏟️ | Cork City 🇮🇪
+DESCRIPTION:Īrija kauss\nStadions: Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20140825-bohemians-cork-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140825
+DTEND;VALUE=DATE:20140826
+SUMMARY:Bohemians 1-0 Cork City
+DESCRIPTION:Īrija kauss
+LOCATION:Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20140912-st-patrick-s-athletic-bohemians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140912
+DTEND;VALUE=DATE:20140913
+SUMMARY:BOHEMIANS | Īrija kauss | Ceturtdaļfināli | ✈️ | St. Patrick
+ 's Athletic 🇮🇪
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Richmond Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20140912-st-patrick-s-athletic-bohemians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140912T184500Z
+DTEND:20140912T203000Z
+SUMMARY:St. Patrick's Athletic 3-2 Bohemians
+DESCRIPTION:Īrija kauss
+LOCATION:Richmond Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150607-limerick-bohemians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150607
+DTEND;VALUE=DATE:20150608
+SUMMARY:BOHEMIANS | Īrija kauss | Otrā kārta | ✈️ | Limerick 🇮
+ 🇪
+DESCRIPTION:Spēles sākums: 18:30 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Thomond Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150607-limerick-bohemians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150607T163000Z
+DTEND:20150607T181500Z
+SUMMARY:Limerick 1-2 Bohemians
+DESCRIPTION:Īrija kauss
+LOCATION:Thomond Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20160819-bohemians-derry-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160819
+DTEND;VALUE=DATE:20160820
+SUMMARY:BOHEMIANS | Īrija kauss | Trešā kārta | 🏟️ | Derry City 
+ 🇮🇪
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Dalymount Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20160819-bohemians-derry-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160819T184500Z
+DTEND:20160819T203000Z
+SUMMARY:Bohemians 0-2 Derry City
+DESCRIPTION:Īrija kauss
+LOCATION:Dalymount Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170520-bohemians-galway-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170520
+DTEND;VALUE=DATE:20170521
+SUMMARY:BOHEMIANS | Īrija kauss | Otrā kārta | 🏟️ | Galway United 
+ 🇮🇪
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Dalymount Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170520-bohemians-galway-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170520T184500Z
+DTEND:20170520T203000Z
+SUMMARY:Bohemians 2-0 Galway United
+DESCRIPTION:Īrija kauss
+LOCATION:Dalymount Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170811-finn-harps-bohemians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170811
+DTEND;VALUE=DATE:20170812
+SUMMARY:BOHEMIANS | Īrija kauss | Pirmā kārta | ✈️ | Finn Harps 🇮
+ 🇪
+DESCRIPTION:Īrija kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170811-finn-harps-bohemians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170811
+DTEND;VALUE=DATE:20170812
+SUMMARY:Finn Harps 4-3 Bohemians
+DESCRIPTION:Īrija kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180810-wexford-bohemians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180810
+DTEND;VALUE=DATE:20180811
+SUMMARY:BOHEMIANS | Īrija kauss | Pirmā kārta | ✈️ | Wexford 🇮
+ 🇪
+DESCRIPTION:Spēles sākums: 21:00 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Ferrycarrig Park\, Crossabeg
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180810-wexford-bohemians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180810T190000Z
+DTEND:20180810T204500Z
+SUMMARY:Wexford 0-7 Bohemians
+DESCRIPTION:Īrija kauss
+LOCATION:Ferrycarrig Park\, Crossabeg
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180824-galway-united-bohemians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180824
+DTEND;VALUE=DATE:20180825
+SUMMARY:BOHEMIANS | Īrija kauss | Otrā kārta | ✈️ | Galway United 
+ 🇮🇪
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Eamonn Deacy Park\, Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180824-galway-united-bohemians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180824T184500Z
+DTEND:20180824T203000Z
+SUMMARY:Galway United 0-2 Bohemians
+DESCRIPTION:Īrija kauss
+LOCATION:Eamonn Deacy Park\, Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180919-derry-city-bohemians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180919
+DTEND;VALUE=DATE:20180920
+SUMMARY:BOHEMIANS | Īrija kauss | Ceturtdaļfināli | ✈️ | Derry City 
+ 🇮🇪
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Brandywell Stadium\, Derry
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180919-derry-city-bohemians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180919T184500Z
+DTEND:20180919T203000Z
+SUMMARY:Derry City 1-3 Bohemians
+DESCRIPTION:Īrija kauss
+LOCATION:Brandywell Stadium\, Derry
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180930-bohemians-cork-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180930
+DTEND;VALUE=DATE:20181001
+SUMMARY:BOHEMIANS | Īrija kauss | Pusfināli | 🏟️ | Cork City 🇮
+ 🇪
+DESCRIPTION:Spēles sākums: 18:45 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Dalymount Park\, Phibsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180930-bohemians-cork-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180930T164500Z
+DTEND:20180930T183000Z
+SUMMARY:Bohemians 1-1 Cork City
+DESCRIPTION:Īrija kauss
+LOCATION:Dalymount Park\, Phibsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20181008-cork-city-bohemians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181008
+DTEND;VALUE=DATE:20181009
+SUMMARY:BOHEMIANS | Īrija kauss | Pusfināli | ✈️ | Cork City 🇮🇪
+DESCRIPTION:Spēles sākums: 20:30 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Turners Cross\, Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20181008-cork-city-bohemians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181008T183000Z
+DTEND:20181008T201500Z
+SUMMARY:Cork City 2-1 Bohemians
+DESCRIPTION:Īrija kauss
+LOCATION:Turners Cross\, Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190809-bohemians-shelbourne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190809
+DTEND;VALUE=DATE:20190810
+SUMMARY:BOHEMIANS | Īrija kauss | Pirmā kārta | 🏟️ | Shelbourne 
+ 🇮🇪
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Dalymount Park\, Phibsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190809-bohemians-shelbourne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190809T184500Z
+DTEND:20190809T203000Z
+SUMMARY:Bohemians 3-2 Shelbourne
+DESCRIPTION:Īrija kauss
+LOCATION:Dalymount Park\, Phibsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190823-bohemians-longford-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190823
+DTEND;VALUE=DATE:20190824
+SUMMARY:BOHEMIANS | Īrija kauss | Otrā kārta | 🏟️ | Longford Town 
+ 🇮🇪
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Dalymount Park\, Phibsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190823-bohemians-longford-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190823T184500Z
+DTEND:20190823T203000Z
+SUMMARY:Bohemians 1-1 Longford Town
+DESCRIPTION:Īrija kauss\nBohemians won 5–4 on penalties.
+LOCATION:Dalymount Park\, Phibsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190916-crumlin-united-bohemians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190916
+DTEND;VALUE=DATE:20190917
+SUMMARY:BOHEMIANS | Īrija kauss | Ceturtdaļfināli | ✈️ | Crumlin Uni
+ ted 🇮🇪
+DESCRIPTION:Spēles sākums: 21:00 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Richmond Park\, Inchicore
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190916-crumlin-united-bohemians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190916T190000Z
+DTEND:20190916T204500Z
+SUMMARY:Crumlin United 0-2 Bohemians
+DESCRIPTION:Īrija kauss
+LOCATION:Richmond Park\, Inchicore
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190927-bohemians-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190927
+DTEND;VALUE=DATE:20190928
+SUMMARY:BOHEMIANS | Īrija kauss | Pusfināli | 🏟️ | Shamrock Rovers 
+ 🇮🇪
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Dalymount Park\, Phibsborough\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190927-bohemians-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190927T184500Z
+DTEND:20190927T203000Z
+SUMMARY:Bohemians 0-2 Shamrock Rovers
+DESCRIPTION:Īrija kauss
+LOCATION:Dalymount Park\, Phibsborough\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20200831-bohemians-cabinteely-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200831
+DTEND;VALUE=DATE:20200901
+SUMMARY:BOHEMIANS | Īrija kauss | Otrā kārta | 🏟️ | Cabinteely 🇮
+ 🇪
+DESCRIPTION:Spēles sākums: 21:45 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Dalymount Park\, Phibsborough\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20200831-bohemians-cabinteely@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200831T194500Z
+DTEND:20200831T213000Z
+SUMMARY:Bohemians 2-0 Cabinteely
+DESCRIPTION:Īrija kauss
+LOCATION:Dalymount Park\, Phibsborough\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20201120-bohemians-dundalk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201120
+DTEND;VALUE=DATE:20201121
+SUMMARY:BOHEMIANS | Īrija kauss | Ceturtdaļfināli | 🏟️ | Dundalk 
+ 🇮🇪
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Dalymount Park\, Phibsborough\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20201120-bohemians-dundalk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201120T194500Z
+DTEND:20201120T213000Z
+SUMMARY:Bohemians 1-4 Dundalk
+DESCRIPTION:Īrija kauss
+LOCATION:Dalymount Park\, Phibsborough\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20210725-college-corinthians-bohemians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210725
+DTEND;VALUE=DATE:20210726
+SUMMARY:BOHEMIANS | Īrija kauss | Pirmā kārta | ✈️ | College Corinth
+ ians 🇮🇪
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Turners Cross\, Turners Cross\, County Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20210725-college-corinthians-bohemians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210725T140000Z
+DTEND:20210725T154500Z
+SUMMARY:College Corinthians 0-5 Bohemians
+DESCRIPTION:Īrija kauss
+LOCATION:Turners Cross\, Turners Cross\, County Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20210829-bohemians-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210829
+DTEND;VALUE=DATE:20210830
+SUMMARY:BOHEMIANS | Īrija kauss | Otrā kārta | 🏟️ | Shamrock Rovers
+  🇮🇪
+DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Dalymount Park\, Phibsborough\, Dublin 7
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20210829-bohemians-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210829T150000Z
+DTEND:20210829T164500Z
+SUMMARY:Bohemians 2-1 Shamrock Rovers
+DESCRIPTION:Īrija kauss
+LOCATION:Dalymount Park\, Phibsborough\, Dublin 7
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20210917-bohemians-maynooth-university-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210917
+DTEND;VALUE=DATE:20210918
+SUMMARY:BOHEMIANS | Īrija kauss | Ceturtdaļfināli | 🏟️ | Maynooth U
+ niversity Town 🇮🇪
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Dalymount Park\, Phibsborough\, Dublin 7
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20210917-bohemians-maynooth-university-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210917T184500Z
+DTEND:20210917T203000Z
+SUMMARY:Bohemians 4-0 Maynooth University Town
+DESCRIPTION:Īrija kauss
+LOCATION:Dalymount Park\, Phibsborough\, Dublin 7
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20211022-bohemians-waterford-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211022
+DTEND;VALUE=DATE:20211023
+SUMMARY:BOHEMIANS | Īrija kauss | Pusfināli | 🏟️ | Waterford 🇮
+ 🇪
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Dalymount Park\, Phibsborough\, Dublin 7
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20211022-bohemians-waterford@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211022T184500Z
+DTEND:20211022T203000Z
+SUMMARY:Bohemians 1-0 Waterford
+DESCRIPTION:Īrija kauss
+LOCATION:Dalymount Park\, Phibsborough\, Dublin 7
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20211128-st-patrick-s-athletic-bohemians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211128
+DTEND;VALUE=DATE:20211129
+SUMMARY:BOHEMIANS | Īrija kauss | Fināls | ✈️ | St Patrick's Athletic
+  🇮🇪
+DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Aviva Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20211128-st-patrick-s-athletic-bohemians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211128T160000Z
+DTEND:20211128T174500Z
+SUMMARY:St Patrick's Athletic 1-1 Bohemians
+DESCRIPTION:Īrija kauss\nSt Patrick's Athletic won 4–3 on penalties.
+LOCATION:Aviva Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220729-finn-harps-bohemians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220729
+DTEND;VALUE=DATE:20220730
+SUMMARY:BOHEMIANS | Īrija kauss | Pirmā kārta | ✈️ | Finn Harps 🇮
+ 🇪
+DESCRIPTION:Spēles sākums: 21:00 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Finn Park\, Ballybofey\, County Donegal
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220729-finn-harps-bohemians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220729T190000Z
+DTEND:20220729T204500Z
+SUMMARY:Finn Harps 1-3 Bohemians
+DESCRIPTION:Īrija kauss
+LOCATION:Finn Park\, Ballybofey\, County Donegal
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220826-lucan-united-bohemians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220826
+DTEND;VALUE=DATE:20220827
+SUMMARY:BOHEMIANS | Īrija kauss | Otrā kārta | ✈️ | Lucan United 
+ 🇮🇪
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Dalymount Park\, Phibsborough\, Dublin 7
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220826-lucan-united-bohemians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220826T184500Z
+DTEND:20220826T203000Z
+SUMMARY:Lucan United 0-2 Bohemians
+DESCRIPTION:Īrija kauss
+LOCATION:Dalymount Park\, Phibsborough\, Dublin 7
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220918-shelbourne-bohemians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220918
+DTEND;VALUE=DATE:20220919
+SUMMARY:BOHEMIANS | Īrija kauss | Quarter-final | ✈️ | Shelbourne 🇮
+ 🇪
+DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Tolka Park\, Drumcondra\, Dublin 3
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220918-shelbourne-bohemians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220918T130000Z
+DTEND:20220918T144500Z
+SUMMARY:Shelbourne 3-0 Bohemians
+DESCRIPTION:Īrija kauss
+LOCATION:Tolka Park\, Drumcondra\, Dublin 3
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230721-bohemians-shelbourne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230721
+DTEND;VALUE=DATE:20230722
+SUMMARY:BOHEMIANS | Īrija kauss | Pirmā kārta | 🏟️ | Shelbourne 
+ 🇮🇪
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Dalymount Park\, Phibsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230721-bohemians-shelbourne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230721T184500Z
+DTEND:20230721T203000Z
+SUMMARY:Bohemians 1-0 Shelbourne
+DESCRIPTION:Īrija kauss
+LOCATION:Dalymount Park\, Phibsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230818-bohemians-rockmount-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230818
+DTEND;VALUE=DATE:20230819
+SUMMARY:BOHEMIANS | Īrija kauss | Otrā kārta | 🏟️ | Rockmount 🇮
+ 🇪
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Dalymount Park\, Phibsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230818-bohemians-rockmount@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230818T184500Z
+DTEND:20230818T203000Z
+SUMMARY:Bohemians 6-0 Rockmount
+DESCRIPTION:Īrija kauss
+LOCATION:Dalymount Park\, Phibsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230915-drogheda-united-bohemians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230915
+DTEND;VALUE=DATE:20230916
+SUMMARY:BOHEMIANS | Īrija kauss | Ceturtdaļfināli | ✈️ | Drogheda Un
+ ited 🇮🇪
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Weavers Park\, Drogheda
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230915-drogheda-united-bohemians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230915T184500Z
+DTEND:20230915T203000Z
+SUMMARY:Drogheda United 1-3 Bohemians
+DESCRIPTION:Īrija kauss
+LOCATION:Weavers Park\, Drogheda
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20231007-galway-united-bohemians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231007
+DTEND;VALUE=DATE:20231008
+SUMMARY:BOHEMIANS | Īrija kauss | Pusfināli | ✈️ | Galway United 🇮
+ 🇪
+DESCRIPTION:Spēles sākums: 15:40 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Eamonn Deacy Park\, Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20231007-galway-united-bohemians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231007T134000Z
+DTEND:20231007T152500Z
+SUMMARY:Galway United 0-1 Bohemians
+DESCRIPTION:Īrija kauss
+LOCATION:Eamonn Deacy Park\, Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20231112-bohemians-st-patrick-s-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:BOHEMIANS | Īrija kauss | Fināls | 🏟️ | St Patrick's Athleti
+ c 🇮🇪
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Aviva Stadium\, Ballsbridge
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20231112-bohemians-st-patrick-s-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231112T150000Z
+DTEND:20231112T164500Z
+SUMMARY:Bohemians 1-3 St Patrick's Athletic
+DESCRIPTION:Īrija kauss
+LOCATION:Aviva Stadium\, Ballsbridge
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240719-bohemians-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240719
+DTEND;VALUE=DATE:20240720
+SUMMARY:BOHEMIANS | Īrija kauss | Otrā kārta | 🏟️ | Shamrock Rovers
+  🇮🇪
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Dalymount Park\, Phibsborough\, County Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240719-bohemians-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240719T184500Z
+DTEND:20240719T203000Z
+SUMMARY:Bohemians 1-0 Shamrock Rovers
+DESCRIPTION:Īrija kauss
+LOCATION:Dalymount Park\, Phibsborough\, County Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240818-kerry-bohemians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240818
+DTEND;VALUE=DATE:20240819
+SUMMARY:BOHEMIANS | Īrija kauss | Trešā kārta | ✈️ | Kerry 🇮🇪
+DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Mounthawk Park\, Tralee\, County Kerry
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240818-kerry-bohemians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240818T150000Z
+DTEND:20240818T164500Z
+SUMMARY:Kerry 2-2 Bohemians
+DESCRIPTION:Īrija kauss\nBohemians won 4–2 on penalties.
+LOCATION:Mounthawk Park\, Tralee\, County Kerry
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240913-ucd-bohemians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240913
+DTEND;VALUE=DATE:20240914
+SUMMARY:BOHEMIANS | Īrija kauss | Ceturtdaļfināli | ✈️ | UCD 🇮
+ 🇪
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Īrija kauss\nStadion
+ s: UCD Bowl\, Dún Laoghaire–Rathdown\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240913-ucd-bohemians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240913T184500Z
+DTEND:20240913T203000Z
+SUMMARY:UCD 0-4 Bohemians
+DESCRIPTION:Īrija kauss
+LOCATION:UCD Bowl\, Dún Laoghaire–Rathdown\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20241004-bohemians-derry-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241004
+DTEND;VALUE=DATE:20241005
+SUMMARY:BOHEMIANS | Īrija kauss | Pusfināli | 🏟️ | Derry City 🇮
+ 🇪
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Dalymount Park\, Phibsborough\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20241004-bohemians-derry-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241004T184500Z
+DTEND:20241004T203000Z
+SUMMARY:Bohemians 0-2 Derry City
+DESCRIPTION:Īrija kauss
+LOCATION:Dalymount Park\, Phibsborough\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250718-killester-donnycarney-bohemians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250718
+DTEND;VALUE=DATE:20250719
+SUMMARY:BOHEMIANS | Īrija kauss | Otrā kārta | ✈️ | Killester Donnyc
+ arney 🇮🇪
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Dalymount Park\, Phibsborough\, Dublin 7
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250718-killester-donnycarney-bohemians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250718T184500Z
+DTEND:20250718T203000Z
+SUMMARY:Killester Donnycarney 0-7 Bohemians
+DESCRIPTION:Īrija kauss
+LOCATION:Dalymount Park\, Phibsborough\, Dublin 7
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250815-bohemians-sligo-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250815
+DTEND;VALUE=DATE:20250816
+SUMMARY:BOHEMIANS | Īrija kauss | Trešā kārta | 🏟️ | Sligo Rovers 
+ 🇮🇪
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Īrija kauss\nStadion
+ s: Dalymount Park\, Phibsborough\, Dublin 7
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250815-bohemians-sligo-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250815T184500Z
+DTEND:20250815T203000Z
+SUMMARY:Bohemians 0-1 Sligo Rovers
+DESCRIPTION:Īrija kauss
+LOCATION:Dalymount Park\, Phibsborough\, Dublin 7
+END:VEVENT
+BEGIN:VEVENT
 UID:irelandprem-20260208-bohemians-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260208
 DTEND;VALUE=DATE:20260209
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K1 | 🏟️ | St Patrick's Athle
@@ -17,7 +876,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Aviva Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260208-bohemians-st-patrick-s-athletic@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260208
 DTEND;VALUE=DATE:20260209
 SUMMARY:Bohemians 0-0 St Patrick's Athletic
@@ -26,7 +885,7 @@ LOCATION:Aviva Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260214-sligo-rovers-bohemians-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260214
 DTEND;VALUE=DATE:20260215
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K2 | ✈️ | Sligo Rovers 🇮
@@ -35,7 +894,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: The Showgrounds
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260214-sligo-rovers-bohemians@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260214
 DTEND;VALUE=DATE:20260215
 SUMMARY:Sligo Rovers 0-4 Bohemians
@@ -44,7 +903,7 @@ LOCATION:The Showgrounds
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260220-derry-city-bohemians-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260220
 DTEND;VALUE=DATE:20260221
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K3 | ✈️ | Derry City 🇮🇪
@@ -52,7 +911,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Ryan McBride Brandywell
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260220-derry-city-bohemians@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260220
 DTEND;VALUE=DATE:20260221
 SUMMARY:Derry City 0-1 Bohemians
@@ -61,7 +920,7 @@ LOCATION:Ryan McBride Brandywell
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260227-bohemians-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260227
 DTEND;VALUE=DATE:20260228
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K4 | 🏟️ | Shamrock Rovers 
@@ -70,7 +929,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260227-bohemians-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260227
 DTEND;VALUE=DATE:20260228
 SUMMARY:Bohemians 3-2 Shamrock Rovers
@@ -79,7 +938,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260306-waterford-bohemians-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K5 | ✈️ | Waterford 🇮🇪
@@ -87,7 +946,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Regional Sports Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260306-waterford-bohemians@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
 SUMMARY:Waterford 0-1 Bohemians
@@ -96,7 +955,7 @@ LOCATION:Regional Sports Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260313-bohemians-galway-united-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K6 | 🏟️ | Galway United 🇮
@@ -105,7 +964,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260313-bohemians-galway-united@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
 SUMMARY:Bohemians 1-0 Galway United
@@ -114,7 +973,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260316-shelbourne-bohemians-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K7 | ✈️ | Shelbourne 🇮🇪
@@ -122,7 +981,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260316-shelbourne-bohemians@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:Shelbourne 0-0 Bohemians
@@ -131,7 +990,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260320-bohemians-dundalk-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K8 | 🏟️ | Dundalk 🇮🇪
@@ -139,7 +998,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260320-bohemians-dundalk@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:Bohemians 1-1 Dundalk
@@ -148,7 +1007,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260403-drogheda-united-bohemians-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K9 | ✈️ | Drogheda United 
@@ -157,7 +1016,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Weavers Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260403-drogheda-united-bohemians@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:Drogheda United 0-0 Bohemians
@@ -166,7 +1025,7 @@ LOCATION:Weavers Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260406-bohemians-waterford-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260406
 DTEND;VALUE=DATE:20260407
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K10 | 🏟️ | Waterford 🇮
@@ -175,7 +1034,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260406-bohemians-waterford@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260406
 DTEND;VALUE=DATE:20260407
 SUMMARY:Bohemians 1-1 Waterford
@@ -184,7 +1043,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260410-bohemians-sligo-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K11 | 🏟️ | Sligo Rovers 🇮
@@ -193,7 +1052,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260410-bohemians-sligo-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:Bohemians 1-2 Sligo Rovers
@@ -202,7 +1061,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260417-shamrock-rovers-bohemians-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K12 | ✈️ | Shamrock Rovers 
@@ -211,7 +1070,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260417-shamrock-rovers-bohemians@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
 SUMMARY:Shamrock Rovers 2-1 Bohemians
@@ -220,7 +1079,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260424-st-patrick-s-athletic-bohemians-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K13 | ✈️ | St Patrick's Athle
@@ -229,7 +1088,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260424-st-patrick-s-athletic-bohemians@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 SUMMARY:St Patrick's Athletic 3-1 Bohemians
@@ -238,7 +1097,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260501-bohemians-derry-city-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K14 | 🏟️ | Derry City 🇮
@@ -247,7 +1106,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260501-bohemians-derry-city@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:Bohemians 1-1 Derry City
@@ -256,7 +1115,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260504-bohemians-shelbourne-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260504
 DTEND;VALUE=DATE:20260505
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K15 | 🏟️ | Shelbourne 🇮
@@ -265,7 +1124,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260504-bohemians-shelbourne@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260504
 DTEND;VALUE=DATE:20260505
 SUMMARY:Bohemians 2-2 Shelbourne
@@ -274,7 +1133,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260508-dundalk-bohemians-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K16 | ✈️ | Dundalk 🇮🇪
@@ -282,7 +1141,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Oriel Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260508-dundalk-bohemians@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
 SUMMARY:Dundalk 1-3 Bohemians
@@ -291,7 +1150,7 @@ LOCATION:Oriel Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260515-bohemians-drogheda-united-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K17 | 🏟️ | Drogheda United 
@@ -300,7 +1159,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260515-bohemians-drogheda-united@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:Bohemians 2-1 Drogheda United
@@ -309,7 +1168,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260522-galway-united-bohemians-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K18 | ✈️ | Galway United 🇮
@@ -318,7 +1177,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Eamonn Deacy Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260522-galway-united-bohemians@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 SUMMARY:Galway United 2-4 Bohemians
@@ -327,7 +1186,7 @@ LOCATION:Eamonn Deacy Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260525-bohemians-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260525
 DTEND;VALUE=DATE:20260526
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K19 | 🏟️ | Shamrock Rovers 
@@ -336,7 +1195,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260525-bohemians-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260525
 DTEND;VALUE=DATE:20260526
 SUMMARY:Bohemians 1-2 Shamrock Rovers
@@ -345,7 +1204,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260529-sligo-rovers-bohemians-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K20 | ✈️ | Sligo Rovers 🇮
@@ -354,7 +1213,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: The Showgrounds
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260529-sligo-rovers-bohemians@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:Sligo Rovers 1-3 Bohemians
@@ -363,7 +1222,7 @@ LOCATION:The Showgrounds
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260612-derry-city-bohemians-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K21 | ✈️ | Derry City 🇮
@@ -372,7 +1231,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Ryan McBride Brandywell
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260612-derry-city-bohemians@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:Derry City 4-1 Bohemians
@@ -381,7 +1240,7 @@ LOCATION:Ryan McBride Brandywell
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260619-bohemians-dundalk-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K22 | 🏟️ | Dundalk 🇮🇪
@@ -389,7 +1248,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260619-bohemians-dundalk@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:Bohemians 1-2 Dundalk
@@ -398,7 +1257,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260622-shelbourne-bohemians-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260622
 DTEND;VALUE=DATE:20260623
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K23 | ✈️ | Shelbourne 🇮
@@ -407,7 +1266,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260622-shelbourne-bohemians@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260622
 DTEND;VALUE=DATE:20260623
 SUMMARY:Shelbourne 0-3 Bohemians
@@ -416,7 +1275,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260626-bohemians-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260627
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K24 | 🏟️ | St Patrick's Athl
@@ -425,7 +1284,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260626-bohemians-st-patrick-s-athletic@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260627
 SUMMARY:Bohemians 2-0 St Patrick's Athletic
@@ -434,7 +1293,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260703-drogheda-united-bohemians-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K25 | ✈️ | Drogheda United 
@@ -443,7 +1302,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Weavers Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260703-drogheda-united-bohemians@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:Drogheda United 0-2 Bohemians
@@ -452,7 +1311,7 @@ LOCATION:Weavers Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260719-ringmahon-rangers-bohemians-dia@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260719
 DTEND;VALUE=DATE:20260720
 SUMMARY:BOHEMIANS | Īrija kauss | Otrā kārta | ✈️ | Ringmahon Ranger
@@ -461,7 +1320,7 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Īrija kauss
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260719-ringmahon-rangers-bohemians@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260719
 DTEND;VALUE=DATE:20260720
 SUMMARY:Ringmahon Rangers - Bohemians · TBD
@@ -471,7 +1330,7 @@ LOCATION:N/A\, N/A
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260802-bohemians-galway-united-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K27 | 🏟️ | Galway United 
@@ -480,7 +1339,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260802-bohemians-galway-united@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:Bohemians 1-1 Galway United
@@ -489,7 +1348,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260809-waterford-bohemians-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K28 | ✈️ | Waterford 🇮🇪
@@ -497,7 +1356,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Regional Sports Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260809-waterford-bohemians@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:Waterford 3-1 Bohemians
@@ -506,7 +1365,7 @@ LOCATION:Regional Sports Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260816-bohemians-longford-town-dia@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:BOHEMIANS | Īrija kauss | Trešā kārta | 🏟️ | Longford Town
@@ -516,7 +1375,7 @@ DESCRIPTION:Spēles sākums: 20:00 (Europe/Madrid) · Īrija kauss\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260816-bohemians-longford-town@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260816T180000Z
 DTEND:20260816T194500Z
 SUMMARY:Bohemians 4-0 Longford Town
@@ -525,7 +1384,7 @@ LOCATION:Dalymount Park\, Phibsborough\, Dublin 7
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260821-bohemians-derry-city-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K26 | 🏟️ | Derry City 🇮
@@ -534,7 +1393,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260821-bohemians-derry-city@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:Bohemians 5-3 Derry City
@@ -543,7 +1402,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260828-bohemians-sligo-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K29 | 🏟️ | Sligo Rovers 🇮
@@ -552,7 +1411,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260828-bohemians-sligo-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:Bohemians 3-0 Sligo Rovers
@@ -561,7 +1420,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260905-st-patrick-s-athletic-bohemians-dia@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:BOHEMIANS | Īrija kauss | Quarter Final | ✈️ | St Patrick's At
@@ -571,7 +1430,7 @@ DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Īrija kauss\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260905-st-patrick-s-athletic-bohemians@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260905T150000Z
 DTEND:20260905T164500Z
 SUMMARY:St Patrick's Athletic 1-1 Bohemians
@@ -580,7 +1439,7 @@ LOCATION:Richmond Park\, Inchicore\, Dublin 8
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260911-galway-united-bohemians-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K30 | ✈️ | Galway United 🇮
@@ -589,7 +1448,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Eamonn Deacy Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260911-galway-united-bohemians@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:Galway United 2-3 Bohemians
@@ -598,7 +1457,7 @@ LOCATION:Eamonn Deacy Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260918-bohemians-drogheda-united-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K32 | 🏟️ | Drogheda United 
@@ -607,7 +1466,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260918-bohemians-drogheda-united@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Bohemians 2-1 Drogheda United
@@ -616,7 +1475,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261002-dundalk-bohemians-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261002
 DTEND;VALUE=DATE:20261003
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K33 | ✈️ | Dundalk 🇮🇪
@@ -624,7 +1483,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Oriel Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261002-dundalk-bohemians@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261002
 DTEND;VALUE=DATE:20261003
 SUMMARY:Dundalk 1-2 Bohemians
@@ -633,7 +1492,7 @@ LOCATION:Oriel Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20261009-bohemians-waterford-dia@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:BOHEMIANS | Īrija kauss | Semi Final | 🏟️ | Waterford 🇮
@@ -643,7 +1502,7 @@ DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Īrija kauss\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20261009-bohemians-waterford@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261009T184500Z
 DTEND:20261009T203000Z
 SUMMARY:Bohemians 0-2 Waterford
@@ -652,7 +1511,7 @@ LOCATION:Dalymount Park\, Phibsborough\, Dublin 7
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261012-shamrock-rovers-bohemians-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K31 | ✈️ | Shamrock Rovers 
@@ -661,7 +1520,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261012-shamrock-rovers-bohemians@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:Shamrock Rovers 2-1 Bohemians
@@ -670,7 +1529,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261016-bohemians-waterford-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K34 | 🏟️ | Waterford 🇮
@@ -679,7 +1538,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261016-bohemians-waterford@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:Bohemians 2-1 Waterford
@@ -688,7 +1547,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261023-bohemians-shelbourne-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K35 | 🏟️ | Shelbourne 🇮
@@ -697,7 +1556,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261023-bohemians-shelbourne@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:Bohemians 0-1 Shelbourne
@@ -706,7 +1565,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261030-st-patrick-s-athletic-bohemians-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:BOHEMIANS | Īrija Premjerlīga | K36 | ✈️ | St Patrick's Athle
@@ -715,7 +1574,7 @@ DESCRIPTION:Īrija Premjerlīga\nStadions: Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261030-st-patrick-s-athletic-bohemians@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:St Patrick's Athletic 2-3 Bohemians

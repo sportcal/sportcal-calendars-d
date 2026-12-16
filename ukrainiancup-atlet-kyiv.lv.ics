@@ -7,8 +7,27 @@ X-WR-CALNAME:Atlet Kyiv · Ukrainas kauss
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:ukrainiancup-20250825-atlet-kyiv-fc-chernihiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250825
+DTEND;VALUE=DATE:20250826
+SUMMARY:ATLET KYIV | Ukrainas kauss | 1/32 fināls | 🏟️ | FC Chernihiv
+  🇺🇦
+DESCRIPTION:Spēles sākums: 14:30 (Europe/Madrid) · Ukrainas kauss\nStadi
+ ons: Atlet\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250825-atlet-kyiv-fc-chernihiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250825T123000Z
+DTEND:20250825T141500Z
+SUMMARY:Atlet Kyiv 0-1 FC Chernihiv
+DESCRIPTION:Ukrainas kauss
+LOCATION:Atlet\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
 UID:ukrainiancup-20260823-fc-novyi-rozdil-atlet-kyiv-dia@sportcal
-DTSTAMP:20261211T191459Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:ATLET KYIV | Ukrainas kauss | 1/32 fināls | ✈️ | FC Novyi Rozd
@@ -18,7 +37,7 @@ DESCRIPTION:Spēles sākums: 14:00 (Europe/Madrid) · Ukrainas kauss\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260823-fc-novyi-rozdil-atlet-kyiv@sportcal
-DTSTAMP:20261211T191459Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260823T120000Z
 DTEND:20260823T134500Z
 SUMMARY:FC Novyi Rozdil 2-1 Atlet Kyiv

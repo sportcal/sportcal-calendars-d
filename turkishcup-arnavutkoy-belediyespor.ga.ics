@@ -7,8 +7,27 @@ X-WR-CALNAME:Arnavutköy Belediyespor · Corn na Tuirce
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:turkishcup-20241009-agr-1970-arnavutkoy-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241009
+DTEND;VALUE=DATE:20241010
+SUMMARY:ARNAVUTKÖY | Corn na Tuirce | Dara babhta | ✈️ | Ağrı 1970 
+ 🇹🇷
+DESCRIPTION:Tús an chluiche: 12:30 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Vali Lütfü Yeğenoğlu\, Agri
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241009-agr-1970-arnavutkoy-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241009T103000Z
+DTEND:20241009T121500Z
+SUMMARY:Ağrı 1970 4-0 Arnavutköy Belediyespor
+DESCRIPTION:Corn na Tuirce
+LOCATION:Vali Lütfü Yeğenoğlu\, Agri
+END:VEVENT
+BEGIN:VEVENT
 UID:turkishcup-20261028-bal-kesirspor-arnavutkoy-belediyespor-dia@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:ARNAVUTKÖY | Corn na Tuirce | Tríú babhta | ✈️ | Balıkesirs
@@ -18,7 +37,7 @@ DESCRIPTION:Tús an chluiche: 13:00 (Europe/Madrid) · Corn na Tuirce\nStai
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261028-bal-kesirspor-arnavutkoy-belediyespor@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T120000Z
 DTEND:20261028T134500Z
 SUMMARY:Balıkesirspor 1-0 Arnavutköy Belediyespor

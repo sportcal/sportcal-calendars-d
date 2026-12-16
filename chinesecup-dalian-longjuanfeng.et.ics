@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dalian Longjuanfeng · FA Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20130526-shaanxi-laochenggen-dalian-longjuanfeng-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130526
+DTEND;VALUE=DATE:20130527
+SUMMARY:DALIAN LONGJUANFENG | FA Cup | Esimene ring | ✈️ | Shaanxi Laoc
+ henggen 🇨🇳
+DESCRIPTION:Mängu algus: 10:00 (Europe/Madrid) · Hiina FA karikas\nStaadi
+ on: Shaanxi Province Stadium\, Xi'an
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130526-shaanxi-laochenggen-dalian-longjuanfeng@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130526T080000Z
+DTEND:20130526T094500Z
+SUMMARY:Shaanxi Laochenggen 0-0 Dalian Longjuanfeng
+DESCRIPTION:Hiina FA karikas\nShaanxi Laochenggen won 4–3 on penalties.
+LOCATION:Shaanxi Province Stadium\, Xi'an
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140331-hebei-zhongji-dalian-longjuanfeng-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140331
+DTEND;VALUE=DATE:20140401
+SUMMARY:DALIAN LONGJUANFENG | FA Cup | Esimene ring | ✈️ | Hebei Zhongj
+ i 🇨🇳
+DESCRIPTION:Mängu algus: 09:00 (Europe/Madrid) · Hiina FA karikas\nStaadi
+ on: Hebei Normal University Stadium\, Shijiazhuang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140331-hebei-zhongji-dalian-longjuanfeng@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140331T070000Z
+DTEND:20140331T084500Z
+SUMMARY:Hebei Zhongji 2-1 Dalian Longjuanfeng
+DESCRIPTION:Hiina FA karikas
+LOCATION:Hebei Normal University Stadium\, Shijiazhuang
+END:VEVENT
+END:VCALENDAR

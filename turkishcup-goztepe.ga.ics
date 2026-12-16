@@ -7,8 +7,479 @@ X-WR-CALNAME:Göztepe · Corn na Tuirce
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:turkishcup-20170920-batman-petrolspor-goztepe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:GÖZTEPE | Corn na Tuirce | Tríú babhta | ✈️ | Batman Petrols
+ por 🇹🇷
+DESCRIPTION:Corn na Tuirce
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20170920-batman-petrolspor-goztepe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:Batman Petrolspor 3-1 Göztepe
+DESCRIPTION:Corn na Tuirce
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181101-goztepe-cengelkoyspor-a-s-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181101
+DTEND;VALUE=DATE:20181102
+SUMMARY:GÖZTEPE | Corn na Tuirce | Ceathrú babhta | 🏟️ | Çengelköy
+ spor A.Ş. 🇹🇷
+DESCRIPTION:Corn na Tuirce
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181101-goztepe-cengelkoyspor-a-s@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181101
+DTEND;VALUE=DATE:20181102
+SUMMARY:Göztepe 4-0 Çengelköyspor A.Ş.
+DESCRIPTION:Corn na Tuirce
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181204-nazilli-belediyespor-goztepe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181204
+DTEND;VALUE=DATE:20181205
+SUMMARY:GÖZTEPE | Corn na Tuirce | Cúigiú babhta - Céad chluiche | ✈
+ ️ | Nazilli Belediyespor 🇹🇷
+DESCRIPTION:Tús an chluiche: 12:45 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Nazilli İlçe\, Aydın
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181204-nazilli-belediyespor-goztepe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181204T114500Z
+DTEND:20181204T133000Z
+SUMMARY:Nazilli Belediyespor 0-3 Göztepe
+DESCRIPTION:Corn na Tuirce
+LOCATION:Nazilli İlçe\, Aydın
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181218-goztepe-nazilli-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181218
+DTEND;VALUE=DATE:20181219
+SUMMARY:GÖZTEPE | Corn na Tuirce | Cúigiú babhta - Dara cluiche | 🏟
+ ️ | Nazilli Belediyespor 🇹🇷
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Bornova Stadium\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181218-goztepe-nazilli-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181218T140000Z
+DTEND:20181218T154500Z
+SUMMARY:Göztepe 2-1 Nazilli Belediyespor
+DESCRIPTION:Corn na Tuirce
+LOCATION:Bornova Stadium\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20190115-antalyaspor-goztepe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190115
+DTEND;VALUE=DATE:20190116
+SUMMARY:GÖZTEPE | Corn na Tuirce | Babhta na 16 - Céad chluiche | ✈️ 
+ | Antalyaspor 🇹🇷
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Antalya\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20190115-antalyaspor-goztepe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190115T150000Z
+DTEND:20190115T164500Z
+SUMMARY:Antalyaspor 3-3 Göztepe
+DESCRIPTION:Corn na Tuirce
+LOCATION:Antalya\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20190123-goztepe-antalyaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190123
+DTEND;VALUE=DATE:20190124
+SUMMARY:GÖZTEPE | Corn na Tuirce | Babhta na 16 - Dara cluiche | 🏟️ |
+  Antalyaspor 🇹🇷
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Bornova Stadium\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20190123-goztepe-antalyaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190123T150000Z
+DTEND:20190123T164500Z
+SUMMARY:Göztepe 3-0 Antalyaspor
+DESCRIPTION:Corn na Tuirce
+LOCATION:Bornova Stadium\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20190206-yeni-malatyaspor-goztepe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190206
+DTEND;VALUE=DATE:20190207
+SUMMARY:GÖZTEPE | Corn na Tuirce | Cluichí ceathrú ceannais - Céad chlu
+ iche | ✈️ | Yeni Malatyaspor 🇹🇷
+DESCRIPTION:Tús an chluiche: 16:30 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Malatya Arena\, Malatya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20190206-yeni-malatyaspor-goztepe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190206T153000Z
+DTEND:20190206T171500Z
+SUMMARY:Yeni Malatyaspor 1-0 Göztepe
+DESCRIPTION:Corn na Tuirce
+LOCATION:Malatya Arena\, Malatya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20190227-goztepe-yeni-malatyaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190227
+DTEND;VALUE=DATE:20190228
+SUMMARY:GÖZTEPE | Corn na Tuirce | Cluichí ceathrú ceannais - Dara cluic
+ he | 🏟️ | Yeni Malatyaspor 🇹🇷
+DESCRIPTION:Tús an chluiche: 18:00 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Bornova Stadium\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20190227-goztepe-yeni-malatyaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190227T170000Z
+DTEND:20190227T184500Z
+SUMMARY:Göztepe 1-0 Yeni Malatyaspor
+DESCRIPTION:Corn na Tuirce
+LOCATION:Bornova Stadium\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201126-goztepe-k-rklarelispor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201126
+DTEND;VALUE=DATE:20201127
+SUMMARY:GÖZTEPE | Corn na Tuirce | Ceathrú babhta | 🏟️ | Kırklareli
+ spor 🇹🇷
+DESCRIPTION:Tús an chluiche: 19:00 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Gürsel Aksel\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201126-goztepe-k-rklarelispor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201126T180000Z
+DTEND:20201126T194500Z
+SUMMARY:Göztepe 2-0 Kırklarelispor
+DESCRIPTION:Corn na Tuirce
+LOCATION:Gürsel Aksel\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201215-goztepe-bursaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201215
+DTEND;VALUE=DATE:20201216
+SUMMARY:GÖZTEPE | Corn na Tuirce | Cúigiú babhta | 🏟️ | Bursaspor 
+ 🇹🇷
+DESCRIPTION:Tús an chluiche: 16:30 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Gürsel Aksel\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201215-goztepe-bursaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201215T153000Z
+DTEND:20201215T171500Z
+SUMMARY:Göztepe 4-5 Bursaspor
+DESCRIPTION:Corn na Tuirce
+LOCATION:Gürsel Aksel\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211202-goztepe-kahta-02-spor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211202
+DTEND;VALUE=DATE:20211203
+SUMMARY:GÖZTEPE | Corn na Tuirce | Ceathrú babhta | 🏟️ | Kahta 02 Sp
+ or 🇹🇷
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Gürsel Aksel\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211202-goztepe-kahta-02-spor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211202T140000Z
+DTEND:20211202T154500Z
+SUMMARY:Göztepe 5-0 Kahta 02 Spor
+DESCRIPTION:Corn na Tuirce
+LOCATION:Gürsel Aksel\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211229-goztepe-samsunspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211229
+DTEND;VALUE=DATE:20211230
+SUMMARY:GÖZTEPE | Corn na Tuirce | Cúigiú babhta | 🏟️ | Samsunspor 
+ 🇹🇷
+DESCRIPTION:Tús an chluiche: 16:30 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Gürsel Aksel\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211229-goztepe-samsunspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211229T153000Z
+DTEND:20211229T171500Z
+SUMMARY:Göztepe 1-0 Samsunspor
+DESCRIPTION:Corn na Tuirce
+LOCATION:Gürsel Aksel\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20220210-besiktas-goztepe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220210
+DTEND;VALUE=DATE:20220211
+SUMMARY:GÖZTEPE | Corn na Tuirce | Babhta na 16 | ✈️ | Beşiktaş 🇹
+ 🇷
+DESCRIPTION:Tús an chluiche: 18:30 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Vodafone Park\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20220210-besiktas-goztepe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220210T173000Z
+DTEND:20220210T191500Z
+SUMMARY:Beşiktaş 0-0 Göztepe
+DESCRIPTION:Corn na Tuirce\nBeşiktaş won 3–1 on penalties.
+LOCATION:Vodafone Park\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221019-goztepe-karakopru-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:GÖZTEPE | Corn na Tuirce | Tríú babhta | 🏟️ | Karaköprü B
+ elediyespor 🇹🇷
+DESCRIPTION:Tús an chluiche: 13:00 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: -\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221019-goztepe-karakopru-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221019T110000Z
+DTEND:20221019T124500Z
+SUMMARY:Göztepe 2-0 Karaköprü Belediyespor
+DESCRIPTION:Corn na Tuirce
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221110-goztepe-1928-bucaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221110
+DTEND;VALUE=DATE:20221111
+SUMMARY:GÖZTEPE | Corn na Tuirce | Ceathrú babhta | 🏟️ | 1928 Bucasp
+ or 🇹🇷
+DESCRIPTION:Tús an chluiche: 12:00 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: -\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221110-goztepe-1928-bucaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221110T110000Z
+DTEND:20221110T124500Z
+SUMMARY:Göztepe 2-0 1928 Bucaspor
+DESCRIPTION:Corn na Tuirce
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221220-istanbul-basaksehir-goztepe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221220
+DTEND;VALUE=DATE:20221221
+SUMMARY:GÖZTEPE | Corn na Tuirce | Cúigiú babhta | ✈️ | İstanbul Ba
+ şakşehir 🇹🇷
+DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Başakşehir Fatih Terim\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221220-istanbul-basaksehir-goztepe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221220T160000Z
+DTEND:20221220T174500Z
+SUMMARY:İstanbul Başakşehir 3-1 Göztepe
+DESCRIPTION:Corn na Tuirce
+LOCATION:Başakşehir Fatih Terim\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231206-goztepe-1461-trabzon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231206
+DTEND;VALUE=DATE:20231207
+SUMMARY:GÖZTEPE | Corn na Tuirce | Ceathrú babhta | 🏟️ | 1461 Trabzo
+ n 🇹🇷
+DESCRIPTION:Tús an chluiche: 12:00 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Göztepe Gürsel Aksel\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231206-goztepe-1461-trabzon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231206T110000Z
+DTEND:20231206T124500Z
+SUMMARY:Göztepe 3-0 1461 Trabzon
+DESCRIPTION:Corn na Tuirce
+LOCATION:Göztepe Gürsel Aksel\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20240118-konyaspor-goztepe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240118
+DTEND;VALUE=DATE:20240119
+SUMMARY:GÖZTEPE | Corn na Tuirce | Cúigiú babhta | ✈️ | Konyaspor 
+ 🇹🇷
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Medaş Konya Büyükşehir\, Konya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20240118-konyaspor-goztepe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240118T140000Z
+DTEND:20240118T154500Z
+SUMMARY:Konyaspor 2-1 Göztepe
+DESCRIPTION:Corn na Tuirce
+LOCATION:Medaş Konya Büyükşehir\, Konya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241219-bucaspor-1928-goztepe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241219
+DTEND;VALUE=DATE:20241220
+SUMMARY:GÖZTEPE | Corn na Tuirce | Cúigiú babhta | ✈️ | Bucaspor 192
+ 8 🇹🇷
+DESCRIPTION:Tús an chluiche: 18:00 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Yeni Buca\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241219-bucaspor-1928-goztepe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241219T170000Z
+DTEND:20241219T184500Z
+SUMMARY:Bucaspor 1928 0-4 Göztepe
+DESCRIPTION:Corn na Tuirce
+LOCATION:Yeni Buca\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250109-erzurumspor-goztepe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250109
+DTEND;VALUE=DATE:20250110
+SUMMARY:GÖZTEPE | Corn na Tuirce | Céim na ngrúpaí - Grúpa B | ✈️ 
+ | Erzurumspor 🇹🇷
+DESCRIPTION:Tús an chluiche: 11:00 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Erzurum Kazım Karabekir\, Erzurum
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250109-erzurumspor-goztepe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250109T100000Z
+DTEND:20250109T114500Z
+SUMMARY:Erzurumspor 0-1 Göztepe
+DESCRIPTION:Corn na Tuirce
+LOCATION:Erzurum Kazım Karabekir\, Erzurum
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250206-goztepe-gaziantep-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250206
+DTEND;VALUE=DATE:20250207
+SUMMARY:GÖZTEPE | Corn na Tuirce | Céim na ngrúpaí - Grúpa B | 🏟️
+  | Gaziantep FK 🇹🇷
+DESCRIPTION:Tús an chluiche: 18:45 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Gürsel Aksel\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250206-goztepe-gaziantep@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250206T174500Z
+DTEND:20250206T193000Z
+SUMMARY:Göztepe 1-0 Gaziantep FK
+DESCRIPTION:Corn na Tuirce
+LOCATION:Gürsel Aksel\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250227-kas-mpasa-goztepe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250227
+DTEND;VALUE=DATE:20250228
+SUMMARY:GÖZTEPE | Corn na Tuirce | Céim na ngrúpaí - Grúpa B | ✈️ 
+ | Kasımpaşa 🇹🇷
+DESCRIPTION:Tús an chluiche: 14:00 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Recep Tayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250227-kas-mpasa-goztepe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250227T130000Z
+DTEND:20250227T144500Z
+SUMMARY:Kasımpaşa 0-5 Göztepe
+DESCRIPTION:Corn na Tuirce
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250403-besiktas-goztepe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250403
+DTEND;VALUE=DATE:20250404
+SUMMARY:GÖZTEPE | Corn na Tuirce | Knockout phase | ✈️ | Beşiktaş 
+ 🇹🇷
+DESCRIPTION:Tús an chluiche: 19:30 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Beşiktaş Park\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250403-besiktas-goztepe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250403T173000Z
+DTEND:20250403T191500Z
+SUMMARY:Beşiktaş 1-3 Göztepe
+DESCRIPTION:Corn na Tuirce
+LOCATION:Beşiktaş Park\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250424-trabzonspor-goztepe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250424
+DTEND;VALUE=DATE:20250425
+SUMMARY:GÖZTEPE | Corn na Tuirce | Cluichí leathcheannais | ✈️ | Trab
+ zonspor 🇹🇷
+DESCRIPTION:Tús an chluiche: 19:30 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Papara Park\, Trabzon
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250424-trabzonspor-goztepe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250424T173000Z
+DTEND:20250424T191500Z
+SUMMARY:Trabzonspor 2-0 Göztepe
+DESCRIPTION:Corn na Tuirce
+LOCATION:Papara Park\, Trabzon
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251203-beyoglu-yenicars-spor-goztepe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251203
+DTEND;VALUE=DATE:20251204
+SUMMARY:GÖZTEPE | Corn na Tuirce | Ceathrú babhta | ✈️ | Beyoğlu Yen
+ içarşıspor 🇹🇷
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Atatürk Olympic Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251203-beyoglu-yenicars-spor-goztepe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251203T150000Z
+DTEND:20251203T164500Z
+SUMMARY:Beyoğlu Yeniçarşıspor 1-0 Göztepe
+DESCRIPTION:Corn na Tuirce
+LOCATION:Atatürk Olympic Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
 UID:turkishcup-20261203-goztepe-erciyes-38-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:GÖZTEPE | Corn na Tuirce | Ceathrú babhta | 🏟️ | Erciyes 38 
@@ -18,7 +489,7 @@ DESCRIPTION:Tús an chluiche: 18:30 (Europe/Madrid) · Corn na Tuirce\nStai
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261203-goztepe-erciyes-38@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261203T173000Z
 DTEND:20261203T191500Z
 SUMMARY:Göztepe 3-2 Erciyes 38
@@ -27,7 +498,7 @@ LOCATION:Isonem Park Gürsel Aksel\, İzmir
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261224-goztepe-corum-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:GÖZTEPE | Corn na Tuirce | Cúigiú babhta | 🏟️ | Çorum 🇹
@@ -37,7 +508,7 @@ DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Corn na Tuirce\nStai
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261224-goztepe-corum@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261224T140000Z
 DTEND:20261224T154500Z
 SUMMARY:Göztepe - Çorum

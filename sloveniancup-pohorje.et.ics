@@ -7,8 +7,77 @@ X-WR-CALNAME:Pohorje · Sloveenia karikas
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:sloveniancup-20220824-pohorje-mb-tabor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220824
+DTEND;VALUE=DATE:20220825
+SUMMARY:POHORJE | Sloveenia karikas | MNZ Maribor | 🏟️ | MB Tabor 🇸
+ 🇮
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ruše Field\, Ruše
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220824-pohorje-mb-tabor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220824T150000Z
+DTEND:20220824T164500Z
+SUMMARY:Pohorje 0-1 MB Tabor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ruše Field\, Ruše
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230826-jurovski-dol-pohorje-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230826
+DTEND;VALUE=DATE:20230827
+SUMMARY:POHORJE | Sloveenia karikas | Eelring | ✈️ | Jurovski Dol 🇸
+ 🇮
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230826-jurovski-dol-pohorje@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230826
+DTEND;VALUE=DATE:20230827
+SUMMARY:Jurovski Dol 2-2 Pohorje
+DESCRIPTION:Sloveenia karikas\nJurovski Dol won 5–4 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240824-pohorje-jurovski-dol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240824
+DTEND;VALUE=DATE:20240825
+SUMMARY:POHORJE | Sloveenia karikas | Eelring | 🏟️ | Jurovski Dol 🇸
+ 🇮
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240824-pohorje-jurovski-dol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240824
+DTEND;VALUE=DATE:20240825
+SUMMARY:Pohorje 1-1 Jurovski Dol
+DESCRIPTION:Sloveenia karikas\nJurovski Dol won 4–2 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250903-pohorje-peca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:POHORJE | Sloveenia karikas | MNZ Maribor | 🏟️ | Peca 🇸🇮
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250903-pohorje-peca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:Pohorje 1-2 Peca
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
 UID:sloveniancup-20260902-pohorje-premium-dobrovce-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:POHORJE | Sloveenia karikas | Esimene ring | 🏟️ | Premium Dobr
@@ -18,7 +87,7 @@ DESCRIPTION:Mängu algus: 19:00 (Europe/Madrid) · Sloveenia karikas\nStaad
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20260902-pohorje-premium-dobrovce@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260902T170000Z
 DTEND:20260902T184500Z
 SUMMARY:Pohorje 0-3 Premium Dobrovce

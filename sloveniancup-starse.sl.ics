@@ -1,0 +1,110 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Starše · Pokal Slovenije
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20220824-koroska-dravograd-starse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220824
+DTEND;VALUE=DATE:20220825
+SUMMARY:STARŠE | Pokal Slovenije | MNZ Maribor | ✈️ | Koroška Dravogr
+ ad 🇸🇮
+DESCRIPTION:Začetek: 17:00 (Europe/Madrid) · Pokal Slovenije\nStadion: Dr
+ avograd Sports Centre\, Dravograd
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220824-koroska-dravograd-starse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220824T150000Z
+DTEND:20220824T164500Z
+SUMMARY:Koroška Dravograd 2-1 Starše
+DESCRIPTION:Pokal Slovenije
+LOCATION:Dravograd Sports Centre\, Dravograd
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230826-starse-korotan-prevalje-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230826
+DTEND;VALUE=DATE:20230827
+SUMMARY:STARŠE | Pokal Slovenije | Predkrog | 🏟️ | Korotan Prevalje 
+ 🇸🇮
+DESCRIPTION:Pokal Slovenije
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230826-starse-korotan-prevalje@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230826
+DTEND;VALUE=DATE:20230827
+SUMMARY:Starše 1-0 Korotan Prevalje
+DESCRIPTION:Pokal Slovenije
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231004-peca-starse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231004
+DTEND;VALUE=DATE:20231005
+SUMMARY:STARŠE | Pokal Slovenije | Prvi krog | ✈️ | Peca 🇸🇮
+DESCRIPTION:Pokal Slovenije
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231004-peca-starse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231004
+DTEND;VALUE=DATE:20231005
+SUMMARY:Peca 0-1 Starše
+DESCRIPTION:Pokal Slovenije
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231031-starse-fuzinar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231031
+DTEND;VALUE=DATE:20231101
+SUMMARY:STARŠE | Pokal Slovenije | Drugi krog | 🏟️ | Fužinar 🇸
+ 🇮
+DESCRIPTION:Pokal Slovenije
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231031-starse-fuzinar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231031
+DTEND;VALUE=DATE:20231101
+SUMMARY:Starše 2-4 Fužinar
+DESCRIPTION:Pokal Slovenije
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240904-pesnica-starse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240904
+DTEND;VALUE=DATE:20240905
+SUMMARY:STARŠE | Pokal Slovenije | Prvi krog | ✈️ | Pesnica 🇸🇮
+DESCRIPTION:Pokal Slovenije
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240904-pesnica-starse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240904
+DTEND;VALUE=DATE:20240905
+SUMMARY:Pesnica 2-2 Starše
+DESCRIPTION:Pokal Slovenije\nPesnica won 4–3 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250822-lenart-starse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250822
+DTEND;VALUE=DATE:20250823
+SUMMARY:STARŠE | Pokal Slovenije | MNZ Maribor | ✈️ | Lenart 🇸🇮
+DESCRIPTION:Pokal Slovenije
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250822-lenart-starse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250822
+DTEND;VALUE=DATE:20250823
+SUMMARY:Lenart 1-1 Starše
+DESCRIPTION:Pokal Slovenije\nLenart won 4–3 on penalties.
+END:VEVENT
+END:VCALENDAR

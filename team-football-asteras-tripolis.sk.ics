@@ -8,8 +8,385 @@ X-WR-CALDESC:Totes les competicions: Europa League\, Greek Cup\, Greek Supe
  r League.
 X-SPORTCAL-COMBINED:europa,greekcup,superleaguegr
 BEGIN:VEVENT
+UID:greekcup-20101026-pierikos-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101026
+DTEND;VALUE=DATE:20101027
+SUMMARY:ASTERAS | Grécky pohár | Šestnásťfinále | ✈️ | Pierikos 
+ 🇬🇷
+DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Municipal Athletic Center of Katerini I\, Katerini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20101026-pierikos-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101026T120000Z
+DTEND:20101026T134500Z
+SUMMARY:Pierikos 1-3 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Municipal Athletic Center of Katerini I\, Katerini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20101222-asteras-tripolis-olympiacos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101222
+DTEND;VALUE=DATE:20101223
+SUMMARY:ASTERAS | Grécky pohár | Osemfinále | 🏟️ | Olympiacos 🇬
+ 🇷
+DESCRIPTION:Začiatok: 16:30 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Asteras Tripolis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20101222-asteras-tripolis-olympiacos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101222T153000Z
+DTEND:20101222T171500Z
+SUMMARY:Asteras Tripolis 0-1 Olympiacos
+DESCRIPTION:Grécky pohár
+LOCATION:Asteras Tripolis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20111221-proodeftiki-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111221
+DTEND;VALUE=DATE:20111222
+SUMMARY:ASTERAS | Grécky pohár | Šestnásťfinále | ✈️ | Proodeftik
+ i 🇬🇷
+DESCRIPTION:Začiatok: 13:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Nikaia Municipal Gymnasium\, Nikaia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20111221-proodeftiki-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111221T120000Z
+DTEND:20111221T134500Z
+SUMMARY:Proodeftiki 0-5 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Nikaia Municipal Gymnasium\, Nikaia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20120111-pas-giannina-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120111
+DTEND;VALUE=DATE:20120112
+SUMMARY:ASTERAS | Grécky pohár | Osemfinále | ✈️ | PAS Giannina 🇬
+ 🇷
+DESCRIPTION:Začiatok: 15:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Zosimades Stadium\, Ioannina
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20120111-pas-giannina-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120111T140000Z
+DTEND:20120111T154500Z
+SUMMARY:PAS Giannina 1-4 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Zosimades Stadium\, Ioannina
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20120222-asteras-tripolis-kerkyra-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120222
+DTEND;VALUE=DATE:20120223
+SUMMARY:ASTERAS | Grécky pohár | Štvrťfinále | 🏟️ | Kerkyra 🇬
+ 🇷
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Asteras Tripolis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20120222-asteras-tripolis-kerkyra@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120222T170000Z
+DTEND:20120222T184500Z
+SUMMARY:Asteras Tripolis 1-0 Kerkyra
+DESCRIPTION:Grécky pohár
+LOCATION:Asteras Tripolis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20120321-atromitos-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120321
+DTEND;VALUE=DATE:20120322
+SUMMARY:ASTERAS | Grécky pohár | Semifinále | ✈️ | Atromitos 🇬
+ 🇷
+DESCRIPTION:Začiatok: 15:30 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Peristeri Stadium\, Peristeri
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20120321-atromitos-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120321T143000Z
+DTEND:20120321T161500Z
+SUMMARY:Atromitos 0-0 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Peristeri Stadium\, Peristeri
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20120404-asteras-tripolis-atromitos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120404
+DTEND;VALUE=DATE:20120405
+SUMMARY:ASTERAS | Grécky pohár | Semifinále | 🏟️ | Atromitos 🇬
+ 🇷
+DESCRIPTION:Začiatok: 15:30 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Asteras Tripolis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20120404-asteras-tripolis-atromitos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120404T133000Z
+DTEND:20120404T151500Z
+SUMMARY:Asteras Tripolis 2-2 Atromitos
+DESCRIPTION:Grécky pohár
+LOCATION:Asteras Tripolis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20121212-ael-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121212
+DTEND;VALUE=DATE:20121213
+SUMMARY:ASTERAS | Grécky pohár | Šestnásťfinále | ✈️ | AEL 🇬
+ 🇷
+DESCRIPTION:Začiatok: 19:30 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ AEL FC Arena\, Larissa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20121212-ael-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121212T183000Z
+DTEND:20121212T201500Z
+SUMMARY:AEL 0-0 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:AEL FC Arena\, Larissa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20121222-asteras-tripolis-ael-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121222
+DTEND;VALUE=DATE:20121223
+SUMMARY:ASTERAS | Grécky pohár | Šestnásťfinále | 🏟️ | AEL 🇬
+ 🇷
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Asteras Tripolis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20121222-asteras-tripolis-ael@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121222T150000Z
+DTEND:20121222T164500Z
+SUMMARY:Asteras Tripolis 4-1 AEL
+DESCRIPTION:Grécky pohár
+LOCATION:Asteras Tripolis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130109-olympiacos-volos-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130109
+DTEND;VALUE=DATE:20130110
+SUMMARY:ASTERAS | Grécky pohár | Osemfinále | ✈️ | Olympiacos Volos 
+ 🇬🇷
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Panthessaliko Stadium\, Volos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130109-olympiacos-volos-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130109T150000Z
+DTEND:20130109T164500Z
+SUMMARY:Olympiacos Volos 1-1 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Panthessaliko Stadium\, Volos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130123-asteras-tripolis-olympiacos-volos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130123
+DTEND;VALUE=DATE:20130124
+SUMMARY:ASTERAS | Grécky pohár | Osemfinále | 🏟️ | Olympiacos Volos
+  🇬🇷
+DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Asteras Tripolis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130123-asteras-tripolis-olympiacos-volos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130123T180000Z
+DTEND:20130123T194500Z
+SUMMARY:Asteras Tripolis 2-0 Olympiacos Volos
+DESCRIPTION:Grécky pohár
+LOCATION:Asteras Tripolis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130227-platanias-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130227
+DTEND;VALUE=DATE:20130228
+SUMMARY:ASTERAS | Grécky pohár | Štvrťfinále | ✈️ | Platanias 🇬
+ 🇷
+DESCRIPTION:Začiatok: 15:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Perivolia Municipal Stadium\, Chania
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130227-platanias-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130227T140000Z
+DTEND:20130227T154500Z
+SUMMARY:Platanias 1-2 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Perivolia Municipal Stadium\, Chania
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130314-asteras-tripolis-platanias-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130314
+DTEND;VALUE=DATE:20130315
+SUMMARY:ASTERAS | Grécky pohár | Štvrťfinále | 🏟️ | Platanias 
+ 🇬🇷
+DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Asteras Tripolis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130314-asteras-tripolis-platanias@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130314T130000Z
+DTEND:20130314T144500Z
+SUMMARY:Asteras Tripolis 3-1 Platanias
+DESCRIPTION:Grécky pohár
+LOCATION:Asteras Tripolis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130417-paok-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:ASTERAS | Grécky pohár | Semifinále | ✈️ | PAOK 🇬🇷
+DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130417-paok-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130417T170000Z
+DTEND:20130417T184500Z
+SUMMARY:PAOK 2-1 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130427-asteras-tripolis-paok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130427
+DTEND;VALUE=DATE:20130428
+SUMMARY:ASTERAS | Grécky pohár | Semifinále | 🏟️ | PAOK 🇬🇷
+DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Asteras Tripolis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130427-asteras-tripolis-paok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130427T170000Z
+DTEND:20130427T184500Z
+SUMMARY:Asteras Tripolis 2-0 PAOK
+DESCRIPTION:Grécky pohár
+LOCATION:Asteras Tripolis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130511-asteras-tripolis-olympiacos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130511
+DTEND;VALUE=DATE:20130512
+SUMMARY:ASTERAS | Grécky pohár | Finále | 🏟️ | Olympiacos 🇬🇷
+DESCRIPTION:Začiatok: 19:30 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Olympic Stadium\, Marousi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130511-asteras-tripolis-olympiacos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130511T173000Z
+DTEND:20130511T191500Z
+SUMMARY:Asteras Tripolis 1-3 Olympiacos
+DESCRIPTION:Grécky pohár
+LOCATION:Olympic Stadium\, Marousi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130925-asteras-tripolis-chania-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:ASTERAS | Grécky pohár | Šestnásťfinále | 🏟️ | Chania 
+ 🇬🇷
+DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130925-asteras-tripolis-chania@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130925T150000Z
+DTEND:20130925T164500Z
+SUMMARY:Asteras Tripolis 0-0 Chania
+DESCRIPTION:Grécky pohár
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20131031-chania-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131031
+DTEND;VALUE=DATE:20131101
+SUMMARY:ASTERAS | Grécky pohár | Šestnásťfinále | ✈️ | Chania 
+ 🇬🇷
+DESCRIPTION:Začiatok: 14:30 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Perivolia Municipal Stadium\, Chania
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20131031-chania-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131031T133000Z
+DTEND:20131031T151500Z
+SUMMARY:Chania 0-1 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Perivolia Municipal Stadium\, Chania
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140108-olympiacos-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140108
+DTEND;VALUE=DATE:20140109
+SUMMARY:ASTERAS | Grécky pohár | Osemfinále | ✈️ | Olympiacos 🇬
+ 🇷
+DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Karaiskakis Stadium\, Piraeus
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140108-olympiacos-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140108T180000Z
+DTEND:20140108T194500Z
+SUMMARY:Olympiacos 4-0 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Karaiskakis Stadium\, Piraeus
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140122-asteras-tripolis-olympiacos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140122
+DTEND;VALUE=DATE:20140123
+SUMMARY:ASTERAS | Grécky pohár | Osemfinále | 🏟️ | Olympiacos 🇬
+ 🇷
+DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140122-asteras-tripolis-olympiacos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140122T180000Z
+DTEND:20140122T194500Z
+SUMMARY:Asteras Tripolis 0-1 Olympiacos
+DESCRIPTION:Grécky pohár
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20140918-besiktas-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20140918
 DTEND;VALUE=DATE:20140919
 SUMMARY:ASTERAS | Európska liga | K1 | ✈️ | Beşiktaş 🇹🇷
@@ -18,7 +395,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140918-besiktas-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20140918T170000Z
 DTEND:20140918T184500Z
 SUMMARY:Beşiktaş 1-1 Asteras Tripolis
@@ -26,8 +403,27 @@ DESCRIPTION:Európska liga UEFA
 LOCATION:Atatürk Olympic Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20140924-aiginiakos-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140924
+DTEND;VALUE=DATE:20140925
+SUMMARY:ASTERAS | Grécky pohár | Skupinová fáza - Skupina G | ✈️ | 
+ Aiginiakos 🇬🇷
+DESCRIPTION:Začiatok: 15:30 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Aiginio Municipal Stadium\, Aiginio
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140924-aiginiakos-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140924T133000Z
+DTEND:20140924T151500Z
+SUMMARY:Aiginiakos 1-4 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Aiginio Municipal Stadium\, Aiginio
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20141002-asteras-tripolis-partizan-belgrade-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20141002
 DTEND;VALUE=DATE:20141003
 SUMMARY:ASTERAS | Európska liga | K2 | 🏟️ | Partizan Belgrade
@@ -36,7 +432,7 @@ DESCRIPTION:Začiatok: 21:05 (Europe/Madrid) · Európska liga UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141002-asteras-tripolis-partizan-belgrade@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20141002T190500Z
 DTEND:20141002T205000Z
 SUMMARY:Asteras Tripolis 2-0 Partizan Belgrade
@@ -45,7 +441,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141023-tottenham-hotspur-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20141023
 DTEND;VALUE=DATE:20141024
 SUMMARY:ASTERAS | Európska liga | K3 | ✈️ | Tottenham Hotspur
@@ -54,7 +450,7 @@ DESCRIPTION:Začiatok: 21:05 (Europe/Madrid) · Európska liga UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141023-tottenham-hotspur-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20141023T190500Z
 DTEND:20141023T205000Z
 SUMMARY:Tottenham Hotspur 5-1 Asteras Tripolis
@@ -62,8 +458,27 @@ DESCRIPTION:Európska liga UEFA
 LOCATION:White Hart Lane\, London
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20141029-asteras-tripolis-kalloni-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141029
+DTEND;VALUE=DATE:20141030
+SUMMARY:ASTERAS | Grécky pohár | Skupinová fáza - Skupina G | 🏟️ |
+  Kalloni 🇬🇷
+DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20141029-asteras-tripolis-kalloni@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141029T151500Z
+DTEND:20141029T170000Z
+SUMMARY:Asteras Tripolis 2-1 Kalloni
+DESCRIPTION:Grécky pohár
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20141106-asteras-tripolis-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20141106
 DTEND;VALUE=DATE:20141107
 SUMMARY:ASTERAS | Európska liga | K4 | 🏟️ | Tottenham Hotspur
@@ -72,7 +487,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141106-asteras-tripolis-tottenham-hotspur@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20141106T180000Z
 DTEND:20141106T194500Z
 SUMMARY:Asteras Tripolis 1-2 Tottenham Hotspur
@@ -81,7 +496,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141127-asteras-tripolis-besiktas-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20141127
 DTEND;VALUE=DATE:20141128
 SUMMARY:ASTERAS | Európska liga | K5 | 🏟️ | Beşiktaş 🇹🇷
@@ -90,7 +505,7 @@ DESCRIPTION:Začiatok: 21:05 (Europe/Madrid) · Európska liga UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141127-asteras-tripolis-besiktas@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20141127T200500Z
 DTEND:20141127T215000Z
 SUMMARY:Asteras Tripolis 2-2 Beşiktaş
@@ -99,7 +514,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141211-partizan-belgrade-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20141211
 DTEND;VALUE=DATE:20141212
 SUMMARY:ASTERAS | Európska liga | K6 | ✈️ | Partizan Belgrade
@@ -108,7 +523,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141211-partizan-belgrade-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20141211T180000Z
 DTEND:20141211T194500Z
 SUMMARY:Partizan Belgrade 0-0 Asteras Tripolis
@@ -116,8 +531,63 @@ DESCRIPTION:Európska liga UEFA
 LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20150107-tyrnavos-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150107
+DTEND;VALUE=DATE:20150108
+SUMMARY:ASTERAS | Grécky pohár | Skupinová fáza - Skupina G | ✈️ | 
+ Tyrnavos 🇬🇷
+DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Alcazar Stadium\, Larissa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20150107-tyrnavos-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150107T130000Z
+DTEND:20150107T144500Z
+SUMMARY:Tyrnavos 1-1 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Alcazar Stadium\, Larissa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20150121-iraklis-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150121
+DTEND;VALUE=DATE:20150122
+SUMMARY:ASTERAS | Grécky pohár | Osemfinále | ✈️ | Iraklis 🇬🇷
+DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Kaftanzoglio Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20150121-iraklis-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150121T151500Z
+DTEND:20150121T170000Z
+SUMMARY:Iraklis 1-1 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Kaftanzoglio Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20150127-asteras-tripolis-iraklis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150127
+DTEND;VALUE=DATE:20150128
+SUMMARY:ASTERAS | Grécky pohár | Osemfinále | 🏟️ | Iraklis 🇬🇷
+DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20150127-asteras-tripolis-iraklis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150127T173000Z
+DTEND:20150127T191500Z
+SUMMARY:Asteras Tripolis 0-1 Iraklis
+DESCRIPTION:Grécky pohár
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20150917-asteras-tripolis-sparta-praag-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20150917
 DTEND;VALUE=DATE:20150918
 SUMMARY:ASTERAS | Európska liga | K1 | 🏟️ | Sparta Praag 🇨🇿
@@ -126,7 +596,7 @@ DESCRIPTION:Začiatok: 21:05 (Europe/Madrid) · Európska liga UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150917-asteras-tripolis-sparta-praag@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20150917T190500Z
 DTEND:20150917T205000Z
 SUMMARY:Asteras Tripolis 1-1 Sparta Praag
@@ -135,7 +605,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151001-schalke-04-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20151001
 DTEND;VALUE=DATE:20151002
 SUMMARY:ASTERAS | Európska liga | K2 | ✈️ | Schalke 04
@@ -144,7 +614,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151001-schalke-04-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20151001T170000Z
 DTEND:20151001T184500Z
 SUMMARY:Schalke 04 4-0 Asteras Tripolis
@@ -153,7 +623,7 @@ LOCATION:Veltins-Arena\, Gelsenkirchen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151022-apoel-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20151022
 DTEND;VALUE=DATE:20151023
 SUMMARY:ASTERAS | Európska liga | K3 | ✈️ | APOEL
@@ -162,7 +632,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151022-apoel-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20151022T170000Z
 DTEND:20151022T184500Z
 SUMMARY:APOEL 2-1 Asteras Tripolis
@@ -170,8 +640,27 @@ DESCRIPTION:Európska liga UEFA
 LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20151028-asteras-tripolis-kalloni-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151028
+DTEND;VALUE=DATE:20151029
+SUMMARY:ASTERAS | Grécky pohár | Skupinová fáza - Skupina H | 🏟️ |
+  Kalloni 🇬🇷
+DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20151028-asteras-tripolis-kalloni@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151028T173000Z
+DTEND:20151028T191500Z
+SUMMARY:Asteras Tripolis 4-0 Kalloni
+DESCRIPTION:Grécky pohár
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20151105-asteras-tripolis-apoel-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20151105
 DTEND;VALUE=DATE:20151106
 SUMMARY:ASTERAS | Európska liga | K4 | 🏟️ | APOEL
@@ -180,7 +669,7 @@ DESCRIPTION:Začiatok: 21:05 (Europe/Madrid) · Európska liga UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151105-asteras-tripolis-apoel@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20151105T200500Z
 DTEND:20151105T215000Z
 SUMMARY:Asteras Tripolis 2-0 APOEL
@@ -189,7 +678,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151126-sparta-praag-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20151126
 DTEND;VALUE=DATE:20151127
 SUMMARY:ASTERAS | Európska liga | K5 | ✈️ | Sparta Praag 🇨🇿
@@ -198,7 +687,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151126-sparta-praag-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20151126T180000Z
 DTEND:20151126T194500Z
 SUMMARY:Sparta Praag 1-0 Asteras Tripolis
@@ -206,8 +695,27 @@ DESCRIPTION:Európska liga UEFA
 LOCATION:Generali Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20151202-kissamikos-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151202
+DTEND;VALUE=DATE:20151203
+SUMMARY:ASTERAS | Grécky pohár | Skupinová fáza - Skupina H | ✈️ | 
+ Kissamikos 🇬🇷
+DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Gallos Stadium\, Lappa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20151202-kissamikos-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151202T130000Z
+DTEND:20151202T144500Z
+SUMMARY:Kissamikos 1-3 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Gallos Stadium\, Lappa
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20151210-asteras-tripolis-schalke-04-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20151210
 DTEND;VALUE=DATE:20151211
 SUMMARY:ASTERAS | Európska liga | K6 | 🏟️ | Schalke 04
@@ -216,7 +724,7 @@ DESCRIPTION:Začiatok: 21:05 (Europe/Madrid) · Európska liga UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151210-asteras-tripolis-schalke-04@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20151210T200500Z
 DTEND:20151210T215000Z
 SUMMARY:Asteras Tripolis 0-4 Schalke 04
@@ -224,8 +732,327 @@ DESCRIPTION:Európska liga UEFA
 LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20151216-panserraikos-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151216
+DTEND;VALUE=DATE:20151217
+SUMMARY:ASTERAS | Grécky pohár | Skupinová fáza - Skupina H | ✈️ | 
+ Panserraikos 🇬🇷
+DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Serres Municipal Stadium\, Serres
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20151216-panserraikos-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151216T130000Z
+DTEND:20151216T144500Z
+SUMMARY:Panserraikos 0-1 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Serres Municipal Stadium\, Serres
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20160105-ael-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160105
+DTEND;VALUE=DATE:20160106
+SUMMARY:ASTERAS | Grécky pohár | Osemfinále | ✈️ | AEL 🇬🇷
+DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Pankritio Stadium\, Heraklion
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20160105-ael-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160105T151500Z
+DTEND:20160105T170000Z
+SUMMARY:AEL 0-3 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Pankritio Stadium\, Heraklion
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20160113-asteras-tripolis-ael-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160113
+DTEND;VALUE=DATE:20160114
+SUMMARY:ASTERAS | Grécky pohár | Osemfinále | 🏟️ | AEL 🇬🇷
+DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Nea Smyrni Stadium\, Nea Smyrni
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20160113-asteras-tripolis-ael@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160113T151500Z
+DTEND:20160113T170000Z
+SUMMARY:Asteras Tripolis 3-0 AEL
+DESCRIPTION:Grécky pohár
+LOCATION:Nea Smyrni Stadium\, Nea Smyrni
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20160127-olympiacos-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160127
+DTEND;VALUE=DATE:20160128
+SUMMARY:ASTERAS | Grécky pohár | Štvrťfinále | ✈️ | Olympiacos 
+ 🇬🇷
+DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Karaiskakis Stadium\, Piraeus
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20160127-olympiacos-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160127T173000Z
+DTEND:20160127T191500Z
+SUMMARY:Olympiacos 5-0 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Karaiskakis Stadium\, Piraeus
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20160203-asteras-tripolis-olympiacos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160203
+DTEND;VALUE=DATE:20160204
+SUMMARY:ASTERAS | Grécky pohár | Štvrťfinále | 🏟️ | Olympiacos 
+ 🇬🇷
+DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20160203-asteras-tripolis-olympiacos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160203T173000Z
+DTEND:20160203T191500Z
+SUMMARY:Asteras Tripolis 1-1 Olympiacos
+DESCRIPTION:Grécky pohár
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20161027-asteras-tripolis-veria-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161027
+DTEND;VALUE=DATE:20161028
+SUMMARY:ASTERAS | Grécky pohár | Skupinová fáza - Skupina E | 🏟️ |
+  Veria 🇬🇷
+DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20161027-asteras-tripolis-veria@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161027T141500Z
+DTEND:20161027T160000Z
+SUMMARY:Asteras Tripolis 1-0 Veria
+DESCRIPTION:Grécky pohár
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20161129-aris-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161129
+DTEND;VALUE=DATE:20161130
+SUMMARY:ASTERAS | Grécky pohár | Skupinová fáza - Skupina E | ✈️ | 
+ Aris 🇬🇷
+DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Kleanthis Vikelidis Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20161129-aris-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161129T151500Z
+DTEND:20161129T170000Z
+SUMMARY:Aris 3-3 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Kleanthis Vikelidis Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20161213-aiginiakos-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161213
+DTEND;VALUE=DATE:20161214
+SUMMARY:ASTERAS | Grécky pohár | Skupinová fáza - Skupina E | ✈️ | 
+ Aiginiakos 🇬🇷
+DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Giannis Paralikidis Stadium\, Aiginio
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20161213-aiginiakos-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161213T130000Z
+DTEND:20161213T144500Z
+SUMMARY:Aiginiakos 1-4 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Giannis Paralikidis Stadium\, Aiginio
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20170111-trikala-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170111
+DTEND;VALUE=DATE:20170112
+SUMMARY:ASTERAS | Grécky pohár | Osemfinále | ✈️ | Trikala 🇬🇷
+DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Trikala Municipal Stadium\, Trikala
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20170111-trikala-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170111T151500Z
+DTEND:20170111T170000Z
+SUMMARY:Trikala 0-2 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Trikala Municipal Stadium\, Trikala
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20170126-asteras-tripolis-trikala-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170126
+DTEND;VALUE=DATE:20170127
+SUMMARY:ASTERAS | Grécky pohár | Osemfinále | 🏟️ | Trikala 🇬🇷
+DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20170126-asteras-tripolis-trikala@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170126T151500Z
+DTEND:20170126T170000Z
+SUMMARY:Asteras Tripolis 1-0 Trikala
+DESCRIPTION:Grécky pohár
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20170208-panathinaikos-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170208
+DTEND;VALUE=DATE:20170209
+SUMMARY:ASTERAS | Grécky pohár | Štvrťfinále | ✈️ | Panathinaikos 
+ 🇬🇷
+DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Leoforos Alexandras Stadium\, Ampelokipoi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20170208-panathinaikos-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170208T151500Z
+DTEND:20170208T170000Z
+SUMMARY:Panathinaikos 4-0 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Leoforos Alexandras Stadium\, Ampelokipoi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20170301-asteras-tripolis-panathinaikos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170301
+DTEND;VALUE=DATE:20170302
+SUMMARY:ASTERAS | Grécky pohár | Štvrťfinále | 🏟️ | Panathinaikos
+  🇬🇷
+DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20170301-asteras-tripolis-panathinaikos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170301T151500Z
+DTEND:20170301T170000Z
+SUMMARY:Asteras Tripolis 0-1 Panathinaikos
+DESCRIPTION:Grécky pohár
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20170919-olympiacos-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:ASTERAS | Grécky pohár | Skupinová fáza - Skupina E | ✈️ | 
+ Olympiacos 🇬🇷
+DESCRIPTION:Začiatok: 19:30 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Karaiskakis Stadium\, Piraeus
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20170919-olympiacos-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170919T173000Z
+DTEND:20170919T191500Z
+SUMMARY:Olympiacos 2-1 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Karaiskakis Stadium\, Piraeus
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20171026-asteras-tripolis-ao-chania-kissamikos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171026
+DTEND;VALUE=DATE:20171027
+SUMMARY:ASTERAS | Grécky pohár | Skupinová fáza - Skupina E | 🏟️ |
+  AO Chania–Kissamikos 🇬🇷
+DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20171026-asteras-tripolis-ao-chania-kissamikos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171026T120000Z
+DTEND:20171026T134500Z
+SUMMARY:Asteras Tripolis 2-1 AO Chania–Kissamikos
+DESCRIPTION:Grécky pohár
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20171129-acharnaikos-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171129
+DTEND;VALUE=DATE:20171130
+SUMMARY:ASTERAS | Grécky pohár | Skupinová fáza - Skupina E | ✈️ | 
+ Acharnaikos 🇬🇷
+DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Neapoli Stadium\, Nikaia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20171129-acharnaikos-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171129T130000Z
+DTEND:20171129T144500Z
+SUMMARY:Acharnaikos 0-3 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Neapoli Stadium\, Nikaia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20171220-asteras-tripolis-atromitos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171220
+DTEND;VALUE=DATE:20171221
+SUMMARY:ASTERAS | Grécky pohár | Osemfinále | 🏟️ | Atromitos 🇬
+ 🇷
+DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20171220-asteras-tripolis-atromitos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171220T130000Z
+DTEND:20171220T144500Z
+SUMMARY:Asteras Tripolis 0-1 Atromitos
+DESCRIPTION:Grécky pohár
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20180111-atromitos-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180111
+DTEND;VALUE=DATE:20180112
+SUMMARY:ASTERAS | Grécky pohár | Osemfinále | ✈️ | Atromitos 🇬
+ 🇷
+DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Peristeri Stadium\, Peristeri
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20180111-atromitos-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180111T173000Z
+DTEND:20180111T191500Z
+SUMMARY:Atromitos 1-0 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Peristeri Stadium\, Peristeri
+END:VEVENT
+BEGIN:VEVENT
 UID:superleaguegr-20180825-paok-saloniki-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180825
 DTEND;VALUE=DATE:20180826
 SUMMARY:ASTERAS | Grécka Super League | K1 | ✈️ | PAOK Saloniki 🇬
@@ -234,7 +1061,7 @@ DESCRIPTION:Začiatok: 18:15 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20180825-paok-saloniki-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180825T161500Z
 DTEND:20180825T180000Z
 SUMMARY:PAOK Saloniki 1-0 Asteras Tripolis
@@ -242,7 +1069,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20180901-asteras-tripolis-aek-athen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180901
 DTEND;VALUE=DATE:20180902
 SUMMARY:ASTERAS | Grécka Super League | K2 | 🏟️ | AEK Athen 🇬🇷
@@ -251,7 +1078,7 @@ DESCRIPTION:Začiatok: 20:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20180901-asteras-tripolis-aek-athen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180901T183000Z
 DTEND:20180901T201500Z
 SUMMARY:Asteras Tripolis 0-1 AEK Athen
@@ -260,7 +1087,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20180916-olympiakos-piraeus-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180916
 DTEND;VALUE=DATE:20180917
 SUMMARY:ASTERAS | Grécka Super League | K3 | ✈️ | Olympiakos Piraeus 
@@ -269,7 +1096,7 @@ DESCRIPTION:Začiatok: 19:30 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20180916-olympiakos-piraeus-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180916T173000Z
 DTEND:20180916T191500Z
 SUMMARY:Olympiakos Piraeus 2-1 Asteras Tripolis
@@ -277,7 +1104,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20180922-asteras-tripolis-apollon-smyrnis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180922
 DTEND;VALUE=DATE:20180923
 SUMMARY:ASTERAS | Grécka Super League | K4 | 🏟️ | Apollon Smyrnis 
@@ -287,7 +1114,7 @@ DESCRIPTION:Začiatok: 17:15 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20180922-asteras-tripolis-apollon-smyrnis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180922T151500Z
 DTEND:20180922T170000Z
 SUMMARY:Asteras Tripolis 2-0 Apollon Smyrnis
@@ -295,8 +1122,27 @@ DESCRIPTION:Grécka Super League
 LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20180925-asteras-tripolis-apollon-smyrnis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:ASTERAS | Grécky pohár | Skupinová fáza - Skupina F | 🏟️ |
+  Apollon Smyrnis 🇬🇷
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20180925-asteras-tripolis-apollon-smyrnis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180925T160000Z
+DTEND:20180925T174500Z
+SUMMARY:Asteras Tripolis 2-1 Apollon Smyrnis
+DESCRIPTION:Grécky pohár
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
 UID:superleaguegr-20180930-aris-saloniki-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180930
 DTEND;VALUE=DATE:20181001
 SUMMARY:ASTERAS | Grécka Super League | K5 | ✈️ | Aris Saloniki 🇬
@@ -305,7 +1151,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20180930-aris-saloniki-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180930T160000Z
 DTEND:20180930T174500Z
 SUMMARY:Aris Saloniki 2-0 Asteras Tripolis
@@ -313,7 +1159,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20181006-asteras-tripolis-panathinaikos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181006
 DTEND;VALUE=DATE:20181007
 SUMMARY:ASTERAS | Grécka Super League | K6 | 🏟️ | Panathinaikos 🇬
@@ -323,7 +1169,7 @@ DESCRIPTION:Začiatok: 19:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20181006-asteras-tripolis-panathinaikos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181006T173000Z
 DTEND:20181006T191500Z
 SUMMARY:Asteras Tripolis 1-1 Panathinaikos
@@ -332,7 +1178,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20181022-atromitos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181022
 DTEND;VALUE=DATE:20181023
 SUMMARY:ASTERAS | Grécka Super League | K7 | ✈️ | Atromitos 🇬🇷
@@ -341,7 +1187,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20181022-atromitos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181022T160000Z
 DTEND:20181022T174500Z
 SUMMARY:Atromitos 3-2 Asteras Tripolis
@@ -350,7 +1196,7 @@ LOCATION:Peristeri Stadium\, Peristeri
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20181028-panetolikos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181028
 DTEND;VALUE=DATE:20181029
 SUMMARY:ASTERAS | Grécka Super League | K8 | ✈️ | Panetolikos 🇬🇷
@@ -359,7 +1205,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20181028-panetolikos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181028T170000Z
 DTEND:20181028T184500Z
 SUMMARY:Panetolikos 1-1 Asteras Tripolis
@@ -367,8 +1213,27 @@ DESCRIPTION:Grécka Super League
 LOCATION:Panetolikos Stadium\, Agrinio municipality
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20181031-trikala-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181031
+DTEND;VALUE=DATE:20181101
+SUMMARY:ASTERAS | Grécky pohár | Skupinová fáza - Skupina F | ✈️ | 
+ Trikala 🇬🇷
+DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Trikala Municipal Stadium\, Trikala
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20181031-trikala-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181031T173000Z
+DTEND:20181031T191500Z
+SUMMARY:Trikala 0-1 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Trikala Municipal Stadium\, Trikala
+END:VEVENT
+BEGIN:VEVENT
 UID:superleaguegr-20181105-asteras-tripolis-xanthi-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181105
 DTEND;VALUE=DATE:20181106
 SUMMARY:ASTERAS | Grécka Super League | K9 | 🏟️ | Xanthi FC 🇬🇷
@@ -377,7 +1242,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20181105-asteras-tripolis-xanthi-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181105T173000Z
 DTEND:20181105T191500Z
 SUMMARY:Asteras Tripolis 0-1 Xanthi FC
@@ -386,7 +1251,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20181111-lamia-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181111
 DTEND;VALUE=DATE:20181112
 SUMMARY:ASTERAS | Grécka Super League | K10 | ✈️ | Lamia 🇬🇷
@@ -394,7 +1259,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20181111-lamia-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181111T170000Z
 DTEND:20181111T184500Z
 SUMMARY:Lamia 0-0 Asteras Tripolis
@@ -402,7 +1267,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20181124-asteras-tripolis-ae-larissa-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181124
 DTEND;VALUE=DATE:20181125
 SUMMARY:ASTERAS | Grécka Super League | K11 | 🏟️ | AE Lárissa 🇬
@@ -412,7 +1277,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20181124-asteras-tripolis-ae-larissa@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181124T151500Z
 DTEND:20181124T170000Z
 SUMMARY:Asteras Tripolis 2-0 AE Lárissa
@@ -421,7 +1286,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20181202-levadiakos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181202
 DTEND;VALUE=DATE:20181203
 SUMMARY:ASTERAS | Grécka Super League | K12 | ✈️ | Levadiakos 🇬🇷
@@ -430,7 +1295,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20181202-levadiakos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181202T151500Z
 DTEND:20181202T170000Z
 SUMMARY:Levadiakos 0-2 Asteras Tripolis
@@ -439,7 +1304,7 @@ LOCATION:Levadia Municipal Stadium\, Livadeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20181208-asteras-tripolis-pas-giannina-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181208
 DTEND;VALUE=DATE:20181209
 SUMMARY:ASTERAS | Grécka Super League | K13 | 🏟️ | PAS Giannina 🇬
@@ -449,7 +1314,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20181208-asteras-tripolis-pas-giannina@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181208T151500Z
 DTEND:20181208T170000Z
 SUMMARY:Asteras Tripolis 1-0 PAS Giannina
@@ -458,7 +1323,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20181215-asteras-tripolis-ofi-heraklion-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181215
 DTEND;VALUE=DATE:20181216
 SUMMARY:ASTERAS | Grécka Super League | K14 | 🏟️ | OFI Heraklion 🇬
@@ -468,7 +1333,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20181215-asteras-tripolis-ofi-heraklion@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181215T173000Z
 DTEND:20181215T191500Z
 SUMMARY:Asteras Tripolis 2-1 OFI Heraklion
@@ -476,8 +1341,45 @@ DESCRIPTION:Grécka Super League
 LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20181218-apollon-paralimnio-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181218
+DTEND;VALUE=DATE:20181219
+SUMMARY:ASTERAS | Grécky pohár | Skupinová fáza - Skupina F | ✈️ | 
+ Apollon Paralimnio 🇬🇷
+DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Serres Municipal Stadium\, Serres
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20181218-apollon-paralimnio-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181218T151500Z
+DTEND:20181218T170000Z
+SUMMARY:Apollon Paralimnio 0-4 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Serres Municipal Stadium\, Serres
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190109-ael-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190109
+DTEND;VALUE=DATE:20190110
+SUMMARY:ASTERAS | Grécky pohár | Osemfinále | ✈️ | AEL 🇬🇷
+DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ AEL FC Arena\, Larissa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190109-ael-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190109T151500Z
+DTEND:20190109T170000Z
+SUMMARY:AEL 3-2 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:AEL FC Arena\, Larissa
+END:VEVENT
+BEGIN:VEVENT
 UID:superleaguegr-20190113-asteras-tripolis-paok-saloniki-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190113
 DTEND;VALUE=DATE:20190114
 SUMMARY:ASTERAS | Grécka Super League | K16 | 🏟️ | PAOK Saloniki 🇬
@@ -487,7 +1389,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190113-asteras-tripolis-paok-saloniki@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190113T173000Z
 DTEND:20190113T191500Z
 SUMMARY:Asteras Tripolis 0-3 PAOK Saloniki
@@ -496,7 +1398,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190120-aek-athen-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190120
 DTEND;VALUE=DATE:20190121
 SUMMARY:ASTERAS | Grécka Super League | K17 | ✈️ | AEK Athen 🇬🇷
@@ -504,15 +1406,33 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190120-aek-athen-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190120T173000Z
 DTEND:20190120T191500Z
 SUMMARY:AEK Athen 3-0 Asteras Tripolis
 DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20190123-asteras-tripolis-ael-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190123
+DTEND;VALUE=DATE:20190124
+SUMMARY:ASTERAS | Grécky pohár | Osemfinále | 🏟️ | AEL 🇬🇷
+DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190123-asteras-tripolis-ael@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190123T151500Z
+DTEND:20190123T170000Z
+SUMMARY:Asteras Tripolis 5-3 AEL
+DESCRIPTION:Grécky pohár
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
 UID:superleaguegr-20190127-asteras-tripolis-olympiakos-piraeus-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190127
 DTEND;VALUE=DATE:20190128
 SUMMARY:ASTERAS | Grécka Super League | K18 | 🏟️ | Olympiakos Piraeus
@@ -522,7 +1442,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190127-asteras-tripolis-olympiakos-piraeus@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190127T173000Z
 DTEND:20190127T191500Z
 SUMMARY:Asteras Tripolis 0-2 Olympiakos Piraeus
@@ -531,7 +1451,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190130-panionios-gss-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190130
 DTEND;VALUE=DATE:20190131
 SUMMARY:ASTERAS | Grécka Super League | K15 | ✈️ | Panionios GSS 🇬
@@ -540,7 +1460,7 @@ DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190130-panionios-gss-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190130T130000Z
 DTEND:20190130T144500Z
 SUMMARY:Panionios GSS 1-0 Asteras Tripolis
@@ -548,7 +1468,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190203-apollon-smyrnis-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190203
 DTEND;VALUE=DATE:20190204
 SUMMARY:ASTERAS | Grécka Super League | K19 | ✈️ | Apollon Smyrnis 
@@ -557,15 +1477,34 @@ DESCRIPTION:Začiatok: 15:00 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190203-apollon-smyrnis-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190203T140000Z
 DTEND:20190203T154500Z
 SUMMARY:Apollon Smyrnis 0-2 Asteras Tripolis
 DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20190207-ergotelis-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190207
+DTEND;VALUE=DATE:20190208
+SUMMARY:ASTERAS | Grécky pohár | Štvrťfinále | ✈️ | Ergotelis 🇬
+ 🇷
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Pankritio Stadium\, Heraklion
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190207-ergotelis-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190207T150000Z
+DTEND:20190207T164500Z
+SUMMARY:Ergotelis 0-1 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Pankritio Stadium\, Heraklion
+END:VEVENT
+BEGIN:VEVENT
 UID:superleaguegr-20190211-asteras-tripolis-aris-saloniki-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190211
 DTEND;VALUE=DATE:20190212
 SUMMARY:ASTERAS | Grécka Super League | K20 | 🏟️ | Aris Saloniki 🇬
@@ -575,7 +1514,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190211-asteras-tripolis-aris-saloniki@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190211T173000Z
 DTEND:20190211T191500Z
 SUMMARY:Asteras Tripolis 0-3 Aris Saloniki
@@ -584,7 +1523,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190216-panathinaikos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190216
 DTEND;VALUE=DATE:20190217
 SUMMARY:ASTERAS | Grécka Super League | K21 | ✈️ | Panathinaikos 🇬
@@ -594,7 +1533,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190216-panathinaikos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190216T170000Z
 DTEND:20190216T184500Z
 SUMMARY:Panathinaikos 1-0 Asteras Tripolis
@@ -603,7 +1542,7 @@ LOCATION:Athens Olympic Stadium\, Marousi
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190223-asteras-tripolis-atromitos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190223
 DTEND;VALUE=DATE:20190224
 SUMMARY:ASTERAS | Grécka Super League | K22 | 🏟️ | Atromitos 🇬🇷
@@ -612,7 +1551,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190223-asteras-tripolis-atromitos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190223T151500Z
 DTEND:20190223T170000Z
 SUMMARY:Asteras Tripolis 1-1 Atromitos
@@ -620,8 +1559,27 @@ DESCRIPTION:Grécka Super League
 LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20190226-asteras-tripolis-ergotelis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190226
+DTEND;VALUE=DATE:20190227
+SUMMARY:ASTERAS | Grécky pohár | Štvrťfinále | 🏟️ | Ergotelis 
+ 🇬🇷
+DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190226-asteras-tripolis-ergotelis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190226T151500Z
+DTEND:20190226T170000Z
+SUMMARY:Asteras Tripolis 4-1 Ergotelis
+DESCRIPTION:Grécky pohár
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
 UID:superleaguegr-20190303-asteras-tripolis-panetolikos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190303
 DTEND;VALUE=DATE:20190304
 SUMMARY:ASTERAS | Grécka Super League | K23 | 🏟️ | Panetolikos 🇬
@@ -631,7 +1589,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190303-asteras-tripolis-panetolikos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190303T173000Z
 DTEND:20190303T191500Z
 SUMMARY:Asteras Tripolis 3-0 Panetolikos
@@ -640,7 +1598,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190309-xanthi-fc-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190309
 DTEND;VALUE=DATE:20190310
 SUMMARY:ASTERAS | Grécka Super League | K24 | ✈️ | Xanthi FC 🇬🇷
@@ -648,7 +1606,7 @@ DESCRIPTION:Začiatok: 15:00 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190309-xanthi-fc-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190309T140000Z
 DTEND:20190309T154500Z
 SUMMARY:Xanthi FC 0-0 Asteras Tripolis
@@ -656,7 +1614,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190316-asteras-tripolis-lamia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190316
 DTEND;VALUE=DATE:20190317
 SUMMARY:ASTERAS | Grécka Super League | K25 | 🏟️ | Lamia 🇬🇷
@@ -665,7 +1623,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190316-asteras-tripolis-lamia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190316T151500Z
 DTEND:20190316T170000Z
 SUMMARY:Asteras Tripolis 0-0 Lamia
@@ -674,7 +1632,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190330-ae-larissa-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190330
 DTEND;VALUE=DATE:20190331
 SUMMARY:ASTERAS | Grécka Super League | K26 | ✈️ | AE Lárissa 🇬
@@ -683,15 +1641,33 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190330-ae-larissa-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190330T173000Z
 DTEND:20190330T191500Z
 SUMMARY:AE Lárissa 2-1 Asteras Tripolis
 DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20190403-paok-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190403
+DTEND;VALUE=DATE:20190404
+SUMMARY:ASTERAS | Grécky pohár | Semifinále | ✈️ | PAOK 🇬🇷
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190403-paok-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190403T160000Z
+DTEND:20190403T174500Z
+SUMMARY:PAOK 2-0 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
 UID:superleaguegr-20190407-asteras-tripolis-levadiakos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190407
 DTEND;VALUE=DATE:20190408
 SUMMARY:ASTERAS | Grécka Super League | K27 | 🏟️ | Levadiakos 🇬
@@ -701,7 +1677,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190407-asteras-tripolis-levadiakos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190407T141500Z
 DTEND:20190407T160000Z
 SUMMARY:Asteras Tripolis 0-0 Levadiakos
@@ -710,7 +1686,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190414-pas-giannina-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190414
 DTEND;VALUE=DATE:20190415
 SUMMARY:ASTERAS | Grécka Super League | K28 | ✈️ | PAS Giannina 🇬
@@ -719,7 +1695,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190414-pas-giannina-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190414T160000Z
 DTEND:20190414T174500Z
 SUMMARY:PAS Giannina 0-0 Asteras Tripolis
@@ -727,7 +1703,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190421-ofi-heraklion-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190421
 DTEND;VALUE=DATE:20190422
 SUMMARY:ASTERAS | Grécka Super League | K29 | ✈️ | OFI Heraklion 🇬
@@ -736,15 +1712,33 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190421-ofi-heraklion-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190421T160000Z
 DTEND:20190421T174500Z
 SUMMARY:OFI Heraklion 1-1 Asteras Tripolis
 DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20190425-asteras-tripolis-paok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190425
+DTEND;VALUE=DATE:20190426
+SUMMARY:ASTERAS | Grécky pohár | Semifinále | 🏟️ | PAOK 🇬🇷
+DESCRIPTION:Začiatok: 15:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190425-asteras-tripolis-paok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190425T130000Z
+DTEND:20190425T144500Z
+SUMMARY:Asteras Tripolis 0-0 PAOK
+DESCRIPTION:Grécky pohár
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
 UID:superleaguegr-20190505-asteras-tripolis-panionios-gss-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190505
 DTEND;VALUE=DATE:20190506
 SUMMARY:ASTERAS | Grécka Super League | K30 | 🏟️ | Panionios GSS 🇬
@@ -754,7 +1748,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190505-asteras-tripolis-panionios-gss@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190505T160000Z
 DTEND:20190505T174500Z
 SUMMARY:Asteras Tripolis 3-0 Panionios GSS
@@ -763,7 +1757,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190704-asteras-tripolis-volos-nfc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190704
 DTEND;VALUE=DATE:20190705
 SUMMARY:ASTERAS | Grécka Super League | K5 | 🏟️ | Volos NFC 🇬🇷
@@ -772,7 +1766,7 @@ DESCRIPTION:Začiatok: 18:15 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190704-asteras-tripolis-volos-nfc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190704T161500Z
 DTEND:20190704T180000Z
 SUMMARY:Asteras Tripolis 4-0 Volos NFC
@@ -781,7 +1775,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190711-xanthi-fc-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190711
 DTEND;VALUE=DATE:20190712
 SUMMARY:ASTERAS | Grécka Super League | K6 | ✈️ | Xanthi FC 🇬🇷
@@ -789,7 +1783,7 @@ DESCRIPTION:Začiatok: 18:15 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190711-xanthi-fc-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190711T161500Z
 DTEND:20190711T180000Z
 SUMMARY:Xanthi FC 1-2 Asteras Tripolis
@@ -797,7 +1791,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190718-asteras-tripolis-lamia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190718
 DTEND;VALUE=DATE:20190719
 SUMMARY:ASTERAS | Grécka Super League | K7 | 🏟️ | Lamia 🇬🇷
@@ -806,7 +1800,7 @@ DESCRIPTION:Začiatok: 18:15 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190718-asteras-tripolis-lamia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190718T161500Z
 DTEND:20190718T180000Z
 SUMMARY:Asteras Tripolis 1-1 Lamia
@@ -815,7 +1809,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190824-olympiakos-piraeus-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190824
 DTEND;VALUE=DATE:20190825
 SUMMARY:ASTERAS | Grécka Super League | K1 | ✈️ | Olympiakos Piraeus 
@@ -824,7 +1818,7 @@ DESCRIPTION:Začiatok: 20:30 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190824-olympiakos-piraeus-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190824T183000Z
 DTEND:20190824T201500Z
 SUMMARY:Olympiakos Piraeus 1-0 Asteras Tripolis
@@ -832,7 +1826,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190901-asteras-tripolis-aek-athen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190901
 DTEND;VALUE=DATE:20190902
 SUMMARY:ASTERAS | Grécka Super League | K2 | 🏟️ | AEK Athen 🇬🇷
@@ -841,7 +1835,7 @@ DESCRIPTION:Začiatok: 20:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190901-asteras-tripolis-aek-athen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190901T183000Z
 DTEND:20190901T201500Z
 SUMMARY:Asteras Tripolis 2-3 AEK Athen
@@ -850,7 +1844,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190915-xanthi-fc-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190915
 DTEND;VALUE=DATE:20190916
 SUMMARY:ASTERAS | Grécka Super League | K3 | ✈️ | Xanthi FC 🇬🇷
@@ -858,7 +1852,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190915-xanthi-fc-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190915T160000Z
 DTEND:20190915T174500Z
 SUMMARY:Xanthi FC 2-1 Asteras Tripolis
@@ -866,7 +1860,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190921-asteras-tripolis-atromitos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190921
 DTEND;VALUE=DATE:20190922
 SUMMARY:ASTERAS | Grécka Super League | K4 | 🏟️ | Atromitos 🇬🇷
@@ -875,7 +1869,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190921-asteras-tripolis-atromitos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190921T163000Z
 DTEND:20190921T181500Z
 SUMMARY:Asteras Tripolis 2-1 Atromitos
@@ -884,7 +1878,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190929-ofi-heraklion-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190929
 DTEND;VALUE=DATE:20190930
 SUMMARY:ASTERAS | Grécka Super League | K5 | ✈️ | OFI Heraklion 🇬
@@ -893,7 +1887,7 @@ DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20190929-ofi-heraklion-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190929T120000Z
 DTEND:20190929T134500Z
 SUMMARY:OFI Heraklion 3-1 Asteras Tripolis
@@ -901,7 +1895,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20191006-asteras-tripolis-paok-saloniki-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191006
 DTEND;VALUE=DATE:20191007
 SUMMARY:ASTERAS | Grécka Super League | K6 | 🏟️ | PAOK Saloniki 🇬
@@ -911,7 +1905,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20191006-asteras-tripolis-paok-saloniki@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191006T141500Z
 DTEND:20191006T160000Z
 SUMMARY:Asteras Tripolis 1-2 PAOK Saloniki
@@ -920,7 +1914,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20191020-panionios-gss-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191020
 DTEND;VALUE=DATE:20191021
 SUMMARY:ASTERAS | Grécka Super League | K7 | ✈️ | Panionios GSS 🇬
@@ -929,7 +1923,7 @@ DESCRIPTION:Začiatok: 15:45 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20191020-panionios-gss-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191020T134500Z
 DTEND:20191020T153000Z
 SUMMARY:Panionios GSS 0-1 Asteras Tripolis
@@ -937,7 +1931,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20191028-asteras-tripolis-lamia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191028
 DTEND;VALUE=DATE:20191029
 SUMMARY:ASTERAS | Grécka Super League | K8 | 🏟️ | Lamia 🇬🇷
@@ -946,7 +1940,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20191028-asteras-tripolis-lamia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191028T173000Z
 DTEND:20191028T191500Z
 SUMMARY:Asteras Tripolis 4-1 Lamia
@@ -954,8 +1948,27 @@ DESCRIPTION:Grécka Super League
 LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20191031-platanias-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191031
+DTEND;VALUE=DATE:20191101
+SUMMARY:ASTERAS | Grécky pohár | Qualifying rounds | ✈️ | Platanias 
+ 🇬🇷
+DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Perivolia Municipal Stadium\, Chania
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20191031-platanias-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191031T130000Z
+DTEND:20191031T144500Z
+SUMMARY:Platanias 0-1 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Perivolia Municipal Stadium\, Chania
+END:VEVENT
+BEGIN:VEVENT
 UID:superleaguegr-20191103-panetolikos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191103
 DTEND;VALUE=DATE:20191104
 SUMMARY:ASTERAS | Grécka Super League | K9 | ✈️ | Panetolikos 🇬🇷
@@ -964,7 +1977,7 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20191103-panetolikos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191103T150000Z
 DTEND:20191103T164500Z
 SUMMARY:Panetolikos 1-1 Asteras Tripolis
@@ -973,7 +1986,7 @@ LOCATION:Panetolikos Stadium\, Agrinio municipality
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20191110-aris-saloniki-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191110
 DTEND;VALUE=DATE:20191111
 SUMMARY:ASTERAS | Grécka Super League | K10 | ✈️ | Aris Saloniki 🇬
@@ -982,7 +1995,7 @@ DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20191110-aris-saloniki-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191110T130000Z
 DTEND:20191110T144500Z
 SUMMARY:Aris Saloniki 2-1 Asteras Tripolis
@@ -990,7 +2003,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20191124-asteras-tripolis-volos-nfc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191124
 DTEND;VALUE=DATE:20191125
 SUMMARY:ASTERAS | Grécka Super League | K11 | 🏟️ | Volos NFC 🇬🇷
@@ -999,7 +2012,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20191124-asteras-tripolis-volos-nfc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191124T151500Z
 DTEND:20191124T170000Z
 SUMMARY:Asteras Tripolis 0-0 Volos NFC
@@ -1008,7 +2021,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20191201-panathinaikos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191201
 DTEND;VALUE=DATE:20191202
 SUMMARY:ASTERAS | Grécka Super League | K12 | ✈️ | Panathinaikos 🇬
@@ -1018,7 +2031,7 @@ DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20191201-panathinaikos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191201T130000Z
 DTEND:20191201T144500Z
 SUMMARY:Panathinaikos 1-0 Asteras Tripolis
@@ -1026,8 +2039,27 @@ DESCRIPTION:Grécka Super League
 LOCATION:Athens Olympic Stadium\, Marousi
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20191204-asteras-tripolis-platanias-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191204
+DTEND;VALUE=DATE:20191205
+SUMMARY:ASTERAS | Grécky pohár | Qualifying rounds | 🏟️ | Platanias 
+ 🇬🇷
+DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20191204-asteras-tripolis-platanias@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191204T130000Z
+DTEND:20191204T144500Z
+SUMMARY:Asteras Tripolis 3-2 Platanias
+DESCRIPTION:Grécky pohár
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
 UID:superleaguegr-20191208-asteras-tripolis-ae-larissa-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191208
 DTEND;VALUE=DATE:20191209
 SUMMARY:ASTERAS | Grécka Super League | K13 | 🏟️ | AE Lárissa 🇬
@@ -1037,7 +2069,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20191208-asteras-tripolis-ae-larissa@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191208T151500Z
 DTEND:20191208T170000Z
 SUMMARY:Asteras Tripolis 1-1 AE Lárissa
@@ -1046,7 +2078,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20191215-asteras-tripolis-olympiakos-piraeus-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191215
 DTEND;VALUE=DATE:20191216
 SUMMARY:ASTERAS | Grécka Super League | K14 | 🏟️ | Olympiakos Piraeus
@@ -1056,7 +2088,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20191215-asteras-tripolis-olympiakos-piraeus@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191215T173000Z
 DTEND:20191215T191500Z
 SUMMARY:Asteras Tripolis 0-5 Olympiakos Piraeus
@@ -1065,7 +2097,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20191218-aek-athen-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191218
 DTEND;VALUE=DATE:20191219
 SUMMARY:ASTERAS | Grécka Super League | K15 | ✈️ | AEK Athen 🇬🇷
@@ -1073,7 +2105,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20191218-aek-athen-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191218T173000Z
 DTEND:20191218T191500Z
 SUMMARY:AEK Athen 2-1 Asteras Tripolis
@@ -1081,7 +2113,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20191221-asteras-tripolis-xanthi-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191221
 DTEND;VALUE=DATE:20191222
 SUMMARY:ASTERAS | Grécka Super League | K16 | 🏟️ | Xanthi FC 🇬🇷
@@ -1090,7 +2122,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20191221-asteras-tripolis-xanthi-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191221T173000Z
 DTEND:20191221T191500Z
 SUMMARY:Asteras Tripolis 5-0 Xanthi FC
@@ -1099,7 +2131,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200104-atromitos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200104
 DTEND;VALUE=DATE:20200105
 SUMMARY:ASTERAS | Grécka Super League | K17 | ✈️ | Atromitos 🇬🇷
@@ -1108,7 +2140,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200104-atromitos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200104T180000Z
 DTEND:20200104T194500Z
 SUMMARY:Atromitos 2-1 Asteras Tripolis
@@ -1117,7 +2149,7 @@ LOCATION:Peristeri Stadium\, Peristeri
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200112-asteras-tripolis-ofi-heraklion-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200112
 DTEND;VALUE=DATE:20200113
 SUMMARY:ASTERAS | Grécka Super League | K18 | 🏟️ | OFI Heraklion 🇬
@@ -1127,7 +2159,7 @@ DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200112-asteras-tripolis-ofi-heraklion@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200112T130000Z
 DTEND:20200112T144500Z
 SUMMARY:Asteras Tripolis 2-0 OFI Heraklion
@@ -1135,8 +2167,27 @@ DESCRIPTION:Grécka Super League
 LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20200116-asteras-tripolis-aek-athens-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200116
+DTEND;VALUE=DATE:20200117
+SUMMARY:ASTERAS | Grécky pohár | Osemfinále | 🏟️ | AEK Athens 🇬
+ 🇷
+DESCRIPTION:Začiatok: 16:30 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20200116-asteras-tripolis-aek-athens@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200116T153000Z
+DTEND:20200116T171500Z
+SUMMARY:Asteras Tripolis 1-1 AEK Athens
+DESCRIPTION:Grécky pohár
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
 UID:superleaguegr-20200119-paok-saloniki-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200119
 DTEND;VALUE=DATE:20200120
 SUMMARY:ASTERAS | Grécka Super League | K19 | ✈️ | PAOK Saloniki 🇬
@@ -1145,7 +2196,7 @@ DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200119-paok-saloniki-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200119T160000Z
 DTEND:20200119T174500Z
 SUMMARY:PAOK Saloniki 3-1 Asteras Tripolis
@@ -1153,7 +2204,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200123-asteras-tripolis-panionios-gss-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200123
 DTEND;VALUE=DATE:20200124
 SUMMARY:ASTERAS | Grécka Super League | K20 | 🏟️ | Panionios GSS 🇬
@@ -1163,7 +2214,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200123-asteras-tripolis-panionios-gss@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200123T151500Z
 DTEND:20200123T170000Z
 SUMMARY:Asteras Tripolis 2-0 Panionios GSS
@@ -1172,7 +2223,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200127-lamia-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200127
 DTEND;VALUE=DATE:20200128
 SUMMARY:ASTERAS | Grécka Super League | K21 | ✈️ | Lamia 🇬🇷
@@ -1180,15 +2231,34 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200127-lamia-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200127T180000Z
 DTEND:20200127T194500Z
 SUMMARY:Lamia 1-1 Asteras Tripolis
 DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20200130-aek-athens-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200130
+DTEND;VALUE=DATE:20200131
+SUMMARY:ASTERAS | Grécky pohár | Osemfinále | ✈️ | AEK Athens 🇬
+ 🇷
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Olympic Stadium\, Marousi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20200130-aek-athens-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200130T170000Z
+DTEND:20200130T184500Z
+SUMMARY:AEK Athens 2-0 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Olympic Stadium\, Marousi
+END:VEVENT
+BEGIN:VEVENT
 UID:superleaguegr-20200202-asteras-tripolis-panetolikos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200202
 DTEND;VALUE=DATE:20200203
 SUMMARY:ASTERAS | Grécka Super League | K22 | 🏟️ | Panetolikos 🇬
@@ -1198,7 +2268,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200202-asteras-tripolis-panetolikos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200202T151500Z
 DTEND:20200202T170000Z
 SUMMARY:Asteras Tripolis 2-1 Panetolikos
@@ -1207,7 +2277,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200209-asteras-tripolis-aris-saloniki-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200209
 DTEND;VALUE=DATE:20200210
 SUMMARY:ASTERAS | Grécka Super League | K23 | 🏟️ | Aris Saloniki 🇬
@@ -1217,7 +2287,7 @@ DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200209-asteras-tripolis-aris-saloniki@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200209T130000Z
 DTEND:20200209T144500Z
 SUMMARY:Asteras Tripolis 1-1 Aris Saloniki
@@ -1226,7 +2296,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200216-volos-nfc-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200216
 DTEND;VALUE=DATE:20200217
 SUMMARY:ASTERAS | Grécka Super League | K24 | ✈️ | Volos NFC 🇬🇷
@@ -1234,7 +2304,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200216-volos-nfc-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200216T151500Z
 DTEND:20200216T170000Z
 SUMMARY:Volos NFC 0-1 Asteras Tripolis
@@ -1242,7 +2312,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200222-asteras-tripolis-panathinaikos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200222
 DTEND;VALUE=DATE:20200223
 SUMMARY:ASTERAS | Grécka Super League | K25 | 🏟️ | Panathinaikos 🇬
@@ -1252,7 +2322,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200222-asteras-tripolis-panathinaikos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200222T173000Z
 DTEND:20200222T191500Z
 SUMMARY:Asteras Tripolis 1-1 Panathinaikos
@@ -1261,7 +2331,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200301-ae-larissa-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200301
 DTEND;VALUE=DATE:20200302
 SUMMARY:ASTERAS | Grécka Super League | K26 | ✈️ | AE Lárissa 🇬
@@ -1270,7 +2340,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200301-ae-larissa-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200301T170000Z
 DTEND:20200301T184500Z
 SUMMARY:AE Lárissa 3-0 Asteras Tripolis
@@ -1278,7 +2348,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200607-ae-larissa-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200607
 DTEND;VALUE=DATE:20200608
 SUMMARY:ASTERAS | Grécka Super League | K1 | ✈️ | AE Lárissa 🇬🇷
@@ -1286,7 +2356,7 @@ DESCRIPTION:Začiatok: 18:15 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200607-ae-larissa-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200607T161500Z
 DTEND:20200607T180000Z
 SUMMARY:AE Lárissa 1-2 Asteras Tripolis
@@ -1294,7 +2364,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200615-asteras-tripolis-panionios-gss-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200615
 DTEND;VALUE=DATE:20200616
 SUMMARY:ASTERAS | Grécka Super League | K2 | 🏟️ | Panionios GSS 🇬
@@ -1304,7 +2374,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200615-asteras-tripolis-panionios-gss@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200615T163000Z
 DTEND:20200615T181500Z
 SUMMARY:Asteras Tripolis 0-0 Panionios GSS
@@ -1313,7 +2383,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200621-asteras-tripolis-atromitos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200621
 DTEND;VALUE=DATE:20200622
 SUMMARY:ASTERAS | Grécka Super League | K3 | 🏟️ | Atromitos 🇬🇷
@@ -1322,7 +2392,7 @@ DESCRIPTION:Začiatok: 18:15 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200621-asteras-tripolis-atromitos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200621T161500Z
 DTEND:20200621T180000Z
 SUMMARY:Asteras Tripolis 1-1 Atromitos
@@ -1331,7 +2401,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200628-panetolikos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200628
 DTEND;VALUE=DATE:20200629
 SUMMARY:ASTERAS | Grécka Super League | K4 | ✈️ | Panetolikos 🇬🇷
@@ -1340,7 +2410,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200628-panetolikos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200628T163000Z
 DTEND:20200628T181500Z
 SUMMARY:Panetolikos 1-1 Asteras Tripolis
@@ -1349,7 +2419,7 @@ LOCATION:Panetolikos Stadium\, Agrinio municipality
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200913-asteras-tripolis-panathinaikos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200913
 DTEND;VALUE=DATE:20200914
 SUMMARY:ASTERAS | Grécka Super League | K1 | 🏟️ | Panathinaikos 🇬
@@ -1359,7 +2429,7 @@ DESCRIPTION:Začiatok: 19:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200913-asteras-tripolis-panathinaikos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200913T173000Z
 DTEND:20200913T191500Z
 SUMMARY:Asteras Tripolis 1-0 Panathinaikos
@@ -1368,7 +2438,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200918-olympiakos-piraeus-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200918
 DTEND;VALUE=DATE:20200919
 SUMMARY:ASTERAS | Grécka Super League | K2 | ✈️ | Olympiakos Piraeus 
@@ -1377,7 +2447,7 @@ DESCRIPTION:Začiatok: 19:30 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20200918-olympiakos-piraeus-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200918T173000Z
 DTEND:20200918T191500Z
 SUMMARY:Olympiakos Piraeus 3-0 Asteras Tripolis
@@ -1385,7 +2455,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20201003-panetolikos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201003
 DTEND;VALUE=DATE:20201004
 SUMMARY:ASTERAS | Grécka Super League | K4 | ✈️ | Panetolikos 🇬🇷
@@ -1394,7 +2464,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20201003-panetolikos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201003T163000Z
 DTEND:20201003T181500Z
 SUMMARY:Panetolikos 1-1 Asteras Tripolis
@@ -1403,7 +2473,7 @@ LOCATION:Panetolikos Stadium\, Agrinio municipality
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20201018-ae-larissa-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201018
 DTEND;VALUE=DATE:20201019
 SUMMARY:ASTERAS | Grécka Super League | K5 | ✈️ | AE Lárissa 🇬🇷
@@ -1411,7 +2481,7 @@ DESCRIPTION:Začiatok: 17:15 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20201018-ae-larissa-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201018T151500Z
 DTEND:20201018T170000Z
 SUMMARY:AE Lárissa 1-3 Asteras Tripolis
@@ -1419,7 +2489,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20201025-asteras-tripolis-ofi-heraklion-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201025
 DTEND;VALUE=DATE:20201026
 SUMMARY:ASTERAS | Grécka Super League | K6 | 🏟️ | OFI Heraklion 🇬
@@ -1429,7 +2499,7 @@ DESCRIPTION:Začiatok: 15:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20201025-asteras-tripolis-ofi-heraklion@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201025T140000Z
 DTEND:20201025T154500Z
 SUMMARY:Asteras Tripolis 1-0 OFI Heraklion
@@ -1438,7 +2508,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20201101-aris-saloniki-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201101
 DTEND;VALUE=DATE:20201102
 SUMMARY:ASTERAS | Grécka Super League | K7 | ✈️ | Aris Saloniki 🇬
@@ -1447,7 +2517,7 @@ DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20201101-aris-saloniki-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201101T130000Z
 DTEND:20201101T144500Z
 SUMMARY:Aris Saloniki 1-0 Asteras Tripolis
@@ -1455,7 +2525,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20201121-lamia-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201121
 DTEND;VALUE=DATE:20201122
 SUMMARY:ASTERAS | Grécka Super League | K9 | ✈️ | Lamia 🇬🇷
@@ -1463,7 +2533,7 @@ DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20201121-lamia-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201121T130000Z
 DTEND:20201121T144500Z
 SUMMARY:Lamia 2-2 Asteras Tripolis
@@ -1471,7 +2541,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20201125-asteras-tripolis-apollon-smyrnis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201125
 DTEND;VALUE=DATE:20201126
 SUMMARY:ASTERAS | Grécka Super League | K3 | 🏟️ | Apollon Smyrnis 
@@ -1481,7 +2551,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20201125-asteras-tripolis-apollon-smyrnis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201125T151500Z
 DTEND:20201125T170000Z
 SUMMARY:Asteras Tripolis 0-0 Apollon Smyrnis
@@ -1490,7 +2560,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20201129-asteras-tripolis-aek-athen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201129
 DTEND;VALUE=DATE:20201130
 SUMMARY:ASTERAS | Grécka Super League | K10 | 🏟️ | AEK Athen 🇬🇷
@@ -1499,7 +2569,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20201129-asteras-tripolis-aek-athen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201129T173000Z
 DTEND:20201129T191500Z
 SUMMARY:Asteras Tripolis 1-2 AEK Athen
@@ -1508,7 +2578,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20201206-paok-saloniki-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201206
 DTEND;VALUE=DATE:20201207
 SUMMARY:ASTERAS | Grécka Super League | K11 | ✈️ | PAOK Saloniki 🇬
@@ -1517,7 +2587,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20201206-paok-saloniki-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201206T151500Z
 DTEND:20201206T170000Z
 SUMMARY:PAOK Saloniki 2-0 Asteras Tripolis
@@ -1525,7 +2595,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20201209-asteras-tripolis-volos-nfc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201209
 DTEND;VALUE=DATE:20201210
 SUMMARY:ASTERAS | Grécka Super League | K8 | 🏟️ | Volos NFC 🇬🇷
@@ -1534,7 +2604,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20201209-asteras-tripolis-volos-nfc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201209T151500Z
 DTEND:20201209T170000Z
 SUMMARY:Asteras Tripolis 1-1 Volos NFC
@@ -1543,7 +2613,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20201214-asteras-tripolis-atromitos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201214
 DTEND;VALUE=DATE:20201215
 SUMMARY:ASTERAS | Grécka Super League | K12 | 🏟️ | Atromitos 🇬🇷
@@ -1552,7 +2622,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20201214-asteras-tripolis-atromitos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201214T173000Z
 DTEND:20201214T191500Z
 SUMMARY:Asteras Tripolis 2-0 Atromitos
@@ -1561,7 +2631,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20201221-pas-giannina-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201221
 DTEND;VALUE=DATE:20201222
 SUMMARY:ASTERAS | Grécka Super League | K13 | ✈️ | PAS Giannina 🇬
@@ -1570,7 +2640,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20201221-pas-giannina-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201221T151500Z
 DTEND:20201221T170000Z
 SUMMARY:PAS Giannina 2-2 Asteras Tripolis
@@ -1578,7 +2648,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210103-panathinaikos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210103
 DTEND;VALUE=DATE:20210104
 SUMMARY:ASTERAS | Grécka Super League | K14 | ✈️ | Panathinaikos 🇬
@@ -1588,7 +2658,7 @@ DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210103-panathinaikos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210103T130000Z
 DTEND:20210103T144500Z
 SUMMARY:Panathinaikos 0-0 Asteras Tripolis
@@ -1597,7 +2667,7 @@ LOCATION:Athens Olympic Stadium\, Marousi
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210106-asteras-tripolis-olympiakos-piraeus-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210106
 DTEND;VALUE=DATE:20210107
 SUMMARY:ASTERAS | Grécka Super League | K15 | 🏟️ | Olympiakos Piraeus
@@ -1607,7 +2677,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210106-asteras-tripolis-olympiakos-piraeus@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210106T173000Z
 DTEND:20210106T191500Z
 SUMMARY:Asteras Tripolis 0-4 Olympiakos Piraeus
@@ -1616,7 +2686,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210110-apollon-smyrnis-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210110
 DTEND;VALUE=DATE:20210111
 SUMMARY:ASTERAS | Grécka Super League | K16 | ✈️ | Apollon Smyrnis 
@@ -1625,7 +2695,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210110-apollon-smyrnis-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210110T151500Z
 DTEND:20210110T170000Z
 SUMMARY:Apollon Smyrnis 0-1 Asteras Tripolis
@@ -1633,7 +2703,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210116-asteras-tripolis-panetolikos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210116
 DTEND;VALUE=DATE:20210117
 SUMMARY:ASTERAS | Grécka Super League | K17 | 🏟️ | Panetolikos 🇬
@@ -1643,7 +2713,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210116-asteras-tripolis-panetolikos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210116T151500Z
 DTEND:20210116T170000Z
 SUMMARY:Asteras Tripolis 2-0 Panetolikos
@@ -1651,8 +2721,26 @@ DESCRIPTION:Grécka Super League
 LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20210120-aris-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210120
+DTEND;VALUE=DATE:20210121
+SUMMARY:ASTERAS | Grécky pohár | Prvé kolo | ✈️ | Aris 🇬🇷
+DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Kleanthis Vikelidis Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210120-aris-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210120T130000Z
+DTEND:20210120T144500Z
+SUMMARY:Aris 2-0 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Kleanthis Vikelidis Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
 UID:superleaguegr-20210123-asteras-tripolis-ae-larissa-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210123
 DTEND;VALUE=DATE:20210124
 SUMMARY:ASTERAS | Grécka Super League | K18 | 🏟️ | AE Lárissa 🇬
@@ -1662,7 +2750,7 @@ DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210123-asteras-tripolis-ae-larissa@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210123T130000Z
 DTEND:20210123T144500Z
 SUMMARY:Asteras Tripolis 1-0 AE Lárissa
@@ -1671,7 +2759,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210126-ofi-heraklion-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210126
 DTEND;VALUE=DATE:20210127
 SUMMARY:ASTERAS | Grécka Super League | K19 | ✈️ | OFI Heraklion 🇬
@@ -1680,7 +2768,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210126-ofi-heraklion-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210126T151500Z
 DTEND:20210126T170000Z
 SUMMARY:OFI Heraklion 0-1 Asteras Tripolis
@@ -1688,7 +2776,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210130-asteras-tripolis-aris-saloniki-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210130
 DTEND;VALUE=DATE:20210131
 SUMMARY:ASTERAS | Grécka Super League | K20 | 🏟️ | Aris Saloniki 🇬
@@ -1698,7 +2786,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210130-asteras-tripolis-aris-saloniki@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210130T151500Z
 DTEND:20210130T170000Z
 SUMMARY:Asteras Tripolis 2-1 Aris Saloniki
@@ -1706,8 +2794,26 @@ DESCRIPTION:Grécka Super League
 LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20210204-asteras-tripolis-aris-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210204
+DTEND;VALUE=DATE:20210205
+SUMMARY:ASTERAS | Grécky pohár | Prvé kolo | 🏟️ | Aris 🇬🇷
+DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210204-asteras-tripolis-aris@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210204T151500Z
+DTEND:20210204T170000Z
+SUMMARY:Asteras Tripolis 0-2 Aris
+DESCRIPTION:Grécky pohár
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
 UID:superleaguegr-20210207-volos-nfc-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210207
 DTEND;VALUE=DATE:20210208
 SUMMARY:ASTERAS | Grécka Super League | K21 | ✈️ | Volos NFC 🇬🇷
@@ -1715,7 +2821,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210207-volos-nfc-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210207T151500Z
 DTEND:20210207T170000Z
 SUMMARY:Volos NFC 0-1 Asteras Tripolis
@@ -1723,7 +2829,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210213-asteras-tripolis-lamia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210213
 DTEND;VALUE=DATE:20210214
 SUMMARY:ASTERAS | Grécka Super League | K22 | 🏟️ | Lamia 🇬🇷
@@ -1732,7 +2838,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210213-asteras-tripolis-lamia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210213T151500Z
 DTEND:20210213T170000Z
 SUMMARY:Asteras Tripolis 0-0 Lamia
@@ -1741,7 +2847,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210220-aek-athen-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210220
 DTEND;VALUE=DATE:20210221
 SUMMARY:ASTERAS | Grécka Super League | K23 | ✈️ | AEK Athen 🇬🇷
@@ -1749,7 +2855,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210220-aek-athen-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210220T173000Z
 DTEND:20210220T191500Z
 SUMMARY:AEK Athen 2-2 Asteras Tripolis
@@ -1757,7 +2863,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210227-asteras-tripolis-paok-saloniki-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210227
 DTEND;VALUE=DATE:20210228
 SUMMARY:ASTERAS | Grécka Super League | K24 | 🏟️ | PAOK Saloniki 🇬
@@ -1767,7 +2873,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210227-asteras-tripolis-paok-saloniki@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210227T173000Z
 DTEND:20210227T191500Z
 SUMMARY:Asteras Tripolis 2-1 PAOK Saloniki
@@ -1776,7 +2882,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210306-atromitos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210306
 DTEND;VALUE=DATE:20210307
 SUMMARY:ASTERAS | Grécka Super League | K25 | ✈️ | Atromitos 🇬🇷
@@ -1785,7 +2891,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210306-atromitos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210306T151500Z
 DTEND:20210306T170000Z
 SUMMARY:Atromitos 1-1 Asteras Tripolis
@@ -1794,7 +2900,7 @@ LOCATION:Peristeri Stadium\, Peristeri
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210314-asteras-tripolis-pas-giannina-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210314
 DTEND;VALUE=DATE:20210315
 SUMMARY:ASTERAS | Grécka Super League | K26 | 🏟️ | PAS Giannina 🇬
@@ -1804,7 +2910,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210314-asteras-tripolis-pas-giannina@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210314T170000Z
 DTEND:20210314T184500Z
 SUMMARY:Asteras Tripolis 0-1 PAS Giannina
@@ -1813,7 +2919,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210321-asteras-tripolis-panathinaikos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210321
 DTEND;VALUE=DATE:20210322
 SUMMARY:ASTERAS | Grécka Super League | K1 | 🏟️ | Panathinaikos 🇬
@@ -1823,7 +2929,7 @@ DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210321-asteras-tripolis-panathinaikos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210321T130000Z
 DTEND:20210321T144500Z
 SUMMARY:Asteras Tripolis 2-2 Panathinaikos
@@ -1832,7 +2938,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210404-aris-saloniki-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210404
 DTEND;VALUE=DATE:20210405
 SUMMARY:ASTERAS | Grécka Super League | K2 | ✈️ | Aris Saloniki 🇬
@@ -1841,7 +2947,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210404-aris-saloniki-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210404T141500Z
 DTEND:20210404T160000Z
 SUMMARY:Aris Saloniki 2-0 Asteras Tripolis
@@ -1849,7 +2955,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210411-asteras-tripolis-paok-saloniki-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210411
 DTEND;VALUE=DATE:20210412
 SUMMARY:ASTERAS | Grécka Super League | K3 | 🏟️ | PAOK Saloniki 🇬
@@ -1859,7 +2965,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210411-asteras-tripolis-paok-saloniki@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210411T141500Z
 DTEND:20210411T160000Z
 SUMMARY:Asteras Tripolis 1-1 PAOK Saloniki
@@ -1868,7 +2974,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210418-aek-athen-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210418
 DTEND;VALUE=DATE:20210419
 SUMMARY:ASTERAS | Grécka Super League | K4 | ✈️ | AEK Athen 🇬🇷
@@ -1876,7 +2982,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210418-aek-athen-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210418T141500Z
 DTEND:20210418T160000Z
 SUMMARY:AEK Athen 3-1 Asteras Tripolis
@@ -1884,7 +2990,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210421-olympiakos-piraeus-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210421
 DTEND;VALUE=DATE:20210422
 SUMMARY:ASTERAS | Grécka Super League | K5 | ✈️ | Olympiakos Piraeus 
@@ -1893,7 +2999,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210421-olympiakos-piraeus-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210421T141500Z
 DTEND:20210421T160000Z
 SUMMARY:Olympiakos Piraeus 1-0 Asteras Tripolis
@@ -1901,7 +3007,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210425-asteras-tripolis-aris-saloniki-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210425
 DTEND;VALUE=DATE:20210426
 SUMMARY:ASTERAS | Grécka Super League | K6 | 🏟️ | Aris Saloniki 🇬
@@ -1911,7 +3017,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210425-asteras-tripolis-aris-saloniki@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210425T141500Z
 DTEND:20210425T160000Z
 SUMMARY:Asteras Tripolis 1-1 Aris Saloniki
@@ -1920,7 +3026,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210505-panathinaikos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210505
 DTEND;VALUE=DATE:20210506
 SUMMARY:ASTERAS | Grécka Super League | K7 | ✈️ | Panathinaikos 🇬
@@ -1930,7 +3036,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210505-panathinaikos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210505T163000Z
 DTEND:20210505T181500Z
 SUMMARY:Panathinaikos 2-2 Asteras Tripolis
@@ -1939,7 +3045,7 @@ LOCATION:Athens Olympic Stadium\, Marousi
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210509-asteras-tripolis-olympiakos-piraeus-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210509
 DTEND;VALUE=DATE:20210510
 SUMMARY:ASTERAS | Grécka Super League | K8 | 🏟️ | Olympiakos Piraeus 
@@ -1949,7 +3055,7 @@ DESCRIPTION:Začiatok: 16:15 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210509-asteras-tripolis-olympiakos-piraeus@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210509T141500Z
 DTEND:20210509T160000Z
 SUMMARY:Asteras Tripolis 0-0 Olympiakos Piraeus
@@ -1958,7 +3064,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210512-asteras-tripolis-aek-athen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210512
 DTEND;VALUE=DATE:20210513
 SUMMARY:ASTERAS | Grécka Super League | K9 | 🏟️ | AEK Athen 🇬🇷
@@ -1967,7 +3073,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210512-asteras-tripolis-aek-athen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210512T163000Z
 DTEND:20210512T181500Z
 SUMMARY:Asteras Tripolis 1-1 AEK Athen
@@ -1976,7 +3082,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210516-paok-saloniki-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210516
 DTEND;VALUE=DATE:20210517
 SUMMARY:ASTERAS | Grécka Super League | K10 | ✈️ | PAOK Saloniki 🇬
@@ -1985,15 +3091,53 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20210516-paok-saloniki-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210516T163000Z
 DTEND:20210516T181500Z
 SUMMARY:PAOK Saloniki 0-1 Asteras Tripolis
 DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20211026-levadiakos-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211026
+DTEND;VALUE=DATE:20211027
+SUMMARY:ASTERAS | Grécky pohár | Qualifying rounds | ✈️ | Levadiakos 
+ 🇬🇷
+DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Levadia Municipal Stadium\, Levadia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20211026-levadiakos-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211026T120000Z
+DTEND:20211026T134500Z
+SUMMARY:Levadiakos 1-0 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Levadia Municipal Stadium\, Levadia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20221019-asteras-tripolis-atromitos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:ASTERAS | Grécky pohár | Qualifying rounds | 🏟️ | Atromitos 
+ 🇬🇷
+DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20221019-asteras-tripolis-atromitos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221019T150000Z
+DTEND:20221019T164500Z
+SUMMARY:Asteras Tripolis 1-3 Atromitos
+DESCRIPTION:Grécky pohár
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
 UID:superleaguegr-20230820-paok-saloniki-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230820
 DTEND;VALUE=DATE:20230821
 SUMMARY:ASTERAS | Grécka Super League | K1 | ✈️ | PAOK Saloniki 🇬
@@ -2002,7 +3146,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20230820-paok-saloniki-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230820T170000Z
 DTEND:20230820T184500Z
 SUMMARY:PAOK Saloniki 3-0 Asteras Tripolis
@@ -2010,7 +3154,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20230826-asteras-tripolis-ofi-heraklion-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230826
 DTEND;VALUE=DATE:20230827
 SUMMARY:ASTERAS | Grécka Super League | K2 | 🏟️ | OFI Heraklion 🇬
@@ -2020,7 +3164,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20230826-asteras-tripolis-ofi-heraklion@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230826T170000Z
 DTEND:20230826T184500Z
 SUMMARY:Asteras Tripolis 3-0 OFI Heraklion
@@ -2029,7 +3173,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20230903-aris-saloniki-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230903
 DTEND;VALUE=DATE:20230904
 SUMMARY:ASTERAS | Grécka Super League | K3 | ✈️ | Aris Saloniki 🇬
@@ -2038,7 +3182,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20230903-aris-saloniki-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230903T170000Z
 DTEND:20230903T184500Z
 SUMMARY:Aris Saloniki 3-2 Asteras Tripolis
@@ -2046,7 +3190,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20230917-asteras-tripolis-pas-giannina-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230917
 DTEND;VALUE=DATE:20230918
 SUMMARY:ASTERAS | Grécka Super League | K4 | 🏟️ | PAS Giannina 🇬
@@ -2056,7 +3200,7 @@ DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20230917-asteras-tripolis-pas-giannina@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230917T120000Z
 DTEND:20230917T134500Z
 SUMMARY:Asteras Tripolis 2-2 PAS Giannina
@@ -2065,7 +3209,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20230924-volos-nfc-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230924
 DTEND;VALUE=DATE:20230925
 SUMMARY:ASTERAS | Grécka Super League | K5 | ✈️ | Volos NFC 🇬🇷
@@ -2073,7 +3217,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20230924-volos-nfc-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230924T170000Z
 DTEND:20230924T184500Z
 SUMMARY:Volos NFC 1-2 Asteras Tripolis
@@ -2081,7 +3225,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20230928-asteras-tripolis-panathinaikos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230928
 DTEND;VALUE=DATE:20230929
 SUMMARY:ASTERAS | Grécka Super League | K6 | 🏟️ | Panathinaikos 🇬
@@ -2091,7 +3235,7 @@ DESCRIPTION:Začiatok: 19:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20230928-asteras-tripolis-panathinaikos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230928T173000Z
 DTEND:20230928T191500Z
 SUMMARY:Asteras Tripolis 1-4 Panathinaikos
@@ -2100,7 +3244,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20231002-atromitos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231002
 DTEND;VALUE=DATE:20231003
 SUMMARY:ASTERAS | Grécka Super League | K7 | ✈️ | Atromitos 🇬🇷
@@ -2109,7 +3253,7 @@ DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20231002-atromitos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231002T150000Z
 DTEND:20231002T164500Z
 SUMMARY:Atromitos 0-0 Asteras Tripolis
@@ -2117,8 +3261,27 @@ DESCRIPTION:Grécka Super League
 LOCATION:Peristeri Stadium\, Peristeri
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20231009-kampaniakos-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231009
+DTEND;VALUE=DATE:20231010
+SUMMARY:ASTERAS | Grécky pohár | Qualifying rounds | ✈️ | Kampaniakos
+  🇬🇷
+DESCRIPTION:Začiatok: 15:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Makedonikos Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20231009-kampaniakos-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231009T130000Z
+DTEND:20231009T144500Z
+SUMMARY:Kampaniakos 1-3 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Makedonikos Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
 UID:superleaguegr-20231022-asteras-tripolis-aek-athen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231022
 DTEND;VALUE=DATE:20231023
 SUMMARY:ASTERAS | Grécka Super League | K8 | 🏟️ | AEK Athen 🇬🇷
@@ -2127,7 +3290,7 @@ DESCRIPTION:Začiatok: 15:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20231022-asteras-tripolis-aek-athen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231022T130000Z
 DTEND:20231022T144500Z
 SUMMARY:Asteras Tripolis 0-3 AEK Athen
@@ -2136,7 +3299,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20231029-asteras-tripolis-lamia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231029
 DTEND;VALUE=DATE:20231030
 SUMMARY:ASTERAS | Grécka Super League | K9 | 🏟️ | Lamia 🇬🇷
@@ -2145,7 +3308,7 @@ DESCRIPTION:Začiatok: 16:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20231029-asteras-tripolis-lamia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231029T153000Z
 DTEND:20231029T171500Z
 SUMMARY:Asteras Tripolis 0-1 Lamia
@@ -2154,7 +3317,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20231105-panetolikos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231105
 DTEND;VALUE=DATE:20231106
 SUMMARY:ASTERAS | Grécka Super League | K10 | ✈️ | Panetolikos 🇬
@@ -2164,7 +3327,7 @@ DESCRIPTION:Začiatok: 15:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20231105-panetolikos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231105T140000Z
 DTEND:20231105T154500Z
 SUMMARY:Panetolikos 0-1 Asteras Tripolis
@@ -2173,7 +3336,7 @@ LOCATION:Panetolikos Stadium\, Agrinio municipality
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20231112-asteras-tripolis-olympiakos-piraeus-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231112
 DTEND;VALUE=DATE:20231113
 SUMMARY:ASTERAS | Grécka Super League | K11 | 🏟️ | Olympiakos Piraeus
@@ -2183,7 +3346,7 @@ DESCRIPTION:Začiatok: 19:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20231112-asteras-tripolis-olympiakos-piraeus@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231112T183000Z
 DTEND:20231112T201500Z
 SUMMARY:Asteras Tripolis 0-2 Olympiakos Piraeus
@@ -2192,7 +3355,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20231126-ae-kifisias-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231126
 DTEND;VALUE=DATE:20231127
 SUMMARY:ASTERAS | Grécka Super League | K12 | ✈️ | AE Kifisias 🇬
@@ -2201,7 +3364,7 @@ DESCRIPTION:Začiatok: 15:00 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20231126-ae-kifisias-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231126T140000Z
 DTEND:20231126T154500Z
 SUMMARY:AE Kifisias 1-3 Asteras Tripolis
@@ -2209,7 +3372,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20231202-asteras-tripolis-panserraikos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231202
 DTEND;VALUE=DATE:20231203
 SUMMARY:ASTERAS | Grécka Super League | K13 | 🏟️ | Panserraikos 🇬
@@ -2219,7 +3382,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20231202-asteras-tripolis-panserraikos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231202T180000Z
 DTEND:20231202T194500Z
 SUMMARY:Asteras Tripolis 1-0 Panserraikos
@@ -2227,8 +3390,27 @@ DESCRIPTION:Grécka Super League
 LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20231205-asteras-tripolis-panserraikos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231205
+DTEND;VALUE=DATE:20231206
+SUMMARY:ASTERAS | Grécky pohár | Osemfinále | 🏟️ | Panserraikos 
+ 🇬🇷
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20231205-asteras-tripolis-panserraikos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231205T150000Z
+DTEND:20231205T164500Z
+SUMMARY:Asteras Tripolis 0-2 Panserraikos
+DESCRIPTION:Grécky pohár
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
 UID:superleaguegr-20231217-asteras-tripolis-paok-saloniki-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231217
 DTEND;VALUE=DATE:20231218
 SUMMARY:ASTERAS | Grécka Super League | K14 | 🏟️ | PAOK Saloniki 🇬
@@ -2238,7 +3420,7 @@ DESCRIPTION:Začiatok: 16:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20231217-asteras-tripolis-paok-saloniki@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231217T153000Z
 DTEND:20231217T171500Z
 SUMMARY:Asteras Tripolis 1-4 PAOK Saloniki
@@ -2247,7 +3429,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20231221-ofi-heraklion-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231221
 DTEND;VALUE=DATE:20231222
 SUMMARY:ASTERAS | Grécka Super League | K15 | ✈️ | OFI Heraklion 🇬
@@ -2256,7 +3438,7 @@ DESCRIPTION:Začiatok: 16:30 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20231221-ofi-heraklion-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231221T153000Z
 DTEND:20231221T171500Z
 SUMMARY:OFI Heraklion 0-2 Asteras Tripolis
@@ -2264,7 +3446,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240103-asteras-tripolis-aris-saloniki-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240103
 DTEND;VALUE=DATE:20240104
 SUMMARY:ASTERAS | Grécka Super League | K16 | 🏟️ | Aris Saloniki 🇬
@@ -2274,7 +3456,7 @@ DESCRIPTION:Začiatok: 15:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240103-asteras-tripolis-aris-saloniki@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240103T140000Z
 DTEND:20240103T154500Z
 SUMMARY:Asteras Tripolis 3-2 Aris Saloniki
@@ -2283,7 +3465,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240107-pas-giannina-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240107
 DTEND;VALUE=DATE:20240108
 SUMMARY:ASTERAS | Grécka Super League | K17 | ✈️ | PAS Giannina 🇬
@@ -2292,15 +3474,34 @@ DESCRIPTION:Začiatok: 16:30 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240107-pas-giannina-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240107T153000Z
 DTEND:20240107T171500Z
 SUMMARY:PAS Giannina 2-1 Asteras Tripolis
 DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20240110-panserraikos-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240110
+DTEND;VALUE=DATE:20240111
+SUMMARY:ASTERAS | Grécky pohár | Osemfinále | ✈️ | Panserraikos 🇬
+ 🇷
+DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Serres Municipal Stadium\, Serres
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240110-panserraikos-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240110T130000Z
+DTEND:20240110T144500Z
+SUMMARY:Panserraikos 1-1 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Serres Municipal Stadium\, Serres
+END:VEVENT
+BEGIN:VEVENT
 UID:superleaguegr-20240114-asteras-tripolis-volos-nfc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240114
 DTEND;VALUE=DATE:20240115
 SUMMARY:ASTERAS | Grécka Super League | K18 | 🏟️ | Volos NFC 🇬🇷
@@ -2309,7 +3510,7 @@ DESCRIPTION:Začiatok: 16:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240114-asteras-tripolis-volos-nfc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240114T153000Z
 DTEND:20240114T171500Z
 SUMMARY:Asteras Tripolis 1-0 Volos NFC
@@ -2318,7 +3519,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240121-panathinaikos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240121
 DTEND;VALUE=DATE:20240122
 SUMMARY:ASTERAS | Grécka Super League | K19 | ✈️ | Panathinaikos 🇬
@@ -2328,7 +3529,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240121-panathinaikos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240121T173000Z
 DTEND:20240121T191500Z
 SUMMARY:Panathinaikos 2-0 Asteras Tripolis
@@ -2337,7 +3538,7 @@ LOCATION:Athens Olympic Stadium\, Marousi
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240128-asteras-tripolis-atromitos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240128
 DTEND;VALUE=DATE:20240129
 SUMMARY:ASTERAS | Grécka Super League | K20 | 🏟️ | Atromitos 🇬🇷
@@ -2346,7 +3547,7 @@ DESCRIPTION:Začiatok: 16:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240128-asteras-tripolis-atromitos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240128T153000Z
 DTEND:20240128T171500Z
 SUMMARY:Asteras Tripolis 3-1 Atromitos
@@ -2355,7 +3556,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240204-aek-athen-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240204
 DTEND;VALUE=DATE:20240205
 SUMMARY:ASTERAS | Grécka Super League | K21 | ✈️ | AEK Athen 🇬🇷
@@ -2363,7 +3564,7 @@ DESCRIPTION:Začiatok: 16:30 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240204-aek-athen-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240204T153000Z
 DTEND:20240204T171500Z
 SUMMARY:AEK Athen 4-2 Asteras Tripolis
@@ -2371,7 +3572,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240211-lamia-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240211
 DTEND;VALUE=DATE:20240212
 SUMMARY:ASTERAS | Grécka Super League | K22 | ✈️ | Lamia 🇬🇷
@@ -2379,7 +3580,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240211-lamia-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240211T173000Z
 DTEND:20240211T191500Z
 SUMMARY:Lamia 2-1 Asteras Tripolis
@@ -2387,7 +3588,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240219-asteras-tripolis-panetolikos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240219
 DTEND;VALUE=DATE:20240220
 SUMMARY:ASTERAS | Grécka Super League | K23 | 🏟️ | Panetolikos 🇬
@@ -2397,7 +3598,7 @@ DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240219-asteras-tripolis-panetolikos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240219T160000Z
 DTEND:20240219T174500Z
 SUMMARY:Asteras Tripolis 2-2 Panetolikos
@@ -2406,7 +3607,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240225-olympiakos-piraeus-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240225
 DTEND;VALUE=DATE:20240226
 SUMMARY:ASTERAS | Grécka Super League | K24 | ✈️ | Olympiakos Piraeus 
@@ -2415,7 +3616,7 @@ DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240225-olympiakos-piraeus-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240225T160000Z
 DTEND:20240225T174500Z
 SUMMARY:Olympiakos Piraeus 2-1 Asteras Tripolis
@@ -2423,7 +3624,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240228-asteras-tripolis-ae-kifisias-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240228
 DTEND;VALUE=DATE:20240229
 SUMMARY:ASTERAS | Grécka Super League | K25 | 🏟️ | AE Kifisias 🇬
@@ -2433,7 +3634,7 @@ DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240228-asteras-tripolis-ae-kifisias@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240228T130000Z
 DTEND:20240228T144500Z
 SUMMARY:Asteras Tripolis 3-3 AE Kifisias
@@ -2442,7 +3643,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240303-panserraikos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240303
 DTEND;VALUE=DATE:20240304
 SUMMARY:ASTERAS | Grécka Super League | K26 | ✈️ | Panserraikos 🇬
@@ -2451,7 +3652,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240303-panserraikos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240303T173000Z
 DTEND:20240303T191500Z
 SUMMARY:Panserraikos 2-1 Asteras Tripolis
@@ -2459,7 +3660,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240316-asteras-tripolis-volos-nfc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240316
 DTEND;VALUE=DATE:20240317
 SUMMARY:ASTERAS | Grécka Super League | K1 | 🏟️ | Volos NFC 🇬🇷
@@ -2468,7 +3669,7 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240316-asteras-tripolis-volos-nfc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240316T150000Z
 DTEND:20240316T164500Z
 SUMMARY:Asteras Tripolis 0-2 Volos NFC
@@ -2477,7 +3678,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240330-panserraikos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240330
 DTEND;VALUE=DATE:20240331
 SUMMARY:ASTERAS | Grécka Super League | K2 | ✈️ | Panserraikos 🇬
@@ -2486,7 +3687,7 @@ DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240330-panserraikos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240330T130000Z
 DTEND:20240330T144500Z
 SUMMARY:Panserraikos 2-0 Asteras Tripolis
@@ -2494,7 +3695,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240406-asteras-tripolis-ae-kifisias-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240406
 DTEND;VALUE=DATE:20240407
 SUMMARY:ASTERAS | Grécka Super League | K3 | 🏟️ | AE Kifisias 🇬
@@ -2504,7 +3705,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240406-asteras-tripolis-ae-kifisias@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240406T163000Z
 DTEND:20240406T181500Z
 SUMMARY:Asteras Tripolis 1-2 AE Kifisias
@@ -2513,7 +3714,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240413-pas-giannina-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240413
 DTEND;VALUE=DATE:20240414
 SUMMARY:ASTERAS | Grécka Super League | K4 | ✈️ | PAS Giannina 🇬
@@ -2522,7 +3723,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240413-pas-giannina-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240413T163000Z
 DTEND:20240413T181500Z
 SUMMARY:PAS Giannina 0-1 Asteras Tripolis
@@ -2530,7 +3731,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240420-asteras-tripolis-panetolikos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240420
 DTEND;VALUE=DATE:20240421
 SUMMARY:ASTERAS | Grécka Super League | K5 | 🏟️ | Panetolikos 🇬
@@ -2540,7 +3741,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240420-asteras-tripolis-panetolikos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240420T163000Z
 DTEND:20240420T181500Z
 SUMMARY:Asteras Tripolis 0-2 Panetolikos
@@ -2549,7 +3750,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240427-asteras-tripolis-ofi-heraklion-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240427
 DTEND;VALUE=DATE:20240428
 SUMMARY:ASTERAS | Grécka Super League | K6 | 🏟️ | OFI Heraklion 🇬
@@ -2559,7 +3760,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240427-asteras-tripolis-ofi-heraklion@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240427T170000Z
 DTEND:20240427T184500Z
 SUMMARY:Asteras Tripolis 1-1 OFI Heraklion
@@ -2568,7 +3769,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240511-atromitos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240511
 DTEND;VALUE=DATE:20240512
 SUMMARY:ASTERAS | Grécka Super League | K7 | ✈️ | Atromitos 🇬🇷
@@ -2577,7 +3778,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240511-atromitos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240511T170000Z
 DTEND:20240511T184500Z
 SUMMARY:Atromitos 0-1 Asteras Tripolis
@@ -2586,7 +3787,7 @@ LOCATION:Peristeri Stadium\, Peristeri
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240818-panathinaikos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240818
 DTEND;VALUE=DATE:20240819
 SUMMARY:ASTERAS | Grécka Super League | K1 | ✈️ | Panathinaikos 🇬
@@ -2596,7 +3797,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240818-panathinaikos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240818T170000Z
 DTEND:20240818T184500Z
 SUMMARY:Panathinaikos 0-1 Asteras Tripolis
@@ -2605,7 +3806,7 @@ LOCATION:Athens Olympic Stadium\, Marousi
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240825-asteras-tripolis-volos-nfc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240825
 DTEND;VALUE=DATE:20240826
 SUMMARY:ASTERAS | Grécka Super League | K2 | 🏟️ | Volos NFC 🇬🇷
@@ -2614,7 +3815,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240825-asteras-tripolis-volos-nfc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240825T160000Z
 DTEND:20240825T174500Z
 SUMMARY:Asteras Tripolis 0-1 Volos NFC
@@ -2623,7 +3824,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240831-aris-saloniki-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240831
 DTEND;VALUE=DATE:20240901
 SUMMARY:ASTERAS | Grécka Super League | K3 | ✈️ | Aris Saloniki 🇬
@@ -2632,7 +3833,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240831-aris-saloniki-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240831T170000Z
 DTEND:20240831T184500Z
 SUMMARY:Aris Saloniki 1-1 Asteras Tripolis
@@ -2640,7 +3841,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240914-asteras-tripolis-atromitos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240914
 DTEND;VALUE=DATE:20240915
 SUMMARY:ASTERAS | Grécka Super League | K4 | 🏟️ | Atromitos 🇬🇷
@@ -2649,7 +3850,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240914-asteras-tripolis-atromitos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240914T170000Z
 DTEND:20240914T184500Z
 SUMMARY:Asteras Tripolis 1-2 Atromitos
@@ -2658,7 +3859,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240921-panetolikos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240921
 DTEND;VALUE=DATE:20240922
 SUMMARY:ASTERAS | Grécka Super League | K5 | ✈️ | Panetolikos 🇬🇷
@@ -2667,7 +3868,7 @@ DESCRIPTION:Začiatok: 19:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240921-panetolikos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240921T173000Z
 DTEND:20240921T191500Z
 SUMMARY:Panetolikos 1-1 Asteras Tripolis
@@ -2676,7 +3877,7 @@ LOCATION:Panetolikos Stadium\, Agrinio municipality
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240928-asteras-tripolis-levadiakos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240928
 DTEND;VALUE=DATE:20240929
 SUMMARY:ASTERAS | Grécka Super League | K6 | 🏟️ | Levadiakos 🇬🇷
@@ -2685,7 +3886,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20240928-asteras-tripolis-levadiakos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240928T170000Z
 DTEND:20240928T184500Z
 SUMMARY:Asteras Tripolis 1-1 Levadiakos
@@ -2694,7 +3895,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20241006-gs-kallithea-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241006
 DTEND;VALUE=DATE:20241007
 SUMMARY:ASTERAS | Grécka Super League | K7 | ✈️ | GS Kallithea 🇬
@@ -2703,15 +3904,34 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20241006-gs-kallithea-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241006T140000Z
 DTEND:20241006T154500Z
 SUMMARY:GS Kallithea 1-3 Asteras Tripolis
 DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20241009-kavala-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241009
+DTEND;VALUE=DATE:20241010
+SUMMARY:ASTERAS | Grécky pohár | Qualifying rounds | ✈️ | Kavala 🇬
+ 🇷
+DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Anthi Karagianni Stadium\, Kavala
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20241009-kavala-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241009T120000Z
+DTEND:20241009T134500Z
+SUMMARY:Kavala 0-1 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Anthi Karagianni Stadium\, Kavala
+END:VEVENT
+BEGIN:VEVENT
 UID:superleaguegr-20241019-lamia-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241019
 DTEND;VALUE=DATE:20241020
 SUMMARY:ASTERAS | Grécka Super League | K8 | ✈️ | Lamia 🇬🇷
@@ -2719,7 +3939,7 @@ DESCRIPTION:Začiatok: 19:30 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20241019-lamia-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241019T173000Z
 DTEND:20241019T191500Z
 SUMMARY:Lamia 0-0 Asteras Tripolis
@@ -2727,7 +3947,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20241027-asteras-tripolis-olympiakos-piraeus-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241027
 DTEND;VALUE=DATE:20241028
 SUMMARY:ASTERAS | Grécka Super League | K9 | 🏟️ | Olympiakos Piraeus 
@@ -2737,7 +3957,7 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20241027-asteras-tripolis-olympiakos-piraeus@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241027T150000Z
 DTEND:20241027T164500Z
 SUMMARY:Asteras Tripolis 1-0 Olympiakos Piraeus
@@ -2745,8 +3965,27 @@ DESCRIPTION:Grécka Super League
 LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20241031-zakynthos-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241031
+DTEND;VALUE=DATE:20241101
+SUMMARY:ASTERAS | Grécky pohár | Osemfinále | ✈️ | Zakynthos 🇬
+ 🇷
+DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Zakynthos Municipal Stadium\, Zakynthos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20241031-zakynthos-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241031T130000Z
+DTEND:20241031T144500Z
+SUMMARY:Zakynthos 1-2 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Zakynthos Municipal Stadium\, Zakynthos
+END:VEVENT
+BEGIN:VEVENT
 UID:superleaguegr-20241104-asteras-tripolis-ofi-heraklion-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241104
 DTEND;VALUE=DATE:20241105
 SUMMARY:ASTERAS | Grécka Super League | K10 | 🏟️ | OFI Heraklion 🇬
@@ -2756,7 +3995,7 @@ DESCRIPTION:Začiatok: 16:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20241104-asteras-tripolis-ofi-heraklion@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241104T153000Z
 DTEND:20241104T171500Z
 SUMMARY:Asteras Tripolis 3-0 OFI Heraklion
@@ -2765,7 +4004,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20241109-aek-athen-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241109
 DTEND;VALUE=DATE:20241110
 SUMMARY:ASTERAS | Grécka Super League | K11 | ✈️ | AEK Athen 🇬🇷
@@ -2773,7 +4012,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20241109-aek-athen-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241109T180000Z
 DTEND:20241109T194500Z
 SUMMARY:AEK Athen 3-0 Asteras Tripolis
@@ -2781,7 +4020,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20241124-asteras-tripolis-paok-saloniki-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241124
 DTEND;VALUE=DATE:20241125
 SUMMARY:ASTERAS | Grécka Super League | K12 | 🏟️ | PAOK Saloniki 🇬
@@ -2791,7 +4030,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20241124-asteras-tripolis-paok-saloniki@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241124T173000Z
 DTEND:20241124T191500Z
 SUMMARY:Asteras Tripolis 1-2 PAOK Saloniki
@@ -2800,7 +4039,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20241201-panserraikos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241201
 DTEND;VALUE=DATE:20241202
 SUMMARY:ASTERAS | Grécka Super League | K13 | ✈️ | Panserraikos 🇬
@@ -2809,15 +4048,34 @@ DESCRIPTION:Začiatok: 14:30 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20241201-panserraikos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241201T133000Z
 DTEND:20241201T151500Z
 SUMMARY:Panserraikos 2-1 Asteras Tripolis
 DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20241205-asteras-tripolis-zakynthos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241205
+DTEND;VALUE=DATE:20241206
+SUMMARY:ASTERAS | Grécky pohár | Osemfinále | 🏟️ | Zakynthos 🇬
+ 🇷
+DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20241205-asteras-tripolis-zakynthos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241205T173000Z
+DTEND:20241205T191500Z
+SUMMARY:Asteras Tripolis 5-1 Zakynthos
+DESCRIPTION:Grécky pohár
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
 UID:superleaguegr-20241208-asteras-tripolis-panathinaikos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241208
 DTEND;VALUE=DATE:20241209
 SUMMARY:ASTERAS | Grécka Super League | K14 | 🏟️ | Panathinaikos 🇬
@@ -2827,7 +4085,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20241208-asteras-tripolis-panathinaikos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241208T170000Z
 DTEND:20241208T184500Z
 SUMMARY:Asteras Tripolis 0-1 Panathinaikos
@@ -2836,7 +4094,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20241214-volos-nfc-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241214
 DTEND;VALUE=DATE:20241215
 SUMMARY:ASTERAS | Grécka Super League | K15 | ✈️ | Volos NFC 🇬🇷
@@ -2844,15 +4102,34 @@ DESCRIPTION:Začiatok: 19:30 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20241214-volos-nfc-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241214T183000Z
 DTEND:20241214T201500Z
 SUMMARY:Volos NFC 2-1 Asteras Tripolis
 DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20241218-panionios-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241218
+DTEND;VALUE=DATE:20241219
+SUMMARY:ASTERAS | Grécky pohár | Štvrťfinále | ✈️ | Panionios 🇬
+ 🇷
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Grigoris Lamprakis Stadium\, Kallithea
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20241218-panionios-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241218T170000Z
+DTEND:20241218T184500Z
+SUMMARY:Panionios 0-2 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Grigoris Lamprakis Stadium\, Kallithea
+END:VEVENT
+BEGIN:VEVENT
 UID:superleaguegr-20241223-asteras-tripolis-aris-saloniki-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241223
 DTEND;VALUE=DATE:20241224
 SUMMARY:ASTERAS | Grécka Super League | K16 | 🏟️ | Aris Saloniki 🇬
@@ -2862,7 +4139,7 @@ DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20241223-asteras-tripolis-aris-saloniki@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241223T130000Z
 DTEND:20241223T144500Z
 SUMMARY:Asteras Tripolis 2-1 Aris Saloniki
@@ -2871,7 +4148,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250105-atromitos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250105
 DTEND;VALUE=DATE:20250106
 SUMMARY:ASTERAS | Grécka Super League | K17 | ✈️ | Atromitos 🇬🇷
@@ -2880,7 +4157,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250105-atromitos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250105T173000Z
 DTEND:20250105T191500Z
 SUMMARY:Atromitos 0-1 Asteras Tripolis
@@ -2888,8 +4165,27 @@ DESCRIPTION:Grécka Super League
 LOCATION:Peristeri Stadium\, Peristeri
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20250108-asteras-tripolis-panionios-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250108
+DTEND;VALUE=DATE:20250109
+SUMMARY:ASTERAS | Grécky pohár | Štvrťfinále | 🏟️ | Panionios 
+ 🇬🇷
+DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20250108-asteras-tripolis-panionios@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250108T160000Z
+DTEND:20250108T174500Z
+SUMMARY:Asteras Tripolis 2-0 Panionios
+DESCRIPTION:Grécky pohár
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
 UID:superleaguegr-20250113-asteras-tripolis-panetolikos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250113
 DTEND;VALUE=DATE:20250114
 SUMMARY:ASTERAS | Grécka Super League | K18 | 🏟️ | Panetolikos 🇬
@@ -2899,7 +4195,7 @@ DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250113-asteras-tripolis-panetolikos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250113T160000Z
 DTEND:20250113T174500Z
 SUMMARY:Asteras Tripolis 2-0 Panetolikos
@@ -2908,7 +4204,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250119-levadiakos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250119
 DTEND;VALUE=DATE:20250120
 SUMMARY:ASTERAS | Grécka Super League | K19 | ✈️ | Levadiakos 🇬🇷
@@ -2917,7 +4213,7 @@ DESCRIPTION:Začiatok: 15:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250119-levadiakos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250119T143000Z
 DTEND:20250119T161500Z
 SUMMARY:Levadiakos 1-2 Asteras Tripolis
@@ -2926,7 +4222,7 @@ LOCATION:Levadia Municipal Stadium\, Livadeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250125-asteras-tripolis-gs-kallithea-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250125
 DTEND;VALUE=DATE:20250126
 SUMMARY:ASTERAS | Grécka Super League | K20 | 🏟️ | GS Kallithea 🇬
@@ -2936,7 +4232,7 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250125-asteras-tripolis-gs-kallithea@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250125T150000Z
 DTEND:20250125T164500Z
 SUMMARY:Asteras Tripolis 1-0 GS Kallithea
@@ -2945,7 +4241,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250203-asteras-tripolis-lamia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250203
 DTEND;VALUE=DATE:20250204
 SUMMARY:ASTERAS | Grécka Super League | K21 | 🏟️ | Lamia 🇬🇷
@@ -2954,7 +4250,7 @@ DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250203-asteras-tripolis-lamia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250203T160000Z
 DTEND:20250203T174500Z
 SUMMARY:Asteras Tripolis 1-0 Lamia
@@ -2963,7 +4259,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250209-olympiakos-piraeus-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250209
 DTEND;VALUE=DATE:20250210
 SUMMARY:ASTERAS | Grécka Super League | K22 | ✈️ | Olympiakos Piraeus 
@@ -2972,7 +4268,7 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250209-olympiakos-piraeus-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250209T150000Z
 DTEND:20250209T164500Z
 SUMMARY:Olympiakos Piraeus 1-1 Asteras Tripolis
@@ -2980,7 +4276,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250215-ofi-heraklion-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250215
 DTEND;VALUE=DATE:20250216
 SUMMARY:ASTERAS | Grécka Super League | K23 | ✈️ | OFI Heraklion 🇬
@@ -2989,7 +4285,7 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250215-ofi-heraklion-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250215T150000Z
 DTEND:20250215T164500Z
 SUMMARY:OFI Heraklion 2-1 Asteras Tripolis
@@ -2997,7 +4293,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250223-asteras-tripolis-aek-athen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250223
 DTEND;VALUE=DATE:20250224
 SUMMARY:ASTERAS | Grécka Super League | K24 | 🏟️ | AEK Athen 🇬🇷
@@ -3006,7 +4302,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250223-asteras-tripolis-aek-athen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250223T173000Z
 DTEND:20250223T191500Z
 SUMMARY:Asteras Tripolis 0-3 AEK Athen
@@ -3014,8 +4310,26 @@ DESCRIPTION:Grécka Super League
 LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20250226-asteras-tripolis-ofi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250226
+DTEND;VALUE=DATE:20250227
+SUMMARY:ASTERAS | Grécky pohár | Semifinále | 🏟️ | OFI 🇬🇷
+DESCRIPTION:Začiatok: 15:30 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20250226-asteras-tripolis-ofi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250226T143000Z
+DTEND:20250226T161500Z
+SUMMARY:Asteras Tripolis 0-1 OFI
+DESCRIPTION:Grécky pohár
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
 UID:superleaguegr-20250302-paok-saloniki-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250302
 DTEND;VALUE=DATE:20250303
 SUMMARY:ASTERAS | Grécka Super League | K25 | ✈️ | PAOK Saloniki 🇬
@@ -3024,7 +4338,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250302-paok-saloniki-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250302T173000Z
 DTEND:20250302T191500Z
 SUMMARY:PAOK Saloniki 2-0 Asteras Tripolis
@@ -3032,7 +4346,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250309-asteras-tripolis-panserraikos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250309
 DTEND;VALUE=DATE:20250310
 SUMMARY:ASTERAS | Grécka Super League | K26 | 🏟️ | Panserraikos 🇬
@@ -3042,7 +4356,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250309-asteras-tripolis-panserraikos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250309T170000Z
 DTEND:20250309T184500Z
 SUMMARY:Asteras Tripolis 1-2 Panserraikos
@@ -3051,7 +4365,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250329-asteras-tripolis-aris-saloniki-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250329
 DTEND;VALUE=DATE:20250330
 SUMMARY:ASTERAS | Grécka Super League | K1 | 🏟️ | Aris Saloniki 🇬
@@ -3061,7 +4375,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250329-asteras-tripolis-aris-saloniki@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250329T173000Z
 DTEND:20250329T191500Z
 SUMMARY:Asteras Tripolis 0-2 Aris Saloniki
@@ -3069,8 +4383,26 @@ DESCRIPTION:Grécka Super League
 LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20250402-ofi-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250402
+DTEND;VALUE=DATE:20250403
+SUMMARY:ASTERAS | Grécky pohár | Semifinále | ✈️ | OFI 🇬🇷
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Theodoros Vardinogiannis Stadium\, Heraklion
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20250402-ofi-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250402T140000Z
+DTEND:20250402T154500Z
+SUMMARY:OFI 1-1 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Theodoros Vardinogiannis Stadium\, Heraklion
+END:VEVENT
+BEGIN:VEVENT
 UID:superleaguegr-20250407-atromitos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250407
 DTEND;VALUE=DATE:20250408
 SUMMARY:ASTERAS | Grécka Super League | K2 | ✈️ | Atromitos 🇬🇷
@@ -3079,7 +4411,7 @@ DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250407-atromitos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250407T150000Z
 DTEND:20250407T164500Z
 SUMMARY:Atromitos 0-1 Asteras Tripolis
@@ -3088,7 +4420,7 @@ LOCATION:Peristeri Stadium\, Peristeri
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250413-asteras-tripolis-ofi-heraklion-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250413
 DTEND;VALUE=DATE:20250414
 SUMMARY:ASTERAS | Grécka Super League | K3 | 🏟️ | OFI Heraklion 🇬
@@ -3098,7 +4430,7 @@ DESCRIPTION:Začiatok: 15:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250413-asteras-tripolis-ofi-heraklion@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250413T133000Z
 DTEND:20250413T151500Z
 SUMMARY:Asteras Tripolis 2-1 OFI Heraklion
@@ -3107,7 +4439,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250426-ofi-heraklion-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250426
 DTEND;VALUE=DATE:20250427
 SUMMARY:ASTERAS | Grécka Super League | K4 | ✈️ | OFI Heraklion 🇬
@@ -3116,7 +4448,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250426-ofi-heraklion-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250426T170000Z
 DTEND:20250426T184500Z
 SUMMARY:OFI Heraklion 0-2 Asteras Tripolis
@@ -3124,7 +4456,7 @@ DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250503-asteras-tripolis-atromitos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250503
 DTEND;VALUE=DATE:20250504
 SUMMARY:ASTERAS | Grécka Super League | K5 | 🏟️ | Atromitos 🇬🇷
@@ -3133,7 +4465,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250503-asteras-tripolis-atromitos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250503T170000Z
 DTEND:20250503T184500Z
 SUMMARY:Asteras Tripolis 1-4 Atromitos
@@ -3142,7 +4474,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250510-aris-saloniki-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250510
 DTEND;VALUE=DATE:20250511
 SUMMARY:ASTERAS | Grécka Super League | K6 | ✈️ | Aris Saloniki 🇬
@@ -3151,15 +4483,105 @@ DESCRIPTION:Začiatok: 17:30 (Europe/Madrid) · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20250510-aris-saloniki-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250510T153000Z
 DTEND:20250510T171500Z
 SUMMARY:Aris Saloniki 4-2 Asteras Tripolis
 DESCRIPTION:Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
+UID:greekcup-20250917-a-e-kifisia-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:ASTERAS | Grécky pohár | K1 | ✈️ | A.E. Kifisia 🇬🇷
+DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Zirineio Stadium\, Kifissia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20250917-a-e-kifisia-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250917T120000Z
+DTEND:20250917T134500Z
+SUMMARY:A.E. Kifisia 1-1 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Zirineio Stadium\, Kifissia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20250924-asteras-tripolis-olympiacos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250924
+DTEND;VALUE=DATE:20250925
+SUMMARY:ASTERAS | Grécky pohár | K2 | 🏟️ | Olympiacos 🇬🇷
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20250924-asteras-tripolis-olympiacos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250924T140000Z
+DTEND:20250924T154500Z
+SUMMARY:Asteras Tripolis 1-2 Olympiacos
+DESCRIPTION:Grécky pohár
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20251029-levadiakos-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:ASTERAS | Grécky pohár | K3 | ✈️ | Levadiakos 🇬🇷
+DESCRIPTION:Začiatok: 17:30 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Levadia Municipal Stadium\, Livadeia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20251029-levadiakos-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251029T163000Z
+DTEND:20251029T181500Z
+SUMMARY:Levadiakos 1-0 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Levadia Municipal Stadium\, Livadeia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20251203-asteras-tripolis-ilioupoli-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251203
+DTEND;VALUE=DATE:20251204
+SUMMARY:ASTERAS | Grécky pohár | K4 | 🏟️ | Ilioupoli 🇬🇷
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20251203-asteras-tripolis-ilioupoli@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251203T150000Z
+DTEND:20251203T164500Z
+SUMMARY:Asteras Tripolis 5-0 Ilioupoli
+DESCRIPTION:Grécky pohár
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20260107-ofi-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260107
+DTEND;VALUE=DATE:20260108
+SUMMARY:ASTERAS | Grécky pohár | Play-off | ✈️ | OFI 🇬🇷
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Grécky pohár\nŠtadión: 
+ Pankritio Stadium\, Heraklion
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20260107-ofi-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260107T150000Z
+DTEND:20260107T164500Z
+SUMMARY:OFI 2-0 Asteras Tripolis
+DESCRIPTION:Grécky pohár
+LOCATION:Pankritio Stadium\, Heraklion
+END:VEVENT
+BEGIN:VEVENT
 UID:greekcup-20260818-levadiakos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260818
 DTEND;VALUE=DATE:20260819
 SUMMARY:ASTERAS | Grécky pohár | Druhé kvalifikačné kolo | ✈️ | Le
@@ -3169,7 +4591,7 @@ DESCRIPTION:Začiatok: 20:00 (Europe/Madrid) · Grécky pohár\nŠtadión:
 END:VEVENT
 BEGIN:VEVENT
 UID:greekcup-20260818-levadiakos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260818T180000Z
 DTEND:20260818T194500Z
 SUMMARY:Levadiakos 0-3 Asteras Tripolis
@@ -3178,7 +4600,7 @@ LOCATION:Levadia Municipal Stadium\, Livadeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260823-panetolikos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:ASTERAS | Grécka Super League | K1 | ✈️ | Panetolikos 🇬🇷
@@ -3187,7 +4609,7 @@ DESCRIPTION:Začiatok: 20:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260823-panetolikos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260823T183000Z
 DTEND:20260823T201500Z
 SUMMARY:Panetolikos 3-1 Asteras Tripolis
@@ -3196,7 +4618,7 @@ LOCATION:Panetolikos Stadium\, Agrinio municipality
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260830-asteras-tripolis-olympiacos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:ASTERAS | Grécka Super League | K2 | 🏟️ | Olympiacos 🇬🇷
@@ -3205,7 +4627,7 @@ DESCRIPTION:Začiatok: 20:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260830-asteras-tripolis-olympiacos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260830T180000Z
 DTEND:20260830T194500Z
 SUMMARY:Asteras Tripolis 0-1 Olympiacos
@@ -3214,7 +4636,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260907-asteras-tripolis-iraklis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:ASTERAS | Grécka Super League | K3 | 🏟️ | Iraklis 🇬🇷
@@ -3223,7 +4645,7 @@ DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260907-asteras-tripolis-iraklis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260907T150000Z
 DTEND:20260907T164500Z
 SUMMARY:Asteras Tripolis 0-2 Iraklis
@@ -3232,7 +4654,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:greekcup-20260910-asteras-tripolis-aris-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20260911
 SUMMARY:ASTERAS | Grécky pohár | Ligová fáza | 🏟️ | Aris 🇬🇷
@@ -3241,7 +4663,7 @@ DESCRIPTION:Začiatok: 16:45 (Europe/Madrid) · Grécky pohár\nŠtadión:
 END:VEVENT
 BEGIN:VEVENT
 UID:greekcup-20260910-asteras-tripolis-aris@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260910T144500Z
 DTEND:20260910T163000Z
 SUMMARY:Asteras Tripolis 1-1 Aris
@@ -3250,7 +4672,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260913-asteras-tripolis-aek-athens-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:ASTERAS | Grécka Super League | K4 | 🏟️ | AEK Athens 🇬🇷
@@ -3259,7 +4681,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260913-asteras-tripolis-aek-athens@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260913T160000Z
 DTEND:20260913T174500Z
 SUMMARY:Asteras Tripolis 1-1 AEK Athens
@@ -3268,7 +4690,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:greekcup-20260916-niki-volos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:ASTERAS | Grécky pohár | Ligová fáza | ✈️ | Niki Volos 🇬
@@ -3278,7 +4700,7 @@ DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Grécky pohár\nŠtadión:
 END:VEVENT
 BEGIN:VEVENT
 UID:greekcup-20260916-niki-volos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260916T120000Z
 DTEND:20260916T134500Z
 SUMMARY:Niki Volos 0-3 Asteras Tripolis
@@ -3287,7 +4709,7 @@ LOCATION:Pantelis Magoulas Stadium\, Volos
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260920-ofi-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:ASTERAS | Grécka Super League | K5 | ✈️ | OFI 🇬🇷
@@ -3296,7 +4718,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260920-ofi-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260920T160000Z
 DTEND:20260920T174500Z
 SUMMARY:OFI 2-2 Asteras Tripolis
@@ -3305,7 +4727,7 @@ LOCATION:Pankritio Stadium\, Heraklion
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261010-asteras-tripolis-atromitos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:ASTERAS | Grécka Super League | K6 | 🏟️ | Atromitos 🇬🇷
@@ -3314,7 +4736,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261010-asteras-tripolis-atromitos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261010T163000Z
 DTEND:20261010T181500Z
 SUMMARY:Asteras Tripolis 2-1 Atromitos
@@ -3323,7 +4745,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261018-panathinaikos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:ASTERAS | Grécka Super League | K7 | ✈️ | Panathinaikos 🇬
@@ -3333,7 +4755,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261018-panathinaikos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261018T160000Z
 DTEND:20261018T174500Z
 SUMMARY:Panathinaikos 5-1 Asteras Tripolis
@@ -3342,7 +4764,7 @@ LOCATION:Athens Olympic Stadium\, Marousi
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261024-asteras-tripolis-levadiakos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:ASTERAS | Grécka Super League | K8 | 🏟️ | Levadiakos 🇬🇷
@@ -3351,7 +4773,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261024-asteras-tripolis-levadiakos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261024T163000Z
 DTEND:20261024T181500Z
 SUMMARY:Asteras Tripolis 0-0 Levadiakos
@@ -3360,7 +4782,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:greekcup-20261027-asteras-tripolis-a-e-kifisia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:ASTERAS | Grécky pohár | Ligová fáza | 🏟️ | A.E. Kifisia 
@@ -3370,7 +4792,7 @@ DESCRIPTION:Začiatok: 16:30 (Europe/Madrid) · Grécky pohár\nŠtadión:
 END:VEVENT
 BEGIN:VEVENT
 UID:greekcup-20261027-asteras-tripolis-a-e-kifisia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261027T153000Z
 DTEND:20261027T171500Z
 SUMMARY:Asteras Tripolis 0-2 A.E. Kifisia
@@ -3379,7 +4801,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261101-paok-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:ASTERAS | Grécka Super League | K9 | ✈️ | PAOK 🇬🇷
@@ -3388,7 +4810,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261101-paok-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261101T170000Z
 DTEND:20261101T184500Z
 SUMMARY:PAOK 2-1 Asteras Tripolis
@@ -3397,7 +4819,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261108-asteras-tripolis-kalamata-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:ASTERAS | Grécka Super League | K10 | 🏟️ | Kalamata 🇬🇷
@@ -3406,7 +4828,7 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261108-asteras-tripolis-kalamata@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261108T150000Z
 DTEND:20261108T164500Z
 SUMMARY:Asteras Tripolis 1-1 Kalamata
@@ -3415,7 +4837,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261123-asteras-tripolis-aris-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:ASTERAS | Grécka Super League | K11 | 🏟️ | Aris 🇬🇷
@@ -3424,7 +4846,7 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261123-asteras-tripolis-aris@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261123T150000Z
 DTEND:20261123T164500Z
 SUMMARY:Asteras Tripolis 0-1 Aris
@@ -3433,7 +4855,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261128-volos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:ASTERAS | Grécka Super League | K12 | ✈️ | Volos 🇬🇷
@@ -3442,7 +4864,7 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261128-volos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Volos 0-0 Asteras Tripolis
@@ -3451,7 +4873,7 @@ LOCATION:Panthessaliko Stadium\, Volos
 END:VEVENT
 BEGIN:VEVENT
 UID:greekcup-20261202-aek-athens-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:ASTERAS | Grécky pohár | Ligová fáza | ✈️ | AEK Athens 🇬
@@ -3461,7 +4883,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Grécky pohár\nŠtadión:
 END:VEVENT
 BEGIN:VEVENT
 UID:greekcup-20261202-aek-athens-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261202T170000Z
 DTEND:20261202T184500Z
 SUMMARY:AEK Athens 1-0 Asteras Tripolis
@@ -3470,7 +4892,7 @@ LOCATION:Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261206-asteras-tripolis-a-e-kifisia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:ASTERAS | Grécka Super League | K13 | 🏟️ | A.E. Kifisia 🇬
@@ -3480,7 +4902,7 @@ DESCRIPTION:Začiatok: 15:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261206-asteras-tripolis-a-e-kifisia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261206T140000Z
 DTEND:20261206T154500Z
 SUMMARY:Asteras Tripolis 1-4 A.E. Kifisia
@@ -3489,7 +4911,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261212-levadiakos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:ASTERAS | Grécka Super League | K14 | ✈️ | Levadiakos 🇬🇷
@@ -3498,7 +4920,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261212-levadiakos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261212T173000Z
 DTEND:20261212T191500Z
 SUMMARY:Levadiakos 1-1 Asteras Tripolis
@@ -3507,7 +4929,7 @@ LOCATION:Levadia Municipal Stadium\, Livadeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261219-asteras-tripolis-paok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:ASTERAS | Grécka Super League | K15 | 🏟️ | PAOK 🇬🇷
@@ -3516,7 +4938,7 @@ DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261219-asteras-tripolis-paok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261219T173000Z
 DTEND:20261219T191500Z
 SUMMARY:Asteras Tripolis - PAOK
@@ -3525,7 +4947,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270110-asteras-tripolis-panathinaikos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:ASTERAS | Grécka Super League | K16 | 🏟️ | Panathinaikos 🇬
@@ -3535,7 +4957,7 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Grécka Super League\nŠtad
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270110-asteras-tripolis-panathinaikos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270110T150000Z
 DTEND:20270110T164500Z
 SUMMARY:Asteras Tripolis - Panathinaikos
@@ -3544,7 +4966,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270116-a-e-kifisia-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:ASTERAS | Grécka Super League | K17 | ✈️ | A.E. Kifisia 🇬
@@ -3553,7 +4975,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270116-a-e-kifisia-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:A.E. Kifisia - Asteras Tripolis · TBD
@@ -3563,7 +4985,7 @@ LOCATION:Leoforos Alexandras Stadium\, Ampelokipoi
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270123-kalamata-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:ASTERAS | Grécka Super League | K18 | ✈️ | Kalamata 🇬🇷
@@ -3571,7 +4993,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270123-kalamata-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Kalamata - Asteras Tripolis · TBD
@@ -3581,7 +5003,7 @@ LOCATION:Grigoris Lamprakis Stadium\, Kallithea
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270130-iraklis-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:ASTERAS | Grécka Super League | K19 | ✈️ | Iraklis 🇬🇷
@@ -3589,7 +5011,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270130-iraklis-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Iraklis - Asteras Tripolis · TBD
@@ -3599,7 +5021,7 @@ LOCATION:Serres Municipal Stadium\, Serres
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270206-olympiacos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:ASTERAS | Grécka Super League | K20 | ✈️ | Olympiacos 🇬🇷
@@ -3607,7 +5029,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270206-olympiacos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Olympiacos - Asteras Tripolis · TBD
@@ -3617,7 +5039,7 @@ LOCATION:Karaiskakis Stadium\, Piraeus
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270213-asteras-tripolis-panetolikos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:ASTERAS | Grécka Super League | K21 | 🏟️ | Panetolikos 🇬
@@ -3626,7 +5048,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270213-asteras-tripolis-panetolikos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Asteras Tripolis - Panetolikos · TBD
@@ -3636,7 +5058,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270220-aek-athens-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:ASTERAS | Grécka Super League | K22 | ✈️ | AEK Athens 🇬🇷
@@ -3644,7 +5066,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270220-aek-athens-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:AEK Athens - Asteras Tripolis · TBD
@@ -3654,7 +5076,7 @@ LOCATION:Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270227-asteras-tripolis-ofi-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:ASTERAS | Grécka Super League | K23 | 🏟️ | OFI 🇬🇷
@@ -3662,7 +5084,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270227-asteras-tripolis-ofi@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Asteras Tripolis - OFI · TBD
@@ -3672,7 +5094,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270306-aris-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:ASTERAS | Grécka Super League | K24 | ✈️ | Aris 🇬🇷
@@ -3680,7 +5102,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270306-aris-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Aris - Asteras Tripolis · TBD
@@ -3690,7 +5112,7 @@ LOCATION:Kleanthis Vikelidis Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270313-asteras-tripolis-volos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:ASTERAS | Grécka Super League | K25 | 🏟️ | Volos 🇬🇷
@@ -3698,7 +5120,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270313-asteras-tripolis-volos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Asteras Tripolis - Volos · TBD
@@ -3708,7 +5130,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270320-atromitos-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:ASTERAS | Grécka Super League | K26 | ✈️ | Atromitos 🇬🇷
@@ -3716,7 +5138,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Grécka Super League
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270320-atromitos-asteras-tripolis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Atromitos - Asteras Tripolis · TBD

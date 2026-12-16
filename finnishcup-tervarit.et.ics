@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tervarit · Soome karikas
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220226-fc-santa-claus-tervarit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220226
+DTEND;VALUE=DATE:20220227
+SUMMARY:TERVARIT | Soome karikas | Esimene ring - Grup 9 | ✈️ | FC Sant
+ a Claus 🇫🇮
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  Ounashalli\, Rovaniemi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220226-fc-santa-claus-tervarit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220226T150000Z
+DTEND:20220226T164500Z
+SUMMARY:FC Santa Claus 2-6 Tervarit
+DESCRIPTION:Soome karikas
+LOCATION:Ounashalli\, Rovaniemi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230426-tervarit-vaasan-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230426
+DTEND;VALUE=DATE:20230427
+SUMMARY:TERVARIT | Soome karikas | 3. ring - Grup 4 | 🏟️ | Vaasan Pall
+ oseura 🇫🇮
+DESCRIPTION:Soome karikas\nStaadion: Heinäpään Palloiluhalli\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230426-tervarit-vaasan-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230426
+DTEND;VALUE=DATE:20230427
+SUMMARY:Tervarit 0-2 Vaasan Palloseura
+DESCRIPTION:Soome karikas
+LOCATION:Heinäpään Palloiluhalli\, Oulu
+END:VEVENT
+END:VCALENDAR

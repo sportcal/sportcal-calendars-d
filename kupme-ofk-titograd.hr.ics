@@ -1,0 +1,103 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OFK Titograd · Kup Crna Gora
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupme-20181003-petrovac-ofk-titograd-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181003
+DTEND;VALUE=DATE:20181004
+SUMMARY:OFK TITOGRAD | Kup Crna Gora | First legs | ✈️ | Petrovac 🇲
+ 🇪
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Kup Crna Gora\nStadion: Stad
+ ion pod Malim brdom\, Petrovac
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20181003-petrovac-ofk-titograd@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181003T130000Z
+DTEND:20181003T144500Z
+SUMMARY:Petrovac 0-1 OFK Titograd
+DESCRIPTION:Kup Crna Gora
+LOCATION:Stadion pod Malim brdom\, Petrovac
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20181024-ofk-titograd-petrovac-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181024
+DTEND;VALUE=DATE:20181025
+SUMMARY:OFK TITOGRAD | Kup Crna Gora | Second legs | 🏟️ | Petrovac 
+ 🇲🇪
+DESCRIPTION:Početak: 13:30 (Europe/Madrid) · Kup Crna Gora\nStadion: Mlad
+ ost Stadium\, Podgorica
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20181024-ofk-titograd-petrovac@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181024T113000Z
+DTEND:20181024T131500Z
+SUMMARY:OFK Titograd 0-1 Petrovac
+DESCRIPTION:Kup Crna Gora
+LOCATION:Mladost Stadium\, Podgorica
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20201021-iskra-ofk-titograd-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201021
+DTEND;VALUE=DATE:20201022
+SUMMARY:OFK TITOGRAD | Kup Crna Gora | Prvo kolo | ✈️ | Iskra 🇲🇪
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Kup Crna Gora\nStadion: Bra
+ ća Velašević Stadium\, Danilovgrad
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20201021-iskra-ofk-titograd@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201021T160000Z
+DTEND:20201021T174500Z
+SUMMARY:Iskra 3-0 OFK Titograd
+DESCRIPTION:Kup Crna Gora
+LOCATION:Braća Velašević Stadium\, Danilovgrad
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20211027-ofk-titograd-jedinstvo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211027
+DTEND;VALUE=DATE:20211028
+SUMMARY:OFK TITOGRAD | Kup Crna Gora | Prvo kolo | 🏟️ | Jedinstvo 🇲
+ 🇪
+DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Kup Crna Gora\nStadion: Mlad
+ ost Stadium\, Podgorica
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20211027-ofk-titograd-jedinstvo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211027T120000Z
+DTEND:20211027T134500Z
+SUMMARY:OFK Titograd 1-0 Jedinstvo
+DESCRIPTION:Kup Crna Gora
+LOCATION:Mladost Stadium\, Podgorica
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20211124-ofk-titograd-decic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211124
+DTEND;VALUE=DATE:20211125
+SUMMARY:OFK TITOGRAD | Kup Crna Gora | Četvrtfinala | 🏟️ | Dečić 
+ 🇲🇪
+DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Kup Crna Gora\nStadion: Mlad
+ ost Stadium\, Podgorica
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20211124-ofk-titograd-decic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211124T130000Z
+DTEND:20211124T144500Z
+SUMMARY:OFK Titograd 0-2 Dečić
+DESCRIPTION:Kup Crna Gora
+LOCATION:Mladost Stadium\, Podgorica
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Menemenspor · Corn na Tuirce
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20201104-menemenspor-24erzincanspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201104
+DTEND;VALUE=DATE:20201105
+SUMMARY:MENEMENSPOR | Corn na Tuirce | Tríú babhta | 🏟️ | 24Erzincan
+ spor 🇹🇷
+DESCRIPTION:Tús an chluiche: 11:00 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Menemen İlçe\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201104-menemenspor-24erzincanspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201104T100000Z
+DTEND:20201104T114500Z
+SUMMARY:Menemenspor 1-1 24Erzincanspor
+DESCRIPTION:Corn na Tuirce\n24Erzincanspor won 9–8 on penalties.
+LOCATION:Menemen İlçe\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211027-menemenspor-kars-yaka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211027
+DTEND;VALUE=DATE:20211028
+SUMMARY:MENEMENSPOR | Corn na Tuirce | Tríú babhta | 🏟️ | Karşıyak
+ a 🇹🇷
+DESCRIPTION:Tús an chluiche: 13:00 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Yeni Buca\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211027-menemenspor-kars-yaka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211027T110000Z
+DTEND:20211027T124500Z
+SUMMARY:Menemenspor 1-0 Karşıyaka
+DESCRIPTION:Corn na Tuirce
+LOCATION:Yeni Buca\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211202-menemenspor-hekimoglu-trabzon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211202
+DTEND;VALUE=DATE:20211203
+SUMMARY:MENEMENSPOR | Corn na Tuirce | Ceathrú babhta | 🏟️ | Hekimoğ
+ lu Trabzon 🇹🇷
+DESCRIPTION:Tús an chluiche: 12:00 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Menemen İlçe\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211202-menemenspor-hekimoglu-trabzon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211202T110000Z
+DTEND:20211202T124500Z
+SUMMARY:Menemenspor 3-0 Hekimoğlu Trabzon
+DESCRIPTION:Corn na Tuirce
+LOCATION:Menemen İlçe\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211228-hatayspor-menemenspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211228
+DTEND;VALUE=DATE:20211229
+SUMMARY:MENEMENSPOR | Corn na Tuirce | Cúigiú babhta | ✈️ | Hatayspor
+  🇹🇷
+DESCRIPTION:Tús an chluiche: 13:00 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: Yeni Hatay\, Hatay
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211228-hatayspor-menemenspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211228T120000Z
+DTEND:20211228T134500Z
+SUMMARY:Hatayspor 1-0 Menemenspor
+DESCRIPTION:Corn na Tuirce
+LOCATION:Yeni Hatay\, Hatay
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20220929-menemenspor-bigaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220929
+DTEND;VALUE=DATE:20220930
+SUMMARY:MENEMENSPOR | Corn na Tuirce | Dara babhta | 🏟️ | Bigaspor 
+ 🇹🇷
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: -\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20220929-menemenspor-bigaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220929T140000Z
+DTEND:20220929T154500Z
+SUMMARY:Menemenspor 3-2 Bigaspor
+DESCRIPTION:Corn na Tuirce
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221020-menemenspor-bulvarspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221020
+DTEND;VALUE=DATE:20221021
+SUMMARY:MENEMENSPOR | Corn na Tuirce | Tríú babhta | 🏟️ | Bulvarspor
+  🇹🇷
+DESCRIPTION:Tús an chluiche: 13:00 (Europe/Madrid) · Corn na Tuirce\nStai
+ d: -\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221020-menemenspor-bulvarspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221020T110000Z
+DTEND:20221020T124500Z
+SUMMARY:Menemenspor 0-1 Bulvarspor
+DESCRIPTION:Corn na Tuirce
+LOCATION:-\, -
+END:VEVENT
+END:VCALENDAR

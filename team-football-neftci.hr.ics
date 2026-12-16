@@ -7,8 +7,437 @@ X-WR-CALNAME:Neftçi · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Azerbaijan Cup\, Premier League.
 X-SPORTCAL-COMBINED:azerbaijancup,premierleagueaz
 BEGIN:VEVENT
+UID:azerbaijancup-20210202-neftci-zira-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210202
+DTEND;VALUE=DATE:20210203
+SUMMARY:NEFTÇI | Kup Azerbajdžan | Četvrtfinala | 🏟️ | Zira 🇦
+ 🇿
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Kup Azerbajdžan\nStadion: E
+ ighth Kilometer District Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20210202-neftci-zira@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210202T140000Z
+DTEND:20210202T154500Z
+SUMMARY:Neftçi 0-1 Zira
+DESCRIPTION:Kup Azerbajdžan
+LOCATION:Eighth Kilometer District Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20210207-zira-neftci-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210207
+DTEND;VALUE=DATE:20210208
+SUMMARY:NEFTÇI | Kup Azerbajdžan | Četvrtfinala | ✈️ | Zira 🇦🇿
+DESCRIPTION:Početak: 14:30 (Europe/Madrid) · Kup Azerbajdžan\nStadion: Z
+ ira Olympic Sport Complex Stadium\, Zirə
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20210207-zira-neftci@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210207T133000Z
+DTEND:20210207T151500Z
+SUMMARY:Zira 0-0 Neftçi
+DESCRIPTION:Kup Azerbajdžan
+LOCATION:Zira Olympic Sport Complex Stadium\, Zirə
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20220201-neftci-sabah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220201
+DTEND;VALUE=DATE:20220202
+SUMMARY:NEFTÇI | Kup Azerbajdžan | Četvrtfinala | 🏟️ | Sabah 🇦
+ 🇿
+DESCRIPTION:Početak: 16:45 (Europe/Madrid) · Kup Azerbajdžan\nStadion: E
+ ighth Kilometer District Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20220201-neftci-sabah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220201T154500Z
+DTEND:20220201T173000Z
+SUMMARY:Neftçi 1-1 Sabah
+DESCRIPTION:Kup Azerbajdžan
+LOCATION:Eighth Kilometer District Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20220212-sabah-neftci-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220212
+DTEND;VALUE=DATE:20220213
+SUMMARY:NEFTÇI | Kup Azerbajdžan | Četvrtfinala | ✈️ | Sabah 🇦
+ 🇿
+DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Kup Azerbajdžan\nStadion: B
+ ank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20220212-sabah-neftci@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220212T120000Z
+DTEND:20220212T134500Z
+SUMMARY:Sabah 1-3 Neftçi
+DESCRIPTION:Kup Azerbajdžan
+LOCATION:Bank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20220420-zira-neftci-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220420
+DTEND;VALUE=DATE:20220421
+SUMMARY:NEFTÇI | Kup Azerbajdžan | Semi–finals | ✈️ | Zira 🇦🇿
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Kup Azerbajdžan\nStadion: Z
+ ira Olympic Sport Complex Stadium\, Zirə
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20220420-zira-neftci@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220420T160000Z
+DTEND:20220420T174500Z
+SUMMARY:Zira 0-0 Neftçi
+DESCRIPTION:Kup Azerbajdžan
+LOCATION:Zira Olympic Sport Complex Stadium\, Zirə
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20220429-neftci-zira-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220429
+DTEND;VALUE=DATE:20220430
+SUMMARY:NEFTÇI | Kup Azerbajdžan | Semi–finals | 🏟️ | Zira 🇦
+ 🇿
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Kup Azerbajdžan\nStadion: E
+ ighth Kilometer District Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20220429-neftci-zira@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220429T163000Z
+DTEND:20220429T181500Z
+SUMMARY:Neftçi 0-0 Zira
+DESCRIPTION:Kup Azerbajdžan\nZira won 4–2 on penalties.
+LOCATION:Eighth Kilometer District Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20221208-zira-neftci-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221208
+DTEND;VALUE=DATE:20221209
+SUMMARY:NEFTÇI | Kup Azerbajdžan | Četvrtfinala | ✈️ | Zira 🇦🇿
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Kup Azerbajdžan\nStadion: Z
+ ira Olympic Sport Complex Stadium\, Zirə
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20221208-zira-neftci@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221208T140000Z
+DTEND:20221208T154500Z
+SUMMARY:Zira 1-0 Neftçi
+DESCRIPTION:Kup Azerbajdžan
+LOCATION:Zira Olympic Sport Complex Stadium\, Zirə
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20221220-neftci-zira-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221220
+DTEND;VALUE=DATE:20221221
+SUMMARY:NEFTÇI | Kup Azerbajdžan | Četvrtfinala | 🏟️ | Zira 🇦
+ 🇿
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Kup Azerbajdžan\nStadion: B
+ akcell Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20221220-neftci-zira@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221220T150000Z
+DTEND:20221220T164500Z
+SUMMARY:Neftçi 3-1 Zira
+DESCRIPTION:Kup Azerbajdžan
+LOCATION:Bakcell Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20230419-turan-tovuz-neftci-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230419
+DTEND;VALUE=DATE:20230420
+SUMMARY:NEFTÇI | Kup Azerbajdžan | Semi–finals | ✈️ | Turan Tovuz 
+ 🇦🇿
+DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Kup Azerbajdžan\nStadion: C
+ ity Stadium\, Tovuz
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20230419-turan-tovuz-neftci@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230419T120000Z
+DTEND:20230419T134500Z
+SUMMARY:Turan Tovuz 1-0 Neftçi
+DESCRIPTION:Kup Azerbajdžan
+LOCATION:City Stadium\, Tovuz
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20230426-neftci-turan-tovuz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230426
+DTEND;VALUE=DATE:20230427
+SUMMARY:NEFTÇI | Kup Azerbajdžan | Semi–finals | 🏟️ | Turan Tovuz 
+ 🇦🇿
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Kup Azerbajdžan\nStadion: B
+ akcell Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20230426-neftci-turan-tovuz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230426T160000Z
+DTEND:20230426T174500Z
+SUMMARY:Neftçi 2-0 Turan Tovuz
+DESCRIPTION:Kup Azerbajdžan
+LOCATION:Bakcell Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20230603-neftci-gabala-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230603
+DTEND;VALUE=DATE:20230604
+SUMMARY:NEFTÇI | Kup Azerbajdžan | Finale | 🏟️ | Gabala 🇦🇿
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Kup Azerbajdžan\nStadion: B
+ akcell Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20230603-neftci-gabala@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230603T160000Z
+DTEND:20230603T174500Z
+SUMMARY:Neftçi 0-1 Gabala
+DESCRIPTION:Kup Azerbajdžan
+LOCATION:Bakcell Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20231221-neftci-qaradag-lokbatan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231221
+DTEND;VALUE=DATE:20231222
+SUMMARY:NEFTÇI | Kup Azerbajdžan | Last 16 | 🏟️ | Qaradağ Lökbatan
+  🇦🇿
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Kup Azerbajdžan\nStadion: N
+ eftçi Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20231221-neftci-qaradag-lokbatan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231221T140000Z
+DTEND:20231221T154500Z
+SUMMARY:Neftçi 4-0 Qaradağ Lökbatan
+DESCRIPTION:Kup Azerbajdžan
+LOCATION:Neftçi Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20240131-sumgayit-neftci-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240131
+DTEND;VALUE=DATE:20240201
+SUMMARY:NEFTÇI | Kup Azerbajdžan | Četvrtfinala | ✈️ | Sumgayit 🇦
+ 🇿
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Kup Azerbajdžan\nStadion: K
+ apital Bank Arena\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20240131-sumgayit-neftci@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240131T150000Z
+DTEND:20240131T164500Z
+SUMMARY:Sumgayit 2-3 Neftçi
+DESCRIPTION:Kup Azerbajdžan
+LOCATION:Kapital Bank Arena\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20240209-neftci-sumgayit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240209
+DTEND;VALUE=DATE:20240210
+SUMMARY:NEFTÇI | Kup Azerbajdžan | Četvrtfinala | 🏟️ | Sumgayit 
+ 🇦🇿
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Kup Azerbajdžan\nStadion: N
+ eftçi Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20240209-neftci-sumgayit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240209T150000Z
+DTEND:20240209T164500Z
+SUMMARY:Neftçi 1-1 Sumgayit
+DESCRIPTION:Kup Azerbajdžan
+LOCATION:Neftçi Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20240402-neftci-qarabag-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240402
+DTEND;VALUE=DATE:20240403
+SUMMARY:NEFTÇI | Kup Azerbajdžan | Polufinala | 🏟️ | Qarabağ 🇦
+ 🇿
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Kup Azerbajdžan\nStadion: N
+ eftçi Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20240402-neftci-qarabag@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240402T160000Z
+DTEND:20240402T174500Z
+SUMMARY:Neftçi 0-4 Qarabağ
+DESCRIPTION:Kup Azerbajdžan
+LOCATION:Neftçi Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20240424-qarabag-neftci-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240424
+DTEND;VALUE=DATE:20240425
+SUMMARY:NEFTÇI | Kup Azerbajdžan | Polufinala | ✈️ | Qarabağ 🇦
+ 🇿
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Kup Azerbajdžan\nStadion: T
+ ofiq Bahramov Republican Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20240424-qarabag-neftci@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240424T160000Z
+DTEND:20240424T174500Z
+SUMMARY:Qarabağ 4-1 Neftçi
+DESCRIPTION:Kup Azerbajdžan
+LOCATION:Tofiq Bahramov Republican Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20241204-neftci-difai-agsu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+SUMMARY:NEFTÇI | Kup Azerbajdžan | Last 16 | 🏟️ | Difai Agsu 🇦
+ 🇿
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Kup Azerbajdžan\nStadion: N
+ eftçi Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20241204-neftci-difai-agsu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241204T140000Z
+DTEND:20241204T154500Z
+SUMMARY:Neftçi 6-0 Difai Agsu
+DESCRIPTION:Kup Azerbajdžan
+LOCATION:Neftçi Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20250205-kapaz-neftci-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250205
+DTEND;VALUE=DATE:20250206
+SUMMARY:NEFTÇI | Kup Azerbajdžan | Četvrtfinala | ✈️ | Kapaz 🇦
+ 🇿
+DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Kup Azerbajdžan\nStadion: C
+ ity Stadium\, Tovuz
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20250205-kapaz-neftci@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250205T120000Z
+DTEND:20250205T134500Z
+SUMMARY:Kapaz 0-2 Neftçi
+DESCRIPTION:Kup Azerbajdžan
+LOCATION:City Stadium\, Tovuz
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20250228-neftci-kapaz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250228
+DTEND;VALUE=DATE:20250301
+SUMMARY:NEFTÇI | Kup Azerbajdžan | Četvrtfinala | 🏟️ | Kapaz 🇦
+ 🇿
+DESCRIPTION:Početak: 16:30 (Europe/Madrid) · Kup Azerbajdžan\nStadion: N
+ eftçi Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20250228-neftci-kapaz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250228T153000Z
+DTEND:20250228T171500Z
+SUMMARY:Neftçi 1-0 Kapaz
+DESCRIPTION:Kup Azerbajdžan
+LOCATION:Neftçi Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20250402-neftci-sabah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250402
+DTEND;VALUE=DATE:20250403
+SUMMARY:NEFTÇI | Kup Azerbajdžan | Polufinala | 🏟️ | Sabah 🇦🇿
+DESCRIPTION:Početak: 17:30 (Europe/Madrid) · Kup Azerbajdžan\nStadion: N
+ eftçi Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20250402-neftci-sabah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250402T153000Z
+DTEND:20250402T171500Z
+SUMMARY:Neftçi 1-2 Sabah
+DESCRIPTION:Kup Azerbajdžan
+LOCATION:Neftçi Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20250423-sabah-neftci-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250423
+DTEND;VALUE=DATE:20250424
+SUMMARY:NEFTÇI | Kup Azerbajdžan | Polufinala | ✈️ | Sabah 🇦🇿
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · Kup Azerbajdžan\nStadion: B
+ ank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20250423-sabah-neftci@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250423T170000Z
+DTEND:20250423T184500Z
+SUMMARY:Sabah 1-1 Neftçi
+DESCRIPTION:Kup Azerbajdžan
+LOCATION:Bank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20251029-neftci-moik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:NEFTÇI | Kup Azerbajdžan | Drugo kolo | 🏟️ | MOİK 🇦🇿
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Kup Azerbajdžan\nStadion: N
+ eftçi Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20251029-neftci-moik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251029T150000Z
+DTEND:20251029T164500Z
+SUMMARY:Neftçi 6-2 MOİK
+DESCRIPTION:Kup Azerbajdžan
+LOCATION:Neftçi Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20251202-zira-neftci-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251202
+DTEND;VALUE=DATE:20251203
+SUMMARY:NEFTÇI | Kup Azerbajdžan | Last 16 | ✈️ | Zira 🇦🇿
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Kup Azerbajdžan\nStadion: Z
+ ira Olympic Sport Complex Stadium\, Zirə
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20251202-zira-neftci@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251202T150000Z
+DTEND:20251202T164500Z
+SUMMARY:Zira 1-0 Neftçi
+DESCRIPTION:Kup Azerbajdžan
+LOCATION:Zira Olympic Sport Complex Stadium\, Zirə
+END:VEVENT
+BEGIN:VEVENT
 UID:premierleagueaz-20260816-sumgayit-neftci-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K1 | ✈️ | Sumgayit 🇦
@@ -17,7 +446,7 @@ DESCRIPTION:Premier liga Azerbajdžan\nStadion: City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260816-sumgayit-neftci@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:Sumgayit 1-3 Neftçi
@@ -26,7 +455,7 @@ LOCATION:City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260823-neftci-araz-naxc-van-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K2 | 🏟️ | Araz-Naxçıvan
@@ -35,7 +464,7 @@ DESCRIPTION:Premier liga Azerbajdžan\nStadion: Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260823-neftci-araz-naxc-van@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:Neftçi 5-0 Araz-Naxçıvan
@@ -44,7 +473,7 @@ LOCATION:Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260830-zira-neftci-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K3 | ✈️ | Zira 🇦🇿
@@ -53,7 +482,7 @@ DESCRIPTION:Premier liga Azerbajdžan\nStadion: Zira Olympic Sport Complex
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260830-zira-neftci@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Zira 1-0 Neftçi
@@ -62,7 +491,7 @@ LOCATION:Zira Olympic Sport Complex Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260905-neftci-shafa-baku-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K4 | 🏟️ | Shafa Baku 🇦
@@ -71,7 +500,7 @@ DESCRIPTION:Premier liga Azerbajdžan\nStadion: Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260905-neftci-shafa-baku@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Neftçi 4-1 Shafa Baku
@@ -80,7 +509,7 @@ LOCATION:Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260911-imishli-neftci-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K5 | ✈️ | Imishli 🇦🇿
@@ -88,7 +517,7 @@ DESCRIPTION:Premier liga Azerbajdžan\nStadion: City Stadium\, Yevlakh
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260911-imishli-neftci@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:Imishli 2-3 Neftçi
@@ -97,7 +526,7 @@ LOCATION:City Stadium\, Yevlakh
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260918-qabala-neftci-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K6 | ✈️ | Qabala 🇦🇿
@@ -105,7 +534,7 @@ DESCRIPTION:Premier liga Azerbajdžan\nStadion: City Stadium\, Qabala
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260918-qabala-neftci@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Qabala 0-3 Neftçi
@@ -114,7 +543,7 @@ LOCATION:City Stadium\, Qabala
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261009-neftci-sabah-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K7 | 🏟️ | Sabah 🇦🇿
@@ -122,7 +551,7 @@ DESCRIPTION:Premier liga Azerbajdžan\nStadion: Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261009-neftci-sabah@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:Neftçi 0-0 Sabah
@@ -131,7 +560,7 @@ LOCATION:Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261017-qarabag-neftci-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K8 | ✈️ | Qarabağ 🇦
@@ -140,7 +569,7 @@ DESCRIPTION:Premier liga Azerbajdžan\nStadion: Azersun Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261017-qarabag-neftci@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Qarabağ 3-3 Neftçi
@@ -149,7 +578,7 @@ LOCATION:Azersun Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261024-neftci-turan-tovuz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K9 | 🏟️ | Turan Tovuz 
@@ -158,7 +587,7 @@ DESCRIPTION:Premier liga Azerbajdžan\nStadion: Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261024-neftci-turan-tovuz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Neftçi 1-1 Turan Tovuz
@@ -167,7 +596,7 @@ LOCATION:Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261101-shamakhi-neftci-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K10 | ✈️ | Shamakhi 🇦
@@ -176,7 +605,7 @@ DESCRIPTION:Premier liga Azerbajdžan\nStadion: ASK Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261101-shamakhi-neftci@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Shamakhi 2-3 Neftçi
@@ -185,7 +614,7 @@ LOCATION:ASK Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261106-neftci-kapaz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K11 | 🏟️ | Kapaz 🇦🇿
@@ -193,7 +622,7 @@ DESCRIPTION:Premier liga Azerbajdžan\nStadion: Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261106-neftci-kapaz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Neftçi 1-0 Kapaz
@@ -202,7 +631,7 @@ LOCATION:Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261122-araz-naxc-van-neftci-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K12 | ✈️ | Araz-Naxçıvan
@@ -211,7 +640,7 @@ DESCRIPTION:Premier liga Azerbajdžan\nStadion: City Stadium\, Shamkir
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261122-araz-naxc-van-neftci@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Araz-Naxçıvan 1-3 Neftçi
@@ -220,7 +649,7 @@ LOCATION:City Stadium\, Shamkir
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261127-neftci-zira-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K13 | 🏟️ | Zira 🇦🇿
@@ -228,7 +657,7 @@ DESCRIPTION:Premier liga Azerbajdžan\nStadion: Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261127-neftci-zira@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Neftçi 1-0 Zira
@@ -237,7 +666,7 @@ LOCATION:Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:azerbaijancup-20261202-neftci-shafa-baku-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:NEFTÇI | Kup Azerbajdžan | Last 16 | 🏟️ | Shafa Baku 🇦
@@ -247,7 +676,7 @@ DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Kup Azerbajdžan\nStadion: N
 END:VEVENT
 BEGIN:VEVENT
 UID:azerbaijancup-20261202-neftci-shafa-baku@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261202T120000Z
 DTEND:20261202T134500Z
 SUMMARY:Neftçi 3-0 Shafa Baku
@@ -256,7 +685,7 @@ LOCATION:Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261207-shafa-baku-neftci-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K14 | ✈️ | Shafa Baku 🇦
@@ -266,7 +695,7 @@ DESCRIPTION:Premier liga Azerbajdžan\nStadion: Kapital Bank Arena\, Sumgai
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261207-shafa-baku-neftci@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Shafa Baku 0-2 Neftçi
@@ -275,7 +704,7 @@ LOCATION:Kapital Bank Arena\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261220-neftci-qabala-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K16 | 🏟️ | Qabala 🇦
@@ -284,7 +713,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premier liga Azerbajdžan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261220-neftci-qabala@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Neftçi - Qabala · TBD
@@ -294,7 +723,7 @@ LOCATION:Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270123-sabah-neftci-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K17 | ✈️ | Sabah 🇦🇿
@@ -302,7 +731,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premier liga Azerbajdžan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270123-sabah-neftci@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Sabah - Neftçi · TBD
@@ -312,7 +741,7 @@ LOCATION:Bank Respublika Arena\, Masazır
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270130-neftci-qarabag-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K18 | 🏟️ | Qarabağ 🇦
@@ -321,7 +750,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premier liga Azerbajdžan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270130-neftci-qarabag@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Neftçi - Qarabağ · TBD
@@ -331,7 +760,7 @@ LOCATION:Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:azerbaijancup-20270202-shamakhi-neftci-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:NEFTÇI | Kup Azerbajdžan | Četvrtfinala | ✈️ | Shamakhi 🇦
@@ -340,7 +769,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Kup Azerbajdžan
 END:VEVENT
 BEGIN:VEVENT
 UID:azerbaijancup-20270202-shamakhi-neftci@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Shamakhi - Neftçi · TBD
@@ -350,7 +779,7 @@ LOCATION:ASK Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270206-turan-tovuz-neftci-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K19 | ✈️ | Turan Tovuz 
@@ -359,7 +788,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premier liga Azerbajdžan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270206-turan-tovuz-neftci@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Turan Tovuz - Neftçi · TBD
@@ -369,7 +798,7 @@ LOCATION:City Stadium\, Tovuz
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270213-neftci-shamakhi-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K20 | 🏟️ | Shamakhi 🇦
@@ -378,7 +807,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premier liga Azerbajdžan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270213-neftci-shamakhi@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Neftçi - Shamakhi · TBD
@@ -388,7 +817,7 @@ LOCATION:Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270220-kapaz-neftci-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K21 | ✈️ | Kapaz 🇦🇿
@@ -396,7 +825,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premier liga Azerbajdžan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270220-kapaz-neftci@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Kapaz - Neftçi · TBD
@@ -406,7 +835,7 @@ LOCATION:City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270227-neftci-sumgayit-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K22 | 🏟️ | Sumgayit 🇦
@@ -415,7 +844,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premier liga Azerbajdžan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270227-neftci-sumgayit@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Neftçi - Sumgayit · TBD
@@ -425,7 +854,7 @@ LOCATION:Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270306-neftci-qabala-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K23 | 🏟️ | Qabala 🇦
@@ -434,7 +863,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premier liga Azerbajdžan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270306-neftci-qabala@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Neftçi - Qabala · TBD
@@ -444,7 +873,7 @@ LOCATION:Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270313-shafa-baku-neftci-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K24 | ✈️ | Shafa Baku 🇦
@@ -453,7 +882,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premier liga Azerbajdžan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270313-shafa-baku-neftci@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Shafa Baku - Neftçi · TBD
@@ -463,7 +892,7 @@ LOCATION:Kapital Bank Arena\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270320-neftci-qarabag-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K25 | 🏟️ | Qarabağ 🇦
@@ -472,7 +901,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premier liga Azerbajdžan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270320-neftci-qarabag@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Neftçi - Qarabağ · TBD
@@ -482,7 +911,7 @@ LOCATION:Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270403-imishli-neftci-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K26 | ✈️ | Imishli 🇦
@@ -491,7 +920,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premier liga Azerbajdžan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270403-imishli-neftci@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Imishli - Neftçi · TBD
@@ -501,7 +930,7 @@ LOCATION:City Stadium\, Yevlakh
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270410-neftci-turan-tovuz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K27 | 🏟️ | Turan Tovuz 
@@ -510,7 +939,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premier liga Azerbajdžan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270410-neftci-turan-tovuz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Neftçi - Turan Tovuz · TBD
@@ -520,7 +949,7 @@ LOCATION:Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270417-neftci-zira-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K28 | 🏟️ | Zira 🇦🇿
@@ -528,7 +957,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premier liga Azerbajdžan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270417-neftci-zira@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Neftçi - Zira · TBD
@@ -538,7 +967,7 @@ LOCATION:Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270424-shamakhi-neftci-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K29 | ✈️ | Shamakhi 🇦
@@ -547,7 +976,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premier liga Azerbajdžan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270424-shamakhi-neftci@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Shamakhi - Neftçi · TBD
@@ -557,7 +986,7 @@ LOCATION:ASK Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270501-neftci-sumgayit-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K30 | 🏟️ | Sumgayit 🇦
@@ -566,7 +995,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premier liga Azerbajdžan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270501-neftci-sumgayit@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Neftçi - Sumgayit · TBD
@@ -576,7 +1005,7 @@ LOCATION:Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270508-sabah-neftci-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K31 | ✈️ | Sabah 🇦🇿
@@ -584,7 +1013,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premier liga Azerbajdžan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270508-sabah-neftci@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Sabah - Neftçi · TBD
@@ -594,7 +1023,7 @@ LOCATION:Bank Respublika Arena\, Masazır
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270515-neftci-kapaz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K32 | 🏟️ | Kapaz 🇦🇿
@@ -602,7 +1031,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premier liga Azerbajdžan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270515-neftci-kapaz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Neftçi - Kapaz · TBD
@@ -612,7 +1041,7 @@ LOCATION:Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270522-araz-naxc-van-neftci-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:NEFTÇI | Premier liga Bjelorusija | K33 | ✈️ | Araz-Naxçıvan
@@ -621,7 +1050,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Premier liga Azerbajdžan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270522-araz-naxc-van-neftci@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Araz-Naxçıvan - Neftçi · TBD

@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:América · Klubu Pasaules kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20151213-america-guangzhou-evergrande-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151213
+DTEND;VALUE=DATE:20151214
+SUMMARY:AMÉRICA | Klubu Pasaules kauss | Ceturtdaļfināli | 🏟️ | Gua
+ ngzhou Evergrande
+DESCRIPTION:Spēles sākums: 08:00 (Europe/Madrid) · FIFA Klubu Pasaules k
+ auss\nStadions: Nagai Stadium\, Osaka
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20151213-america-guangzhou-evergrande@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151213T070000Z
+DTEND:20151213T084500Z
+SUMMARY:América 1-2 Guangzhou Evergrande
+DESCRIPTION:FIFA Klubu Pasaules kauss
+LOCATION:Nagai Stadium\, Osaka
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20151216-america-tp-mazembe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151216
+DTEND;VALUE=DATE:20151217
+SUMMARY:AMÉRICA | Klubu Pasaules kauss | Match for fifth place | 🏟️ |
+  TP Mazembe
+DESCRIPTION:Spēles sākums: 08:30 (Europe/Madrid) · FIFA Klubu Pasaules k
+ auss\nStadions: Nagai Stadium\, Osaka
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20151216-america-tp-mazembe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151216T073000Z
+DTEND:20151216T091500Z
+SUMMARY:América 2-1 TP Mazembe
+DESCRIPTION:FIFA Klubu Pasaules kauss
+LOCATION:Nagai Stadium\, Osaka
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20161211-jeonbuk-hyundai-motors-america-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161211
+DTEND;VALUE=DATE:20161212
+SUMMARY:AMÉRICA | Klubu Pasaules kauss | Otrā kārta | ✈️ | Jeonbuk H
+ yundai Motors
+DESCRIPTION:Spēles sākums: 08:00 (Europe/Madrid) · FIFA Klubu Pasaules k
+ auss\nStadions: Suita City Football Stadium\, Osaka
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20161211-jeonbuk-hyundai-motors-america@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161211T070000Z
+DTEND:20161211T084500Z
+SUMMARY:Jeonbuk Hyundai Motors 1-2 América
+DESCRIPTION:FIFA Klubu Pasaules kauss
+LOCATION:Suita City Football Stadium\, Osaka
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20161215-america-real-madrid-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161215
+DTEND;VALUE=DATE:20161216
+SUMMARY:AMÉRICA | Klubu Pasaules kauss | Pusfināli | 🏟️ | Real Madri
+ d 🇪🇸
+DESCRIPTION:Spēles sākums: 11:30 (Europe/Madrid) · FIFA Klubu Pasaules k
+ auss\nStadions: International Stadium Yokohama\, Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20161215-america-real-madrid@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161215T103000Z
+DTEND:20161215T121500Z
+SUMMARY:América 0-2 Real Madrid
+DESCRIPTION:FIFA Klubu Pasaules kauss
+LOCATION:International Stadium Yokohama\, Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20161218-america-atletico-nacional-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161218
+DTEND;VALUE=DATE:20161219
+SUMMARY:AMÉRICA | Klubu Pasaules kauss | Match for third place | 🏟️ |
+  Atlético Nacional
+DESCRIPTION:Spēles sākums: 08:00 (Europe/Madrid) · FIFA Klubu Pasaules k
+ auss\nStadions: International Stadium Yokohama\, Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20161218-america-atletico-nacional@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161218T070000Z
+DTEND:20161218T084500Z
+SUMMARY:América 2-2 Atlético Nacional
+DESCRIPTION:FIFA Klubu Pasaules kauss\nAtlético Nacional won 4–3 on pena
+ lties.
+LOCATION:International Stadium Yokohama\, Yokohama
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,247 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IMT · Kup Srbije
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:serbiancup-20200909-imt-buducnost-dobanovci-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200909
+DTEND;VALUE=DATE:20200910
+SUMMARY:IMT | Kup Srbije | Preliminarno kolo | 🏟️ | Budućnost Dobanov
+ ci 🇷🇸
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Kup Srbije\nStadion: Stadion
+  FK IMT\, Belgrade\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20200909-imt-buducnost-dobanovci@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200909T140000Z
+DTEND:20200909T154500Z
+SUMMARY:IMT 2-0 Budućnost Dobanovci
+DESCRIPTION:Kup Srbije
+LOCATION:Stadion FK IMT\, Belgrade\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20201021-imt-in-ija-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201021
+DTEND;VALUE=DATE:20201022
+SUMMARY:IMT | Kup Srbije | Šesnaestina finala | 🏟️ | Inđija 🇷🇸
+DESCRIPTION:Početak: 14:30 (Europe/Madrid) · Kup Srbije\nStadion: Stadion
+  FK IMT\, Belgrade\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20201021-imt-in-ija@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201021T123000Z
+DTEND:20201021T141500Z
+SUMMARY:IMT 2-1 Inđija
+DESCRIPTION:Kup Srbije
+LOCATION:Stadion FK IMT\, Belgrade\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20201125-imt-radnicki-nis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201125
+DTEND;VALUE=DATE:20201126
+SUMMARY:IMT | Kup Srbije | Osmina finala | 🏟️ | Radnički Niš 🇷
+ 🇸
+DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Kup Srbije\nStadion: Stadion
+  FK IMT\, Belgrade\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20201125-imt-radnicki-nis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201125T120000Z
+DTEND:20201125T134500Z
+SUMMARY:IMT 2-1 Radnički Niš
+DESCRIPTION:Kup Srbije
+LOCATION:Stadion FK IMT\, Belgrade\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20210330-red-star-imt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210330
+DTEND;VALUE=DATE:20210331
+SUMMARY:IMT | Kup Srbije | Četvrtfinala | ✈️ | Red Star 🇷🇸
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Kup Srbije\nStadion: Rajko M
+ itić Stadium\, Belgrade\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20210330-red-star-imt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210330T140000Z
+DTEND:20210330T154500Z
+SUMMARY:Red Star 3-0 IMT
+DESCRIPTION:Kup Srbije
+LOCATION:Rajko Mitić Stadium\, Belgrade\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20210908-dubocica-imt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210908
+DTEND;VALUE=DATE:20210909
+SUMMARY:IMT | Kup Srbije | Preliminarno kolo | ✈️ | Dubočica 🇷🇸
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Kup Srbije\nStadion: Orion S
+ tadium\, Mrštane\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20210908-dubocica-imt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210908T140000Z
+DTEND:20210908T154500Z
+SUMMARY:Dubočica 1-0 IMT
+DESCRIPTION:Kup Srbije
+LOCATION:Orion Stadium\, Mrštane\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20221019-imt-radnicki-1923-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:IMT | Kup Srbije | Šesnaestina finala | 🏟️ | Radnički 1923 
+ 🇷🇸
+DESCRIPTION:Početak: 14:30 (Europe/Madrid) · Kup Srbije\nStadion: Bežani
+ ja Stadium\, New Belgrade\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20221019-imt-radnicki-1923@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221019T123000Z
+DTEND:20221019T141500Z
+SUMMARY:IMT 2-1 Radnički 1923
+DESCRIPTION:Kup Srbije
+LOCATION:Bežanija Stadium\, New Belgrade\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20221109-radnicki-nis-imt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221109
+DTEND;VALUE=DATE:20221110
+SUMMARY:IMT | Kup Srbije | Osmina finala | ✈️ | Radnički Niš 🇷🇸
+DESCRIPTION:Početak: 16:30 (Europe/Madrid) · Kup Srbije\nStadion: Čair S
+ tadium\, Niš\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20221109-radnicki-nis-imt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221109T153000Z
+DTEND:20221109T171500Z
+SUMMARY:Radnički Niš 3-0 IMT
+DESCRIPTION:Kup Srbije
+LOCATION:Čair Stadium\, Niš\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20231101-imt-javor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:IMT | Kup Srbije | Šesnaestina finala | 🏟️ | Javor 🇷🇸
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Kup Srbije\nStadion: Voždov
+ ac Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20231101-imt-javor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231101T140000Z
+DTEND:20231101T154500Z
+SUMMARY:IMT 1-1 Javor
+DESCRIPTION:Kup Srbije\nJavor won 4–2 on penalties.
+LOCATION:Voždovac Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20241030-macva-sabac-imt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:IMT | Kup Srbije | Šesnaestina finala | ✈️ | Mačva Šabac 
+ 🇷🇸
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Kup Srbije\nStadion: Stadion
+  FK Mačva\, Šabac
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20241030-macva-sabac-imt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241030T170000Z
+DTEND:20241030T184500Z
+SUMMARY:Mačva Šabac 0-1 IMT
+DESCRIPTION:Kup Srbije
+LOCATION:Stadion FK Mačva\, Šabac
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20241204-mladost-lucani-imt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+SUMMARY:IMT | Kup Srbije | Osmina finala | ✈️ | Mladost Lučani 🇷
+ 🇸
+DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Kup Srbije\nStadion: Mladost
+  Stadium\, Lučani
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20241204-mladost-lucani-imt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241204T130000Z
+DTEND:20241204T144500Z
+SUMMARY:Mladost Lučani 1-2 IMT
+DESCRIPTION:Kup Srbije
+LOCATION:Mladost Stadium\, Lučani
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20250402-napredak-imt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250402
+DTEND;VALUE=DATE:20250403
+SUMMARY:IMT | Kup Srbije | Četvrtfinala | ✈️ | Napredak 🇷🇸
+DESCRIPTION:Početak: 16:30 (Europe/Madrid) · Kup Srbije\nStadion: Mladost
+  Stadium\, Kruševac
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20250402-napredak-imt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250402T143000Z
+DTEND:20250402T161500Z
+SUMMARY:Napredak 2-1 IMT
+DESCRIPTION:Kup Srbije
+LOCATION:Mladost Stadium\, Kruševac
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20251029-radnik-surdulica-imt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:IMT | Kup Srbije | Šesnaestina finala | ✈️ | Radnik Surdulica 
+ 🇷🇸
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Kup Srbije\nStadion: Surduli
+ ca City Stadium\, Surdulica
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20251029-radnik-surdulica-imt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251029T150000Z
+DTEND:20251029T164500Z
+SUMMARY:Radnik Surdulica 0-1 IMT
+DESCRIPTION:Kup Srbije
+LOCATION:Surdulica City Stadium\, Surdulica
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20251203-macva-sabac-imt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251203
+DTEND;VALUE=DATE:20251204
+SUMMARY:IMT | Kup Srbije | Osmina finala | ✈️ | Mačva Šabac 🇷🇸
+DESCRIPTION:Kup Srbije
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20251203-macva-sabac-imt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251203
+DTEND;VALUE=DATE:20251204
+SUMMARY:Mačva Šabac 1-1 IMT
+DESCRIPTION:Kup Srbije\nMačva Šabac won 2–1 on penalties.
+END:VEVENT
+END:VCALENDAR

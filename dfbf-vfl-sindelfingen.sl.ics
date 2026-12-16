@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VfL Sindelfingen · Ženski DFB-Pokal
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbf-20150823-vfl-sindelfingen-etsv-wurzburg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:VFL SINDELFINGEN | Ženski DFB-Pokal | Prvi krog | 🏟️ | ETSV W
+ ürzburg 🇩🇪
+DESCRIPTION:Začetek: 14:00 (Europe/Madrid) · Ženski DFB-Pokal\nStadion: 
+ Floschenstadion\, Sindelfingen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20150823-vfl-sindelfingen-etsv-wurzburg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150823T120000Z
+DTEND:20150823T134500Z
+SUMMARY:VfL Sindelfingen 3-0 ETSV Würzburg
+DESCRIPTION:Ženski DFB-Pokal
+LOCATION:Floschenstadion\, Sindelfingen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20150927-vfl-sindelfingen-sc-freiburg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150927
+DTEND;VALUE=DATE:20150928
+SUMMARY:VFL SINDELFINGEN | Ženski DFB-Pokal | Drugi krog | 🏟️ | SC Fr
+ eiburg 🇩🇪
+DESCRIPTION:Začetek: 14:00 (Europe/Madrid) · Ženski DFB-Pokal\nStadion: 
+ Floschenstadion\, Sindelfingen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20150927-vfl-sindelfingen-sc-freiburg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150927T120000Z
+DTEND:20150927T134500Z
+SUMMARY:VfL Sindelfingen 0-6 SC Freiburg
+DESCRIPTION:Ženski DFB-Pokal
+LOCATION:Floschenstadion\, Sindelfingen
+END:VEVENT
+END:VCALENDAR

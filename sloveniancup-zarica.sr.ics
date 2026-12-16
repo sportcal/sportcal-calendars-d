@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zarica · Slovenački kup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20150819-brda-zarica-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150819
+DTEND;VALUE=DATE:20150820
+SUMMARY:ZARICA | Slovenački kup | Prvo kolo | ✈️ | Brda 🇸🇮
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Slovenački kup\nStadion: Vi
+ polže Stadium\, Vipolže
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20150819-brda-zarica@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150819T140000Z
+DTEND:20150819T154500Z
+SUMMARY:Brda 1-4 Zarica
+DESCRIPTION:Slovenački kup
+LOCATION:Vipolže Stadium\, Vipolže
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20150915-zarica-koper-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150915
+DTEND;VALUE=DATE:20150916
+SUMMARY:ZARICA | Slovenački kup | Osmina finala | 🏟️ | Koper 🇸🇮
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Slovenački kup\nStadion: Za
+ rica Sports Park\, Kranj
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20150915-zarica-koper@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150915T140000Z
+DTEND:20150915T154500Z
+SUMMARY:Zarica 0-3 Koper
+DESCRIPTION:Slovenački kup
+LOCATION:Zarica Sports Park\, Kranj
+END:VEVENT
+END:VCALENDAR

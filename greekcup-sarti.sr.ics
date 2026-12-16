@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sarti · Grčki kup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20240908-panthrakikos-sarti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:SARTI | Grčki kup | Qualifying rounds | ✈️ | Panthrakikos 🇬
+ 🇷
+DESCRIPTION:Početak: 15:30 (Europe/Madrid) · Grčki kup\nStadion: Komotin
+ i Municipal Stadium\, Komotini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240908-panthrakikos-sarti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240908T133000Z
+DTEND:20240908T151500Z
+SUMMARY:Panthrakikos 9-0 Sarti
+DESCRIPTION:Grčki kup
+LOCATION:Komotini Municipal Stadium\, Komotini
+END:VEVENT
+END:VCALENDAR

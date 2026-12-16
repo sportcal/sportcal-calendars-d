@@ -1,0 +1,130 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Škofja Loka · Slovinský pohár
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20220928-skofja-loka-triglav-kranj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220928
+DTEND;VALUE=DATE:20220929
+SUMMARY:ŠKOFJA LOKA | Slovinský pohár | MNZ Gorenjske Kranj | 🏟️ | 
+ Triglav Kranj 🇸🇮
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Slovinský pohár\nŠtadió
+ n: Gorajte Sports Park\, Virmaše
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220928-skofja-loka-triglav-kranj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220928T140000Z
+DTEND:20220928T154500Z
+SUMMARY:Škofja Loka 0-6 Triglav Kranj
+DESCRIPTION:Slovinský pohár
+LOCATION:Gorajte Sports Park\, Virmaše
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230913-preddvor-skofja-loka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230913
+DTEND;VALUE=DATE:20230914
+SUMMARY:ŠKOFJA LOKA | Slovinský pohár | Prvé kolo | ✈️ | Preddvor 
+ 🇸🇮
+DESCRIPTION:Slovinský pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230913-preddvor-skofja-loka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230913
+DTEND;VALUE=DATE:20230914
+SUMMARY:Preddvor 3-2 Škofja Loka
+DESCRIPTION:Slovinský pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240821-skofja-loka-bled-bohinj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240821
+DTEND;VALUE=DATE:20240822
+SUMMARY:ŠKOFJA LOKA | Slovinský pohár | Predkolo | 🏟️ | Bled-Bohinj
+  🇸🇮
+DESCRIPTION:Slovinský pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240821-skofja-loka-bled-bohinj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240821
+DTEND;VALUE=DATE:20240822
+SUMMARY:Škofja Loka 6-2 Bled-Bohinj
+DESCRIPTION:Slovinský pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240904-skofja-loka-ziri-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240904
+DTEND;VALUE=DATE:20240905
+SUMMARY:ŠKOFJA LOKA | Slovinský pohár | Prvé kolo | 🏟️ | Žiri 
+ 🇸🇮
+DESCRIPTION:Slovinský pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240904-skofja-loka-ziri@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240904
+DTEND;VALUE=DATE:20240905
+SUMMARY:Škofja Loka 1-2 Žiri
+DESCRIPTION:Slovinský pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250903-jezero-medvode-skofja-loka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:ŠKOFJA LOKA | Slovinský pohár | MNZ Gorenjske Kranj | ✈️ | J
+ ezero Medvode 🇸🇮
+DESCRIPTION:Slovinský pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250903-jezero-medvode-skofja-loka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:Jezero Medvode 0-5 Škofja Loka
+DESCRIPTION:Slovinský pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250917-visoko-skofja-loka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:ŠKOFJA LOKA | Slovinský pohár | MNZ Gorenjske Kranj | ✈️ | V
+ isoko 🇸🇮
+DESCRIPTION:Slovinský pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250917-visoko-skofja-loka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:Visoko 1-4 Škofja Loka
+DESCRIPTION:Slovinský pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20251022-skofja-loka-nafta-1903-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251022
+DTEND;VALUE=DATE:20251023
+SUMMARY:ŠKOFJA LOKA | Slovinský pohár | Šestnásťfinále | 🏟️ | N
+ afta 1903 🇸🇮
+DESCRIPTION:Slovinský pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20251022-skofja-loka-nafta-1903@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251022
+DTEND;VALUE=DATE:20251023
+SUMMARY:Škofja Loka 1-6 Nafta 1903
+DESCRIPTION:Slovinský pohár
+END:VEVENT
+END:VCALENDAR

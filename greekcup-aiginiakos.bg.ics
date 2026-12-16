@@ -1,0 +1,428 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aiginiakos · Купа на Гърция
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20121024-aiginiakos-ergotelis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121024
+DTEND;VALUE=DATE:20121025
+SUMMARY:AIGINIAKOS | Купа на Гърция | Първи кръг | 
+ 🏟️ | Ergotelis 🇬🇷
+DESCRIPTION:Начало: 13:30 (Europe/Madrid) · Купа на Гърци
+ я\nСтадион: Aiginio Municipal Stadium\, Aiginio
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20121024-aiginiakos-ergotelis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121024T113000Z
+DTEND:20121024T131500Z
+SUMMARY:Aiginiakos 1-1 Ergotelis
+DESCRIPTION:Купа на Гърция\nAiginiakos won 6–5 on penalties.
+LOCATION:Aiginio Municipal Stadium\, Aiginio
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20121213-aiginiakos-paok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121213
+DTEND;VALUE=DATE:20121214
+SUMMARY:AIGINIAKOS | Купа на Гърция | 1/16 финал | 🏟️
+  | PAOK 🇬🇷
+DESCRIPTION:Начало: 19:30 (Europe/Madrid) · Купа на Гърци
+ я\nСтадион: Katerini Municipal Stadium\, Katerini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20121213-aiginiakos-paok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121213T183000Z
+DTEND:20121213T201500Z
+SUMMARY:Aiginiakos 1-3 PAOK
+DESCRIPTION:Купа на Гърция
+LOCATION:Katerini Municipal Stadium\, Katerini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20121222-paok-aiginiakos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121222
+DTEND;VALUE=DATE:20121223
+SUMMARY:AIGINIAKOS | Купа на Гърция | 1/16 финал | ✈️ 
+ | PAOK 🇬🇷
+DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Купа на Гърци
+ я\nСтадион: Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20121222-paok-aiginiakos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121222T180000Z
+DTEND:20121222T194500Z
+SUMMARY:PAOK 2-1 Aiginiakos
+DESCRIPTION:Купа на Гърция
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130915-anagennisi-giannitsa-aiginiakos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130915
+DTEND;VALUE=DATE:20130916
+SUMMARY:AIGINIAKOS | Купа на Гърция | Първи кръг | ✈
+ ️ | Anagennisi Giannitsa 🇬🇷
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа на Гърци
+ я\nСтадион: Neos Mylotopos Ground\, Neos Mylotopos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130915-anagennisi-giannitsa-aiginiakos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130915T130000Z
+DTEND:20130915T144500Z
+SUMMARY:Anagennisi Giannitsa 2-3 Aiginiakos
+DESCRIPTION:Купа на Гърция
+LOCATION:Neos Mylotopos Ground\, Neos Mylotopos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130925-pas-giannina-aiginiakos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:AIGINIAKOS | Купа на Гърция | 1/16 финал | ✈️ 
+ | PAS Giannina 🇬🇷
+DESCRIPTION:Начало: 14:30 (Europe/Madrid) · Купа на Гърци
+ я\nСтадион: Zosimades Stadium\, Ioannina
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130925-pas-giannina-aiginiakos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130925T123000Z
+DTEND:20130925T141500Z
+SUMMARY:PAS Giannina 0-0 Aiginiakos
+DESCRIPTION:Купа на Гърция
+LOCATION:Zosimades Stadium\, Ioannina
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20131030-aiginiakos-pas-giannina-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131030
+DTEND;VALUE=DATE:20131031
+SUMMARY:AIGINIAKOS | Купа на Гърция | 1/16 финал | 🏟️
+  | PAS Giannina 🇬🇷
+DESCRIPTION:Начало: 14:00 (Europe/Madrid) · Купа на Гърци
+ я\nСтадион: Aiginio Municipal Stadium\, Aiginio
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20131030-aiginiakos-pas-giannina@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131030T130000Z
+DTEND:20131030T144500Z
+SUMMARY:Aiginiakos 1-0 PAS Giannina
+DESCRIPTION:Купа на Гърция
+LOCATION:Aiginio Municipal Stadium\, Aiginio
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140108-aiginiakos-panionios-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140108
+DTEND;VALUE=DATE:20140109
+SUMMARY:AIGINIAKOS | Купа на Гърция | Осминафинал | 
+ 🏟️ | Panionios 🇬🇷
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Купа на Гърци
+ я\nСтадион: Katerini Municipal Stadium\, Katerini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140108-aiginiakos-panionios@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140108T160000Z
+DTEND:20140108T174500Z
+SUMMARY:Aiginiakos 1-0 Panionios
+DESCRIPTION:Купа на Гърция
+LOCATION:Katerini Municipal Stadium\, Katerini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140123-panionios-aiginiakos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140123
+DTEND;VALUE=DATE:20140124
+SUMMARY:AIGINIAKOS | Купа на Гърция | Осминафинал | 
+ ✈️ | Panionios 🇬🇷
+DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Купа на Гърци
+ я\nСтадион: Nea Smyrni Stadium\, Nea Smyrni
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140123-panionios-aiginiakos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140123T180000Z
+DTEND:20140123T194500Z
+SUMMARY:Panionios 3-0 Aiginiakos
+DESCRIPTION:Купа на Гърция
+LOCATION:Nea Smyrni Stadium\, Nea Smyrni
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140829-aiginiakos-agrotikos-asteras-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140829
+DTEND;VALUE=DATE:20140830
+SUMMARY:AIGINIAKOS | Купа на Гърция | Предварителе
+ н кръг | 🏟️ | Agrotikos Asteras 🇬🇷
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Купа на Гърци
+ я\nСтадион: Aiginio Municipal Stadium\, Aiginio
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140829-aiginiakos-agrotikos-asteras@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140829T150000Z
+DTEND:20140829T164500Z
+SUMMARY:Aiginiakos 0-0 Agrotikos Asteras
+DESCRIPTION:Купа на Гърция
+LOCATION:Aiginio Municipal Stadium\, Aiginio
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140914-agrotikos-asteras-aiginiakos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140914
+DTEND;VALUE=DATE:20140915
+SUMMARY:AIGINIAKOS | Купа на Гърция | Предварителе
+ н кръг | ✈️ | Agrotikos Asteras 🇬🇷
+DESCRIPTION:Начало: 15:30 (Europe/Madrid) · Купа на Гърци
+ я\nСтадион: Agrotikos Asteras Ground\, Evosmos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140914-agrotikos-asteras-aiginiakos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140914T133000Z
+DTEND:20140914T151500Z
+SUMMARY:Agrotikos Asteras 1-1 Aiginiakos
+DESCRIPTION:Купа на Гърция
+LOCATION:Agrotikos Asteras Ground\, Evosmos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140924-aiginiakos-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140924
+DTEND;VALUE=DATE:20140925
+SUMMARY:AIGINIAKOS | Купа на Гърция | Групова фаза -
+  Група G | 🏟️ | Asteras Tripolis 🇬🇷
+DESCRIPTION:Начало: 15:30 (Europe/Madrid) · Купа на Гърци
+ я\nСтадион: Aiginio Municipal Stadium\, Aiginio
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140924-aiginiakos-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140924T133000Z
+DTEND:20140924T151500Z
+SUMMARY:Aiginiakos 1-4 Asteras Tripolis
+DESCRIPTION:Купа на Гърция
+LOCATION:Aiginio Municipal Stadium\, Aiginio
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20141028-tyrnavos-aiginiakos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141028
+DTEND;VALUE=DATE:20141029
+SUMMARY:AIGINIAKOS | Купа на Гърция | Групова фаза -
+  Група G | ✈️ | Tyrnavos 🇬🇷
+DESCRIPTION:Начало: 14:00 (Europe/Madrid) · Купа на Гърци
+ я\nСтадион: Alcazar Stadium\, Larissa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20141028-tyrnavos-aiginiakos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141028T130000Z
+DTEND:20141028T144500Z
+SUMMARY:Tyrnavos 2-1 Aiginiakos
+DESCRIPTION:Купа на Гърция
+LOCATION:Alcazar Stadium\, Larissa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20150107-kalloni-aiginiakos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150107
+DTEND;VALUE=DATE:20150108
+SUMMARY:AIGINIAKOS | Купа на Гърция | Групова фаза -
+  Група G | ✈️ | Kalloni 🇬🇷
+DESCRIPTION:Начало: 14:00 (Europe/Madrid) · Купа на Гърци
+ я\nСтадион: Mytilene Municipal Stadium\, Mytilene
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20150107-kalloni-aiginiakos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150107T130000Z
+DTEND:20150107T144500Z
+SUMMARY:Kalloni 5-0 Aiginiakos
+DESCRIPTION:Купа на Гърция
+LOCATION:Mytilene Municipal Stadium\, Mytilene
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20161025-aiginiakos-aris-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161025
+DTEND;VALUE=DATE:20161026
+SUMMARY:AIGINIAKOS | Купа на Гърция | Групова фаза -
+  Група E | 🏟️ | Aris 🇬🇷
+DESCRIPTION:Начало: 14:00 (Europe/Madrid) · Купа на Гърци
+ я\nСтадион: Veria Stadium\, Veria
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20161025-aiginiakos-aris@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161025T120000Z
+DTEND:20161025T134500Z
+SUMMARY:Aiginiakos 0-3 Aris
+DESCRIPTION:Купа на Гърция
+LOCATION:Veria Stadium\, Veria
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20161129-veria-aiginiakos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161129
+DTEND;VALUE=DATE:20161130
+SUMMARY:AIGINIAKOS | Купа на Гърция | Групова фаза -
+  Група E | ✈️ | Veria 🇬🇷
+DESCRIPTION:Начало: 16:15 (Europe/Madrid) · Купа на Гърци
+ я\nСтадион: Veria Stadium\, Veria
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20161129-veria-aiginiakos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161129T151500Z
+DTEND:20161129T170000Z
+SUMMARY:Veria 0-1 Aiginiakos
+DESCRIPTION:Купа на Гърция
+LOCATION:Veria Stadium\, Veria
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20161213-aiginiakos-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161213
+DTEND;VALUE=DATE:20161214
+SUMMARY:AIGINIAKOS | Купа на Гърция | Групова фаза -
+  Група E | 🏟️ | Asteras Tripolis 🇬🇷
+DESCRIPTION:Начало: 14:00 (Europe/Madrid) · Купа на Гърци
+ я\nСтадион: Giannis Paralikidis Stadium\, Aiginio
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20161213-aiginiakos-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161213T130000Z
+DTEND:20161213T144500Z
+SUMMARY:Aiginiakos 1-4 Asteras Tripolis
+DESCRIPTION:Купа на Гърция
+LOCATION:Giannis Paralikidis Stadium\, Aiginio
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20170820-aiginiakos-veria-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170820
+DTEND;VALUE=DATE:20170821
+SUMMARY:AIGINIAKOS | Купа на Гърция | Предварителе
+ н кръг | 🏟️ | Veria 🇬🇷
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Гърци
+ я\nСтадион: Giannis Paralikidis Stadium\, Aiginio
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20170820-aiginiakos-veria@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170820T140000Z
+DTEND:20170820T154500Z
+SUMMARY:Aiginiakos 1-0 Veria
+DESCRIPTION:Купа на Гърция
+LOCATION:Giannis Paralikidis Stadium\, Aiginio
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20170830-veria-aiginiakos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170830
+DTEND;VALUE=DATE:20170831
+SUMMARY:AIGINIAKOS | Купа на Гърция | Предварителе
+ н кръг | ✈️ | Veria 🇬🇷
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Купа на Гърци
+ я\nСтадион: Veria Stadium\, Veria
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20170830-veria-aiginiakos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170830T150000Z
+DTEND:20170830T164500Z
+SUMMARY:Veria 2-1 Aiginiakos
+DESCRIPTION:Купа на Гърция
+LOCATION:Veria Stadium\, Veria
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20170919-aiginiakos-apollon-pontus-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:AIGINIAKOS | Купа на Гърция | Групова фаза -
+  Група B | 🏟️ | Apollon Pontus 🇬🇷
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа на Гърци
+ я\nСтадион: Giannis Paralikidis Stadium\, Aiginio
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20170919-aiginiakos-apollon-pontus@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170919T130000Z
+DTEND:20170919T144500Z
+SUMMARY:Aiginiakos 0-1 Apollon Pontus
+DESCRIPTION:Купа на Гърция
+LOCATION:Giannis Paralikidis Stadium\, Aiginio
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20171024-levadiakos-aiginiakos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171024
+DTEND;VALUE=DATE:20171025
+SUMMARY:AIGINIAKOS | Купа на Гърция | Групова фаза -
+  Група B | ✈️ | Levadiakos 🇬🇷
+DESCRIPTION:Начало: 16:15 (Europe/Madrid) · Купа на Гърци
+ я\nСтадион: Levadia Municipal Stadium\, Livadeia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20171024-levadiakos-aiginiakos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171024T141500Z
+DTEND:20171024T160000Z
+SUMMARY:Levadiakos 5-0 Aiginiakos
+DESCRIPTION:Купа на Гърция
+LOCATION:Levadia Municipal Stadium\, Livadeia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20171129-aiginiakos-paok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171129
+DTEND;VALUE=DATE:20171130
+SUMMARY:AIGINIAKOS | Купа на Гърция | Групова фаза -
+  Група B | 🏟️ | PAOK 🇬🇷
+DESCRIPTION:Начало: 14:00 (Europe/Madrid) · Купа на Гърци
+ я\nСтадион: Kaftanzoglio Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20171129-aiginiakos-paok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171129T130000Z
+DTEND:20171129T144500Z
+SUMMARY:Aiginiakos 0-5 PAOK
+DESCRIPTION:Купа на Гърция
+LOCATION:Kaftanzoglio Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20180916-apollon-paralimnio-aiginiakos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180916
+DTEND;VALUE=DATE:20180917
+SUMMARY:AIGINIAKOS | Купа на Гърция | Qualifying rounds | ✈
+ ️ | Apollon Paralimnio 🇬🇷
+DESCRIPTION:Начало: 15:30 (Europe/Madrid) · Купа на Гърци
+ я\nСтадион: Grigoris Lambrakis Stadium\, Kallithea
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20180916-apollon-paralimnio-aiginiakos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180916T133000Z
+DTEND:20180916T151500Z
+SUMMARY:Apollon Paralimnio 0-0 Aiginiakos
+DESCRIPTION:Купа на Гърция\nApollon Paralimnio won 5–4 on pen
+ alties.
+LOCATION:Grigoris Lambrakis Stadium\, Kallithea
+END:VEVENT
+END:VCALENDAR

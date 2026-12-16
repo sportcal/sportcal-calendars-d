@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Luboński KS · Póllandsbikarinn
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:pucharpolski-20120725-lubonski-ks-nielba-wagrowiec-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120725
+DTEND;VALUE=DATE:20120726
+SUMMARY:LUBOŃSKI KS | Póllandsbikarinn | Forkeppnisumferð | 🏟️ | Ni
+ elba Wągrowiec 🇵🇱
+DESCRIPTION:Póllandsbikarinn
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120725-lubonski-ks-nielba-wagrowiec@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120725
+DTEND;VALUE=DATE:20120726
+SUMMARY:Luboński KS 3-1 Nielba Wągrowiec
+DESCRIPTION:Póllandsbikarinn
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120801-lubonski-ks-gks-katowice-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120801
+DTEND;VALUE=DATE:20120802
+SUMMARY:LUBOŃSKI KS | Póllandsbikarinn | Fyrsta umferð | 🏟️ | GKS K
+ atowice 🇵🇱
+DESCRIPTION:Póllandsbikarinn
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120801-lubonski-ks-gks-katowice@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120801
+DTEND;VALUE=DATE:20120802
+SUMMARY:Luboński KS 4-2 GKS Katowice
+DESCRIPTION:Póllandsbikarinn
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120811-lubonski-ks-wis-a-krakow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120811
+DTEND;VALUE=DATE:20120812
+SUMMARY:LUBOŃSKI KS | Póllandsbikarinn | 32-liða úrslit | 🏟️ | Wis
+ ła Kraków 🇵🇱
+DESCRIPTION:Upphaf leiks: 14:00 (Europe/Madrid) · Póllandsbikarinn\nLeikv
+ angur: Stadion Miejski w Luboniu\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120811-lubonski-ks-wis-a-krakow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120811T120000Z
+DTEND:20120811T134500Z
+SUMMARY:Luboński KS 0-5 Wisła Kraków
+DESCRIPTION:Póllandsbikarinn
+LOCATION:Stadion Miejski w Luboniu\, Poznań
+END:VEVENT
+END:VCALENDAR

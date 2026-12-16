@@ -7,8 +7,444 @@ X-WR-CALNAME:Zakynthos · Kreeka karikas
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:greekcup-20100905-aias-salamina-zakynthos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100905
+DTEND;VALUE=DATE:20100906
+SUMMARY:ZAKYNTHOS | Kreeka karikas | Esimene ring | ✈️ | Aias Salamina 
+ 🇬🇷
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Kreeka karikas\nStaadion
+ : Perama Stadium\, Perama
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20100905-aias-salamina-zakynthos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100905T130000Z
+DTEND:20100905T144500Z
+SUMMARY:Aias Salamina 1-0 Zakynthos
+DESCRIPTION:Kreeka karikas
+LOCATION:Perama Stadium\, Perama
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20111123-zakynthos-pierikos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111123
+DTEND;VALUE=DATE:20111124
+SUMMARY:ZAKYNTHOS | Kreeka karikas | Teine ring | 🏟️ | Pierikos 🇬
+ 🇷
+DESCRIPTION:Mängu algus: 13:00 (Europe/Madrid) · Kreeka karikas\nStaadion
+ : Zakynthians Olympic Champions Ground\, Zakynthos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20111123-zakynthos-pierikos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111123T120000Z
+DTEND:20111123T134500Z
+SUMMARY:Zakynthos 0-1 Pierikos
+DESCRIPTION:Kreeka karikas
+LOCATION:Zakynthians Olympic Champions Ground\, Zakynthos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20121024-fostiras-zakynthos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121024
+DTEND;VALUE=DATE:20121025
+SUMMARY:ZAKYNTHOS | Kreeka karikas | Esimene ring | ✈️ | Fostiras 🇬
+ 🇷
+DESCRIPTION:Mängu algus: 13:30 (Europe/Madrid) · Kreeka karikas\nStaadion
+ : Tavros Stadium\, Tavros
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20121024-fostiras-zakynthos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121024T113000Z
+DTEND:20121024T131500Z
+SUMMARY:Fostiras 4-0 Zakynthos
+DESCRIPTION:Kreeka karikas
+LOCATION:Tavros Stadium\, Tavros
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130914-apollon-kalamarias-zakynthos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130914
+DTEND;VALUE=DATE:20130915
+SUMMARY:ZAKYNTHOS | Kreeka karikas | Esimene ring | ✈️ | Apollon Kalama
+ rias 🇬🇷
+DESCRIPTION:Mängu algus: 15:30 (Europe/Madrid) · Kreeka karikas\nStaadion
+ : Kalamaria Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130914-apollon-kalamarias-zakynthos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130914T133000Z
+DTEND:20130914T151500Z
+SUMMARY:Apollon Kalamarias 3-0 Zakynthos
+DESCRIPTION:Kreeka karikas
+LOCATION:Kalamaria Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140830-doxa-drama-zakynthos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140830
+DTEND;VALUE=DATE:20140831
+SUMMARY:ZAKYNTHOS | Kreeka karikas | Eelring | ✈️ | Doxa Drama 🇬🇷
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Kreeka karikas\nStaadion
+ : Doxa Drama Stadium\, Drama
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140830-doxa-drama-zakynthos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140830T150000Z
+DTEND:20140830T164500Z
+SUMMARY:Doxa Drama 0-3 Zakynthos
+DESCRIPTION:Kreeka karikas
+LOCATION:Doxa Drama Stadium\, Drama
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140912-zakynthos-doxa-drama-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140912
+DTEND;VALUE=DATE:20140913
+SUMMARY:ZAKYNTHOS | Kreeka karikas | Eelring | 🏟️ | Doxa Drama 🇬
+ 🇷
+DESCRIPTION:Kreeka karikas\nStaadion: Zakynthos Municipal Stadium\, Zakynth
+ os
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140912-zakynthos-doxa-drama@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140912
+DTEND;VALUE=DATE:20140913
+SUMMARY:Zakynthos 3-0 Doxa Drama
+DESCRIPTION:Kreeka karikas
+LOCATION:Zakynthos Municipal Stadium\, Zakynthos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140924-zakynthos-ofi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140924
+DTEND;VALUE=DATE:20140925
+SUMMARY:ZAKYNTHOS | Kreeka karikas | Grupifaas - C-grupp | 🏟️ | OFI 
+ 🇬🇷
+DESCRIPTION:Mängu algus: 15:30 (Europe/Madrid) · Kreeka karikas\nStaadion
+ : Zakynthos Municipal Stadium\, Zakynthos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140924-zakynthos-ofi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140924T133000Z
+DTEND:20140924T151500Z
+SUMMARY:Zakynthos 1-1 OFI
+DESCRIPTION:Kreeka karikas
+LOCATION:Zakynthos Municipal Stadium\, Zakynthos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20141030-niki-volos-zakynthos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141030
+DTEND;VALUE=DATE:20141031
+SUMMARY:ZAKYNTHOS | Kreeka karikas | Grupifaas - C-grupp | ✈️ | Niki Vo
+ los 🇬🇷
+DESCRIPTION:Mängu algus: 16:15 (Europe/Madrid) · Kreeka karikas\nStaadion
+ : Panthessaliko Stadium\, Volos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20141030-niki-volos-zakynthos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141030T151500Z
+DTEND:20141030T170000Z
+SUMMARY:Niki Volos 0-3 Zakynthos
+DESCRIPTION:Kreeka karikas
+LOCATION:Panthessaliko Stadium\, Volos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20150108-skoda-xanthi-zakynthos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150108
+DTEND;VALUE=DATE:20150109
+SUMMARY:ZAKYNTHOS | Kreeka karikas | Grupifaas - C-grupp | ✈️ | Skoda X
+ anthi 🇬🇷
+DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Kreeka karikas\nStaadion
+ : Skoda Xanthi Arena\, Xanthi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20150108-skoda-xanthi-zakynthos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150108T130000Z
+DTEND:20150108T144500Z
+SUMMARY:Skoda Xanthi 3-1 Zakynthos
+DESCRIPTION:Kreeka karikas
+LOCATION:Skoda Xanthi Arena\, Xanthi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20151027-zakynthos-ergotelis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151027
+DTEND;VALUE=DATE:20151028
+SUMMARY:ZAKYNTHOS | Kreeka karikas | Grupifaas - B-grupp | 🏟️ | Ergote
+ lis 🇬🇷
+DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Kreeka karikas\nStaadion
+ : Zakynthians Olympic Champions Ground\, Zakynthos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20151027-zakynthos-ergotelis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151027T130000Z
+DTEND:20151027T144500Z
+SUMMARY:Zakynthos 2-2 Ergotelis
+DESCRIPTION:Kreeka karikas
+LOCATION:Zakynthians Olympic Champions Ground\, Zakynthos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20151201-panionios-zakynthos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151201
+DTEND;VALUE=DATE:20151202
+SUMMARY:ZAKYNTHOS | Kreeka karikas | Grupifaas - B-grupp | ✈️ | Panioni
+ os 🇬🇷
+DESCRIPTION:Mängu algus: 16:15 (Europe/Madrid) · Kreeka karikas\nStaadion
+ : Nea Smyrni Stadium\, Nea Smyrni
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20151201-panionios-zakynthos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151201T151500Z
+DTEND:20151201T170000Z
+SUMMARY:Panionios 1-0 Zakynthos
+DESCRIPTION:Kreeka karikas
+LOCATION:Nea Smyrni Stadium\, Nea Smyrni
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20151216-zakynthos-ergotelis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151216
+DTEND;VALUE=DATE:20151217
+SUMMARY:ZAKYNTHOS | Kreeka karikas | Grupifaas - B-grupp | 🏟️ | Ergote
+ lis 🇬🇷
+DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Kreeka karikas\nStaadion
+ : Zakynthians Olympic Champions Ground\, Zakynthos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20151216-zakynthos-ergotelis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151216T130000Z
+DTEND:20151216T144500Z
+SUMMARY:Zakynthos 1-0 Ergotelis
+DESCRIPTION:Kreeka karikas
+LOCATION:Zakynthians Olympic Champions Ground\, Zakynthos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190828-doxa-arta-zakynthos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190828
+DTEND;VALUE=DATE:20190829
+SUMMARY:ZAKYNTHOS | Kreeka karikas | Qualifying rounds | ✈️ | Doxa Arta
+  🇬🇷
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Kreeka karikas\nStaadion
+ : Arta Stadium\, Arta
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190828-doxa-arta-zakynthos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190828T130000Z
+DTEND:20190828T144500Z
+SUMMARY:Doxa Arta 2-0 Zakynthos
+DESCRIPTION:Kreeka karikas
+LOCATION:Arta Stadium\, Arta
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210829-diagoras-vrachnaiika-zakynthos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210829
+DTEND;VALUE=DATE:20210830
+SUMMARY:ZAKYNTHOS | Kreeka karikas | Qualifying rounds | ✈️ | Diagoras 
+ Vrachnaiika 🇬🇷
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Kreeka karikas\nStaadion
+ : Vrachnaiika Municipal Stadium\, Vrachnaiika
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210829-diagoras-vrachnaiika-zakynthos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210829T140000Z
+DTEND:20210829T154500Z
+SUMMARY:Diagoras Vrachnaiika 3-0 Zakynthos
+DESCRIPTION:Kreeka karikas
+LOCATION:Vrachnaiika Municipal Stadium\, Vrachnaiika
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20230827-zakynthos-apollon-efpalio-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230827
+DTEND;VALUE=DATE:20230828
+SUMMARY:ZAKYNTHOS | Kreeka karikas | Qualifying rounds | 🏟️ | Apollon 
+ Efpalio 🇬🇷
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Kreeka karikas\nStaadion
+ : Zakynthos Municipal Stadium\, Zakynthos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20230827-zakynthos-apollon-efpalio@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230827T140000Z
+DTEND:20230827T154500Z
+SUMMARY:Zakynthos 3-0 Apollon Efpalio
+DESCRIPTION:Kreeka karikas
+LOCATION:Zakynthos Municipal Stadium\, Zakynthos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20230903-pamisos-messini-zakynthos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230903
+DTEND;VALUE=DATE:20230904
+SUMMARY:ZAKYNTHOS | Kreeka karikas | Qualifying rounds | ✈️ | Pamisos M
+ essini 🇬🇷
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Kreeka karikas\nStaadion
+ : Messini Ground\, Messini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20230903-pamisos-messini-zakynthos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230903T130000Z
+DTEND:20230903T144500Z
+SUMMARY:Pamisos Messini 0-1 Zakynthos
+DESCRIPTION:Kreeka karikas
+LOCATION:Messini Ground\, Messini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20230920-zakynthos-niki-volos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230920
+DTEND;VALUE=DATE:20230921
+SUMMARY:ZAKYNTHOS | Kreeka karikas | Qualifying rounds | 🏟️ | Niki Vol
+ os 🇬🇷
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Kreeka karikas\nStaadion
+ : Zakynthos Municipal Stadium\, Zakynthos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20230920-zakynthos-niki-volos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230920T130000Z
+DTEND:20230920T144500Z
+SUMMARY:Zakynthos 0-1 Niki Volos
+DESCRIPTION:Kreeka karikas
+LOCATION:Zakynthos Municipal Stadium\, Zakynthos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240901-zakynthos-pao-varda-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240901
+DTEND;VALUE=DATE:20240902
+SUMMARY:ZAKYNTHOS | Kreeka karikas | Qualifying rounds | 🏟️ | PAO Vard
+ a 🇬🇷
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Kreeka karikas\nStaadion
+ : Zakynthos Municipal Stadium\, Zakynthos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240901-zakynthos-pao-varda@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240901T130000Z
+DTEND:20240901T144500Z
+SUMMARY:Zakynthos 5-0 PAO Varda
+DESCRIPTION:Kreeka karikas
+LOCATION:Zakynthos Municipal Stadium\, Zakynthos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240908-zakynthos-lefkimmi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:ZAKYNTHOS | Kreeka karikas | Qualifying rounds | 🏟️ | Lefkimmi
+  🇬🇷
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Kreeka karikas\nStaadion
+ : Zakynthos Municipal Stadium\, Zakynthos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240908-zakynthos-lefkimmi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240908T130000Z
+DTEND:20240908T144500Z
+SUMMARY:Zakynthos 3-0 Lefkimmi
+DESCRIPTION:Kreeka karikas
+LOCATION:Zakynthos Municipal Stadium\, Zakynthos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240915-aris-avato-zakynthos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240915
+DTEND;VALUE=DATE:20240916
+SUMMARY:ZAKYNTHOS | Kreeka karikas | Qualifying rounds | ✈️ | Aris Avat
+ o 🇬🇷
+DESCRIPTION:Mängu algus: 15:30 (Europe/Madrid) · Kreeka karikas\nStaadion
+ : Municipal Stadium of Feloni\, Feloni
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240915-aris-avato-zakynthos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240915T133000Z
+DTEND:20240915T151500Z
+SUMMARY:Aris Avato 1-1 Zakynthos
+DESCRIPTION:Kreeka karikas\nZakynthos won 4–1 on penalties.
+LOCATION:Municipal Stadium of Feloni\, Feloni
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240926-zakynthos-panargiakos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240926
+DTEND;VALUE=DATE:20240927
+SUMMARY:ZAKYNTHOS | Kreeka karikas | Qualifying rounds | 🏟️ | Panargia
+ kos 🇬🇷
+DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Kreeka karikas\nStaadion
+ : Zakynthos Municipal Stadium\, Zakynthos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240926-zakynthos-panargiakos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240926T120000Z
+DTEND:20240926T134500Z
+SUMMARY:Zakynthos 2-0 Panargiakos
+DESCRIPTION:Kreeka karikas
+LOCATION:Zakynthos Municipal Stadium\, Zakynthos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20241031-zakynthos-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241031
+DTEND;VALUE=DATE:20241101
+SUMMARY:ZAKYNTHOS | Kreeka karikas | Kaheksandikfinaal | 🏟️ | Asteras 
+ Tripolis 🇬🇷
+DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Kreeka karikas\nStaadion
+ : Zakynthos Municipal Stadium\, Zakynthos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20241031-zakynthos-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241031T130000Z
+DTEND:20241031T144500Z
+SUMMARY:Zakynthos 1-2 Asteras Tripolis
+DESCRIPTION:Kreeka karikas
+LOCATION:Zakynthos Municipal Stadium\, Zakynthos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20241205-asteras-tripolis-zakynthos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241205
+DTEND;VALUE=DATE:20241206
+SUMMARY:ZAKYNTHOS | Kreeka karikas | Kaheksandikfinaal | ✈️ | Asteras T
+ ripolis 🇬🇷
+DESCRIPTION:Mängu algus: 18:30 (Europe/Madrid) · Kreeka karikas\nStaadion
+ : Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20241205-asteras-tripolis-zakynthos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241205T173000Z
+DTEND:20241205T191500Z
+SUMMARY:Asteras Tripolis 5-1 Zakynthos
+DESCRIPTION:Kreeka karikas
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
 UID:greekcup-20260819-zakynthos-a-e-kifisia-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260819
 DTEND;VALUE=DATE:20260820
 SUMMARY:ZAKYNTHOS | Kreeka karikas | Teine kvalifikatsiooniring | 🏟️ |
@@ -18,7 +454,7 @@ DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Kreeka karikas\nStaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:greekcup-20260819-zakynthos-a-e-kifisia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260819T140000Z
 DTEND:20260819T154500Z
 SUMMARY:Zakynthos 1-6 A.E. Kifisia

@@ -7,8 +7,189 @@ X-WR-CALNAME:Samtredia · Kup Gruzija
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:georgiancup-20110817-samtredia-sulori-vani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110817
+DTEND;VALUE=DATE:20110818
+SUMMARY:SAMTREDIA | Kup Gruzija | First Legs | 🏟️ | Sulori Vani 🇬
+ 🇪
+DESCRIPTION:Kup Gruzija\nStadion: Erosi Manjgaladze Stadium\, Samtredia
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20110817-samtredia-sulori-vani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110817
+DTEND;VALUE=DATE:20110818
+SUMMARY:Samtredia 1-1 Sulori Vani
+DESCRIPTION:Kup Gruzija
+LOCATION:Erosi Manjgaladze Stadium\, Samtredia
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20110914-sulori-vani-samtredia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:SAMTREDIA | Kup Gruzija | Second Legs | ✈️ | Sulori Vani 🇬
+ 🇪
+DESCRIPTION:Kup Gruzija\nStadion: Grigol Nikolaishvili Stadium\, Vani
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20110914-sulori-vani-samtredia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:Sulori Vani 3-0 Samtredia
+DESCRIPTION:Kup Gruzija
+LOCATION:Grigol Nikolaishvili Stadium\, Vani
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20120829-samtredia-merani-martvili-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120829
+DTEND;VALUE=DATE:20120830
+SUMMARY:SAMTREDIA | Kup Gruzija | First Legs | 🏟️ | Merani Martvili 
+ 🇬🇪
+DESCRIPTION:Početak: 12:00 (Europe/Madrid) · Kup Gruzija\nStadion: Stadio
+ ni Velodi Miminoshvili\, Abasha
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20120829-samtredia-merani-martvili@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120829T100000Z
+DTEND:20120829T114500Z
+SUMMARY:Samtredia 0-0 Merani Martvili
+DESCRIPTION:Kup Gruzija
+LOCATION:Stadioni Velodi Miminoshvili\, Abasha
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20120918-merani-martvili-samtredia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120918
+DTEND;VALUE=DATE:20120919
+SUMMARY:SAMTREDIA | Kup Gruzija | Second Legs | ✈️ | Merani Martvili 
+ 🇬🇪
+DESCRIPTION:Početak: 10:30 (Europe/Madrid) · Kup Gruzija\nStadion: Munici
+ pal Stadium\, Martvili
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20120918-merani-martvili-samtredia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120918T083000Z
+DTEND:20120918T101500Z
+SUMMARY:Merani Martvili 0-2 Samtredia
+DESCRIPTION:Kup Gruzija
+LOCATION:Municipal Stadium\, Martvili
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20130226-dila-gori-samtredia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130226
+DTEND;VALUE=DATE:20130227
+SUMMARY:SAMTREDIA | Kup Gruzija | First Legs | ✈️ | Dila Gori 🇬🇪
+DESCRIPTION:Kup Gruzija\nStadion: Tengiz Burjanadze Stadioni\, Gori
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20130226-dila-gori-samtredia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130226
+DTEND;VALUE=DATE:20130227
+SUMMARY:Dila Gori 6-0 Samtredia
+DESCRIPTION:Kup Gruzija
+LOCATION:Tengiz Burjanadze Stadioni\, Gori
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20130302-samtredia-dila-gori-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130302
+DTEND;VALUE=DATE:20130303
+SUMMARY:SAMTREDIA | Kup Gruzija | Second Legs | 🏟️ | Dila Gori 🇬
+ 🇪
+DESCRIPTION:Kup Gruzija\nStadion: Stadioni Velodi Miminoshvili\, Abasha
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20130302-samtredia-dila-gori@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130302
+DTEND;VALUE=DATE:20130303
+SUMMARY:Samtredia 0-3 Dila Gori
+DESCRIPTION:Kup Gruzija
+LOCATION:Stadioni Velodi Miminoshvili\, Abasha
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20130821-samtredia-merani-martvili-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130821
+DTEND;VALUE=DATE:20130822
+SUMMARY:SAMTREDIA | Kup Gruzija | First legs | 🏟️ | Merani Martvili 
+ 🇬🇪
+DESCRIPTION:Kup Gruzija\nStadion: Erosi Manjgaladze Stadium\, Samtredia
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20130821-samtredia-merani-martvili@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130821
+DTEND;VALUE=DATE:20130822
+SUMMARY:Samtredia 2-4 Merani Martvili
+DESCRIPTION:Kup Gruzija
+LOCATION:Erosi Manjgaladze Stadium\, Samtredia
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20130917-merani-martvili-samtredia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130917
+DTEND;VALUE=DATE:20130918
+SUMMARY:SAMTREDIA | Kup Gruzija | Second legs | ✈️ | Merani Martvili 
+ 🇬🇪
+DESCRIPTION:Kup Gruzija\nStadion: Municipal Stadium\, Martvili
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20130917-merani-martvili-samtredia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130917
+DTEND;VALUE=DATE:20130918
+SUMMARY:Merani Martvili 0-0 Samtredia
+DESCRIPTION:Kup Gruzija
+LOCATION:Municipal Stadium\, Martvili
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160921-chkherimela-kharagauli-samtredia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:SAMTREDIA | Kup Gruzija | Drugo kolo | ✈️ | Chkherimela Kharaga
+ uli 🇬🇪
+DESCRIPTION:Kup Gruzija
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160921-chkherimela-kharagauli-samtredia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:Chkherimela Kharagauli 0-3 Samtredia
+DESCRIPTION:Kup Gruzija
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20161019-chikhura-sachkhere-samtredia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161019
+DTEND;VALUE=DATE:20161020
+SUMMARY:SAMTREDIA | Kup Gruzija | Četvrtfinala | ✈️ | Chikhura Sachkhe
+ re 🇬🇪
+DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Kup Gruzija\nStadion: Tsentr
+ aluri Stadioni\, Ivantsminda
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20161019-chikhura-sachkhere-samtredia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161019T110000Z
+DTEND:20161019T124500Z
+SUMMARY:Chikhura Sachkhere 0-0 Samtredia
+DESCRIPTION:Kup Gruzija\nChikhura Sachkhere won 5–3 on penalties.
+LOCATION:Tsentraluri Stadioni\, Ivantsminda
+END:VEVENT
+BEGIN:VEVENT
 UID:georgiancup-20260726-samtredia-shturmi-dia@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:SAMTREDIA | Kup Gruzija | Treće kolo | 🏟️ | Shturmi 🇬🇪
@@ -16,7 +197,7 @@ DESCRIPTION:Kup Gruzija
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260726-samtredia-shturmi@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:Samtredia 2-1 Shturmi
@@ -24,7 +205,7 @@ DESCRIPTION:Kup Gruzija
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260902-samtredia-iberia-1999-dia@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:SAMTREDIA | Kup Gruzija | Osmina finala | 🏟️ | Iberia 1999 
@@ -33,7 +214,7 @@ DESCRIPTION:Kup Gruzija
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260902-samtredia-iberia-1999@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:Samtredia 2-0 Iberia 1999
@@ -41,7 +222,7 @@ DESCRIPTION:Kup Gruzija
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260926-samtredia-rustavi-dia@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:SAMTREDIA | Kup Gruzija | Četvrtfinala | 🏟️ | Rustavi 🇬
@@ -50,7 +231,7 @@ DESCRIPTION:Kup Gruzija
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260926-samtredia-rustavi@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:Samtredia 1-2 Rustavi

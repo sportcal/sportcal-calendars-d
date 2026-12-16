@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shrewsbury Town · Ženski FA kup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20211114-shrewsbury-town-lye-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:SHREWSBURY | Ženski FA kup | First round proper | 🏟️ | Lye To
+ wn 🇬🇧
+DESCRIPTION:Ženski FA kup\nStadion: New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-shrewsbury-town-lye-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Shrewsbury Town 1-2 Lye Town
+DESCRIPTION:Ženski FA kup
+LOCATION:New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-shrewsbury-town-wolverhampton-wanderers-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:SHREWSBURY | Ženski FA kup | First round proper | 🏟️ | Wolver
+ hampton Wanderers 🇬🇧
+DESCRIPTION:Ženski FA kup\nStadion: Community Pitch\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-shrewsbury-town-wolverhampton-wanderers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Shrewsbury Town 2-8 Wolverhampton Wanderers
+DESCRIPTION:Ženski FA kup
+LOCATION:Community Pitch\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-shrewsbury-town-northampton-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:SHREWSBURY | Ženski FA kup | First round proper | 🏟️ | Northa
+ mpton Town 🇬🇧
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Ženski FA kup\nStadion: New
+  Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-shrewsbury-town-northampton-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241103T140000Z
+DTEND:20241103T154500Z
+SUMMARY:Shrewsbury Town 3-2 Northampton Town
+DESCRIPTION:Ženski FA kup
+LOCATION:New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241124-shrewsbury-town-sheffield-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241124
+DTEND;VALUE=DATE:20241125
+SUMMARY:SHREWSBURY | Ženski FA kup | Second round proper | 🏟️ | Sheff
+ ield 🇬🇧
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Ženski FA kup\nStadion: New
+  Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241124-shrewsbury-town-sheffield@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241124T140000Z
+DTEND:20241124T154500Z
+SUMMARY:Shrewsbury Town 3-3 Sheffield
+DESCRIPTION:Ženski FA kup\nShrewsbury Town won 4–2 on penalties.
+LOCATION:New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241208-wolverhampton-wanderers-shrewsbury-town-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241208
+DTEND;VALUE=DATE:20241209
+SUMMARY:SHREWSBURY | Ženski FA kup | Third round proper | ✈️ | Wolverh
+ ampton Wanderers 🇬🇧
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Ženski FA kup\nStadion: New
+  Bucks Head\, Telford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241208-wolverhampton-wanderers-shrewsbury-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241208T140000Z
+DTEND:20241208T154500Z
+SUMMARY:Wolverhampton Wanderers 14-0 Shrewsbury Town
+DESCRIPTION:Ženski FA kup
+LOCATION:New Bucks Head\, Telford
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AC Lugano · Купа на Швейцария
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:swisscup-20100919-fc-ibach-ac-lugano-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100919
+DTEND;VALUE=DATE:20100920
+SUMMARY:AC LUGANO | Купа на Швейцария | Кръг 1 | ✈️ 
+ | FC Ibach 🇨🇭
+DESCRIPTION:Купа на Швейцария
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20100919-fc-ibach-ac-lugano@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100919
+DTEND;VALUE=DATE:20100920
+SUMMARY:FC Ibach 0-2 AC Lugano
+DESCRIPTION:Купа на Швейцария
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20101016-black-stars-basel-ac-lugano-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101016
+DTEND;VALUE=DATE:20101017
+SUMMARY:AC LUGANO | Купа на Швейцария | Кръг 2 | ✈️ 
+ | Black Stars Basel 🇨🇭
+DESCRIPTION:Купа на Швейцария
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20101016-black-stars-basel-ac-lugano@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101016
+DTEND;VALUE=DATE:20101017
+SUMMARY:Black Stars Basel 0-3 AC Lugano
+DESCRIPTION:Купа на Швейцария
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20101121-ac-lugano-fc-sion-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101121
+DTEND;VALUE=DATE:20101122
+SUMMARY:AC LUGANO | Купа на Швейцария | Кръг 3 | 🏟️
+  | FC Sion 🇨🇭
+DESCRIPTION:Купа на Швейцария
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20101121-ac-lugano-fc-sion@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101121
+DTEND;VALUE=DATE:20101122
+SUMMARY:AC Lugano 2-3 FC Sion
+DESCRIPTION:Купа на Швейцария\nСлед продължени
+ я.
+END:VEVENT
+END:VCALENDAR

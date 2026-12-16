@@ -7,8 +7,223 @@ X-WR-CALNAME:Ards · Pohár Northern Ireland
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:irishcup-20121208-armagh-city-ards-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121208
+DTEND;VALUE=DATE:20121209
+SUMMARY:ARDS | Pohár Northern Ireland | Štvrté kolo | ✈️ | Armagh Ci
+ ty 🇬🇧
+DESCRIPTION:Pohár Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20121208-armagh-city-ards@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121208
+DTEND;VALUE=DATE:20121209
+SUMMARY:Armagh City 2-2 Ards
+DESCRIPTION:Pohár Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130112-ards-immaculata-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130112
+DTEND;VALUE=DATE:20130113
+SUMMARY:ARDS | Pohár Northern Ireland | Piate kolo | 🏟️ | Immaculata 
+ 🇬🇧
+DESCRIPTION:Pohár Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130112-ards-immaculata@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130112
+DTEND;VALUE=DATE:20130113
+SUMMARY:Ards 4-0 Immaculata
+DESCRIPTION:Pohár Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130209-portadown-ards-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130209
+DTEND;VALUE=DATE:20130210
+SUMMARY:ARDS | Pohár Northern Ireland | Šieste kolo | ✈️ | Portadown 
+ 🇬🇧
+DESCRIPTION:Pohár Northern Ireland\nŠtadión: Shamrock Park\, Portadown
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130209-portadown-ards@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130209
+DTEND;VALUE=DATE:20130210
+SUMMARY:Portadown 1-0 Ards
+DESCRIPTION:Pohár Northern Ireland
+LOCATION:Shamrock Park\, Portadown
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20140111-armagh-city-ards-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140111
+DTEND;VALUE=DATE:20140112
+SUMMARY:ARDS | Pohár Northern Ireland | Piate kolo | ✈️ | Armagh City 
+ 🇬🇧
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Pohár Northern Ireland\nŠ
+ tadión: Holm Park\, Armagh
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20140111-armagh-city-ards@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140111T150000Z
+DTEND:20140111T164500Z
+SUMMARY:Armagh City 2-2 Ards
+DESCRIPTION:Pohár Northern Ireland
+LOCATION:Holm Park\, Armagh
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20140121-armagh-city-ards-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140121
+DTEND;VALUE=DATE:20140122
+SUMMARY:ARDS | Pohár Northern Ireland | Replays | ✈️ | Armagh City 
+ 🇬🇧
+DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Pohár Northern Ireland\nŠ
+ tadión: Holm Park\, Armagh
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20140121-armagh-city-ards@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140121T194500Z
+DTEND:20140121T213000Z
+SUMMARY:Armagh City 3-1 Ards
+DESCRIPTION:Pohár Northern Ireland
+LOCATION:Holm Park\, Armagh
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240106-crusaders-ards-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240106
+DTEND;VALUE=DATE:20240107
+SUMMARY:ARDS | Pohár Northern Ireland | Piate kolo | ✈️ | Crusaders 
+ 🇬🇧
+DESCRIPTION:Pohár Northern Ireland\nŠtadión: Rugby League Park\, Canterb
+ ury Region
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240106-crusaders-ards@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240106
+DTEND;VALUE=DATE:20240107
+SUMMARY:Crusaders 1-1 Ards
+DESCRIPTION:Pohár Northern Ireland\nArds won 7–6 on penalties. After ext
+ ra time.
+LOCATION:Rugby League Park\, Canterbury Region
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240203-institute-ards-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240203
+DTEND;VALUE=DATE:20240204
+SUMMARY:ARDS | Pohár Northern Ireland | Šieste kolo | ✈️ | Institute 
+ 🇬🇧
+DESCRIPTION:Pohár Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240203-institute-ards@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240203
+DTEND;VALUE=DATE:20240204
+SUMMARY:Institute 1-0 Ards
+DESCRIPTION:Pohár Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250104-ballymena-united-ards-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250104
+DTEND;VALUE=DATE:20250105
+SUMMARY:ARDS | Pohár Northern Ireland | Piate kolo | ✈️ | Ballymena Un
+ ited 🇬🇧
+DESCRIPTION:Pohár Northern Ireland\nŠtadión: Ballymena Showgrounds\, Bal
+ lymena
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250104-ballymena-united-ards@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250104
+DTEND;VALUE=DATE:20250105
+SUMMARY:Ballymena United 1-2 Ards
+DESCRIPTION:Pohár Northern Ireland
+LOCATION:Ballymena Showgrounds\, Ballymena
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250201-moyola-park-ards-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250201
+DTEND;VALUE=DATE:20250202
+SUMMARY:ARDS | Pohár Northern Ireland | Šieste kolo | ✈️ | Moyola Par
+ k 🇬🇧
+DESCRIPTION:Pohár Northern Ireland\nŠtadión: Mill Meadow
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250201-moyola-park-ards@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250201
+DTEND;VALUE=DATE:20250202
+SUMMARY:Moyola Park 1-3 Ards
+DESCRIPTION:Pohár Northern Ireland
+LOCATION:Mill Meadow
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250301-ards-loughgall-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250301
+DTEND;VALUE=DATE:20250302
+SUMMARY:ARDS | Pohár Northern Ireland | Štvrťfinále | 🏟️ | Loughga
+ ll 🇬🇧
+DESCRIPTION:Pohár Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250301-ards-loughgall@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250301
+DTEND;VALUE=DATE:20250302
+SUMMARY:Ards 2-0 Loughgall
+DESCRIPTION:Pohár Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250328-ards-cliftonville-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250328
+DTEND;VALUE=DATE:20250329
+SUMMARY:ARDS | Pohár Northern Ireland | Semifinále | 🏟️ | Cliftonvil
+ le 🇬🇧
+DESCRIPTION:Pohár Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250328-ards-cliftonville@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250328
+DTEND;VALUE=DATE:20250329
+SUMMARY:Ards 0-3 Cliftonville
+DESCRIPTION:Pohár Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260110-dungannon-swifts-ards-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260110
+DTEND;VALUE=DATE:20260111
+SUMMARY:ARDS | Pohár Northern Ireland | Piate kolo | ✈️ | Dungannon Sw
+ ifts 🇬🇧
+DESCRIPTION:Pohár Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260110-dungannon-swifts-ards@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260110
+DTEND;VALUE=DATE:20260111
+SUMMARY:Dungannon Swifts 3-0 Ards
+DESCRIPTION:Pohár Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
 UID:irishcup-20270109-coleraine-ards-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:ARDS | Pohár Northern Ireland | Šieste kolo | ✈️ | Coleraine 
@@ -17,7 +232,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Pohár Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20270109-coleraine-ards@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Coleraine - Ards · TBD

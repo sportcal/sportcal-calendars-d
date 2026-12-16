@@ -1,0 +1,328 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pierikos · Grški pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20100915-aias-salamina-pierikos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100915
+DTEND;VALUE=DATE:20100916
+SUMMARY:PIERIKOS | Grški pokal | Drugi krog | ✈️ | Aias Salamina 🇬
+ 🇷
+DESCRIPTION:Začetek: 14:45 (Europe/Madrid) · Grški pokal\nStadion: Peram
+ a Stadium\, Perama
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20100915-aias-salamina-pierikos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100915T124500Z
+DTEND:20100915T143000Z
+SUMMARY:Aias Salamina 0-0 Pierikos
+DESCRIPTION:Grški pokal\nPierikos won 3–0 on penalties.
+LOCATION:Perama Stadium\, Perama
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20101026-pierikos-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101026
+DTEND;VALUE=DATE:20101027
+SUMMARY:PIERIKOS | Grški pokal | Šestnajstina finala | 🏟️ | Asteras 
+ Tripolis 🇬🇷
+DESCRIPTION:Začetek: 14:00 (Europe/Madrid) · Grški pokal\nStadion: Munic
+ ipal Athletic Center of Katerini I\, Katerini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20101026-pierikos-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101026T120000Z
+DTEND:20101026T134500Z
+SUMMARY:Pierikos 1-3 Asteras Tripolis
+DESCRIPTION:Grški pokal
+LOCATION:Municipal Athletic Center of Katerini I\, Katerini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20111123-zakynthos-pierikos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111123
+DTEND;VALUE=DATE:20111124
+SUMMARY:PIERIKOS | Grški pokal | Drugi krog | ✈️ | Zakynthos 🇬🇷
+DESCRIPTION:Začetek: 13:00 (Europe/Madrid) · Grški pokal\nStadion: Zakyn
+ thians Olympic Champions Ground\, Zakynthos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20111123-zakynthos-pierikos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111123T120000Z
+DTEND:20111123T134500Z
+SUMMARY:Zakynthos 0-1 Pierikos
+DESCRIPTION:Grški pokal
+LOCATION:Zakynthians Olympic Champions Ground\, Zakynthos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20111207-aetos-skydra-pierikos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111207
+DTEND;VALUE=DATE:20111208
+SUMMARY:PIERIKOS | Grški pokal | Additional round | ✈️ | Aetos Skydra 
+ 🇬🇷
+DESCRIPTION:Začetek: 13:00 (Europe/Madrid) · Grški pokal\nStadion: Skydr
+ a Municipal Stadium\, Skydra
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20111207-aetos-skydra-pierikos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111207T120000Z
+DTEND:20111207T134500Z
+SUMMARY:Aetos Skydra 0-1 Pierikos
+DESCRIPTION:Grški pokal
+LOCATION:Skydra Municipal Stadium\, Skydra
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20111221-pierikos-olympiacos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111221
+DTEND;VALUE=DATE:20111222
+SUMMARY:PIERIKOS | Grški pokal | Šestnajstina finala | 🏟️ | Olympiac
+ os 🇬🇷
+DESCRIPTION:Začetek: 16:00 (Europe/Madrid) · Grški pokal\nStadion: Athle
+ tic Center I of OACA of Municipality of Katerini\, Katerini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20111221-pierikos-olympiacos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111221T150000Z
+DTEND:20111221T164500Z
+SUMMARY:Pierikos 1-3 Olympiacos
+DESCRIPTION:Grški pokal
+LOCATION:Athletic Center I of OACA of Municipality of Katerini\, Katerini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20121024-doxa-kranoula-pierikos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121024
+DTEND;VALUE=DATE:20121025
+SUMMARY:PIERIKOS | Grški pokal | Prvi krog | ✈️ | Doxa Kranoula 🇬
+ 🇷
+DESCRIPTION:Začetek: 13:30 (Europe/Madrid) · Grški pokal\nStadion: Krano
+ ula Ground\, Ioannina
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20121024-doxa-kranoula-pierikos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121024T113000Z
+DTEND:20121024T131500Z
+SUMMARY:Doxa Kranoula 0-0 Pierikos
+DESCRIPTION:Grški pokal\nPierikos won 3–1 on penalties.
+LOCATION:Kranoula Ground\, Ioannina
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20121128-levadiakos-pierikos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121128
+DTEND;VALUE=DATE:20121129
+SUMMARY:PIERIKOS | Grški pokal | Šestnajstina finala | ✈️ | Levadiako
+ s 🇬🇷
+DESCRIPTION:Začetek: 17:30 (Europe/Madrid) · Grški pokal\nStadion: Levad
+ ia Municipal Stadium\, Levadia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20121128-levadiakos-pierikos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121128T163000Z
+DTEND:20121128T181500Z
+SUMMARY:Levadiakos 2-0 Pierikos
+DESCRIPTION:Grški pokal
+LOCATION:Levadia Municipal Stadium\, Levadia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20121220-pierikos-levadiakos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121220
+DTEND;VALUE=DATE:20121221
+SUMMARY:PIERIKOS | Grški pokal | Šestnajstina finala | 🏟️ | Levadiak
+ os 🇬🇷
+DESCRIPTION:Začetek: 19:00 (Europe/Madrid) · Grški pokal\nStadion: Kater
+ ini Municipal Stadium\, Katerini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20121220-pierikos-levadiakos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121220T180000Z
+DTEND:20121220T194500Z
+SUMMARY:Pierikos 0-5 Levadiakos
+DESCRIPTION:Grški pokal
+LOCATION:Katerini Municipal Stadium\, Katerini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130915-pierikos-vataniakos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130915
+DTEND;VALUE=DATE:20130916
+SUMMARY:PIERIKOS | Grški pokal | Prvi krog | 🏟️ | Vataniakos 🇬🇷
+DESCRIPTION:Začetek: 15:00 (Europe/Madrid) · Grški pokal\nStadion: Kater
+ ini Municipal Stadium\, Katerini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130915-pierikos-vataniakos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130915T130000Z
+DTEND:20130915T144500Z
+SUMMARY:Pierikos 3-0 Vataniakos
+DESCRIPTION:Grški pokal
+LOCATION:Katerini Municipal Stadium\, Katerini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130926-pierikos-ael-kalloni-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130926
+DTEND;VALUE=DATE:20130927
+SUMMARY:PIERIKOS | Grški pokal | Šestnajstina finala | 🏟️ | AEL Kall
+ oni 🇬🇷
+DESCRIPTION:Začetek: 14:30 (Europe/Madrid) · Grški pokal\nStadion: Kater
+ ini Municipal Stadium\, Katerini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130926-pierikos-ael-kalloni@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130926T123000Z
+DTEND:20130926T141500Z
+SUMMARY:Pierikos 1-2 AEL Kalloni
+DESCRIPTION:Grški pokal
+LOCATION:Katerini Municipal Stadium\, Katerini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20131031-ael-kalloni-pierikos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131031
+DTEND;VALUE=DATE:20131101
+SUMMARY:PIERIKOS | Grški pokal | Šestnajstina finala | ✈️ | AEL Kallo
+ ni 🇬🇷
+DESCRIPTION:Začetek: 13:30 (Europe/Madrid) · Grški pokal\nStadion: Kosta
+ s Kenteris Stadium\, Lesbos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20131031-ael-kalloni-pierikos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131031T123000Z
+DTEND:20131031T141500Z
+SUMMARY:AEL Kalloni 2-2 Pierikos
+DESCRIPTION:Grški pokal
+LOCATION:Kostas Kenteris Stadium\, Lesbos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140830-pierikos-tyrnavos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140830
+DTEND;VALUE=DATE:20140831
+SUMMARY:PIERIKOS | Grški pokal | Predkrog | 🏟️ | Tyrnavos 🇬🇷
+DESCRIPTION:Začetek: 17:00 (Europe/Madrid) · Grški pokal\nStadion: Litoc
+ horo Municipal Stadium\, Litochoro
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140830-pierikos-tyrnavos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140830T150000Z
+DTEND:20140830T164500Z
+SUMMARY:Pierikos 0-1 Tyrnavos
+DESCRIPTION:Grški pokal
+LOCATION:Litochoro Municipal Stadium\, Litochoro
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140914-tyrnavos-pierikos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140914
+DTEND;VALUE=DATE:20140915
+SUMMARY:PIERIKOS | Grški pokal | Predkrog | ✈️ | Tyrnavos 🇬🇷
+DESCRIPTION:Začetek: 15:30 (Europe/Madrid) · Grški pokal\nStadion: Alkaz
+ ar Stadium\, Larissa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140914-tyrnavos-pierikos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140914T133000Z
+DTEND:20140914T151500Z
+SUMMARY:Tyrnavos 2-1 Pierikos
+DESCRIPTION:Grški pokal
+LOCATION:Alkazar Stadium\, Larissa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210926-pierikos-iraklis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210926
+DTEND;VALUE=DATE:20210927
+SUMMARY:PIERIKOS | Grški pokal | Qualifying rounds | 🏟️ | Iraklis 
+ 🇬🇷
+DESCRIPTION:Začetek: 15:00 (Europe/Madrid) · Grški pokal\nStadion: Kater
+ ini Stadium\, Katerini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210926-pierikos-iraklis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210926T130000Z
+DTEND:20210926T144500Z
+SUMMARY:Pierikos 1-2 Iraklis
+DESCRIPTION:Grški pokal
+LOCATION:Katerini Stadium\, Katerini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20230827-thyella-katsikas-pierikos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230827
+DTEND;VALUE=DATE:20230828
+SUMMARY:PIERIKOS | Grški pokal | Qualifying rounds | ✈️ | Thyella Kats
+ ikas 🇬🇷
+DESCRIPTION:Začetek: 16:00 (Europe/Madrid) · Grški pokal\nStadion: Katsi
+ kas Stadium\, Katsikas
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20230827-thyella-katsikas-pierikos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230827T140000Z
+DTEND:20230827T154500Z
+SUMMARY:Thyella Katsikas 0-1 Pierikos
+DESCRIPTION:Grški pokal
+LOCATION:Katsikas Stadium\, Katsikas
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20230903-vyron-kavala-pierikos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230903
+DTEND;VALUE=DATE:20230904
+SUMMARY:PIERIKOS | Grški pokal | Qualifying rounds | ✈️ | Vyron Kavala
+  🇬🇷
+DESCRIPTION:Začetek: 16:00 (Europe/Madrid) · Grški pokal\nStadion: Verou
+ lio Stadium\, Ilioupoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20230903-vyron-kavala-pierikos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230903T140000Z
+DTEND:20230903T154500Z
+SUMMARY:Vyron Kavala 0-2 Pierikos
+DESCRIPTION:Grški pokal
+LOCATION:Veroulio Stadium\, Ilioupoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20230927-acharnaikos-pierikos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230927
+DTEND;VALUE=DATE:20230928
+SUMMARY:PIERIKOS | Grški pokal | Qualifying rounds | ✈️ | Acharnaikos 
+ 🇬🇷
+DESCRIPTION:Začetek: 15:00 (Europe/Madrid) · Grški pokal\nStadion: Achar
+ nes Stadium\, Acharnes
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20230927-acharnaikos-pierikos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230927T130000Z
+DTEND:20230927T144500Z
+SUMMARY:Acharnaikos 1-0 Pierikos
+DESCRIPTION:Grški pokal
+LOCATION:Acharnes Stadium\, Acharnes
+END:VEVENT
+END:VCALENDAR

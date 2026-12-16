@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Guadalajara · Heimsmeistarakeppni félagsliða
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20181215-kashima-antlers-guadalajara-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181215
+DTEND;VALUE=DATE:20181216
+SUMMARY:GUADALAJARA | Heimsmeistarakeppni félagsliða | Önnur umferð | 
+ ✈️ | Kashima Antlers
+DESCRIPTION:Upphaf leiks: 14:00 (Europe/Madrid) · Heimsmeistarakeppni fél
+ agsliða FIFA\nLeikvangur: Hazza bin Zayed Stadium\, Al Ain
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20181215-kashima-antlers-guadalajara@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181215T130000Z
+DTEND:20181215T144500Z
+SUMMARY:Kashima Antlers 3-2 Guadalajara
+DESCRIPTION:Heimsmeistarakeppni félagsliða FIFA
+LOCATION:Hazza bin Zayed Stadium\, Al Ain
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20181218-esperance-de-tunis-guadalajara-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181218
+DTEND;VALUE=DATE:20181219
+SUMMARY:GUADALAJARA | Heimsmeistarakeppni félagsliða | Match for fifth pl
+ ace | ✈️ | Espérance de Tunis
+DESCRIPTION:Upphaf leiks: 14:30 (Europe/Madrid) · Heimsmeistarakeppni fél
+ agsliða FIFA\nLeikvangur: Hazza bin Zayed Stadium\, Al Ain
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20181218-esperance-de-tunis-guadalajara@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181218T133000Z
+DTEND:20181218T151500Z
+SUMMARY:Espérance de Tunis 1-1 Guadalajara
+DESCRIPTION:Heimsmeistarakeppni félagsliða FIFA\nEspérance de Tunis won 
+ 6–5 on penalties.
+LOCATION:Hazza bin Zayed Stadium\, Al Ain
+END:VEVENT
+END:VCALENDAR

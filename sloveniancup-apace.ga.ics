@@ -7,8 +7,97 @@ X-WR-CALNAME:Apače · Corn na Slóivéine
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:sloveniancup-20220914-radenska-slatina-apace-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220914
+DTEND;VALUE=DATE:20220915
+SUMMARY:APAČE | Corn na Slóivéine | MNZ Murska Sobota | ✈️ | Radensk
+ a Slatina 🇸🇮
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na Slóivéine\
+ nStaid: ŠRC Slatina\, Radenci
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220914-radenska-slatina-apace@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220914T140000Z
+DTEND:20220914T154500Z
+SUMMARY:Radenska Slatina 3-0 Apače
+DESCRIPTION:Corn na Slóivéine
+LOCATION:ŠRC Slatina\, Radenci
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220914-apace-drava-ptuj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220914
+DTEND;VALUE=DATE:20220915
+SUMMARY:APAČE | Corn na Slóivéine | MNZ Ptuj | 🏟️ | Drava Ptuj 🇸
+ 🇮
+DESCRIPTION:Tús an chluiche: 16:45 (Europe/Madrid) · Corn na Slóivéine\
+ nStaid: Apače Sports Park\, Apače
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220914-apace-drava-ptuj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220914T144500Z
+DTEND:20220914T163000Z
+SUMMARY:Apače 1-0 Drava Ptuj
+DESCRIPTION:Corn na Slóivéine
+LOCATION:Apače Sports Park\, Apače
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250817-tisina-apace-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250817
+DTEND;VALUE=DATE:20250818
+SUMMARY:APAČE | Corn na Slóivéine | MNZ Murska Sobota | ✈️ | Tišina
+  🇸🇮
+DESCRIPTION:Corn na Slóivéine
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250817-tisina-apace@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250817
+DTEND;VALUE=DATE:20250818
+SUMMARY:Tišina 0-6 Apače
+DESCRIPTION:Corn na Slóivéine
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250903-apace-cankova-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:APAČE | Corn na Slóivéine | MNZ Murska Sobota | 🏟️ | Cankov
+ a 🇸🇮
+DESCRIPTION:Corn na Slóivéine
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250903-apace-cankova@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:Apače 3-0 Cankova
+DESCRIPTION:Corn na Slóivéine
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250917-apace-ljutomer-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:APAČE | Corn na Slóivéine | MNZ Murska Sobota | 🏟️ | Ljutom
+ er 🇸🇮
+DESCRIPTION:Corn na Slóivéine
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250917-apace-ljutomer@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:Apače 1-6 Ljutomer
+DESCRIPTION:Corn na Slóivéine
+END:VEVENT
+BEGIN:VEVENT
 UID:sloveniancup-20260901-aqua-izakovci-apace-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:APAČE | Corn na Slóivéine | Céad babhta | ✈️ | Aqua Ižakov
@@ -18,7 +107,7 @@ DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Corn na Slóivéine\
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20260901-aqua-izakovci-apace@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260901T150000Z
 DTEND:20260901T164500Z
 SUMMARY:Aqua Ižakovci 1-1 Apače

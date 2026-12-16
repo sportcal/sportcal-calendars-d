@@ -7,27 +7,8 @@ X-WR-CALNAME:Batavo Mackenzie · Naiste Superliga
 X-WR-CALDESC:Data from Wikipedia (pt.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:superligabrf-20261215-sancor-seguros-volei-londrina-batavo-mackenzie-di
- a@sportcal
-DTSTAMP:20261211T074903Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:BATAVO MACKENZIE | Naiste Superliga | V10 | ✈️ | Sancor Seguros
-  Vôlei Londrina 🇧🇷
-DESCRIPTION:Mängu algus: 22:30 (Europe/Madrid) · Naiste Superliga
-END:VEVENT
-BEGIN:VEVENT
-UID:superligabrf-20261215-sancor-seguros-volei-londrina-batavo-mackenzie@sp
- ortcal
-DTSTAMP:20261211T074903Z
-DTSTART:20261215T213000Z
-DTEND:20261215T231500Z
-SUMMARY:Sancor Seguros Vôlei Londrina - Batavo Mackenzie
-DESCRIPTION:Naiste Superliga
-END:VEVENT
-BEGIN:VEVENT
 UID:superligabrf-20261219-batavo-mackenzie-fluminense-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:BATAVO MACKENZIE | Naiste Superliga | V11 | 🏟️ | Fluminense 
@@ -36,7 +17,7 @@ DESCRIPTION:Mängu algus: 20:00 (Europe/Madrid) · Naiste Superliga
 END:VEVENT
 BEGIN:VEVENT
 UID:superligabrf-20261219-batavo-mackenzie-fluminense@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261219T190000Z
 DTEND:20261219T204500Z
 SUMMARY:Batavo Mackenzie - Fluminense

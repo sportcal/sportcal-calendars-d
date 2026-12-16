@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bologna · Corn na hIodáile na mBan
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppaitaliafem-20250921-freedom-bologna-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:BOLOGNA | Corn na hIodáile na mBan | Céad babhta | ✈️ | Freed
+ om 🇮🇹
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Corn na hIodáile na
+  mBan\nStaid: Stadio Fratelli Paschiero\, Cuneo
+END:VEVENT
+BEGIN:VEVENT
+UID:coppaitaliafem-20250921-freedom-bologna@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250921T130000Z
+DTEND:20250921T144500Z
+SUMMARY:Freedom 3-4 Bologna
+DESCRIPTION:Corn na hIodáile na mBan
+LOCATION:Stadio Fratelli Paschiero\, Cuneo
+END:VEVENT
+BEGIN:VEVENT
+UID:coppaitaliafem-20251221-bologna-fiorentina-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251221
+DTEND;VALUE=DATE:20251222
+SUMMARY:BOLOGNA | Corn na hIodáile na mBan | Dara babhta | 🏟️ | Fiore
+ ntina 🇮🇹
+DESCRIPTION:Tús an chluiche: 14:30 (Europe/Madrid) · Corn na hIodáile na
+  mBan\nStaid: Campo Sportivo Luciano Bonarelli\, Granarolo dell'Emilia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppaitaliafem-20251221-bologna-fiorentina@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251221T133000Z
+DTEND:20251221T151500Z
+SUMMARY:Bologna 1-1 Fiorentina
+DESCRIPTION:Corn na hIodáile na mBan\nFiorentina won 4–2 on penalties.
+LOCATION:Campo Sportivo Luciano Bonarelli\, Granarolo dell'Emilia
+END:VEVENT
+END:VCALENDAR

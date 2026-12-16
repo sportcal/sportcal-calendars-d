@@ -1,0 +1,113 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Allerheiligen · Corn na hOstaire
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20110722-allerheiligen-gleinstatten-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110722
+DTEND;VALUE=DATE:20110723
+SUMMARY:ALLERHEILIGEN | Corn na hOstaire | Babhta tosaigh | 🏟️ | Glein
+ stätten 🇦🇹
+DESCRIPTION:Corn na hOstaire
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110722-allerheiligen-gleinstatten@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110722
+DTEND;VALUE=DATE:20110723
+SUMMARY:Allerheiligen 2-0 Gleinstätten
+DESCRIPTION:Corn na hOstaire
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110805-allerheiligen-vocklamarkt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110805
+DTEND;VALUE=DATE:20110806
+SUMMARY:ALLERHEILIGEN | Corn na hOstaire | Céad babhta | 🏟️ | Vöckla
+ markt 🇦🇹
+DESCRIPTION:Corn na hOstaire
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110805-allerheiligen-vocklamarkt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110805
+DTEND;VALUE=DATE:20110806
+SUMMARY:Allerheiligen 1-0 Vöcklamarkt
+DESCRIPTION:Corn na hOstaire
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110921-allerheiligen-austria-wien-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:ALLERHEILIGEN | Corn na hOstaire | Dara babhta | 🏟️ | Austria 
+ Wien 🇦🇹
+DESCRIPTION:Corn na hOstaire
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110921-allerheiligen-austria-wien@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:Allerheiligen 1-3 Austria Wien
+DESCRIPTION:Corn na hOstaire
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20120713-salzburger-ak-allerheiligen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120713
+DTEND;VALUE=DATE:20120714
+SUMMARY:ALLERHEILIGEN | Corn na hOstaire | Céad babhta | ✈️ | Salzburg
+ er AK 🇦🇹
+DESCRIPTION:Corn na hOstaire
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20120713-salzburger-ak-allerheiligen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120713
+DTEND;VALUE=DATE:20120714
+SUMMARY:Salzburger AK 0-5 Allerheiligen
+DESCRIPTION:Corn na hOstaire
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20120926-allerheiligen-rapid-wien-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120926
+DTEND;VALUE=DATE:20120927
+SUMMARY:ALLERHEILIGEN | Corn na hOstaire | Dara babhta | 🏟️ | Rapid Wi
+ en 🇦🇹
+DESCRIPTION:Corn na hOstaire
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20120926-allerheiligen-rapid-wien@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120926
+DTEND;VALUE=DATE:20120927
+SUMMARY:Allerheiligen 1-4 Rapid Wien
+DESCRIPTION:Corn na hOstaire
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140712-micheldorf-allerheiligen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140712
+DTEND;VALUE=DATE:20140713
+SUMMARY:ALLERHEILIGEN | Corn na hOstaire | Céad babhta | ✈️ | Micheldo
+ rf 🇦🇹
+DESCRIPTION:Tús an chluiche: 18:30 (Europe/Madrid) · Corn na hOstaire\nSt
+ aid: Cool&fair Arena\, Micheldorf
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140712-micheldorf-allerheiligen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140712T163000Z
+DTEND:20140712T181500Z
+SUMMARY:Micheldorf 2-1 Allerheiligen
+DESCRIPTION:Corn na hOstaire
+LOCATION:Cool&fair Arena\, Micheldorf
+END:VEVENT
+END:VCALENDAR

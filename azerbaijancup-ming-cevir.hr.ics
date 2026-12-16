@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mingəçevir · Kup Azerbajdžan
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20231130-imisli-ming-cevir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231130
+DTEND;VALUE=DATE:20231201
+SUMMARY:MINGƏÇEVIR | Kup Azerbajdžan | Drugo kolo | ✈️ | İmişli 
+ 🇦🇿
+DESCRIPTION:Početak: 10:30 (Europe/Madrid) · Kup Azerbajdžan\nStadion: H
+ eydar Aliyev Stadium\, Imishli
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20231130-imisli-ming-cevir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231130T093000Z
+DTEND:20231130T111500Z
+SUMMARY:İmişli 1-0 Mingəçevir
+DESCRIPTION:Kup Azerbajdžan
+LOCATION:Heydar Aliyev Stadium\, Imishli
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20241030-ming-cevir-zagatala-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:MINGƏÇEVIR | Kup Azerbajdžan | Drugo kolo | 🏟️ | Zagatala 
+ 🇦🇿
+DESCRIPTION:Početak: 11:00 (Europe/Madrid) · Kup Azerbajdžan\nStadion: Y
+ ashar Mammadzade Stadium\, Mingachevir
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20241030-ming-cevir-zagatala@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241030T100000Z
+DTEND:20241030T114500Z
+SUMMARY:Mingəçevir 1-0 Zagatala
+DESCRIPTION:Kup Azerbajdžan
+LOCATION:Yashar Mammadzade Stadium\, Mingachevir
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20241203-araz-naxc-van-ming-cevir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241203
+DTEND;VALUE=DATE:20241204
+SUMMARY:MINGƏÇEVIR | Kup Azerbajdžan | Last 16 | ✈️ | Araz-Naxçıva
+ n 🇦🇿
+DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Kup Azerbajdžan\nStadion: D
+ alga Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20241203-araz-naxc-van-ming-cevir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241203T120000Z
+DTEND:20241203T134500Z
+SUMMARY:Araz-Naxçıvan 3-1 Mingəçevir
+DESCRIPTION:Kup Azerbajdžan
+LOCATION:Dalga Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20251029-qabala-ming-cevir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:MINGƏÇEVIR | Kup Azerbajdžan | Drugo kolo | ✈️ | Qabala 🇦
+ 🇿
+DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Kup Azerbajdžan\nStadion: C
+ ity Stadium\, Qabala
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20251029-qabala-ming-cevir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251029T120000Z
+DTEND:20251029T134500Z
+SUMMARY:Qabala 5-1 Mingəçevir
+DESCRIPTION:Kup Azerbajdžan
+LOCATION:City Stadium\, Qabala
+END:VEVENT
+END:VCALENDAR

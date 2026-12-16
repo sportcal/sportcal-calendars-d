@@ -7,9 +7,751 @@ X-WR-CALNAME:Cove Rangers · Totes les competicions
 X-WR-CALDESC:Totes les competicions: League One\, Scottish Cup.
 X-SPORTCAL-COMBINED:scotleague1,scottishcup
 BEGIN:VEVENT
+UID:scottishcup-20110924-glasgow-university-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110924
+DTEND;VALUE=DATE:20110925
+SUMMARY:COVE | Купа на Шотландия | Първи кръг | ✈
+ ️ | Glasgow University 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Garscube Sports Complex
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20110924-glasgow-university-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110924T140000Z
+DTEND:20110924T154500Z
+SUMMARY:Glasgow University 0-4 Cove Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Garscube Sports Complex
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111022-vale-of-leithen-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111022
+DTEND;VALUE=DATE:20111023
+SUMMARY:COVE | Купа на Шотландия | Втори кръг | ✈
+ ️ | Vale of Leithen 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Victoria Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111022-vale-of-leithen-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111022T140000Z
+DTEND:20111022T154500Z
+SUMMARY:Vale of Leithen 3-2 Cove Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Victoria Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120929-cove-rangers-golspie-sutherland-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120929
+DTEND;VALUE=DATE:20120930
+SUMMARY:COVE | Купа на Шотландия | Втори кръг | 
+ 🏟️ | Golspie Sutherland 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Allan Park\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120929-cove-rangers-golspie-sutherland@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120929T140000Z
+DTEND:20120929T154500Z
+SUMMARY:Cove Rangers 7-0 Golspie Sutherland
+DESCRIPTION:Купа на Шотландия
+LOCATION:Allan Park\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121103-partick-thistle-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121103
+DTEND;VALUE=DATE:20121104
+SUMMARY:COVE | Купа на Шотландия | Трети кръг | ✈
+ ️ | Partick Thistle 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Firhill Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121103-partick-thistle-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121103T150000Z
+DTEND:20121103T164500Z
+SUMMARY:Partick Thistle 2-1 Cove Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Firhill Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131005-brora-rangers-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131005
+DTEND;VALUE=DATE:20131006
+SUMMARY:COVE | Купа на Шотландия | Втори кръг | ✈
+ ️ | Brora Rangers 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Dudgeon Park\, Brora
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131005-brora-rangers-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131005T140000Z
+DTEND:20131005T154500Z
+SUMMARY:Brora Rangers 1-1 Cove Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Dudgeon Park\, Brora
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131012-cove-rangers-brora-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131012
+DTEND;VALUE=DATE:20131013
+SUMMARY:COVE | Купа на Шотландия | Replays | 🏟️ | Brora
+  Rangers 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Allan Park\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131012-cove-rangers-brora-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131012T140000Z
+DTEND:20131012T154500Z
+SUMMARY:Cove Rangers 0-3 Brora Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Allan Park\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20140816-glasgow-university-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140816
+DTEND;VALUE=DATE:20140817
+SUMMARY:COVE | Купа на Шотландия | Предварителе
+ н кръг | ✈️ | Glasgow University 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Garscube Sports Complex - Field 3
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20140816-glasgow-university-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140816T140000Z
+DTEND:20140816T154500Z
+SUMMARY:Glasgow University 1-9 Cove Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Garscube Sports Complex - Field 3
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20140913-cove-rangers-hawick-royal-albert-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140913
+DTEND;VALUE=DATE:20140914
+SUMMARY:COVE | Купа на Шотландия | Първи кръг | 
+ 🏟️ | Hawick Royal Albert 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20140913-cove-rangers-hawick-royal-albert@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140913T140000Z
+DTEND:20140913T154500Z
+SUMMARY:Cove Rangers 9-0 Hawick Royal Albert
+DESCRIPTION:Купа на Шотландия
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141004-cove-rangers-annan-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141004
+DTEND;VALUE=DATE:20141005
+SUMMARY:COVE | Купа на Шотландия | Втори кръг | 
+ 🏟️ | Annan Athletic 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Allan Park\, Cove Bay
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141004-cove-rangers-annan-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141004T140000Z
+DTEND:20141004T154500Z
+SUMMARY:Cove Rangers 1-2 Annan Athletic
+DESCRIPTION:Купа на Шотландия
+LOCATION:Allan Park\, Cove Bay
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20150815-golspie-sutherland-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150815
+DTEND;VALUE=DATE:20150816
+SUMMARY:COVE | Купа на Шотландия | Preliminary rounds | ✈
+ ️ | Golspie Sutherland 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: King George V Park\, Golspie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20150815-golspie-sutherland-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150815T140000Z
+DTEND:20150815T154500Z
+SUMMARY:Golspie Sutherland 1-6 Cove Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:King George V Park\, Golspie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20150905-cove-rangers-st-cuthbert-wanderers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150905
+DTEND;VALUE=DATE:20150906
+SUMMARY:COVE | Купа на Шотландия | Preliminary rounds | 🏟
+ ️ | St Cuthbert Wanderers 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Harlaw Park\, Inverurie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20150905-cove-rangers-st-cuthbert-wanderers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150905T140000Z
+DTEND:20150905T154500Z
+SUMMARY:Cove Rangers 7-2 St Cuthbert Wanderers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Harlaw Park\, Inverurie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20150926-banks-o-dee-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150926
+DTEND;VALUE=DATE:20150927
+SUMMARY:COVE | Купа на Шотландия | Първи кръг | ✈
+ ️ | Banks O' Dee 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Spain Park\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20150926-banks-o-dee-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150926T140000Z
+DTEND:20150926T154500Z
+SUMMARY:Banks O' Dee 2-3 Cove Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Spain Park\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151102-fort-william-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151102
+DTEND;VALUE=DATE:20151103
+SUMMARY:COVE | Купа на Шотландия | Втори кръг | ✈
+ ️ | Fort William 🇬🇧
+DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Claggan Park\, Fort William
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151102-fort-william-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151102T200000Z
+DTEND:20151102T214500Z
+SUMMARY:Fort William 0-4 Cove Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Claggan Park\, Fort William
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151128-formartine-united-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151128
+DTEND;VALUE=DATE:20151129
+SUMMARY:COVE | Купа на Шотландия | Трети кръг | ✈
+ ️ | Formartine United 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: North Lodge Park\, Pitmedden
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151128-formartine-united-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151128T150000Z
+DTEND:20151128T164500Z
+SUMMARY:Formartine United 1-1 Cove Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:North Lodge Park\, Pitmedden
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151205-cove-rangers-formartine-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151205
+DTEND;VALUE=DATE:20151206
+SUMMARY:COVE | Купа на Шотландия | Replays | 🏟️ | Forma
+ rtine United 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Harlaw Park\, Inverurie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151205-cove-rangers-formartine-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151205T150000Z
+DTEND:20151205T164500Z
+SUMMARY:Cove Rangers 4-1 Formartine United
+DESCRIPTION:Купа на Шотландия
+LOCATION:Harlaw Park\, Inverurie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20160109-motherwell-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160109
+DTEND;VALUE=DATE:20160110
+SUMMARY:COVE | Купа на Шотландия | Четвърти кръг
+  | ✈️ | Motherwell 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Fir Park\, Motherwell
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20160109-motherwell-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160109T150000Z
+DTEND:20160109T164500Z
+SUMMARY:Motherwell 5-0 Cove Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Fir Park\, Motherwell
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161022-bonnyrigg-rose-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161022
+DTEND;VALUE=DATE:20161023
+SUMMARY:COVE | Купа на Шотландия | Втори кръг | ✈
+ ️ | Bonnyrigg Rose 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: New Dundas Park\, Bonnyrigg
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161022-bonnyrigg-rose-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161022T140000Z
+DTEND:20161022T154500Z
+SUMMARY:Bonnyrigg Rose 2-1 Cove Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:New Dundas Park\, Bonnyrigg
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171014-nairn-county-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171014
+DTEND;VALUE=DATE:20171015
+SUMMARY:COVE | Купа на Шотландия | Втори кръг | ✈
+ ️ | Nairn County 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Station Park\, Nairn
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171014-nairn-county-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171014T140000Z
+DTEND:20171014T154500Z
+SUMMARY:Nairn County 1-2 Cove Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Station Park\, Nairn
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171118-airdrieonians-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171118
+DTEND;VALUE=DATE:20171119
+SUMMARY:COVE | Купа на Шотландия | Трети кръг | ✈
+ ️ | Airdrieonians 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Excelsior Stadium\, Airdrie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171118-airdrieonians-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171118T150000Z
+DTEND:20171118T164500Z
+SUMMARY:Airdrieonians 2-3 Cove Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Excelsior Stadium\, Airdrie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180130-formartine-united-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180130
+DTEND;VALUE=DATE:20180131
+SUMMARY:COVE | Купа на Шотландия | Четвърти кръг
+  | ✈️ | Formartine United 🇬🇧
+DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: North Lodge Park\, Pitmedden
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180130-formartine-united-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180130T200000Z
+DTEND:20180130T214500Z
+SUMMARY:Formartine United 0-2 Cove Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:North Lodge Park\, Pitmedden
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180210-cove-rangers-falkirk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180210
+DTEND;VALUE=DATE:20180211
+SUMMARY:COVE | Купа на Шотландия | Пети кръг | 🏟
+ ️ | Falkirk 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Harlaw Park\, Inverurie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180210-cove-rangers-falkirk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180210T150000Z
+DTEND:20180210T164500Z
+SUMMARY:Cove Rangers 1-3 Falkirk
+DESCRIPTION:Купа на Шотландия
+LOCATION:Harlaw Park\, Inverurie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181020-cove-rangers-auchinleck-talbot-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181020
+DTEND;VALUE=DATE:20181021
+SUMMARY:COVE | Купа на Шотландия | Втори кръг | 
+ 🏟️ | Auchinleck Talbot 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Balmoral Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181020-cove-rangers-auchinleck-talbot@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181020T140000Z
+DTEND:20181020T154500Z
+SUMMARY:Cove Rangers 1-1 Auchinleck Talbot
+DESCRIPTION:Купа на Шотландия
+LOCATION:Balmoral Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181027-auchinleck-talbot-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181027
+DTEND;VALUE=DATE:20181028
+SUMMARY:COVE | Купа на Шотландия | Replay | ✈️ | Auchinl
+ eck Talbot 🇬🇧
+DESCRIPTION:Начало: 15:30 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Beechwood Park\, Auchinleck
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181027-auchinleck-talbot-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181027T133000Z
+DTEND:20181027T151500Z
+SUMMARY:Auchinleck Talbot 2-1 Cove Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Beechwood Park\, Auchinleck
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20191019-auchinleck-talbot-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191019
+DTEND;VALUE=DATE:20191020
+SUMMARY:COVE | Купа на Шотландия | Втори кръг | ✈
+ ️ | Auchinleck Talbot 🇬🇧
+DESCRIPTION:Начало: 15:30 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Beechwood Park\, Auchinleck
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20191019-auchinleck-talbot-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191019T133000Z
+DTEND:20191019T151500Z
+SUMMARY:Auchinleck Talbot 1-0 Cove Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Beechwood Park\, Auchinleck
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210109-alloa-athletic-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210109
+DTEND;VALUE=DATE:20210110
+SUMMARY:COVE | Купа на Шотландия | Втори кръг | ✈
+ ️ | Alloa Athletic 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210109-alloa-athletic-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210109T150000Z
+DTEND:20210109T164500Z
+SUMMARY:Alloa Athletic 2-3 Cove Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210404-rangers-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210404
+DTEND;VALUE=DATE:20210405
+SUMMARY:COVE | Купа на Шотландия | Трети кръг | ✈
+ ️ | Rangers 🇬🇧
+DESCRIPTION:Начало: 19:30 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210404-rangers-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210404T173000Z
+DTEND:20210404T191500Z
+SUMMARY:Rangers 4-0 Cove Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211127-cove-rangers-queen-of-the-south-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211127
+DTEND;VALUE=DATE:20211128
+SUMMARY:COVE | Купа на Шотландия | Трети кръг | 
+ 🏟️ | Queen of the South 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Balmoral Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211127-cove-rangers-queen-of-the-south@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211127T150000Z
+DTEND:20211127T164500Z
+SUMMARY:Cove Rangers 2-2 Queen of the South
+DESCRIPTION:Купа на Шотландия
+LOCATION:Balmoral Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211207-queen-of-the-south-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211207
+DTEND;VALUE=DATE:20211208
+SUMMARY:COVE | Купа на Шотландия | Replays | ✈️ | Queen 
+ of the South 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Palmerston Park\, Dumfries
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211207-queen-of-the-south-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211207T194500Z
+DTEND:20211207T213000Z
+SUMMARY:Queen of the South 0-3 Cove Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Palmerston Park\, Dumfries
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220120-hibernian-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220120
+DTEND;VALUE=DATE:20220121
+SUMMARY:COVE | Купа на Шотландия | Четвърти кръг
+  | ✈️ | Hibernian 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Easter Road\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220120-hibernian-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220120T194500Z
+DTEND:20220120T213000Z
+SUMMARY:Hibernian 1-0 Cove Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Easter Road\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20221126-cove-rangers-dunipace-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221126
+DTEND;VALUE=DATE:20221127
+SUMMARY:COVE | Купа на Шотландия | Трети кръг | 
+ 🏟️ | Dunipace 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Balmoral Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20221126-cove-rangers-dunipace@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221126T150000Z
+DTEND:20221126T164500Z
+SUMMARY:Cove Rangers 7-0 Dunipace
+DESCRIPTION:Купа на Шотландия
+LOCATION:Balmoral Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230131-cove-rangers-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230131
+DTEND;VALUE=DATE:20230201
+SUMMARY:COVE | Купа на Шотландия | Четвърти кръг
+  | 🏟️ | Ayr United 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Balmoral Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230131-cove-rangers-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230131T194500Z
+DTEND:20230131T213000Z
+SUMMARY:Cove Rangers 0-3 Ayr United
+DESCRIPTION:Купа на Шотландия
+LOCATION:Balmoral Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20231125-stirling-albion-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231125
+DTEND;VALUE=DATE:20231126
+SUMMARY:COVE | Купа на Шотландия | Трети кръг | ✈
+ ️ | Stirling Albion 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Forthbank Stadium\, Stirling
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20231125-stirling-albion-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231125T150000Z
+DTEND:20231125T164500Z
+SUMMARY:Stirling Albion 0-2 Cove Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Forthbank Stadium\, Stirling
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240130-brora-rangers-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240130
+DTEND;VALUE=DATE:20240131
+SUMMARY:COVE | Купа на Шотландия | Четвърти кръг
+  | ✈️ | Brora Rangers 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Dudgeon Park\, Brora
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240130-brora-rangers-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240130T194500Z
+DTEND:20240130T213000Z
+SUMMARY:Brora Rangers 1-3 Cove Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Dudgeon Park\, Brora
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240210-kilmarnock-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240210
+DTEND;VALUE=DATE:20240211
+SUMMARY:COVE | Купа на Шотландия | Пети кръг | ✈
+ ️ | Kilmarnock 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Rugby Park\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240210-kilmarnock-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240210T150000Z
+DTEND:20240210T164500Z
+SUMMARY:Kilmarnock 2-0 Cove Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Rugby Park\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20241130-cove-rangers-inverness-caledonian-thistle-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241130
+DTEND;VALUE=DATE:20241201
+SUMMARY:COVE | Купа на Шотландия | Трети кръг | 
+ 🏟️ | Inverness Caledonian Thistle 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Balmoral Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20241130-cove-rangers-inverness-caledonian-thistle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241130T150000Z
+DTEND:20241130T164500Z
+SUMMARY:Cove Rangers 2-0 Inverness Caledonian Thistle
+DESCRIPTION:Купа на Шотландия
+LOCATION:Balmoral Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250118-cove-rangers-forfar-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250118
+DTEND;VALUE=DATE:20250119
+SUMMARY:COVE | Купа на Шотландия | Четвърти кръг
+  | 🏟️ | Forfar Athletic 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Balmoral Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250118-cove-rangers-forfar-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250118T150000Z
+DTEND:20250118T164500Z
+SUMMARY:Cove Rangers 2-0 Forfar Athletic
+DESCRIPTION:Купа на Шотландия
+LOCATION:Balmoral Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250208-livingston-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250208
+DTEND;VALUE=DATE:20250209
+SUMMARY:COVE | Купа на Шотландия | Пети кръг | ✈
+ ️ | Livingston 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250208-livingston-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250208T150000Z
+DTEND:20250208T164500Z
+SUMMARY:Livingston 3-0 Cove Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20251129-st-johnstone-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251129
+DTEND;VALUE=DATE:20251130
+SUMMARY:COVE | Купа на Шотландия | Трети кръг | ✈
+ ️ | St Johnstone 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: McDiarmid Park\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20251129-st-johnstone-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251129T150000Z
+DTEND:20251129T164500Z
+SUMMARY:St Johnstone 1-2 Cove Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:McDiarmid Park\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20260117-kelty-hearts-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260117
+DTEND;VALUE=DATE:20260118
+SUMMARY:COVE | Купа на Шотландия | Четвърти кръг
+  | ✈️ | Kelty Hearts 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: New Central Park\, Kelty
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20260117-kelty-hearts-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260117T150000Z
+DTEND:20260117T164500Z
+SUMMARY:Kelty Hearts 1-1 Cove Rangers
+DESCRIPTION:Купа на Шотландия\nKelty Hearts won 5–3 on pen
+ alties.
+LOCATION:New Central Park\, Kelty
+END:VEVENT
+BEGIN:VEVENT
 UID:scottishcup-20261128-inverness-caledonian-thistle-cove-rangers-dia@spor
  tcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:COVE | Купа на Шотландия | Трети кръг | ✈
@@ -19,7 +761,7 @@ DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20261128-inverness-caledonian-thistle-cove-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Inverness Caledonian Thistle 5-0 Cove Rangers
@@ -28,7 +770,7 @@ LOCATION:Caledonian Stadium\, Inverness
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20261212-cove-rangers-queen-of-the-south-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:COVE | League One | 🏟️ | Queen of the South 🇬🇧
@@ -37,7 +779,7 @@ DESCRIPTION:Шотландска League One\nСтадион: Allan Park\, A
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20261212-cove-rangers-queen-of-the-south@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Cove Rangers 1-1 Queen of the South
@@ -46,27 +788,25 @@ LOCATION:Allan Park\, Aberdeen\, Aberdeen City
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20261215-cove-rangers-east-kilbride-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:COVE | League One | 🏟️ | East Kilbride 🇬🇧
-DESCRIPTION:Начален час в очакване на потвържд
- ение · Шотландска League One
+DESCRIPTION:Шотландска League One\nСтадион: Allan Park\, A
+ berdeen\, Aberdeen City
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20261215-cove-rangers-east-kilbride@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:Cove Rangers - East Kilbride · TBD
-DESCRIPTION:Очаква се потвърждение: началният 
- час все още не е официален. · Шотландска L
- eague One
+SUMMARY:Cove Rangers 1-2 East Kilbride
+DESCRIPTION:Шотландска League One
 LOCATION:Allan Park\, Aberdeen\, Aberdeen City
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20261219-east-fife-cove-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:COVE | League One | ✈️ | East Fife 🇬🇧
@@ -75,7 +815,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20261219-east-fife-cove-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:East Fife - Cove Rangers · TBD
@@ -86,7 +826,7 @@ LOCATION:Bayview Stadium\, Fife
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20261226-cove-rangers-peterhead-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:COVE | League One | 🏟️ | Peterhead 🇬🇧
@@ -95,7 +835,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20261226-cove-rangers-peterhead@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Cove Rangers - Peterhead · TBD
@@ -106,7 +846,7 @@ LOCATION:Allan Park\, Aberdeen\, Aberdeen City
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270102-montrose-cove-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:COVE | League One | ✈️ | Montrose 🇬🇧
@@ -115,7 +855,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270102-montrose-cove-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Montrose - Cove Rangers · TBD
@@ -126,7 +866,7 @@ LOCATION:Links Park\, Montrose
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270109-cove-rangers-airdrieonians-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:COVE | League One | 🏟️ | Airdrieonians 🇬🇧
@@ -135,7 +875,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270109-cove-rangers-airdrieonians@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Cove Rangers - Airdrieonians · TBD
@@ -146,7 +886,7 @@ LOCATION:Allan Park\, Aberdeen\, Aberdeen City
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270123-east-kilbride-cove-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:COVE | League One | ✈️ | East Kilbride 🇬🇧
@@ -155,7 +895,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270123-east-kilbride-cove-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:East Kilbride - Cove Rangers · TBD
@@ -166,7 +906,7 @@ LOCATION:K-Park Training Academy\, East Kilbride
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270130-cove-rangers-ross-county-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:COVE | League One | 🏟️ | Ross County 🇬🇧
@@ -175,7 +915,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270130-cove-rangers-ross-county@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Cove Rangers - Ross County · TBD
@@ -186,7 +926,7 @@ LOCATION:Allan Park\, Aberdeen\, Aberdeen City
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270213-queen-of-the-south-cove-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:COVE | League One | ✈️ | Queen of the South 🇬🇧
@@ -195,7 +935,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270213-queen-of-the-south-cove-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Queen of the South - Cove Rangers · TBD
@@ -206,7 +946,7 @@ LOCATION:Palmerston Park\, Dumfries
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270220-hamilton-academical-cove-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:COVE | League One | ✈️ | Hamilton Academical 🇬🇧
@@ -215,7 +955,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270220-hamilton-academical-cove-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Hamilton Academical - Cove Rangers · TBD
@@ -226,7 +966,7 @@ LOCATION:New Douglas Park\, South Lanarkshire
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270227-cove-rangers-alloa-athletic-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:COVE | League One | 🏟️ | Alloa Athletic 🇬🇧
@@ -235,7 +975,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270227-cove-rangers-alloa-athletic@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Cove Rangers - Alloa Athletic · TBD
@@ -246,7 +986,7 @@ LOCATION:Allan Park\, Aberdeen\, Aberdeen City
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270306-cove-rangers-east-fife-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:COVE | League One | 🏟️ | East Fife 🇬🇧
@@ -255,7 +995,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270306-cove-rangers-east-fife@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Cove Rangers - East Fife · TBD
@@ -266,7 +1006,7 @@ LOCATION:Allan Park\, Aberdeen\, Aberdeen City
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270313-airdrieonians-cove-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:COVE | League One | ✈️ | Airdrieonians 🇬🇧
@@ -275,7 +1015,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270313-airdrieonians-cove-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Airdrieonians - Cove Rangers · TBD
@@ -286,7 +1026,7 @@ LOCATION:Excelsior Stadium\, North Lanarkshire
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270320-peterhead-cove-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:COVE | League One | ✈️ | Peterhead 🇬🇧
@@ -295,7 +1035,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270320-peterhead-cove-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Peterhead - Cove Rangers · TBD
@@ -306,7 +1046,7 @@ LOCATION:Balmoor Stadium\, Peterhead
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270327-cove-rangers-montrose-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:COVE | League One | 🏟️ | Montrose 🇬🇧
@@ -315,7 +1055,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270327-cove-rangers-montrose@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Cove Rangers - Montrose · TBD
@@ -326,7 +1066,7 @@ LOCATION:Allan Park\, Aberdeen\, Aberdeen City
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270403-cove-rangers-queen-of-the-south-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:COVE | League One | 🏟️ | Queen of the South 🇬🇧
@@ -335,7 +1075,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270403-cove-rangers-queen-of-the-south@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Cove Rangers - Queen of the South · TBD
@@ -346,7 +1086,7 @@ LOCATION:Allan Park\, Aberdeen\, Aberdeen City
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270410-ross-county-cove-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:COVE | League One | ✈️ | Ross County 🇬🇧
@@ -355,7 +1095,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270410-ross-county-cove-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Ross County - Cove Rangers · TBD
@@ -366,7 +1106,7 @@ LOCATION:Victoria Park\, Dingwall
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270417-cove-rangers-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:COVE | League One | 🏟️ | Hamilton Academical 🇬🇧
@@ -375,7 +1115,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270417-cove-rangers-hamilton-academical@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Cove Rangers - Hamilton Academical · TBD
@@ -386,7 +1126,7 @@ LOCATION:Allan Park\, Aberdeen\, Aberdeen City
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270424-alloa-athletic-cove-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:COVE | League One | ✈️ | Alloa Athletic 🇬🇧
@@ -395,7 +1135,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270424-alloa-athletic-cove-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Alloa Athletic - Cove Rangers · TBD
@@ -406,7 +1146,7 @@ LOCATION:Recreation Park\, Alloa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270501-cove-rangers-east-kilbride-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:COVE | League One | 🏟️ | East Kilbride 🇬🇧
@@ -415,7 +1155,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270501-cove-rangers-east-kilbride@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Cove Rangers - East Kilbride · TBD

@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Thermaikos · Grški pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20190825-edessaikos-thermaikos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190825
+DTEND;VALUE=DATE:20190826
+SUMMARY:THERMAIKOS | Grški pokal | Qualifying rounds | ✈️ | Edessaikos
+  🇬🇷
+DESCRIPTION:Začetek: 16:00 (Europe/Madrid) · Grški pokal\nStadion: Munic
+ ipal Stadium of Edessa\, Edessa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190825-edessaikos-thermaikos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190825T140000Z
+DTEND:20190825T154500Z
+SUMMARY:Edessaikos 1-2 Thermaikos
+DESCRIPTION:Grški pokal
+LOCATION:Municipal Stadium of Edessa\, Edessa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190901-aetos-orfano-thermaikos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190901
+DTEND;VALUE=DATE:20190902
+SUMMARY:THERMAIKOS | Grški pokal | Qualifying rounds | ✈️ | Aetos Orfa
+ no 🇬🇷
+DESCRIPTION:Začetek: 15:30 (Europe/Madrid) · Grški pokal\nStadion: Ofryn
+ io Municipal Stadium\, Kavala
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190901-aetos-orfano-thermaikos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190901T133000Z
+DTEND:20190901T151500Z
+SUMMARY:Aetos Orfano 4-2 Thermaikos
+DESCRIPTION:Grški pokal
+LOCATION:Ofrynio Municipal Stadium\, Kavala
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210829-alexandroupoli-thermaikos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210829
+DTEND;VALUE=DATE:20210830
+SUMMARY:THERMAIKOS | Grški pokal | Qualifying rounds | ✈️ | Alexandrou
+ poli 🇬🇷
+DESCRIPTION:Začetek: 16:00 (Europe/Madrid) · Grški pokal\nStadion: Alexa
+ ndroupoli Stadium\, Alexandroupoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210829-alexandroupoli-thermaikos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210829T140000Z
+DTEND:20210829T154500Z
+SUMMARY:Alexandroupoli 2-0 Thermaikos
+DESCRIPTION:Grški pokal
+LOCATION:Alexandroupoli Stadium\, Alexandroupoli
+END:VEVENT
+END:VCALENDAR

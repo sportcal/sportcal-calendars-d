@@ -7,9 +7,232 @@ X-WR-CALNAME:SC Schwaz · Corn na hOstaire
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:austriancup-20100727-fc-wacker-innsbruck-ii-sc-schwaz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100727
+DTEND;VALUE=DATE:20100728
+SUMMARY:SCHWAZ | Corn na hOstaire | Babhta tosaigh | ✈️ | FC Wacker Inn
+ sbruck II 🇦🇹
+DESCRIPTION:Corn na hOstaire
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20100727-fc-wacker-innsbruck-ii-sc-schwaz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100727
+DTEND;VALUE=DATE:20100728
+SUMMARY:FC Wacker Innsbruck II 5-0 SC Schwaz
+DESCRIPTION:Corn na hOstaire
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20160716-sc-schwaz-fc-bergheim-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160716
+DTEND;VALUE=DATE:20160717
+SUMMARY:SCHWAZ | Corn na hOstaire | Céad babhta | 🏟️ | FC Bergheim 
+ 🇦🇹
+DESCRIPTION:Tús an chluiche: 18:00 (Europe/Madrid) · Corn na hOstaire\nSt
+ aid: Silberstadt-Arena\, Schwaz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20160716-sc-schwaz-fc-bergheim@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160716T160000Z
+DTEND:20160716T174500Z
+SUMMARY:SC Schwaz 4-3 FC Bergheim
+DESCRIPTION:Corn na hOstaire
+LOCATION:Silberstadt-Arena\, Schwaz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20160920-sc-schwaz-floridsdorfer-ac-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160920
+DTEND;VALUE=DATE:20160921
+SUMMARY:SCHWAZ | Corn na hOstaire | Dara babhta | 🏟️ | Floridsdorfer A
+ C 🇦🇹
+DESCRIPTION:Tús an chluiche: 18:00 (Europe/Madrid) · Corn na hOstaire\nSt
+ aid: Silberstadt-Arena\, Schwaz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20160920-sc-schwaz-floridsdorfer-ac@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160920T160000Z
+DTEND:20160920T174500Z
+SUMMARY:SC Schwaz 0-1 Floridsdorfer AC
+DESCRIPTION:Corn na hOstaire
+LOCATION:Silberstadt-Arena\, Schwaz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170716-sc-schwaz-rapid-wien-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170716
+DTEND;VALUE=DATE:20170717
+SUMMARY:SCHWAZ | Corn na hOstaire | Céad babhta | 🏟️ | Rapid Wien 
+ 🇦🇹
+DESCRIPTION:Tús an chluiche: 09:00 (Europe/Madrid) · Corn na hOstaire\nSt
+ aid: Silberstadt Arena Schwaz\, Schwaz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170716-sc-schwaz-rapid-wien@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170716T070000Z
+DTEND:20170716T084500Z
+SUMMARY:SC Schwaz 0-2 Rapid Wien
+DESCRIPTION:Corn na hOstaire
+LOCATION:Silberstadt Arena Schwaz\, Schwaz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20190721-sc-schwaz-kapfenberger-sv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190721
+DTEND;VALUE=DATE:20190722
+SUMMARY:SCHWAZ | Corn na hOstaire | Céad babhta | 🏟️ | Kapfenberger S
+ V 🇦🇹
+DESCRIPTION:Tús an chluiche: 19:00 (Europe/Madrid) · Corn na hOstaire\nSt
+ aid: Silberstadt Arena Schwaz\, Schwaz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20190721-sc-schwaz-kapfenberger-sv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190721T170000Z
+DTEND:20190721T184500Z
+SUMMARY:SC Schwaz 1-3 Kapfenberger SV
+DESCRIPTION:Corn na hOstaire
+LOCATION:Silberstadt Arena Schwaz\, Schwaz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20200930-sc-schwaz-vfb-hohenems-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200930
+DTEND;VALUE=DATE:20201001
+SUMMARY:SCHWAZ | Corn na hOstaire | Céad babhta | 🏟️ | VfB Hohenems 
+ 🇦🇹
+DESCRIPTION:Tús an chluiche: 19:00 (Europe/Madrid) · Corn na hOstaire\nSt
+ aid: Silberstadt Arena\, Schwaz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20200930-sc-schwaz-vfb-hohenems@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200930T170000Z
+DTEND:20200930T184500Z
+SUMMARY:SC Schwaz 1-3 VfB Hohenems
+DESCRIPTION:Corn na hOstaire
+LOCATION:Silberstadt Arena\, Schwaz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20210716-sc-schwaz-sv-horn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210716
+DTEND;VALUE=DATE:20210717
+SUMMARY:SCHWAZ | Corn na hOstaire | Céad babhta | 🏟️ | SV Horn 🇦
+ 🇹
+DESCRIPTION:Tús an chluiche: 18:00 (Europe/Madrid) · Corn na hOstaire\nSt
+ aid: Silberstadt Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20210716-sc-schwaz-sv-horn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210716T160000Z
+DTEND:20210716T174500Z
+SUMMARY:SC Schwaz 1-0 SV Horn
+DESCRIPTION:Corn na hOstaire
+LOCATION:Silberstadt Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20210921-sc-schwaz-st-polten-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210921
+DTEND;VALUE=DATE:20210922
+SUMMARY:SCHWAZ | Corn na hOstaire | Dara babhta | 🏟️ | St. Pölten 
+ 🇦🇹
+DESCRIPTION:Tús an chluiche: 17:30 (Europe/Madrid) · Corn na hOstaire\nSt
+ aid: Silberstadt Arena\, Sankt Pölten
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20210921-sc-schwaz-st-polten@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210921T153000Z
+DTEND:20210921T171500Z
+SUMMARY:SC Schwaz 2-3 St. Pölten
+DESCRIPTION:Corn na hOstaire
+LOCATION:Silberstadt Arena\, Sankt Pölten
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20220716-sc-schwaz-lask-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220716
+DTEND;VALUE=DATE:20220717
+SUMMARY:SCHWAZ | Corn na hOstaire | Céad babhta | 🏟️ | LASK 🇦🇹
+DESCRIPTION:Tús an chluiche: 18:00 (Europe/Madrid) · Corn na hOstaire\nSt
+ aid: Silberstadt Arena Schwaz\, Schwaz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20220716-sc-schwaz-lask@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220716T160000Z
+DTEND:20220716T174500Z
+SUMMARY:SC Schwaz 1-9 LASK
+DESCRIPTION:Corn na hOstaire
+LOCATION:Silberstadt Arena Schwaz\, Schwaz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20240727-sc-schwaz-schwarz-wei-bregenz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240727
+DTEND;VALUE=DATE:20240728
+SUMMARY:SCHWAZ | Corn na hOstaire | Céad babhta | 🏟️ | Schwarz-Weiß 
+ Bregenz 🇦🇹
+DESCRIPTION:Corn na hOstaire\nStaid: Silberstadt Arena\, Schwaz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20240727-sc-schwaz-schwarz-wei-bregenz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240727
+DTEND;VALUE=DATE:20240728
+SUMMARY:SC Schwaz 0-2 Schwarz-Weiß Bregenz
+DESCRIPTION:Corn na hOstaire
+LOCATION:Silberstadt Arena\, Schwaz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250725-intemann-fc-lauterach-sc-schwaz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250725
+DTEND;VALUE=DATE:20250726
+SUMMARY:SCHWAZ | Corn na hOstaire | Céad babhta | ✈️ | Intemann FC Lau
+ terach 🇦🇹
+DESCRIPTION:Corn na hOstaire\nStaid: Bruno Pezzey Stadium\, Lauterach
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250725-intemann-fc-lauterach-sc-schwaz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250725
+DTEND;VALUE=DATE:20250726
+SUMMARY:Intemann FC Lauterach 0-5 SC Schwaz
+DESCRIPTION:Corn na hOstaire
+LOCATION:Bruno Pezzey Stadium\, Lauterach
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250827-sc-schwaz-blau-wei-linz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250827
+DTEND;VALUE=DATE:20250828
+SUMMARY:SCHWAZ | Corn na hOstaire | Dara babhta | 🏟️ | Blau-Weiß Linz
+  🇦🇹
+DESCRIPTION:Tús an chluiche: 20:30 (Europe/Madrid) · Corn na hOstaire\nSt
+ aid: Silberstadt Arena Schwaz Nebenspielfeld\, Schwaz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250827-sc-schwaz-blau-wei-linz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250827T183000Z
+DTEND:20250827T201500Z
+SUMMARY:SC Schwaz 0-3 Blau-Weiß Linz
+DESCRIPTION:Corn na hOstaire
+LOCATION:Silberstadt Arena Schwaz Nebenspielfeld\, Schwaz
+END:VEVENT
+BEGIN:VEVENT
 UID:austriancup-20260726-sc-schwaz-spg-wallern-st-marienkirchen-dia@sportca
  l
-DTSTAMP:20261211T190045Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:SCHWAZ | Corn na hOstaire | Céad babhta | 🏟️ | SPG Wallern / 
@@ -19,7 +242,7 @@ DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Corn na hOstaire\nSt
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20260726-sc-schwaz-spg-wallern-st-marienkirchen@sportcal
-DTSTAMP:20261211T190045Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260726T150000Z
 DTEND:20260726T164500Z
 SUMMARY:SC Schwaz 2-3 SPG Wallern / St. Marienkirchen

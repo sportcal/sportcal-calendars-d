@@ -1,0 +1,210 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Malahide United · Corn Éire
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20120331-malahide-united-college-corinthians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120331
+DTEND;VALUE=DATE:20120401
+SUMMARY:MALAHIDE UNITED | Corn Éire | Céad babhta | 🏟️ | College Cor
+ inthians 🇮🇪
+DESCRIPTION:Corn Éire\nStaid: Gannon Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120331-malahide-united-college-corinthians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120331
+DTEND;VALUE=DATE:20120401
+SUMMARY:Malahide United 2-1 College Corinthians
+DESCRIPTION:Corn Éire
+LOCATION:Gannon Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120525-blarney-united-malahide-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120525
+DTEND;VALUE=DATE:20120526
+SUMMARY:MALAHIDE UNITED | Corn Éire | Dara babhta | ✈️ | Blarney Unite
+ d 🇮🇪
+DESCRIPTION:Corn Éire\nStaid: O'Shea Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120525-blarney-united-malahide-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120525
+DTEND;VALUE=DATE:20120526
+SUMMARY:Blarney United 1-4 Malahide United
+DESCRIPTION:Corn Éire
+LOCATION:O'Shea Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120824-malahide-united-dundalk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120824
+DTEND;VALUE=DATE:20120825
+SUMMARY:MALAHIDE UNITED | Corn Éire | Tríú babhta | 🏟️ | Dundalk 
+ 🇮🇪
+DESCRIPTION:Corn Éire\nStaid: Gannon Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120824-malahide-united-dundalk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120824
+DTEND;VALUE=DATE:20120825
+SUMMARY:Malahide United 0-4 Dundalk
+DESCRIPTION:Corn Éire
+LOCATION:Gannon Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20140822-derry-city-f-c-malahide-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140822
+DTEND;VALUE=DATE:20140823
+SUMMARY:MALAHIDE UNITED | Corn Éire | Tríú babhta | ✈️ | Derry City 
+ F.C. 🇮🇪
+DESCRIPTION:Corn Éire\nStaid: Brandywell Stadium\, Derry
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20140822-derry-city-f-c-malahide-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140822
+DTEND;VALUE=DATE:20140823
+SUMMARY:Derry City F.C. 3-0 Malahide United
+DESCRIPTION:Corn Éire
+LOCATION:Brandywell Stadium\, Derry
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150425-malahide-united-tolka-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150425
+DTEND;VALUE=DATE:20150426
+SUMMARY:MALAHIDE UNITED | Corn Éire | Céad babhta | 🏟️ | Tolka Rover
+ s 🇮🇪
+DESCRIPTION:Tús an chluiche: 20:45 (Europe/Madrid) · Corn Éire
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150425-malahide-united-tolka-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150425T184500Z
+DTEND:20150425T203000Z
+SUMMARY:Malahide United 2-1 Tolka Rovers
+DESCRIPTION:Corn Éire
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150601-mayfield-united-malahide-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150601
+DTEND;VALUE=DATE:20150602
+SUMMARY:MALAHIDE UNITED | Corn Éire | Dara babhta | ✈️ | Mayfield Unit
+ ed 🇮🇪
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Corn Éire
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150601-mayfield-united-malahide-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150601T130000Z
+DTEND:20150601T144500Z
+SUMMARY:Mayfield United 1-3 Malahide United
+DESCRIPTION:Corn Éire
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190420-ucc-malahide-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190420
+DTEND;VALUE=DATE:20190421
+SUMMARY:MALAHIDE UNITED | Corn Éire | Babhta cáilithe | ✈️ | UCC 🇮
+ 🇪
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn Éire\nStaid: T
+ he Farm\, Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190420-ucc-malahide-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190420T140000Z
+DTEND:20190420T154500Z
+SUMMARY:UCC 0-2 Malahide United
+DESCRIPTION:Corn Éire
+LOCATION:The Farm\, Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190810-crumlin-united-malahide-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190810
+DTEND;VALUE=DATE:20190811
+SUMMARY:MALAHIDE UNITED | Corn Éire | Céad babhta | ✈️ | Crumlin Unit
+ ed 🇮🇪
+DESCRIPTION:Tús an chluiche: 19:00 (Europe/Madrid) · Corn Éire\nStaid: P
+ earse Park\, Crumlin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190810-crumlin-united-malahide-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190810T170000Z
+DTEND:20190810T184500Z
+SUMMARY:Crumlin United 3-1 Malahide United
+DESCRIPTION:Corn Éire
+LOCATION:Pearse Park\, Crumlin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20210723-maynooth-university-town-malahide-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210723
+DTEND;VALUE=DATE:20210724
+SUMMARY:MALAHIDE UNITED | Corn Éire | Céad babhta | ✈️ | Maynooth Uni
+ versity Town 🇮🇪
+DESCRIPTION:Tús an chluiche: 21:00 (Europe/Madrid) · Corn Éire\nStaid: N
+ UI Maynooth Astro\, Maynooth\, County Kildare
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20210723-maynooth-university-town-malahide-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210723T190000Z
+DTEND:20210723T204500Z
+SUMMARY:Maynooth University Town 4-0 Malahide United
+DESCRIPTION:Corn Éire
+LOCATION:NUI Maynooth Astro\, Maynooth\, County Kildare
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220731-salthill-devon-malahide-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220731
+DTEND;VALUE=DATE:20220801
+SUMMARY:MALAHIDE UNITED | Corn Éire | Céad babhta | ✈️ | Salthill Dev
+ on 🇮🇪
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Corn Éire\nStaid: D
+ rom Soccer Park\, Drom East\, County Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220731-salthill-devon-malahide-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220731T130000Z
+DTEND:20220731T144500Z
+SUMMARY:Salthill Devon 2-2 Malahide United
+DESCRIPTION:Corn Éire\nMalahide United won 6–5 on penalties.
+LOCATION:Drom Soccer Park\, Drom East\, County Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220827-malahide-united-waterford-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220827
+DTEND;VALUE=DATE:20220828
+SUMMARY:MALAHIDE UNITED | Corn Éire | Dara babhta | 🏟️ | Waterford 
+ 🇮🇪
+DESCRIPTION:Tús an chluiche: 18:00 (Europe/Madrid) · Corn Éire\nStaid: G
+ annon Park\, Malahide\, County Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220827-malahide-united-waterford@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220827T160000Z
+DTEND:20220827T174500Z
+SUMMARY:Malahide United 0-6 Waterford
+DESCRIPTION:Corn Éire
+LOCATION:Gannon Park\, Malahide\, County Dublin
+END:VEVENT
+END:VCALENDAR

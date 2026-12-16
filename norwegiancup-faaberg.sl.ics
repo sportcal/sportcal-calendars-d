@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Faaberg · Norveški pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20120501-faaberg-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120501
+DTEND;VALUE=DATE:20120502
+SUMMARY:FAABERG | Norveški pokal | Prvi krog | 🏟️ | HamKam 🇳🇴
+DESCRIPTION:Začetek: 18:00 (Europe/Madrid) · Norveški pokal\nStadion: St
+ ampesletta\, Fåberg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120501-faaberg-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120501T160000Z
+DTEND:20120501T174500Z
+SUMMARY:Faaberg 3-5 HamKam
+DESCRIPTION:Norveški pokal
+LOCATION:Stampesletta\, Fåberg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190502-faaberg-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190502
+DTEND;VALUE=DATE:20190503
+SUMMARY:FAABERG | Norveški pokal | Prvi krog | 🏟️ | Vålerenga 🇳
+ 🇴
+DESCRIPTION:Začetek: 18:00 (Europe/Madrid) · Norveški pokal\nStadion: Jo
+ rekstad Hovedbanen\, Fåberg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190502-faaberg-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190502T160000Z
+DTEND:20190502T174500Z
+SUMMARY:Faaberg 0-3 Vålerenga
+DESCRIPTION:Norveški pokal
+LOCATION:Jorekstad Hovedbanen\, Fåberg
+END:VEVENT
+END:VCALENDAR

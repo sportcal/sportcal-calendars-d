@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fylde · FA-bikar kvenna
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20161204-west-bromwich-albion-fylde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161204
+DTEND;VALUE=DATE:20161205
+SUMMARY:FYLDE | FA-bikar kvenna | First round proper | ✈️ | West Bromwi
+ ch Albion 🇬🇧
+DESCRIPTION:FA-bikar kvenna\nLeikvangur: Dales Lane\, Rushall
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20161204-west-bromwich-albion-fylde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161204
+DTEND;VALUE=DATE:20161205
+SUMMARY:West Bromwich Albion 4-1 Fylde
+DESCRIPTION:FA-bikar kvenna
+LOCATION:Dales Lane\, Rushall
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171203-fylde-guiseley-vixens-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171203
+DTEND;VALUE=DATE:20171204
+SUMMARY:FYLDE | FA-bikar kvenna | Second round proper | 🏟️ | Guiseley 
+ Vixens 🇬🇧
+DESCRIPTION:FA-bikar kvenna\nLeikvangur: Mill Farm Sports Village\, Medlar-
+ with-Wesham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171203-fylde-guiseley-vixens@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171203
+DTEND;VALUE=DATE:20171204
+SUMMARY:Fylde 2-0 Guiseley Vixens
+DESCRIPTION:FA-bikar kvenna
+LOCATION:Mill Farm Sports Village\, Medlar-with-Wesham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20180107-fylde-plymouth-argyle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180107
+DTEND;VALUE=DATE:20180108
+SUMMARY:FYLDE | FA-bikar kvenna | Third round proper | 🏟️ | Plymouth A
+ rgyle 🇬🇧
+DESCRIPTION:FA-bikar kvenna\nLeikvangur: University of Central Lancashire S
+ ports Arena\, Preston
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20180107-fylde-plymouth-argyle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180107
+DTEND;VALUE=DATE:20180108
+SUMMARY:Fylde 1-3 Plymouth Argyle
+DESCRIPTION:FA-bikar kvenna
+LOCATION:University of Central Lancashire Sports Arena\, Preston
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20181202-sunderland-fylde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181202
+DTEND;VALUE=DATE:20181203
+SUMMARY:FYLDE | FA-bikar kvenna | Second round proper | ✈️ | Sunderland
+  🇬🇧
+DESCRIPTION:FA-bikar kvenna\nLeikvangur: Eppleton Colliery Welfare Ground\,
+  Hetton-le-Hole
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20181202-sunderland-fylde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181202
+DTEND;VALUE=DATE:20181203
+SUMMARY:Sunderland 1-3 Fylde
+DESCRIPTION:FA-bikar kvenna
+LOCATION:Eppleton Colliery Welfare Ground\, Hetton-le-Hole
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20190106-keynsham-town-fylde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190106
+DTEND;VALUE=DATE:20190107
+SUMMARY:FYLDE | FA-bikar kvenna | Third round proper | ✈️ | Keynsham To
+ wn 🇬🇧
+DESCRIPTION:FA-bikar kvenna\nLeikvangur: Crown Field\, Keynsham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20190106-keynsham-town-fylde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190106
+DTEND;VALUE=DATE:20190107
+SUMMARY:Keynsham Town 2-1 Fylde
+DESCRIPTION:FA-bikar kvenna
+LOCATION:Crown Field\, Keynsham
+END:VEVENT
+END:VCALENDAR

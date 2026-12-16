@@ -1,0 +1,328 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Egaleo · Grikklandsbikarinn
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20190915-xenophon-krestena-egaleo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190915
+DTEND;VALUE=DATE:20190916
+SUMMARY:EGALEO | Grikklandsbikarinn | Qualifying rounds | ✈️ | Xenophon
+  Krestena 🇬🇷
+DESCRIPTION:Upphaf leiks: 15:00 (Europe/Madrid) · Grikklandsbikarinn\nLeik
+ vangur: Pyrgos Municipal Stadium\, Pyrgos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190915-xenophon-krestena-egaleo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190915T130000Z
+DTEND:20190915T144500Z
+SUMMARY:Xenophon Krestena 1-2 Egaleo
+DESCRIPTION:Grikklandsbikarinn
+LOCATION:Pyrgos Municipal Stadium\, Pyrgos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190925-egaleo-ergotelis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190925
+DTEND;VALUE=DATE:20190926
+SUMMARY:EGALEO | Grikklandsbikarinn | Qualifying rounds | 🏟️ | Ergotel
+ is 🇬🇷
+DESCRIPTION:Upphaf leiks: 15:00 (Europe/Madrid) · Grikklandsbikarinn\nLeik
+ vangur: Stavros Mavrothalassitis Stadium\, Aigaleo
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190925-egaleo-ergotelis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190925T130000Z
+DTEND:20190925T144500Z
+SUMMARY:Egaleo 0-2 Ergotelis
+DESCRIPTION:Grikklandsbikarinn
+LOCATION:Stavros Mavrothalassitis Stadium\, Aigaleo
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210929-egaleo-chania-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210929
+DTEND;VALUE=DATE:20210930
+SUMMARY:EGALEO | Grikklandsbikarinn | Qualifying rounds | 🏟️ | Chania 
+ 🇬🇷
+DESCRIPTION:Upphaf leiks: 15:00 (Europe/Madrid) · Grikklandsbikarinn\nLeik
+ vangur: Grigoris Lambrakis Stadium\, Kallithea
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210929-egaleo-chania@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210929T130000Z
+DTEND:20210929T144500Z
+SUMMARY:Egaleo 2-1 Chania
+DESCRIPTION:Grikklandsbikarinn
+LOCATION:Grigoris Lambrakis Stadium\, Kallithea
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20211006-panachaiki-egaleo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211006
+DTEND;VALUE=DATE:20211007
+SUMMARY:EGALEO | Grikklandsbikarinn | Qualifying rounds | ✈️ | Panachai
+ ki 🇬🇷
+DESCRIPTION:Upphaf leiks: 15:00 (Europe/Madrid) · Grikklandsbikarinn\nLeik
+ vangur: Kostas Davourlis Stadium\, Patras
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20211006-panachaiki-egaleo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211006T130000Z
+DTEND:20211006T144500Z
+SUMMARY:Panachaiki 1-0 Egaleo
+DESCRIPTION:Grikklandsbikarinn
+LOCATION:Kostas Davourlis Stadium\, Patras
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20221005-egaleo-panserraikos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221005
+DTEND;VALUE=DATE:20221006
+SUMMARY:EGALEO | Grikklandsbikarinn | Qualifying rounds | 🏟️ | Panserr
+ aikos 🇬🇷
+DESCRIPTION:Upphaf leiks: 15:00 (Europe/Madrid) · Grikklandsbikarinn\nLeik
+ vangur: Stavros Mavrothalassitis Stadium\, Aigaleo
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20221005-egaleo-panserraikos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221005T130000Z
+DTEND:20221005T144500Z
+SUMMARY:Egaleo 1-2 Panserraikos
+DESCRIPTION:Grikklandsbikarinn
+LOCATION:Stavros Mavrothalassitis Stadium\, Aigaleo
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20230913-makedonikos-egaleo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230913
+DTEND;VALUE=DATE:20230914
+SUMMARY:EGALEO | Grikklandsbikarinn | Qualifying rounds | ✈️ | Makedoni
+ kos 🇬🇷
+DESCRIPTION:Upphaf leiks: 15:00 (Europe/Madrid) · Grikklandsbikarinn\nLeik
+ vangur: Makedonikos Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20230913-makedonikos-egaleo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230913T130000Z
+DTEND:20230913T144500Z
+SUMMARY:Makedonikos 0-4 Egaleo
+DESCRIPTION:Grikklandsbikarinn
+LOCATION:Makedonikos Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20231004-egaleo-diagoras-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231004
+DTEND;VALUE=DATE:20231005
+SUMMARY:EGALEO | Grikklandsbikarinn | Qualifying rounds | 🏟️ | Diagora
+ s 🇬🇷
+DESCRIPTION:Upphaf leiks: 12:30 (Europe/Madrid) · Grikklandsbikarinn\nLeik
+ vangur: Stavros Mavrothalassitis Stadium\, Aigaleo
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20231004-egaleo-diagoras@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231004T103000Z
+DTEND:20231004T121500Z
+SUMMARY:Egaleo 0-2 Diagoras
+DESCRIPTION:Grikklandsbikarinn
+LOCATION:Stavros Mavrothalassitis Stadium\, Aigaleo
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240908-smolikas-falani-egaleo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:EGALEO | Grikklandsbikarinn | Qualifying rounds | ✈️ | Smolikas
+  Falani 🇬🇷
+DESCRIPTION:Upphaf leiks: 15:30 (Europe/Madrid) · Grikklandsbikarinn\nLeik
+ vangur: Filippoupoli Stadium\, Larissa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240908-smolikas-falani-egaleo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240908T133000Z
+DTEND:20240908T151500Z
+SUMMARY:Smolikas Falani 0-1 Egaleo
+DESCRIPTION:Grikklandsbikarinn
+LOCATION:Filippoupoli Stadium\, Larissa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240915-egaleo-iraklis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240915
+DTEND;VALUE=DATE:20240916
+SUMMARY:EGALEO | Grikklandsbikarinn | Qualifying rounds | 🏟️ | Iraklis
+  🇬🇷
+DESCRIPTION:Upphaf leiks: 15:30 (Europe/Madrid) · Grikklandsbikarinn\nLeik
+ vangur: Stavros Mavrothalassitis Stadium\, Aigaleo
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240915-egaleo-iraklis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240915T133000Z
+DTEND:20240915T151500Z
+SUMMARY:Egaleo 1-1 Iraklis
+DESCRIPTION:Grikklandsbikarinn\nEgaleo won 4–3 on penalties.
+LOCATION:Stavros Mavrothalassitis Stadium\, Aigaleo
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240925-egaleo-kampaniakos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240925
+DTEND;VALUE=DATE:20240926
+SUMMARY:EGALEO | Grikklandsbikarinn | Qualifying rounds | 🏟️ | Kampani
+ akos 🇬🇷
+DESCRIPTION:Upphaf leiks: 15:00 (Europe/Madrid) · Grikklandsbikarinn\nLeik
+ vangur: Stavros Mavrothalassitis Stadium\, Aigaleo
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240925-egaleo-kampaniakos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240925T130000Z
+DTEND:20240925T144500Z
+SUMMARY:Egaleo 3-2 Kampaniakos
+DESCRIPTION:Grikklandsbikarinn
+LOCATION:Stavros Mavrothalassitis Stadium\, Aigaleo
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20241030-egaleo-paok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:EGALEO | Grikklandsbikarinn | 16-liða úrslit | 🏟️ | PAOK 
+ 🇬🇷
+DESCRIPTION:Upphaf leiks: 14:30 (Europe/Madrid) · Grikklandsbikarinn\nLeik
+ vangur: Stavros Mavrothalassitis Stadium\, Aigaleo
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20241030-egaleo-paok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241030T133000Z
+DTEND:20241030T151500Z
+SUMMARY:Egaleo 0-3 PAOK
+DESCRIPTION:Grikklandsbikarinn
+LOCATION:Stavros Mavrothalassitis Stadium\, Aigaleo
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20241204-paok-egaleo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+SUMMARY:EGALEO | Grikklandsbikarinn | 16-liða úrslit | ✈️ | PAOK 🇬
+ 🇷
+DESCRIPTION:Upphaf leiks: 14:30 (Europe/Madrid) · Grikklandsbikarinn\nLeik
+ vangur: Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20241204-paok-egaleo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241204T133000Z
+DTEND:20241204T151500Z
+SUMMARY:PAOK 7-1 Egaleo
+DESCRIPTION:Grikklandsbikarinn
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20250819-egaleo-panargiakos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250819
+DTEND;VALUE=DATE:20250820
+SUMMARY:EGALEO | Grikklandsbikarinn | Undankeppnisumferð | 🏟️ | Panar
+ giakos 🇬🇷
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Grikklandsbikarinn\nLeik
+ vangur: Stavros Mavrothalassitis Stadium\, Aigaleo
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20250819-egaleo-panargiakos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250819T140000Z
+DTEND:20250819T154500Z
+SUMMARY:Egaleo 1-1 Panargiakos
+DESCRIPTION:Grikklandsbikarinn\nEgaleo won 6–5 on penalties.
+LOCATION:Stavros Mavrothalassitis Stadium\, Aigaleo
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20250917-egaleo-aek-athens-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:EGALEO | Grikklandsbikarinn | U1 | 🏟️ | AEK Athens 🇬🇷
+DESCRIPTION:Upphaf leiks: 15:00 (Europe/Madrid) · Grikklandsbikarinn\nLeik
+ vangur: Stavros Mavrothalassitis Stadium\, Aigaleo
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20250917-egaleo-aek-athens@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250917T130000Z
+DTEND:20250917T144500Z
+SUMMARY:Egaleo 0-1 AEK Athens
+DESCRIPTION:Grikklandsbikarinn
+LOCATION:Stavros Mavrothalassitis Stadium\, Aigaleo
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20250924-hellas-syros-egaleo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250924
+DTEND;VALUE=DATE:20250925
+SUMMARY:EGALEO | Grikklandsbikarinn | U2 | ✈️ | Hellas Syros 🇬🇷
+DESCRIPTION:Upphaf leiks: 15:30 (Europe/Madrid) · Grikklandsbikarinn\nLeik
+ vangur: Ermoupoli Municipal Stadium\, Ermoupoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20250924-hellas-syros-egaleo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250924T133000Z
+DTEND:20250924T151500Z
+SUMMARY:Hellas Syros 3-0 Egaleo
+DESCRIPTION:Grikklandsbikarinn
+LOCATION:Ermoupoli Municipal Stadium\, Ermoupoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20251029-egaleo-aris-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:EGALEO | Grikklandsbikarinn | U3 | 🏟️ | Aris 🇬🇷
+DESCRIPTION:Upphaf leiks: 14:00 (Europe/Madrid) · Grikklandsbikarinn\nLeik
+ vangur: Municipal Stadium of Karditsa\, Karditsa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20251029-egaleo-aris@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251029T130000Z
+DTEND:20251029T144500Z
+SUMMARY:Egaleo 1-3 Aris
+DESCRIPTION:Grikklandsbikarinn
+LOCATION:Municipal Stadium of Karditsa\, Karditsa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20251202-volos-egaleo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251202
+DTEND;VALUE=DATE:20251203
+SUMMARY:EGALEO | Grikklandsbikarinn | U4 | ✈️ | Volos 🇬🇷
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Grikklandsbikarinn\nLeik
+ vangur: Panthessaliko Stadium\, Volos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20251202-volos-egaleo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251202T170000Z
+DTEND:20251202T184500Z
+SUMMARY:Volos 6-0 Egaleo
+DESCRIPTION:Grikklandsbikarinn
+LOCATION:Panthessaliko Stadium\, Volos
+END:VEVENT
+END:VCALENDAR

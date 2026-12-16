@@ -1,0 +1,204 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Austria Lustenau · Rakúsky pohár
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20100918-fc-hochst-austria-lustenau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100918
+DTEND;VALUE=DATE:20100919
+SUMMARY:AUSTRIA LUSTENAU | Rakúsky pohár | Druhé kolo | ✈️ | FC Höc
+ hst 🇦🇹
+DESCRIPTION:Rakúsky pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20100918-fc-hochst-austria-lustenau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100918
+DTEND;VALUE=DATE:20100919
+SUMMARY:FC Höchst 0-3 Austria Lustenau
+DESCRIPTION:Rakúsky pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20101109-austria-lustenau-grodig-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101109
+DTEND;VALUE=DATE:20101110
+SUMMARY:AUSTRIA LUSTENAU | Rakúsky pohár | Tretie kolo | 🏟️ | Grödi
+ g 🇦🇹
+DESCRIPTION:Rakúsky pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20101109-austria-lustenau-grodig@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101109
+DTEND;VALUE=DATE:20101110
+SUMMARY:Austria Lustenau 0-0 Grödig
+DESCRIPTION:Rakúsky pohár\nAustria Lustenau won 5–4 on penalties. After
+  extra time.
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110419-austria-wien-austria-lustenau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110419
+DTEND;VALUE=DATE:20110420
+SUMMARY:AUSTRIA LUSTENAU | Rakúsky pohár | Štvrťfinále | ✈️ | Aust
+ ria Wien 🇦🇹
+DESCRIPTION:Začiatok: 20:00 (Europe/Madrid) · Rakúsky pohár\nŠtadión:
+  Franz Horr Stadium\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110419-austria-wien-austria-lustenau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110419T180000Z
+DTEND:20110419T194500Z
+SUMMARY:Austria Wien 0-4 Austria Lustenau
+DESCRIPTION:Rakúsky pohár
+LOCATION:Franz Horr Stadium\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110503-kapfenberger-sv-austria-lustenau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110503
+DTEND;VALUE=DATE:20110504
+SUMMARY:AUSTRIA LUSTENAU | Rakúsky pohár | Semifinále | ✈️ | Kapfenb
+ erger SV 🇦🇹
+DESCRIPTION:Rakúsky pohár\nŠtadión: Franz-Fekete-Stadion\, Kapfenberg
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110503-kapfenberger-sv-austria-lustenau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110503
+DTEND;VALUE=DATE:20110504
+SUMMARY:Kapfenberger SV 1-2 Austria Lustenau
+DESCRIPTION:Rakúsky pohár
+LOCATION:Franz-Fekete-Stadion\, Kapfenberg
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110529-ried-austria-lustenau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110529
+DTEND;VALUE=DATE:20110530
+SUMMARY:AUSTRIA LUSTENAU | Rakúsky pohár | Finále | ✈️ | Ried 🇦
+ 🇹
+DESCRIPTION:Začiatok: 17:30 (Europe/Madrid) · Rakúsky pohár\nŠtadión:
+  Ernst-Happel-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110529-ried-austria-lustenau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110529T153000Z
+DTEND:20110529T171500Z
+SUMMARY:Ried 2-0 Austria Lustenau
+DESCRIPTION:Rakúsky pohár
+LOCATION:Ernst-Happel-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110806-sc-bregenz-austria-lustenau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110806
+DTEND;VALUE=DATE:20110807
+SUMMARY:AUSTRIA LUSTENAU | Rakúsky pohár | Prvé kolo | ✈️ | SC Brege
+ nz 🇦🇹
+DESCRIPTION:Rakúsky pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110806-sc-bregenz-austria-lustenau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110806
+DTEND;VALUE=DATE:20110807
+SUMMARY:SC Bregenz 0-2 Austria Lustenau
+DESCRIPTION:Rakúsky pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110920-union-innsbruck-austria-lustenau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110920
+DTEND;VALUE=DATE:20110921
+SUMMARY:AUSTRIA LUSTENAU | Rakúsky pohár | Druhé kolo | ✈️ | Union I
+ nnsbruck 🇦🇹
+DESCRIPTION:Rakúsky pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110920-union-innsbruck-austria-lustenau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110920
+DTEND;VALUE=DATE:20110921
+SUMMARY:Union Innsbruck 0-7 Austria Lustenau
+DESCRIPTION:Rakúsky pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20111025-austria-lustenau-fc-lustenau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111025
+DTEND;VALUE=DATE:20111026
+SUMMARY:AUSTRIA LUSTENAU | Rakúsky pohár | Tretie kolo | 🏟️ | FC Lus
+ tenau 🇦🇹
+DESCRIPTION:Rakúsky pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20111025-austria-lustenau-fc-lustenau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111025
+DTEND;VALUE=DATE:20111026
+SUMMARY:Austria Lustenau 4-1 FC Lustenau
+DESCRIPTION:Rakúsky pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20120714-retz-austria-lustenau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120714
+DTEND;VALUE=DATE:20120715
+SUMMARY:AUSTRIA LUSTENAU | Rakúsky pohár | Prvé kolo | ✈️ | Retz 
+ 🇦🇹
+DESCRIPTION:Rakúsky pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20120714-retz-austria-lustenau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120714
+DTEND;VALUE=DATE:20120715
+SUMMARY:Retz 1-7 Austria Lustenau
+DESCRIPTION:Rakúsky pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20120925-pasching-austria-lustenau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120925
+DTEND;VALUE=DATE:20120926
+SUMMARY:AUSTRIA LUSTENAU | Rakúsky pohár | Druhé kolo | ✈️ | Paschin
+ g 🇦🇹
+DESCRIPTION:Rakúsky pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20120925-pasching-austria-lustenau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120925
+DTEND;VALUE=DATE:20120926
+SUMMARY:Pasching 3-2 Austria Lustenau
+DESCRIPTION:Rakúsky pohár\nPo predĺžení.
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140712-wiener-sk-austria-lustenau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140712
+DTEND;VALUE=DATE:20140713
+SUMMARY:AUSTRIA LUSTENAU | Rakúsky pohár | Prvé kolo | ✈️ | Wiener S
+ K 🇦🇹
+DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Rakúsky pohár\nŠtadión:
+  Sportclub-Platz\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140712-wiener-sk-austria-lustenau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140712T150000Z
+DTEND:20140712T164500Z
+SUMMARY:Wiener SK 3-2 Austria Lustenau
+DESCRIPTION:Rakúsky pohár
+LOCATION:Sportclub-Platz\, Vienna
+END:VEVENT
+END:VCALENDAR

@@ -7,8 +7,599 @@ X-WR-CALNAME:Montrose · Skotlandsbikarinn
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:scottishcup-20111022-montrose-clyde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111022
+DTEND;VALUE=DATE:20111023
+SUMMARY:MONTROSE | Skotlandsbikarinn | Önnur umferð | 🏟️ | Clyde 
+ 🇬🇧
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Links Park Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111022-montrose-clyde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111022T140000Z
+DTEND:20111022T154500Z
+SUMMARY:Montrose 2-1 Clyde
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Links Park Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111119-ayr-united-montrose-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111119
+DTEND;VALUE=DATE:20111120
+SUMMARY:MONTROSE | Skotlandsbikarinn | Þriðja umferð | ✈️ | Ayr Unit
+ ed 🇬🇧
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111119-ayr-united-montrose@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111119T150000Z
+DTEND:20111119T164500Z
+SUMMARY:Ayr United 2-2 Montrose
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111122-montrose-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111122
+DTEND;VALUE=DATE:20111123
+SUMMARY:MONTROSE | Skotlandsbikarinn | Third round replays | 🏟️ | Ayr 
+ United 🇬🇧
+DESCRIPTION:Upphaf leiks: 20:45 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Links Park\, Montrose
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111122-montrose-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111122T194500Z
+DTEND:20111122T213000Z
+SUMMARY:Montrose 1-2 Ayr United
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Links Park\, Montrose
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120929-montrose-edinburgh-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120929
+DTEND;VALUE=DATE:20120930
+SUMMARY:MONTROSE | Skotlandsbikarinn | Önnur umferð | 🏟️ | Edinburgh
+  City 🇬🇧
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Links Park\, Montrose
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120929-montrose-edinburgh-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120929T140000Z
+DTEND:20120929T154500Z
+SUMMARY:Montrose 1-3 Edinburgh City
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Links Park\, Montrose
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131005-dalbeattie-star-montrose-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131005
+DTEND;VALUE=DATE:20131006
+SUMMARY:MONTROSE | Skotlandsbikarinn | Önnur umferð | ✈️ | Dalbeattie
+  Star 🇬🇧
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Islecroft Stadium\, Dalbeattie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131005-dalbeattie-star-montrose@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131005T140000Z
+DTEND:20131005T154500Z
+SUMMARY:Dalbeattie Star 0-1 Montrose
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Islecroft Stadium\, Dalbeattie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131102-fraserburgh-montrose-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131102
+DTEND;VALUE=DATE:20131103
+SUMMARY:MONTROSE | Skotlandsbikarinn | Þriðja umferð | ✈️ | Fraserbu
+ rgh 🇬🇧
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Bellslea Park\, Fraserburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131102-fraserburgh-montrose@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131102T150000Z
+DTEND:20131102T164500Z
+SUMMARY:Fraserburgh 2-1 Montrose
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Bellslea Park\, Fraserburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141004-arbroath-montrose-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141004
+DTEND;VALUE=DATE:20141005
+SUMMARY:MONTROSE | Skotlandsbikarinn | Önnur umferð | ✈️ | Arbroath 
+ 🇬🇧
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Gayfield Park\, Arbroath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141004-arbroath-montrose@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141004T140000Z
+DTEND:20141004T154500Z
+SUMMARY:Arbroath 2-2 Montrose
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Gayfield Park\, Arbroath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141011-montrose-arbroath-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141011
+DTEND;VALUE=DATE:20141012
+SUMMARY:MONTROSE | Skotlandsbikarinn | Replays | 🏟️ | Arbroath 🇬
+ 🇧
+DESCRIPTION:Upphaf leiks: 15:00 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Links Park\, Montrose
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141011-montrose-arbroath@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141011T130000Z
+DTEND:20141011T144500Z
+SUMMARY:Montrose 1-3 Arbroath
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Links Park\, Montrose
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151024-lothian-thistle-hutchison-vale-montrose-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151024
+DTEND;VALUE=DATE:20151025
+SUMMARY:MONTROSE | Skotlandsbikarinn | Önnur umferð | ✈️ | Lothian Th
+ istle Hutchison Vale 🇬🇧
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Saughton Enclosure\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151024-lothian-thistle-hutchison-vale-montrose@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151024T140000Z
+DTEND:20151024T154500Z
+SUMMARY:Lothian Thistle Hutchison Vale 1-1 Montrose
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Saughton Enclosure\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151103-montrose-lothian-thistle-hutchison-vale-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151103
+DTEND;VALUE=DATE:20151104
+SUMMARY:MONTROSE | Skotlandsbikarinn | Replays | 🏟️ | Lothian Thistle 
+ Hutchison Vale 🇬🇧
+DESCRIPTION:Upphaf leiks: 20:45 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Links Park\, Montrose
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151103-montrose-lothian-thistle-hutchison-vale@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151103T194500Z
+DTEND:20151103T213000Z
+SUMMARY:Montrose 1-2 Lothian Thistle Hutchison Vale
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Links Park\, Montrose
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161022-preston-athletic-montrose-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161022
+DTEND;VALUE=DATE:20161023
+SUMMARY:MONTROSE | Skotlandsbikarinn | Önnur umferð | ✈️ | Preston At
+ hletic 🇬🇧
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Pennypit Park\, Prestonpans
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161022-preston-athletic-montrose@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161022T140000Z
+DTEND:20161022T154500Z
+SUMMARY:Preston Athletic 0-3 Montrose
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Pennypit Park\, Prestonpans
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161129-queen-s-park-montrose-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161129
+DTEND;VALUE=DATE:20161130
+SUMMARY:MONTROSE | Skotlandsbikarinn | Þriðja umferð | ✈️ | Queen's 
+ Park 🇬🇧
+DESCRIPTION:Upphaf leiks: 20:45 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Hampden Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161129-queen-s-park-montrose@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161129T194500Z
+DTEND:20161129T213000Z
+SUMMARY:Queen's Park 2-0 Montrose
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Hampden Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171014-montrose-stirling-university-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171014
+DTEND;VALUE=DATE:20171015
+SUMMARY:MONTROSE | Skotlandsbikarinn | Önnur umferð | 🏟️ | Stirling 
+ University 🇬🇧
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Links Park\, Montrose
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171014-montrose-stirling-university@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171014T140000Z
+DTEND:20171014T154500Z
+SUMMARY:Montrose 4-1 Stirling University
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Links Park\, Montrose
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171118-montrose-queen-of-the-south-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171118
+DTEND;VALUE=DATE:20171119
+SUMMARY:MONTROSE | Skotlandsbikarinn | Þriðja umferð | 🏟️ | Queen o
+ f the South 🇬🇧
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Links Park\, Montrose
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171118-montrose-queen-of-the-south@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171118T150000Z
+DTEND:20171118T164500Z
+SUMMARY:Montrose 0-0 Queen of the South
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Links Park\, Montrose
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171121-queen-of-the-south-montrose-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171121
+DTEND;VALUE=DATE:20171122
+SUMMARY:MONTROSE | Skotlandsbikarinn | Replay | ✈️ | Queen of the South
+  🇬🇧
+DESCRIPTION:Upphaf leiks: 20:45 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Palmerston Park\, Dumfries
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171121-queen-of-the-south-montrose@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171121T194500Z
+DTEND:20171121T213000Z
+SUMMARY:Queen of the South 2-1 Montrose
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Palmerston Park\, Dumfries
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181124-montrose-annan-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181124
+DTEND;VALUE=DATE:20181125
+SUMMARY:MONTROSE | Skotlandsbikarinn | Þriðja umferð | 🏟️ | Annan A
+ thletic 🇬🇧
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Links Park\, Montrose
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181124-montrose-annan-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181124T150000Z
+DTEND:20181124T164500Z
+SUMMARY:Montrose 0-0 Annan Athletic
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Links Park\, Montrose
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181127-annan-athletic-montrose-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181127
+DTEND;VALUE=DATE:20181128
+SUMMARY:MONTROSE | Skotlandsbikarinn | Replays | ✈️ | Annan Athletic 
+ 🇬🇧
+DESCRIPTION:Upphaf leiks: 20:45 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Galabank\, Annan
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181127-annan-athletic-montrose@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181127T194500Z
+DTEND:20181127T213000Z
+SUMMARY:Annan Athletic 3-4 Montrose
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Galabank\, Annan
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20190119-montrose-dundee-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190119
+DTEND;VALUE=DATE:20190120
+SUMMARY:MONTROSE | Skotlandsbikarinn | Fjórða umferð | 🏟️ | Dundee 
+ United 🇬🇧
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Links Park\, Montrose
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20190119-montrose-dundee-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190119T150000Z
+DTEND:20190119T164500Z
+SUMMARY:Montrose 0-4 Dundee United
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Links Park\, Montrose
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20191123-bonnyrigg-rose-athletic-montrose-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191123
+DTEND;VALUE=DATE:20191124
+SUMMARY:MONTROSE | Skotlandsbikarinn | Þriðja umferð | ✈️ | Bonnyrig
+ g Rose Athletic 🇬🇧
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: New Dundas Park\, Bonnyrigg
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20191123-bonnyrigg-rose-athletic-montrose@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191123T150000Z
+DTEND:20191123T164500Z
+SUMMARY:Bonnyrigg Rose Athletic 2-1 Montrose
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:New Dundas Park\, Bonnyrigg
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210323-nairn-county-montrose-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210323
+DTEND;VALUE=DATE:20210324
+SUMMARY:MONTROSE | Skotlandsbikarinn | Postponed ties | ✈️ | Nairn Coun
+ ty 🇬🇧
+DESCRIPTION:Upphaf leiks: 20:30 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Station Park\, Nairn
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210323-nairn-county-montrose@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210323T193000Z
+DTEND:20210323T211500Z
+SUMMARY:Nairn County 1-7 Montrose
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Station Park\, Nairn
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210403-fraserburgh-montrose-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210403
+DTEND;VALUE=DATE:20210404
+SUMMARY:MONTROSE | Skotlandsbikarinn | Þriðja umferð | ✈️ | Fraserbu
+ rgh 🇬🇧
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Bellslea Park\, Fraserburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210403-fraserburgh-montrose@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210403T140000Z
+DTEND:20210403T154500Z
+SUMMARY:Fraserburgh 2-4 Montrose
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Bellslea Park\, Fraserburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210417-kilmarnock-montrose-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210417
+DTEND;VALUE=DATE:20210418
+SUMMARY:MONTROSE | Skotlandsbikarinn | Fjórða umferð | ✈️ | Kilmarno
+ ck 🇬🇧
+DESCRIPTION:Upphaf leiks: 12:45 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Rugby Park\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210417-kilmarnock-montrose@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210417T104500Z
+DTEND:20210417T123000Z
+SUMMARY:Kilmarnock 3-1 Montrose
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Rugby Park\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211127-kelty-hearts-montrose-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211127
+DTEND;VALUE=DATE:20211128
+SUMMARY:MONTROSE | Skotlandsbikarinn | Þriðja umferð | ✈️ | Kelty He
+ arts 🇬🇧
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: New Central Park\, Kelty
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211127-kelty-hearts-montrose@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211127T150000Z
+DTEND:20211127T164500Z
+SUMMARY:Kelty Hearts 0-0 Montrose
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:New Central Park\, Kelty
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211204-montrose-kelty-hearts-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211204
+DTEND;VALUE=DATE:20211205
+SUMMARY:MONTROSE | Skotlandsbikarinn | Replays | 🏟️ | Kelty Hearts 
+ 🇬🇧
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Links Park\, Montrose
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211204-montrose-kelty-hearts@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211204T150000Z
+DTEND:20211204T164500Z
+SUMMARY:Montrose 1-1 Kelty Hearts
+DESCRIPTION:Skotlandsbikarinn\nKelty Hearts won 3–1 on penalties.
+LOCATION:Links Park\, Montrose
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20221126-montrose-darvel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221126
+DTEND;VALUE=DATE:20221127
+SUMMARY:MONTROSE | Skotlandsbikarinn | Þriðja umferð | 🏟️ | Darvel 
+ 🇬🇧
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Links Park\, Montrose
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20221126-montrose-darvel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221126T150000Z
+DTEND:20221126T164500Z
+SUMMARY:Montrose 2-5 Darvel
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Links Park\, Montrose
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20231125-montrose-edinburgh-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231125
+DTEND;VALUE=DATE:20231126
+SUMMARY:MONTROSE | Skotlandsbikarinn | Þriðja umferð | 🏟️ | Edinbur
+ gh City 🇬🇧
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Links Park\, Montrose
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20231125-montrose-edinburgh-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231125T150000Z
+DTEND:20231125T164500Z
+SUMMARY:Montrose 3-0 Edinburgh City
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Links Park\, Montrose
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240120-greenock-morton-montrose-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240120
+DTEND;VALUE=DATE:20240121
+SUMMARY:MONTROSE | Skotlandsbikarinn | Fjórða umferð | ✈️ | Greenock
+  Morton 🇬🇧
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Cappielow\, Greenock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240120-greenock-morton-montrose@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240120T150000Z
+DTEND:20240120T164500Z
+SUMMARY:Greenock Morton 2-0 Montrose
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Cappielow\, Greenock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20241130-peterhead-montrose-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241130
+DTEND;VALUE=DATE:20241201
+SUMMARY:MONTROSE | Skotlandsbikarinn | Þriðja umferð | ✈️ | Peterhea
+ d 🇬🇧
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Balmoor Stadium\, Peterhead
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20241130-peterhead-montrose@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241130T150000Z
+DTEND:20241130T164500Z
+SUMMARY:Peterhead 2-3 Montrose
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Balmoor Stadium\, Peterhead
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250118-queen-s-park-montrose-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250118
+DTEND;VALUE=DATE:20250119
+SUMMARY:MONTROSE | Skotlandsbikarinn | Fjórða umferð | ✈️ | Queen's 
+ Park 🇬🇧
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Hampden Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250118-queen-s-park-montrose@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250118T150000Z
+DTEND:20250118T164500Z
+SUMMARY:Queen's Park 3-2 Montrose
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Hampden Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20251129-benburb-montrose-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251129
+DTEND;VALUE=DATE:20251130
+SUMMARY:MONTROSE | Skotlandsbikarinn | Þriðja umferð | ✈️ | Benburb 
+ 🇬🇧
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: New Tinto Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20251129-benburb-montrose@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251129T150000Z
+DTEND:20251129T164500Z
+SUMMARY:Benburb 0-3 Montrose
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:New Tinto Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20260117-partick-thistle-montrose-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260117
+DTEND;VALUE=DATE:20260118
+SUMMARY:MONTROSE | Skotlandsbikarinn | Fjórða umferð | ✈️ | Partick 
+ Thistle 🇬🇧
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
+ angur: Firhill Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20260117-partick-thistle-montrose@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260117T150000Z
+DTEND:20260117T164500Z
+SUMMARY:Partick Thistle 3-1 Montrose
+DESCRIPTION:Skotlandsbikarinn
+LOCATION:Firhill Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
 UID:scottishcup-20261128-montrose-hamilton-academical-dia@sportcal
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:MONTROSE | Skotlandsbikarinn | Þriðja umferð | 🏟️ | Hamilto
@@ -18,7 +609,7 @@ DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Skotlandsbikarinn\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20261128-montrose-hamilton-academical@sportcal
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Montrose 2-3 Hamilton Academical

@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AFC Keltik · Pokal Finska
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20170809-afc-keltik-mp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170809
+DTEND;VALUE=DATE:20170810
+SUMMARY:AFC KELTIK | Pokal Finska | Drugi krog | 🏟️ | MP 🇫🇮
+DESCRIPTION:Začetek: 17:30 (Europe/Madrid) · Pokal Finska\nStadion: Koill
+ ispuisto\, Joensuu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170809-afc-keltik-mp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170809T153000Z
+DTEND:20170809T171500Z
+SUMMARY:AFC Keltik 0-4 MP
+DESCRIPTION:Pokal Finska
+LOCATION:Koillispuisto\, Joensuu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220305-fcv-reds-afc-keltik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220305
+DTEND;VALUE=DATE:20220306
+SUMMARY:AFC KELTIK | Pokal Finska | Prvi krog - Grup 7 | ✈️ | FCV/Reds 
+ 🇫🇮
+DESCRIPTION:Začetek: 14:10 (Europe/Madrid) · Pokal Finska\nStadion: Vehka
+ halli\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220305-fcv-reds-afc-keltik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220305T131000Z
+DTEND:20220305T145500Z
+SUMMARY:FCV/Reds 1-6 AFC Keltik
+DESCRIPTION:Pokal Finska
+LOCATION:Vehkahalli\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220403-niemisen-urheilijat-afc-keltik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220403
+DTEND;VALUE=DATE:20220404
+SUMMARY:AFC KELTIK | Pokal Finska | Drugi krog - Grup 6 | ✈️ | Niemisen
+  Urheilijat 🇫🇮
+DESCRIPTION:Začetek: 14:00 (Europe/Madrid) · Pokal Finska\nStadion: Paloa
+ ukean tekonurmi\, Ylämylly\, Liperi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220403-niemisen-urheilijat-afc-keltik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220403T120000Z
+DTEND:20220403T134500Z
+SUMMARY:Niemisen Urheilijat 1-0 AFC Keltik
+DESCRIPTION:Pokal Finska
+LOCATION:Paloaukean tekonurmi\, Ylämylly\, Liperi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230325-afc-keltik-keuruun-pallo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230325
+DTEND;VALUE=DATE:20230326
+SUMMARY:AFC KELTIK | Pokal Finska | 1. krog - Grup 7 | 🏟️ | Keuruun Pa
+ llo 🇫🇮
+DESCRIPTION:Pokal Finska\nStadion: Hope Areena\, Joensuu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230325-afc-keltik-keuruun-pallo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230325
+DTEND;VALUE=DATE:20230326
+SUMMARY:AFC Keltik 2-2 Keuruun Pallo
+DESCRIPTION:Pokal Finska\nKeuruun Pallo won 3–0 on penalties.
+LOCATION:Hope Areena\, Joensuu
+END:VEVENT
+END:VCALENDAR

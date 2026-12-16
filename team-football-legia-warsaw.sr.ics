@@ -4,11 +4,1568 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Legia Warsaw · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Ekstraklasa\, Polish Cup.
-X-SPORTCAL-COMBINED:ekstraklasa,pucharpolski
+X-WR-CALDESC:Totes les competicions: Ekstraklasa\, Polish Super Cup\, Polis
+ h Cup.
+X-SPORTCAL-COMBINED:ekstraklasa,polishsupercup,pucharpolski
+BEGIN:VEVENT
+UID:pucharpolski-20100921-pogon-szczecin-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100921
+DTEND;VALUE=DATE:20100922
+SUMMARY:LEGIA | Poljski kup | 2. kolo | ✈️ | Pogoń Szczecin 🇵🇱
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Florian Kryger\, Szczecin
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20100921-pogon-szczecin-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100921T170000Z
+DTEND:20100921T184500Z
+SUMMARY:Pogoń Szczecin 0-1 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Florian Kryger\, Szczecin
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20101026-slask-wroc-aw-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101026
+DTEND;VALUE=DATE:20101027
+SUMMARY:LEGIA | Poljski kup | 3. kolo | ✈️ | Śląsk Wrocław 🇵🇱
+DESCRIPTION:Početak: 18:45 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Oporowska\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20101026-slask-wroc-aw-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101026T164500Z
+DTEND:20101026T183000Z
+SUMMARY:Śląsk Wrocław 1-2 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Oporowska\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110301-ruch-chorzow-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110301
+DTEND;VALUE=DATE:20110302
+SUMMARY:LEGIA | Poljski kup | Četvrtfinala - Prva utakmica | ✈️ | Ruch
+  Chorzów 🇵🇱
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Ruchu\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110301-ruch-chorzow-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110301T173000Z
+DTEND:20110301T191500Z
+SUMMARY:Ruch Chorzów 1-1 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Ruchu\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110315-legia-warsaw-ruch-chorzow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110315
+DTEND;VALUE=DATE:20110316
+SUMMARY:LEGIA | Poljski kup | Četvrtfinala - Revanš utakmica | 🏟️ | 
+ Ruch Chorzów 🇵🇱
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110315-legia-warsaw-ruch-chorzow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110315T173000Z
+DTEND:20110315T191500Z
+SUMMARY:Legia Warsaw 2-0 Ruch Chorzów
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110406-lechia-gdansk-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110406
+DTEND;VALUE=DATE:20110407
+SUMMARY:LEGIA | Poljski kup | Polufinala - Prva utakmica | ✈️ | Lechia 
+ Gdańsk 🇵🇱
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Lechii\, Gdańsk
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110406-lechia-gdansk-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110406T163000Z
+DTEND:20110406T181500Z
+SUMMARY:Lechia Gdańsk 0-1 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Lechii\, Gdańsk
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110420-legia-warsaw-lechia-gdansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110420
+DTEND;VALUE=DATE:20110421
+SUMMARY:LEGIA | Poljski kup | Polufinala - Revanš utakmica | 🏟️ | Lec
+ hia Gdańsk 🇵🇱
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110420-legia-warsaw-lechia-gdansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110420T163000Z
+DTEND:20110420T181500Z
+SUMMARY:Legia Warsaw 4-0 Lechia Gdańsk
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110503-lech-poznan-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110503
+DTEND;VALUE=DATE:20110504
+SUMMARY:LEGIA | Poljski kup | Finale | ✈️ | Lech Poznań 🇵🇱
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n im. Zdzisława Krzyszkowiaka\, Bydgoszcz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110503-lech-poznan-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110503T163000Z
+DTEND:20110503T181500Z
+SUMMARY:Lech Poznań 1-1 Legia Warsaw
+DESCRIPTION:Poljski kup\nLegia Warsaw won 5–4 on penalties.
+LOCATION:Stadion im. Zdzisława Krzyszkowiaka\, Bydgoszcz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110921-rozwoj-katowice-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:LEGIA | Poljski kup | 2. kolo | ✈️ | Rozwój Katowice 🇵🇱
+DESCRIPTION:Početak: 15:30 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Rozwoju\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110921-rozwoj-katowice-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110921T133000Z
+DTEND:20110921T151500Z
+SUMMARY:Rozwój Katowice 1-4 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Rozwoju\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20111026-legia-warsaw-widzew-odz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111026
+DTEND;VALUE=DATE:20111027
+SUMMARY:LEGIA | Poljski kup | 3. kolo | 🏟️ | Widzew Łódź 🇵🇱
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Poljski kup\nStadion: Pepsi 
+ Arena\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20111026-legia-warsaw-widzew-odz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111026T163000Z
+DTEND:20111026T181500Z
+SUMMARY:Legia Warsaw 3-0 Widzew Łódź
+DESCRIPTION:Poljski kup
+LOCATION:Pepsi Arena\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120313-gryf-orlex-wejherowo-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120313
+DTEND;VALUE=DATE:20120314
+SUMMARY:LEGIA | Poljski kup | Četvrtfinala - Prva utakmica | ✈️ | Gryf
+  Orlex Wejherowo 🇵🇱
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n WKS\, Wejherowo
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120313-gryf-orlex-wejherowo-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120313T140000Z
+DTEND:20120313T154500Z
+SUMMARY:Gryf Orlex Wejherowo 0-3 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion WKS\, Wejherowo
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120320-legia-warsaw-gryf-orlex-wejherowo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120320
+DTEND;VALUE=DATE:20120321
+SUMMARY:LEGIA | Poljski kup | Četvrtfinala - Revanš utakmica | 🏟️ | 
+ Gryf Orlex Wejherowo 🇵🇱
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Poljski kup\nStadion: Pepsi 
+ Arena\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120320-legia-warsaw-gryf-orlex-wejherowo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120320T193000Z
+DTEND:20120320T211500Z
+SUMMARY:Legia Warsaw 1-1 Gryf Orlex Wejherowo
+DESCRIPTION:Poljski kup
+LOCATION:Pepsi Arena\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120404-arka-gdynia-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120404
+DTEND;VALUE=DATE:20120405
+SUMMARY:LEGIA | Poljski kup | Polufinala - Prva utakmica | ✈️ | Arka Gd
+ ynia 🇵🇱
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n GOSiR\, Gdynia
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120404-arka-gdynia-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120404T163000Z
+DTEND:20120404T181500Z
+SUMMARY:Arka Gdynia 1-2 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion GOSiR\, Gdynia
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120411-legia-warsaw-arka-gdynia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120411
+DTEND;VALUE=DATE:20120412
+SUMMARY:LEGIA | Poljski kup | Polufinala - Revanš utakmica | 🏟️ | Ark
+ a Gdynia 🇵🇱
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Poljski kup\nStadion: Pepsi 
+ Arena\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120411-legia-warsaw-arka-gdynia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120411T163000Z
+DTEND:20120411T181500Z
+SUMMARY:Legia Warsaw 2-1 Arka Gdynia
+DESCRIPTION:Poljski kup
+LOCATION:Pepsi Arena\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120424-legia-warsaw-ruch-chorzow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120424
+DTEND;VALUE=DATE:20120425
+SUMMARY:LEGIA | Poljski kup | Finale | 🏟️ | Ruch Chorzów 🇵🇱
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Poljski kup\nStadion: Arena 
+ Kielc\, Kielce
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120424-legia-warsaw-ruch-chorzow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120424T160000Z
+DTEND:20120424T174500Z
+SUMMARY:Legia Warsaw 3-0 Ruch Chorzów
+DESCRIPTION:Poljski kup
+LOCATION:Arena Kielc\, Kielce
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120805-okocimski-ks-brzesko-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120805
+DTEND;VALUE=DATE:20120806
+SUMMARY:LEGIA | Poljski kup | Šesnaestina finala | ✈️ | Okocimski KS B
+ rzesko 🇵🇱
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Okocimskiego KS\, Brzesko
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120805-okocimski-ks-brzesko-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120805T150000Z
+DTEND:20120805T164500Z
+SUMMARY:Okocimski KS Brzesko 0-4 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Okocimskiego KS\, Brzesko
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20120812-slask-wroc-aw-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120812
+DTEND;VALUE=DATE:20120813
+SUMMARY:LEGIA | Poljski superkup | Finale | ✈️ | Śląsk Wrocław 🇵
+ 🇱
+DESCRIPTION:Početak: 15:30 (Europe/Madrid) · Poljski superkup\nStadion: P
+ olish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20120812-slask-wroc-aw-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120812T133000Z
+DTEND:20120812T151500Z
+SUMMARY:Śląsk Wrocław 1-1 Legia Warsaw
+DESCRIPTION:Poljski superkup\nŚląsk Wrocław won 4–2 on penalties.
+LOCATION:Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120926-piast-gliwice-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120926
+DTEND;VALUE=DATE:20120927
+SUMMARY:LEGIA | Poljski kup | Osmina finala | ✈️ | Piast Gliwice 🇵
+ 🇱
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Miejski\, Gliwice
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120926-piast-gliwice-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120926T163000Z
+DTEND:20120926T181500Z
+SUMMARY:Piast Gliwice 1-2 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Miejski\, Gliwice
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130226-legia-warsaw-olimpia-grudziadz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130226
+DTEND;VALUE=DATE:20130227
+SUMMARY:LEGIA | Poljski kup | Četvrtfinala - Prva utakmica | 🏟️ | Oli
+ mpia Grudziądz 🇵🇱
+DESCRIPTION:Početak: 18:15 (Europe/Madrid) · Poljski kup\nStadion: Pepsi 
+ Arena\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130226-legia-warsaw-olimpia-grudziadz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130226T171500Z
+DTEND:20130226T190000Z
+SUMMARY:Legia Warsaw 4-1 Olimpia Grudziądz
+DESCRIPTION:Poljski kup
+LOCATION:Pepsi Arena\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130326-olimpia-grudziadz-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130326
+DTEND;VALUE=DATE:20130327
+SUMMARY:LEGIA | Poljski kup | Četvrtfinala - Revanš utakmica | ✈️ | O
+ limpia Grudziądz 🇵🇱
+DESCRIPTION:Početak: 14:30 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Centralny\, Grudziądz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130326-olimpia-grudziadz-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130326T133000Z
+DTEND:20130326T151500Z
+SUMMARY:Olimpia Grudziądz 1-2 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Centralny\, Grudziądz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130409-ruch-chorzow-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130409
+DTEND;VALUE=DATE:20130410
+SUMMARY:LEGIA | Poljski kup | Polufinala - Prva utakmica | ✈️ | Ruch Ch
+ orzów 🇵🇱
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Miejski\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130409-ruch-chorzow-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130409T163000Z
+DTEND:20130409T181500Z
+SUMMARY:Ruch Chorzów 0-0 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Miejski\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130416-legia-warsaw-ruch-chorzow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130416
+DTEND;VALUE=DATE:20130417
+SUMMARY:LEGIA | Poljski kup | Polufinala - Revanš utakmica | 🏟️ | Ruc
+ h Chorzów 🇵🇱
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Poljski kup\nStadion: Pepsi 
+ Arena\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130416-legia-warsaw-ruch-chorzow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130416T163000Z
+DTEND:20130416T181500Z
+SUMMARY:Legia Warsaw 2-1 Ruch Chorzów
+DESCRIPTION:Poljski kup
+LOCATION:Pepsi Arena\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130502-slask-wroc-aw-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130502
+DTEND;VALUE=DATE:20130503
+SUMMARY:LEGIA | Poljski kup | Finale - Prva utakmica | ✈️ | Śląsk Wro
+ cław 🇵🇱
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Miejski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130502-slask-wroc-aw-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130502T163000Z
+DTEND:20130502T181500Z
+SUMMARY:Śląsk Wrocław 0-2 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Miejski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130508-legia-warsaw-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130508
+DTEND;VALUE=DATE:20130509
+SUMMARY:LEGIA | Poljski kup | Finale - Revanš utakmica | 🏟️ | Śląsk
+  Wrocław 🇵🇱
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Poljski kup\nStadion: Pepsi 
+ Arena\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130508-legia-warsaw-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130508T183000Z
+DTEND:20130508T201500Z
+SUMMARY:Legia Warsaw 0-1 Śląsk Wrocław
+DESCRIPTION:Poljski kup
+LOCATION:Pepsi Arena\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130817-rozwoj-katowice-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130817
+DTEND;VALUE=DATE:20130818
+SUMMARY:LEGIA | Poljski kup | Šesnaestina finala | ✈️ | Rozwój Katowi
+ ce 🇵🇱
+DESCRIPTION:Početak: 16:30 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Rozwoju\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130817-rozwoj-katowice-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130817T143000Z
+DTEND:20130817T161500Z
+SUMMARY:Rozwój Katowice 0-3 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Rozwoju\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20131218-gornik-zabrze-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131218
+DTEND;VALUE=DATE:20131219
+SUMMARY:LEGIA | Poljski kup | Osmina finala | ✈️ | Górnik Zabrze 🇵
+ 🇱
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Ernest Pohl\, Zabrze
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20131218-gornik-zabrze-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131218T180000Z
+DTEND:20131218T194500Z
+SUMMARY:Górnik Zabrze 3-1 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Ernest Pohl\, Zabrze
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20140709-legia-warsaw-zawisza-bydgoszcz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140709
+DTEND;VALUE=DATE:20140710
+SUMMARY:LEGIA | Poljski superkup | Finale | 🏟️ | Zawisza Bydgoszcz 
+ 🇵🇱
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · Poljski superkup\nStadion: P
+ olish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20140709-legia-warsaw-zawisza-bydgoszcz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140709T170000Z
+DTEND:20140709T184500Z
+SUMMARY:Legia Warsaw 2-3 Zawisza Bydgoszcz
+DESCRIPTION:Poljski superkup
+LOCATION:Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140924-miedz-legnica-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140924
+DTEND;VALUE=DATE:20140925
+SUMMARY:LEGIA | Poljski kup | Šesnaestina finala | ✈️ | Miedź Legnica
+  🇵🇱
+DESCRIPTION:Početak: 17:45 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n im.Orła Białego\, Legnica
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140924-miedz-legnica-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140924T154500Z
+DTEND:20140924T173000Z
+SUMMARY:Miedź Legnica 0-4 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion im.Orła Białego\, Legnica
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20141030-legia-warsaw-pogon-szczecin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141030
+DTEND;VALUE=DATE:20141031
+SUMMARY:LEGIA | Poljski kup | Osmina finala | 🏟️ | Pogoń Szczecin 
+ 🇵🇱
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Poljski kup\nStadion: Polish
+  Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20141030-legia-warsaw-pogon-szczecin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141030T194500Z
+DTEND:20141030T213000Z
+SUMMARY:Legia Warsaw 3-1 Pogoń Szczecin
+DESCRIPTION:Poljski kup
+LOCATION:Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150212-slask-wroc-aw-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150212
+DTEND;VALUE=DATE:20150213
+SUMMARY:LEGIA | Poljski kup | Četvrtfinala - Prva utakmica | ✈️ | Śl
+ ąsk Wrocław 🇵🇱
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Miejski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150212-slask-wroc-aw-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150212T190000Z
+DTEND:20150212T204500Z
+SUMMARY:Śląsk Wrocław 1-1 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Miejski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150305-legia-warsaw-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150305
+DTEND;VALUE=DATE:20150306
+SUMMARY:LEGIA | Poljski kup | Četvrtfinala - Revanš utakmica | 🏟️ | 
+ Śląsk Wrocław 🇵🇱
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Poljski kup\nStadion: Polish
+  Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150305-legia-warsaw-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150305T190000Z
+DTEND:20150305T204500Z
+SUMMARY:Legia Warsaw 1-1 Śląsk Wrocław
+DESCRIPTION:Poljski kup\nLegia Warsaw won 3–1 on penalties.
+LOCATION:Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150401-podbeskidzie-bielsko-bia-a-legia-warsaw-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150401
+DTEND;VALUE=DATE:20150402
+SUMMARY:LEGIA | Poljski kup | Polufinala - Prva utakmica | ✈️ | Podbesk
+ idzie Bielsko-Biała 🇵🇱
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Miejski\, Bielsko-Biała
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150401-podbeskidzie-bielsko-bia-a-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150401T180000Z
+DTEND:20150401T194500Z
+SUMMARY:Podbeskidzie Bielsko-Biała 1-4 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Miejski\, Bielsko-Biała
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150408-legia-warsaw-podbeskidzie-bielsko-bia-a-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150408
+DTEND;VALUE=DATE:20150409
+SUMMARY:LEGIA | Poljski kup | Polufinala - Revanš utakmica | 🏟️ | Pod
+ beskidzie Bielsko-Biała 🇵🇱
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Poljski kup\nStadion: Polish
+  Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150408-legia-warsaw-podbeskidzie-bielsko-bia-a@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150408T184500Z
+DTEND:20150408T203000Z
+SUMMARY:Legia Warsaw 2-0 Podbeskidzie Bielsko-Biała
+DESCRIPTION:Poljski kup
+LOCATION:Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150502-lech-poznan-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150502
+DTEND;VALUE=DATE:20150503
+SUMMARY:LEGIA | Poljski kup | Finale | ✈️ | Lech Poznań 🇵🇱
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Narodowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150502-lech-poznan-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150502T140000Z
+DTEND:20150502T154500Z
+SUMMARY:Lech Poznań 1-2 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Narodowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20150710-lech-poznan-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150710
+DTEND;VALUE=DATE:20150711
+SUMMARY:LEGIA | Poljski superkup | Finale | ✈️ | Lech Poznań 🇵🇱
+DESCRIPTION:Početak: 20:15 (Europe/Madrid) · Poljski superkup\nStadion: I
+ NEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20150710-lech-poznan-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150710T181500Z
+DTEND:20150710T200000Z
+SUMMARY:Lech Poznań 3-1 Legia Warsaw
+DESCRIPTION:Poljski superkup
+LOCATION:INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150812-gornik-eczna-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150812
+DTEND;VALUE=DATE:20150813
+SUMMARY:LEGIA | Poljski kup | Šesnaestina finala | ✈️ | Górnik Łęcz
+ na 🇵🇱
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Górnika\, Łęczna
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150812-gornik-eczna-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150812T183000Z
+DTEND:20150812T201500Z
+SUMMARY:Górnik Łęczna 0-2 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Górnika\, Łęczna
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150924-legia-warsaw-lechia-gdansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150924
+DTEND;VALUE=DATE:20150925
+SUMMARY:LEGIA | Poljski kup | Osmina finala | 🏟️ | Lechia Gdańsk 🇵
+ 🇱
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Poljski kup\nStadion: Polish
+  Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150924-legia-warsaw-lechia-gdansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150924T183000Z
+DTEND:20150924T201500Z
+SUMMARY:Legia Warsaw 4-1 Lechia Gdańsk
+DESCRIPTION:Poljski kup
+LOCATION:Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20151028-chojniczanka-chojnice-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151028
+DTEND;VALUE=DATE:20151029
+SUMMARY:LEGIA | Poljski kup | Četvrtfinala - Prva utakmica | ✈️ | Choj
+ niczanka Chojnice 🇵🇱
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Miejski\, Chojnice
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20151028-chojniczanka-chojnice-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151028T170000Z
+DTEND:20151028T184500Z
+SUMMARY:Chojniczanka Chojnice 1-2 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Miejski\, Chojnice
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20151118-legia-warsaw-chojniczanka-chojnice-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151118
+DTEND;VALUE=DATE:20151119
+SUMMARY:LEGIA | Poljski kup | Četvrtfinala - Revanš utakmica | 🏟️ | 
+ Chojniczanka Chojnice 🇵🇱
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Poljski kup\nStadion: Polish
+  Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20151118-legia-warsaw-chojniczanka-chojnice@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151118T194500Z
+DTEND:20151118T213000Z
+SUMMARY:Legia Warsaw 4-1 Chojniczanka Chojnice
+DESCRIPTION:Poljski kup
+LOCATION:Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160316-legia-warsaw-zawisza-bydgoszcz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160316
+DTEND;VALUE=DATE:20160317
+SUMMARY:LEGIA | Poljski kup | Polufinala - Prva utakmica | 🏟️ | Zawisz
+ a Bydgoszcz 🇵🇱
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Poljski kup\nStadion: Polish
+  Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160316-legia-warsaw-zawisza-bydgoszcz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160316T173000Z
+DTEND:20160316T191500Z
+SUMMARY:Legia Warsaw 4-0 Zawisza Bydgoszcz
+DESCRIPTION:Poljski kup
+LOCATION:Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160406-zawisza-bydgoszcz-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160406
+DTEND;VALUE=DATE:20160407
+SUMMARY:LEGIA | Poljski kup | Polufinala - Revanš utakmica | ✈️ | Zawi
+ sza Bydgoszcz 🇵🇱
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Poljski kup\nStadion: Zdzis
+ ław Krzyszkowiak Stadium\, Bydgoszcz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160406-zawisza-bydgoszcz-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160406T160000Z
+DTEND:20160406T174500Z
+SUMMARY:Zawisza Bydgoszcz 1-2 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Zdzisław Krzyszkowiak Stadium\, Bydgoszcz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160502-lech-poznan-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160502
+DTEND;VALUE=DATE:20160503
+SUMMARY:LEGIA | Poljski kup | Finale | ✈️ | Lech Poznań 🇵🇱
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Narodowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160502-lech-poznan-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160502T140000Z
+DTEND:20160502T154500Z
+SUMMARY:Lech Poznań 0-1 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Narodowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20160707-legia-warsaw-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160707
+DTEND;VALUE=DATE:20160708
+SUMMARY:LEGIA | Poljski superkup | Finale | 🏟️ | Lech Poznań 🇵🇱
+DESCRIPTION:Početak: 17:30 (Europe/Madrid) · Poljski superkup\nStadion: S
+ tadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20160707-legia-warsaw-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160707T153000Z
+DTEND:20160707T171500Z
+SUMMARY:Legia Warsaw 1-4 Lech Poznań
+DESCRIPTION:Poljski superkup
+LOCATION:Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160810-gornik-zabrze-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160810
+DTEND;VALUE=DATE:20160811
+SUMMARY:LEGIA | Poljski kup | Šesnaestina finala | ✈️ | Górnik Zabrze
+  🇵🇱
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Poljski kup\nStadion: Ernest
+  Pohl Stadium\, Zabrze
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160810-gornik-zabrze-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160810T183000Z
+DTEND:20160810T201500Z
+SUMMARY:Górnik Zabrze 3-2 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Ernest Pohl Stadium\, Zabrze
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20170707-legia-warsaw-arka-gdynia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170707
+DTEND;VALUE=DATE:20170708
+SUMMARY:LEGIA | Poljski superkup | Finale | 🏟️ | Arka Gdynia 🇵🇱
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Poljski superkup\nStadion: S
+ tadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20170707-legia-warsaw-arka-gdynia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170707T183000Z
+DTEND:20170707T201500Z
+SUMMARY:Legia Warsaw 1-1 Arka Gdynia
+DESCRIPTION:Poljski superkup\nArka Gdynia won 4–3 on penalties.
+LOCATION:Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170808-wis-a-pu-awy-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170808
+DTEND;VALUE=DATE:20170809
+SUMMARY:LEGIA | Poljski kup | Šesnaestina finala | ✈️ | Wisła Puławy
+  🇵🇱
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n MOSiR\, Puławy
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170808-wis-a-pu-awy-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170808T160000Z
+DTEND:20170808T174500Z
+SUMMARY:Wisła Puławy 1-4 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion MOSiR\, Puławy
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170921-ruch-zdzieszowice-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170921
+DTEND;VALUE=DATE:20170922
+SUMMARY:LEGIA | Poljski kup | Osmina finala | ✈️ | Ruch Zdzieszowice 
+ 🇵🇱
+DESCRIPTION:Početak: 15:30 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Miejski\, Opole
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170921-ruch-zdzieszowice-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170921T133000Z
+DTEND:20170921T151500Z
+SUMMARY:Ruch Zdzieszowice 0-4 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Miejski\, Opole
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20171025-bytovia-bytow-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:LEGIA | Poljski kup | Četvrtfinala - Prva utakmica | ✈️ | Byto
+ via Bytów 🇵🇱
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n MOSiR\, Bytów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20171025-bytovia-bytow-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171025T183000Z
+DTEND:20171025T201500Z
+SUMMARY:Bytovia Bytów 1-3 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion MOSiR\, Bytów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20171128-legia-warsaw-bytovia-bytow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171128
+DTEND;VALUE=DATE:20171129
+SUMMARY:LEGIA | Poljski kup | Četvrtfinala - Revanš utakmica | 🏟️ | 
+ Bytovia Bytów 🇵🇱
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Poljski kup\nStadion: Polish
+  Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20171128-legia-warsaw-bytovia-bytow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171128T194500Z
+DTEND:20171128T213000Z
+SUMMARY:Legia Warsaw 4-2 Bytovia Bytów
+DESCRIPTION:Poljski kup
+LOCATION:Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20180403-gornik-zabrze-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180403
+DTEND;VALUE=DATE:20180404
+SUMMARY:LEGIA | Poljski kup | Polufinala - Prva utakmica | ✈️ | Górnik
+  Zabrze 🇵🇱
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Poljski kup\nStadion: Ernest
+  Pohl Stadium\, Zabrze
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20180403-gornik-zabrze-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180403T160000Z
+DTEND:20180403T174500Z
+SUMMARY:Górnik Zabrze 1-1 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Ernest Pohl Stadium\, Zabrze
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20180418-legia-warsaw-gornik-zabrze-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:LEGIA | Poljski kup | Polufinala - Revanš utakmica | 🏟️ | Gó
+ rnik Zabrze 🇵🇱
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Poljski kup\nStadion: Polish
+  Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20180418-legia-warsaw-gornik-zabrze@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T183000Z
+DTEND:20180418T201500Z
+SUMMARY:Legia Warsaw 2-1 Górnik Zabrze
+DESCRIPTION:Poljski kup
+LOCATION:Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20180502-arka-gdynia-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180502
+DTEND;VALUE=DATE:20180503
+SUMMARY:LEGIA | Poljski kup | Finale | ✈️ | Arka Gdynia 🇵🇱
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Narodowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20180502-arka-gdynia-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180502T140000Z
+DTEND:20180502T154500Z
+SUMMARY:Arka Gdynia 1-2 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Narodowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20180714-legia-warsaw-arka-gdynia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180714
+DTEND;VALUE=DATE:20180715
+SUMMARY:LEGIA | Poljski superkup | Finale | 🏟️ | Arka Gdynia 🇵🇱
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Poljski superkup\nStadion: S
+ tadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20180714-legia-warsaw-arka-gdynia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180714T183000Z
+DTEND:20180714T201500Z
+SUMMARY:Legia Warsaw 2-3 Arka Gdynia
+DESCRIPTION:Poljski superkup
+LOCATION:Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20180925-chojniczanka-chojnice-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:LEGIA | Poljski kup | 1/32 finala | ✈️ | Chojniczanka Chojnice 
+ 🇵🇱
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20180925-chojniczanka-chojnice-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:Chojniczanka Chojnice 0-1 Legia Warsaw
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20181030-piast-gliwice-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181030
+DTEND;VALUE=DATE:20181031
+SUMMARY:LEGIA | Poljski kup | Šesnaestina finala | ✈️ | Piast Gliwice 
+ 🇵🇱
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20181030-piast-gliwice-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181030
+DTEND;VALUE=DATE:20181031
+SUMMARY:Piast Gliwice 1-1 Legia Warsaw
+DESCRIPTION:Poljski kup\nLegia Warsaw won 4–2 on penalties. After extra t
+ ime.
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20181205-chrobry-g-ogow-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181205
+DTEND;VALUE=DATE:20181206
+SUMMARY:LEGIA | Poljski kup | Osmina finala | ✈️ | Chrobry Głogów 
+ 🇵🇱
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20181205-chrobry-g-ogow-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181205
+DTEND;VALUE=DATE:20181206
+SUMMARY:Chrobry Głogów 0-3 Legia Warsaw
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20190313-rakow-czestochowa-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190313
+DTEND;VALUE=DATE:20190314
+SUMMARY:LEGIA | Poljski kup | Četvrtfinala | ✈️ | Raków Częstochowa 
+ 🇵🇱
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Miejski\, Częstochowa
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20190313-rakow-czestochowa-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190313T160000Z
+DTEND:20190313T174500Z
+SUMMARY:Raków Częstochowa 2-1 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Miejski\, Częstochowa
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20190925-puszcza-niepo-omice-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190925
+DTEND;VALUE=DATE:20190926
+SUMMARY:LEGIA | Poljski kup | 1/32 finala | ✈️ | Puszcza Niepołomice 
+ 🇵🇱
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20190925-puszcza-niepo-omice-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190925
+DTEND;VALUE=DATE:20190926
+SUMMARY:Puszcza Niepołomice 0-2 Legia Warsaw
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20191030-widzew-odz-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191030
+DTEND;VALUE=DATE:20191031
+SUMMARY:LEGIA | Poljski kup | Šesnaestina finala | ✈️ | Widzew Łódź
+  🇵🇱
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20191030-widzew-odz-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191030
+DTEND;VALUE=DATE:20191031
+SUMMARY:Widzew Łódź 2-3 Legia Warsaw
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20191203-gornik-eczna-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191203
+DTEND;VALUE=DATE:20191204
+SUMMARY:LEGIA | Poljski kup | Osmina finala | ✈️ | Górnik Łęczna 
+ 🇵🇱
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20191203-gornik-eczna-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191203
+DTEND;VALUE=DATE:20191204
+SUMMARY:Górnik Łęczna 0-2 Legia Warsaw
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20200526-miedz-legnica-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200526
+DTEND;VALUE=DATE:20200527
+SUMMARY:LEGIA | Poljski kup | Četvrtfinala | ✈️ | Miedź Legnica 🇵
+ 🇱
+DESCRIPTION:Početak: 21:10 (Europe/Madrid) · Poljski kup\nStadion: White 
+ Eagle Stadium\, Legnica
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20200526-miedz-legnica-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200526T191000Z
+DTEND:20200526T205500Z
+SUMMARY:Miedź Legnica 1-2 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:White Eagle Stadium\, Legnica
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20200527-miedz-legnica-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200527
+DTEND;VALUE=DATE:20200528
+SUMMARY:LEGIA | Poljski kup | Četvrtfinala | ✈️ | Miedź Legnica 🇵
+ 🇱
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20200527-miedz-legnica-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200527
+DTEND;VALUE=DATE:20200528
+SUMMARY:Miedź Legnica 1-2 Legia Warsaw
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20200707-cracovia-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200707
+DTEND;VALUE=DATE:20200708
+SUMMARY:LEGIA | Poljski kup | Polufinala | ✈️ | Cracovia 🇵🇱
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Poljski kup\nStadion: Marsha
+ l Józef Piłsudski Stadium\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20200707-cracovia-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200707T180000Z
+DTEND:20200707T194500Z
+SUMMARY:Cracovia 3-0 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20201009-legia-warsaw-cracovia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201009
+DTEND;VALUE=DATE:20201010
+SUMMARY:LEGIA | Poljski superkup | Finale | 🏟️ | Cracovia 🇵🇱
+DESCRIPTION:Početak: 20:15 (Europe/Madrid) · Poljski superkup\nStadion: S
+ tadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20201009-legia-warsaw-cracovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201009T181500Z
+DTEND:20201009T200000Z
+SUMMARY:Legia Warsaw 0-0 Cracovia
+DESCRIPTION:Poljski superkup\nCracovia won 5–4 on penalties.
+LOCATION:Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20210717-legia-warsaw-rakow-czestochowa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210717
+DTEND;VALUE=DATE:20210718
+SUMMARY:LEGIA | Poljski superkup | Finale | 🏟️ | Raków Częstochowa 
+ 🇵🇱
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Poljski superkup\nStadion: S
+ tadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20210717-legia-warsaw-rakow-czestochowa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210717T180000Z
+DTEND:20210717T194500Z
+SUMMARY:Legia Warsaw 1-1 Raków Częstochowa
+DESCRIPTION:Poljski superkup\nRaków Częstochowa won 4–3 on penalties.
+LOCATION:Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20210922-wigry-suwa-ki-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210922
+DTEND;VALUE=DATE:20210923
+SUMMARY:LEGIA | Poljski kup | 1/32 finala | ✈️ | Wigry Suwałki 🇵
+ 🇱
+DESCRIPTION:Početak: 17:30 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Miejski\, Suwałki
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20210922-wigry-suwa-ki-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210922T153000Z
+DTEND:20210922T171500Z
+SUMMARY:Wigry Suwałki 1-3 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Miejski\, Suwałki
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20211028-swit-szczecin-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211028
+DTEND;VALUE=DATE:20211029
+SUMMARY:LEGIA | Poljski kup | Šesnaestina finala | ✈️ | Świt Szczecin
+  🇵🇱
+DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n MOSRiR\, Szczecin
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20211028-swit-szczecin-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211028T120000Z
+DTEND:20211028T134500Z
+SUMMARY:Świt Szczecin 0-1 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion MOSRiR\, Szczecin
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20211201-motor-lublin-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211201
+DTEND;VALUE=DATE:20211202
+SUMMARY:LEGIA | Poljski kup | Osmina finala | ✈️ | Motor Lublin 🇵
+ 🇱
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Poljski kup\nStadion: Arena 
+ Lublin\, Lublin
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20211201-motor-lublin-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211201T190000Z
+DTEND:20211201T204500Z
+SUMMARY:Motor Lublin 1-2 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Arena Lublin\, Lublin
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220302-legia-warsaw-gornik-eczna-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220302
+DTEND;VALUE=DATE:20220303
+SUMMARY:LEGIA | Poljski kup | Četvrtfinala | 🏟️ | Górnik Łęczna 
+ 🇵🇱
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220302-legia-warsaw-gornik-eczna@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220302T194500Z
+DTEND:20220302T213000Z
+SUMMARY:Legia Warsaw 2-0 Górnik Łęczna
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220406-rakow-czestochowa-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220406
+DTEND;VALUE=DATE:20220407
+SUMMARY:LEGIA | Poljski kup | Polufinala | ✈️ | Raków Częstochowa 
+ 🇵🇱
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Miejski\, Częstochowa
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220406-rakow-czestochowa-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220406T160000Z
+DTEND:20220406T174500Z
+SUMMARY:Raków Częstochowa 1-0 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Miejski\, Częstochowa
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220830-bruk-bet-termalica-nieciecza-legia-warsaw-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220830
+DTEND;VALUE=DATE:20220831
+SUMMARY:LEGIA | Poljski kup | Prvo kolo | ✈️ | Bruk-Bet Termalica Nieci
+ ecza 🇵🇱
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220830-bruk-bet-termalica-nieciecza-legia-warsaw@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220830
+DTEND;VALUE=DATE:20220831
+SUMMARY:Bruk-Bet Termalica Nieciecza 2-3 Legia Warsaw
+DESCRIPTION:Poljski kup\nPosle produžetaka.
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20221018-wis-a-p-ock-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221018
+DTEND;VALUE=DATE:20221019
+SUMMARY:LEGIA | Poljski kup | Šesnaestina finala | ✈️ | Wisła Płock 
+ 🇵🇱
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20221018-wis-a-p-ock-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221018
+DTEND;VALUE=DATE:20221019
+SUMMARY:Wisła Płock 0-3 Legia Warsaw
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20221108-lechia-gdansk-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221108
+DTEND;VALUE=DATE:20221109
+SUMMARY:LEGIA | Poljski kup | Osmina finala | ✈️ | Lechia Gdańsk 🇵
+ 🇱
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20221108-lechia-gdansk-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221108
+DTEND;VALUE=DATE:20221109
+SUMMARY:Lechia Gdańsk 2-2 Legia Warsaw
+DESCRIPTION:Poljski kup\nLegia Warsaw won 4–2 on penalties. After extra t
+ ime.
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20230228-lechia-zielona-gora-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230228
+DTEND;VALUE=DATE:20230301
+SUMMARY:LEGIA | Poljski kup | Četvrtfinala | ✈️ | Lechia Zielona Góra
+  🇵🇱
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20230228-lechia-zielona-gora-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230228
+DTEND;VALUE=DATE:20230301
+SUMMARY:Lechia Zielona Góra 0-3 Legia Warsaw
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20230404-kks-1925-kalisz-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230404
+DTEND;VALUE=DATE:20230405
+SUMMARY:LEGIA | Poljski kup | Polufinala | ✈️ | KKS 1925 Kalisz 🇵
+ 🇱
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20230404-kks-1925-kalisz-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230404
+DTEND;VALUE=DATE:20230405
+SUMMARY:KKS 1925 Kalisz 0-1 Legia Warsaw
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20230502-legia-warsaw-rakow-czestochowa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230502
+DTEND;VALUE=DATE:20230503
+SUMMARY:LEGIA | Poljski kup | Finale | 🏟️ | Raków Częstochowa 🇵
+ 🇱
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Narodowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20230502-legia-warsaw-rakow-czestochowa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230502T140000Z
+DTEND:20230502T154500Z
+SUMMARY:Legia Warsaw 0-0 Raków Częstochowa
+DESCRIPTION:Poljski kup\nLegia Warsaw won 6–5 on penalties.
+LOCATION:Stadion Narodowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20230715-rakow-czestochowa-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230715
+DTEND;VALUE=DATE:20230716
+SUMMARY:LEGIA | Poljski superkup | Finale | ✈️ | Raków Częstochowa 
+ 🇵🇱
+DESCRIPTION:Početak: 20:10 (Europe/Madrid) · Poljski superkup\nStadion: M
+ iejski Stadion Piłkarski "Raków"\, Częstochowa
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20230715-rakow-czestochowa-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230715T181000Z
+DTEND:20230715T195500Z
+SUMMARY:Raków Częstochowa 0-0 Legia Warsaw
+DESCRIPTION:Poljski superkup\nLegia Warsaw won 6–5 on penalties.
+LOCATION:Miejski Stadion Piłkarski "Raków"\, Częstochowa
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20231102-gks-tychy-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231102
+DTEND;VALUE=DATE:20231103
+SUMMARY:LEGIA | Poljski kup | Šesnaestina finala | ✈️ | GKS Tychy 🇵
+ 🇱
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20231102-gks-tychy-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231102
+DTEND;VALUE=DATE:20231103
+SUMMARY:GKS Tychy 0-3 Legia Warsaw
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20231206-korona-kielce-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231206
+DTEND;VALUE=DATE:20231207
+SUMMARY:LEGIA | Poljski kup | Osmina finala | ✈️ | Korona Kielce 🇵
+ 🇱
+DESCRIPTION:Poljski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20231206-korona-kielce-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231206
+DTEND;VALUE=DATE:20231207
+SUMMARY:Korona Kielce 2-1 Legia Warsaw
+DESCRIPTION:Poljski kup\nPosle produžetaka.
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20241031-miedz-legnica-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241031
+DTEND;VALUE=DATE:20241101
+SUMMARY:LEGIA | Poljski kup | Šesnaestina finala | ✈️ | Miedź Legnica
+  🇵🇱
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Poljski kup\nStadion: White 
+ Eagle Municipal Stadium\, Legnica
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20241031-miedz-legnica-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241031T193000Z
+DTEND:20241031T211500Z
+SUMMARY:Miedź Legnica 1-2 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:White Eagle Municipal Stadium\, Legnica
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20241205-ks-odz-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241205
+DTEND;VALUE=DATE:20241206
+SUMMARY:LEGIA | Poljski kup | Osmina finala | ✈️ | ŁKS Łódź 🇵
+ 🇱
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Miejski im. Władysława Króla\, Łódź
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20241205-ks-odz-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241205T170000Z
+DTEND:20241205T184500Z
+SUMMARY:ŁKS Łódź 0-3 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Miejski im. Władysława Króla\, Łódź
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20250226-legia-warsaw-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250226
+DTEND;VALUE=DATE:20250227
+SUMMARY:LEGIA | Poljski kup | Četvrtfinala | 🏟️ | Jagiellonia Białys
+ tok 🇵🇱
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20250226-legia-warsaw-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250226T200000Z
+DTEND:20250226T214500Z
+SUMMARY:Legia Warsaw 3-1 Jagiellonia Białystok
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20250402-ruch-chorzow-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250402
+DTEND;VALUE=DATE:20250403
+SUMMARY:LEGIA | Poljski kup | Polufinala | ✈️ | Ruch Chorzów 🇵🇱
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Poljski kup\nStadion: Stadio
+ n Śląski\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20250402-ruch-chorzow-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250402T160000Z
+DTEND:20250402T174500Z
+SUMMARY:Ruch Chorzów 0-5 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:Stadion Śląski\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20250502-pogon-szczecin-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250502
+DTEND;VALUE=DATE:20250503
+SUMMARY:LEGIA | Poljski kup | Finale | ✈️ | Pogoń Szczecin 🇵🇱
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Poljski kup\nStadion: PGE Na
+ rodowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20250502-pogon-szczecin-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250502T140000Z
+DTEND:20250502T154500Z
+SUMMARY:Pogoń Szczecin 3-4 Legia Warsaw
+DESCRIPTION:Poljski kup
+LOCATION:PGE Narodowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20250713-lech-poznan-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250713
+DTEND;VALUE=DATE:20250714
+SUMMARY:LEGIA | Poljski superkup | Finale | ✈️ | Lech Poznań 🇵🇱
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Poljski superkup\nStadion: E
+ nea Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20250713-lech-poznan-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250713T160000Z
+DTEND:20250713T174500Z
+SUMMARY:Lech Poznań 1-2 Legia Warsaw
+DESCRIPTION:Poljski superkup
+LOCATION:Enea Stadion\, Poznań
+END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260724-pogon-szczecin-legia-warsaw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260724
 DTEND;VALUE=DATE:20260725
 SUMMARY:LEGIA | Ekstraklasa | K1 | ✈️ | Pogoń Szczecin 🇵🇱
@@ -17,7 +1574,7 @@ DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Ekstraklasa\nStadion: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260724-pogon-szczecin-legia-warsaw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260724T183000Z
 DTEND:20260724T201500Z
 SUMMARY:Pogoń Szczecin 0-1 Legia Warsaw
@@ -26,7 +1583,7 @@ LOCATION:Stadion Florian Kryger\, Szczecin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260802-legia-warsaw-zag-ebie-lubin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:LEGIA | Ekstraklasa | K2 | 🏟️ | Zagłębie Lubin 🇵🇱
@@ -35,7 +1592,7 @@ DESCRIPTION:Početak: 14:45 (Europe/Madrid) · Ekstraklasa\nStadion: Polish
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260802-legia-warsaw-zag-ebie-lubin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260802T124500Z
 DTEND:20260802T143000Z
 SUMMARY:Legia Warsaw 3-1 Zagłębie Lubin
@@ -44,7 +1601,7 @@ LOCATION:Polish Army Stadium\, Śródmieście
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260808-korona-kielce-legia-warsaw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:LEGIA | Ekstraklasa | K3 | ✈️ | Korona Kielce 🇵🇱
@@ -53,7 +1610,7 @@ DESCRIPTION:Početak: 20:15 (Europe/Madrid) · Ekstraklasa\nStadion: Kielce
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260808-korona-kielce-legia-warsaw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260808T181500Z
 DTEND:20260808T200000Z
 SUMMARY:Korona Kielce 1-1 Legia Warsaw
@@ -62,7 +1619,7 @@ LOCATION:Kielce City Stadium\, Kielce
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260814-legia-warsaw-radomiak-radom-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260815
 SUMMARY:LEGIA | Ekstraklasa | K4 | 🏟️ | Radomiak Radom 🇵🇱
@@ -71,7 +1628,7 @@ DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Ekstraklasa\nStadion: Polish
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260814-legia-warsaw-radomiak-radom@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260814T183000Z
 DTEND:20260814T201500Z
 SUMMARY:Legia Warsaw 5-0 Radomiak Radom
@@ -80,7 +1637,7 @@ LOCATION:Polish Army Stadium\, Śródmieście
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260822-piast-gliwice-legia-warsaw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:LEGIA | Ekstraklasa | K5 | ✈️ | Piast Gliwice 🇵🇱
@@ -89,7 +1646,7 @@ DESCRIPTION:Početak: 17:30 (Europe/Madrid) · Ekstraklasa\nStadion: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260822-piast-gliwice-legia-warsaw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T153000Z
 DTEND:20260822T171500Z
 SUMMARY:Piast Gliwice 1-1 Legia Warsaw
@@ -98,7 +1655,7 @@ LOCATION:Stadion Miejski im. Piotra Wieczorka\, Gliwice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260828-legia-warsaw-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:LEGIA | Ekstraklasa | K6 | 🏟️ | Śląsk Wrocław 🇵🇱
@@ -107,7 +1664,7 @@ DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Ekstraklasa\nStadion: Polish
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260828-legia-warsaw-slask-wroc-aw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260828T183000Z
 DTEND:20260828T201500Z
 SUMMARY:Legia Warsaw 1-1 Śląsk Wrocław
@@ -116,7 +1673,7 @@ LOCATION:Polish Army Stadium\, Śródmieście
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20260901-motor-lublin-legia-warsaw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:LEGIA | Poljski kup | Prvo kolo | ✈️ | Motor Lublin 🇵🇱
@@ -125,7 +1682,7 @@ DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Poljski kup\nStadion: Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20260901-motor-lublin-legia-warsaw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260901T183000Z
 DTEND:20260901T201500Z
 SUMMARY:Motor Lublin 3-0 Legia Warsaw
@@ -134,7 +1691,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260905-motor-lublin-legia-warsaw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:LEGIA | Ekstraklasa | K7 | ✈️ | Motor Lublin 🇵🇱
@@ -143,7 +1700,7 @@ DESCRIPTION:Početak: 20:15 (Europe/Madrid) · Ekstraklasa\nStadion: Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260905-motor-lublin-legia-warsaw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260905T181500Z
 DTEND:20260905T200000Z
 SUMMARY:Motor Lublin 2-3 Legia Warsaw
@@ -152,7 +1709,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260913-legia-warsaw-widzew-odz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:LEGIA | Ekstraklasa | K8 | 🏟️ | Widzew Łódź 🇵🇱
@@ -161,7 +1718,7 @@ DESCRIPTION:Početak: 17:30 (Europe/Madrid) · Ekstraklasa\nStadion: Polish
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260913-legia-warsaw-widzew-odz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260913T153000Z
 DTEND:20260913T171500Z
 SUMMARY:Legia Warsaw 1-1 Widzew Łódź
@@ -170,7 +1727,7 @@ LOCATION:Polish Army Stadium\, Śródmieście
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260920-jagiellonia-bia-ystok-legia-warsaw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:LEGIA | Ekstraklasa | K9 | ✈️ | Jagiellonia Białystok 🇵🇱
@@ -179,7 +1736,7 @@ DESCRIPTION:Početak: 17:30 (Europe/Madrid) · Ekstraklasa\nStadion: Biały
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260920-jagiellonia-bia-ystok-legia-warsaw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260920T153000Z
 DTEND:20260920T171500Z
 SUMMARY:Jagiellonia Białystok 1-3 Legia Warsaw
@@ -188,7 +1745,7 @@ LOCATION:Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261011-legia-warsaw-wis-a-krakow-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:LEGIA | Ekstraklasa | K10 | 🏟️ | Wisła Kraków 🇵🇱
@@ -197,7 +1754,7 @@ DESCRIPTION:Početak: 20:15 (Europe/Madrid) · Ekstraklasa\nStadion: Polish
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261011-legia-warsaw-wis-a-krakow@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261011T181500Z
 DTEND:20261011T200000Z
 SUMMARY:Legia Warsaw 2-0 Wisła Kraków
@@ -206,7 +1763,7 @@ LOCATION:Polish Army Stadium\, Śródmieście
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261017-cracovia-legia-warsaw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:LEGIA | Ekstraklasa | K11 | ✈️ | Cracovia 🇵🇱
@@ -215,7 +1772,7 @@ DESCRIPTION:Početak: 20:15 (Europe/Madrid) · Ekstraklasa\nStadion: Marsha
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261017-cracovia-legia-warsaw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261017T181500Z
 DTEND:20261017T200000Z
 SUMMARY:Cracovia 1-1 Legia Warsaw
@@ -224,7 +1781,7 @@ LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261025-legia-warsaw-lech-poznan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:LEGIA | Ekstraklasa | K12 | 🏟️ | Lech Poznań 🇵🇱
@@ -233,7 +1790,7 @@ DESCRIPTION:Početak: 17:30 (Europe/Madrid) · Ekstraklasa\nStadion: Polish
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261025-legia-warsaw-lech-poznan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261025T163000Z
 DTEND:20261025T181500Z
 SUMMARY:Legia Warsaw 1-2 Lech Poznań
@@ -242,7 +1799,7 @@ LOCATION:Polish Army Stadium\, Śródmieście
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261030-gornik-zabrze-legia-warsaw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:LEGIA | Ekstraklasa | K13 | ✈️ | Górnik Zabrze 🇵🇱
@@ -251,7 +1808,7 @@ DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Ekstraklasa\nStadion: Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261030-gornik-zabrze-legia-warsaw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261030T193000Z
 DTEND:20261030T211500Z
 SUMMARY:Górnik Zabrze 0-0 Legia Warsaw
@@ -260,7 +1817,7 @@ LOCATION:Arena Zabrze\, Zabrze
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261108-legia-warsaw-rakow-czestochowa-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:LEGIA | Ekstraklasa | K14 | 🏟️ | Raków Częstochowa 🇵🇱
@@ -269,7 +1826,7 @@ DESCRIPTION:Početak: 17:30 (Europe/Madrid) · Ekstraklasa\nStadion: Polish
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261108-legia-warsaw-rakow-czestochowa@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261108T163000Z
 DTEND:20261108T181500Z
 SUMMARY:Legia Warsaw 2-4 Raków Częstochowa
@@ -278,7 +1835,7 @@ LOCATION:Polish Army Stadium\, Śródmieście
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261122-wis-a-p-ock-legia-warsaw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:LEGIA | Ekstraklasa | K15 | ✈️ | Wisła Płock 🇵🇱
@@ -287,7 +1844,7 @@ DESCRIPTION:Početak: 17:30 (Europe/Madrid) · Ekstraklasa\nStadion: Kazimi
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261122-wis-a-p-ock-legia-warsaw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261122T163000Z
 DTEND:20261122T181500Z
 SUMMARY:Wisła Płock 0-1 Legia Warsaw
@@ -296,7 +1853,7 @@ LOCATION:Kazimierz Górski Stadium\, Płock
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261129-legia-warsaw-wieczysta-krakow-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:LEGIA | Ekstraklasa | K16 | 🏟️ | Wieczysta Kraków 🇵🇱
@@ -305,7 +1862,7 @@ DESCRIPTION:Početak: 17:30 (Europe/Madrid) · Ekstraklasa\nStadion: Polish
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261129-legia-warsaw-wieczysta-krakow@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261129T163000Z
 DTEND:20261129T181500Z
 SUMMARY:Legia Warsaw 2-0 Wieczysta Kraków
@@ -314,7 +1871,7 @@ LOCATION:Polish Army Stadium\, Śródmieście
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261205-gks-katowice-legia-warsaw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:LEGIA | Ekstraklasa | K17 | ✈️ | GKS Katowice 🇵🇱
@@ -323,7 +1880,7 @@ DESCRIPTION:Početak: 20:15 (Europe/Madrid) · Ekstraklasa\nStadion: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261205-gks-katowice-legia-warsaw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261205T191500Z
 DTEND:20261205T210000Z
 SUMMARY:GKS Katowice 1-1 Legia Warsaw
@@ -332,7 +1889,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261211-legia-warsaw-pogon-szczecin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:LEGIA | Ekstraklasa | K18 | 🏟️ | Pogoń Szczecin 🇵🇱
@@ -341,7 +1898,7 @@ DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Ekstraklasa\nStadion: Polish
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261211-legia-warsaw-pogon-szczecin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261211T193000Z
 DTEND:20261211T211500Z
 SUMMARY:Legia Warsaw 1-1 Pogoń Szczecin
@@ -350,7 +1907,7 @@ LOCATION:Polish Army Stadium\, Śródmieście
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270130-zag-ebie-lubin-legia-warsaw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:LEGIA | Ekstraklasa | K19 | ✈️ | Zagłębie Lubin 🇵🇱
@@ -359,7 +1916,7 @@ DESCRIPTION:Početak: 20:15 (Europe/Madrid) · Ekstraklasa\nStadion: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270130-zag-ebie-lubin-legia-warsaw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270130T191500Z
 DTEND:20270130T210000Z
 SUMMARY:Zagłębie Lubin - Legia Warsaw
@@ -368,7 +1925,7 @@ LOCATION:Stadion Zagłębia Lubin\, Lubin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270206-legia-warsaw-korona-kielce-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:LEGIA | Ekstraklasa | K20 | 🏟️ | Korona Kielce 🇵🇱
@@ -376,7 +1933,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270206-legia-warsaw-korona-kielce@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Legia Warsaw - Korona Kielce · TBD
@@ -386,7 +1943,7 @@ LOCATION:Polish Army Stadium\, Śródmieście
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270213-radomiak-radom-legia-warsaw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:LEGIA | Ekstraklasa | K21 | ✈️ | Radomiak Radom 🇵🇱
@@ -394,7 +1951,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270213-radomiak-radom-legia-warsaw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Radomiak Radom - Legia Warsaw · TBD
@@ -404,7 +1961,7 @@ LOCATION:Stadion Lekkoatletyczno-Piłkarski (Radom)\, Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270220-legia-warsaw-piast-gliwice-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:LEGIA | Ekstraklasa | K22 | 🏟️ | Piast Gliwice 🇵🇱
@@ -412,7 +1969,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270220-legia-warsaw-piast-gliwice@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Legia Warsaw - Piast Gliwice · TBD
@@ -422,7 +1979,7 @@ LOCATION:Polish Army Stadium\, Śródmieście
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270227-slask-wroc-aw-legia-warsaw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:LEGIA | Ekstraklasa | K23 | ✈️ | Śląsk Wrocław 🇵🇱
@@ -430,7 +1987,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270227-slask-wroc-aw-legia-warsaw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Śląsk Wrocław - Legia Warsaw · TBD
@@ -440,7 +1997,7 @@ LOCATION:Tarczyński Arena Wrocław\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270306-legia-warsaw-motor-lublin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:LEGIA | Ekstraklasa | K24 | 🏟️ | Motor Lublin 🇵🇱
@@ -448,7 +2005,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270306-legia-warsaw-motor-lublin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Legia Warsaw - Motor Lublin · TBD
@@ -458,7 +2015,7 @@ LOCATION:Polish Army Stadium\, Śródmieście
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270313-widzew-odz-legia-warsaw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:LEGIA | Ekstraklasa | K25 | ✈️ | Widzew Łódź 🇵🇱
@@ -466,7 +2023,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270313-widzew-odz-legia-warsaw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Widzew Łódź - Legia Warsaw · TBD
@@ -476,7 +2033,7 @@ LOCATION:Widzew Łódź Stadium\, Łódź
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270320-legia-warsaw-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:LEGIA | Ekstraklasa | K26 | 🏟️ | Jagiellonia Białystok 🇵
@@ -485,7 +2042,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270320-legia-warsaw-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Legia Warsaw - Jagiellonia Białystok · TBD
@@ -495,7 +2052,7 @@ LOCATION:Polish Army Stadium\, Śródmieście
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270403-wis-a-krakow-legia-warsaw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:LEGIA | Ekstraklasa | K27 | ✈️ | Wisła Kraków 🇵🇱
@@ -503,7 +2060,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270403-wis-a-krakow-legia-warsaw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Wisła Kraków - Legia Warsaw · TBD
@@ -513,7 +2070,7 @@ LOCATION:Henryk Reyman Municipal Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270410-legia-warsaw-cracovia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:LEGIA | Ekstraklasa | K28 | 🏟️ | Cracovia 🇵🇱
@@ -521,7 +2078,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270410-legia-warsaw-cracovia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Legia Warsaw - Cracovia · TBD
@@ -531,7 +2088,7 @@ LOCATION:Polish Army Stadium\, Śródmieście
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270417-lech-poznan-legia-warsaw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:LEGIA | Ekstraklasa | K29 | ✈️ | Lech Poznań 🇵🇱
@@ -539,7 +2096,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270417-lech-poznan-legia-warsaw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Lech Poznań - Legia Warsaw · TBD
@@ -549,7 +2106,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270423-legia-warsaw-gornik-zabrze-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:LEGIA | Ekstraklasa | K30 | 🏟️ | Górnik Zabrze 🇵🇱
@@ -557,7 +2114,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270423-legia-warsaw-gornik-zabrze@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:Legia Warsaw - Górnik Zabrze · TBD
@@ -567,7 +2124,7 @@ LOCATION:Polish Army Stadium\, Śródmieście
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270501-rakow-czestochowa-legia-warsaw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:LEGIA | Ekstraklasa | K31 | ✈️ | Raków Częstochowa 🇵🇱
@@ -575,7 +2132,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270501-rakow-czestochowa-legia-warsaw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Raków Częstochowa - Legia Warsaw · TBD
@@ -585,7 +2142,7 @@ LOCATION:Stadion Miejski\, Częstochowa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270508-legia-warsaw-wis-a-p-ock-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:LEGIA | Ekstraklasa | K32 | 🏟️ | Wisła Płock 🇵🇱
@@ -593,7 +2150,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270508-legia-warsaw-wis-a-p-ock@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Legia Warsaw - Wisła Płock · TBD
@@ -603,7 +2160,7 @@ LOCATION:Polish Army Stadium\, Śródmieście
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270515-wieczysta-krakow-legia-warsaw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:LEGIA | Ekstraklasa | K33 | ✈️ | Wieczysta Kraków 🇵🇱
@@ -611,7 +2168,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270515-wieczysta-krakow-legia-warsaw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Wieczysta Kraków - Legia Warsaw · TBD
@@ -621,7 +2178,7 @@ LOCATION:Henryk Reyman Municipal Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270522-legia-warsaw-gks-katowice-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:LEGIA | Ekstraklasa | K34 | 🏟️ | GKS Katowice 🇵🇱
@@ -629,7 +2186,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270522-legia-warsaw-gks-katowice@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Legia Warsaw - GKS Katowice · TBD

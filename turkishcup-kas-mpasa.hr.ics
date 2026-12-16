@@ -7,8 +7,514 @@ X-WR-CALNAME:Kasımpaşa · Turski kup
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:turkishcup-20171024-kas-mpasa-nigde-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171024
+DTEND;VALUE=DATE:20171025
+SUMMARY:KASIMPAŞA | Turski kup | Četvrto kolo | 🏟️ | Niğde Belediye
+ spor 🇹🇷
+DESCRIPTION:Turski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171024-kas-mpasa-nigde-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171024
+DTEND;VALUE=DATE:20171025
+SUMMARY:Kasımpaşa 5-1 Niğde Belediyespor
+DESCRIPTION:Turski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171129-kas-mpasa-boluspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171129
+DTEND;VALUE=DATE:20171130
+SUMMARY:KASIMPAŞA | Turski kup | Peto kolo - Prva utakmica | 🏟️ | Bol
+ uspor 🇹🇷
+DESCRIPTION:Početak: 12:30 (Europe/Madrid) · Turski kup\nStadion: Recep T
+ ayyip Erdoğan\, İstanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171129-kas-mpasa-boluspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171129T113000Z
+DTEND:20171129T131500Z
+SUMMARY:Kasımpaşa 1-3 Boluspor
+DESCRIPTION:Turski kup
+LOCATION:Recep Tayyip Erdoğan\, İstanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171212-boluspor-kas-mpasa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171212
+DTEND;VALUE=DATE:20171213
+SUMMARY:KASIMPAŞA | Turski kup | Peto kolo - Uzvratna utakmica | ✈️ | 
+ Boluspor 🇹🇷
+DESCRIPTION:Početak: 14:30 (Europe/Madrid) · Turski kup\nStadion: Atatür
+ k\, Bolu
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171212-boluspor-kas-mpasa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171212T133000Z
+DTEND:20171212T151500Z
+SUMMARY:Boluspor 4-1 Kasımpaşa
+DESCRIPTION:Turski kup
+LOCATION:Atatürk\, Bolu
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181030-batman-petrolspor-kas-mpasa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181030
+DTEND;VALUE=DATE:20181031
+SUMMARY:KASIMPAŞA | Turski kup | Četvrto kolo | ✈️ | Batman Petrolspo
+ r 🇹🇷
+DESCRIPTION:Turski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181030-batman-petrolspor-kas-mpasa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181030
+DTEND;VALUE=DATE:20181031
+SUMMARY:Batman Petrolspor 2-3 Kasımpaşa
+DESCRIPTION:Turski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181206-menemen-belediyespor-kas-mpasa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181206
+DTEND;VALUE=DATE:20181207
+SUMMARY:KASIMPAŞA | Turski kup | Peto kolo - Prva utakmica | ✈️ | Mene
+ men Belediyespor 🇹🇷
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Turski kup\nStadion: Menemen
+  İlçe\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181206-menemen-belediyespor-kas-mpasa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181206T140000Z
+DTEND:20181206T154500Z
+SUMMARY:Menemen Belediyespor 1-2 Kasımpaşa
+DESCRIPTION:Turski kup
+LOCATION:Menemen İlçe\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181219-kas-mpasa-menemen-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181219
+DTEND;VALUE=DATE:20181220
+SUMMARY:KASIMPAŞA | Turski kup | Peto kolo - Uzvratna utakmica | 🏟️ |
+  Menemen Belediyespor 🇹🇷
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Turski kup\nStadion: Recep T
+ ayyip Erdoğan Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181219-kas-mpasa-menemen-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181219T140000Z
+DTEND:20181219T154500Z
+SUMMARY:Kasımpaşa 4-1 Menemen Belediyespor
+DESCRIPTION:Turski kup
+LOCATION:Recep Tayyip Erdoğan Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20190117-alanyaspor-kas-mpasa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190117
+DTEND;VALUE=DATE:20190118
+SUMMARY:KASIMPAŞA | Turski kup | Osmina finala - Prva utakmica | ✈️ | 
+ Alanyaspor 🇹🇷
+DESCRIPTION:Početak: 16:30 (Europe/Madrid) · Turski kup\nStadion: Bahçe
+ şehir Okulları\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20190117-alanyaspor-kas-mpasa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190117T153000Z
+DTEND:20190117T171500Z
+SUMMARY:Alanyaspor 0-0 Kasımpaşa
+DESCRIPTION:Turski kup
+LOCATION:Bahçeşehir Okulları\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20190124-kas-mpasa-alanyaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190124
+DTEND;VALUE=DATE:20190125
+SUMMARY:KASIMPAŞA | Turski kup | Osmina finala - Uzvratna utakmica | 🏟
+ ️ | Alanyaspor 🇹🇷
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Turski kup\nStadion: Recep T
+ ayyip Erdoğan Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20190124-kas-mpasa-alanyaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190124T150000Z
+DTEND:20190124T164500Z
+SUMMARY:Kasımpaşa 1-0 Alanyaspor
+DESCRIPTION:Turski kup
+LOCATION:Recep Tayyip Erdoğan Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20190207-akhisarspor-kas-mpasa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190207
+DTEND;VALUE=DATE:20190208
+SUMMARY:KASIMPAŞA | Turski kup | Četvrtfinala - Prva utakmica | ✈️ | 
+ Akhisarspor 🇹🇷
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Turski kup\nStadion: Spor To
+ to Akhisar Stadium\, Akhisar
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20190207-akhisarspor-kas-mpasa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190207T173000Z
+DTEND:20190207T191500Z
+SUMMARY:Akhisarspor 3-1 Kasımpaşa
+DESCRIPTION:Turski kup
+LOCATION:Spor Toto Akhisar Stadium\, Akhisar
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20190228-kas-mpasa-akhisarspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190228
+DTEND;VALUE=DATE:20190301
+SUMMARY:KASIMPAŞA | Turski kup | Četvrtfinala - Uzvratna utakmica | 🏟
+ ️ | Akhisarspor 🇹🇷
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Turski kup\nStadion: Recep T
+ ayyip Erdoğan Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20190228-kas-mpasa-akhisarspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190228T170000Z
+DTEND:20190228T184500Z
+SUMMARY:Kasımpaşa 1-2 Akhisarspor
+DESCRIPTION:Turski kup
+LOCATION:Recep Tayyip Erdoğan Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201126-kas-mpasa-24-erzincanspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201126
+DTEND;VALUE=DATE:20201127
+SUMMARY:KASIMPAŞA | Turski kup | Četvrto kolo | 🏟️ | 24 Erzincanspor
+  🇹🇷
+DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Turski kup\nStadion: Recep T
+ ayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201126-kas-mpasa-24-erzincanspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201126T120000Z
+DTEND:20201126T134500Z
+SUMMARY:Kasımpaşa 3-0 24 Erzincanspor
+DESCRIPTION:Turski kup
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201215-kas-mpasa-muglaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201215
+DTEND;VALUE=DATE:20201216
+SUMMARY:KASIMPAŞA | Turski kup | Peto kolo | 🏟️ | Muğlaspor 🇹🇷
+DESCRIPTION:Početak: 11:00 (Europe/Madrid) · Turski kup\nStadion: Recep T
+ ayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201215-kas-mpasa-muglaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201215T100000Z
+DTEND:20201215T114500Z
+SUMMARY:Kasımpaşa 5-0 Muğlaspor
+DESCRIPTION:Turski kup
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20210114-fenerbahce-kas-mpasa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210114
+DTEND;VALUE=DATE:20210115
+SUMMARY:KASIMPAŞA | Turski kup | Osmina finala | ✈️ | Fenerbahçe 🇹
+ 🇷
+DESCRIPTION:Početak: 18:45 (Europe/Madrid) · Turski kup\nStadion: Ülker\
+ , Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20210114-fenerbahce-kas-mpasa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210114T174500Z
+DTEND:20210114T193000Z
+SUMMARY:Fenerbahçe 1-0 Kasımpaşa
+DESCRIPTION:Turski kup
+LOCATION:Ülker\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211130-kas-mpasa-alanya-kestelspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211130
+DTEND;VALUE=DATE:20211201
+SUMMARY:KASIMPAŞA | Turski kup | Četvrto kolo | 🏟️ | Alanya Kestelsp
+ or 🇹🇷
+DESCRIPTION:Početak: 11:00 (Europe/Madrid) · Turski kup\nStadion: Recep T
+ ayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211130-kas-mpasa-alanya-kestelspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211130T100000Z
+DTEND:20211130T114500Z
+SUMMARY:Kasımpaşa 5-0 Alanya Kestelspor
+DESCRIPTION:Turski kup
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211228-kas-mpasa-kocaelispor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211228
+DTEND;VALUE=DATE:20211229
+SUMMARY:KASIMPAŞA | Turski kup | Peto kolo | 🏟️ | Kocaelispor 🇹
+ 🇷
+DESCRIPTION:Početak: 11:00 (Europe/Madrid) · Turski kup\nStadion: Recep T
+ ayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211228-kas-mpasa-kocaelispor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211228T100000Z
+DTEND:20211228T114500Z
+SUMMARY:Kasımpaşa 5-3 Kocaelispor
+DESCRIPTION:Turski kup
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20220208-kas-mpasa-gaziantep-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220208
+DTEND;VALUE=DATE:20220209
+SUMMARY:KASIMPAŞA | Turski kup | Osmina finala | 🏟️ | Gaziantep FK 
+ 🇹🇷
+DESCRIPTION:Početak: 12:30 (Europe/Madrid) · Turski kup\nStadion: Recep T
+ ayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20220208-kas-mpasa-gaziantep@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220208T113000Z
+DTEND:20220208T131500Z
+SUMMARY:Kasımpaşa 1-2 Gaziantep FK
+DESCRIPTION:Turski kup
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221018-kas-mpasa-yeni-mersin-idman-yurdu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221018
+DTEND;VALUE=DATE:20221019
+SUMMARY:KASIMPAŞA | Turski kup | Treće kolo | 🏟️ | Yeni Mersin İdma
+ n Yurdu 🇹🇷
+DESCRIPTION:Početak: 12:00 (Europe/Madrid) · Turski kup\nStadion: -\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221018-kas-mpasa-yeni-mersin-idman-yurdu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221018T100000Z
+DTEND:20221018T114500Z
+SUMMARY:Kasımpaşa 2-1 Yeni Mersin İdman Yurdu
+DESCRIPTION:Turski kup
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221108-kas-mpasa-1461-trabzon-fk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221108
+DTEND;VALUE=DATE:20221109
+SUMMARY:KASIMPAŞA | Turski kup | Četvrto kolo | 🏟️ | 1461 Trabzon FK
+  🇹🇷
+DESCRIPTION:Početak: 11:00 (Europe/Madrid) · Turski kup\nStadion: -\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221108-kas-mpasa-1461-trabzon-fk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221108T100000Z
+DTEND:20221108T114500Z
+SUMMARY:Kasımpaşa 6-1 1461 Trabzon FK
+DESCRIPTION:Turski kup
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221220-kas-mpasa-umraniyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221220
+DTEND;VALUE=DATE:20221221
+SUMMARY:KASIMPAŞA | Turski kup | Peto kolo | 🏟️ | Ümraniyespor 🇹
+ 🇷
+DESCRIPTION:Početak: 11:00 (Europe/Madrid) · Turski kup\nStadion: Recep T
+ ayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221220-kas-mpasa-umraniyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221220T100000Z
+DTEND:20221220T114500Z
+SUMMARY:Kasımpaşa 1-2 Ümraniyespor
+DESCRIPTION:Turski kup
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231031-kas-mpasa-68-aksaray-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231031
+DTEND;VALUE=DATE:20231101
+SUMMARY:KASIMPAŞA | Turski kup | Treće kolo | 🏟️ | 68 Aksaray Beledi
+ yespor 🇹🇷
+DESCRIPTION:Početak: 11:00 (Europe/Madrid) · Turski kup\nStadion: Recep T
+ ayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231031-kas-mpasa-68-aksaray-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231031T100000Z
+DTEND:20231031T114500Z
+SUMMARY:Kasımpaşa 3-0 68 Aksaray Belediyespor
+DESCRIPTION:Turski kup
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231206-kas-mpasa-k-rsehir-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231206
+DTEND;VALUE=DATE:20231207
+SUMMARY:KASIMPAŞA | Turski kup | Četvrto kolo | 🏟️ | Kırşehir Bele
+ diyespor 🇹🇷
+DESCRIPTION:Početak: 11:00 (Europe/Madrid) · Turski kup\nStadion: Recep T
+ ayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231206-kas-mpasa-k-rsehir-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231206T100000Z
+DTEND:20231206T114500Z
+SUMMARY:Kasımpaşa 4-1 Kırşehir Belediyespor
+DESCRIPTION:Turski kup
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20240116-kas-mpasa-band-rmaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240116
+DTEND;VALUE=DATE:20240117
+SUMMARY:KASIMPAŞA | Turski kup | Peto kolo | 🏟️ | Bandırmaspor 🇹
+ 🇷
+DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Turski kup\nStadion: Recep T
+ ayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20240116-kas-mpasa-band-rmaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240116T120000Z
+DTEND:20240116T134500Z
+SUMMARY:Kasımpaşa 0-1 Bandırmaspor
+DESCRIPTION:Turski kup
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241219-genclerbirligi-kas-mpasa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241219
+DTEND;VALUE=DATE:20241220
+SUMMARY:KASIMPAŞA | Turski kup | Peto kolo | ✈️ | Gençlerbirliği 
+ 🇹🇷
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Turski kup\nStadion: Eryaman
+ \, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241219-genclerbirligi-kas-mpasa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241219T140000Z
+DTEND:20241219T154500Z
+SUMMARY:Gençlerbirliği 0-1 Kasımpaşa
+DESCRIPTION:Turski kup
+LOCATION:Eryaman\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250109-kas-mpasa-fenerbahce-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250109
+DTEND;VALUE=DATE:20250110
+SUMMARY:KASIMPAŞA | Turski kup | Grupna faza - Skupina B | 🏟️ | Fener
+ bahçe 🇹🇷
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Turski kup\nStadion: Recep T
+ ayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250109-kas-mpasa-fenerbahce@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250109T173000Z
+DTEND:20250109T191500Z
+SUMMARY:Kasımpaşa 0-3 Fenerbahçe
+DESCRIPTION:Turski kup
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250206-istanbulspor-kas-mpasa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250206
+DTEND;VALUE=DATE:20250207
+SUMMARY:KASIMPAŞA | Turski kup | Grupna faza - Skupina B | ✈️ | İstan
+ bulspor 🇹🇷
+DESCRIPTION:Početak: 11:00 (Europe/Madrid) · Turski kup\nStadion: Esenyur
+ t Necmi Kadıoğlu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250206-istanbulspor-kas-mpasa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250206T100000Z
+DTEND:20250206T114500Z
+SUMMARY:İstanbulspor 2-0 Kasımpaşa
+DESCRIPTION:Turski kup
+LOCATION:Esenyurt Necmi Kadıoğlu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250227-kas-mpasa-goztepe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250227
+DTEND;VALUE=DATE:20250228
+SUMMARY:KASIMPAŞA | Turski kup | Grupna faza - Skupina B | 🏟️ | Gözt
+ epe 🇹🇷
+DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Turski kup\nStadion: Recep T
+ ayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250227-kas-mpasa-goztepe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250227T130000Z
+DTEND:20250227T144500Z
+SUMMARY:Kasımpaşa 0-5 Göztepe
+DESCRIPTION:Turski kup
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251029-kahta-02-spor-kas-mpasa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:KASIMPAŞA | Turski kup | Treće kolo | ✈️ | Kahta 02 Spor 🇹
+ 🇷
+DESCRIPTION:Početak: 11:00 (Europe/Madrid) · Turski kup\nStadion: Kahta 
+ İlçe Stadium\, Adıyaman
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251029-kahta-02-spor-kas-mpasa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251029T100000Z
+DTEND:20251029T114500Z
+SUMMARY:Kahta 02 Spor 3-1 Kasımpaşa
+DESCRIPTION:Turski kup
+LOCATION:Kahta İlçe Stadium\, Adıyaman
+END:VEVENT
+BEGIN:VEVENT
 UID:turkishcup-20261029-kas-mpasa-corluspor-1947-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:KASIMPAŞA | Turski kup | Treće kolo | 🏟️ | Çorluspor 1947 
@@ -18,7 +524,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Turski kup\nStadion: Recep T
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261029-kas-mpasa-corluspor-1947@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261029T150000Z
 DTEND:20261029T164500Z
 SUMMARY:Kasımpaşa 3-1 Çorluspor 1947
@@ -27,7 +533,7 @@ LOCATION:Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261203-bitlis-1916-kas-mpasa-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:KASIMPAŞA | Turski kup | Četvrto kolo | ✈️ | Bitlis 1916 🇹
@@ -37,7 +543,7 @@ DESCRIPTION:Početak: 11:00 (Europe/Madrid) · Turski kup\nStadion: Eren\,
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261203-bitlis-1916-kas-mpasa@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261203T100000Z
 DTEND:20261203T114500Z
 SUMMARY:Bitlis 1916 0-3 Kasımpaşa
@@ -46,7 +552,7 @@ LOCATION:Eren\, Bitlis
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261222-kas-mpasa-malatya-yesilyurtspor-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:KASIMPAŞA | Turski kup | Peto kolo | 🏟️ | Malatya Yeşilyurts
@@ -56,7 +562,7 @@ DESCRIPTION:Početak: 14:30 (Europe/Madrid) · Turski kup\nStadion: Recep T
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261222-kas-mpasa-malatya-yesilyurtspor@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261222T133000Z
 DTEND:20261222T151500Z
 SUMMARY:Kasımpaşa - Malatya Yeşilyurtspor

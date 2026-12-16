@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Ruskon Pallo · Corn an Fhionlainn
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220224-fc-ruskon-pallo-kuula-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220224
+DTEND;VALUE=DATE:20220225
+SUMMARY:FC RUSKON PALLO | Corn an Fhionlainn | Ronda 0 | 🏟️ | KuuLa 
+ 🇫🇮
+DESCRIPTION:Tús an chluiche: 19:15 (Europe/Madrid) · Corn an Fhionlainn\n
+ Staid: Karvetti\, Naantali
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220224-fc-ruskon-pallo-kuula@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220224T181500Z
+DTEND:20220224T200000Z
+SUMMARY:FC Ruskon Pallo 6-2 KuuLa
+DESCRIPTION:Corn an Fhionlainn
+LOCATION:Karvetti\, Naantali
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220306-fc-global-fc-ruskon-pallo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220306
+DTEND;VALUE=DATE:20220307
+SUMMARY:FC RUSKON PALLO | Corn an Fhionlainn | Céad babhta - Grup 1 | ✈
+ ️ | FC Global 🇫🇮
+DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Corn an Fhionlainn\n
+ Staid: Kupittaa 5\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220306-fc-global-fc-ruskon-pallo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220306T160000Z
+DTEND:20220306T174500Z
+SUMMARY:FC Global 0-1 FC Ruskon Pallo
+DESCRIPTION:Corn an Fhionlainn
+LOCATION:Kupittaa 5\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220401-fc-ruskon-pallo-abo-ifk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220401
+DTEND;VALUE=DATE:20220402
+SUMMARY:FC RUSKON PALLO | Corn an Fhionlainn | Dara babhta - Grup 1 | 🏟
+ ️ | Åbo IFK 🇫🇮
+DESCRIPTION:Tús an chluiche: 17:30 (Europe/Madrid) · Corn an Fhionlainn\n
+ Staid: Ruskon tekonurmi\, Rusko
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220401-fc-ruskon-pallo-abo-ifk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220401T153000Z
+DTEND:20220401T171500Z
+SUMMARY:FC Ruskon Pallo 1-10 Åbo IFK
+DESCRIPTION:Corn an Fhionlainn
+LOCATION:Ruskon tekonurmi\, Rusko
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230304-afc-campus-fc-ruskon-pallo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230304
+DTEND;VALUE=DATE:20230305
+SUMMARY:FC RUSKON PALLO | Corn an Fhionlainn | Ronda 0 - Grup 3 | ✈️ | 
+ AFC Campus 🇫🇮
+DESCRIPTION:Corn an Fhionlainn\nStaid: Turku Energia Areena\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230304-afc-campus-fc-ruskon-pallo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230304
+DTEND;VALUE=DATE:20230305
+SUMMARY:AFC Campus 2-3 FC Ruskon Pallo
+DESCRIPTION:Corn an Fhionlainn
+LOCATION:Turku Energia Areena\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230318-tpk-2-fc-ruskon-pallo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230318
+DTEND;VALUE=DATE:20230319
+SUMMARY:FC RUSKON PALLO | Corn an Fhionlainn | Babhta 1 - Grup 3 | ✈️ |
+  TPK 2 🇫🇮
+DESCRIPTION:Corn an Fhionlainn\nStaid: Kupittaa\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230318-tpk-2-fc-ruskon-pallo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230318
+DTEND;VALUE=DATE:20230319
+SUMMARY:TPK 2 5-1 FC Ruskon Pallo
+DESCRIPTION:Corn an Fhionlainn
+LOCATION:Kupittaa\, Turku
+END:VEVENT
+END:VCALENDAR

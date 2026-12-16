@@ -1,0 +1,451 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Jazz · Bikar Finnland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20110326-sjk-fc-jazz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110326
+DTEND;VALUE=DATE:20110327
+SUMMARY:FC JAZZ | Bikar Finnland | 5. umferð | ✈️ | SJK 🇫🇮
+DESCRIPTION:Upphaf leiks: 13:30 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Wallsport Areena\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20110326-sjk-fc-jazz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110326T123000Z
+DTEND:20110326T141500Z
+SUMMARY:SJK 4-0 FC Jazz
+DESCRIPTION:Bikar Finnland
+LOCATION:Wallsport Areena\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20120324-fc-jazz-sjk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120324
+DTEND;VALUE=DATE:20120325
+SUMMARY:FC JAZZ | Bikar Finnland | 5. umferð | 🏟️ | SJK 🇫🇮
+DESCRIPTION:Upphaf leiks: 14:30 (Europe/Madrid) · Bikar Finnland
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20120324-fc-jazz-sjk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120324T133000Z
+DTEND:20120324T151500Z
+SUMMARY:FC Jazz 3-2 SJK
+DESCRIPTION:Bikar Finnland
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20120415-atlantis-fc-fc-jazz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120415
+DTEND;VALUE=DATE:20120416
+SUMMARY:FC JAZZ | Bikar Finnland | 6. umferð | ✈️ | Atlantis FC 🇫
+ 🇮
+DESCRIPTION:Bikar Finnland
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20120415-atlantis-fc-fc-jazz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120415
+DTEND;VALUE=DATE:20120416
+SUMMARY:Atlantis FC 2-2 FC Jazz
+DESCRIPTION:Bikar Finnland\nAtlantis FC won 4–2 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130322-hameenlinnan-harma-fc-jazz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130322
+DTEND;VALUE=DATE:20130323
+SUMMARY:FC JAZZ | Bikar Finnland | 4. umferð | ✈️ | Hämeenlinnan Här
+ mä 🇫🇮
+DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Säästöpankki Areena\, Hämeenlinna
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130322-hameenlinnan-harma-fc-jazz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130322T180000Z
+DTEND:20130322T194500Z
+SUMMARY:Hämeenlinnan Härmä 0-7 FC Jazz
+DESCRIPTION:Bikar Finnland
+LOCATION:Säästöpankki Areena\, Hämeenlinna
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130410-fc-viikingit-2-fc-jazz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130410
+DTEND;VALUE=DATE:20130411
+SUMMARY:FC JAZZ | Bikar Finnland | 5. umferð | ✈️ | FC Viikingit/2 
+ 🇫🇮
+DESCRIPTION:Upphaf leiks: 17:30 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Kartanon tekonurmi\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130410-fc-viikingit-2-fc-jazz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130410T153000Z
+DTEND:20130410T171500Z
+SUMMARY:FC Viikingit/2 0-1 FC Jazz
+DESCRIPTION:Bikar Finnland
+LOCATION:Kartanon tekonurmi\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130425-fc-jazz-jippo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130425
+DTEND;VALUE=DATE:20130426
+SUMMARY:FC JAZZ | Bikar Finnland | 6. umferð | 🏟️ | JIPPO 🇫🇮
+DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Porin Stadion\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130425-fc-jazz-jippo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130425T150000Z
+DTEND:20130425T164500Z
+SUMMARY:FC Jazz 1-0 JIPPO
+DESCRIPTION:Bikar Finnland
+LOCATION:Porin Stadion\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130520-fc-jazz-rops-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130520
+DTEND;VALUE=DATE:20130521
+SUMMARY:FC JAZZ | Bikar Finnland | Fjórðungsúrslit | 🏟️ | RoPS 🇫
+ 🇮
+DESCRIPTION:Bikar Finnland\nLeikvangur: Pori Stadium\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130520-fc-jazz-rops@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130520
+DTEND;VALUE=DATE:20130521
+SUMMARY:FC Jazz 0-3 RoPS
+DESCRIPTION:Bikar Finnland
+LOCATION:Pori Stadium\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150227-aifk-fc-jazz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150227
+DTEND;VALUE=DATE:20150228
+SUMMARY:FC JAZZ | Bikar Finnland | Þriðja umferð | ✈️ | ÅIFK 🇫
+ 🇮
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Urheilupuiston yläkenttä\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150227-aifk-fc-jazz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150227T150000Z
+DTEND:20150227T164500Z
+SUMMARY:ÅIFK 2-6 FC Jazz
+DESCRIPTION:Bikar Finnland
+LOCATION:Urheilupuiston yläkenttä\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150314-tps-fc-jazz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150314
+DTEND;VALUE=DATE:20150315
+SUMMARY:FC JAZZ | Bikar Finnland | Fjórða umferð | ✈️ | TPS 🇫🇮
+DESCRIPTION:Upphaf leiks: 15:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Urheilupuiston yläkenttä\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150314-tps-fc-jazz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150314T140000Z
+DTEND:20150314T154500Z
+SUMMARY:TPS 2-0 FC Jazz
+DESCRIPTION:Bikar Finnland
+LOCATION:Urheilupuiston yläkenttä\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160312-fc-espoo-fc-jazz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160312
+DTEND;VALUE=DATE:20160313
+SUMMARY:FC JAZZ | Bikar Finnland | Fjórða umferð | ✈️ | FC Espoo 
+ 🇫🇮
+DESCRIPTION:Upphaf leiks: 14:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Espoonlahti 1 TN\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160312-fc-espoo-fc-jazz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160312T130000Z
+DTEND:20160312T144500Z
+SUMMARY:FC Espoo 0-3 FC Jazz
+DESCRIPTION:Bikar Finnland
+LOCATION:Espoonlahti 1 TN\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160402-fc-jazz-narpes-kraft-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160402
+DTEND;VALUE=DATE:20160403
+SUMMARY:FC JAZZ | Bikar Finnland | Fimmta umferð | 🏟️ | Närpes Kraft
+  🇫🇮
+DESCRIPTION:Upphaf leiks: 12:15 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Pori Urheilukeskus TN\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160402-fc-jazz-narpes-kraft@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160402T101500Z
+DTEND:20160402T120000Z
+SUMMARY:FC Jazz 2-1 Närpes Kraft
+DESCRIPTION:Bikar Finnland
+LOCATION:Pori Urheilukeskus TN\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160419-jjk-fc-jazz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160419
+DTEND;VALUE=DATE:20160420
+SUMMARY:FC JAZZ | Bikar Finnland | Sjötta umferð | ✈️ | JJK 🇫🇮
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Viitaniemi\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160419-jjk-fc-jazz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160419T140000Z
+DTEND:20160419T154500Z
+SUMMARY:JJK 2-2 FC Jazz
+DESCRIPTION:Bikar Finnland\nFC Jazz won 3–1 on penalties.
+LOCATION:Viitaniemi\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160615-fc-jazz-fc-lahti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160615
+DTEND;VALUE=DATE:20160616
+SUMMARY:FC JAZZ | Bikar Finnland | Fjórðungsúrslit | 🏟️ | FC Lahti 
+ 🇫🇮
+DESCRIPTION:Upphaf leiks: 17:30 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Pori Stadion\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160615-fc-jazz-fc-lahti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160615T153000Z
+DTEND:20160615T171500Z
+SUMMARY:FC Jazz 0-1 FC Lahti
+DESCRIPTION:Bikar Finnland
+LOCATION:Pori Stadion\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170128-vps-fc-jazz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170128
+DTEND;VALUE=DATE:20170129
+SUMMARY:FC JAZZ | Bikar Finnland | Riðlakeppni - B-riðill | ✈️ | VPS 
+ 🇫🇮
+DESCRIPTION:Upphaf leiks: 16:45 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Fennia Arena\, Vaasa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170128-vps-fc-jazz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170128T154500Z
+DTEND:20170128T173000Z
+SUMMARY:VPS 5-1 FC Jazz
+DESCRIPTION:Bikar Finnland
+LOCATION:Fennia Arena\, Vaasa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170205-musa-fc-jazz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170205
+DTEND;VALUE=DATE:20170206
+SUMMARY:FC JAZZ | Bikar Finnland | Riðlakeppni - B-riðill | ✈️ | MuSa
+  🇫🇮
+DESCRIPTION:Upphaf leiks: 17:30 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Karhuhalli\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170205-musa-fc-jazz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170205T163000Z
+DTEND:20170205T181500Z
+SUMMARY:MuSa 0-3 FC Jazz
+DESCRIPTION:Bikar Finnland
+LOCATION:Karhuhalli\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170211-fc-jazz-sjk-akatemia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170211
+DTEND;VALUE=DATE:20170212
+SUMMARY:FC JAZZ | Bikar Finnland | Riðlakeppni - B-riðill | 🏟️ | SJK
+  Akatemia 🇫🇮
+DESCRIPTION:Upphaf leiks: 17:30 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Karhuhalli\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170211-fc-jazz-sjk-akatemia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170211T163000Z
+DTEND:20170211T181500Z
+SUMMARY:FC Jazz 3-2 SJK Akatemia
+DESCRIPTION:Bikar Finnland
+LOCATION:Karhuhalli\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170218-fc-jazz-sjk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170218
+DTEND;VALUE=DATE:20170219
+SUMMARY:FC JAZZ | Bikar Finnland | Riðlakeppni - B-riðill | 🏟️ | SJK
+  🇫🇮
+DESCRIPTION:Upphaf leiks: 17:30 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Karhuhalli\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170218-fc-jazz-sjk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170218T163000Z
+DTEND:20170218T181500Z
+SUMMARY:FC Jazz 0-6 SJK
+DESCRIPTION:Bikar Finnland
+LOCATION:Karhuhalli\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170304-ff-jaro-fc-jazz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170304
+DTEND;VALUE=DATE:20170305
+SUMMARY:FC JAZZ | Bikar Finnland | Riðlakeppni - B-riðill | ✈️ | FF J
+ aro 🇫🇮
+DESCRIPTION:Upphaf leiks: 14:15 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Tellushallen\, Jakobstad
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170304-ff-jaro-fc-jazz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170304T131500Z
+DTEND:20170304T150000Z
+SUMMARY:FF Jaro 6-1 FC Jazz
+DESCRIPTION:Bikar Finnland
+LOCATION:Tellushallen\, Jakobstad
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220409-fc-jazz-musan-salama-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220409
+DTEND;VALUE=DATE:20220410
+SUMMARY:FC JAZZ | Bikar Finnland | Þriðja umferð - Grup 1 | 🏟️ | Mu
+ san Salama 🇫🇮
+DESCRIPTION:Upphaf leiks: 13:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Porin Urheilukeskuksen tekonurmi\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220409-fc-jazz-musan-salama@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220409T110000Z
+DTEND:20220409T124500Z
+SUMMARY:FC Jazz 2-2 Musan Salama
+DESCRIPTION:Bikar Finnland\nMusan Salama won 4–3 on penalties.
+LOCATION:Porin Urheilukeskuksen tekonurmi\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230429-fc-jazz-ilves-kissat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230429
+DTEND;VALUE=DATE:20230430
+SUMMARY:FC JAZZ | Bikar Finnland | 3. umferð - Grup 2 | 🏟️ | Ilves-Ki
+ ssat 🇫🇮
+DESCRIPTION:Bikar Finnland\nLeikvangur: Herralahti\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230429-fc-jazz-ilves-kissat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230429
+DTEND;VALUE=DATE:20230430
+SUMMARY:FC Jazz 4-2 Ilves-Kissat
+DESCRIPTION:Bikar Finnland
+LOCATION:Herralahti\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230517-fc-jazz-hameenlinnan-jalkapalloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230517
+DTEND;VALUE=DATE:20230518
+SUMMARY:FC JAZZ | Bikar Finnland | 4. umferð - Grup 2 | 🏟️ | Hämeenl
+ innan Jalkapalloseura 🇫🇮
+DESCRIPTION:Bikar Finnland\nLeikvangur: Pori Stadium\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230517-fc-jazz-hameenlinnan-jalkapalloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230517
+DTEND;VALUE=DATE:20230518
+SUMMARY:FC Jazz 4-1 Hämeenlinnan Jalkapalloseura
+DESCRIPTION:Bikar Finnland
+LOCATION:Pori Stadium\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230531-fc-jazz-vasa-ifk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230531
+DTEND;VALUE=DATE:20230601
+SUMMARY:FC JAZZ | Bikar Finnland | 5. umferð | 🏟️ | Vasa IFK 🇫🇮
+DESCRIPTION:Bikar Finnland\nLeikvangur: Pori Stadium\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230531-fc-jazz-vasa-ifk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230531
+DTEND;VALUE=DATE:20230601
+SUMMARY:FC Jazz 0-2 Vasa IFK
+DESCRIPTION:Bikar Finnland
+LOCATION:Pori Stadium\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240417-vg-62-fc-jazz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240417
+DTEND;VALUE=DATE:20240418
+SUMMARY:FC JAZZ | Bikar Finnland | 3. umferð - Grup 2 | ✈️ | VG-62 
+ 🇫🇮
+DESCRIPTION:Upphaf leiks: 17:30 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Karvetti\, Naantali
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240417-vg-62-fc-jazz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240417T153000Z
+DTEND:20240417T171500Z
+SUMMARY:VG-62 1-3 FC Jazz
+DESCRIPTION:Bikar Finnland
+LOCATION:Karvetti\, Naantali
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240509-fc-jazz-tps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240509
+DTEND;VALUE=DATE:20240510
+SUMMARY:FC JAZZ | Bikar Finnland | 4. umferð - Grup 2 | 🏟️ | TPS 🇫
+ 🇮
+DESCRIPTION:Upphaf leiks: 14:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Pori Stadium\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240509-fc-jazz-tps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240509T120000Z
+DTEND:20240509T134500Z
+SUMMARY:FC Jazz 1-1 TPS
+DESCRIPTION:Bikar Finnland\nTPS won 7–6 on penalties.
+LOCATION:Pori Stadium\, Pori
+END:VEVENT
+END:VCALENDAR

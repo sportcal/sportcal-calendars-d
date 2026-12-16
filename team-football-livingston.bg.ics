@@ -4,11 +4,817 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Livingston · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Championship\, Scottish Cup.
-X-SPORTCAL-COMBINED:scotchamp,scottishcup
+X-WR-CALDESC:Totes les competicions: Championship\, League Cup\, Scottish C
+ up.
+X-SPORTCAL-COMBINED:scotchamp,scotleaguecup,scottishcup
+BEGIN:VEVENT
+UID:scotleaguecup-20110730-livingston-arbroath-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110730
+DTEND;VALUE=DATE:20110731
+SUMMARY:LIVINGSTON | Купа на лигата | Първи кръг | 
+ 🏟️ | Arbroath 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Шотландска к
+ упа на лигата\nСтадион: Almondvale Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110730-livingston-arbroath@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110730T140000Z
+DTEND:20110730T154500Z
+SUMMARY:Livingston 6-0 Arbroath
+DESCRIPTION:Шотландска купа на лигата
+LOCATION:Almondvale Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110824-st-johnstone-livingston-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110824
+DTEND;VALUE=DATE:20110825
+SUMMARY:LIVINGSTON | Купа на лигата | Втори кръг | ✈
+ ️ | St Johnstone 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Шотландска к
+ упа на лигата\nСтадион: McDiarmid Park\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110824-st-johnstone-livingston@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110824T184500Z
+DTEND:20110824T203000Z
+SUMMARY:St Johnstone 3-0 Livingston
+DESCRIPTION:Шотландска купа на лигата
+LOCATION:McDiarmid Park\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111119-irvine-meadow-livingston-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111119
+DTEND;VALUE=DATE:20111120
+SUMMARY:LIVINGSTON | Купа на Шотландия | Трети кръг
+  | ✈️ | Irvine Meadow 🇬🇧
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Meadow Park\, Irvine
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111119-irvine-meadow-livingston@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111119T140000Z
+DTEND:20111119T154500Z
+SUMMARY:Irvine Meadow 0-6 Livingston
+DESCRIPTION:Купа на Шотландия
+LOCATION:Meadow Park\, Irvine
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120107-livingston-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120107
+DTEND;VALUE=DATE:20120108
+SUMMARY:LIVINGSTON | Купа на Шотландия | Четвърти к
+ ръг | 🏟️ | Ayr United 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120107-livingston-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120107T150000Z
+DTEND:20120107T164500Z
+SUMMARY:Livingston 1-2 Ayr United
+DESCRIPTION:Купа на Шотландия
+LOCATION:Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120804-stranraer-livingston-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120804
+DTEND;VALUE=DATE:20120805
+SUMMARY:LIVINGSTON | Купа на лигата | Първи кръг | ✈
+ ️ | Stranraer 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Шотландска к
+ упа на лигата\nСтадион: Stair Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120804-stranraer-livingston@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120804T140000Z
+DTEND:20120804T154500Z
+SUMMARY:Stranraer 0-8 Livingston
+DESCRIPTION:Шотландска купа на лигата
+LOCATION:Stair Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120828-livingston-dumbarton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120828
+DTEND;VALUE=DATE:20120829
+SUMMARY:LIVINGSTON | Купа на лигата | Втори кръг | 
+ 🏟️ | Dumbarton 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Шотландска к
+ упа на лигата\nСтадион: Braidwood Motor Company Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120828-livingston-dumbarton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120828T184500Z
+DTEND:20120828T203000Z
+SUMMARY:Livingston 3-2 Dumbarton
+DESCRIPTION:Шотландска купа на лигата
+LOCATION:Braidwood Motor Company Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120925-heart-of-midlothian-livingston-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120925
+DTEND;VALUE=DATE:20120926
+SUMMARY:LIVINGSTON | Купа на лигата | Трети кръг | ✈
+ ️ | Heart of Midlothian 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Шотландска к
+ упа на лигата\nСтадион: Tynecastle Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120925-heart-of-midlothian-livingston@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120925T184500Z
+DTEND:20120925T203000Z
+SUMMARY:Heart of Midlothian 3-1 Livingston
+DESCRIPTION:Шотландска купа на лигата
+LOCATION:Tynecastle Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121201-livingston-dundee-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121201
+DTEND;VALUE=DATE:20121202
+SUMMARY:LIVINGSTON | Купа на Шотландия | Четвърти к
+ ръг | 🏟️ | Dundee 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121201-livingston-dundee@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121201T150000Z
+DTEND:20121201T164500Z
+SUMMARY:Livingston 0-2 Dundee
+DESCRIPTION:Купа на Шотландия
+LOCATION:Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130803-elgin-city-livingston-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130803
+DTEND;VALUE=DATE:20130804
+SUMMARY:LIVINGSTON | Купа на лигата | Първи кръг | ✈
+ ️ | Elgin City 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Шотландска к
+ упа на лигата\nСтадион: Borough Briggs
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130803-elgin-city-livingston@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130803T140000Z
+DTEND:20130803T154500Z
+SUMMARY:Elgin City 1-3 Livingston
+DESCRIPTION:Шотландска купа на лигата
+LOCATION:Borough Briggs
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130827-airdrieonians-livingston-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130827
+DTEND;VALUE=DATE:20130828
+SUMMARY:LIVINGSTON | Купа на лигата | Втори кръг | ✈
+ ️ | Airdrieonians 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Шотландска к
+ упа на лигата\nСтадион: Excelsior Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130827-airdrieonians-livingston@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130827T184500Z
+DTEND:20130827T203000Z
+SUMMARY:Airdrieonians 0-2 Livingston
+DESCRIPTION:Шотландска купа на лигата
+LOCATION:Excelsior Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130925-livingston-motherwell-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:LIVINGSTON | Купа на лигата | Трети кръг | 
+ 🏟️ | Motherwell 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Шотландска к
+ упа на лигата\nСтадион: Almondvale Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130925-livingston-motherwell@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130925T184500Z
+DTEND:20130925T203000Z
+SUMMARY:Livingston 1-2 Motherwell
+DESCRIPTION:Шотландска купа на лигата
+LOCATION:Almondvale Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131130-st-johnstone-livingston-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131130
+DTEND;VALUE=DATE:20131201
+SUMMARY:LIVINGSTON | Купа на Шотландия | Четвърти к
+ ръг | ✈️ | St Johnstone 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: McDiarmid Park\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131130-st-johnstone-livingston@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131130T150000Z
+DTEND:20131130T164500Z
+SUMMARY:St Johnstone 2-0 Livingston
+DESCRIPTION:Купа на Шотландия
+LOCATION:McDiarmid Park\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140802-albion-rovers-livingston-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140802
+DTEND;VALUE=DATE:20140803
+SUMMARY:LIVINGSTON | Купа на лигата | Първи кръг | ✈
+ ️ | Albion Rovers 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Шотландска к
+ упа на лигата\nСтадион: Cliftonhill\, Coatbridge
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140802-albion-rovers-livingston@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140802T140000Z
+DTEND:20140802T154500Z
+SUMMARY:Albion Rovers 0-0 Livingston
+DESCRIPTION:Шотландска купа на лигата\nLivingston won
+  4–3 on penalties.
+LOCATION:Cliftonhill\, Coatbridge
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140826-livingston-queen-of-the-south-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140826
+DTEND;VALUE=DATE:20140827
+SUMMARY:LIVINGSTON | Купа на лигата | Втори кръг | 
+ 🏟️ | Queen of the South 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Шотландска к
+ упа на лигата\nСтадион: Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140826-livingston-queen-of-the-south@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140826T184500Z
+DTEND:20140826T203000Z
+SUMMARY:Livingston 1-0 Queen of the South
+DESCRIPTION:Шотландска купа на лигата
+LOCATION:Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140923-aberdeen-livingston-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140923
+DTEND;VALUE=DATE:20140924
+SUMMARY:LIVINGSTON | Купа на лигата | Трети кръг | ✈
+ ️ | Aberdeen 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Шотландска к
+ упа на лигата\nСтадион: Pittodrie Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140923-aberdeen-livingston@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140923T184500Z
+DTEND:20140923T203000Z
+SUMMARY:Aberdeen 4-0 Livingston
+DESCRIPTION:Шотландска купа на лигата
+LOCATION:Pittodrie Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141101-annan-athletic-livingston-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141101
+DTEND;VALUE=DATE:20141102
+SUMMARY:LIVINGSTON | Купа на Шотландия | Трети кръг
+  | ✈️ | Annan Athletic 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Galabank\, Annan
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141101-annan-athletic-livingston@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141101T150000Z
+DTEND:20141101T164500Z
+SUMMARY:Annan Athletic 3-2 Livingston
+DESCRIPTION:Купа на Шотландия
+LOCATION:Galabank\, Annan
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150801-livingston-clyde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150801
+DTEND;VALUE=DATE:20150802
+SUMMARY:LIVINGSTON | Купа на лигата | Първи кръг | 
+ 🏟️ | Clyde 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Шотландска к
+ упа на лигата\nСтадион: Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150801-livingston-clyde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150801T140000Z
+DTEND:20150801T154500Z
+SUMMARY:Livingston 1-0 Clyde
+DESCRIPTION:Шотландска купа на лигата
+LOCATION:Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150825-st-mirren-livingston-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150825
+DTEND;VALUE=DATE:20150826
+SUMMARY:LIVINGSTON | Купа на лигата | Втори кръг | ✈
+ ️ | St Mirren 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Шотландска к
+ упа на лигата\nСтадион: St Mirren Park\, Paisley
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150825-st-mirren-livingston@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150825T184500Z
+DTEND:20150825T203000Z
+SUMMARY:St Mirren 2-3 Livingston
+DESCRIPTION:Шотландска купа на лигата
+LOCATION:St Mirren Park\, Paisley
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150922-livingston-inverness-caledonian-thistle-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150922
+DTEND;VALUE=DATE:20150923
+SUMMARY:LIVINGSTON | Купа на лигата | Трети кръг | 
+ 🏟️ | Inverness Caledonian Thistle 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Шотландска к
+ упа на лигата\nСтадион: Tony Macaroni Arena\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150922-livingston-inverness-caledonian-thistle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150922T184500Z
+DTEND:20150922T203000Z
+SUMMARY:Livingston 0-2 Inverness Caledonian Thistle
+DESCRIPTION:Шотландска купа на лигата
+LOCATION:Tony Macaroni Arena\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151128-peterhead-livingston-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151128
+DTEND;VALUE=DATE:20151129
+SUMMARY:LIVINGSTON | Купа на Шотландия | Трети кръг
+  | ✈️ | Peterhead 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Balmoor Stadium\, Peterhead
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151128-peterhead-livingston@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151128T150000Z
+DTEND:20151128T164500Z
+SUMMARY:Peterhead 1-3 Livingston
+DESCRIPTION:Купа на Шотландия
+LOCATION:Balmoor Stadium\, Peterhead
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20160109-livingston-greenock-morton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160109
+DTEND;VALUE=DATE:20160110
+SUMMARY:LIVINGSTON | Купа на Шотландия | Четвърти к
+ ръг | 🏟️ | Greenock Morton 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20160109-livingston-greenock-morton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160109T150000Z
+DTEND:20160109T164500Z
+SUMMARY:Livingston 0-1 Greenock Morton
+DESCRIPTION:Купа на Шотландия
+LOCATION:Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161126-airdrieonians-livingston-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161126
+DTEND;VALUE=DATE:20161127
+SUMMARY:LIVINGSTON | Купа на Шотландия | Трети кръг
+  | ✈️ | Airdrieonians 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Excelsior Stadium\, Airdrie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161126-airdrieonians-livingston@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161126T150000Z
+DTEND:20161126T164500Z
+SUMMARY:Airdrieonians 1-2 Livingston
+DESCRIPTION:Купа на Шотландия
+LOCATION:Excelsior Stadium\, Airdrie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170121-livingston-east-fife-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170121
+DTEND;VALUE=DATE:20170122
+SUMMARY:LIVINGSTON | Купа на Шотландия | Четвърти к
+ ръг | 🏟️ | East Fife 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Almondvale\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170121-livingston-east-fife@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170121T150000Z
+DTEND:20170121T164500Z
+SUMMARY:Livingston 0-1 East Fife
+DESCRIPTION:Купа на Шотландия
+LOCATION:Almondvale\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171118-livingston-glenafton-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171118
+DTEND;VALUE=DATE:20171119
+SUMMARY:LIVINGSTON | Купа на Шотландия | Трети кръг
+  | 🏟️ | Glenafton Athletic 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171118-livingston-glenafton-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171118T150000Z
+DTEND:20171118T164500Z
+SUMMARY:Livingston 2-0 Glenafton Athletic
+DESCRIPTION:Купа на Шотландия
+LOCATION:Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180123-livingston-falkirk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180123
+DTEND;VALUE=DATE:20180124
+SUMMARY:LIVINGSTON | Купа на Шотландия | Четвърти к
+ ръг | 🏟️ | Falkirk 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Almondvale\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180123-livingston-falkirk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180123T194500Z
+DTEND:20180123T213000Z
+SUMMARY:Livingston 0-1 Falkirk
+DESCRIPTION:Купа на Шотландия
+LOCATION:Almondvale\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20190120-heart-of-midlothian-livingston-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190120
+DTEND;VALUE=DATE:20190121
+SUMMARY:LIVINGSTON | Купа на Шотландия | Четвърти к
+ ръг | ✈️ | Heart of Midlothian 🇬🇧
+DESCRIPTION:Начало: 15:30 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Tynecastle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20190120-heart-of-midlothian-livingston@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190120T143000Z
+DTEND:20190120T161500Z
+SUMMARY:Heart of Midlothian 1-0 Livingston
+DESCRIPTION:Купа на Шотландия
+LOCATION:Tynecastle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20200118-livingston-raith-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200118
+DTEND;VALUE=DATE:20200119
+SUMMARY:LIVINGSTON | Купа на Шотландия | Четвърти к
+ ръг | 🏟️ | Raith Rovers 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20200118-livingston-raith-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200118T150000Z
+DTEND:20200118T164500Z
+SUMMARY:Livingston 3-1 Raith Rovers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20200208-inverness-caledonian-thistle-livingston-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200208
+DTEND;VALUE=DATE:20200209
+SUMMARY:LIVINGSTON | Купа на Шотландия | Пети кръг |
+  ✈️ | Inverness Caledonian Thistle 🇬🇧
+DESCRIPTION:Начало: 16:01 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Caledonian Stadium\, Inverness
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20200208-inverness-caledonian-thistle-livingston@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200208T150100Z
+DTEND:20200208T164600Z
+SUMMARY:Inverness Caledonian Thistle 1-0 Livingston
+DESCRIPTION:Купа на Шотландия
+LOCATION:Caledonian Stadium\, Inverness
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210403-livingston-raith-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210403
+DTEND;VALUE=DATE:20210404
+SUMMARY:LIVINGSTON | Купа на Шотландия | Трети кръг
+  | 🏟️ | Raith Rovers 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210403-livingston-raith-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210403T140000Z
+DTEND:20210403T154500Z
+SUMMARY:Livingston 2-1 Raith Rovers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210417-aberdeen-livingston-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210417
+DTEND;VALUE=DATE:20210418
+SUMMARY:LIVINGSTON | Купа на Шотландия | Четвърти к
+ ръг | ✈️ | Aberdeen 🇬🇧
+DESCRIPTION:Начало: 18:30 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Pittodrie Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210417-aberdeen-livingston@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210417T163000Z
+DTEND:20210417T181500Z
+SUMMARY:Aberdeen 2-2 Livingston
+DESCRIPTION:Купа на Шотландия\nAberdeen won 5–3 on penalti
+ es.
+LOCATION:Pittodrie Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220122-livingston-ross-county-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220122
+DTEND;VALUE=DATE:20220123
+SUMMARY:LIVINGSTON | Купа на Шотландия | Четвърти к
+ ръг | 🏟️ | Ross County 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220122-livingston-ross-county@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220122T150000Z
+DTEND:20220122T164500Z
+SUMMARY:Livingston 1-0 Ross County
+DESCRIPTION:Купа на Шотландия
+LOCATION:Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220212-heart-of-midlothian-livingston-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220212
+DTEND;VALUE=DATE:20220213
+SUMMARY:LIVINGSTON | Купа на Шотландия | Пети кръг |
+  ✈️ | Heart of Midlothian 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Tynecastle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220212-heart-of-midlothian-livingston@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220212T150000Z
+DTEND:20220212T164500Z
+SUMMARY:Heart of Midlothian 0-0 Livingston
+DESCRIPTION:Купа на Шотландия\nHeart of Midlothian won 4–3
+  on penalties.
+LOCATION:Tynecastle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230121-stenhousemuir-livingston-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230121
+DTEND;VALUE=DATE:20230122
+SUMMARY:LIVINGSTON | Купа на Шотландия | Четвърти к
+ ръг | ✈️ | Stenhousemuir 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Ochilview Park\, Stenhousemuir
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230121-stenhousemuir-livingston@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230121T150000Z
+DTEND:20230121T164500Z
+SUMMARY:Stenhousemuir 1-3 Livingston
+DESCRIPTION:Купа на Шотландия
+LOCATION:Ochilview Park\, Stenhousemuir
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230211-livingston-inverness-caledonian-thistle-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230211
+DTEND;VALUE=DATE:20230212
+SUMMARY:LIVINGSTON | Купа на Шотландия | Пети кръг |
+  🏟️ | Inverness Caledonian Thistle 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230211-livingston-inverness-caledonian-thistle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230211T150000Z
+DTEND:20230211T164500Z
+SUMMARY:Livingston 0-3 Inverness Caledonian Thistle
+DESCRIPTION:Купа на Шотландия
+LOCATION:Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240120-livingston-raith-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240120
+DTEND;VALUE=DATE:20240121
+SUMMARY:LIVINGSTON | Купа на Шотландия | Четвърти к
+ ръг | 🏟️ | Raith Rovers 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240120-livingston-raith-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240120T150000Z
+DTEND:20240120T164500Z
+SUMMARY:Livingston 2-1 Raith Rovers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240210-partick-thistle-livingston-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240210
+DTEND;VALUE=DATE:20240211
+SUMMARY:LIVINGSTON | Купа на Шотландия | Пети кръг |
+  ✈️ | Partick Thistle 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Firhill Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240210-partick-thistle-livingston@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240210T150000Z
+DTEND:20240210T164500Z
+SUMMARY:Partick Thistle 2-3 Livingston
+DESCRIPTION:Купа на Шотландия
+LOCATION:Firhill Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240310-celtic-livingston-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240310
+DTEND;VALUE=DATE:20240311
+SUMMARY:LIVINGSTON | Купа на Шотландия | Четвъртфи
+ нали | ✈️ | Celtic 🇬🇧
+DESCRIPTION:Начало: 15:30 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Celtic Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240310-celtic-livingston@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240310T143000Z
+DTEND:20240310T161500Z
+SUMMARY:Celtic 4-2 Livingston
+DESCRIPTION:Купа на Шотландия
+LOCATION:Celtic Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20241130-livingston-brora-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241130
+DTEND;VALUE=DATE:20241201
+SUMMARY:LIVINGSTON | Купа на Шотландия | Трети кръг
+  | 🏟️ | Brora Rangers 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20241130-livingston-brora-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241130T150000Z
+DTEND:20241130T164500Z
+SUMMARY:Livingston 2-0 Brora Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250118-ross-county-livingston-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250118
+DTEND;VALUE=DATE:20250119
+SUMMARY:LIVINGSTON | Купа на Шотландия | Четвърти к
+ ръг | ✈️ | Ross County 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Victoria Park\, Dingwall
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250118-ross-county-livingston@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250118T150000Z
+DTEND:20250118T164500Z
+SUMMARY:Ross County 2-3 Livingston
+DESCRIPTION:Купа на Шотландия
+LOCATION:Victoria Park\, Dingwall
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250208-livingston-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250208
+DTEND;VALUE=DATE:20250209
+SUMMARY:LIVINGSTON | Купа на Шотландия | Пети кръг |
+  🏟️ | Cove Rangers 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250208-livingston-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250208T150000Z
+DTEND:20250208T164500Z
+SUMMARY:Livingston 3-0 Cove Rangers
+DESCRIPTION:Купа на Шотландия
+LOCATION:Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250310-livingston-st-johnstone-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250310
+DTEND;VALUE=DATE:20250311
+SUMMARY:LIVINGSTON | Купа на Шотландия | Четвъртфи
+ нали | 🏟️ | St Johnstone 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250310-livingston-st-johnstone@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250310T194500Z
+DTEND:20250310T213000Z
+SUMMARY:Livingston 0-1 St Johnstone
+DESCRIPTION:Купа на Шотландия
+LOCATION:Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20260117-livingston-st-mirren-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260117
+DTEND;VALUE=DATE:20260118
+SUMMARY:LIVINGSTON | Купа на Шотландия | Четвърти к
+ ръг | 🏟️ | St Mirren 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Almondvale Stadium\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20260117-livingston-st-mirren@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260117T150000Z
+DTEND:20260117T164500Z
+SUMMARY:Livingston 1-1 St Mirren
+DESCRIPTION:Купа на Шотландия\nSt Mirren won 4–3 on penalt
+ ies.
+LOCATION:Almondvale Stadium\, Livingston
+END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20261128-clydebank-livingston-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:LIVINGSTON | Купа на Шотландия | Трети кръг
@@ -18,7 +824,7 @@ DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20261128-clydebank-livingston@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Clydebank 0-4 Livingston
@@ -27,7 +833,7 @@ LOCATION:Holm Park\, Clydebank
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20261212-ayr-united-livingston-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:LIVINGSTON | Championship | ✈️ | Ayr United 🇬🇧
@@ -36,7 +842,7 @@ DESCRIPTION:Шотландска Championship\nСтадион: Somerset Par
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20261212-ayr-united-livingston@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Ayr United 2-0 Livingston
@@ -45,7 +851,7 @@ LOCATION:Somerset Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20261219-livingston-dunfermline-athletic-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:LIVINGSTON | Championship | 🏟️ | Dunfermline Athletic 🇬🇧
@@ -54,7 +860,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20261219-livingston-dunfermline-athletic@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Livingston - Dunfermline Athletic · TBD
@@ -64,7 +870,7 @@ DESCRIPTION:Очаква се потвърждение: началният
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20261226-livingston-stenhousemuir-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:LIVINGSTON | Championship | 🏟️ | Stenhousemuir 🇬🇧
@@ -73,7 +879,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20261226-livingston-stenhousemuir@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Livingston - Stenhousemuir · TBD
@@ -83,7 +889,7 @@ DESCRIPTION:Очаква се потвърждение: началният
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270102-greenock-morton-livingston-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:LIVINGSTON | Championship | ✈️ | Greenock Morton 🇬🇧
@@ -92,7 +898,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270102-greenock-morton-livingston@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Greenock Morton - Livingston · TBD
@@ -103,7 +909,7 @@ LOCATION:Cappielow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270109-partick-thistle-livingston-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:LIVINGSTON | Championship | ✈️ | Partick Thistle 🇬🇧
@@ -112,7 +918,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270109-partick-thistle-livingston@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Partick Thistle - Livingston · TBD
@@ -123,7 +929,7 @@ LOCATION:Firhill Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20270116-east-kilbride-livingston-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:LIVINGSTON | Купа на Шотландия | Четвърти к
@@ -133,7 +939,7 @@ DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Шотла
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20270116-east-kilbride-livingston@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:East Kilbride - Livingston
@@ -142,7 +948,7 @@ LOCATION:K-Park Training Academy\, East Kilbride
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270123-livingston-inverness-caledonian-thistle-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:LIVINGSTON | Championship | 🏟️ | Inverness Caledonian Thistle 
@@ -152,7 +958,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270123-livingston-inverness-caledonian-thistle@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Livingston - Inverness Caledonian Thistle · TBD
@@ -162,7 +968,7 @@ DESCRIPTION:Очаква се потвърждение: началният
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270130-arbroath-livingston-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:LIVINGSTON | Championship | ✈️ | Arbroath 🇬🇧
@@ -171,7 +977,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270130-arbroath-livingston@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Arbroath - Livingston · TBD
@@ -182,7 +988,7 @@ LOCATION:Gayfield Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270213-livingston-queen-s-park-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:LIVINGSTON | Championship | 🏟️ | Queen's Park 🇬🇧
@@ -191,7 +997,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270213-livingston-queen-s-park@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Livingston - Queen's Park · TBD
@@ -201,7 +1007,7 @@ DESCRIPTION:Очаква се потвърждение: началният
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270220-raith-rovers-livingston-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:LIVINGSTON | Championship | ✈️ | Raith Rovers 🇬🇧
@@ -210,7 +1016,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270220-raith-rovers-livingston@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Raith Rovers - Livingston · TBD
@@ -221,7 +1027,7 @@ LOCATION:Stark's Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270227-livingston-ayr-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:LIVINGSTON | Championship | 🏟️ | Ayr United 🇬🇧
@@ -230,7 +1036,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270227-livingston-ayr-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Livingston - Ayr United · TBD
@@ -240,7 +1046,7 @@ DESCRIPTION:Очаква се потвърждение: началният
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270306-dunfermline-athletic-livingston-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:LIVINGSTON | Championship | ✈️ | Dunfermline Athletic 🇬🇧
@@ -249,7 +1055,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270306-dunfermline-athletic-livingston@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Dunfermline Athletic - Livingston · TBD
@@ -260,7 +1066,7 @@ LOCATION:East End Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270313-stenhousemuir-livingston-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:LIVINGSTON | Championship | ✈️ | Stenhousemuir 🇬🇧
@@ -269,7 +1075,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270313-stenhousemuir-livingston@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Stenhousemuir - Livingston · TBD
@@ -280,7 +1086,7 @@ LOCATION:Ochilview Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270320-livingston-greenock-morton-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:LIVINGSTON | Championship | 🏟️ | Greenock Morton 🇬🇧
@@ -289,7 +1095,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270320-livingston-greenock-morton@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Livingston - Greenock Morton · TBD
@@ -299,7 +1105,7 @@ DESCRIPTION:Очаква се потвърждение: началният
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270327-inverness-caledonian-thistle-livingston-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:LIVINGSTON | Championship | ✈️ | Inverness Caledonian Thistle 
@@ -309,7 +1115,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270327-inverness-caledonian-thistle-livingston@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Inverness Caledonian Thistle - Livingston · TBD
@@ -320,7 +1126,7 @@ LOCATION:Caledonian Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270403-livingston-arbroath-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:LIVINGSTON | Championship | 🏟️ | Arbroath 🇬🇧
@@ -329,7 +1135,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270403-livingston-arbroath@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Livingston - Arbroath · TBD
@@ -339,7 +1145,7 @@ DESCRIPTION:Очаква се потвърждение: началният
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270410-queen-s-park-livingston-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:LIVINGSTON | Championship | ✈️ | Queen's Park 🇬🇧
@@ -348,7 +1154,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270410-queen-s-park-livingston@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Queen's Park - Livingston · TBD
@@ -359,7 +1165,7 @@ LOCATION:Lesser Hampden
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270417-livingston-partick-thistle-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:LIVINGSTON | Championship | 🏟️ | Partick Thistle 🇬🇧
@@ -368,7 +1174,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270417-livingston-partick-thistle@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Livingston - Partick Thistle · TBD
@@ -378,7 +1184,7 @@ DESCRIPTION:Очаква се потвърждение: началният
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270424-livingston-raith-rovers-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:LIVINGSTON | Championship | 🏟️ | Raith Rovers 🇬🇧
@@ -387,7 +1193,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270424-livingston-raith-rovers@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Livingston - Raith Rovers · TBD
@@ -397,7 +1203,7 @@ DESCRIPTION:Очаква се потвърждение: началният
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270430-ayr-united-livingston-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:LIVINGSTON | Championship | ✈️ | Ayr United 🇬🇧
@@ -406,7 +1212,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270430-ayr-united-livingston@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Ayr United - Livingston · TBD

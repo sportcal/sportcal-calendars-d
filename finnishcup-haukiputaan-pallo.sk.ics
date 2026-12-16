@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Haukiputaan Pallo · Pohár Fínsko
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20230226-fc-santa-claus-juniorit-haukiputaan-pallo-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230226
+DTEND;VALUE=DATE:20230227
+SUMMARY:HAUKIPUTAAN PALLO | Pohár Fínsko | 1. kolo - Grup 10 | ✈️ | F
+ C Santa Claus-juniorit 🇫🇮
+DESCRIPTION:Pohár Fínsko\nŠtadión: Ounashalli\, Rovaniemi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230226-fc-santa-claus-juniorit-haukiputaan-pallo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230226
+DTEND;VALUE=DATE:20230227
+SUMMARY:FC Santa Claus-juniorit 2-4 Haukiputaan Pallo
+DESCRIPTION:Pohár Fínsko
+LOCATION:Ounashalli\, Rovaniemi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230407-villan-pojat-haukiputaan-pallo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230407
+DTEND;VALUE=DATE:20230408
+SUMMARY:HAUKIPUTAAN PALLO | Pohár Fínsko | 2. kolo - Grup 8 | ✈️ | Vi
+ llan Pojat 🇫🇮
+DESCRIPTION:Pohár Fínsko\nŠtadión: Heinäpään halli\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230407-villan-pojat-haukiputaan-pallo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230407
+DTEND;VALUE=DATE:20230408
+SUMMARY:Villan Pojat 3-4 Haukiputaan Pallo
+DESCRIPTION:Pohár Fínsko
+LOCATION:Heinäpään halli\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230426-haukiputaan-pallo-rovaniemen-palloseura-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230426
+DTEND;VALUE=DATE:20230427
+SUMMARY:HAUKIPUTAAN PALLO | Pohár Fínsko | 3. kolo - Grup 4 | 🏟️ | R
+ ovaniemen Palloseura 🇫🇮
+DESCRIPTION:Pohár Fínsko\nŠtadión: Länsituuli\, Haukipudas
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230426-haukiputaan-pallo-rovaniemen-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230426
+DTEND;VALUE=DATE:20230427
+SUMMARY:Haukiputaan Pallo 0-2 Rovaniemen Palloseura
+DESCRIPTION:Pohár Fínsko
+LOCATION:Länsituuli\, Haukipudas
+END:VEVENT
+END:VCALENDAR

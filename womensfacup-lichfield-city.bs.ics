@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lichfield City · Ženski FA kup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20211114-nottingham-forest-lichfield-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:LICHFIELD CITY | Ženski FA kup | First round proper | ✈️ | Not
+ tingham Forest 🇬🇧
+DESCRIPTION:Ženski FA kup\nStadion: Coronation Park\, Eastwood
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-nottingham-forest-lichfield-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Nottingham Forest 4-0 Lichfield City
+DESCRIPTION:Ženski FA kup
+LOCATION:Coronation Park\, Eastwood
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-asfordby-amateurs-lichfield-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:LICHFIELD CITY | Ženski FA kup | First round proper | ✈️ | Asf
+ ordby Amateurs 🇬🇧
+DESCRIPTION:Ženski FA kup\nStadion: Holwell Sports Club\, Asfordby Hill
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-asfordby-amateurs-lichfield-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Asfordby Amateurs 3-5 Lichfield City
+DESCRIPTION:Ženski FA kup
+LOCATION:Holwell Sports Club\, Asfordby Hill
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-lichfield-city-west-bromwich-albion-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:LICHFIELD CITY | Ženski FA kup | Second round proper | 🏟️ | W
+ est Bromwich Albion 🇬🇧
+DESCRIPTION:Ženski FA kup\nStadion: Trade Tyre Community Stadium\, Lichfie
+ ld
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-lichfield-city-west-bromwich-albion@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:Lichfield City 0-8 West Bromwich Albion
+DESCRIPTION:Ženski FA kup
+LOCATION:Trade Tyre Community Stadium\, Lichfield
+END:VEVENT
+END:VCALENDAR

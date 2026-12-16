@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Kyrön Palloseura · Купа Финландия
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220403-fc-kyron-palloseura-fc-inter-m35-35-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220403
+DTEND;VALUE=DATE:20220404
+SUMMARY:FC KYRÖN PALLOSEURA | Купа Финландия | Втори к
+ ръг - Grup 1 | 🏟️ | FC Inter M35 (+35) 🇫🇮
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Купа Финланд
+ ия\nСтадион: Turku Energia Areena\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220403-fc-kyron-palloseura-fc-inter-m35-35@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220403T150000Z
+DTEND:20220403T164500Z
+SUMMARY:FC Kyrön Palloseura 2-2 FC Inter M35 (+35)
+DESCRIPTION:Купа Финландия\nFC Inter M35 (+35) won 5–3 on pe
+ nalties.
+LOCATION:Turku Energia Areena\, Turku
+END:VEVENT
+END:VCALENDAR

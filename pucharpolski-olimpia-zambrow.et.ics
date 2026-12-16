@@ -1,0 +1,140 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Olimpia Zambrów · Poola karikas
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:pucharpolski-20140719-olimpia-zambrow-rozwoj-katowice-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140719
+DTEND;VALUE=DATE:20140720
+SUMMARY:OLIMPIA ZAMBRÓW | Poola karikas | Esimene eelring | 🏟️ | Rozw
+ ój Katowice 🇵🇱
+DESCRIPTION:Poola karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140719-olimpia-zambrow-rozwoj-katowice@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140719
+DTEND;VALUE=DATE:20140720
+SUMMARY:Olimpia Zambrów 0-3 Rozwój Katowice
+DESCRIPTION:Poola karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160716-che-mianka-che-m-olimpia-zambrow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160716
+DTEND;VALUE=DATE:20160717
+SUMMARY:OLIMPIA ZAMBRÓW | Poola karikas | Eelring | ✈️ | Chełmianka C
+ hełm 🇵🇱
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Poola karikas\nStaadion:
+  Stadion Miejski\, Chełm
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160716-che-mianka-che-m-olimpia-zambrow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160716T150000Z
+DTEND:20160716T164500Z
+SUMMARY:Chełmianka Chełm 1-3 Olimpia Zambrów
+DESCRIPTION:Poola karikas
+LOCATION:Stadion Miejski\, Chełm
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160723-olimpia-zambrow-gks-tychy-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160723
+DTEND;VALUE=DATE:20160724
+SUMMARY:OLIMPIA ZAMBRÓW | Poola karikas | Esimene ring | 🏟️ | GKS Tyc
+ hy 🇵🇱
+DESCRIPTION:Mängu algus: 13:00 (Europe/Madrid) · Poola karikas\nStaadion:
+  Stadion Miejski\, Zambrów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160723-olimpia-zambrow-gks-tychy@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160723T110000Z
+DTEND:20160723T124500Z
+SUMMARY:Olimpia Zambrów 2-1 GKS Tychy
+DESCRIPTION:Poola karikas
+LOCATION:Stadion Miejski\, Zambrów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160809-olimpia-zambrow-arka-gdynia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160809
+DTEND;VALUE=DATE:20160810
+SUMMARY:OLIMPIA ZAMBRÓW | Poola karikas | Kuueteistkümnendikfinaal | 🏟
+ ️ | Arka Gdynia 🇵🇱
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Poola karikas\nStaadion:
+  Stadion Miejski\, Zambrów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160809-olimpia-zambrow-arka-gdynia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160809T150000Z
+DTEND:20160809T164500Z
+SUMMARY:Olimpia Zambrów 0-1 Arka Gdynia
+DESCRIPTION:Poola karikas
+LOCATION:Stadion Miejski\, Zambrów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170715-stal-rzeszow-olimpia-zambrow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170715
+DTEND;VALUE=DATE:20170716
+SUMMARY:OLIMPIA ZAMBRÓW | Poola karikas | Eelring | ✈️ | Stal Rzeszów
+  🇵🇱
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Poola karikas\nStaadion:
+  Stadion Miejski\, Rzeszów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170715-stal-rzeszow-olimpia-zambrow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170715T150000Z
+DTEND:20170715T164500Z
+SUMMARY:Stal Rzeszów 3-3 Olimpia Zambrów
+DESCRIPTION:Poola karikas\nStal Rzeszów won 7–6 on penalties.
+LOCATION:Stadion Miejski\, Rzeszów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20190924-stilon-gorzow-wielkopolski-olimpia-zambrow-dia@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190924
+DTEND;VALUE=DATE:20190925
+SUMMARY:OLIMPIA ZAMBRÓW | Poola karikas | 1/32-finaal | ✈️ | Stilon Go
+ rzów Wielkopolski 🇵🇱
+DESCRIPTION:Poola karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20190924-stilon-gorzow-wielkopolski-olimpia-zambrow@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190924
+DTEND;VALUE=DATE:20190925
+SUMMARY:Stilon Gorzów Wielkopolski 5-1 Olimpia Zambrów
+DESCRIPTION:Poola karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20210929-olimpia-zambrow-gks-katowice-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210929
+DTEND;VALUE=DATE:20210930
+SUMMARY:OLIMPIA ZAMBRÓW | Poola karikas | 1/32-finaal | 🏟️ | GKS Kato
+ wice 🇵🇱
+DESCRIPTION:Mängu algus: 15:30 (Europe/Madrid) · Poola karikas\nStaadion:
+  Stadion Miejski\, Zambrów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20210929-olimpia-zambrow-gks-katowice@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210929T133000Z
+DTEND:20210929T151500Z
+SUMMARY:Olimpia Zambrów 0-1 GKS Katowice
+DESCRIPTION:Poola karikas
+LOCATION:Stadion Miejski\, Zambrów
+END:VEVENT
+END:VCALENDAR

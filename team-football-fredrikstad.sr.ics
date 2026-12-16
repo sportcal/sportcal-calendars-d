@@ -7,8 +7,681 @@ X-WR-CALNAME:Fredrikstad · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Eliteserien\, Norwegian Cup.
 X-SPORTCAL-COMBINED:eliteserienno,norwegiancup
 BEGIN:VEVENT
+UID:norwegiancup-20120501-askim-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120501
+DTEND;VALUE=DATE:20120502
+SUMMARY:FREDRIKSTAD | Norveški kup | Prvo kolo | ✈️ | Askim 🇳🇴
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: Aski
+ m stadion\, Askim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120501-askim-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120501T160000Z
+DTEND:20120501T174500Z
+SUMMARY:Askim 1-3 Fredrikstad
+DESCRIPTION:Norveški kup
+LOCATION:Askim stadion\, Askim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120509-kvik-halden-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120509
+DTEND;VALUE=DATE:20120510
+SUMMARY:FREDRIKSTAD | Norveški kup | Drugo kolo | ✈️ | Kvik Halden 
+ 🇳🇴
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: Hald
+ en Stadion\, Halden
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120509-kvik-halden-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120509T160000Z
+DTEND:20120509T174500Z
+SUMMARY:Kvik Halden 2-2 Fredrikstad
+DESCRIPTION:Norveški kup\nKvik Halden won 5–3 on penalties.
+LOCATION:Halden Stadion\, Halden
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-kraker-y-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:FREDRIKSTAD | Norveški kup | Prvo kolo | ✈️ | Kråkerøy 🇳
+ 🇴
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: Krå
+ kerøy Stadion\, Kråkerøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-kraker-y-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130417T160000Z
+DTEND:20130417T174500Z
+SUMMARY:Kråkerøy 1-6 Fredrikstad
+DESCRIPTION:Norveški kup
+LOCATION:Kråkerøy Stadion\, Kråkerøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130502-moss-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130502
+DTEND;VALUE=DATE:20130503
+SUMMARY:FREDRIKSTAD | Norveški kup | Drugo kolo | ✈️ | Moss 🇳🇴
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: Mell
+ øs Stadion\, Moss
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130502-moss-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130502T160000Z
+DTEND:20130502T174500Z
+SUMMARY:Moss 0-2 Fredrikstad
+DESCRIPTION:Norveški kup
+LOCATION:Melløs Stadion\, Moss
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130530-stab-k-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130530
+DTEND;VALUE=DATE:20130531
+SUMMARY:FREDRIKSTAD | Norveški kup | Treće kolo | ✈️ | Stabæk 🇳
+ 🇴
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: Nadd
+ erud Stadion\, Nadderud
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130530-stab-k-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130530T160000Z
+DTEND:20130530T174500Z
+SUMMARY:Stabæk 3-1 Fredrikstad
+DESCRIPTION:Norveški kup
+LOCATION:Nadderud Stadion\, Nadderud
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-oslojuvelene-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140424
+DTEND;VALUE=DATE:20140425
+SUMMARY:FREDRIKSTAD | Norveški kup | Prvo kolo | ✈️ | Oslojuvelene 
+ 🇳🇴
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: Frog
+ ner stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-oslojuvelene-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140424T160000Z
+DTEND:20140424T174500Z
+SUMMARY:Oslojuvelene 1-5 Fredrikstad
+DESCRIPTION:Norveški kup
+LOCATION:Frogner stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140507-follo-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140507
+DTEND;VALUE=DATE:20140508
+SUMMARY:FREDRIKSTAD | Norveški kup | Drugo kolo | ✈️ | Follo 🇳🇴
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: Ski 
+ Stadion\, Ski
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140507-follo-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140507T160000Z
+DTEND:20140507T174500Z
+SUMMARY:Follo 1-0 Fredrikstad
+DESCRIPTION:Norveški kup
+LOCATION:Ski Stadion\, Ski
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150423-as-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150423
+DTEND;VALUE=DATE:20150424
+SUMMARY:FREDRIKSTAD | Norveški kup | Prvo kolo | ✈️ | Ås 🇳🇴
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: Ås 
+ stadion\, Ås
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150423-as-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150423T160000Z
+DTEND:20150423T174500Z
+SUMMARY:Ås 1-5 Fredrikstad
+DESCRIPTION:Norveški kup
+LOCATION:Ås stadion\, Ås
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150506-kvik-halden-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150506
+DTEND;VALUE=DATE:20150507
+SUMMARY:FREDRIKSTAD | Norveški kup | Drugo kolo | ✈️ | Kvik Halden 
+ 🇳🇴
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: Hald
+ en Stadion\, Halden
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150506-kvik-halden-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150506T160000Z
+DTEND:20150506T174500Z
+SUMMARY:Kvik Halden 2-2 Fredrikstad
+DESCRIPTION:Norveški kup\nKvik Halden won 6–5 on penalties.
+LOCATION:Halden Stadion\, Halden
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-stsiden-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160413
+DTEND;VALUE=DATE:20160414
+SUMMARY:FREDRIKSTAD | Norveški kup | Prvo kolo | ✈️ | Østsiden 🇳
+ 🇴
+DESCRIPTION:Početak: 17:45 (Europe/Madrid) · Norveški kup\nStadion: Øst
+ siden sports\, Fredrikstad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-stsiden-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160413T154500Z
+DTEND:20160413T173000Z
+SUMMARY:Østsiden 2-3 Fredrikstad
+DESCRIPTION:Norveški kup
+LOCATION:Østsiden sports\, Fredrikstad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160427-moss-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160427
+DTEND;VALUE=DATE:20160428
+SUMMARY:FREDRIKSTAD | Norveški kup | Drugo kolo | ✈️ | Moss 🇳🇴
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: Mell
+ øs Stadion\, Moss
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160427-moss-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160427T160000Z
+DTEND:20160427T174500Z
+SUMMARY:Moss 1-2 Fredrikstad
+DESCRIPTION:Norveški kup
+LOCATION:Melløs Stadion\, Moss
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160505-fredrikstad-sarpsborg-08-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160505
+DTEND;VALUE=DATE:20160506
+SUMMARY:FREDRIKSTAD | Norveški kup | Treće kolo | 🏟️ | Sarpsborg 08 
+ 🇳🇴
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · Norveški kup\nStadion: Fred
+ rikstad Stadion\, Fredrikstad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160505-fredrikstad-sarpsborg-08@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160505T170000Z
+DTEND:20160505T184500Z
+SUMMARY:Fredrikstad 1-3 Sarpsborg 08
+DESCRIPTION:Norveški kup
+LOCATION:Fredrikstad Stadion\, Fredrikstad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-kraker-y-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170426
+DTEND;VALUE=DATE:20170427
+SUMMARY:FREDRIKSTAD | Norveški kup | Prvo kolo | ✈️ | Kråkerøy 🇳
+ 🇴
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: Krå
+ kerøy Stadium\, Kråkerøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-kraker-y-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170426T160000Z
+DTEND:20170426T174500Z
+SUMMARY:Kråkerøy 1-0 Fredrikstad
+DESCRIPTION:Norveški kup
+LOCATION:Kråkerøy Stadium\, Kråkerøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-kvik-halden-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:FREDRIKSTAD | Norveški kup | Prvo kolo | ✈️ | Kvik Halden 🇳
+ 🇴
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: Hald
+ en Stadion\, Halden
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-kvik-halden-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T160000Z
+DTEND:20180418T174500Z
+SUMMARY:Kvik Halden 0-4 Fredrikstad
+DESCRIPTION:Norveški kup
+LOCATION:Halden Stadion\, Halden
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180502-fredrikstad-odd-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180502
+DTEND;VALUE=DATE:20180503
+SUMMARY:FREDRIKSTAD | Norveški kup | Drugo kolo | 🏟️ | Odd 🇳🇴
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: Fred
+ rikstad Stadion\, Fredrikstad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180502-fredrikstad-odd@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180502T160000Z
+DTEND:20180502T174500Z
+SUMMARY:Fredrikstad 1-3 Odd
+DESCRIPTION:Norveški kup
+LOCATION:Fredrikstad Stadion\, Fredrikstad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-sparta-sarpsborg-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190501
+DTEND;VALUE=DATE:20190502
+SUMMARY:FREDRIKSTAD | Norveški kup | Prvo kolo | ✈️ | Sparta Sarpsborg
+  🇳🇴
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: Sarp
+ sborg Stadion\, Sarpsborg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-sparta-sarpsborg-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190501T160000Z
+DTEND:20190501T174500Z
+SUMMARY:Sparta Sarpsborg 0-9 Fredrikstad
+DESCRIPTION:Norveški kup
+LOCATION:Sarpsborg Stadion\, Sarpsborg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190522-fredrikstad-sarpsborg-08-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190522
+DTEND;VALUE=DATE:20190523
+SUMMARY:FREDRIKSTAD | Norveški kup | Drugo kolo | 🏟️ | Sarpsborg 08 
+ 🇳🇴
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Norveški kup\nStadion: Fred
+ rikstad Stadion\, Fredrikstad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190522-fredrikstad-sarpsborg-08@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190522T180000Z
+DTEND:20190522T194500Z
+SUMMARY:Fredrikstad 0-2 Sarpsborg 08
+DESCRIPTION:Norveški kup
+LOCATION:Fredrikstad Stadion\, Fredrikstad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-kraker-y-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210725
+DTEND;VALUE=DATE:20210726
+SUMMARY:FREDRIKSTAD | Norveški kup | Prvo kolo | ✈️ | Kråkerøy 🇳
+ 🇴
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Norveški kup\nStadion: Fred
+ rikstad Stadion\, Fredrikstad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-kraker-y-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210725T150000Z
+DTEND:20210725T164500Z
+SUMMARY:Kråkerøy 0-3 Fredrikstad
+DESCRIPTION:Norveški kup
+LOCATION:Fredrikstad Stadion\, Fredrikstad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210801-moss-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210801
+DTEND;VALUE=DATE:20210802
+SUMMARY:FREDRIKSTAD | Norveški kup | Drugo kolo | ✈️ | Moss 🇳🇴
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: Mell
+ øs Stadion\, Moss
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210801-moss-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210801T160000Z
+DTEND:20210801T174500Z
+SUMMARY:Moss 3-1 Fredrikstad
+DESCRIPTION:Norveški kup
+LOCATION:Melløs Stadion\, Moss
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220518-rade-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220518
+DTEND;VALUE=DATE:20220519
+SUMMARY:FREDRIKSTAD | Norveški kup | Prvo kolo | ✈️ | Råde 🇳🇴
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: Råd
+ e Kunstgress\, Råde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220518-rade-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220518T160000Z
+DTEND:20220518T174500Z
+SUMMARY:Råde 0-1 Fredrikstad
+DESCRIPTION:Norveški kup
+LOCATION:Råde Kunstgress\, Råde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220623-kvik-halden-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220623
+DTEND;VALUE=DATE:20220624
+SUMMARY:FREDRIKSTAD | Norveški kup | Drugo kolo | ✈️ | Kvik Halden 
+ 🇳🇴
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: Hald
+ en Stadion\, Halden
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220623-kvik-halden-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220623T160000Z
+DTEND:20220623T174500Z
+SUMMARY:Kvik Halden 0-1 Fredrikstad
+DESCRIPTION:Norveški kup
+LOCATION:Halden Stadion\, Halden
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220630-sk-brann-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220630
+DTEND;VALUE=DATE:20220701
+SUMMARY:FREDRIKSTAD | Norveški kup | Treće kolo | ✈️ | SK Brann 🇳
+ 🇴
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · Norveški kup\nStadion: Bran
+ n Stadion\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220630-sk-brann-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220630T170000Z
+DTEND:20220630T184500Z
+SUMMARY:SK Brann 6-0 Fredrikstad
+DESCRIPTION:Norveški kup
+LOCATION:Brann Stadion\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-sprint-jel-y-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230524
+DTEND;VALUE=DATE:20230525
+SUMMARY:FREDRIKSTAD | Norveški kup | Prvo kolo | ✈️ | Sprint-Jeløy 
+ 🇳🇴
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: Bell
+ evue kunstgress\, Moss
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-sprint-jel-y-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230524T160000Z
+DTEND:20230524T174500Z
+SUMMARY:Sprint-Jeløy 0-3 Fredrikstad
+DESCRIPTION:Norveški kup
+LOCATION:Bellevue kunstgress\, Moss
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-rn-horten-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230601
+DTEND;VALUE=DATE:20230602
+SUMMARY:FREDRIKSTAD | Norveški kup | Drugo kolo | ✈️ | Ørn Horten 
+ 🇳🇴
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: Lyst
+ lunden\, Horten
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-rn-horten-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230601T160000Z
+DTEND:20230601T174500Z
+SUMMARY:Ørn Horten 0-1 Fredrikstad
+DESCRIPTION:Norveški kup
+LOCATION:Lystlunden\, Horten
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230607-fredrikstad-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230607
+DTEND;VALUE=DATE:20230608
+SUMMARY:FREDRIKSTAD | Norveški kup | Treće kolo | 🏟️ | Viking 🇳
+ 🇴
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Norveški kup\nStadion: Fred
+ rikstad Stadion\, Fredrikstad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230607-fredrikstad-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230607T180000Z
+DTEND:20230607T194500Z
+SUMMARY:Fredrikstad 1-2 Viking
+DESCRIPTION:Norveški kup
+LOCATION:Fredrikstad Stadion\, Fredrikstad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-dr-bak-frogn-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240410
+DTEND;VALUE=DATE:20240411
+SUMMARY:FREDRIKSTAD | Norveški kup | Prvo kolo | ✈️ | Drøbak-Frogn 
+ 🇳🇴
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: Seie
+ rsten stadion\, Drøbak
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-dr-bak-frogn-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240410T160000Z
+DTEND:20240410T174500Z
+SUMMARY:Drøbak-Frogn 0-10 Fredrikstad
+DESCRIPTION:Norveški kup
+LOCATION:Seiersten stadion\, Drøbak
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240425-eik-t-nsberg-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240425
+DTEND;VALUE=DATE:20240426
+SUMMARY:FREDRIKSTAD | Norveški kup | Drugo kolo | ✈️ | Eik Tønsberg 
+ 🇳🇴
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: Tøn
+ sberg Gressbane\, Tønsberg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240425-eik-t-nsberg-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240425T160000Z
+DTEND:20240425T174500Z
+SUMMARY:Eik Tønsberg 2-5 Fredrikstad
+DESCRIPTION:Norveški kup
+LOCATION:Tønsberg Gressbane\, Tønsberg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240501-fredrikstad-rosenborg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240501
+DTEND;VALUE=DATE:20240502
+SUMMARY:FREDRIKSTAD | Norveški kup | Treće kolo | 🏟️ | Rosenborg 
+ 🇳🇴
+DESCRIPTION:Početak: 14:30 (Europe/Madrid) · Norveški kup\nStadion: Fred
+ rikstad Stadion\, Fredrikstad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240501-fredrikstad-rosenborg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240501T123000Z
+DTEND:20240501T141500Z
+SUMMARY:Fredrikstad 1-0 Rosenborg
+DESCRIPTION:Norveški kup
+LOCATION:Fredrikstad Stadion\, Fredrikstad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240508-raufoss-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240508
+DTEND;VALUE=DATE:20240509
+SUMMARY:FREDRIKSTAD | Norveški kup | Četvrto kolo | ✈️ | Raufoss 🇳
+ 🇴
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: Namm
+ o Stadion\, Raufoss
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240508-raufoss-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240508T160000Z
+DTEND:20240508T174500Z
+SUMMARY:Raufoss 2-3 Fredrikstad
+DESCRIPTION:Norveški kup
+LOCATION:Nammo Stadion\, Raufoss
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20241006-valerenga-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+SUMMARY:FREDRIKSTAD | Norveški kup | Četvrtfinala | ✈️ | Vålerenga 
+ 🇳🇴
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Norveški kup\nStadion: Inti
+ lity Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20241006-valerenga-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241006T180000Z
+DTEND:20241006T194500Z
+SUMMARY:Vålerenga 0-1 Fredrikstad
+DESCRIPTION:Norveški kup
+LOCATION:Intility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20241030-fredrikstad-kfum-oslo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:FREDRIKSTAD | Norveški kup | Polufinala | 🏟️ | KFUM Oslo 🇳
+ 🇴
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Norveški kup\nStadion: Fred
+ rikstad Stadion\, Fredrikstad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20241030-fredrikstad-kfum-oslo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241030T193000Z
+DTEND:20241030T211500Z
+SUMMARY:Fredrikstad 0-0 KFUM Oslo
+DESCRIPTION:Norveški kup\nFredrikstad won 6–5 on penalties.
+LOCATION:Fredrikstad Stadion\, Fredrikstad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20241207-fredrikstad-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241207
+DTEND;VALUE=DATE:20241208
+SUMMARY:FREDRIKSTAD | Norveški kup | Finale | 🏟️ | Molde 🇳🇴
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Norveški kup\nStadion: Ulle
+ vaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20241207-fredrikstad-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241207T150000Z
+DTEND:20241207T164500Z
+SUMMARY:Fredrikstad 0-0 Molde
+DESCRIPTION:Norveški kup\nFredrikstad won 5–4 on penalties.
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250412-sarpsborg-fk-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250412
+DTEND;VALUE=DATE:20250413
+SUMMARY:FREDRIKSTAD | Norveški kup | Prvo kolo | ✈️ | Sarpsborg FK 
+ 🇳🇴
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Norveški kup\nStadion: Kurl
+ and kunstgress\, Sarpsborg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250412-sarpsborg-fk-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250412T140000Z
+DTEND:20250412T154500Z
+SUMMARY:Sarpsborg FK 0-4 Fredrikstad
+DESCRIPTION:Norveški kup
+LOCATION:Kurland kunstgress\, Sarpsborg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250424-flint-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250424
+DTEND;VALUE=DATE:20250425
+SUMMARY:FREDRIKSTAD | Norveški kup | Drugo kolo | ✈️ | Flint 🇳🇴
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: Flin
+ t Esso Arena\, Tolvsrød
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250424-flint-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250424T160000Z
+DTEND:20250424T174500Z
+SUMMARY:Flint 0-5 Fredrikstad
+DESCRIPTION:Norveški kup
+LOCATION:Flint Esso Arena\, Tolvsrød
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250507-pors-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250507
+DTEND;VALUE=DATE:20250508
+SUMMARY:FREDRIKSTAD | Norveški kup | Treće kolo | ✈️ | Pors 🇳🇴
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: Pors
+  Stadion\, Porsgrunn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250507-pors-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250507T160000Z
+DTEND:20250507T174500Z
+SUMMARY:Pors 1-3 Fredrikstad
+DESCRIPTION:Norveški kup
+LOCATION:Pors Stadion\, Porsgrunn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250521-lillestr-m-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250521
+DTEND;VALUE=DATE:20250522
+SUMMARY:FREDRIKSTAD | Norveški kup | Četvrto kolo | ✈️ | Lillestrøm 
+ 🇳🇴
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · Norveški kup\nStadion: År
+ åsen Stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250521-lillestr-m-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250521T170000Z
+DTEND:20250521T184500Z
+SUMMARY:Lillestrøm 1-1 Fredrikstad
+DESCRIPTION:Norveški kup\nLillestrøm won 3–1 on penalties.
+LOCATION:Åråsen Stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
 UID:eliteserienno-20260315-troms-fredrikstad-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260315
 DTEND;VALUE=DATE:20260316
 SUMMARY:FREDRIKSTAD | Eliteserien | K1 | ✈️ | Tromsø 🇳🇴
@@ -17,7 +690,7 @@ DESCRIPTION:Početak: 19:15 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260315-troms-fredrikstad@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260315T181500Z
 DTEND:20260315T200000Z
 SUMMARY:Tromsø 4-0 Fredrikstad
@@ -26,7 +699,7 @@ LOCATION:Romssa Arena\, Tromsø
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260322-fredrikstad-kfum-oslo-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260322
 DTEND;VALUE=DATE:20260323
 SUMMARY:FREDRIKSTAD | Eliteserien | K2 | 🏟️ | KFUM Oslo 🇳🇴
@@ -35,7 +708,7 @@ DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260322-fredrikstad-kfum-oslo@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260322T160000Z
 DTEND:20260322T174500Z
 SUMMARY:Fredrikstad 3-1 KFUM Oslo
@@ -44,7 +717,7 @@ LOCATION:Fredrikstad Stadion\, Fredrikstad
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260407-aalesund-fredrikstad-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260407
 DTEND;VALUE=DATE:20260408
 SUMMARY:FREDRIKSTAD | Eliteserien | K3 | ✈️ | Aalesund 🇳🇴
@@ -53,7 +726,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260407-aalesund-fredrikstad@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260407T170000Z
 DTEND:20260407T184500Z
 SUMMARY:Aalesund 2-3 Fredrikstad
@@ -62,7 +735,7 @@ LOCATION:Color Line Stadion\, Ålesund
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260412-fredrikstad-valerenga-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260412
 DTEND;VALUE=DATE:20260413
 SUMMARY:FREDRIKSTAD | Eliteserien | K4 | 🏟️ | Vålerenga 🇳🇴
@@ -71,7 +744,7 @@ DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260412-fredrikstad-valerenga@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260412T150000Z
 DTEND:20260412T164500Z
 SUMMARY:Fredrikstad 1-1 Vålerenga
@@ -80,7 +753,7 @@ LOCATION:Fredrikstad Stadion\, Fredrikstad
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260419-kristiansund-fredrikstad-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260419
 DTEND;VALUE=DATE:20260420
 SUMMARY:FREDRIKSTAD | Eliteserien | K5 | ✈️ | Kristiansund 🇳🇴
@@ -89,7 +762,7 @@ DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260419-kristiansund-fredrikstad@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260419T150000Z
 DTEND:20260419T164500Z
 SUMMARY:Kristiansund 2-0 Fredrikstad
@@ -98,7 +771,7 @@ LOCATION:Kristiansund Stadion\, Kristiansund
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260425-fredrikstad-viking-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:FREDRIKSTAD | Eliteserien | K6 | 🏟️ | Viking 🇳🇴
@@ -107,7 +780,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260425-fredrikstad-viking@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260425T140000Z
 DTEND:20260425T154500Z
 SUMMARY:Fredrikstad 1-2 Viking
@@ -116,7 +789,7 @@ LOCATION:Fredrikstad Stadion\, Fredrikstad
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260502-sk-brann-fredrikstad-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260502
 DTEND;VALUE=DATE:20260503
 SUMMARY:FREDRIKSTAD | Eliteserien | K7 | ✈️ | SK Brann 🇳🇴
@@ -125,7 +798,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260502-sk-brann-fredrikstad@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260502T160000Z
 DTEND:20260502T174500Z
 SUMMARY:SK Brann 3-1 Fredrikstad
@@ -134,7 +807,7 @@ LOCATION:Brann Stadion\, Bergen
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260509-sarpsborg-08-fredrikstad-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260510
 SUMMARY:FREDRIKSTAD | Eliteserien | K8 | ✈️ | Sarpsborg 08 🇳🇴
@@ -143,7 +816,7 @@ DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260509-sarpsborg-08-fredrikstad@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260509T120000Z
 DTEND:20260509T134500Z
 SUMMARY:Sarpsborg 08 2-1 Fredrikstad
@@ -152,7 +825,7 @@ LOCATION:Sarpsborg Stadion\, Sarpsborg
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260516-fredrikstad-hamkam-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260516
 DTEND;VALUE=DATE:20260517
 SUMMARY:FREDRIKSTAD | Eliteserien | K9 | 🏟️ | HamKam 🇳🇴
@@ -161,7 +834,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260516-fredrikstad-hamkam@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260516T140000Z
 DTEND:20260516T154500Z
 SUMMARY:Fredrikstad 2-1 HamKam
@@ -170,7 +843,7 @@ LOCATION:Fredrikstad Stadion\, Fredrikstad
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260525-sandefjord-fredrikstad-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260525
 DTEND;VALUE=DATE:20260526
 SUMMARY:FREDRIKSTAD | Eliteserien | K10 | ✈️ | Sandefjord 🇳🇴
@@ -179,7 +852,7 @@ DESCRIPTION:Početak: 19:15 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260525-sandefjord-fredrikstad@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260525T171500Z
 DTEND:20260525T190000Z
 SUMMARY:Sandefjord 1-1 Fredrikstad
@@ -188,7 +861,7 @@ LOCATION:Jotun Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260529-fredrikstad-start-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:FREDRIKSTAD | Eliteserien | K11 | 🏟️ | Start 🇳🇴
@@ -197,7 +870,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260529-fredrikstad-start@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260529T170000Z
 DTEND:20260529T184500Z
 SUMMARY:Fredrikstad 2-1 Start
@@ -206,7 +879,7 @@ LOCATION:Fredrikstad Stadion\, Fredrikstad
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260711-fredrikstad-lillestr-m-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260711
 DTEND;VALUE=DATE:20260712
 SUMMARY:FREDRIKSTAD | Eliteserien | K13 | 🏟️ | Lillestrøm 🇳🇴
@@ -215,7 +888,7 @@ DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260711-fredrikstad-lillestr-m@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260711T120000Z
 DTEND:20260711T134500Z
 SUMMARY:Fredrikstad 0-2 Lillestrøm
@@ -224,7 +897,7 @@ LOCATION:Fredrikstad Stadion\, Fredrikstad
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260717-bod-glimt-fredrikstad-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260717
 DTEND;VALUE=DATE:20260718
 SUMMARY:FREDRIKSTAD | Eliteserien | K14 | ✈️ | Bodø/Glimt 🇳🇴
@@ -233,7 +906,7 @@ DESCRIPTION:Početak: 19:15 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260717-bod-glimt-fredrikstad@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260717T171500Z
 DTEND:20260717T190000Z
 SUMMARY:Bodø/Glimt 1-0 Fredrikstad
@@ -242,7 +915,7 @@ LOCATION:Aspmyra Stadion\, Bodø
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260727-rosenborg-fredrikstad-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260727
 DTEND;VALUE=DATE:20260728
 SUMMARY:FREDRIKSTAD | Eliteserien | K15 | ✈️ | Rosenborg 🇳🇴
@@ -251,7 +924,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260727-rosenborg-fredrikstad@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260727T170000Z
 DTEND:20260727T184500Z
 SUMMARY:Rosenborg 4-0 Fredrikstad
@@ -260,7 +933,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260801-fredrikstad-sandefjord-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:FREDRIKSTAD | Eliteserien | K16 | 🏟️ | Sandefjord 🇳🇴
@@ -269,7 +942,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260801-fredrikstad-sandefjord@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260801T140000Z
 DTEND:20260801T154500Z
 SUMMARY:Fredrikstad 1-0 Sandefjord
@@ -278,7 +951,7 @@ LOCATION:Fredrikstad Stadion\, Fredrikstad
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260808-start-fredrikstad-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:FREDRIKSTAD | Eliteserien | K17 | ✈️ | Start 🇳🇴
@@ -287,7 +960,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260808-start-fredrikstad@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260808T160000Z
 DTEND:20260808T174500Z
 SUMMARY:Start 0-1 Fredrikstad
@@ -296,7 +969,7 @@ LOCATION:Sør Arena\, Kristiansand
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260816-fredrikstad-kristiansund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:FREDRIKSTAD | Eliteserien | K18 | 🏟️ | Kristiansund 🇳🇴
@@ -305,7 +978,7 @@ DESCRIPTION:Početak: 19:15 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260816-fredrikstad-kristiansund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260816T171500Z
 DTEND:20260816T190000Z
 SUMMARY:Fredrikstad 1-0 Kristiansund
@@ -314,7 +987,7 @@ LOCATION:Fredrikstad Stadion\, Fredrikstad
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260822-eidsvold-fredrikstad-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:FREDRIKSTAD | Norveški kup | Prvo kolo | ✈️ | Eidsvold 🇳
@@ -324,7 +997,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Norveški kup\nStadion: Eids
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260822-eidsvold-fredrikstad@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T140000Z
 DTEND:20260822T154500Z
 SUMMARY:Eidsvold 1-7 Fredrikstad
@@ -333,7 +1006,7 @@ LOCATION:Eidsvoll Stadion\, Eidsvoll
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260830-lillestr-m-fredrikstad-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:FREDRIKSTAD | Eliteserien | K19 | ✈️ | Lillestrøm 🇳🇴
@@ -342,7 +1015,7 @@ DESCRIPTION:Početak: 19:15 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260830-lillestr-m-fredrikstad@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260830T171500Z
 DTEND:20260830T190000Z
 SUMMARY:Lillestrøm 1-4 Fredrikstad
@@ -351,7 +1024,7 @@ LOCATION:Åråsen Stadion\, Lillestrøm
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260904-fredrikstad-bod-glimt-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:FREDRIKSTAD | Eliteserien | K20 | 🏟️ | Bodø/Glimt 🇳🇴
@@ -360,7 +1033,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260904-fredrikstad-bod-glimt@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260904T170000Z
 DTEND:20260904T184500Z
 SUMMARY:Fredrikstad 1-2 Bodø/Glimt
@@ -369,7 +1042,7 @@ LOCATION:Fredrikstad Stadion\, Fredrikstad
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260913-fredrikstad-sarpsborg-08-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:FREDRIKSTAD | Eliteserien | K21 | 🏟️ | Sarpsborg 08 🇳🇴
@@ -378,7 +1051,7 @@ DESCRIPTION:Početak: 19:15 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260913-fredrikstad-sarpsborg-08@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260913T171500Z
 DTEND:20260913T190000Z
 SUMMARY:Fredrikstad 1-1 Sarpsborg 08
@@ -387,7 +1060,7 @@ LOCATION:Fredrikstad Stadion\, Fredrikstad
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260916-stj-rdals-blink-fredrikstad-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:FREDRIKSTAD | Norveški kup | Drugo kolo | ✈️ | Stjørdals-Blin
@@ -397,7 +1070,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: TMT
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260916-stj-rdals-blink-fredrikstad@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260916T160000Z
 DTEND:20260916T174500Z
 SUMMARY:Stjørdals-Blink 0-1 Fredrikstad
@@ -406,7 +1079,7 @@ LOCATION:TMT Stadion Sandskogan\, Stjørdalshalsen
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260920-valerenga-fredrikstad-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:FREDRIKSTAD | Eliteserien | K22 | ✈️ | Vålerenga 🇳🇴
@@ -415,7 +1088,7 @@ DESCRIPTION:Početak: 14:30 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260920-valerenga-fredrikstad@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260920T123000Z
 DTEND:20260920T141500Z
 SUMMARY:Vålerenga 1-1 Fredrikstad
@@ -424,7 +1097,7 @@ LOCATION:Intility Arena\, Oslo
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261011-fredrikstad-troms-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:FREDRIKSTAD | Eliteserien | K23 | 🏟️ | Tromsø 🇳🇴
@@ -433,7 +1106,7 @@ DESCRIPTION:Početak: 14:30 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261011-fredrikstad-troms@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261011T123000Z
 DTEND:20261011T141500Z
 SUMMARY:Fredrikstad 1-1 Tromsø
@@ -442,7 +1115,7 @@ LOCATION:Fredrikstad Stadion\, Fredrikstad
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261017-viking-fredrikstad-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:FREDRIKSTAD | Eliteserien | K24 | ✈️ | Viking 🇳🇴
@@ -451,7 +1124,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261017-viking-fredrikstad@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261017T160000Z
 DTEND:20261017T174500Z
 SUMMARY:Viking 3-2 Fredrikstad
@@ -460,7 +1133,7 @@ LOCATION:Øster Hus Arena\, Sandnes
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261025-molde-fredrikstad-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:FREDRIKSTAD | Eliteserien | K12 | ✈️ | Molde 🇳🇴
@@ -469,7 +1142,7 @@ DESCRIPTION:Početak: 19:15 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261025-molde-fredrikstad@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261025T181500Z
 DTEND:20261025T200000Z
 SUMMARY:Molde 5-1 Fredrikstad
@@ -478,7 +1151,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261028-ranheim-fredrikstad-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:FREDRIKSTAD | Norveški kup | Treće kolo | ✈️ | Ranheim 🇳
@@ -488,7 +1161,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Norveški kup\nStadion: EXTR
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261028-ranheim-fredrikstad@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T170000Z
 DTEND:20261028T184500Z
 SUMMARY:Ranheim 2-5 Fredrikstad
@@ -497,7 +1170,7 @@ LOCATION:EXTRA Arena\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261031-fredrikstad-rosenborg-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:FREDRIKSTAD | Eliteserien | K25 | 🏟️ | Rosenborg 🇳🇴
@@ -506,7 +1179,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261031-fredrikstad-rosenborg@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261031T150000Z
 DTEND:20261031T164500Z
 SUMMARY:Fredrikstad 0-3 Rosenborg
@@ -515,7 +1188,7 @@ LOCATION:Fredrikstad Stadion\, Fredrikstad
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261108-fredrikstad-sk-brann-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:FREDRIKSTAD | Eliteserien | K26 | 🏟️ | SK Brann 🇳🇴
@@ -524,7 +1197,7 @@ DESCRIPTION:Početak: 19:15 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261108-fredrikstad-sk-brann@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261108T181500Z
 DTEND:20261108T200000Z
 SUMMARY:Fredrikstad 2-2 SK Brann
@@ -533,7 +1206,7 @@ LOCATION:Fredrikstad Stadion\, Fredrikstad
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261121-hamkam-fredrikstad-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:FREDRIKSTAD | Eliteserien | K27 | ✈️ | HamKam 🇳🇴
@@ -542,7 +1215,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261121-hamkam-fredrikstad@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:HamKam 0-0 Fredrikstad
@@ -551,7 +1224,7 @@ LOCATION:Briskeby Arena\, Hamar
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261129-fredrikstad-aalesund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:FREDRIKSTAD | Eliteserien | K28 | 🏟️ | Aalesund 🇳🇴
@@ -560,7 +1233,7 @@ DESCRIPTION:Početak: 14:30 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261129-fredrikstad-aalesund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261129T133000Z
 DTEND:20261129T151500Z
 SUMMARY:Fredrikstad 4-3 Aalesund
@@ -569,7 +1242,7 @@ LOCATION:Fredrikstad Stadion\, Fredrikstad
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261206-kfum-oslo-fredrikstad-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:FREDRIKSTAD | Eliteserien | K29 | ✈️ | KFUM Oslo 🇳🇴
@@ -578,7 +1251,7 @@ DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261206-kfum-oslo-fredrikstad@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261206T160000Z
 DTEND:20261206T174500Z
 SUMMARY:KFUM Oslo 2-0 Fredrikstad
@@ -587,7 +1260,7 @@ LOCATION:KFUM Arena\, Oslo
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261213-fredrikstad-molde-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:FREDRIKSTAD | Eliteserien | K30 | 🏟️ | Molde 🇳🇴
@@ -596,7 +1269,7 @@ DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Norveška Eliteserien\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261213-fredrikstad-molde@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261213T160000Z
 DTEND:20261213T174500Z
 SUMMARY:Fredrikstad 2-2 Molde
@@ -605,7 +1278,7 @@ LOCATION:Fredrikstad Stadion\, Fredrikstad
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20270307-pors-fredrikstad-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:FREDRIKSTAD | Norveški kup | Četvrto kolo | ✈️ | Pors 🇳
@@ -614,7 +1287,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Norveški kup
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20270307-pors-fredrikstad@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Pors - Fredrikstad · TBD

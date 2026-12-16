@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Msida Saint-Joseph · Malta kauss
+X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
+  CC0 compilation)
+BEGIN:VEVENT
+UID:maltesecup-20231213-msida-saint-joseph-xag-ra-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231213
+DTEND;VALUE=DATE:20231214
+SUMMARY:MSIDA SAINT-JOSEPH | Malta kauss | Priekšsacīkšu kārta | 🏟
+ ️ | Xagħra United 🇲🇹
+DESCRIPTION:Spēles sākums: 13:45 (Europe/Madrid) · Malta kauss\nStadions
+ : Charles Abela Memorial Stadium\, Mosta
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20231213-msida-saint-joseph-xag-ra-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231213T124500Z
+DTEND:20231213T143000Z
+SUMMARY:Msida Saint-Joseph 5-1 Xagħra United
+DESCRIPTION:Malta kauss
+LOCATION:Charles Abela Memorial Stadium\, Mosta
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20240113-msida-saint-joseph-mgarr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240113
+DTEND;VALUE=DATE:20240114
+SUMMARY:MSIDA SAINT-JOSEPH | Malta kauss | Sešpadsmitdaļfināls | 🏟️
+  | Mġarr United 🇲🇹
+DESCRIPTION:Spēles sākums: 16:30 (Europe/Madrid) · Malta kauss\nStadions
+ : Victor Tedesco Stadium\, Ħamrun
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20240113-msida-saint-joseph-mgarr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240113T153000Z
+DTEND:20240113T171500Z
+SUMMARY:Msida Saint-Joseph 1-3 Mġarr United
+DESCRIPTION:Malta kauss
+LOCATION:Victor Tedesco Stadium\, Ħamrun
+END:VEVENT
+END:VCALENDAR

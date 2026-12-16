@@ -7,8 +7,101 @@ X-WR-CALNAME:Sandweiler · Купа Люксембург
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:luxembourgcup-20230910-moutfort-sandweiler-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230910
+DTEND;VALUE=DATE:20230911
+SUMMARY:SANDWEILER | Купа Люксембург | Първи кръг | 
+ ✈️ | Moutfort 🇱🇺
+DESCRIPTION:Купа Люксембург
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20230910-moutfort-sandweiler@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230910
+DTEND;VALUE=DATE:20230911
+SUMMARY:Moutfort 2-5 Sandweiler
+DESCRIPTION:Купа Люксембург
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231001-sandweiler-jeunesse-canach-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:SANDWEILER | Купа Люксембург | Втори кръг | 
+ 🏟️ | Jeunesse Canach 🇱🇺
+DESCRIPTION:Купа Люксембург\nСтадион: Stade Norbert H
+ übsch
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231001-sandweiler-jeunesse-canach@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Sandweiler 1-2 Jeunesse Canach
+DESCRIPTION:Купа Люксембург
+LOCATION:Stade Norbert Hübsch
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241006-the-belval-belvaux-sandweiler-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+SUMMARY:SANDWEILER | Купа Люксембург | Втори кръг | 
+ ✈️ | The Belval Belvaux 🇱🇺
+DESCRIPTION:Купа Люксембург\nСтадион: Stade FC The Bel
+ val
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241006-the-belval-belvaux-sandweiler@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+SUMMARY:The Belval Belvaux 5-0 Sandweiler
+DESCRIPTION:Купа Люксембург
+LOCATION:Stade FC The Belval
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250906-sandweiler-wincrange-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250906
+DTEND;VALUE=DATE:20250907
+SUMMARY:SANDWEILER | Купа Люксембург | Първи кръг | 
+ 🏟️ | Wincrange 🇱🇺
+DESCRIPTION:Купа Люксембург\nСтадион: Stade Norbert H
+ übsch
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250906-sandweiler-wincrange@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250906
+DTEND;VALUE=DATE:20250907
+SUMMARY:Sandweiler 1-0 Wincrange
+DESCRIPTION:Купа Люксембург
+LOCATION:Stade Norbert Hübsch
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250919-sandweiler-jeunesse-canach-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250919
+DTEND;VALUE=DATE:20250920
+SUMMARY:SANDWEILER | Купа Люксембург | Втори кръг | 
+ 🏟️ | Jeunesse Canach 🇱🇺
+DESCRIPTION:Купа Люксембург\nСтадион: Stade Norbert H
+ übsch
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250919-sandweiler-jeunesse-canach@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250919
+DTEND;VALUE=DATE:20250920
+SUMMARY:Sandweiler 2-5 Jeunesse Canach
+DESCRIPTION:Купа Люксембург
+LOCATION:Stade Norbert Hübsch
+END:VEVENT
+BEGIN:VEVENT
 UID:luxembourgcup-20260906-colmarberg-sandweiler-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:SANDWEILER | Купа Люксембург | Първи кръг | 
@@ -18,7 +111,7 @@ DESCRIPTION:Купа Люксембург\nСтадион: Stade Josy Barth
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260906-colmarberg-sandweiler@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Colmarberg 0-4 Sandweiler
@@ -27,7 +120,7 @@ LOCATION:Stade Josy Barthel
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-sandweiler-wiltz-71-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:SANDWEILER | Купа Люксембург | Втори кръг | 
@@ -37,7 +130,7 @@ DESCRIPTION:Купа Люксембург\nСтадион: Stade Norbert H
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-sandweiler-wiltz-71@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Sandweiler 2-6 Wiltz 71

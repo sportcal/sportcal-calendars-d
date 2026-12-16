@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jäntevä/Ukot · Bikar Finnland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20240225-lahden-united-janteva-ukot-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240225
+DTEND;VALUE=DATE:20240226
+SUMMARY:JÄNTEVÄ/UKOT | Bikar Finnland | Ronda 0 - Grup 6 | ✈️ | Lahde
+ n United 🇫🇮
+DESCRIPTION:Upphaf leiks: 18:15 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Mukkula Halli\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240225-lahden-united-janteva-ukot@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240225T171500Z
+DTEND:20240225T190000Z
+SUMMARY:Lahden United 2-2 Jäntevä/Ukot
+DESCRIPTION:Bikar Finnland\nJäntevä/Ukot won 6–5 on penalties.
+LOCATION:Mukkula Halli\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240317-janteva-ukot-siu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240317
+DTEND;VALUE=DATE:20240318
+SUMMARY:JÄNTEVÄ/UKOT | Bikar Finnland | 1. umferð - Grup 6 | 🏟️ | S
+ iU 🇫🇮
+DESCRIPTION:Upphaf leiks: 13:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Arto Tolsa Areena\, Kotka
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240317-janteva-ukot-siu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240317T120000Z
+DTEND:20240317T134500Z
+SUMMARY:Jäntevä/Ukot 0-1 SiU
+DESCRIPTION:Bikar Finnland
+LOCATION:Arto Tolsa Areena\, Kotka
+END:VEVENT
+END:VCALENDAR

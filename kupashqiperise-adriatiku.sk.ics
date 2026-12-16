@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Adriatiku · Pohár Albánsko
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupashqiperise-20230928-iliria-adriatiku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230928
+DTEND;VALUE=DATE:20230929
+SUMMARY:ADRIATIKU | Pohár Albánsko | Predkolo | ✈️ | Iliria 🇦🇱
+DESCRIPTION:Začiatok: 15:00 (Europe/Madrid) · Pohár Albánsko\nŠtadión
+ : Redi Maloku Stadium\, Fushë-Krujë
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20230928-iliria-adriatiku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230928T130000Z
+DTEND:20230928T144500Z
+SUMMARY:Iliria 2-0 Adriatiku
+DESCRIPTION:Pohár Albánsko
+LOCATION:Redi Maloku Stadium\, Fushë-Krujë
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20241016-bylis-adriatiku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241016
+DTEND;VALUE=DATE:20241017
+SUMMARY:ADRIATIKU | Pohár Albánsko | 1/32 finále | ✈️ | Bylis 🇦
+ 🇱
+DESCRIPTION:Začiatok: 13:30 (Europe/Madrid) · Pohár Albánsko\nŠtadión
+ : Adush Muçaj Stadium\, Ballsh
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20241016-bylis-adriatiku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241016T113000Z
+DTEND:20241016T131500Z
+SUMMARY:Bylis 5-1 Adriatiku
+DESCRIPTION:Pohár Albánsko
+LOCATION:Adush Muçaj Stadium\, Ballsh
+END:VEVENT
+END:VCALENDAR

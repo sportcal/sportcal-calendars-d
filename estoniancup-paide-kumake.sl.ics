@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Paide Kumake · Pokal Estonija
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:estoniancup-20120718-polva-fc-lootos-paide-kumake-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120718
+DTEND;VALUE=DATE:20120719
+SUMMARY:PAIDE KUMAKE | Pokal Estonija | Drugi krog | ✈️ | Põlva FC Loo
+ tos 🇪🇪
+DESCRIPTION:Pokal Estonija
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20120718-polva-fc-lootos-paide-kumake@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120718
+DTEND;VALUE=DATE:20120719
+SUMMARY:Põlva FC Lootos 3-1 Paide Kumake
+DESCRIPTION:Pokal Estonija
+END:VEVENT
+END:VCALENDAR

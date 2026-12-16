@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tartu Quattromed · Bikar Eistland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:estoniancup-20120717-tallinna-fc-olympic-tartu-quattromed-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120717
+DTEND;VALUE=DATE:20120718
+SUMMARY:TARTU QUATTROMED | Bikar Eistland | Önnur umferð | ✈️ | Talli
+ nna FC Olympic 🇪🇪
+DESCRIPTION:Bikar Eistland
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20120717-tallinna-fc-olympic-tartu-quattromed@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120717
+DTEND;VALUE=DATE:20120718
+SUMMARY:Tallinna FC Olympic 1-5 Tartu Quattromed
+DESCRIPTION:Bikar Eistland
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20120822-tartu-quattromed-maccabi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120822
+DTEND;VALUE=DATE:20120823
+SUMMARY:TARTU QUATTROMED | Bikar Eistland | Þriðja umferð | 🏟️ | Ma
+ ccabi 🇪🇪
+DESCRIPTION:Bikar Eistland
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20120822-tartu-quattromed-maccabi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120822
+DTEND;VALUE=DATE:20120823
+SUMMARY:Tartu Quattromed 9-2 Maccabi
+DESCRIPTION:Bikar Eistland
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20121013-tartu-quattromed-narva-jk-trans-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121013
+DTEND;VALUE=DATE:20121014
+SUMMARY:TARTU QUATTROMED | Bikar Eistland | Fjórða umferð | 🏟️ | Na
+ rva JK Trans 🇪🇪
+DESCRIPTION:Bikar Eistland
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20121013-tartu-quattromed-narva-jk-trans@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121013
+DTEND;VALUE=DATE:20121014
+SUMMARY:Tartu Quattromed 1-7 Narva JK Trans
+DESCRIPTION:Bikar Eistland
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20130620-tartu-quattromed-jk-tartu-look-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130620
+DTEND;VALUE=DATE:20130621
+SUMMARY:TARTU QUATTROMED | Bikar Eistland | Fyrsta umferð | 🏟️ | JK T
+ artu Löök 🇪🇪
+DESCRIPTION:Bikar Eistland
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20130620-tartu-quattromed-jk-tartu-look@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130620
+DTEND;VALUE=DATE:20130621
+SUMMARY:Tartu Quattromed 9-0 JK Tartu Löök
+DESCRIPTION:Bikar Eistland
+END:VEVENT
+END:VCALENDAR

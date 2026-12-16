@@ -7,8 +7,103 @@ X-WR-CALNAME:Probiy Horodenka · Corn na hÚcráine
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:ukrainiancup-20240804-probiy-horodenka-khust-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240804
+DTEND;VALUE=DATE:20240805
+SUMMARY:PROBIY | Corn na hÚcráine | First preliminary round (1/64) | 🏟
+ ️ | Khust 🇺🇦
+DESCRIPTION:Corn na hÚcráine\nStaid: Kolos\, Horodenka\, Ivano-Frankivsk 
+ Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20240804-probiy-horodenka-khust@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240804
+DTEND;VALUE=DATE:20240805
+SUMMARY:Probiy Horodenka 4-0 Khust
+DESCRIPTION:Corn na hÚcráine
+LOCATION:Kolos\, Horodenka\, Ivano-Frankivsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20240812-probiy-horodenka-kulykiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240812
+DTEND;VALUE=DATE:20240813
+SUMMARY:PROBIY | Corn na hÚcráine | Second preliminary round (1/32) | 
+ 🏟️ | Kulykiv 🇺🇦
+DESCRIPTION:Tús an chluiche: 11:00 (Europe/Madrid) · Corn na hÚcráine\n
+ Staid: Kolos\, Horodenka\, Ivano-Frankivsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20240812-probiy-horodenka-kulykiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240812T090000Z
+DTEND:20240812T104500Z
+SUMMARY:Probiy Horodenka 2-2 Kulykiv
+DESCRIPTION:Corn na hÚcráine\nProbiy Horodenka won 4–3 on penalties.
+LOCATION:Kolos\, Horodenka\, Ivano-Frankivsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20240821-probiy-horodenka-inhulets-petrove-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240821
+DTEND;VALUE=DATE:20240822
+SUMMARY:PROBIY | Corn na hÚcráine | Third preliminary round (1/16) | 🏟
+ ️ | Inhulets Petrove 🇺🇦
+DESCRIPTION:Tús an chluiche: 14:00 (Europe/Madrid) · Corn na hÚcráine\n
+ Staid: Kolos\, Horodenka\, Ivano-Frankivsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20240821-probiy-horodenka-inhulets-petrove@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240821T120000Z
+DTEND:20240821T134500Z
+SUMMARY:Probiy Horodenka 2-2 Inhulets Petrove
+DESCRIPTION:Corn na hÚcráine\nProbiy Horodenka won 4–2 on penalties.
+LOCATION:Kolos\, Horodenka\, Ivano-Frankivsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20241030-probiy-horodenka-bukovyna-chernivtsi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:PROBIY | Corn na hÚcráine | Babhta na 16 | 🏟️ | Bukovyna Che
+ rnivtsi 🇺🇦
+DESCRIPTION:Tús an chluiche: 11:00 (Europe/Madrid) · Corn na hÚcráine\n
+ Staid: Probiy Arena\, Horodenka\, Ivano-Frankivsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20241030-probiy-horodenka-bukovyna-chernivtsi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241030T100000Z
+DTEND:20241030T114500Z
+SUMMARY:Probiy Horodenka 0-1 Bukovyna Chernivtsi
+DESCRIPTION:Corn na hÚcráine
+LOCATION:Probiy Arena\, Horodenka\, Ivano-Frankivsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250823-probiy-horodenka-lnz-cherkasy-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250823
+DTEND;VALUE=DATE:20250824
+SUMMARY:PROBIY | Corn na hÚcráine | Babhta na 64 | 🏟️ | LNZ Cherkasy
+  🇺🇦
+DESCRIPTION:Tús an chluiche: 13:00 (Europe/Madrid) · Corn na hÚcráine\n
+ Staid: Probiy Arena\, Horodenka\, Ivano-Frankivsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250823-probiy-horodenka-lnz-cherkasy@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250823T110000Z
+DTEND:20250823T124500Z
+SUMMARY:Probiy Horodenka 0-1 LNZ Cherkasy
+DESCRIPTION:Corn na hÚcráine
+LOCATION:Probiy Arena\, Horodenka\, Ivano-Frankivsk Oblast
+END:VEVENT
+BEGIN:VEVENT
 UID:ukrainiancup-20260821-lokomotyv-kyiv-probiy-horodenka-dia@sportcal
-DTSTAMP:20261211T191459Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:PROBIY | Corn na hÚcráine | Babhta na 64 | ✈️ | Lokomotyv Kyi
@@ -18,7 +113,7 @@ DESCRIPTION:Tús an chluiche: 13:00 (Europe/Madrid) · Corn na hÚcráine\n
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260821-lokomotyv-kyiv-probiy-horodenka@sportcal
-DTSTAMP:20261211T191459Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260821T110000Z
 DTEND:20260821T124500Z
 SUMMARY:Lokomotyv Kyiv 1-3 Probiy Horodenka
@@ -27,7 +122,7 @@ LOCATION:imeni Bannikova\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260909-probiy-horodenka-oleksandriya-dia@sportcal
-DTSTAMP:20261211T191459Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:PROBIY | Corn na hÚcráine | Babhta na 32 | 🏟️ | Oleksandriya
@@ -37,7 +132,7 @@ DESCRIPTION:Tús an chluiche: 12:00 (Europe/Madrid) · Corn na hÚcráine\n
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260909-probiy-horodenka-oleksandriya@sportcal
-DTSTAMP:20261211T191459Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260909T100000Z
 DTEND:20260909T114500Z
 SUMMARY:Probiy Horodenka 1-1 Oleksandriya

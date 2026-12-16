@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Coventry Sphinx · Ženský FA Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20221113-worcester-city-coventry-sphinx-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:COVENTRY SPHINX | Ženský FA Cup | First round proper | ✈️ | W
+ orcester City 🇬🇧
+DESCRIPTION:Ženský FA Cup\nŠtadión: Claines Lane\, Worcester
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-worcester-city-coventry-sphinx@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Worcester City 3-4 Coventry Sphinx
+DESCRIPTION:Ženský FA Cup
+LOCATION:Claines Lane\, Worcester
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-coventry-sphinx-solihull-moors-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:COVENTRY SPHINX | Ženský FA Cup | Second round proper | 🏟️ |
+  Solihull Moors 🇬🇧
+DESCRIPTION:Ženský FA Cup\nŠtadión: Sphinx Industrial Supplies Arena\, 
+ Coventry
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-coventry-sphinx-solihull-moors@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:Coventry Sphinx 1-5 Solihull Moors
+DESCRIPTION:Ženský FA Cup
+LOCATION:Sphinx Industrial Supplies Arena\, Coventry
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-coventry-sphinx-derby-county-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:COVENTRY SPHINX | Ženský FA Cup | First round proper | 🏟️ | 
+ Derby County 🇬🇧
+DESCRIPTION:Začiatok: 15:00 (Europe/Madrid) · Ženský FA Cup\nŠtadión:
+  Cameron Slater Arena\, Coventry
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-coventry-sphinx-derby-county@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:Coventry Sphinx 0-6 Derby County
+DESCRIPTION:Ženský FA Cup
+LOCATION:Cameron Slater Arena\, Coventry
+END:VEVENT
+END:VCALENDAR

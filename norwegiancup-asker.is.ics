@@ -7,8 +7,455 @@ X-WR-CALNAME:Asker · Noregsbikarinn
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:norwegiancup-20120502-jevnaker-asker-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120502
+DTEND;VALUE=DATE:20120503
+SUMMARY:ASKER | Noregsbikarinn | Fyrsta umferð | ✈️ | Jevnaker 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Jevnaker kunstgress\, Jevnaker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120502-jevnaker-asker@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120502T160000Z
+DTEND:20120502T174500Z
+SUMMARY:Jevnaker 2-3 Asker
+DESCRIPTION:Noregsbikarinn
+LOCATION:Jevnaker kunstgress\, Jevnaker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120509-asker-b-rum-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120509
+DTEND;VALUE=DATE:20120510
+SUMMARY:ASKER | Noregsbikarinn | Önnur umferð | 🏟️ | Bærum 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Føyka Stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120509-asker-b-rum@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120509T160000Z
+DTEND:20120509T174500Z
+SUMMARY:Asker 5-3 Bærum
+DESCRIPTION:Noregsbikarinn
+LOCATION:Føyka Stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120620-asker-stab-k-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120620
+DTEND;VALUE=DATE:20120621
+SUMMARY:ASKER | Noregsbikarinn | Þriðja umferð | 🏟️ | Stabæk 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Føyka Stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120620-asker-stab-k@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120620T160000Z
+DTEND:20120620T174500Z
+SUMMARY:Asker 2-1 Stabæk
+DESCRIPTION:Noregsbikarinn
+LOCATION:Føyka Stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120705-h-dd-asker-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120705
+DTEND;VALUE=DATE:20120706
+SUMMARY:ASKER | Noregsbikarinn | Fjórða umferð | ✈️ | Hødd 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Høddvoll\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120705-h-dd-asker@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120705T160000Z
+DTEND:20120705T174500Z
+SUMMARY:Hødd 7-0 Asker
+DESCRIPTION:Noregsbikarinn
+LOCATION:Høddvoll\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-notodden-asker-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:ASKER | Noregsbikarinn | Fyrsta umferð | ✈️ | Notodden 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Notodden Stadion\, Notodden
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-notodden-asker@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130417T160000Z
+DTEND:20130417T174500Z
+SUMMARY:Notodden 0-2 Asker
+DESCRIPTION:Noregsbikarinn
+LOCATION:Notodden Stadion\, Notodden
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130501-asker-str-msgodset-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130501
+DTEND;VALUE=DATE:20130502
+SUMMARY:ASKER | Noregsbikarinn | Önnur umferð | 🏟️ | Strømsgodset 
+ 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Føyka Stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130501-asker-str-msgodset@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130501T160000Z
+DTEND:20130501T174500Z
+SUMMARY:Asker 2-1 Strømsgodset
+DESCRIPTION:Noregsbikarinn
+LOCATION:Føyka Stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130529-asker-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130529
+DTEND;VALUE=DATE:20130530
+SUMMARY:ASKER | Noregsbikarinn | Þriðja umferð | 🏟️ | Vålerenga 
+ 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Føyka Stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130529-asker-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130529T160000Z
+DTEND:20130529T174500Z
+SUMMARY:Asker 2-3 Vålerenga
+DESCRIPTION:Noregsbikarinn
+LOCATION:Føyka Stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-asker-kvik-halden-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140424
+DTEND;VALUE=DATE:20140425
+SUMMARY:ASKER | Noregsbikarinn | Fyrsta umferð | 🏟️ | Kvik Halden 
+ 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Føyka stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-asker-kvik-halden@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140424T160000Z
+DTEND:20140424T174500Z
+SUMMARY:Asker 3-1 Kvik Halden
+DESCRIPTION:Noregsbikarinn
+LOCATION:Føyka stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140507-str-mmen-asker-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140507
+DTEND;VALUE=DATE:20140508
+SUMMARY:ASKER | Noregsbikarinn | Önnur umferð | ✈️ | Strømmen 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Strømmen Stadion\, Strømmen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140507-str-mmen-asker@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140507T160000Z
+DTEND:20140507T174500Z
+SUMMARY:Strømmen 3-0 Asker
+DESCRIPTION:Noregsbikarinn
+LOCATION:Strømmen Stadion\, Strømmen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-asker-sandefjord-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150422
+DTEND;VALUE=DATE:20150423
+SUMMARY:ASKER | Noregsbikarinn | Fyrsta umferð | 🏟️ | Sandefjord 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Føyka Stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-asker-sandefjord@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150422T160000Z
+DTEND:20150422T174500Z
+SUMMARY:Asker 1-2 Sandefjord
+DESCRIPTION:Noregsbikarinn
+LOCATION:Føyka Stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-funnefoss-vormsund-asker-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160413
+DTEND;VALUE=DATE:20160414
+SUMMARY:ASKER | Noregsbikarinn | Fyrsta umferð | ✈️ | Funnefoss/Vormsu
+ nd 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Funnefoss stadion\, Oppåkermoen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-funnefoss-vormsund-asker@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160413T160000Z
+DTEND:20160413T174500Z
+SUMMARY:Funnefoss/Vormsund 2-3 Asker
+DESCRIPTION:Noregsbikarinn
+LOCATION:Funnefoss stadion\, Oppåkermoen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160427-asker-mj-ndalen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160427
+DTEND;VALUE=DATE:20160428
+SUMMARY:ASKER | Noregsbikarinn | Önnur umferð | 🏟️ | Mjøndalen 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Føyka Stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160427-asker-mj-ndalen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160427T160000Z
+DTEND:20160427T174500Z
+SUMMARY:Asker 2-2 Mjøndalen
+DESCRIPTION:Noregsbikarinn\nAsker won 4–3 on penalties.
+LOCATION:Føyka Stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160504-asker-odd-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160504
+DTEND;VALUE=DATE:20160505
+SUMMARY:ASKER | Noregsbikarinn | Þriðja umferð | 🏟️ | Odd 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Føyka Stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160504-asker-odd@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160504T160000Z
+DTEND:20160504T174500Z
+SUMMARY:Asker 2-3 Odd
+DESCRIPTION:Noregsbikarinn
+LOCATION:Føyka Stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-holmen-asker-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170426
+DTEND;VALUE=DATE:20170427
+SUMMARY:ASKER | Noregsbikarinn | Fyrsta umferð | ✈️ | Holmen 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Holmen Arena\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-holmen-asker@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170426T160000Z
+DTEND:20170426T174500Z
+SUMMARY:Holmen 2-3 Asker
+DESCRIPTION:Noregsbikarinn
+LOCATION:Holmen Arena\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170525-asker-stab-k-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170525
+DTEND;VALUE=DATE:20170526
+SUMMARY:ASKER | Noregsbikarinn | Önnur umferð | 🏟️ | Stabæk 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Føyka Stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170525-asker-stab-k@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170525T160000Z
+DTEND:20170525T174500Z
+SUMMARY:Asker 0-5 Stabæk
+DESCRIPTION:Noregsbikarinn
+LOCATION:Føyka Stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-asker-follo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:ASKER | Noregsbikarinn | Fyrsta umferð | 🏟️ | Follo 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Føyka Stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-asker-follo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T160000Z
+DTEND:20180418T174500Z
+SUMMARY:Asker 5-0 Follo
+DESCRIPTION:Noregsbikarinn
+LOCATION:Føyka Stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180502-notodden-asker-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180502
+DTEND;VALUE=DATE:20180503
+SUMMARY:ASKER | Noregsbikarinn | Önnur umferð | ✈️ | Notodden 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Notodden Stadion\, Notodden
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180502-notodden-asker@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180502T160000Z
+DTEND:20180502T174500Z
+SUMMARY:Notodden 3-0 Asker
+DESCRIPTION:Noregsbikarinn
+LOCATION:Notodden Stadion\, Notodden
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-vestfossen-asker-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190501
+DTEND;VALUE=DATE:20190502
+SUMMARY:ASKER | Noregsbikarinn | Fyrsta umferð | ✈️ | Vestfossen 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: RVS Parken Vestfossen Kunstgress\, Vestfossen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-vestfossen-asker@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190501T160000Z
+DTEND:20190501T174500Z
+SUMMARY:Vestfossen 0-3 Asker
+DESCRIPTION:Noregsbikarinn
+LOCATION:RVS Parken Vestfossen Kunstgress\, Vestfossen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190522-asker-kfum-oslo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190522
+DTEND;VALUE=DATE:20190523
+SUMMARY:ASKER | Noregsbikarinn | Önnur umferð | 🏟️ | KFUM Oslo 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Føyka Kunstgress\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190522-asker-kfum-oslo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190522T160000Z
+DTEND:20190522T174500Z
+SUMMARY:Asker 2-3 KFUM Oslo
+DESCRIPTION:Noregsbikarinn
+LOCATION:Føyka Kunstgress\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-ullern-asker-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210725
+DTEND;VALUE=DATE:20210726
+SUMMARY:ASKER | Noregsbikarinn | Fyrsta umferð | ✈️ | Ullern 🇳🇴
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Ullern Kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-ullern-asker@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210725T140000Z
+DTEND:20210725T154500Z
+SUMMARY:Ullern 3-1 Asker
+DESCRIPTION:Noregsbikarinn
+LOCATION:Ullern Kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220518-ullern-asker-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220518
+DTEND;VALUE=DATE:20220519
+SUMMARY:ASKER | Noregsbikarinn | Fyrsta umferð | ✈️ | Ullern 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Ullern Kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220518-ullern-asker@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220518T160000Z
+DTEND:20220518T174500Z
+SUMMARY:Ullern 3-0 Asker
+DESCRIPTION:Noregsbikarinn
+LOCATION:Ullern Kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-asker-b-rum-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230524
+DTEND;VALUE=DATE:20230525
+SUMMARY:ASKER | Noregsbikarinn | Fyrsta umferð | 🏟️ | Bærum 🇳🇴
+DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Føyka kunstgress\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-asker-b-rum@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230524T170000Z
+DTEND:20230524T184500Z
+SUMMARY:Asker 0-2 Bærum
+DESCRIPTION:Noregsbikarinn
+LOCATION:Føyka kunstgress\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-asker-stab-k-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240410
+DTEND;VALUE=DATE:20240411
+SUMMARY:ASKER | Noregsbikarinn | Fyrsta umferð | 🏟️ | Stabæk 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:30 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Føyka Stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-asker-stab-k@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240410T163000Z
+DTEND:20240410T181500Z
+SUMMARY:Asker 0-2 Stabæk
+DESCRIPTION:Noregsbikarinn
+LOCATION:Føyka Stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250413-ready-asker-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250413
+DTEND;VALUE=DATE:20250414
+SUMMARY:ASKER | Noregsbikarinn | Fyrsta umferð | ✈️ | Ready 🇳🇴
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Gressbanen\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250413-ready-asker@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250413T140000Z
+DTEND:20250413T154500Z
+SUMMARY:Ready 3-3 Asker
+DESCRIPTION:Noregsbikarinn\nReady won 4–3 on penalties.
+LOCATION:Gressbanen\, Oslo
+END:VEVENT
+BEGIN:VEVENT
 UID:norwegiancup-20260822-asker-kvik-halden-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:ASKER | Noregsbikarinn | Fyrsta umferð | 🏟️ | Kvik Halden 
@@ -18,7 +465,7 @@ DESCRIPTION:Upphaf leiks: 14:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260822-asker-kvik-halden@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T120000Z
 DTEND:20260822T134500Z
 SUMMARY:Asker 7-0 Kvik Halden
@@ -27,7 +474,7 @@ LOCATION:Føyka Stadion\, Asker
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260908-asker-str-msgodset-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:ASKER | Noregsbikarinn | Önnur umferð | 🏟️ | Strømsgodset 
@@ -37,7 +484,7 @@ DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260908-asker-str-msgodset@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260908T170000Z
 DTEND:20260908T184500Z
 SUMMARY:Asker 1-4 Strømsgodset

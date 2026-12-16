@@ -7,8 +7,137 @@ X-WR-CALNAME:Rana · Norra karikas
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:norwegiancup-20210725-rana-bod-glimt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210725
+DTEND;VALUE=DATE:20210726
+SUMMARY:RANA | Norra karikas | Esimene ring | 🏟️ | Bodø/Glimt 🇳
+ 🇴
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Norra karikas\nStaadion:
+  Nye Sagbakken Stadion\, Mo i Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-rana-bod-glimt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210725T140000Z
+DTEND:20210725T154500Z
+SUMMARY:Rana 1-4 Bodø/Glimt
+DESCRIPTION:Norra karikas
+LOCATION:Nye Sagbakken Stadion\, Mo i Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220519-rana-bod-glimt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220519
+DTEND;VALUE=DATE:20220520
+SUMMARY:RANA | Norra karikas | Esimene ring | 🏟️ | Bodø/Glimt 🇳
+ 🇴
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Norra karikas\nStaadion:
+  Sagbakken KGB\, Mo i Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220519-rana-bod-glimt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220519T160000Z
+DTEND:20220519T174500Z
+SUMMARY:Rana 0-4 Bodø/Glimt
+DESCRIPTION:Norra karikas
+LOCATION:Sagbakken KGB\, Mo i Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-rana-stj-rdals-blink-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230524
+DTEND;VALUE=DATE:20230525
+SUMMARY:RANA | Norra karikas | Esimene ring | 🏟️ | Stjørdals-Blink 
+ 🇳🇴
+DESCRIPTION:Mängu algus: 16:30 (Europe/Madrid) · Norra karikas\nStaadion:
+  Sagbakken Stadion\, Mo i Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-rana-stj-rdals-blink@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230524T143000Z
+DTEND:20230524T161500Z
+SUMMARY:Rana 0-2 Stjørdals-Blink
+DESCRIPTION:Norra karikas
+LOCATION:Sagbakken Stadion\, Mo i Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-rana-junkeren-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240410
+DTEND;VALUE=DATE:20240411
+SUMMARY:RANA | Norra karikas | Esimene ring | 🏟️ | Junkeren 🇳🇴
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Norra karikas\nStaadion:
+  Sagbakken Stadion\, Mo i Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-rana-junkeren@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240410T160000Z
+DTEND:20240410T174500Z
+SUMMARY:Rana 0-3 Junkeren
+DESCRIPTION:Norra karikas
+LOCATION:Sagbakken Stadion\, Mo i Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250413-mosj-en-rana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250413
+DTEND;VALUE=DATE:20250414
+SUMMARY:RANA | Norra karikas | Esimene ring | ✈️ | Mosjøen 🇳🇴
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Norra karikas\nStaadion:
+  Kippermoen\, Mosjøen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250413-mosj-en-rana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250413T140000Z
+DTEND:20250413T154500Z
+SUMMARY:Mosjøen 0-4 Rana
+DESCRIPTION:Norra karikas
+LOCATION:Kippermoen\, Mosjøen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250424-levanger-rana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250424
+DTEND;VALUE=DATE:20250425
+SUMMARY:RANA | Norra karikas | Teine ring | ✈️ | Levanger 🇳🇴
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Norra karikas\nStaadion:
+  TOBB Arena Levanger\, Levanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250424-levanger-rana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250424T150000Z
+DTEND:20250424T164500Z
+SUMMARY:Levanger 1-2 Rana
+DESCRIPTION:Norra karikas
+LOCATION:TOBB Arena Levanger\, Levanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250507-rana-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250507
+DTEND;VALUE=DATE:20250508
+SUMMARY:RANA | Norra karikas | Kolmas ring | 🏟️ | Molde 🇳🇴
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Norra karikas\nStaadion:
+  Sagbakken Stadion\, Mo i Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250507-rana-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250507T160000Z
+DTEND:20250507T174500Z
+SUMMARY:Rana 0-4 Molde
+DESCRIPTION:Norra karikas
+LOCATION:Sagbakken Stadion\, Mo i Rana
+END:VEVENT
+BEGIN:VEVENT
 UID:norwegiancup-20260821-stalkameratene-rana-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:RANA | Norra karikas | Esimene ring | ✈️ | Stålkameratene 🇳
@@ -18,7 +147,7 @@ DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Norra karikas\nStaadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260821-stalkameratene-rana@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260821T150000Z
 DTEND:20260821T164500Z
 SUMMARY:Stålkameratene 2-3 Rana
@@ -27,7 +156,7 @@ LOCATION:Stålhallen\, Mo i Rana
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261001-rana-bod-glimt-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:RANA | Norra karikas | Teine ring | 🏟️ | Bodø/Glimt 🇳🇴
@@ -36,7 +165,7 @@ DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Norra karikas\nStaadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261001-rana-bod-glimt@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261001T160000Z
 DTEND:20261001T174500Z
 SUMMARY:Rana 2-6 Bodø/Glimt

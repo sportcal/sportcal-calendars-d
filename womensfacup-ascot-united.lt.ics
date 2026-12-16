@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ascot United · Moterų FA taurė
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20211114-ascot-united-chichester-selsey-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:ASCOT UNITED | Moterų FA taurė | First round proper | 🏟️ | C
+ hichester & Selsey 🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: The Racecourse Ground\, Ascot
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-ascot-united-chichester-selsey@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Ascot United 0-4 Chichester & Selsey
+DESCRIPTION:Moterų FA taurė
+LOCATION:The Racecourse Ground\, Ascot
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-dartford-ascot-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:ASCOT UNITED | Moterų FA taurė | First round proper | ✈️ | Da
+ rtford 🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: Princes Park\, Dartford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-dartford-ascot-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Dartford 2-2 Ascot United
+DESCRIPTION:Moterų FA taurė\nDartford won 8–7 on penalties.
+LOCATION:Princes Park\, Dartford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-brentford-fc-ascot-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:ASCOT UNITED | Moterų FA taurė | First round proper | ✈️ | Br
+ entford FC 🇬🇧
+DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Moterų FA taurė
+ \nStadionas: Bedfont Sports Club\, Bedfont
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-brentford-fc-ascot-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241103T150000Z
+DTEND:20241103T164500Z
+SUMMARY:Brentford FC 4-2 Ascot United
+DESCRIPTION:Moterų FA taurė
+LOCATION:Bedfont Sports Club\, Bedfont
+END:VEVENT
+END:VCALENDAR

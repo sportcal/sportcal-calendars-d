@@ -1,0 +1,545 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cardiff City · Moterų FA taurė
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20120226-cardiff-city-sunderland-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120226
+DTEND;VALUE=DATE:20120227
+SUMMARY:CARDIFF | Moterų FA taurė | Fourth round proper | 🏟️ | Sunde
+ rland 🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: Cardiff International Sports Camp
+ us\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20120226-cardiff-city-sunderland@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120226
+DTEND;VALUE=DATE:20120227
+SUMMARY:Cardiff City 0-7 Sunderland
+DESCRIPTION:Moterų FA taurė
+LOCATION:Cardiff International Sports Campus\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130203-tottenham-hotspur-cardiff-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130203
+DTEND;VALUE=DATE:20130204
+SUMMARY:CARDIFF | Moterų FA taurė | Third round proper | ✈️ | Tottenh
+ am Hotspur 🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: The Harlow Arena\, Harlow
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130203-tottenham-hotspur-cardiff-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130203
+DTEND;VALUE=DATE:20130204
+SUMMARY:Tottenham Hotspur 0-4 Cardiff City
+DESCRIPTION:Moterų FA taurė
+LOCATION:The Harlow Arena\, Harlow
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130224-cardiff-city-reading-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130224
+DTEND;VALUE=DATE:20130225
+SUMMARY:CARDIFF | Moterų FA taurė | Fourth round proper | 🏟️ | Readi
+ ng 🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: Cardiff International Sports Camp
+ us\, Canton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130224-cardiff-city-reading@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130224
+DTEND;VALUE=DATE:20130225
+SUMMARY:Cardiff City 2-1 Reading
+DESCRIPTION:Moterų FA taurė
+LOCATION:Cardiff International Sports Campus\, Canton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130317-cardiff-city-birmingham-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130317
+DTEND;VALUE=DATE:20130318
+SUMMARY:CARDIFF | Moterų FA taurė | Fifth round proper | 🏟️ | Birmin
+ gham City 🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: Cardiff International Sports Stad
+ ium\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130317-cardiff-city-birmingham-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130317
+DTEND;VALUE=DATE:20130318
+SUMMARY:Cardiff City 1-3 Birmingham City
+DESCRIPTION:Moterų FA taurė
+LOCATION:Cardiff International Sports Stadium\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140112-cardiff-city-st-nicholas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140112
+DTEND;VALUE=DATE:20140113
+SUMMARY:CARDIFF | Moterų FA taurė | Second round proper | 🏟️ | St Ni
+ cholas 🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: Cardiff International Sports Camp
+ us\, Canton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140112-cardiff-city-st-nicholas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140112
+DTEND;VALUE=DATE:20140113
+SUMMARY:Cardiff City 3-0 St Nicholas
+DESCRIPTION:Moterų FA taurė
+LOCATION:Cardiff International Sports Campus\, Canton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140302-bradford-city-cardiff-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140302
+DTEND;VALUE=DATE:20140303
+SUMMARY:CARDIFF | Moterų FA taurė | Third round proper | ✈️ | Bradfor
+ d City 🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: Dennyfield\, Thackley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140302-bradford-city-cardiff-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140302
+DTEND;VALUE=DATE:20140303
+SUMMARY:Bradford City 0-1 Cardiff City
+DESCRIPTION:Moterų FA taurė
+LOCATION:Dennyfield\, Thackley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140316-cardiff-city-london-bees-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140316
+DTEND;VALUE=DATE:20140317
+SUMMARY:CARDIFF | Moterų FA taurė | Fourth round proper | 🏟️ | Londo
+ n Bees 🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: Cardiff International Sports Camp
+ us\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140316-cardiff-city-london-bees@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140316
+DTEND;VALUE=DATE:20140317
+SUMMARY:Cardiff City 1-0 London Bees
+DESCRIPTION:Moterų FA taurė
+LOCATION:Cardiff International Sports Campus\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140413-cardiff-city-everton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140413
+DTEND;VALUE=DATE:20140414
+SUMMARY:CARDIFF | Moterų FA taurė | Fifth round proper | 🏟️ | Everto
+ n 🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: Cardiff International Sports Stad
+ ium\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140413-cardiff-city-everton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140413
+DTEND;VALUE=DATE:20140414
+SUMMARY:Cardiff City 1-3 Everton
+DESCRIPTION:Moterų FA taurė
+LOCATION:Cardiff International Sports Stadium\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20150111-charlton-athletic-cardiff-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150111
+DTEND;VALUE=DATE:20150112
+SUMMARY:CARDIFF | Moterų FA taurė | Second round proper | ✈️ | Charlt
+ on Athletic 🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: Bayliss Avenue\, Thamesmead
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20150111-charlton-athletic-cardiff-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150111
+DTEND;VALUE=DATE:20150112
+SUMMARY:Charlton Athletic 3-2 Cardiff City
+DESCRIPTION:Moterų FA taurė
+LOCATION:Bayliss Avenue\, Thamesmead
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20160110-portsmouth-fc-cardiff-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160110
+DTEND;VALUE=DATE:20160111
+SUMMARY:CARDIFF | Moterų FA taurė | Second round proper | ✈️ | Portsm
+ outh FC 🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: Privett Park\, Gosport
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20160110-portsmouth-fc-cardiff-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160110
+DTEND;VALUE=DATE:20160111
+SUMMARY:Portsmouth FC 2-0 Cardiff City
+DESCRIPTION:Moterų FA taurė
+LOCATION:Privett Park\, Gosport
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20161204-cardiff-city-larkhall-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161204
+DTEND;VALUE=DATE:20161205
+SUMMARY:CARDIFF | Moterų FA taurė | First round proper | 🏟️ | Larkha
+ ll Athletic 🇬🇧
+DESCRIPTION:Moterų FA taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20161204-cardiff-city-larkhall-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161204
+DTEND;VALUE=DATE:20161205
+SUMMARY:Cardiff City 6-0 Larkhall Athletic
+DESCRIPTION:Moterų FA taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20170108-lewes-cardiff-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170108
+DTEND;VALUE=DATE:20170109
+SUMMARY:CARDIFF | Moterų FA taurė | Second round proper | ✈️ | Lewes 
+ 🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: The Dripping Pan\, Lewes
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20170108-lewes-cardiff-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170108
+DTEND;VALUE=DATE:20170109
+SUMMARY:Lewes 2-0 Cardiff City
+DESCRIPTION:Moterų FA taurė
+LOCATION:The Dripping Pan\, Lewes
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171203-milton-keynes-dons-cardiff-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171203
+DTEND;VALUE=DATE:20171204
+SUMMARY:CARDIFF | Moterų FA taurė | Second round proper | ✈️ | Milton
+  Keynes Dons 🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: Willen Road\, Newport Pagnell
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171203-milton-keynes-dons-cardiff-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171203
+DTEND;VALUE=DATE:20171204
+SUMMARY:Milton Keynes Dons 0-1 Cardiff City
+DESCRIPTION:Moterų FA taurė
+LOCATION:Willen Road\, Newport Pagnell
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20180107-cardiff-city-burnley-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180107
+DTEND;VALUE=DATE:20180108
+SUMMARY:CARDIFF | Moterų FA taurė | Third round proper | 🏟️ | Burnle
+ y FC 🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: CCB Centre for Sporting Excellenc
+ e\, Ystrad Mynach
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20180107-cardiff-city-burnley-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180107
+DTEND;VALUE=DATE:20180108
+SUMMARY:Cardiff City 3-2 Burnley FC
+DESCRIPTION:Moterų FA taurė
+LOCATION:CCB Centre for Sporting Excellence\, Ystrad Mynach
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20180204-cardiff-city-oxford-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180204
+DTEND;VALUE=DATE:20180205
+SUMMARY:CARDIFF | Moterų FA taurė | Fourth round proper | 🏟️ | Oxfor
+ d United 🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: CCB Centre for Sporting Excellenc
+ e\, Ystrad Mynach
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20180204-cardiff-city-oxford-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180204
+DTEND;VALUE=DATE:20180205
+SUMMARY:Cardiff City 0-0 Oxford United
+DESCRIPTION:Moterų FA taurė\nCardiff City won 5–4 on penalties.
+LOCATION:CCB Centre for Sporting Excellence\, Ystrad Mynach
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20180218-cardiff-city-charlton-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180218
+DTEND;VALUE=DATE:20180219
+SUMMARY:CARDIFF | Moterų FA taurė | Fifth round proper | 🏟️ | Charlt
+ on Athletic 🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: CCB Centre for Sporting Excellenc
+ e\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20180218-cardiff-city-charlton-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180218
+DTEND;VALUE=DATE:20180219
+SUMMARY:Cardiff City 1-3 Charlton Athletic
+DESCRIPTION:Moterų FA taurė
+LOCATION:CCB Centre for Sporting Excellence\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20181202-cardiff-city-queens-park-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181202
+DTEND;VALUE=DATE:20181203
+SUMMARY:CARDIFF | Moterų FA taurė | Second round proper | 🏟️ | Queen
+ s Park Rangers 🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: CCB Centre for Sporting Excellenc
+ e\, Ystrad Mynach
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20181202-cardiff-city-queens-park-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181202
+DTEND;VALUE=DATE:20181203
+SUMMARY:Cardiff City 4-0 Queens Park Rangers
+DESCRIPTION:Moterų FA taurė
+LOCATION:CCB Centre for Sporting Excellence\, Ystrad Mynach
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20190106-cardiff-city-bolton-wanderers-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190106
+DTEND;VALUE=DATE:20190107
+SUMMARY:CARDIFF | Moterų FA taurė | Third round proper | 🏟️ | Bolton
+  Wanderers FC 🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: CCB Centre for Sporting Excellenc
+ e\, Ystrad Mynach
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20190106-cardiff-city-bolton-wanderers-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190106
+DTEND;VALUE=DATE:20190107
+SUMMARY:Cardiff City 2-0 Bolton Wanderers FC
+DESCRIPTION:Moterų FA taurė
+LOCATION:CCB Centre for Sporting Excellence\, Ystrad Mynach
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20190210-durham-cardiff-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190210
+DTEND;VALUE=DATE:20190211
+SUMMARY:CARDIFF | Moterų FA taurė | Fourth round proper | ✈️ | Durham
+  🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: New Ferens Park\, Belmont
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20190210-durham-cardiff-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190210
+DTEND;VALUE=DATE:20190211
+SUMMARY:Durham 5-1 Cardiff City
+DESCRIPTION:Moterų FA taurė
+LOCATION:New Ferens Park\, Belmont
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20191201-hounslow-cardiff-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191201
+DTEND;VALUE=DATE:20191202
+SUMMARY:CARDIFF | Moterų FA taurė | Second round proper | ✈️ | Hounsl
+ ow 🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: Honeycroft\, Yiewsley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20191201-hounslow-cardiff-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191201
+DTEND;VALUE=DATE:20191202
+SUMMARY:Hounslow 0-6 Cardiff City
+DESCRIPTION:Moterų FA taurė
+LOCATION:Honeycroft\, Yiewsley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20200105-cardiff-city-southampton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200105
+DTEND;VALUE=DATE:20200106
+SUMMARY:CARDIFF | Moterų FA taurė | Third round proper | 🏟️ | Southa
+ mpton 🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: CCB Centre for Sporting Excellenc
+ e\, Ystrad Mynach
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20200105-cardiff-city-southampton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200105
+DTEND;VALUE=DATE:20200106
+SUMMARY:Cardiff City 1-2 Southampton
+DESCRIPTION:Moterų FA taurė
+LOCATION:CCB Centre for Sporting Excellence\, Ystrad Mynach
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20210404-cardiff-city-oxford-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210404
+DTEND;VALUE=DATE:20210405
+SUMMARY:CARDIFF | Moterų FA taurė | Second round proper | 🏟️ | Oxfor
+ d United 🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: CCB Centre for Sporting Excellenc
+ e\, Ystrad Mynach
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20210404-cardiff-city-oxford-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210404
+DTEND;VALUE=DATE:20210405
+SUMMARY:Cardiff City 0-1 Oxford United
+DESCRIPTION:Moterų FA taurė
+LOCATION:CCB Centre for Sporting Excellence\, Ystrad Mynach
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-exeter-city-cardiff-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:CARDIFF | Moterų FA taurė | First round proper | ✈️ | Exeter 
+ City 🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: Speeds Meadow\, Cullompton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-exeter-city-cardiff-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Exeter City 3-1 Cardiff City
+DESCRIPTION:Moterų FA taurė
+LOCATION:Speeds Meadow\, Cullompton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-cardiff-city-bridgwater-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:CARDIFF | Moterų FA taurė | First round proper | 🏟️ | Bridgw
+ ater United 🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: Ocean Park Arena\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-cardiff-city-bridgwater-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Cardiff City 4-0 Bridgwater United
+DESCRIPTION:Moterų FA taurė
+LOCATION:Ocean Park Arena\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-cardiff-city-keynsham-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:CARDIFF | Moterų FA taurė | Second round proper | 🏟️ | Keyns
+ ham Town 🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: Ocean Park Arena\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-cardiff-city-keynsham-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:Cardiff City 6-0 Keynsham Town
+DESCRIPTION:Moterų FA taurė
+LOCATION:Ocean Park Arena\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221211-cardiff-city-bournemouth-sports-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221211
+DTEND;VALUE=DATE:20221212
+SUMMARY:CARDIFF | Moterų FA taurė | Third round proper | 🏟️ | Bourne
+ mouth Sports 🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: Ocean Park Arena\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221211-cardiff-city-bournemouth-sports@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221211
+DTEND;VALUE=DATE:20221212
+SUMMARY:Cardiff City 5-0 Bournemouth Sports
+DESCRIPTION:Moterų FA taurė
+LOCATION:Ocean Park Arena\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20230129-burnley-fc-cardiff-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230129
+DTEND;VALUE=DATE:20230130
+SUMMARY:CARDIFF | Moterų FA taurė | Fourth round proper | ✈️ | Burnle
+ y FC 🇬🇧
+DESCRIPTION:Rungtynių pradžia: 15:00 (Europe/Madrid) · Moterų FA taurė
+ \nStadionas: Lancashire County Ground\, Leyland
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20230129-burnley-fc-cardiff-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230129T140000Z
+DTEND:20230129T154500Z
+SUMMARY:Burnley FC 1-4 Cardiff City
+DESCRIPTION:Moterų FA taurė
+LOCATION:Lancashire County Ground\, Leyland
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20230226-lewes-cardiff-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230226
+DTEND;VALUE=DATE:20230227
+SUMMARY:CARDIFF | Moterų FA taurė | Fifth round proper | ✈️ | Lewes 
+ 🇬🇧
+DESCRIPTION:Rungtynių pradžia: 15:00 (Europe/Madrid) · Moterų FA taurė
+ \nStadionas: The Dripping Pan\, Lewes
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20230226-lewes-cardiff-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230226T140000Z
+DTEND:20230226T154500Z
+SUMMARY:Lewes 6-1 Cardiff City
+DESCRIPTION:Moterų FA taurė
+LOCATION:The Dripping Pan\, Lewes
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-cardiff-city-cheltenham-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:CARDIFF | Moterų FA taurė | First round proper | 🏟️ | Chelte
+ nham Town 🇬🇧
+DESCRIPTION:Moterų FA taurė\nStadionas: Newport Sports Village\, Newport
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-cardiff-city-cheltenham-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:Cardiff City 0-3 Cheltenham Town
+DESCRIPTION:Moterų FA taurė
+LOCATION:Newport Sports Village\, Newport
+END:VEVENT
+END:VCALENDAR

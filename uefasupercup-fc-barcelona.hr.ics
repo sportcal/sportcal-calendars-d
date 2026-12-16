@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Barcelona · UEFA Superkup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:uefasupercup-20110826-fc-barcelona-porto-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110826
+DTEND;VALUE=DATE:20110827
+SUMMARY:BARÇA | UEFA Superkup | Finale | 🏟️ | Porto
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Superkup\nStadion: Stad
+ e Louis II\, Monaco
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20110826-fc-barcelona-porto@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110826T184500Z
+DTEND:20110826T203000Z
+SUMMARY:FC Barcelona 2-0 Porto
+DESCRIPTION:UEFA Superkup
+LOCATION:Stade Louis II\, Monaco
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20150811-fc-barcelona-sevilla-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150811
+DTEND;VALUE=DATE:20150812
+SUMMARY:BARÇA | UEFA Superkup | Finale | 🏟️ | Sevilla FC
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Superkup\nStadion: Bori
+ s Paichadze Dinamo Arena\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20150811-fc-barcelona-sevilla-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150811T184500Z
+DTEND:20150811T203000Z
+SUMMARY:FC Barcelona 5-4 Sevilla FC
+DESCRIPTION:UEFA Superkup
+LOCATION:Boris Paichadze Dinamo Arena\, Tbilisi
+END:VEVENT
+END:VCALENDAR

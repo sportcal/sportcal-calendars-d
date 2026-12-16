@@ -1,0 +1,158 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Malmin Ponnistajat · Bikar Finnland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220228-riipilan-raketti-malmin-ponnistajat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220228
+DTEND;VALUE=DATE:20220301
+SUMMARY:MALMIN PONNISTAJAT | Bikar Finnland | Fyrsta umferð - Grup 3 | ✈
+ ️ | Riipilän Raketti 🇫🇮
+DESCRIPTION:Upphaf leiks: 19:15 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Myyrmäen jalkapallostadion\, Myyrmäki\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220228-riipilan-raketti-malmin-ponnistajat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220228T181500Z
+DTEND:20220228T200000Z
+SUMMARY:Riipilän Raketti 0-2 Malmin Ponnistajat
+DESCRIPTION:Bikar Finnland
+LOCATION:Myyrmäen jalkapallostadion\, Myyrmäki\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220325-fc-kirkkonummi-malmin-ponnistajat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220325
+DTEND;VALUE=DATE:20220326
+SUMMARY:MALMIN PONNISTAJAT | Bikar Finnland | Önnur umferð - Grup 2 | ✈
+ ️ | FC Kirkkonummi 🇫🇮
+DESCRIPTION:Upphaf leiks: 18:30 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Kirkkonummen keskusurheilupuiston tekonurmi\, Kirkkonummi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220325-fc-kirkkonummi-malmin-ponnistajat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220325T173000Z
+DTEND:20220325T191500Z
+SUMMARY:FC Kirkkonummi 0-3 Malmin Ponnistajat
+DESCRIPTION:Bikar Finnland
+LOCATION:Kirkkonummen keskusurheilupuiston tekonurmi\, Kirkkonummi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220412-hifk-2-malmin-ponnistajat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220412
+DTEND;VALUE=DATE:20220413
+SUMMARY:MALMIN PONNISTAJAT | Bikar Finnland | Þriðja umferð - Grup 2 | 
+ ✈️ | HIFK/2 🇫🇮
+DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Töölön Pallokenttä\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220412-hifk-2-malmin-ponnistajat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220412T170000Z
+DTEND:20220412T184500Z
+SUMMARY:HIFK/2 0-2 Malmin Ponnistajat
+DESCRIPTION:Bikar Finnland
+LOCATION:Töölön Pallokenttä\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220510-malmin-ponnistajat-sexypoxyt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220510
+DTEND;VALUE=DATE:20220511
+SUMMARY:MALMIN PONNISTAJAT | Bikar Finnland | Fjórða umferð - Grup 2 | 
+ 🏟️ | SexyPöxyt 🇫🇮
+DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Tapulin tekonurmi\, Tapulikaupunki\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220510-malmin-ponnistajat-sexypoxyt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220510T170000Z
+DTEND:20220510T184500Z
+SUMMARY:Malmin Ponnistajat 1-1 SexyPöxyt
+DESCRIPTION:Bikar Finnland\nSexyPöxyt won 4–3 on penalties.
+LOCATION:Tapulin tekonurmi\, Tapulikaupunki\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230325-hesperian-mankeli-malmin-ponnistajat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230325
+DTEND;VALUE=DATE:20230326
+SUMMARY:MALMIN PONNISTAJAT | Bikar Finnland | 1. umferð - Grup 1 | ✈️ 
+ | Hesperian Mankeli 🇫🇮
+DESCRIPTION:Bikar Finnland\nLeikvangur: Töölön Pallokenttä\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230325-hesperian-mankeli-malmin-ponnistajat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230325
+DTEND;VALUE=DATE:20230326
+SUMMARY:Hesperian Mankeli 0-7 Malmin Ponnistajat
+DESCRIPTION:Bikar Finnland
+LOCATION:Töölön Pallokenttä\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230404-leppavaaran-pallo-malmin-ponnistajat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230404
+DTEND;VALUE=DATE:20230405
+SUMMARY:MALMIN PONNISTAJAT | Bikar Finnland | 2. umferð - Grup 1 | ✈️ 
+ | Leppävaaran Pallo 🇫🇮
+DESCRIPTION:Bikar Finnland\nLeikvangur: Leppävaaran tekonurmi\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230404-leppavaaran-pallo-malmin-ponnistajat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230404
+DTEND;VALUE=DATE:20230405
+SUMMARY:Leppävaaran Pallo 1-2 Malmin Ponnistajat
+DESCRIPTION:Bikar Finnland
+LOCATION:Leppävaaran tekonurmi\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230507-tolkis-bollklubb-malmin-ponnistajat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230507
+DTEND;VALUE=DATE:20230508
+SUMMARY:MALMIN PONNISTAJAT | Bikar Finnland | 3. umferð - Grup 1 | ✈️ 
+ | Tolkis Bollklubb 🇫🇮
+DESCRIPTION:Upphaf leiks: 14:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Borgå Bollplan\, Porvoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230507-tolkis-bollklubb-malmin-ponnistajat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230507T120000Z
+DTEND:20230507T134500Z
+SUMMARY:Tolkis Bollklubb 1-1 Malmin Ponnistajat
+DESCRIPTION:Bikar Finnland\nMalmin Ponnistajat won 4–2 on penalties.
+LOCATION:Borgå Bollplan\, Porvoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230517-hoogee-malmin-ponnistajat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230517
+DTEND;VALUE=DATE:20230518
+SUMMARY:MALMIN PONNISTAJAT | Bikar Finnland | 4. umferð - Grup 1 | ✈️ 
+ | HooGee 🇫🇮
+DESCRIPTION:Bikar Finnland\nLeikvangur: Matinkylä TN\, Matinkylä\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230517-hoogee-malmin-ponnistajat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230517
+DTEND;VALUE=DATE:20230518
+SUMMARY:HooGee 2-0 Malmin Ponnistajat
+DESCRIPTION:Bikar Finnland
+LOCATION:Matinkylä TN\, Matinkylä\, Espoo
+END:VEVENT
+END:VCALENDAR

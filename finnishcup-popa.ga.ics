@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PoPa · Corn an Fhionlainn
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20240227-tyrwaan-palloseura-popa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240227
+DTEND;VALUE=DATE:20240228
+SUMMARY:POPA | Corn an Fhionlainn | Ronda 0 - Grup 4 | ✈️ | Tyrwään P
+ alloseura 🇫🇮
+DESCRIPTION:Tús an chluiche: 17:30 (Europe/Madrid) · Corn an Fhionlainn\n
+ Staid: Kauppi 2\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240227-tyrwaan-palloseura-popa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240227T163000Z
+DTEND:20240227T181500Z
+SUMMARY:Tyrwään Palloseura 4-1 PoPa
+DESCRIPTION:Corn an Fhionlainn
+LOCATION:Kauppi 2\, Tampere
+END:VEVENT
+END:VCALENDAR

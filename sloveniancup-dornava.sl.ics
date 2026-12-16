@@ -7,8 +7,92 @@ X-WR-CALNAME:Dornava · Pokal Slovenije
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:sloveniancup-20220824-rogoznica-dornava-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220824
+DTEND;VALUE=DATE:20220825
+SUMMARY:DORNAVA | Pokal Slovenije | MNZ Ptuj | ✈️ | Rogoznica 🇸🇮
+DESCRIPTION:Začetek: 17:30 (Europe/Madrid) · Pokal Slovenije\nStadion: Gr
+ ajena Sports Park\, Grajena
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220824-rogoznica-dornava@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220824T153000Z
+DTEND:20220824T171500Z
+SUMMARY:Rogoznica 2-2 Dornava
+DESCRIPTION:Pokal Slovenije\nRogoznica won 6–5 on penalties.
+LOCATION:Grajena Sports Park\, Grajena
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230827-slovenja-vas-dornava-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230827
+DTEND;VALUE=DATE:20230828
+SUMMARY:DORNAVA | Pokal Slovenije | Predkrog | ✈️ | Slovenja vas 🇸
+ 🇮
+DESCRIPTION:Pokal Slovenije
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230827-slovenja-vas-dornava@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230827
+DTEND;VALUE=DATE:20230828
+SUMMARY:Slovenja vas 0-5 Dornava
+DESCRIPTION:Pokal Slovenije
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231003-zgornja-polskava-dornava-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231003
+DTEND;VALUE=DATE:20231004
+SUMMARY:DORNAVA | Pokal Slovenije | Prvi krog | ✈️ | Zgornja Polskava 
+ 🇸🇮
+DESCRIPTION:Pokal Slovenije
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231003-zgornja-polskava-dornava@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231003
+DTEND;VALUE=DATE:20231004
+SUMMARY:Zgornja Polskava 3-1 Dornava
+DESCRIPTION:Pokal Slovenije
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240822-dornava-pragersko-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240822
+DTEND;VALUE=DATE:20240823
+SUMMARY:DORNAVA | Pokal Slovenije | Predkrog | 🏟️ | Pragersko 🇸🇮
+DESCRIPTION:Pokal Slovenije
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240822-dornava-pragersko@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240822
+DTEND;VALUE=DATE:20240823
+SUMMARY:Dornava 2-5 Pragersko
+DESCRIPTION:Pokal Slovenije
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250819-dornava-bukovci-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250819
+DTEND;VALUE=DATE:20250820
+SUMMARY:DORNAVA | Pokal Slovenije | MNZ Ptuj | 🏟️ | Bukovci 🇸🇮
+DESCRIPTION:Pokal Slovenije
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250819-dornava-bukovci@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250819
+DTEND;VALUE=DATE:20250820
+SUMMARY:Dornava 1-7 Bukovci
+DESCRIPTION:Pokal Slovenije
+END:VEVENT
+BEGIN:VEVENT
 UID:sloveniancup-20260901-dornava-bukovci-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:DORNAVA | Pokal Slovenije | Prvi krog | 🏟️ | Bukovci 🇸🇮
@@ -17,7 +101,7 @@ DESCRIPTION:Začetek: 17:00 (Europe/Madrid) · Pokal Slovenije\nStadion: Ig
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20260901-dornava-bukovci@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260901T150000Z
 DTEND:20260901T164500Z
 SUMMARY:Dornava 0-5 Bukovci

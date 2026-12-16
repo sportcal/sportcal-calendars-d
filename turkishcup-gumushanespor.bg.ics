@@ -1,0 +1,191 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gümüşhanespor · Купа на Турция
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20170920-duzyurtspor-gumushanespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:GÜMÜŞHANESPOR | Купа на Турция | Трети кръг
+  | ✈️ | Düzyurtspor 🇹🇷
+DESCRIPTION:Купа на Турция
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20170920-duzyurtspor-gumushanespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:Düzyurtspor 4-4 Gümüşhanespor
+DESCRIPTION:Купа на Турция
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171025-eyupspor-gumushanespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:GÜMÜŞHANESPOR | Купа на Турция | Четвърти к
+ ръг | ✈️ | Eyüpspor 🇹🇷
+DESCRIPTION:Купа на Турция
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171025-eyupspor-gumushanespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:Eyüpspor 4-2 Gümüşhanespor
+DESCRIPTION:Купа на Турция\nСлед продължения.
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180926-gumushanespor-silivrispor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:GÜMÜŞHANESPOR | Купа на Турция | Трети кръг
+  | 🏟️ | Silivrispor 🇹🇷
+DESCRIPTION:Купа на Турция
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180926-gumushanespor-silivrispor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:Gümüşhanespor 1-0 Silivrispor
+DESCRIPTION:Купа на Турция
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181101-gumushanespor-giresunspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181101
+DTEND;VALUE=DATE:20181102
+SUMMARY:GÜMÜŞHANESPOR | Купа на Турция | Четвърти к
+ ръг | 🏟️ | Giresunspor 🇹🇷
+DESCRIPTION:Купа на Турция
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181101-gumushanespor-giresunspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181101
+DTEND;VALUE=DATE:20181102
+SUMMARY:Gümüşhanespor 2-2 Giresunspor
+DESCRIPTION:Купа на Турция
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201104-manisa-fk-gumushanespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201104
+DTEND;VALUE=DATE:20201105
+SUMMARY:GÜMÜŞHANESPOR | Купа на Турция | Трети кръг
+  | ✈️ | Manisa FK 🇹🇷
+DESCRIPTION:Начало: 11:00 (Europe/Madrid) · Купа на Турци
+ я\nСтадион: Mümin Özkasap\, Manisa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201104-manisa-fk-gumushanespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201104T100000Z
+DTEND:20201104T114500Z
+SUMMARY:Manisa FK 2-0 Gümüşhanespor
+DESCRIPTION:Купа на Турция
+LOCATION:Mümin Özkasap\, Manisa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20210930-mardin-1969-spor-gumushanespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210930
+DTEND;VALUE=DATE:20211001
+SUMMARY:GÜMÜŞHANESPOR | Купа на Турция | Втори кръг
+  | ✈️ | Mardin 1969 Spor 🇹🇷
+DESCRIPTION:Начало: 12:00 (Europe/Madrid) · Купа на Турци
+ я\nСтадион: Mardin 21 Kasım\, Mardin
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20210930-mardin-1969-spor-gumushanespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210930T100000Z
+DTEND:20210930T114500Z
+SUMMARY:Mardin 1969 Spor 1-0 Gümüşhanespor
+DESCRIPTION:Купа на Турция
+LOCATION:Mardin 21 Kasım\, Mardin
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20220914-erbaaspor-gumushanespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220914
+DTEND;VALUE=DATE:20220915
+SUMMARY:GÜMÜŞHANESPOR | Купа на Турция | Първи кръг
+  | ✈️ | Erbaaspor 🇹🇷
+DESCRIPTION:Начало: 13:30 (Europe/Madrid) · Купа на Турци
+ я\nСтадион: -\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20220914-erbaaspor-gumushanespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220914T113000Z
+DTEND:20220914T131500Z
+SUMMARY:Erbaaspor 0-1 Gümüşhanespor
+DESCRIPTION:Купа на Турция
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20220927-zonguldak-komurspor-gumushanespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220927
+DTEND;VALUE=DATE:20220928
+SUMMARY:GÜMÜŞHANESPOR | Купа на Турция | Втори кръг
+  | ✈️ | Zonguldak Kömürspor 🇹🇷
+DESCRIPTION:Начало: 13:30 (Europe/Madrid) · Купа на Турци
+ я\nСтадион: -\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20220927-zonguldak-komurspor-gumushanespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220927T113000Z
+DTEND:20220927T131500Z
+SUMMARY:Zonguldak Kömürspor 0-1 Gümüşhanespor
+DESCRIPTION:Купа на Турция
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221019-usak-spor-gumushanespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:GÜMÜŞHANESPOR | Купа на Турция | Трети кръг
+  | ✈️ | Uşak Spor 🇹🇷
+DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Купа на Турци
+ я\nСтадион: -\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221019-usak-spor-gumushanespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221019T110000Z
+DTEND:20221019T124500Z
+SUMMARY:Uşak Spor 4-2 Gümüşhanespor
+DESCRIPTION:Купа на Турция
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20230927-pazarspor-gumushanespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230927
+DTEND;VALUE=DATE:20230928
+SUMMARY:GÜMÜŞHANESPOR | Купа на Турция | Първи кръг
+  | ✈️ | Pazarspor 🇹🇷
+DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Купа на Турци
+ я\nСтадион: Pazar İlçe\, Rize
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20230927-pazarspor-gumushanespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230927T110000Z
+DTEND:20230927T124500Z
+SUMMARY:Pazarspor 2-0 Gümüşhanespor
+DESCRIPTION:Купа на Турция
+LOCATION:Pazar İlçe\, Rize
+END:VEVENT
+END:VCALENDAR

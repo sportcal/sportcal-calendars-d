@@ -1,0 +1,319 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Desportivo das Aves · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Supertaça\, Taça da Liga\, Taça de 
+ Portugal.
+X-SPORTCAL-COMBINED:supertaca,tacadaliga,tacadeportugal
+BEGIN:VEVENT
+UID:tacadaliga-20140727-atletico-cp-desportivo-das-aves-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140727
+DTEND;VALUE=DATE:20140728
+SUMMARY:DESPORTIVO DAS AVES | Taça da Liga | Първи кръг - Гру
+ па D | ✈️ | Atlético CP 🇵🇹
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Taça da Liga\nСтад
+ ион: Estádio da Tapadinha\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20140727-atletico-cp-desportivo-das-aves@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140727T160000Z
+DTEND:20140727T174500Z
+SUMMARY:Atlético CP 0-0 Desportivo das Aves
+DESCRIPTION:Taça da Liga
+LOCATION:Estádio da Tapadinha\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20140803-desportivo-das-aves-beira-mar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140803
+DTEND;VALUE=DATE:20140804
+SUMMARY:DESPORTIVO DAS AVES | Taça da Liga | Първи кръг - Гру
+ па D | 🏟️ | Beira-Mar 🇵🇹
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Taça da Liga\nСтад
+ ион: Estádio do CD das Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20140803-desportivo-das-aves-beira-mar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140803T150000Z
+DTEND:20140803T164500Z
+SUMMARY:Desportivo das Aves 1-0 Beira-Mar
+DESCRIPTION:Taça da Liga
+LOCATION:Estádio do CD das Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20140813-feirense-desportivo-das-aves-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140813
+DTEND;VALUE=DATE:20140814
+SUMMARY:DESPORTIVO DAS AVES | Taça da Liga | Първи кръг - Гру
+ па D | ✈️ | Feirense 🇵🇹
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Taça da Liga\nСтад
+ ион: Estádio Marcolino de Castro\, Santa Maria da Feira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20140813-feirense-desportivo-das-aves@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140813T160000Z
+DTEND:20140813T174500Z
+SUMMARY:Feirense 1-1 Desportivo das Aves
+DESCRIPTION:Taça da Liga
+LOCATION:Estádio Marcolino de Castro\, Santa Maria da Feira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20140820-desportivo-das-aves-trofense-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140820
+DTEND;VALUE=DATE:20140821
+SUMMARY:DESPORTIVO DAS AVES | Taça da Liga | Първи кръг - Гру
+ па D | 🏟️ | Trofense 🇵🇹
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Taça da Liga\nСтад
+ ион: Estádio do CD das Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20140820-desportivo-das-aves-trofense@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140820T160000Z
+DTEND:20140820T174500Z
+SUMMARY:Desportivo das Aves 0-1 Trofense
+DESCRIPTION:Taça da Liga
+LOCATION:Estádio do CD das Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20150802-portimonense-desportivo-das-aves-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150802
+DTEND;VALUE=DATE:20150803
+SUMMARY:DESPORTIVO DAS AVES | Taça da Liga | Първи кръг | ✈️ 
+ | Portimonense 🇵🇹
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Taça da Liga\nСтад
+ ион: Estádio Municipal de Portimão\, Portimão
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20150802-portimonense-desportivo-das-aves@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150802T160000Z
+DTEND:20150802T174500Z
+SUMMARY:Portimonense 3-0 Desportivo das Aves
+DESCRIPTION:Taça da Liga
+LOCATION:Estádio Municipal de Portimão\, Portimão
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20160731-desportivo-das-aves-sporting-da-covilha-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160731
+DTEND;VALUE=DATE:20160801
+SUMMARY:DESPORTIVO DAS AVES | Taça da Liga | Първи кръг | 🏟️
+  | Sporting da Covilhã 🇵🇹
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Taça da Liga\nСтад
+ ион: Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20160731-desportivo-das-aves-sporting-da-covilha@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160731T160000Z
+DTEND:20160731T174500Z
+SUMMARY:Desportivo das Aves 1-1 Sporting da Covilhã
+DESCRIPTION:Taça da Liga\nSporting da Covilhã won 5–4 on penalties.
+LOCATION:Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20170730-moreirense-desportivo-das-aves-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170730
+DTEND;VALUE=DATE:20170731
+SUMMARY:DESPORTIVO DAS AVES | Taça da Liga | Втори кръг | ✈️ 
+ | Moreirense 🇵🇹
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Taça da Liga\nСтад
+ ион: Parque de Jogos Comendador Joaquim de Almeida Freitas\, Moreira de
+  Cónegos
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20170730-moreirense-desportivo-das-aves@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170730T150000Z
+DTEND:20170730T164500Z
+SUMMARY:Moreirense 1-0 Desportivo das Aves
+DESCRIPTION:Taça da Liga
+LOCATION:Parque de Jogos Comendador Joaquim de Almeida Freitas\, Moreira de
+  Cónegos
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20180728-desportivo-das-aves-santa-clara-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180728
+DTEND;VALUE=DATE:20180729
+SUMMARY:DESPORTIVO DAS AVES | Taça da Liga | Втори кръг | 🏟️
+  | Santa Clara 🇵🇹
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Taça da Liga\nСтад
+ ион: Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20180728-desportivo-das-aves-santa-clara@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180728T140000Z
+DTEND:20180728T154500Z
+SUMMARY:Desportivo das Aves 2-2 Santa Clara
+DESCRIPTION:Taça da Liga\nDesportivo das Aves won 8–7 on penalties.
+LOCATION:Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:supertaca-20180804-fc-porto-desportivo-das-aves-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180804
+DTEND;VALUE=DATE:20180805
+SUMMARY:DESPORTIVO DAS AVES | Суперкупа на Португалия 
+ | Финал | ✈️ | FC Porto 🇵🇹
+DESCRIPTION:Начало: 21:45 (Europe/Madrid) · Суперкупа на 
+ Португалия\nСтадион: Estádio Municipal de Aveiro\, Aveir
+ o
+END:VEVENT
+BEGIN:VEVENT
+UID:supertaca-20180804-fc-porto-desportivo-das-aves@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180804T194500Z
+DTEND:20180804T213000Z
+SUMMARY:FC Porto 3-1 Desportivo das Aves
+DESCRIPTION:Суперкупа на Португалия
+LOCATION:Estádio Municipal de Aveiro\, Aveiro
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20180915-pacos-de-ferreira-desportivo-das-aves-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180915
+DTEND;VALUE=DATE:20180916
+SUMMARY:DESPORTIVO DAS AVES | Taça da Liga | Трети кръг - Гру
+ па A | ✈️ | Paços de Ferreira 🇵🇹
+DESCRIPTION:Начало: 16:30 (Europe/Madrid) · Taça da Liga\nСтад
+ ион: Estádio Capital do Móvel\, Paços de Ferreira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20180915-pacos-de-ferreira-desportivo-das-aves@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180915T143000Z
+DTEND:20180915T161500Z
+SUMMARY:Paços de Ferreira 0-0 Desportivo das Aves
+DESCRIPTION:Taça da Liga
+LOCATION:Estádio Capital do Móvel\, Paços de Ferreira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20181013-desportivo-das-aves-rio-ave-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181013
+DTEND;VALUE=DATE:20181014
+SUMMARY:DESPORTIVO DAS AVES | Taça da Liga | Трети кръг - Гру
+ па A | 🏟️ | Rio Ave 🇵🇹
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Taça da Liga\nСтад
+ ион: Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20181013-desportivo-das-aves-rio-ave@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181013T140000Z
+DTEND:20181013T154500Z
+SUMMARY:Desportivo das Aves 3-0 Rio Ave
+DESCRIPTION:Taça da Liga
+LOCATION:Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181021-sacavenense-desportivo-das-aves-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181021
+DTEND;VALUE=DATE:20181022
+SUMMARY:DESPORTIVO DAS AVES | Taça de Portugal | Трети кръг | ✈
+ ️ | Sacavenense 🇵🇹
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Taça de Portugal\nСт
+ адион: Campo do Sacavenense\, Sacavém
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181021-sacavenense-desportivo-das-aves@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181021T150000Z
+DTEND:20181021T164500Z
+SUMMARY:Sacavenense 1-3 Desportivo das Aves
+DESCRIPTION:Taça de Portugal
+LOCATION:Campo do Sacavenense\, Sacavém
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181124-cova-da-piedade-desportivo-das-aves-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181124
+DTEND;VALUE=DATE:20181125
+SUMMARY:DESPORTIVO DAS AVES | Taça de Portugal | Четвърти кръг
+  | ✈️ | Cova da Piedade 🇵🇹
+DESCRIPTION:Начало: 15:30 (Europe/Madrid) · Taça de Portugal\nСт
+ адион: Estádio Municipal José Martins Vieira\, Cova da Piedade
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181124-cova-da-piedade-desportivo-das-aves@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181124T143000Z
+DTEND:20181124T161500Z
+SUMMARY:Cova da Piedade 0-3 Desportivo das Aves
+DESCRIPTION:Taça de Portugal
+LOCATION:Estádio Municipal José Martins Vieira\, Cova da Piedade
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181219-desportivo-das-aves-chaves-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181219
+DTEND;VALUE=DATE:20181220
+SUMMARY:DESPORTIVO DAS AVES | Taça de Portugal | Пети кръг | 🏟
+ ️ | Chaves 🇵🇹
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Taça de Portugal\nСт
+ адион: Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181219-desportivo-das-aves-chaves@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181219T160000Z
+DTEND:20181219T174500Z
+SUMMARY:Desportivo das Aves 2-0 Chaves
+DESCRIPTION:Taça de Portugal
+LOCATION:Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20181228-desportivo-das-aves-benfica-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181228
+DTEND;VALUE=DATE:20181229
+SUMMARY:DESPORTIVO DAS AVES | Taça da Liga | Трети кръг - Гру
+ па A | 🏟️ | Benfica 🇵🇹
+DESCRIPTION:Начало: 22:15 (Europe/Madrid) · Taça da Liga\nСтад
+ ион: Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20181228-desportivo-das-aves-benfica@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181228T211500Z
+DTEND:20181228T230000Z
+SUMMARY:Desportivo das Aves 1-1 Benfica
+DESCRIPTION:Taça da Liga
+LOCATION:Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190115-desportivo-das-aves-sporting-braga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190115
+DTEND;VALUE=DATE:20190116
+SUMMARY:DESPORTIVO DAS AVES | Taça de Portugal | Четвъртфинал
+ и | 🏟️ | Sporting Braga 🇵🇹
+DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Taça de Portugal\nСт
+ адион: Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190115-desportivo-das-aves-sporting-braga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190115T180000Z
+DTEND:20190115T194500Z
+SUMMARY:Desportivo das Aves 1-2 Sporting Braga
+DESCRIPTION:Taça de Portugal
+LOCATION:Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+END:VCALENDAR

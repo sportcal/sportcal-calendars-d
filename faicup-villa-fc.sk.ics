@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Villa FC · Pohár Írsko
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20220423-villa-fc-inchicore-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220423
+DTEND;VALUE=DATE:20220424
+SUMMARY:VILLA FC | Pohár Írsko | Predkolo | 🏟️ | Inchicore Athletic 
+ 🇮🇪
+DESCRIPTION:Pohár Írsko\nŠtadión: Ozier Park\, County Waterford
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220423-villa-fc-inchicore-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220423
+DTEND;VALUE=DATE:20220424
+SUMMARY:Villa FC 2-0 Inchicore Athletic
+DESCRIPTION:Pohár Írsko
+LOCATION:Ozier Park\, County Waterford
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220729-maynooth-university-town-villa-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220729
+DTEND;VALUE=DATE:20220730
+SUMMARY:VILLA FC | Pohár Írsko | Prvé kolo | ✈️ | Maynooth Universit
+ y Town 🇮🇪
+DESCRIPTION:Začiatok: 20:30 (Europe/Madrid) · Pohár Írsko\nŠtadión: M
+ aynooth University Astro\, Maynooth\, County Kildare
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220729-maynooth-university-town-villa-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220729T183000Z
+DTEND:20220729T201500Z
+SUMMARY:Maynooth University Town 2-1 Villa FC
+DESCRIPTION:Pohár Írsko
+LOCATION:Maynooth University Astro\, Maynooth\, County Kildare
+END:VEVENT
+END:VCALENDAR

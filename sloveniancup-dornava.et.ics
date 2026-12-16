@@ -7,8 +7,94 @@ X-WR-CALNAME:Dornava · Sloveenia karikas
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:sloveniancup-20220824-rogoznica-dornava-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220824
+DTEND;VALUE=DATE:20220825
+SUMMARY:DORNAVA | Sloveenia karikas | MNZ Ptuj | ✈️ | Rogoznica 🇸
+ 🇮
+DESCRIPTION:Mängu algus: 17:30 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Grajena Sports Park\, Grajena
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220824-rogoznica-dornava@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220824T153000Z
+DTEND:20220824T171500Z
+SUMMARY:Rogoznica 2-2 Dornava
+DESCRIPTION:Sloveenia karikas\nRogoznica won 6–5 on penalties.
+LOCATION:Grajena Sports Park\, Grajena
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230827-slovenja-vas-dornava-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230827
+DTEND;VALUE=DATE:20230828
+SUMMARY:DORNAVA | Sloveenia karikas | Eelring | ✈️ | Slovenja vas 🇸
+ 🇮
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230827-slovenja-vas-dornava@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230827
+DTEND;VALUE=DATE:20230828
+SUMMARY:Slovenja vas 0-5 Dornava
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231003-zgornja-polskava-dornava-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231003
+DTEND;VALUE=DATE:20231004
+SUMMARY:DORNAVA | Sloveenia karikas | Esimene ring | ✈️ | Zgornja Polsk
+ ava 🇸🇮
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231003-zgornja-polskava-dornava@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231003
+DTEND;VALUE=DATE:20231004
+SUMMARY:Zgornja Polskava 3-1 Dornava
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240822-dornava-pragersko-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240822
+DTEND;VALUE=DATE:20240823
+SUMMARY:DORNAVA | Sloveenia karikas | Eelring | 🏟️ | Pragersko 🇸
+ 🇮
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240822-dornava-pragersko@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240822
+DTEND;VALUE=DATE:20240823
+SUMMARY:Dornava 2-5 Pragersko
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250819-dornava-bukovci-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250819
+DTEND;VALUE=DATE:20250820
+SUMMARY:DORNAVA | Sloveenia karikas | MNZ Ptuj | 🏟️ | Bukovci 🇸🇮
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250819-dornava-bukovci@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250819
+DTEND;VALUE=DATE:20250820
+SUMMARY:Dornava 1-7 Bukovci
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
 UID:sloveniancup-20260901-dornava-bukovci-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:DORNAVA | Sloveenia karikas | Esimene ring | 🏟️ | Bukovci 🇸
@@ -18,7 +104,7 @@ DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Sloveenia karikas\nStaad
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20260901-dornava-bukovci@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260901T150000Z
 DTEND:20260901T164500Z
 SUMMARY:Dornava 0-5 Bukovci

@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Schwaz · Corn na hOstaire
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20110805-amstetten-schwaz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110805
+DTEND;VALUE=DATE:20110806
+SUMMARY:SCHWAZ | Corn na hOstaire | Céad babhta | ✈️ | Amstetten 🇦
+ 🇹
+DESCRIPTION:Corn na hOstaire
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110805-amstetten-schwaz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110805
+DTEND;VALUE=DATE:20110806
+SUMMARY:Amstetten 4-1 Schwaz
+DESCRIPTION:Corn na hOstaire
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20120713-hard-schwaz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120713
+DTEND;VALUE=DATE:20120714
+SUMMARY:SCHWAZ | Corn na hOstaire | Céad babhta | ✈️ | Hard 🇦🇹
+DESCRIPTION:Corn na hOstaire
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20120713-hard-schwaz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120713
+DTEND;VALUE=DATE:20120714
+SUMMARY:Hard 1-0 Schwaz
+DESCRIPTION:Corn na hOstaire
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140711-schwaz-sturm-graz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140711
+DTEND;VALUE=DATE:20140712
+SUMMARY:SCHWAZ | Corn na hOstaire | Céad babhta | 🏟️ | Sturm Graz 
+ 🇦🇹
+DESCRIPTION:Tús an chluiche: 20:00 (Europe/Madrid) · Corn na hOstaire\nSt
+ aid: Silberstadt Arena Schwaz\, Schwaz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140711-schwaz-sturm-graz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140711T180000Z
+DTEND:20140711T194500Z
+SUMMARY:Schwaz 1-4 Sturm Graz
+DESCRIPTION:Corn na hOstaire
+LOCATION:Silberstadt Arena Schwaz\, Schwaz
+END:VEVENT
+END:VCALENDAR

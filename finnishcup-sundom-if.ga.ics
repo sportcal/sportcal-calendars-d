@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sundom IF · Corn an Fhionlainn
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220304-rypk-84-sundom-if-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220304
+DTEND;VALUE=DATE:20220305
+SUMMARY:SUNDOM IF | Corn an Fhionlainn | Céad babhta - Grup 6 | ✈️ | R
+ yPK-84 🇫🇮
+DESCRIPTION:Tús an chluiche: 19:00 (Europe/Madrid) · Corn an Fhionlainn\n
+ Staid: Kipparihalli\, Kokkola
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220304-rypk-84-sundom-if@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220304T180000Z
+DTEND:20220304T194500Z
+SUMMARY:RyPK-84 1-5 Sundom IF
+DESCRIPTION:Corn an Fhionlainn
+LOCATION:Kipparihalli\, Kokkola
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Al-Wahda · Heimsmeistarakeppni félagsliða
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20101208-al-wahda-hekari-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101208
+DTEND;VALUE=DATE:20101209
+SUMMARY:AL-WAHDA | Heimsmeistarakeppni félagsliða | Play-off for quarter-
+ finals | 🏟️ | Hekari United
+DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Heimsmeistarakeppni fél
+ agsliða FIFA\nLeikvangur: Mohammed Bin Zayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101208-al-wahda-hekari-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101208T160000Z
+DTEND:20101208T174500Z
+SUMMARY:Al-Wahda 3-0 Hekari United
+DESCRIPTION:Heimsmeistarakeppni félagsliða FIFA
+LOCATION:Mohammed Bin Zayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101211-al-wahda-seongnam-ilhwa-chunma-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101211
+DTEND;VALUE=DATE:20101212
+SUMMARY:AL-WAHDA | Heimsmeistarakeppni félagsliða | Fjórðungsúrslit | 
+ 🏟️ | Seongnam Ilhwa Chunma
+DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Heimsmeistarakeppni fél
+ agsliða FIFA\nLeikvangur: Zayed Sports City Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101211-al-wahda-seongnam-ilhwa-chunma@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101211T160000Z
+DTEND:20101211T174500Z
+SUMMARY:Al-Wahda 1-4 Seongnam Ilhwa Chunma
+DESCRIPTION:Heimsmeistarakeppni félagsliða FIFA
+LOCATION:Zayed Sports City Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101215-pachuca-al-wahda-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101215
+DTEND;VALUE=DATE:20101216
+SUMMARY:AL-WAHDA | Heimsmeistarakeppni félagsliða | Match for fifth place
+  | ✈️ | Pachuca
+DESCRIPTION:Upphaf leiks: 15:00 (Europe/Madrid) · Heimsmeistarakeppni fél
+ agsliða FIFA\nLeikvangur: Zayed Sports City Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101215-pachuca-al-wahda@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101215T140000Z
+DTEND:20101215T154500Z
+SUMMARY:Pachuca 2-2 Al-Wahda
+DESCRIPTION:Heimsmeistarakeppni félagsliða FIFA\nPachuca won 4–2 on pen
+ alties.
+LOCATION:Zayed Sports City Stadium\, Abu Dhabi
+END:VEVENT
+END:VCALENDAR

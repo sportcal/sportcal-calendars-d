@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Thesprotos · Corn na Gréige
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20180826-asteras-itea-thesprotos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180826
+DTEND;VALUE=DATE:20180827
+SUMMARY:THESPROTOS | Corn na Gréige | Qualifying rounds | ✈️ | Asteras
+  Itea 🇬🇷
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na Gréige\nSta
+ id: Athanasios Nikokyrakis Stadium\, Itea
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20180826-asteras-itea-thesprotos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180826T140000Z
+DTEND:20180826T154500Z
+SUMMARY:Asteras Itea 0-1 Thesprotos
+DESCRIPTION:Corn na Gréige
+LOCATION:Athanasios Nikokyrakis Stadium\, Itea
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20180905-anagennisi-plagia-thesprotos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180905
+DTEND;VALUE=DATE:20180906
+SUMMARY:THESPROTOS | Corn na Gréige | Qualifying rounds | ✈️ | Anagenn
+ isi Plagia 🇬🇷
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn na Gréige\nSta
+ id: Municipal Stadium of Kilkis\, Kilkis
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20180905-anagennisi-plagia-thesprotos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180905T140000Z
+DTEND:20180905T154500Z
+SUMMARY:Anagennisi Plagia 0-5 Thesprotos
+DESCRIPTION:Corn na Gréige
+LOCATION:Municipal Stadium of Kilkis\, Kilkis
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20180916-thesprotos-apollon-larissa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180916
+DTEND;VALUE=DATE:20180917
+SUMMARY:THESPROTOS | Corn na Gréige | Qualifying rounds | 🏟️ | Apollo
+ n Larissa 🇬🇷
+DESCRIPTION:Tús an chluiche: 15:30 (Europe/Madrid) · Corn na Gréige\nSta
+ id: Municipal Stadium of Igoumenitsa\, Igoumenitsa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20180916-thesprotos-apollon-larissa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180916T133000Z
+DTEND:20180916T151500Z
+SUMMARY:Thesprotos 2-3 Apollon Larissa
+DESCRIPTION:Corn na Gréige
+LOCATION:Municipal Stadium of Igoumenitsa\, Igoumenitsa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190914-aetos-orfano-thesprotos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190914
+DTEND;VALUE=DATE:20190915
+SUMMARY:THESPROTOS | Corn na Gréige | Qualifying rounds | ✈️ | Aetos O
+ rfano 🇬🇷
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Corn na Gréige\nSta
+ id: Ofrynio Municipal Stadium\, Ofrynio
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190914-aetos-orfano-thesprotos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190914T130000Z
+DTEND:20190914T144500Z
+SUMMARY:Aetos Orfano 2-1 Thesprotos
+DESCRIPTION:Corn na Gréige
+LOCATION:Ofrynio Municipal Stadium\, Ofrynio
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210926-thesprotos-almopos-aridea-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210926
+DTEND;VALUE=DATE:20210927
+SUMMARY:THESPROTOS | Corn na Gréige | Qualifying rounds | 🏟️ | Almopo
+ s Aridea 🇬🇷
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Corn na Gréige\nSta
+ id: Municipal Stadium of Igoumenitsa\, Igoumenitsa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210926-thesprotos-almopos-aridea@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210926T130000Z
+DTEND:20210926T144500Z
+SUMMARY:Thesprotos 1-2 Almopos Aridea
+DESCRIPTION:Corn na Gréige
+LOCATION:Municipal Stadium of Igoumenitsa\, Igoumenitsa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20221008-thesprotos-veria-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221008
+DTEND;VALUE=DATE:20221009
+SUMMARY:THESPROTOS | Corn na Gréige | Qualifying rounds | 🏟️ | Veria 
+ 🇬🇷
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Corn na Gréige\nSta
+ id: Municipal Stadium of Igoumenitsa\, Igoumenitsa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20221008-thesprotos-veria@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221008T130000Z
+DTEND:20221008T144500Z
+SUMMARY:Thesprotos 1-2 Veria
+DESCRIPTION:Corn na Gréige
+LOCATION:Municipal Stadium of Igoumenitsa\, Igoumenitsa
+END:VEVENT
+END:VCALENDAR

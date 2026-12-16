@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cherkashchyna-Akademiya Bilozirya · Купа на Украй
+ на
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ukrainiancup-20180822-cherkashchyna-akademiya-bilozirya-rukh-vynnyky-di
+ a@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180822
+DTEND;VALUE=DATE:20180823
+SUMMARY:CHERKASHCHYNA-AKADEMIYA BILOZIRYA | Купа на Украйна | 
+ Second Preliminary round (1/32) | 🏟️ | Rukh Vynnyky 🇺🇦
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Украй
+ на\nСтадион: Zorya\, Bilozirya\, Cherkasy Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20180822-cherkashchyna-akademiya-bilozirya-rukh-vynnyky@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180822T140000Z
+DTEND:20180822T154500Z
+SUMMARY:Cherkashchyna-Akademiya Bilozirya 3-1 Rukh Vynnyky
+DESCRIPTION:Купа на Украйна
+LOCATION:Zorya\, Bilozirya\, Cherkasy Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20180926-cherkashchyna-akademiya-bilozirya-arsenal-kyiv-di
+ a@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:CHERKASHCHYNA-AKADEMIYA BILOZIRYA | Купа на Украйна | 
+ 1/16 финал | 🏟️ | Arsenal Kyiv 🇺🇦
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Украй
+ на\nСтадион: Zorya\, Bilozirya\, Cherkasy Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20180926-cherkashchyna-akademiya-bilozirya-arsenal-kyiv@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180926T140000Z
+DTEND:20180926T154500Z
+SUMMARY:Cherkashchyna-Akademiya Bilozirya 3-2 Arsenal Kyiv
+DESCRIPTION:Купа на Украйна
+LOCATION:Zorya\, Bilozirya\, Cherkasy Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20181031-cherkashchyna-akademiya-bilozirya-karpaty-lviv-di
+ a@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181031
+DTEND;VALUE=DATE:20181101
+SUMMARY:CHERKASHCHYNA-AKADEMIYA BILOZIRYA | Купа на Украйна | 
+ Осминафинал | 🏟️ | Karpaty Lviv 🇺🇦
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Купа на Украй
+ на\nСтадион: Tsentralnyi\, Cherkasy
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20181031-cherkashchyna-akademiya-bilozirya-karpaty-lviv@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181031T160000Z
+DTEND:20181031T174500Z
+SUMMARY:Cherkashchyna-Akademiya Bilozirya 0-1 Karpaty Lviv
+DESCRIPTION:Купа на Украйна
+LOCATION:Tsentralnyi\, Cherkasy
+END:VEVENT
+END:VCALENDAR

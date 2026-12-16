@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sharurspor · Aserbaidžaan karikas
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20151014-sharurspor-qaradag-lokbatan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151014
+DTEND;VALUE=DATE:20151015
+SUMMARY:SHARURSPOR | Aserbaidžaan karikas | Esimene ring | 🏟️ | Qarad
+ ağ Lökbatan 🇦🇿
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Aserbaidžaan karikas\nS
+ taadion: Bayil Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20151014-sharurspor-qaradag-lokbatan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151014T150000Z
+DTEND:20151014T164500Z
+SUMMARY:Sharurspor 3-3 Qaradağ Lökbatan
+DESCRIPTION:Aserbaidžaan karikas\nQaradağ Lökbatan won 5–4 on penaltie
+ s.
+LOCATION:Bayil Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20161202-neftchi-baku-sharurspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161202
+DTEND;VALUE=DATE:20161203
+SUMMARY:SHARURSPOR | Aserbaidžaan karikas | Teine ring | ✈️ | Neftchi 
+ Baku 🇦🇿
+DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Aserbaidžaan karikas\nS
+ taadion: Bakcell Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20161202-neftchi-baku-sharurspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161202T130000Z
+DTEND:20161202T144500Z
+SUMMARY:Neftchi Baku 2-0 Sharurspor
+DESCRIPTION:Aserbaidžaan karikas
+LOCATION:Bakcell Arena\, Baku
+END:VEVENT
+END:VCALENDAR

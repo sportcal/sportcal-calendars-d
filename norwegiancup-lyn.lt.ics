@@ -7,8 +7,385 @@ X-WR-CALNAME:Lyn · Norvegijos taurė
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:norwegiancup-20120501-lyn-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120501
+DTEND;VALUE=DATE:20120502
+SUMMARY:LYN | Norvegijos taurė | Pirmasis etapas | 🏟️ | Vålerenga 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Bislett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120501-lyn-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120501T160000Z
+DTEND:20120501T174500Z
+SUMMARY:Lyn 1-2 Vålerenga
+DESCRIPTION:Norvegijos taurė
+LOCATION:Bislett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-lyn-eidsvold-turn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:LYN | Norvegijos taurė | Pirmasis etapas | 🏟️ | Eidsvold Turn
+  🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Frogner Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-lyn-eidsvold-turn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130417T160000Z
+DTEND:20130417T174500Z
+SUMMARY:Lyn 3-1 Eidsvold Turn
+DESCRIPTION:Norvegijos taurė
+LOCATION:Frogner Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130502-mj-ndalen-lyn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130502
+DTEND;VALUE=DATE:20130503
+SUMMARY:LYN | Norvegijos taurė | Antrasis etapas | ✈️ | Mjøndalen 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Mjøndalen Stadion\, Mjøndalen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130502-mj-ndalen-lyn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130502T160000Z
+DTEND:20130502T174500Z
+SUMMARY:Mjøndalen 2-1 Lyn
+DESCRIPTION:Norvegijos taurė
+LOCATION:Mjøndalen Stadion\, Mjøndalen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-lyn-skeid-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140424
+DTEND;VALUE=DATE:20140425
+SUMMARY:LYN | Norvegijos taurė | Pirmasis etapas | 🏟️ | Skeid 🇳
+ 🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Bislett Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-lyn-skeid@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140424T160000Z
+DTEND:20140424T174500Z
+SUMMARY:Lyn 4-0 Skeid
+DESCRIPTION:Norvegijos taurė
+LOCATION:Bislett Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140507-b-rum-lyn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140507
+DTEND;VALUE=DATE:20140508
+SUMMARY:LYN | Norvegijos taurė | Antrasis etapas | ✈️ | Bærum 🇳
+ 🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Sandvika Stadion\, Sandvika
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140507-b-rum-lyn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140507T160000Z
+DTEND:20140507T174500Z
+SUMMARY:Bærum 3-4 Lyn
+DESCRIPTION:Norvegijos taurė
+LOCATION:Sandvika Stadion\, Sandvika
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140604-valerenga-lyn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140604
+DTEND;VALUE=DATE:20140605
+SUMMARY:LYN | Norvegijos taurė | Trečiasis etapas | ✈️ | Vålerenga 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 19:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140604-valerenga-lyn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140604T170000Z
+DTEND:20140604T184500Z
+SUMMARY:Vålerenga 5-2 Lyn
+DESCRIPTION:Norvegijos taurė
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-fram-larvik-lyn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150422
+DTEND;VALUE=DATE:20150423
+SUMMARY:LYN | Norvegijos taurė | Pirmasis etapas | ✈️ | Fram Larvik 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Fram Stadion\, Larvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-fram-larvik-lyn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150422T160000Z
+DTEND:20150422T174500Z
+SUMMARY:Fram Larvik 3-2 Lyn
+DESCRIPTION:Norvegijos taurė
+LOCATION:Fram Stadion\, Larvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-lyn-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160413
+DTEND;VALUE=DATE:20160414
+SUMMARY:LYN | Norvegijos taurė | Pirmasis etapas | 🏟️ | Tromsø 🇳
+ 🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Bislett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-lyn-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160413T160000Z
+DTEND:20160413T174500Z
+SUMMARY:Lyn 0-7 Tromsø
+DESCRIPTION:Norvegijos taurė
+LOCATION:Bislett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170427-skeid-lyn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170427
+DTEND;VALUE=DATE:20170428
+SUMMARY:LYN | Norvegijos taurė | Pirmasis etapas | ✈️ | Skeid 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Nordre Åsen\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170427-skeid-lyn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170427T160000Z
+DTEND:20170427T174500Z
+SUMMARY:Skeid 2-1 Lyn
+DESCRIPTION:Norvegijos taurė
+LOCATION:Nordre Åsen\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-rn-horten-lyn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:LYN | Norvegijos taurė | Pirmasis etapas | ✈️ | Ørn-Horten 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Lystlunden\, Horten
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-rn-horten-lyn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T160000Z
+DTEND:20180418T174500Z
+SUMMARY:Ørn-Horten 3-1 Lyn
+DESCRIPTION:Norvegijos taurė
+LOCATION:Lystlunden\, Horten
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-lyn-moss-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190501
+DTEND;VALUE=DATE:20190502
+SUMMARY:LYN | Norvegijos taurė | Pirmasis etapas | 🏟️ | Moss 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Kringsjå Kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-lyn-moss@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190501T160000Z
+DTEND:20190501T174500Z
+SUMMARY:Lyn 0-5 Moss
+DESCRIPTION:Norvegijos taurė
+LOCATION:Kringsjå Kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-lyn-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210725
+DTEND;VALUE=DATE:20210726
+SUMMARY:LYN | Norvegijos taurė | Pirmasis etapas | 🏟️ | Vålerenga 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 16:15 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Bislett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-lyn-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210725T141500Z
+DTEND:20210725T160000Z
+SUMMARY:Lyn 0-4 Vålerenga
+DESCRIPTION:Norvegijos taurė
+LOCATION:Bislett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220519-lyn-stab-k-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220519
+DTEND;VALUE=DATE:20220520
+SUMMARY:LYN | Norvegijos taurė | Pirmasis etapas | 🏟️ | Stabæk 🇳
+ 🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Bislett Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220519-lyn-stab-k@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220519T160000Z
+DTEND:20220519T174500Z
+SUMMARY:Lyn 2-3 Stabæk
+DESCRIPTION:Norvegijos taurė
+LOCATION:Bislett Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230523-nordstrand-lyn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230523
+DTEND;VALUE=DATE:20230524
+SUMMARY:LYN | Norvegijos taurė | Pirmasis etapas | ✈️ | Nordstrand 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Nordstrand kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230523-nordstrand-lyn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230523T160000Z
+DTEND:20230523T174500Z
+SUMMARY:Nordstrand 0-1 Lyn
+DESCRIPTION:Norvegijos taurė
+LOCATION:Nordstrand kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-lyn-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230601
+DTEND;VALUE=DATE:20230602
+SUMMARY:LYN | Norvegijos taurė | Antrasis etapas | 🏟️ | Vålerenga 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 19:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Bislett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-lyn-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230601T170000Z
+DTEND:20230601T184500Z
+SUMMARY:Lyn 1-2 Vålerenga
+DESCRIPTION:Norvegijos taurė
+LOCATION:Bislett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-heming-lyn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240410
+DTEND;VALUE=DATE:20240411
+SUMMARY:LYN | Norvegijos taurė | Pirmasis etapas | ✈️ | Heming 🇳
+ 🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Hemingbanen\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-heming-lyn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240410T160000Z
+DTEND:20240410T174500Z
+SUMMARY:Heming 0-2 Lyn
+DESCRIPTION:Norvegijos taurė
+LOCATION:Hemingbanen\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240424-tromsdalen-lyn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240424
+DTEND;VALUE=DATE:20240425
+SUMMARY:LYN | Norvegijos taurė | Antrasis etapas | ✈️ | Tromsdalen 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 19:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: TUIL Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240424-tromsdalen-lyn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240424T170000Z
+DTEND:20240424T184500Z
+SUMMARY:Tromsdalen 3-1 Lyn
+DESCRIPTION:Norvegijos taurė
+LOCATION:TUIL Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250413-rade-lyn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250413
+DTEND;VALUE=DATE:20250414
+SUMMARY:LYN | Norvegijos taurė | Pirmasis etapas | ✈️ | Råde 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Råde idrettspark\, Råde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250413-rade-lyn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250413T140000Z
+DTEND:20250413T154500Z
+SUMMARY:Råde 1-2 Lyn
+DESCRIPTION:Norvegijos taurė
+LOCATION:Råde idrettspark\, Råde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250424-kjelsas-lyn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250424
+DTEND;VALUE=DATE:20250425
+SUMMARY:LYN | Norvegijos taurė | Antrasis etapas | ✈️ | Kjelsås 🇳
+ 🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Grefsen Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250424-kjelsas-lyn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250424T160000Z
+DTEND:20250424T174500Z
+SUMMARY:Kjelsås 0-3 Lyn
+DESCRIPTION:Norvegijos taurė
+LOCATION:Grefsen Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250507-lyn-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250507
+DTEND;VALUE=DATE:20250508
+SUMMARY:LYN | Norvegijos taurė | Trečiasis etapas | 🏟️ | HamKam 🇳
+ 🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Bislett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250507-lyn-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250507T160000Z
+DTEND:20250507T174500Z
+SUMMARY:Lyn 0-2 HamKam
+DESCRIPTION:Norvegijos taurė
+LOCATION:Bislett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
 UID:norwegiancup-20260822-grei-lyn-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:LYN | Norvegijos taurė | Pirmasis etapas | ✈️ | Grei 🇳🇴
@@ -17,7 +394,7 @@ DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Norvegijos taurė
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260822-grei-lyn@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T140000Z
 DTEND:20260822T154500Z
 SUMMARY:Grei 0-4 Lyn
@@ -26,7 +403,7 @@ LOCATION:Greibanen\, Oslo
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260916-gamle-oslo-lyn-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:LYN | Norvegijos taurė | Antrasis etapas | ✈️ | Gamle Oslo 
@@ -36,7 +413,7 @@ DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260916-gamle-oslo-lyn@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260916T160000Z
 DTEND:20260916T174500Z
 SUMMARY:Gamle Oslo 1-3 Lyn
@@ -45,7 +422,7 @@ LOCATION:Bjølsen kunstgress\, Oslo
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261028-tromsdalen-lyn-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:LYN | Norvegijos taurė | Trečiasis etapas | ✈️ | Tromsdalen 
@@ -55,7 +432,7 @@ DESCRIPTION:Rungtynių pradžia: 17:00 (Europe/Madrid) · Norvegijos taurė
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261028-tromsdalen-lyn@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T160000Z
 DTEND:20261028T174500Z
 SUMMARY:Tromsdalen 1-3 Lyn
@@ -64,7 +441,7 @@ LOCATION:TUIL Arena\, Tromsø
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20270307-lyn-troms-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:LYN | Norvegijos taurė | Ketvirtasis etapas | 🏟️ | Tromsø 
@@ -73,7 +450,7 @@ DESCRIPTION:Laikas laukia patvirtinimo · Norvegijos taurė
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20270307-lyn-troms@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Lyn - Tromsø · TBD

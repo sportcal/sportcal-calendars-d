@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hades · Купа на Белгия
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-patro-eisden-maasmechelen-hades-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:HADES | Купа на Белгия | Пети кръг | ✈️ | P
+ atro Eisden Maasmechelen 🇧🇪
+DESCRIPTION:Купа на Белгия\nСтадион: Patro Stadion\, Maa
+ smechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-patro-eisden-maasmechelen-hades@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:Patro Eisden Maasmechelen 5-0 Hades
+DESCRIPTION:Купа на Белгия
+LOCATION:Patro Stadion\, Maasmechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20201011-westerlo-hades-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201011
+DTEND;VALUE=DATE:20201012
+SUMMARY:HADES | Купа на Белгия | Пети кръг | ✈️ | W
+ esterlo 🇧🇪
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Белги
+ я\nСтадион: Het Kuipje\, Westerlo
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20201011-westerlo-hades@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201011T140000Z
+DTEND:20201011T154500Z
+SUMMARY:Westerlo 5-1 Hades
+DESCRIPTION:Купа на Белгия
+LOCATION:Het Kuipje\, Westerlo
+END:VEVENT
+END:VCALENDAR

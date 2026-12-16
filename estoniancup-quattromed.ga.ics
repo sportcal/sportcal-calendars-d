@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Quattromed · Corn an Eastóin
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:estoniancup-20100721-rada-quattromed-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100721
+DTEND;VALUE=DATE:20100722
+SUMMARY:QUATTROMED | Corn an Eastóin | Céad babhta | ✈️ | Rada 🇪
+ 🇪
+DESCRIPTION:Tús an chluiche: 17:45 (Europe/Madrid) · Corn an Eastóin\nSt
+ aid: Kuusalu Keskkooli staadion\, Kuusalu
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20100721-rada-quattromed@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100721T154500Z
+DTEND:20100721T173000Z
+SUMMARY:Rada 8-0 Quattromed
+DESCRIPTION:Corn an Eastóin
+LOCATION:Kuusalu Keskkooli staadion\, Kuusalu
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20110803-quattromed-parnu-lm-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110803
+DTEND;VALUE=DATE:20110804
+SUMMARY:QUATTROMED | Corn an Eastóin | Dara babhta | 🏟️ | Pärnu LM 
+ 🇪🇪
+DESCRIPTION:Corn an Eastóin
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20110803-quattromed-parnu-lm@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110803
+DTEND;VALUE=DATE:20110804
+SUMMARY:Quattromed 0-5 Pärnu LM
+DESCRIPTION:Corn an Eastóin
+END:VEVENT
+END:VCALENDAR

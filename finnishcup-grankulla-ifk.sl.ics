@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Grankulla IFK · Pokal Finska
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220410-grankulla-ifk-if-gnistan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220410
+DTEND;VALUE=DATE:20220411
+SUMMARY:GRANKULLA IFK | Pokal Finska | Tretji krog - Grup 2 | 🏟️ | IF 
+ Gnistan 🇫🇮
+DESCRIPTION:Začetek: 17:00 (Europe/Madrid) · Pokal Finska\nStadion: FA So
+ lutions Arena\, Kauniainen
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220410-grankulla-ifk-if-gnistan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220410T150000Z
+DTEND:20220410T164500Z
+SUMMARY:Grankulla IFK 0-1 IF Gnistan
+DESCRIPTION:Pokal Finska
+LOCATION:FA Solutions Arena\, Kauniainen
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230428-sexypoxyt-grankulla-ifk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230428
+DTEND;VALUE=DATE:20230429
+SUMMARY:GRANKULLA IFK | Pokal Finska | 3. krog - Grup 1 | ✈️ | SexyPöx
+ yt 🇫🇮
+DESCRIPTION:Pokal Finska\nStadion: Laaksolahti tekonurmi\, Laaksolahti\, Es
+ poo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230428-sexypoxyt-grankulla-ifk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230428
+DTEND;VALUE=DATE:20230429
+SUMMARY:SexyPöxyt 0-3 Grankulla IFK
+DESCRIPTION:Pokal Finska
+LOCATION:Laaksolahti tekonurmi\, Laaksolahti\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230517-grankulla-ifk-if-gnistan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230517
+DTEND;VALUE=DATE:20230518
+SUMMARY:GRANKULLA IFK | Pokal Finska | 4. krog - Grup 1 | 🏟️ | IF Gnis
+ tan 🇫🇮
+DESCRIPTION:Pokal Finska\nStadion: Keskuskenttä\, Kauniainen
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230517-grankulla-ifk-if-gnistan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230517
+DTEND;VALUE=DATE:20230518
+SUMMARY:Grankulla IFK 2-2 IF Gnistan
+DESCRIPTION:Pokal Finska\nIF Gnistan won 4–3 on penalties.
+LOCATION:Keskuskenttä\, Kauniainen
+END:VEVENT
+END:VCALENDAR

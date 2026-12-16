@@ -7,8 +7,166 @@ X-WR-CALNAME:Annagh United · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Irish Cup\, NI League Cup.
 X-SPORTCAL-COMBINED:irishcup,nileaguecup
 BEGIN:VEVENT
+UID:irishcup-20121208-annagh-united-rosario-youth-club-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121208
+DTEND;VALUE=DATE:20121209
+SUMMARY:ANNAGH UNITED | Kup Northern Ireland | Četvrto kolo | 🏟️ | Ro
+ sario Youth Club 🇬🇧
+DESCRIPTION:Kup Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20121208-annagh-united-rosario-youth-club@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121208
+DTEND;VALUE=DATE:20121209
+SUMMARY:Annagh United 3-3 Rosario Youth Club
+DESCRIPTION:Kup Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20130813-ballyclare-comrades-annagh-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130813
+DTEND;VALUE=DATE:20130814
+SUMMARY:ANNAGH UNITED | Kup Northern Ireland | Prvo kolo | ✈️ | Ballycl
+ are Comrades 🇬🇧
+DESCRIPTION:Kup Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20130813-ballyclare-comrades-annagh-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130813
+DTEND;VALUE=DATE:20130814
+SUMMARY:Ballyclare Comrades 2-1 Annagh United
+DESCRIPTION:Kup Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131207-moyola-park-annagh-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131207
+DTEND;VALUE=DATE:20131208
+SUMMARY:ANNAGH UNITED | Kup Northern Ireland | Četvrto kolo | ✈️ | Moy
+ ola Park 🇬🇧
+DESCRIPTION:Kup Northern Ireland\nStadion: Mill Meadow
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131207-moyola-park-annagh-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131207
+DTEND;VALUE=DATE:20131208
+SUMMARY:Moyola Park 2-0 Annagh United
+DESCRIPTION:Kup Northern Ireland
+LOCATION:Mill Meadow
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20140812-annagh-united-dergview-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140812
+DTEND;VALUE=DATE:20140813
+SUMMARY:ANNAGH UNITED | Kup Northern Ireland | Prvo kolo | 🏟️ | Dergvi
+ ew 🇬🇧
+DESCRIPTION:Kup Northern Ireland\nStadion: BMG Arena\, Portadown |
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20140812-annagh-united-dergview@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140812
+DTEND;VALUE=DATE:20140813
+SUMMARY:Annagh United 4-2 Dergview
+DESCRIPTION:Kup Northern Ireland
+LOCATION:BMG Arena\, Portadown |
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20140825-annagh-united-portadown-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140825
+DTEND;VALUE=DATE:20140826
+SUMMARY:ANNAGH UNITED | Kup Northern Ireland | Drugo kolo | 🏟️ | Porta
+ down 🇬🇧
+DESCRIPTION:Kup Northern Ireland\nStadion: BMG Arena\, Portadown |
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20140825-annagh-united-portadown@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140825
+DTEND;VALUE=DATE:20140826
+SUMMARY:Annagh United 2-5 Portadown
+DESCRIPTION:Kup Northern Ireland
+LOCATION:BMG Arena\, Portadown |
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240106-glentoran-annagh-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240106
+DTEND;VALUE=DATE:20240107
+SUMMARY:ANNAGH UNITED | Kup Northern Ireland | Peto kolo | ✈️ | Glentor
+ an 🇬🇧
+DESCRIPTION:Kup Northern Ireland\nStadion: The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240106-glentoran-annagh-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240106
+DTEND;VALUE=DATE:20240107
+SUMMARY:Glentoran 1-0 Annagh United
+DESCRIPTION:Kup Northern Ireland
+LOCATION:The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250104-annagh-united-portadown-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250104
+DTEND;VALUE=DATE:20250105
+SUMMARY:ANNAGH UNITED | Kup Northern Ireland | Peto kolo | 🏟️ | Portad
+ own 🇬🇧
+DESCRIPTION:Kup Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250104-annagh-united-portadown@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250104
+DTEND;VALUE=DATE:20250105
+SUMMARY:Annagh United 3-2 Portadown
+DESCRIPTION:Kup Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250201-bangor-annagh-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250201
+DTEND;VALUE=DATE:20250202
+SUMMARY:ANNAGH UNITED | Kup Northern Ireland | Šesto kolo | ✈️ | Bango
+ r 🇬🇧
+DESCRIPTION:Kup Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250201-bangor-annagh-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250201
+DTEND;VALUE=DATE:20250202
+SUMMARY:Bangor 3-0 Annagh United
+DESCRIPTION:Kup Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260113-portadown-annagh-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260113
+DTEND;VALUE=DATE:20260114
+SUMMARY:ANNAGH UNITED | Kup Northern Ireland | Peto kolo | ✈️ | Portado
+ wn 🇬🇧
+DESCRIPTION:Kup Northern Ireland\nStadion: Shamrock Park\, Portadown
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260113-portadown-annagh-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260113
+DTEND;VALUE=DATE:20260114
+SUMMARY:Portadown 4-2 Annagh United
+DESCRIPTION:Kup Northern Ireland
+LOCATION:Shamrock Park\, Portadown
+END:VEVENT
+BEGIN:VEVENT
 UID:nileaguecup-20261020-annagh-united-limavady-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:ANNAGH UNITED | Kup Northern Ireland | Prvo kolo | 🏟️ | Limava
@@ -18,7 +176,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Northern Ireland\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261020-annagh-united-limavady-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261020T184500Z
 DTEND:20261020T203000Z
 SUMMARY:Annagh United 3-4 Limavady United
@@ -27,7 +185,7 @@ LOCATION:BMG Arena\, Portadown |
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20270109-newry-city-annagh-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:ANNAGH UNITED | Kup Northern Ireland | Šesto kolo | ✈️ | Newry
@@ -36,7 +194,7 @@ DESCRIPTION:Vrijeme početka čeka potvrdu · Kup Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20270109-newry-city-annagh-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Newry City - Annagh United · TBD

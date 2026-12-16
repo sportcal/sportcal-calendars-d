@@ -1,0 +1,284 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Portstewart · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Irish Cup\, NI League Cup.
+X-SPORTCAL-COMBINED:irishcup,nileaguecup
+BEGIN:VEVENT
+UID:irishcup-20121208-ballyclare-comrades-portstewart-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121208
+DTEND;VALUE=DATE:20121209
+SUMMARY:PORTSTEWART | Pohár Northern Ireland | Štvrté kolo | ✈️ | Ba
+ llyclare Comrades 🇬🇧
+DESCRIPTION:Pohár Northern Ireland\nŠtadión: Dixon Park\, Ballyclare
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20121208-ballyclare-comrades-portstewart@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121208
+DTEND;VALUE=DATE:20121209
+SUMMARY:Ballyclare Comrades 3-2 Portstewart
+DESCRIPTION:Pohár Northern Ireland
+LOCATION:Dixon Park\, Ballyclare
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20130813-larne-portstewart-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130813
+DTEND;VALUE=DATE:20130814
+SUMMARY:PORTSTEWART | Pohár Northern Ireland | Prvé kolo | ✈️ | Larne
+  🇬🇧
+DESCRIPTION:Pohár Northern Ireland\nŠtadión: Inver Park\, Larne
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20130813-larne-portstewart@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130813
+DTEND;VALUE=DATE:20130814
+SUMMARY:Larne 5-3 Portstewart
+DESCRIPTION:Pohár Northern Ireland
+LOCATION:Inver Park\, Larne
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131207-portstewart-dundela-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131207
+DTEND;VALUE=DATE:20131208
+SUMMARY:PORTSTEWART | Pohár Northern Ireland | Štvrté kolo | 🏟️ | D
+ undela 🇬🇧
+DESCRIPTION:Pohár Northern Ireland\nŠtadión: The R Kings Competitions St
+ adium\, St John's Close
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131207-portstewart-dundela@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131207
+DTEND;VALUE=DATE:20131208
+SUMMARY:Portstewart 2-5 Dundela
+DESCRIPTION:Pohár Northern Ireland
+LOCATION:The R Kings Competitions Stadium\, St John's Close
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20140812-portstewart-queen-s-university-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140812
+DTEND;VALUE=DATE:20140813
+SUMMARY:PORTSTEWART | Pohár Northern Ireland | Prvé kolo | 🏟️ | Quee
+ n's University 🇬🇧
+DESCRIPTION:Pohár Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20140812-portstewart-queen-s-university@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140812
+DTEND;VALUE=DATE:20140813
+SUMMARY:Portstewart 5-0 Queen's University
+DESCRIPTION:Pohár Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20140825-bangor-portstewart-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140825
+DTEND;VALUE=DATE:20140826
+SUMMARY:PORTSTEWART | Pohár Northern Ireland | Druhé kolo | ✈️ | Bang
+ or 🇬🇧
+DESCRIPTION:Pohár Northern Ireland\nŠtadión: Clandeboye Park\, Bangor
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20140825-bangor-portstewart@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140825
+DTEND;VALUE=DATE:20140826
+SUMMARY:Bangor 2-0 Portstewart
+DESCRIPTION:Pohár Northern Ireland
+LOCATION:Clandeboye Park\, Bangor
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20230812-suffolk-nl-portstewart-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230812
+DTEND;VALUE=DATE:20230813
+SUMMARY:PORTSTEWART | Pohár Northern Ireland | Prvé kolo | ✈️ | Suffo
+ lk (NL) 🇬🇧
+DESCRIPTION:Pohár Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20230812-suffolk-nl-portstewart@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230812
+DTEND;VALUE=DATE:20230813
+SUMMARY:Suffolk (NL) 0-8 Portstewart
+DESCRIPTION:Pohár Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20230916-grove-united-nl-portstewart-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230916
+DTEND;VALUE=DATE:20230917
+SUMMARY:PORTSTEWART | Pohár Northern Ireland | Druhé kolo | ✈️ | Grov
+ e United (NL) 🇬🇧
+DESCRIPTION:Pohár Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20230916-grove-united-nl-portstewart@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230916
+DTEND;VALUE=DATE:20230917
+SUMMARY:Grove United (NL) 1-3 Portstewart
+DESCRIPTION:Pohár Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20231028-portstewart-ballymoney-united-nl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231028
+DTEND;VALUE=DATE:20231029
+SUMMARY:PORTSTEWART | Pohár Northern Ireland | Tretie kolo | 🏟️ | Bal
+ lymoney United (NL) 🇬🇧
+DESCRIPTION:Pohár Northern Ireland\nŠtadión: The R Kings Competitions St
+ adium\, St John's Close
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20231028-portstewart-ballymoney-united-nl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231028
+DTEND;VALUE=DATE:20231029
+SUMMARY:Portstewart 1-3 Ballymoney United (NL)
+DESCRIPTION:Pohár Northern Ireland
+LOCATION:The R Kings Competitions Stadium\, St John's Close
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240914-portstewart-brantwood-nl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240914
+DTEND;VALUE=DATE:20240915
+SUMMARY:PORTSTEWART | Pohár Northern Ireland | Druhé kolo | 🏟️ | Bra
+ ntwood (NL) 🇬🇧
+DESCRIPTION:Pohár Northern Ireland\nŠtadión: The R Kings Competitions St
+ adium\, St John's Close
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240914-portstewart-brantwood-nl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240914
+DTEND;VALUE=DATE:20240915
+SUMMARY:Portstewart 5-1 Brantwood (NL)
+DESCRIPTION:Pohár Northern Ireland
+LOCATION:The R Kings Competitions Stadium\, St John's Close
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20241026-portstewart-dromara-village-nl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241026
+DTEND;VALUE=DATE:20241027
+SUMMARY:PORTSTEWART | Pohár Northern Ireland | Tretie kolo | 🏟️ | Dro
+ mara Village (NL) 🇬🇧
+DESCRIPTION:Pohár Northern Ireland\nŠtadión: The R Kings Competitions St
+ adium\, St John's Close
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20241026-portstewart-dromara-village-nl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241026
+DTEND;VALUE=DATE:20241027
+SUMMARY:Portstewart 2-1 Dromara Village (NL)
+DESCRIPTION:Pohár Northern Ireland
+LOCATION:The R Kings Competitions Stadium\, St John's Close
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20241123-portstewart-belfast-celtic-nl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241123
+DTEND;VALUE=DATE:20241124
+SUMMARY:PORTSTEWART | Pohár Northern Ireland | Štvrté kolo | 🏟️ | B
+ elfast Celtic (NL) 🇬🇧
+DESCRIPTION:Pohár Northern Ireland\nŠtadión: The R Kings Competitions St
+ adium\, St John's Close
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20241123-portstewart-belfast-celtic-nl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241123
+DTEND;VALUE=DATE:20241124
+SUMMARY:Portstewart 0-1 Belfast Celtic (NL)
+DESCRIPTION:Pohár Northern Ireland
+LOCATION:The R Kings Competitions Stadium\, St John's Close
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250809-portstewart-newtowne-nl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250809
+DTEND;VALUE=DATE:20250810
+SUMMARY:PORTSTEWART | Pohár Northern Ireland | Prvé kolo | 🏟️ | Newt
+ owne (NL) 🇬🇧
+DESCRIPTION:Pohár Northern Ireland\nŠtadión: The R Kings Competitions St
+ adium\, St John's Close
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250809-portstewart-newtowne-nl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250809
+DTEND;VALUE=DATE:20250810
+SUMMARY:Portstewart 1-2 Newtowne (NL)
+DESCRIPTION:Pohár Northern Ireland\nPo predĺžení.
+LOCATION:The R Kings Competitions Stadium\, St John's Close
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260912-st-mary-s-newtownabbey-portstewart-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:PORTSTEWART | Pohár Northern Ireland | Druhé kolo | ✈️ | St M
+ ary's Newtownabbey 🇬🇧
+DESCRIPTION:Pohár Northern Ireland\nŠtadión: Windsor Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260912-st-mary-s-newtownabbey-portstewart@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:St Mary's Newtownabbey 0-4 Portstewart
+DESCRIPTION:Pohár Northern Ireland
+LOCATION:Windsor Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20261024-seapatrick-portstewart-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:PORTSTEWART | Pohár Northern Ireland | Tretie kolo | ✈️ | Seap
+ atrick 🇬🇧
+DESCRIPTION:Pohár Northern Ireland\nŠtadión: Havelock ParkSeapatrick\, C
+ ounty Down
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20261024-seapatrick-portstewart@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:Seapatrick 1-4 Portstewart
+DESCRIPTION:Pohár Northern Ireland
+LOCATION:Havelock ParkSeapatrick\, County Down
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20261121-portstewart-aquinas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:PORTSTEWART | Pohár Northern Ireland | Štvrté kolo | 🏟️ | A
+ quinas 🇬🇧
+DESCRIPTION:Pohár Northern Ireland\nŠtadión: The R Kings Competitions St
+ adium\, St John's Close
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20261121-portstewart-aquinas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Portstewart 2-3 Aquinas
+DESCRIPTION:Pohár Northern Ireland
+LOCATION:The R Kings Competitions Stadium\, St John's Close
+END:VEVENT
+END:VCALENDAR

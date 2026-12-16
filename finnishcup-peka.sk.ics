@@ -7,8 +7,62 @@ X-WR-CALNAME:PeKa · Pohár Fínsko
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:finnishcup-20160129-peka-peltirumpu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160129
+DTEND;VALUE=DATE:20160130
+SUMMARY:PEKA | Pohár Fínsko | Druhé kolo | 🏟️ | Peltirumpu 🇫🇮
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Pohár Fínsko\nŠtadión: 
+ Kotka urheiluhalli TN\, Kotka
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160129-peka-peltirumpu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160129T170000Z
+DTEND:20160129T184500Z
+SUMMARY:PeKa 3-2 Peltirumpu
+DESCRIPTION:Pohár Fínsko
+LOCATION:Kotka urheiluhalli TN\, Kotka
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160221-kuopion-elo-peka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160221
+DTEND;VALUE=DATE:20160222
+SUMMARY:PEKA | Pohár Fínsko | Tretie kolo | ✈️ | Kuopion Elo 🇫🇮
+DESCRIPTION:Začiatok: 17:30 (Europe/Madrid) · Pohár Fínsko\nŠtadión: 
+ Kuopion kuplahalli\, Kuopio
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160221-kuopion-elo-peka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160221T163000Z
+DTEND:20160221T181500Z
+SUMMARY:Kuopion Elo 0-3 PeKa
+DESCRIPTION:Pohár Fínsko
+LOCATION:Kuopion kuplahalli\, Kuopio
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160311-jippo-peka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160311
+DTEND;VALUE=DATE:20160312
+SUMMARY:PEKA | Pohár Fínsko | Štvrté kolo | ✈️ | JIPPO 🇫🇮
+DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Pohár Fínsko\nŠtadión: 
+ Joensuu Arena\, Joensuu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160311-jippo-peka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160311T180000Z
+DTEND:20160311T194500Z
+SUMMARY:JIPPO 3-1 PeKa
+DESCRIPTION:Pohár Fínsko
+LOCATION:Joensuu Arena\, Joensuu
+END:VEVENT
+BEGIN:VEVENT
 UID:finnishcup-20260308-peka-fc-lahti-69-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260308
 DTEND;VALUE=DATE:20260309
 SUMMARY:PEKA | Pohár Fínsko | Group 6 (Lahti\, Kymenlaakso\, South Kareli
@@ -18,7 +72,7 @@ DESCRIPTION:Začiatok: 13:00 (Europe/Madrid) · Pohár Fínsko\nŠtadión:
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260308-peka-fc-lahti-69@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260308T120000Z
 DTEND:20260308T134500Z
 SUMMARY:PeKa 2-1 FC Lahti/69
@@ -27,7 +81,7 @@ LOCATION:Arto Tolsa Areena\, Kotka
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260326-if-gnistan-m35-35-peka-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260326
 DTEND;VALUE=DATE:20260327
 SUMMARY:PEKA | Pohár Fínsko | 2. kolo - Grup 1 | ✈️ | IF Gnistan/M35 
@@ -37,7 +91,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Pohár Fínsko\nŠtadión:
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260326-if-gnistan-m35-35-peka@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260326T180000Z
 DTEND:20260326T194500Z
 SUMMARY:IF Gnistan/M35 (+35) 5-0 PeKa

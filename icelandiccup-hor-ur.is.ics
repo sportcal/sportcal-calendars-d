@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hörður · Bikar Ísland
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20150502-hor-ur-kfg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150502
+DTEND;VALUE=DATE:20150503
+SUMMARY:HÖRÐUR | Bikar Ísland | Fyrsta umferð | 🏟️ | KFG 🇮🇸
+DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Bikar Ísland\nLeikvangu
+ r: Víkin\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150502-hor-ur-kfg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150502T170000Z
+DTEND:20150502T184500Z
+SUMMARY:Hörður 0-5 KFG
+DESCRIPTION:Bikar Ísland
+LOCATION:Víkin\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160430-kria-hor-ur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160430
+DTEND;VALUE=DATE:20160501
+SUMMARY:HÖRÐUR | Bikar Ísland | Fyrsta umferð | ✈️ | Kría 🇮🇸
+DESCRIPTION:Upphaf leiks: 16:30 (Europe/Madrid) · Bikar Ísland\nLeikvangu
+ r: Vivaldivöllurinn\, Seltjarnarnes
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160430-kria-hor-ur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160430T143000Z
+DTEND:20160430T161500Z
+SUMMARY:Kría 2-0 Hörður
+DESCRIPTION:Bikar Ísland
+LOCATION:Vivaldivöllurinn\, Seltjarnarnes
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250329-vi-ir-hor-ur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250329
+DTEND;VALUE=DATE:20250330
+SUMMARY:HÖRÐUR | Bikar Ísland | Fyrsta umferð | ✈️ | Víðir 🇮
+ 🇸
+DESCRIPTION:Bikar Ísland
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250329-vi-ir-hor-ur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250329
+DTEND;VALUE=DATE:20250330
+SUMMARY:Víðir 2-0 Hörður
+DESCRIPTION:Bikar Ísland
+END:VEVENT
+END:VCALENDAR

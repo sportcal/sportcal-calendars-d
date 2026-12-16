@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chelsea · UEFA superkarikas
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:uefasupercup-20120831-chelsea-atletico-madrid-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120831
+DTEND;VALUE=DATE:20120901
+SUMMARY:CHELSEA | UEFA superkarikas | Finaal | 🏟️ | Atlético de Madri
+ d 🇪🇸
+DESCRIPTION:Mängu algus: 20:45 (Europe/Madrid) · UEFA superkarikas\nStaad
+ ion: Stade Louis II\, Monaco
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20120831-chelsea-atletico-madrid@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120831T184500Z
+DTEND:20120831T203000Z
+SUMMARY:Chelsea 1-4 Atlético de Madrid
+DESCRIPTION:UEFA superkarikas
+LOCATION:Stade Louis II\, Monaco
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20130830-bayern-munich-chelsea-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130830
+DTEND;VALUE=DATE:20130831
+SUMMARY:CHELSEA | UEFA superkarikas | Finaal | ✈️ | Bayern Munich 🇩
+ 🇪
+DESCRIPTION:Mängu algus: 20:45 (Europe/Madrid) · UEFA superkarikas\nStaad
+ ion: Eden Arena\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20130830-bayern-munich-chelsea@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130830T184500Z
+DTEND:20130830T203000Z
+SUMMARY:Bayern Munich 2-2 Chelsea
+DESCRIPTION:UEFA superkarikas\nBayern Munich won 5–4 on penalties.
+LOCATION:Eden Arena\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20190814-liverpool-chelsea-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190814
+DTEND;VALUE=DATE:20190815
+SUMMARY:CHELSEA | UEFA superkarikas | Finaal | ✈️ | Liverpool 🇬🇧
+DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · UEFA superkarikas\nStaad
+ ion: Vodafone Park\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20190814-liverpool-chelsea@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190814T190000Z
+DTEND:20190814T204500Z
+SUMMARY:Liverpool 2-2 Chelsea
+DESCRIPTION:UEFA superkarikas\nLiverpool won 5–4 on penalties.
+LOCATION:Vodafone Park\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20210811-chelsea-villarreal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210811
+DTEND;VALUE=DATE:20210812
+SUMMARY:CHELSEA | UEFA superkarikas | Finaal | 🏟️ | Villarreal 🇪
+ 🇸
+DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · UEFA superkarikas\nStaad
+ ion: Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20210811-chelsea-villarreal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210811T190000Z
+DTEND:20210811T204500Z
+SUMMARY:Chelsea 1-1 Villarreal
+DESCRIPTION:UEFA superkarikas\nChelsea won 6–5 on penalties.
+LOCATION:Windsor Park\, Belfast
+END:VEVENT
+END:VCALENDAR

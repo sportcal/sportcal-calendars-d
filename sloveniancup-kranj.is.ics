@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kranj · Slóveníubikarinn
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20140820-odranci-kranj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140820
+DTEND;VALUE=DATE:20140821
+SUMMARY:KRANJ | Slóveníubikarinn | Fyrsta umferð | ✈️ | Odranci 🇸
+ 🇮
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Slóveníubikarinn\nLeik
+ vangur: ŠRC Odranci\, Odranci
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20140820-odranci-kranj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140820T140000Z
+DTEND:20140820T154500Z
+SUMMARY:Odranci 0-4 Kranj
+DESCRIPTION:Slóveníubikarinn
+LOCATION:ŠRC Odranci\, Odranci
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20140916-kranj-celje-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140916
+DTEND;VALUE=DATE:20140917
+SUMMARY:KRANJ | Slóveníubikarinn | 16-liða úrslit | 🏟️ | Celje 
+ 🇸🇮
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Slóveníubikarinn\nLeik
+ vangur: Stanko Mlakar\, Kranj
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20140916-kranj-celje@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140916T140000Z
+DTEND:20140916T154500Z
+SUMMARY:Kranj 1-2 Celje
+DESCRIPTION:Slóveníubikarinn
+LOCATION:Stanko Mlakar\, Kranj
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20180815-korotan-prevalje-kranj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180815
+DTEND;VALUE=DATE:20180816
+SUMMARY:KRANJ | Slóveníubikarinn | Fyrsta umferð | ✈️ | Korotan Prev
+ alje 🇸🇮
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Slóveníubikarinn\nLeik
+ vangur: Športni park Ugasle peči\, Prevalje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20180815-korotan-prevalje-kranj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180815T160000Z
+DTEND:20180815T174500Z
+SUMMARY:Korotan Prevalje 5-1 Kranj
+DESCRIPTION:Slóveníubikarinn
+LOCATION:Športni park Ugasle peči\, Prevalje
+END:VEVENT
+END:VCALENDAR

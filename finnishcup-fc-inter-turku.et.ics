@@ -1,0 +1,249 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Inter Turku · Soome karikas
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20110408-fc-inter-turku-fc-haka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110408
+DTEND;VALUE=DATE:20110409
+SUMMARY:INTER TURKU | Soome karikas | 6. ring | 🏟️ | FC Haka 🇫🇮
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Soome karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20110408-fc-inter-turku-fc-haka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110408T150000Z
+DTEND:20110408T164500Z
+SUMMARY:FC Inter Turku 0-0 FC Haka
+DESCRIPTION:Soome karikas\nFC Haka won 4–2 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130325-vakp-fc-inter-turku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130325
+DTEND;VALUE=DATE:20130326
+SUMMARY:INTER TURKU | Soome karikas | 4. ring | ✈️ | VaKP 🇫🇮
+DESCRIPTION:Mängu algus: 18:30 (Europe/Madrid) · Soome karikas\nStaadion:
+  Sahara\, Valkeakoski
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130325-vakp-fc-inter-turku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130325T173000Z
+DTEND:20130325T191500Z
+SUMMARY:VaKP 0-9 FC Inter Turku
+DESCRIPTION:Soome karikas
+LOCATION:Sahara\, Valkeakoski
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130406-rops-fc-inter-turku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130406
+DTEND;VALUE=DATE:20130407
+SUMMARY:INTER TURKU | Soome karikas | 5. ring | ✈️ | RoPS 🇫🇮
+DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  Rovaniemen keskuskenttä\, Rovaniemi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130406-rops-fc-inter-turku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130406T120000Z
+DTEND:20130406T134500Z
+SUMMARY:RoPS 2-2 FC Inter Turku
+DESCRIPTION:Soome karikas\nRoPS won 5–3 on penalties.
+LOCATION:Rovaniemen keskuskenttä\, Rovaniemi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170127-fc-inter-turku-ekenas-if-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170127
+DTEND;VALUE=DATE:20170128
+SUMMARY:INTER TURKU | Soome karikas | Grupifaas - D-grupp | 🏟️ | Eken
+ äs IF 🇫🇮
+DESCRIPTION:Mängu algus: 13:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  Javenture-Areena\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170127-fc-inter-turku-ekenas-if@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170127T120000Z
+DTEND:20170127T134500Z
+SUMMARY:FC Inter Turku 5-0 Ekenäs IF
+DESCRIPTION:Soome karikas
+LOCATION:Javenture-Areena\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170204-fc-legirus-inter-fc-inter-turku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170204
+DTEND;VALUE=DATE:20170205
+SUMMARY:INTER TURKU | Soome karikas | Grupifaas - D-grupp | ✈️ | FC Leg
+ irus Inter 🇫🇮
+DESCRIPTION:Mängu algus: 11:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  Kalmuuri TN\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170204-fc-legirus-inter-fc-inter-turku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170204T100000Z
+DTEND:20170204T114500Z
+SUMMARY:FC Legirus Inter 0-1 FC Inter Turku
+DESCRIPTION:Soome karikas
+LOCATION:Kalmuuri TN\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170210-fc-inter-turku-tps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170210
+DTEND;VALUE=DATE:20170211
+SUMMARY:INTER TURKU | Soome karikas | Grupifaas - D-grupp | 🏟️ | TPS 
+ 🇫🇮
+DESCRIPTION:Mängu algus: 13:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  Javenture-Areena\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170210-fc-inter-turku-tps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170210T120000Z
+DTEND:20170210T134500Z
+SUMMARY:FC Inter Turku 2-2 TPS
+DESCRIPTION:Soome karikas
+LOCATION:Javenture-Areena\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170218-fc-inter-turku-p-iirot-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170218
+DTEND;VALUE=DATE:20170219
+SUMMARY:INTER TURKU | Soome karikas | Grupifaas - D-grupp | 🏟️ | P-Iir
+ ot 🇫🇮
+DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  Javenture-Areena\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170218-fc-inter-turku-p-iirot@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170218T130000Z
+DTEND:20170218T144500Z
+SUMMARY:FC Inter Turku 5-0 P-Iirot
+DESCRIPTION:Soome karikas
+LOCATION:Javenture-Areena\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170301-ifk-mariehamn-fc-inter-turku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170301
+DTEND;VALUE=DATE:20170302
+SUMMARY:INTER TURKU | Soome karikas | Grupifaas - D-grupp | ✈️ | IFK Ma
+ riehamn 🇫🇮
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  Eckeröhallen\, Eckerö
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170301-ifk-mariehamn-fc-inter-turku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170301T170000Z
+DTEND:20170301T184500Z
+SUMMARY:IFK Mariehamn 1-0 FC Inter Turku
+DESCRIPTION:Soome karikas
+LOCATION:Eckeröhallen\, Eckerö
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170311-fc-inter-turku-vps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170311
+DTEND;VALUE=DATE:20170312
+SUMMARY:INTER TURKU | Soome karikas | Play-offs for Quarterfinals | 🏟️
+  | VPS 🇫🇮
+DESCRIPTION:Mängu algus: 11:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  Kupittaa 5 KHT\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170311-fc-inter-turku-vps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170311T100000Z
+DTEND:20170311T114500Z
+SUMMARY:FC Inter Turku 2-0 VPS
+DESCRIPTION:Soome karikas
+LOCATION:Kupittaa 5 KHT\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170318-sjk-fc-inter-turku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170318
+DTEND;VALUE=DATE:20170319
+SUMMARY:INTER TURKU | Soome karikas | Veerandfinaalid | ✈️ | SJK 🇫
+ 🇮
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  OmaSp Stadion\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170318-sjk-fc-inter-turku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170318T140000Z
+DTEND:20170318T154500Z
+SUMMARY:SJK 3-2 FC Inter Turku
+DESCRIPTION:Soome karikas
+LOCATION:OmaSp Stadion\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220628-fc-inter-turku-hjk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220628
+DTEND;VALUE=DATE:20220629
+SUMMARY:INTER TURKU | Soome karikas | Veerandfinaalid | 🏟️ | HJK 🇫
+ 🇮
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  Veritas Stadion\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220628-fc-inter-turku-hjk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220628T150000Z
+DTEND:20220628T164500Z
+SUMMARY:FC Inter Turku 0-0 HJK
+DESCRIPTION:Soome karikas\nInter Turku won 5–4 on penalties.
+LOCATION:Veritas Stadion\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220830-hifk-fc-inter-turku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220830
+DTEND;VALUE=DATE:20220831
+SUMMARY:INTER TURKU | Soome karikas | Poolfinaalid | ✈️ | HIFK 🇫🇮
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  Bolt Arena\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220830-hifk-fc-inter-turku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220830T150000Z
+DTEND:20220830T164500Z
+SUMMARY:HIFK 2-3 FC Inter Turku
+DESCRIPTION:Soome karikas
+LOCATION:Bolt Arena\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220917-kups-fc-inter-turku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220917
+DTEND;VALUE=DATE:20220918
+SUMMARY:INTER TURKU | Soome karikas | Finaal | ✈️ | KuPS 🇫🇮
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  Helsinki Olympic Stadium\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220917-kups-fc-inter-turku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220917T130000Z
+DTEND:20220917T144500Z
+SUMMARY:KuPS 1-0 FC Inter Turku
+DESCRIPTION:Soome karikas
+LOCATION:Helsinki Olympic Stadium\, Helsinki
+END:VEVENT
+END:VCALENDAR

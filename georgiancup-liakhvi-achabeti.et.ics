@@ -7,8 +7,82 @@ X-WR-CALNAME:Liakhvi Achabeti · Gruusia karikas
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:georgiancup-20150817-liakhvi-achabeti-locomotive-tbilisi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150817
+DTEND;VALUE=DATE:20150818
+SUMMARY:LIAKHVI ACHABETI | Gruusia karikas | First legs | 🏟️ | Locomot
+ ive Tbilisi 🇬🇪
+DESCRIPTION:Gruusia karikas\nStaadion: Tengiz Burjanadze Stadium\, Gori
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20150817-liakhvi-achabeti-locomotive-tbilisi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150817
+DTEND;VALUE=DATE:20150818
+SUMMARY:Liakhvi Achabeti 1-0 Locomotive Tbilisi
+DESCRIPTION:Gruusia karikas
+LOCATION:Tengiz Burjanadze Stadium\, Gori
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20150826-locomotive-tbilisi-liakhvi-achabeti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150826
+DTEND;VALUE=DATE:20150827
+SUMMARY:LIAKHVI ACHABETI | Gruusia karikas | Second legs | ✈️ | Locomot
+ ive Tbilisi 🇬🇪
+DESCRIPTION:Gruusia karikas\nStaadion: Saguramos sapekhburto kompleksi\, Sa
+ guramo
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20150826-locomotive-tbilisi-liakhvi-achabeti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150826
+DTEND;VALUE=DATE:20150827
+SUMMARY:Locomotive Tbilisi 0-2 Liakhvi Achabeti
+DESCRIPTION:Gruusia karikas
+LOCATION:Saguramos sapekhburto kompleksi\, Saguramo
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20150916-fc-samtredia-liakhvi-achabeti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150916
+DTEND;VALUE=DATE:20150917
+SUMMARY:LIAKHVI ACHABETI | Gruusia karikas | First legs | ✈️ | FC Samtr
+ edia 🇬🇪
+DESCRIPTION:Gruusia karikas\nStaadion: Erosi Manjgaladze Stadium\, Samtredi
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20150916-fc-samtredia-liakhvi-achabeti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150916
+DTEND;VALUE=DATE:20150917
+SUMMARY:FC Samtredia 3-0 Liakhvi Achabeti
+DESCRIPTION:Gruusia karikas
+LOCATION:Erosi Manjgaladze Stadium\, Samtredia
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20151027-liakhvi-achabeti-fc-samtredia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151027
+DTEND;VALUE=DATE:20151028
+SUMMARY:LIAKHVI ACHABETI | Gruusia karikas | Second legs | 🏟️ | FC Sam
+ tredia 🇬🇪
+DESCRIPTION:Gruusia karikas\nStaadion: Tengiz Burjanadze Stadium\, Gori
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20151027-liakhvi-achabeti-fc-samtredia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151027
+DTEND;VALUE=DATE:20151028
+SUMMARY:Liakhvi Achabeti 1-4 FC Samtredia
+DESCRIPTION:Gruusia karikas
+LOCATION:Tengiz Burjanadze Stadium\, Gori
+END:VEVENT
+BEGIN:VEVENT
 UID:georgiancup-20260416-liakhvi-achabeti-zooveti-dia@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260416
 DTEND;VALUE=DATE:20260417
 SUMMARY:LIAKHVI ACHABETI | Gruusia karikas | Eelring | 🏟️ | Zooveti 
@@ -17,7 +91,7 @@ DESCRIPTION:Gruusia karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260416-liakhvi-achabeti-zooveti@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260416
 DTEND;VALUE=DATE:20260417
 SUMMARY:Liakhvi Achabeti 1-3 Zooveti

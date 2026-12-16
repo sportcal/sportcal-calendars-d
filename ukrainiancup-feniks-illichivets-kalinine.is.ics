@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feniks-Illichivets Kalinine · Úkraínubikarinn
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ukrainiancup-20100922-stal-dniprodzerzhynsk-feniks-illichivets-kalinine
+ -dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:FENIKS-ILLICHIVETS KALININE | Úkraínubikarinn | 32-liða úrslit 
+ | ✈️ | Stal Dniprodzerzhynsk 🇺🇦
+DESCRIPTION:Úkraínubikarinn\nLeikvangur: Metalurh\, Dniprodzerzhynsk\, Dn
+ ipropetrovsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20100922-stal-dniprodzerzhynsk-feniks-illichivets-kalinine
+ @sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:Stal Dniprodzerzhynsk 1-1 Feniks-Illichivets Kalinine
+DESCRIPTION:Úkraínubikarinn\nFeniks-Illichivets Kalinine won 6–5 on pen
+ alties.
+LOCATION:Metalurh\, Dniprodzerzhynsk\, Dnipropetrovsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20101027-feniks-illichivets-kalinine-metalurh-zaporizhya-d
+ ia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:FENIKS-ILLICHIVETS KALININE | Úkraínubikarinn | 16-liða úrslit 
+ | 🏟️ | Metalurh Zaporizhya 🇺🇦
+DESCRIPTION:Úkraínubikarinn\nLeikvangur: Yunist\, Kalinine\, AR Crimea
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20101027-feniks-illichivets-kalinine-metalurh-zaporizhya@s
+ portcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:Feniks-Illichivets Kalinine 1-2 Metalurh Zaporizhya
+DESCRIPTION:Úkraínubikarinn
+LOCATION:Yunist\, Kalinine\, AR Crimea
+END:VEVENT
+END:VCALENDAR

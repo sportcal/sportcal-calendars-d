@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sport & Leisure Swifts · Купа Northern Ireland
+X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
+  CC0 compilation)
+BEGIN:VEVENT
+UID:nileaguecup-20130813-limavady-united-sport-leisure-swifts-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130813
+DTEND;VALUE=DATE:20130814
+SUMMARY:SPORT & LEISURE SWIFTS | Купа Northern Ireland | Първи к
+ ръг | ✈️ | Limavady United 🇬🇧
+DESCRIPTION:Купа Northern Ireland\nСтадион: The Showgrounds\, Li
+ mavady County Londonderry
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20130813-limavady-united-sport-leisure-swifts@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130813
+DTEND;VALUE=DATE:20130814
+SUMMARY:Limavady United 1-1 Sport & Leisure Swifts
+DESCRIPTION:Купа Northern Ireland
+LOCATION:The Showgrounds\, Limavady County Londonderry
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20130826-portadown-sport-leisure-swifts-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130826
+DTEND;VALUE=DATE:20130827
+SUMMARY:SPORT & LEISURE SWIFTS | Купа Northern Ireland | Втори к
+ ръг | ✈️ | Portadown 🇬🇧
+DESCRIPTION:Купа Northern Ireland\nСтадион: Shamrock Park\, Port
+ adown
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20130826-portadown-sport-leisure-swifts@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130826
+DTEND;VALUE=DATE:20130827
+SUMMARY:Portadown 4-0 Sport & Leisure Swifts
+DESCRIPTION:Купа Northern Ireland
+LOCATION:Shamrock Park\, Portadown
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20140812-moyola-park-sport-leisure-swifts-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140812
+DTEND;VALUE=DATE:20140813
+SUMMARY:SPORT & LEISURE SWIFTS | Купа Northern Ireland | Първи к
+ ръг | ✈️ | Moyola Park 🇬🇧
+DESCRIPTION:Купа Northern Ireland\nСтадион: Mill Meadow
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20140812-moyola-park-sport-leisure-swifts@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140812
+DTEND;VALUE=DATE:20140813
+SUMMARY:Moyola Park 1-1 Sport & Leisure Swifts
+DESCRIPTION:Купа Northern Ireland
+LOCATION:Mill Meadow
+END:VEVENT
+END:VCALENDAR

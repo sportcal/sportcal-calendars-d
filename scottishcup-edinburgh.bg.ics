@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Edinburgh · Купа на Шотландия
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scottishcup-20221126-drumchapel-united-edinburgh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221126
+DTEND;VALUE=DATE:20221127
+SUMMARY:EDINBURGH | Купа на Шотландия | Трети кръг 
+ | ✈️ | Drumchapel United 🇬🇧
+DESCRIPTION:Начало: 14:30 (Europe/Madrid) · Купа на Шотла
+ ндия\nСтадион: Lochburn Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20221126-drumchapel-united-edinburgh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221126T133000Z
+DTEND:20221126T151500Z
+SUMMARY:Drumchapel United 1-0 Edinburgh
+DESCRIPTION:Купа на Шотландия
+LOCATION:Lochburn Park\, Glasgow
+END:VEVENT
+END:VCALENDAR

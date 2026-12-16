@@ -3,101 +3,175 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Al Hilal · Klubu Pasaules kauss
+X-WR-CALNAME:Al-Hilal · Klubu Pasaules kauss
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:clubworldcup-20250618-real-madrid-al-hilal-dia@sportcal
-DTSTAMP:20261211T112023Z
-DTSTART;VALUE=DATE:20250618
-DTEND;VALUE=DATE:20250619
-SUMMARY:AL HILAL | Klubu Pasaules kauss | H grupa | ✈️ | Real Madrid 
+UID:clubworldcup-20191214-al-hilal-esperance-de-tunis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191214
+DTEND;VALUE=DATE:20191215
+SUMMARY:AL-HILAL | Klubu Pasaules kauss | Otrā kārta | 🏟️ | Espéran
+ ce de Tunis
+DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · FIFA Klubu Pasaules k
+ auss\nStadions: Jassim bin Hamad Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20191214-al-hilal-esperance-de-tunis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191214T140000Z
+DTEND:20191214T154500Z
+SUMMARY:Al-Hilal 1-0 Espérance de Tunis
+DESCRIPTION:FIFA Klubu Pasaules kauss
+LOCATION:Jassim bin Hamad Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20191217-flamengo-al-hilal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191217
+DTEND;VALUE=DATE:20191218
+SUMMARY:AL-HILAL | Klubu Pasaules kauss | Pusfināli | ✈️ | Flamengo
+DESCRIPTION:Spēles sākums: 18:30 (Europe/Madrid) · FIFA Klubu Pasaules k
+ auss\nStadions: Khalifa International Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20191217-flamengo-al-hilal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191217T173000Z
+DTEND:20191217T191500Z
+SUMMARY:Flamengo 3-1 Al-Hilal
+DESCRIPTION:FIFA Klubu Pasaules kauss
+LOCATION:Khalifa International Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20191221-monterrey-al-hilal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191221
+DTEND;VALUE=DATE:20191222
+SUMMARY:AL-HILAL | Klubu Pasaules kauss | Match for third place | ✈️ | 
+ Monterrey
+DESCRIPTION:Spēles sākums: 15:30 (Europe/Madrid) · FIFA Klubu Pasaules k
+ auss\nStadions: Khalifa International Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20191221-monterrey-al-hilal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191221T143000Z
+DTEND:20191221T161500Z
+SUMMARY:Monterrey 2-2 Al-Hilal
+DESCRIPTION:FIFA Klubu Pasaules kauss\nMonterrey won 4–3 on penalties.
+LOCATION:Khalifa International Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20220206-al-hilal-al-jazira-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220206
+DTEND;VALUE=DATE:20220207
+SUMMARY:AL-HILAL | Klubu Pasaules kauss | Otrā kārta | 🏟️ | Al-Jazir
+ a
+DESCRIPTION:Spēles sākums: 17:30 (Europe/Madrid) · FIFA Klubu Pasaules k
+ auss\nStadions: Mohammed bin Zayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20220206-al-hilal-al-jazira@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220206T163000Z
+DTEND:20220206T181500Z
+SUMMARY:Al-Hilal 6-1 Al-Jazira
+DESCRIPTION:FIFA Klubu Pasaules kauss
+LOCATION:Mohammed bin Zayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20220209-al-hilal-chelsea-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220209
+DTEND;VALUE=DATE:20220210
+SUMMARY:AL-HILAL | Klubu Pasaules kauss | Pusfināli | 🏟️ | Chelsea
+DESCRIPTION:Spēles sākums: 17:30 (Europe/Madrid) · FIFA Klubu Pasaules k
+ auss\nStadions: Mohammed bin Zayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20220209-al-hilal-chelsea@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220209T163000Z
+DTEND:20220209T181500Z
+SUMMARY:Al-Hilal 0-1 Chelsea
+DESCRIPTION:FIFA Klubu Pasaules kauss
+LOCATION:Mohammed bin Zayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20220212-al-hilal-al-ahly-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220212
+DTEND;VALUE=DATE:20220213
+SUMMARY:AL-HILAL | Klubu Pasaules kauss | Match for third place | 🏟️ |
+  Al Ahly
+DESCRIPTION:Spēles sākums: 14:00 (Europe/Madrid) · FIFA Klubu Pasaules k
+ auss\nStadions: Al Nahyan Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20220212-al-hilal-al-ahly@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220212T130000Z
+DTEND:20220212T144500Z
+SUMMARY:Al-Hilal 0-4 Al Ahly
+DESCRIPTION:FIFA Klubu Pasaules kauss
+LOCATION:Al Nahyan Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20230204-wydad-casablanca-al-hilal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230204
+DTEND;VALUE=DATE:20230205
+SUMMARY:AL-HILAL | Klubu Pasaules kauss | Otrā kārta | ✈️ | Wydad Cas
+ ablanca
+DESCRIPTION:Spēles sākums: 15:30 (Europe/Madrid) · FIFA Klubu Pasaules k
+ auss\nStadions: Prince Moulay Abdellah Stadium\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20230204-wydad-casablanca-al-hilal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230204T143000Z
+DTEND:20230204T161500Z
+SUMMARY:Wydad Casablanca 1-1 Al-Hilal
+DESCRIPTION:FIFA Klubu Pasaules kauss\nAl-Hilal won 5–3 on penalties.
+LOCATION:Prince Moulay Abdellah Stadium\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20230207-flamengo-al-hilal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230207
+DTEND;VALUE=DATE:20230208
+SUMMARY:AL-HILAL | Klubu Pasaules kauss | Pusfināli | ✈️ | Flamengo
+DESCRIPTION:Spēles sākums: 20:00 (Europe/Madrid) · FIFA Klubu Pasaules k
+ auss\nStadions: Ibn Batouta Stadium\, Tangier
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20230207-flamengo-al-hilal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230207T190000Z
+DTEND:20230207T204500Z
+SUMMARY:Flamengo 2-3 Al-Hilal
+DESCRIPTION:FIFA Klubu Pasaules kauss
+LOCATION:Ibn Batouta Stadium\, Tangier
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20230211-real-madrid-al-hilal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230211
+DTEND;VALUE=DATE:20230212
+SUMMARY:AL-HILAL | Klubu Pasaules kauss | Fināls | ✈️ | Real Madrid 
  🇪🇸
-DESCRIPTION:Spēles sākums: 21:00 (Europe/Madrid) · FIFA Klubu Pasaules k
- auss\nStadions: Hard Rock Stadium\, Miami Gardens
+DESCRIPTION:Spēles sākums: 20:00 (Europe/Madrid) · FIFA Klubu Pasaules k
+ auss\nStadions: Prince Moulay Abdellah Stadium\, Rabat
 END:VEVENT
 BEGIN:VEVENT
-UID:clubworldcup-20250618-real-madrid-al-hilal@sportcal
-DTSTAMP:20261211T112023Z
-DTSTART:20250618T190000Z
-DTEND:20250618T204500Z
-SUMMARY:Real Madrid 1-1 Al Hilal
+UID:clubworldcup-20230211-real-madrid-al-hilal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230211T190000Z
+DTEND:20230211T204500Z
+SUMMARY:Real Madrid 5-3 Al-Hilal
 DESCRIPTION:FIFA Klubu Pasaules kauss
-LOCATION:Hard Rock Stadium\, Miami Gardens
-END:VEVENT
-BEGIN:VEVENT
-UID:clubworldcup-20250623-red-bull-salzburg-al-hilal-dia@sportcal
-DTSTAMP:20261211T112023Z
-DTSTART;VALUE=DATE:20250623
-DTEND;VALUE=DATE:20250624
-SUMMARY:AL HILAL | Klubu Pasaules kauss | H grupa | ✈️ | Red Bull Salzb
- urg
-DESCRIPTION:Spēles sākums: 00:00 (Europe/Madrid) · FIFA Klubu Pasaules k
- auss\nStadions: Audi Field\, Washington\, D.C.
-END:VEVENT
-BEGIN:VEVENT
-UID:clubworldcup-20250623-red-bull-salzburg-al-hilal@sportcal
-DTSTAMP:20261211T112023Z
-DTSTART:20250622T220000Z
-DTEND:20250622T234500Z
-SUMMARY:Red Bull Salzburg 0-0 Al Hilal
-DESCRIPTION:FIFA Klubu Pasaules kauss
-LOCATION:Audi Field\, Washington\, D.C.
-END:VEVENT
-BEGIN:VEVENT
-UID:clubworldcup-20250627-al-hilal-pachuca-dia@sportcal
-DTSTAMP:20261211T112023Z
-DTSTART;VALUE=DATE:20250627
-DTEND;VALUE=DATE:20250628
-SUMMARY:AL HILAL | Klubu Pasaules kauss | H grupa | 🏟️ | Pachuca
-DESCRIPTION:Spēles sākums: 03:00 (Europe/Madrid) · FIFA Klubu Pasaules k
- auss\nStadions: Geodis Park\, Nashville
-END:VEVENT
-BEGIN:VEVENT
-UID:clubworldcup-20250627-al-hilal-pachuca@sportcal
-DTSTAMP:20261211T112023Z
-DTSTART:20250627T010000Z
-DTEND:20250627T024500Z
-SUMMARY:Al Hilal 2-0 Pachuca
-DESCRIPTION:FIFA Klubu Pasaules kauss
-LOCATION:Geodis Park\, Nashville
-END:VEVENT
-BEGIN:VEVENT
-UID:clubworldcup-20250701-manchester-city-al-hilal-dia@sportcal
-DTSTAMP:20261211T112023Z
-DTSTART;VALUE=DATE:20250701
-DTEND;VALUE=DATE:20250702
-SUMMARY:AL HILAL | Klubu Pasaules kauss | Astotdaļfināls | ✈️ | Manch
- ester City 🇬🇧
-DESCRIPTION:Spēles sākums: 03:00 (Europe/Madrid) · FIFA Klubu Pasaules k
- auss\nStadions: Camping World Stadium\, Orlando
-END:VEVENT
-BEGIN:VEVENT
-UID:clubworldcup-20250701-manchester-city-al-hilal@sportcal
-DTSTAMP:20261211T112023Z
-DTSTART:20250701T010000Z
-DTEND:20250701T024500Z
-SUMMARY:Manchester City 3-4 Al Hilal
-DESCRIPTION:FIFA Klubu Pasaules kauss
-LOCATION:Camping World Stadium\, Orlando
-END:VEVENT
-BEGIN:VEVENT
-UID:clubworldcup-20250704-fluminense-al-hilal-dia@sportcal
-DTSTAMP:20261211T112023Z
-DTSTART;VALUE=DATE:20250704
-DTEND;VALUE=DATE:20250705
-SUMMARY:AL HILAL | Klubu Pasaules kauss | Ceturtdaļfināli | ✈️ | Flum
- inense
-DESCRIPTION:Spēles sākums: 21:00 (Europe/Madrid) · FIFA Klubu Pasaules k
- auss\nStadions: Camping World Stadium\, Orlando
-END:VEVENT
-BEGIN:VEVENT
-UID:clubworldcup-20250704-fluminense-al-hilal@sportcal
-DTSTAMP:20261211T112023Z
-DTSTART:20250704T190000Z
-DTEND:20250704T204500Z
-SUMMARY:Fluminense 2-1 Al Hilal
-DESCRIPTION:FIFA Klubu Pasaules kauss
-LOCATION:Camping World Stadium\, Orlando
+LOCATION:Prince Moulay Abdellah Stadium\, Rabat
 END:VEVENT
 END:VCALENDAR

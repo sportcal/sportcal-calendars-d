@@ -1,0 +1,712 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cowdenbeath · Totes les competicions
+X-WR-CALDESC:Totes les competicions: League Cup\, Scottish Cup.
+X-SPORTCAL-COMBINED:scotleaguecup,scottishcup
+BEGIN:VEVENT
+UID:scotleaguecup-20110730-cowdenbeath-stenhousemuir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110730
+DTEND;VALUE=DATE:20110731
+SUMMARY:COWDENBEATH | Līgas kauss | Pirmā kārta | 🏟️ | Stenhousemui
+ r 🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas Līgas kauss
+ \nStadions: Central Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110730-cowdenbeath-stenhousemuir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110730T140000Z
+DTEND:20110730T154500Z
+SUMMARY:Cowdenbeath 2-2 Stenhousemuir
+DESCRIPTION:Skotijas Līgas kauss\nStenhousemuir won 4–3 on penalties.
+LOCATION:Central Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111119-bo-ness-united-cowdenbeath-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111119
+DTEND;VALUE=DATE:20111120
+SUMMARY:COWDENBEATH | Skotijas kauss | Trešā kārta | ✈️ | Bo'ness Un
+ ited 🇬🇧
+DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Newtown Park\, Bo'ness
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111119-bo-ness-united-cowdenbeath@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111119T140000Z
+DTEND:20111119T154500Z
+SUMMARY:Bo'ness United 0-3 Cowdenbeath
+DESCRIPTION:Skotijas kauss
+LOCATION:Newtown Park\, Bo'ness
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120107-cowdenbeath-hibernian-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120107
+DTEND;VALUE=DATE:20120108
+SUMMARY:COWDENBEATH | Skotijas kauss | Ceturtā kārta | 🏟️ | Hibernia
+ n 🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120107-cowdenbeath-hibernian@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120107T150000Z
+DTEND:20120107T164500Z
+SUMMARY:Cowdenbeath 2-3 Hibernian
+DESCRIPTION:Skotijas kauss
+LOCATION:Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120804-montrose-cowdenbeath-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120804
+DTEND;VALUE=DATE:20120805
+SUMMARY:COWDENBEATH | Līgas kauss | Pirmā kārta | ✈️ | Montrose 🇬
+ 🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas Līgas kauss
+ \nStadions: Links Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120804-montrose-cowdenbeath@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120804T140000Z
+DTEND:20120804T154500Z
+SUMMARY:Montrose 2-1 Cowdenbeath
+DESCRIPTION:Skotijas Līgas kauss
+LOCATION:Links Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121103-cowdenbeath-vale-of-leithen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121103
+DTEND;VALUE=DATE:20121104
+SUMMARY:COWDENBEATH | Skotijas kauss | Trešā kārta | 🏟️ | Vale of L
+ eithen 🇬🇧
+DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121103-cowdenbeath-vale-of-leithen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121103T140000Z
+DTEND:20121103T154500Z
+SUMMARY:Cowdenbeath 8-1 Vale of Leithen
+DESCRIPTION:Skotijas kauss
+LOCATION:Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121217-cowdenbeath-st-johnstone-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121217
+DTEND;VALUE=DATE:20121218
+SUMMARY:COWDENBEATH | Skotijas kauss | Ceturtā kārta | 🏟️ | St Johns
+ tone 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121217-cowdenbeath-st-johnstone@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121217T194500Z
+DTEND:20121217T213000Z
+SUMMARY:Cowdenbeath 0-3 St Johnstone
+DESCRIPTION:Skotijas kauss
+LOCATION:Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130803-berwick-rangers-cowdenbeath-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130803
+DTEND;VALUE=DATE:20130804
+SUMMARY:COWDENBEATH | Līgas kauss | Pirmā kārta | ✈️ | Berwick Range
+ rs 🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas Līgas kauss
+ \nStadions: Shielfield Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130803-berwick-rangers-cowdenbeath@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130803T140000Z
+DTEND:20130803T154500Z
+SUMMARY:Berwick Rangers 0-5 Cowdenbeath
+DESCRIPTION:Skotijas Līgas kauss
+LOCATION:Shielfield Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130827-partick-thistle-cowdenbeath-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130827
+DTEND;VALUE=DATE:20130828
+SUMMARY:COWDENBEATH | Līgas kauss | Otrā kārta | ✈️ | Partick Thistl
+ e 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Skotijas Līgas kauss
+ \nStadions: Firhill Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130827-partick-thistle-cowdenbeath@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130827T184500Z
+DTEND:20130827T203000Z
+SUMMARY:Partick Thistle 3-1 Cowdenbeath
+DESCRIPTION:Skotijas Līgas kauss
+LOCATION:Firhill Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131102-dumbarton-cowdenbeath-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131102
+DTEND;VALUE=DATE:20131103
+SUMMARY:COWDENBEATH | Skotijas kauss | Trešā kārta | ✈️ | Dumbarton 
+ 🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: The Bet Butler Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131102-dumbarton-cowdenbeath@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131102T150000Z
+DTEND:20131102T164500Z
+SUMMARY:Dumbarton 2-1 Cowdenbeath
+DESCRIPTION:Skotijas kauss
+LOCATION:The Bet Butler Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140802-clyde-cowdenbeath-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140802
+DTEND;VALUE=DATE:20140803
+SUMMARY:COWDENBEATH | Līgas kauss | Pirmā kārta | ✈️ | Clyde 🇬
+ 🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas Līgas kauss
+ \nStadions: Broadwood Stadium\, Cumbernauld
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140802-clyde-cowdenbeath@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140802T140000Z
+DTEND:20140802T154500Z
+SUMMARY:Clyde 1-2 Cowdenbeath
+DESCRIPTION:Skotijas Līgas kauss
+LOCATION:Broadwood Stadium\, Cumbernauld
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140826-falkirk-cowdenbeath-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140826
+DTEND;VALUE=DATE:20140827
+SUMMARY:COWDENBEATH | Līgas kauss | Otrā kārta | ✈️ | Falkirk 🇬
+ 🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Skotijas Līgas kauss
+ \nStadions: Falkirk Stadium\, Falkirk
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140826-falkirk-cowdenbeath@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140826T184500Z
+DTEND:20140826T203000Z
+SUMMARY:Falkirk 0-0 Cowdenbeath
+DESCRIPTION:Skotijas Līgas kauss\nFalkirk won 4–3 on penalties.
+LOCATION:Falkirk Stadium\, Falkirk
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141101-forfar-athletic-cowdenbeath-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141101
+DTEND;VALUE=DATE:20141102
+SUMMARY:COWDENBEATH | Skotijas kauss | Trešā kārta | ✈️ | Forfar Ath
+ letic 🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Station Park\, Forfar
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141101-forfar-athletic-cowdenbeath@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141101T150000Z
+DTEND:20141101T164500Z
+SUMMARY:Forfar Athletic 1-3 Cowdenbeath
+DESCRIPTION:Skotijas kauss
+LOCATION:Station Park\, Forfar
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141129-falkirk-cowdenbeath-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141129
+DTEND;VALUE=DATE:20141130
+SUMMARY:COWDENBEATH | Skotijas kauss | Ceturtā kārta | ✈️ | Falkirk 
+ 🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Falkirk Stadium\, Falkirk
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141129-falkirk-cowdenbeath@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141129T150000Z
+DTEND:20141129T164500Z
+SUMMARY:Falkirk 1-0 Cowdenbeath
+DESCRIPTION:Skotijas kauss
+LOCATION:Falkirk Stadium\, Falkirk
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150801-dunfermline-athletic-cowdenbeath-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150801
+DTEND;VALUE=DATE:20150802
+SUMMARY:COWDENBEATH | Līgas kauss | Pirmā kārta | ✈️ | Dunfermline A
+ thletic 🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas Līgas kauss
+ \nStadions: East End Park\, Dunfermline
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150801-dunfermline-athletic-cowdenbeath@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150801T140000Z
+DTEND:20150801T154500Z
+SUMMARY:Dunfermline Athletic 5-1 Cowdenbeath
+DESCRIPTION:Skotijas Līgas kauss
+LOCATION:East End Park\, Dunfermline
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151128-cowdenbeath-arbroath-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151128
+DTEND;VALUE=DATE:20151129
+SUMMARY:COWDENBEATH | Skotijas kauss | Trešā kārta | 🏟️ | Arbroath 
+ 🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151128-cowdenbeath-arbroath@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151128T150000Z
+DTEND:20151128T164500Z
+SUMMARY:Cowdenbeath 1-1 Arbroath
+DESCRIPTION:Skotijas kauss
+LOCATION:Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151207-arbroath-cowdenbeath-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151207
+DTEND;VALUE=DATE:20151208
+SUMMARY:COWDENBEATH | Skotijas kauss | Replays | ✈️ | Arbroath 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Gayfield Park\, Arbroath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151207-arbroath-cowdenbeath@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151207T194500Z
+DTEND:20151207T213000Z
+SUMMARY:Arbroath 2-4 Cowdenbeath
+DESCRIPTION:Skotijas kauss
+LOCATION:Gayfield Park\, Arbroath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20160110-rangers-cowdenbeath-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160110
+DTEND;VALUE=DATE:20160111
+SUMMARY:COWDENBEATH | Skotijas kauss | Ceturtā kārta | ✈️ | Rangers 
+ 🇬🇧
+DESCRIPTION:Spēles sākums: 14:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20160110-rangers-cowdenbeath@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160110T130000Z
+DTEND:20160110T144500Z
+SUMMARY:Rangers 5-1 Cowdenbeath
+DESCRIPTION:Skotijas kauss
+LOCATION:Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161022-cowdenbeath-east-kilbride-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161022
+DTEND;VALUE=DATE:20161023
+SUMMARY:COWDENBEATH | Skotijas kauss | Otrā kārta | 🏟️ | East Kilbri
+ de 🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161022-cowdenbeath-east-kilbride@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161022T140000Z
+DTEND:20161022T154500Z
+SUMMARY:Cowdenbeath 0-1 East Kilbride
+DESCRIPTION:Skotijas kauss
+LOCATION:Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171014-cowdenbeath-east-kilbride-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171014
+DTEND;VALUE=DATE:20171015
+SUMMARY:COWDENBEATH | Skotijas kauss | Otrā kārta | 🏟️ | East Kilbri
+ de 🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171014-cowdenbeath-east-kilbride@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171014T140000Z
+DTEND:20171014T154500Z
+SUMMARY:Cowdenbeath 0-1 East Kilbride
+DESCRIPTION:Skotijas kauss
+LOCATION:Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181020-cowdenbeath-clyde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181020
+DTEND;VALUE=DATE:20181021
+SUMMARY:COWDENBEATH | Skotijas kauss | Otrā kārta | 🏟️ | Clyde 🇬
+ 🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181020-cowdenbeath-clyde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181020T140000Z
+DTEND:20181020T154500Z
+SUMMARY:Cowdenbeath 2-1 Clyde
+DESCRIPTION:Skotijas kauss
+LOCATION:Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181124-cowdenbeath-brora-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181124
+DTEND;VALUE=DATE:20181125
+SUMMARY:COWDENBEATH | Skotijas kauss | Trešā kārta | 🏟️ | Brora Ran
+ gers 🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181124-cowdenbeath-brora-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181124T150000Z
+DTEND:20181124T164500Z
+SUMMARY:Cowdenbeath 1-0 Brora Rangers
+DESCRIPTION:Skotijas kauss
+LOCATION:Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20190130-cowdenbeath-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190130
+DTEND;VALUE=DATE:20190131
+SUMMARY:COWDENBEATH | Skotijas kauss | Ceturtā kārta | 🏟️ | Rangers 
+ 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20190130-cowdenbeath-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190130T194500Z
+DTEND:20190130T213000Z
+SUMMARY:Cowdenbeath 1-3 Rangers
+DESCRIPTION:Skotijas kauss
+LOCATION:Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20191019-cowdenbeath-broxburn-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191019
+DTEND;VALUE=DATE:20191020
+SUMMARY:COWDENBEATH | Skotijas kauss | Otrā kārta | 🏟️ | Broxburn At
+ hletic 🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20191019-cowdenbeath-broxburn-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191019T140000Z
+DTEND:20191019T154500Z
+SUMMARY:Cowdenbeath 1-1 Broxburn Athletic
+DESCRIPTION:Skotijas kauss
+LOCATION:Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20191026-broxburn-athletic-cowdenbeath-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191026
+DTEND;VALUE=DATE:20191027
+SUMMARY:COWDENBEATH | Skotijas kauss | Replays | ✈️ | Broxburn Athletic
+  🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Albyn Park\, Broxburn
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20191026-broxburn-athletic-cowdenbeath@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191026T140000Z
+DTEND:20191026T154500Z
+SUMMARY:Broxburn Athletic 3-0 Cowdenbeath
+DESCRIPTION:Skotijas kauss
+LOCATION:Albyn Park\, Broxburn
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20201226-cowdenbeath-wick-academy-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201226
+DTEND;VALUE=DATE:20201227
+SUMMARY:COWDENBEATH | Skotijas kauss | Pirmā kārta | 🏟️ | Wick Acade
+ my 🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20201226-cowdenbeath-wick-academy@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201226T150000Z
+DTEND:20201226T164500Z
+SUMMARY:Cowdenbeath 2-0 Wick Academy
+DESCRIPTION:Skotijas kauss
+LOCATION:Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210323-partick-thistle-cowdenbeath-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210323
+DTEND;VALUE=DATE:20210324
+SUMMARY:COWDENBEATH | Skotijas kauss | Postponed ties | ✈️ | Partick Th
+ istle 🇬🇧
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Firhill Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210323-partick-thistle-cowdenbeath@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210323T194500Z
+DTEND:20210323T213000Z
+SUMMARY:Partick Thistle 3-0 Cowdenbeath
+DESCRIPTION:Skotijas kauss
+LOCATION:Firhill Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211023-cowdenbeath-civil-service-strollers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211023
+DTEND;VALUE=DATE:20211024
+SUMMARY:COWDENBEATH | Skotijas kauss | Otrā kārta | 🏟️ | Civil Servi
+ ce Strollers 🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211023-cowdenbeath-civil-service-strollers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211023T140000Z
+DTEND:20211023T154500Z
+SUMMARY:Cowdenbeath 2-4 Civil Service Strollers
+DESCRIPTION:Skotijas kauss
+LOCATION:Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220917-cowdenbeath-bo-ness-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220917
+DTEND;VALUE=DATE:20220918
+SUMMARY:COWDENBEATH | Skotijas kauss | Pirmā kārta | 🏟️ | Bo'ness Un
+ ited 🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220917-cowdenbeath-bo-ness-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220917T140000Z
+DTEND:20220917T154500Z
+SUMMARY:Cowdenbeath 0-1 Bo'ness United
+DESCRIPTION:Skotijas kauss
+LOCATION:Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230923-cowdenbeath-linlithgow-rose-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230923
+DTEND;VALUE=DATE:20230924
+SUMMARY:COWDENBEATH | Skotijas kauss | Pirmā kārta | 🏟️ | Linlithgow
+  Rose 🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230923-cowdenbeath-linlithgow-rose@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230923T140000Z
+DTEND:20230923T154500Z
+SUMMARY:Cowdenbeath 2-1 Linlithgow Rose
+DESCRIPTION:Skotijas kauss
+LOCATION:Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20231028-kilwinning-rangers-cowdenbeath-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231028
+DTEND;VALUE=DATE:20231029
+SUMMARY:COWDENBEATH | Skotijas kauss | Otrā kārta | ✈️ | Kilwinning R
+ angers 🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Buffs Park\, Kilwinning
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20231028-kilwinning-rangers-cowdenbeath@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231028T140000Z
+DTEND:20231028T154500Z
+SUMMARY:Kilwinning Rangers 0-1 Cowdenbeath
+DESCRIPTION:Skotijas kauss
+LOCATION:Buffs Park\, Kilwinning
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20231125-inverness-caledonian-thistle-cowdenbeath-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231125
+DTEND;VALUE=DATE:20231126
+SUMMARY:COWDENBEATH | Skotijas kauss | Trešā kārta | ✈️ | Inverness 
+ Caledonian Thistle 🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Caledonian Stadium\, Inverness
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20231125-inverness-caledonian-thistle-cowdenbeath@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231125T150000Z
+DTEND:20231125T164500Z
+SUMMARY:Inverness Caledonian Thistle 2-0 Cowdenbeath
+DESCRIPTION:Skotijas kauss
+LOCATION:Caledonian Stadium\, Inverness
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240928-cowdenbeath-rutherglen-glencairn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240928
+DTEND;VALUE=DATE:20240929
+SUMMARY:COWDENBEATH | Skotijas kauss | Pirmā kārta | 🏟️ | Rutherglen
+  Glencairn 🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240928-cowdenbeath-rutherglen-glencairn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240928T140000Z
+DTEND:20240928T154500Z
+SUMMARY:Cowdenbeath 3-2 Rutherglen Glencairn
+DESCRIPTION:Skotijas kauss
+LOCATION:Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20241026-the-spartans-cowdenbeath-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241026
+DTEND;VALUE=DATE:20241027
+SUMMARY:COWDENBEATH | Skotijas kauss | Otrā kārta | ✈️ | The Spartans
+  🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Ainslie Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20241026-the-spartans-cowdenbeath@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241026T140000Z
+DTEND:20241026T154500Z
+SUMMARY:The Spartans 1-2 Cowdenbeath
+DESCRIPTION:Skotijas kauss
+LOCATION:Ainslie Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20241130-cowdenbeath-brechin-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241130
+DTEND;VALUE=DATE:20241201
+SUMMARY:COWDENBEATH | Skotijas kauss | Trešā kārta | 🏟️ | Brechin C
+ ity 🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20241130-cowdenbeath-brechin-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241130T150000Z
+DTEND:20241130T164500Z
+SUMMARY:Cowdenbeath 1-4 Brechin City
+DESCRIPTION:Skotijas kauss
+LOCATION:Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250927-cowdenbeath-benburb-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250927
+DTEND;VALUE=DATE:20250928
+SUMMARY:COWDENBEATH | Skotijas kauss | Pirmā kārta | 🏟️ | Benburb 
+ 🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250927-cowdenbeath-benburb@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250927T140000Z
+DTEND:20250927T154500Z
+SUMMARY:Cowdenbeath 1-2 Benburb
+DESCRIPTION:Skotijas kauss
+LOCATION:Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261003-cowdenbeath-berwick-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:COWDENBEATH | Skotijas kauss | Pirmā kārta | 🏟️ | Berwick Ra
+ ngers 🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261003-cowdenbeath-berwick-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261003T140000Z
+DTEND:20261003T154500Z
+SUMMARY:Cowdenbeath 4-0 Berwick Rangers
+DESCRIPTION:Skotijas kauss
+LOCATION:Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261024-brora-rangers-cowdenbeath-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:COWDENBEATH | Skotijas kauss | Otrā kārta | ✈️ | Brora Ranger
+ s 🇬🇧
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Skotijas kauss\nStadi
+ ons: Dudgeon Park\, Brora
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261024-brora-rangers-cowdenbeath@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261024T140000Z
+DTEND:20261024T154500Z
+SUMMARY:Brora Rangers 3-1 Cowdenbeath
+DESCRIPTION:Skotijas kauss
+LOCATION:Dudgeon Park\, Brora
+END:VEVENT
+END:VCALENDAR

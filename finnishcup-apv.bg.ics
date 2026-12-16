@@ -7,8 +7,46 @@ X-WR-CALNAME:APV · Купа Финландия
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:finnishcup-20240302-apv-fc-komu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240302
+DTEND;VALUE=DATE:20240303
+SUMMARY:APV | Купа Финландия | Ronda 0 - Grup 9 | 🏟️ | FC
+  KOMU 🇫🇮
+DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Купа Финланд
+ ия\nСтадион: Ilkka-Areena\, Kuortane
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240302-apv-fc-komu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240302T190000Z
+DTEND:20240302T204500Z
+SUMMARY:APV 3-3 FC KOMU
+DESCRIPTION:Купа Финландия\nAPV won 5–4 on penalties.
+LOCATION:Ilkka-Areena\, Kuortane
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240309-apv-sif-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240309
+DTEND;VALUE=DATE:20240310
+SUMMARY:APV | Купа Финландия | Кръг 1 - Grup 9 | 🏟️ |
+  SIF 🇫🇮
+DESCRIPTION:Начало: 16:30 (Europe/Madrid) · Купа Финланд
+ ия\nСтадион: Ilkka-Areena\, Kuortane
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240309-apv-sif@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240309T153000Z
+DTEND:20240309T171500Z
+SUMMARY:APV 0-5 SIF
+DESCRIPTION:Купа Финландия
+LOCATION:Ilkka-Areena\, Kuortane
+END:VEVENT
+BEGIN:VEVENT
 UID:finnishcup-20260318-sisu-apv-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260318
 DTEND;VALUE=DATE:20260319
 SUMMARY:APV | Купа Финландия | Group 9 (Ostrobothnia\, South O
@@ -18,7 +56,7 @@ DESCRIPTION:Начало: 18:30 (Europe/Madrid) · Купа Финланд
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260318-sisu-apv@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260318T173000Z
 DTEND:20260318T191500Z
 SUMMARY:Sisu 3-1 APV

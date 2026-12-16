@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gornja Zeta · Купа Черна гора
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupme-20100915-gornja-zeta-grbalj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100915
+DTEND;VALUE=DATE:20100916
+SUMMARY:GORNJA ZETA | Купа Черна гора | Първи кръг | 
+ 🏟️ | Grbalj 🇲🇪
+DESCRIPTION:Начало: 16:30 (Europe/Madrid) · Купа Черна го
+ ра\nСтадион: Stadion Ljajkovići\, Ljajkovići
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20100915-gornja-zeta-grbalj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100915T143000Z
+DTEND:20100915T161500Z
+SUMMARY:Gornja Zeta 1-1 Grbalj
+DESCRIPTION:Купа Черна гора\nGornja Zeta won 8–7 on penaltie
+ s.
+LOCATION:Stadion Ljajkovići\, Ljajkovići
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20101020-gornja-zeta-buducnost-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101020
+DTEND;VALUE=DATE:20101021
+SUMMARY:GORNJA ZETA | Купа Черна гора | First legs | 🏟️ |
+  Budućnost 🇲🇪
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа Черна го
+ ра\nСтадион: Stadion Ljajkovići\, Ljajkovići
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20101020-gornja-zeta-buducnost@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101020T130000Z
+DTEND:20101020T144500Z
+SUMMARY:Gornja Zeta 0-4 Budućnost
+DESCRIPTION:Купа Черна гора
+LOCATION:Stadion Ljajkovići\, Ljajkovići
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20101103-buducnost-gornja-zeta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101103
+DTEND;VALUE=DATE:20101104
+SUMMARY:GORNJA ZETA | Купа Черна гора | Second legs | ✈️ |
+  Budućnost 🇲🇪
+DESCRIPTION:Начало: 14:00 (Europe/Madrid) · Купа Черна го
+ ра\nСтадион: Podgorica City Stadium\, Podgorica
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20101103-buducnost-gornja-zeta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101103T130000Z
+DTEND:20101103T144500Z
+SUMMARY:Budućnost 6-0 Gornja Zeta
+DESCRIPTION:Купа Черна гора
+LOCATION:Podgorica City Stadium\, Podgorica
+END:VEVENT
+END:VCALENDAR

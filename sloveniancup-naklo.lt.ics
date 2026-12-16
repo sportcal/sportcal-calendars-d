@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Naklo · Slovėnijos taurė
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20220824-britof-naklo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220824
+DTEND;VALUE=DATE:20220825
+SUMMARY:NAKLO | Slovėnijos taurė | MNZ Gorenjske Kranj | ✈️ | Britof 
+ 🇸🇮
+DESCRIPTION:Rungtynių pradžia: 17:30 (Europe/Madrid) · Slovėnijos taur
+ ė\nStadionas: Britof Field\, Britof
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220824-britof-naklo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220824T153000Z
+DTEND:20220824T171500Z
+SUMMARY:Britof 3-2 Naklo
+DESCRIPTION:Slovėnijos taurė
+LOCATION:Britof Field\, Britof
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230913-naklo-ziri-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230913
+DTEND;VALUE=DATE:20230914
+SUMMARY:NAKLO | Slovėnijos taurė | Pirmasis etapas | 🏟️ | Žiri 🇸
+ 🇮
+DESCRIPTION:Slovėnijos taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230913-naklo-ziri@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230913
+DTEND;VALUE=DATE:20230914
+SUMMARY:Naklo 1-5 Žiri
+DESCRIPTION:Slovėnijos taurė
+END:VEVENT
+END:VCALENDAR

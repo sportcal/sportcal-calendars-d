@@ -7,8 +7,274 @@ X-WR-CALNAME:Žalgiris · Lietuva kauss
 X-WR-CALDESC:Data from Wikipedia (lt.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:lithuaniancup-20131002-atlantas-zalgiris-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131002
+DTEND;VALUE=DATE:20131003
+SUMMARY:ŽALGIRIS | Lietuva kauss | Ceturtā kārta | ✈️ | Atlantas 
+ 🇱🇹
+DESCRIPTION:Lietuva kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20131002-atlantas-zalgiris@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131002
+DTEND;VALUE=DATE:20131003
+SUMMARY:Atlantas 1-2 Žalgiris
+DESCRIPTION:Lietuva kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20131023-zalgiris-kruoja-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131023
+DTEND;VALUE=DATE:20131024
+SUMMARY:ŽALGIRIS | Lietuva kauss | First legs | 🏟️ | Kruoja 🇱🇹
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Lietuva kauss\nStadio
+ ns: LFF Stadium\, Vilnius
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20131023-zalgiris-kruoja@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131023T160000Z
+DTEND:20131023T174500Z
+SUMMARY:Žalgiris 2-1 Kruoja
+DESCRIPTION:Lietuva kauss
+LOCATION:LFF Stadium\, Vilnius
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20131106-kruoja-zalgiris-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:ŽALGIRIS | Lietuva kauss | Second legs | ✈️ | Kruoja 🇱🇹
+DESCRIPTION:Spēles sākums: 12:00 (Europe/Madrid) · Lietuva kauss\nStadio
+ ns: Pakruojis city stadium\, Pakruojis
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20131106-kruoja-zalgiris@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131106T110000Z
+DTEND:20131106T124500Z
+SUMMARY:Kruoja 1-2 Žalgiris
+DESCRIPTION:Lietuva kauss
+LOCATION:Pakruojis city stadium\, Pakruojis
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20140408-trakai-zalgiris-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140408
+DTEND;VALUE=DATE:20140409
+SUMMARY:ŽALGIRIS | Lietuva kauss | First legs | ✈️ | Trakai 🇱🇹
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Lietuva kauss\nStadio
+ ns: Trakų naujasis stadionas\, Trakai
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20140408-trakai-zalgiris@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140408T160000Z
+DTEND:20140408T174500Z
+SUMMARY:Trakai 0-1 Žalgiris
+DESCRIPTION:Lietuva kauss
+LOCATION:Trakų naujasis stadionas\, Trakai
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20140429-zalgiris-trakai-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140429
+DTEND;VALUE=DATE:20140430
+SUMMARY:ŽALGIRIS | Lietuva kauss | Second legs | 🏟️ | Trakai 🇱🇹
+DESCRIPTION:Lietuva kauss\nStadions: LFF Stadium\, Vilnius
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20140429-zalgiris-trakai@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140429
+DTEND;VALUE=DATE:20140430
+SUMMARY:Žalgiris 0-0 Trakai
+DESCRIPTION:Lietuva kauss
+LOCATION:LFF Stadium\, Vilnius
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20140517-zalgiris-banga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140517
+DTEND;VALUE=DATE:20140518
+SUMMARY:ŽALGIRIS | Lietuva kauss | Fināls | 🏟️ | Banga 🇱🇹
+DESCRIPTION:Lietuva kauss\nStadions: Utenio stadionas\, Utena
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20140517-zalgiris-banga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140517
+DTEND;VALUE=DATE:20140518
+SUMMARY:Žalgiris 2-1 Banga
+DESCRIPTION:Lietuva kauss
+LOCATION:Utenio stadionas\, Utena
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170527-banga-zalgiris-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170527
+DTEND;VALUE=DATE:20170528
+SUMMARY:ŽALGIRIS | Lietuva kauss | Sešpadsmitdaļfināls | ✈️ | Banga
+  🇱🇹
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Lietuva kauss\nStadio
+ ns: Gargždai Stadium\, Gargždai\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170527-banga-zalgiris@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170527T160000Z
+DTEND:20170527T174500Z
+SUMMARY:Banga 1-1 Žalgiris
+DESCRIPTION:Lietuva kauss\nŽalgiris won 3–1 on penalties.
+LOCATION:Gargždai Stadium\, Gargždai\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170624-zalgiris-atlantas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170624
+DTEND;VALUE=DATE:20170625
+SUMMARY:ŽALGIRIS | Lietuva kauss | Astotdaļfināls | 🏟️ | Atlantas 
+ 🇱🇹
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Lietuva kauss\nStadio
+ ns: LFF Stadium\, Vilnius\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170624-zalgiris-atlantas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170624T140000Z
+DTEND:20170624T154500Z
+SUMMARY:Žalgiris 1-0 Atlantas
+DESCRIPTION:Lietuva kauss
+LOCATION:LFF Stadium\, Vilnius\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170826-panerys-zalgiris-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170826
+DTEND;VALUE=DATE:20170827
+SUMMARY:ŽALGIRIS | Lietuva kauss | Ceturtdaļfināli | ✈️ | Panerys 
+ 🇱🇹
+DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Lietuva kauss\nStadio
+ ns: Senvagė Stadium\, Vilnius\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170826-panerys-zalgiris@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170826T150000Z
+DTEND:20170826T164500Z
+SUMMARY:Panerys 0-8 Žalgiris
+DESCRIPTION:Lietuva kauss
+LOCATION:Senvagė Stadium\, Vilnius\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170909-suduva-zalgiris-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170909
+DTEND;VALUE=DATE:20170910
+SUMMARY:ŽALGIRIS | Lietuva kauss | Pusfināli | ✈️ | Sūduva 🇱🇹
+DESCRIPTION:Spēles sākums: 14:00 (Europe/Madrid) · Lietuva kauss\nStadio
+ ns: ARVI Football Arena\, Marijampolė\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170909-suduva-zalgiris@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170909T120000Z
+DTEND:20170909T134500Z
+SUMMARY:Sūduva 2-2 Žalgiris
+DESCRIPTION:Lietuva kauss\nŽalgiris won 4–2 on penalties.
+LOCATION:ARVI Football Arena\, Marijampolė\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170924-zalgiris-stumbras-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170924
+DTEND;VALUE=DATE:20170925
+SUMMARY:ŽALGIRIS | Lietuva kauss | Fināls | 🏟️ | Stumbras 🇱🇹
+DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Lietuva kauss\nStadio
+ ns: Aukštaitija Stadium\, Panevėžys
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170924-zalgiris-stumbras@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170924T130000Z
+DTEND:20170924T144500Z
+SUMMARY:Žalgiris 0-1 Stumbras
+DESCRIPTION:Lietuva kauss
+LOCATION:Aukštaitija Stadium\, Panevėžys
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230507-afk-zalgiris-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230507
+DTEND;VALUE=DATE:20230508
+SUMMARY:ŽALGIRIS | Lietuva kauss | Sešpadsmitdaļfināls | ✈️ | AFK 
+ 🇱🇹
+DESCRIPTION:Lietuva kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230507-afk-zalgiris@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230507
+DTEND;VALUE=DATE:20230508
+SUMMARY:AFK 0-6 Žalgiris
+DESCRIPTION:Lietuva kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230524-kauno-zalgiris-zalgiris-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230524
+DTEND;VALUE=DATE:20230525
+SUMMARY:ŽALGIRIS | Lietuva kauss | Astotdaļfināls | ✈️ | Kauno Žalg
+ iris 🇱🇹
+DESCRIPTION:Lietuva kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230524-kauno-zalgiris-zalgiris@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230524
+DTEND;VALUE=DATE:20230525
+SUMMARY:Kauno Žalgiris 3-0 Žalgiris
+DESCRIPTION:Lietuva kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240506-zalgiris-panevezys-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240506
+DTEND;VALUE=DATE:20240507
+SUMMARY:ŽALGIRIS | Lietuva kauss | Sešpadsmitdaļfināls | 🏟️ | Pane
+ vėžys 🇱🇹
+DESCRIPTION:Lietuva kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240506-zalgiris-panevezys@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240506
+DTEND;VALUE=DATE:20240507
+SUMMARY:Žalgiris 2-1 Panevėžys
+DESCRIPTION:Lietuva kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240530-transinvest-zalgiris-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240530
+DTEND;VALUE=DATE:20240531
+SUMMARY:ŽALGIRIS | Lietuva kauss | Astotdaļfināls | ✈️ | TransINVEST
+  🇱🇹
+DESCRIPTION:Lietuva kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240530-transinvest-zalgiris@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240530
+DTEND;VALUE=DATE:20240531
+SUMMARY:TransINVEST 2-1 Žalgiris
+DESCRIPTION:Lietuva kauss
+END:VEVENT
+BEGIN:VEVENT
 UID:lithuaniancup-20260421-atmosfera-zalgiris-dia@sportcal
-DTSTAMP:20261212T025229Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260421
 DTEND;VALUE=DATE:20260422
 SUMMARY:ŽALGIRIS | Lietuva kauss | Sešpadsmitdaļfināls | ✈️ | Atmos
@@ -18,7 +284,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Lietuva kauss\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:lithuaniancup-20260421-atmosfera-zalgiris@sportcal
-DTSTAMP:20261212T025229Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260421T160000Z
 DTEND:20260421T174500Z
 SUMMARY:Atmosfera 2-1 Žalgiris

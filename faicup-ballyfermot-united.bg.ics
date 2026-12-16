@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ballyfermot United · Купа Ирландия
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20240519-ballyfermot-united-rockmount-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240519
+DTEND;VALUE=DATE:20240520
+SUMMARY:BALLYFERMOT UNITED | Купа Ирландия | Първи кръ
+ г | 🏟️ | Rockmount 🇮🇪
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа Ирланди
+ я\nСтадион: Cloverhill Road\, Clondalkin\, County Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240519-ballyfermot-united-rockmount@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240519T130000Z
+DTEND:20240519T144500Z
+SUMMARY:Ballyfermot United 3-0 Rockmount
+DESCRIPTION:Купа Ирландия
+LOCATION:Cloverhill Road\, Clondalkin\, County Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240721-ballyfermot-united-leeds-afc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240721
+DTEND;VALUE=DATE:20240722
+SUMMARY:BALLYFERMOT UNITED | Купа Ирландия | Втори кръ
+ г | 🏟️ | Leeds AFC 🇮🇪
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа Ирланди
+ я\nСтадион: Coldcut\, Clondalkin\, County Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240721-ballyfermot-united-leeds-afc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240721T130000Z
+DTEND:20240721T144500Z
+SUMMARY:Ballyfermot United 3-1 Leeds AFC
+DESCRIPTION:Купа Ирландия
+LOCATION:Coldcut\, Clondalkin\, County Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240816-ballyfermot-united-wexford-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240816
+DTEND;VALUE=DATE:20240817
+SUMMARY:BALLYFERMOT UNITED | Купа Ирландия | Трети кръ
+ г | 🏟️ | Wexford 🇮🇪
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Купа Ирланди
+ я\nСтадион: Coldcut\, Clondalkin\, County Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240816-ballyfermot-united-wexford@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240816T184500Z
+DTEND:20240816T203000Z
+SUMMARY:Ballyfermot United 0-3 Wexford
+DESCRIPTION:Купа Ирландия
+LOCATION:Coldcut\, Clondalkin\, County Dublin
+END:VEVENT
+END:VCALENDAR

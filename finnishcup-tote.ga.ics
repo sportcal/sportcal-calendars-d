@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ToTe · Corn an Fhionlainn
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20160123-tote-toolon-taisto-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160123
+DTEND;VALUE=DATE:20160124
+SUMMARY:TOTE | Corn an Fhionlainn | Céad babhta | 🏟️ | Töölön Tais
+ to 🇫🇮
+DESCRIPTION:Tús an chluiche: 17:45 (Europe/Madrid) · Corn an Fhionlainn\n
+ Staid: Tali halli\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160123-tote-toolon-taisto@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160123T164500Z
+DTEND:20160123T183000Z
+SUMMARY:ToTe 0-0 Töölön Taisto
+DESCRIPTION:Corn an Fhionlainn\nToTe won 4–2 on penalties.
+LOCATION:Tali halli\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160130-tote-hifk-3-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160130
+DTEND;VALUE=DATE:20160131
+SUMMARY:TOTE | Corn an Fhionlainn | Dara babhta | 🏟️ | HIFK/3 🇫🇮
+DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Corn an Fhionlainn\n
+ Staid: Töölö PK 6 TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160130-tote-hifk-3@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160130T160000Z
+DTEND:20160130T174500Z
+SUMMARY:ToTe 2-0 HIFK/3
+DESCRIPTION:Corn an Fhionlainn
+LOCATION:Töölö PK 6 TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160221-tote-i-hk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160221
+DTEND;VALUE=DATE:20160222
+SUMMARY:TOTE | Corn an Fhionlainn | Tríú babhta | 🏟️ | I-HK 🇫🇮
+DESCRIPTION:Tús an chluiche: 15:15 (Europe/Madrid) · Corn an Fhionlainn\n
+ Staid: Tali halli TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160221-tote-i-hk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160221T141500Z
+DTEND:20160221T160000Z
+SUMMARY:ToTe 3-1 I-HK
+DESCRIPTION:Corn an Fhionlainn
+LOCATION:Tali halli TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160306-tote-japs-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160306
+DTEND;VALUE=DATE:20160307
+SUMMARY:TOTE | Corn an Fhionlainn | Ceathrú babhta | 🏟️ | JäPS 🇫
+ 🇮
+DESCRIPTION:Tús an chluiche: 19:00 (Europe/Madrid) · Corn an Fhionlainn\n
+ Staid: Tali halli\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160306-tote-japs@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160306T180000Z
+DTEND:20160306T194500Z
+SUMMARY:ToTe 0-3 JäPS
+DESCRIPTION:Corn an Fhionlainn
+LOCATION:Tali halli\, Helsinki
+END:VEVENT
+END:VCALENDAR

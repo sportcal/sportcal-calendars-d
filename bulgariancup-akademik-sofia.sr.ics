@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Akademik Sofia · Bugarski kup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bulgariancup-20101120-minyor-pernik-akademik-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101120
+DTEND;VALUE=DATE:20101121
+SUMMARY:AKADEMIK SOFIA | Bugarski kup | Drugo kolo | ✈️ | Minyor Pernik
+  🇧🇬
+DESCRIPTION:Početak: 12:30 (Europe/Madrid) · Bugarski kup\nStadion: Minyo
+ r\, Pernik
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20101120-minyor-pernik-akademik-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101120T113000Z
+DTEND:20101120T131500Z
+SUMMARY:Minyor Pernik 1-1 Akademik Sofia
+DESCRIPTION:Bugarski kup\nMinyor Pernik won 4–3 on penalties.
+LOCATION:Minyor\, Pernik
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20111020-etar-1924-akademik-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111020
+DTEND;VALUE=DATE:20111021
+SUMMARY:AKADEMIK SOFIA | Bugarski kup | Prvo kolo | ✈️ | Etar 1924 🇧
+ 🇬
+DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Bugarski kup\nStadion: Ivayl
+ o\, Veliko Tarnovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20111020-etar-1924-akademik-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111020T120000Z
+DTEND:20111020T134500Z
+SUMMARY:Etar 1924 2-1 Akademik Sofia
+DESCRIPTION:Bugarski kup
+LOCATION:Ivaylo\, Veliko Tarnovo
+END:VEVENT
+END:VCALENDAR

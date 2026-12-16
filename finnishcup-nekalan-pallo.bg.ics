@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nekalan Pallo · Купа Финландия
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20150118-nekalan-pallo-fc-rauma-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150118
+DTEND;VALUE=DATE:20150119
+SUMMARY:NEKALAN PALLO | Купа Финландия | Втори кръг |
+  🏟️ | FC Rauma 🇫🇮
+DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Купа Финланд
+ ия\nСтадион: Pirkkahalli\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150118-nekalan-pallo-fc-rauma@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150118T180000Z
+DTEND:20150118T194500Z
+SUMMARY:Nekalan Pallo 1-1 FC Rauma
+DESCRIPTION:Купа Финландия\nNekalan Pallo won 4–2 on penalti
+ es.
+LOCATION:Pirkkahalli\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150228-nekalan-pallo-tamu-k-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150228
+DTEND;VALUE=DATE:20150301
+SUMMARY:NEKALAN PALLO | Купа Финландия | Трети кръг |
+  🏟️ | TamU-K 🇫🇮
+DESCRIPTION:Начало: 17:15 (Europe/Madrid) · Купа Финланд
+ ия\nСтадион: Pirkkahalli\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150228-nekalan-pallo-tamu-k@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150228T161500Z
+DTEND:20150228T180000Z
+SUMMARY:Nekalan Pallo 1-5 TamU-K
+DESCRIPTION:Купа Финландия
+LOCATION:Pirkkahalli\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220226-fc-kangasala-nekalan-pallo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220226
+DTEND;VALUE=DATE:20220227
+SUMMARY:NEKALAN PALLO | Купа Финландия | Ronda 0 | ✈️ | FC
+  Kangasala 🇫🇮
+DESCRIPTION:Начало: 14:45 (Europe/Madrid) · Купа Финланд
+ ия\nСтадион: Kauppi 2\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220226-fc-kangasala-nekalan-pallo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220226T134500Z
+DTEND:20220226T153000Z
+SUMMARY:FC Kangasala 2-2 Nekalan Pallo
+DESCRIPTION:Купа Финландия\nFC Kangasala won 3–2 on penaltie
+ s.
+LOCATION:Kauppi 2\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230311-nekalan-pallo-toejoen-veikot-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230311
+DTEND;VALUE=DATE:20230312
+SUMMARY:NEKALAN PALLO | Купа Финландия | Кръг 1 - Grup 4 |
+  🏟️ | Toejoen Veikot 🇫🇮
+DESCRIPTION:Купа Финландия\nСтадион: Kauppi\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230311-nekalan-pallo-toejoen-veikot@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230311
+DTEND;VALUE=DATE:20230312
+SUMMARY:Nekalan Pallo 0-8 Toejoen Veikot
+DESCRIPTION:Купа Финландия
+LOCATION:Kauppi\, Tampere
+END:VEVENT
+END:VCALENDAR

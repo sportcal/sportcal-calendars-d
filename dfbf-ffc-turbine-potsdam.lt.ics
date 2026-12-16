@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FFC Turbine Potsdam · Moterų DFB taurė
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbf-20150927-holstein-kiel-ffc-turbine-potsdam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150927
+DTEND;VALUE=DATE:20150928
+SUMMARY:FFC TURBINE POTSDAM | Moterų DFB taurė | Antrasis etapas | ✈️
+  | Holstein Kiel 🇩🇪
+DESCRIPTION:Rungtynių pradžia: 14:00 (Europe/Madrid) · Moterų DFB taur
+ ė\nStadionas: Stadion Waldwiese\, Kiel
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20150927-holstein-kiel-ffc-turbine-potsdam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150927T120000Z
+DTEND:20150927T134500Z
+SUMMARY:Holstein Kiel 0-11 FFC Turbine Potsdam
+DESCRIPTION:Moterų DFB taurė
+LOCATION:Stadion Waldwiese\, Kiel
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20151107-ffc-turbine-potsdam-tsg-hoffenheim-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151107
+DTEND;VALUE=DATE:20151108
+SUMMARY:FFC TURBINE POTSDAM | Moterų DFB taurė | Aštuntfinalis | 🏟️
+  | TSG Hoffenheim 🇩🇪
+DESCRIPTION:Rungtynių pradžia: 13:00 (Europe/Madrid) · Moterų DFB taur
+ ė\nStadionas: Karl-Liebknecht-Stadion\, Potsdam
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20151107-ffc-turbine-potsdam-tsg-hoffenheim@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151107T120000Z
+DTEND:20151107T134500Z
+SUMMARY:FFC Turbine Potsdam 4-0 TSG Hoffenheim
+DESCRIPTION:Moterų DFB taurė
+LOCATION:Karl-Liebknecht-Stadion\, Potsdam
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20151209-ffc-turbine-potsdam-vfl-wolfsburg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151209
+DTEND;VALUE=DATE:20151210
+SUMMARY:FFC TURBINE POTSDAM | Moterų DFB taurė | Ketvirtfinaliai | 🏟
+ ️ | VfL Wolfsburg 🇩🇪
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Moterų DFB taur
+ ė\nStadionas: Karl-Liebknecht-Stadion\, Potsdam
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20151209-ffc-turbine-potsdam-vfl-wolfsburg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151209T170000Z
+DTEND:20151209T184500Z
+SUMMARY:FFC Turbine Potsdam 0-3 VfL Wolfsburg
+DESCRIPTION:Moterų DFB taurė
+LOCATION:Karl-Liebknecht-Stadion\, Potsdam
+END:VEVENT
+END:VCALENDAR

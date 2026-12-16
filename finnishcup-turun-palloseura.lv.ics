@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Turun Palloseura · Somija kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220414-fc-haka-juniorit-turun-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220414
+DTEND;VALUE=DATE:20220415
+SUMMARY:TURUN PALLOSEURA | Somija kauss | Trešā kārta - Grup 1 | ✈️ 
+ | FC Haka juniorit 🇫🇮
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Somija kauss\nStadion
+ s: Tehtaan kenttä\, Valkeakoski
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220414-fc-haka-juniorit-turun-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220414T160000Z
+DTEND:20220414T174500Z
+SUMMARY:FC Haka juniorit 0-4 Turun Palloseura
+DESCRIPTION:Somija kauss
+LOCATION:Tehtaan kenttä\, Valkeakoski
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220504-turun-palloseura-fc-haka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220504
+DTEND;VALUE=DATE:20220505
+SUMMARY:TURUN PALLOSEURA | Somija kauss | Ceturtā kārta - Grup 1 | 🏟
+ ️ | FC Haka 🇫🇮
+DESCRIPTION:Spēles sākums: 17:30 (Europe/Madrid) · Somija kauss\nStadion
+ s: Kupittaan liikuntakeskus 2\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220504-turun-palloseura-fc-haka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220504T153000Z
+DTEND:20220504T171500Z
+SUMMARY:Turun Palloseura 1-1 FC Haka
+DESCRIPTION:Somija kauss\nFC Haka won 3–2 on penalties.
+LOCATION:Kupittaan liikuntakeskus 2\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230426-turun-palloseura-ilves-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230426
+DTEND;VALUE=DATE:20230427
+SUMMARY:TURUN PALLOSEURA | Somija kauss | 3. kārta - Grup 2 | 🏟️ | Il
+ ves 🇫🇮
+DESCRIPTION:Somija kauss\nStadions: Yläkenttä\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230426-turun-palloseura-ilves@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230426
+DTEND;VALUE=DATE:20230427
+SUMMARY:Turun Palloseura 0-2 Ilves
+DESCRIPTION:Somija kauss
+LOCATION:Yläkenttä\, Turku
+END:VEVENT
+END:VCALENDAR

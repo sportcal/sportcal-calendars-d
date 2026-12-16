@@ -1,0 +1,157 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rockmount · Iirimaa karikas
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20110415-rockmount-new-ross-celtic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110415
+DTEND;VALUE=DATE:20110416
+SUMMARY:ROCKMOUNT | Iirimaa karikas | Teine ring | 🏟️ | New Ross Celti
+ c 🇮🇪
+DESCRIPTION:Iirimaa karikas\nStaadion: Rockmount Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110415-rockmount-new-ross-celtic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110415
+DTEND;VALUE=DATE:20110416
+SUMMARY:Rockmount 1-4 New Ross Celtic
+DESCRIPTION:Iirimaa karikas
+LOCATION:Rockmount Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170403-pike-rovers-rockmount-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170403
+DTEND;VALUE=DATE:20170404
+SUMMARY:ROCKMOUNT | Iirimaa karikas | Esimene ring | ✈️ | Pike Rovers 
+ 🇮🇪
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Iirimaa karikas\nStaadio
+ n: Pike Rovers Complex
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170403-pike-rovers-rockmount@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170403T130000Z
+DTEND:20170403T144500Z
+SUMMARY:Pike Rovers 1-0 Rockmount
+DESCRIPTION:Iirimaa karikas
+LOCATION:Pike Rovers Complex
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190419-maynooth-university-town-rockmount-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190419
+DTEND;VALUE=DATE:20190420
+SUMMARY:ROCKMOUNT | Iirimaa karikas | Kvalifikatsiooniring | ✈️ | Mayno
+ oth University Town 🇮🇪
+DESCRIPTION:Mängu algus: 20:00 (Europe/Madrid) · Iirimaa karikas\nStaadio
+ n: Rathcoffey Road\, Maynooth
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190419-maynooth-university-town-rockmount@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190419T180000Z
+DTEND:20190419T194500Z
+SUMMARY:Maynooth University Town 5-1 Rockmount
+DESCRIPTION:Iirimaa karikas
+LOCATION:Rathcoffey Road\, Maynooth
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220424-bluebell-united-rockmount-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220424
+DTEND;VALUE=DATE:20220425
+SUMMARY:ROCKMOUNT | Iirimaa karikas | Eelring | ✈️ | Bluebell United 
+ 🇮🇪
+DESCRIPTION:Iirimaa karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220424-bluebell-united-rockmount@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220424
+DTEND;VALUE=DATE:20220425
+SUMMARY:Bluebell United 3-1 Rockmount
+DESCRIPTION:Iirimaa karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230409-home-farm-rockmount-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230409
+DTEND;VALUE=DATE:20230410
+SUMMARY:ROCKMOUNT | Iirimaa karikas | Eelring | ✈️ | Home Farm 🇮🇪
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Iirimaa karikas\nStaadio
+ n: Whitehall Stadium\, Whitehall
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230409-home-farm-rockmount@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230409T130000Z
+DTEND:20230409T144500Z
+SUMMARY:Home Farm 0-0 Rockmount
+DESCRIPTION:Iirimaa karikas\nRockmount won 4–1 on penalties.
+LOCATION:Whitehall Stadium\, Whitehall
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230722-gorey-rangers-rockmount-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230722
+DTEND;VALUE=DATE:20230723
+SUMMARY:ROCKMOUNT | Iirimaa karikas | Esimene ring | ✈️ | Gorey Rangers
+  🇮🇪
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Iirimaa karikas\nStaadio
+ n: Ramstown\, Gorey
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230722-gorey-rangers-rockmount@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230722T140000Z
+DTEND:20230722T154500Z
+SUMMARY:Gorey Rangers 1-2 Rockmount
+DESCRIPTION:Iirimaa karikas
+LOCATION:Ramstown\, Gorey
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230818-bohemians-rockmount-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230818
+DTEND;VALUE=DATE:20230819
+SUMMARY:ROCKMOUNT | Iirimaa karikas | Teine ring | ✈️ | Bohemians 🇮
+ 🇪
+DESCRIPTION:Mängu algus: 20:45 (Europe/Madrid) · Iirimaa karikas\nStaadio
+ n: Dalymount Park\, Phibsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230818-bohemians-rockmount@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230818T184500Z
+DTEND:20230818T203000Z
+SUMMARY:Bohemians 6-0 Rockmount
+DESCRIPTION:Iirimaa karikas
+LOCATION:Dalymount Park\, Phibsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240519-ballyfermot-united-rockmount-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240519
+DTEND;VALUE=DATE:20240520
+SUMMARY:ROCKMOUNT | Iirimaa karikas | Esimene ring | ✈️ | Ballyfermot U
+ nited 🇮🇪
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Iirimaa karikas\nStaadio
+ n: Cloverhill Road\, Clondalkin\, County Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240519-ballyfermot-united-rockmount@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240519T130000Z
+DTEND:20240519T144500Z
+SUMMARY:Ballyfermot United 3-0 Rockmount
+DESCRIPTION:Iirimaa karikas
+LOCATION:Cloverhill Road\, Clondalkin\, County Dublin
+END:VEVENT
+END:VCALENDAR

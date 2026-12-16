@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tallinna Eston Villa · Igaunija kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:estoniancup-20230621-tallinna-eston-villa-marjamaa-kompanii-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230621
+DTEND;VALUE=DATE:20230622
+SUMMARY:TALLINNA ESTON VILLA | Igaunija kauss | 1/32 fināls | 🏟️ | M
+ ärjamaa Kompanii 🇪🇪
+DESCRIPTION:Igaunija kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230621-tallinna-eston-villa-marjamaa-kompanii@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230621
+DTEND;VALUE=DATE:20230622
+SUMMARY:Tallinna Eston Villa 3-0 Märjamaa Kompanii
+DESCRIPTION:Igaunija kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230822-nomme-united-tallinna-eston-villa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230822
+DTEND;VALUE=DATE:20230823
+SUMMARY:TALLINNA ESTON VILLA | Igaunija kauss | Sešpadsmitdaļfināls | 
+ ✈️ | Nõmme United 🇪🇪
+DESCRIPTION:Igaunija kauss\nStadions: Männiku Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230822-nomme-united-tallinna-eston-villa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230822
+DTEND;VALUE=DATE:20230823
+SUMMARY:Nõmme United 11-1 Tallinna Eston Villa
+DESCRIPTION:Igaunija kauss
+LOCATION:Männiku Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240731-nomme-kalju-tallinna-eston-villa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240731
+DTEND;VALUE=DATE:20240801
+SUMMARY:TALLINNA ESTON VILLA | Igaunija kauss | 1/32 fināls | ✈️ | Nõ
+ mme Kalju 🇪🇪
+DESCRIPTION:Igaunija kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240731-nomme-kalju-tallinna-eston-villa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240731
+DTEND;VALUE=DATE:20240801
+SUMMARY:Nõmme Kalju 11-1 Tallinna Eston Villa
+DESCRIPTION:Igaunija kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250726-tabasalu-ulasabat-tallinna-eston-villa-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250726
+DTEND;VALUE=DATE:20250727
+SUMMARY:TALLINNA ESTON VILLA | Igaunija kauss | 1/32 fināls | ✈️ | Tab
+ asalu Ulasabat 🇪🇪
+DESCRIPTION:Igaunija kauss\nStadions: Pärnu Rannastaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250726-tabasalu-ulasabat-tallinna-eston-villa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250726
+DTEND;VALUE=DATE:20250727
+SUMMARY:Tabasalu Ulasabat 13-0 Tallinna Eston Villa
+DESCRIPTION:Igaunija kauss
+LOCATION:Pärnu Rannastaadion
+END:VEVENT
+END:VCALENDAR

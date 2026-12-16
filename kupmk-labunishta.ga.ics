@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Labunishta · Corn an Mhacadóin Thuaidh
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupmk-20180822-labunishta-akademija-pandev-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180822
+DTEND;VALUE=DATE:20180823
+SUMMARY:LABUNISHTA | Corn an Mhacadóin Thuaidh | Céad babhta | 🏟️ | 
+ Akademija Pandev 🇲🇰
+DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Corn an Mhacadóin T
+ huaidh\nStaid: Gradska Plazha\, Struga
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20180822-labunishta-akademija-pandev@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180822T150000Z
+DTEND:20180822T164500Z
+SUMMARY:Labunishta 1-3 Akademija Pandev
+DESCRIPTION:Corn an Mhacadóin Thuaidh
+LOCATION:Gradska Plazha\, Struga
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20200923-sileks-labunishta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200923
+DTEND;VALUE=DATE:20200924
+SUMMARY:LABUNISHTA | Corn an Mhacadóin Thuaidh | Summary | ✈️ | Sileks
+  🇲🇰
+DESCRIPTION:Corn an Mhacadóin Thuaidh
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20200923-sileks-labunishta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200923
+DTEND;VALUE=DATE:20200924
+SUMMARY:Sileks 3-0 Labunishta
+DESCRIPTION:Corn an Mhacadóin Thuaidh
+END:VEVENT
+END:VCALENDAR

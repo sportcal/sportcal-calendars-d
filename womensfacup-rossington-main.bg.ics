@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rossington Main · Купа на Англия за жени
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20241103-rossington-main-accrington-stanley-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:ROSSINGTON MAIN | Купа на Англия за жени | First 
+ round proper | 🏟️ | Accrington Stanley 🇬🇧
+DESCRIPTION:Начало: 14:00 (Europe/Madrid) · Купа на Англи
+ я за жени\nСтадион: Oxford Street\, Rossington
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-rossington-main-accrington-stanley@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241103T130000Z
+DTEND:20241103T144500Z
+SUMMARY:Rossington Main 0-1 Accrington Stanley
+DESCRIPTION:Купа на Англия за жени
+LOCATION:Oxford Street\, Rossington
+END:VEVENT
+END:VCALENDAR

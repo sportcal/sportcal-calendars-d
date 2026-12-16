@@ -7,8 +7,352 @@ X-WR-CALNAME:Lierse · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Belgian Cup\, Challenger Pro League.
 X-SPORTCAL-COMBINED:bekervanbelgie,challengerbe
 BEGIN:VEVENT
+UID:bekervanbelgie-20101027-lierse-rupel-boom-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:LIERSE | Belgijski kup | 6. kolo | 🏟️ | Rupel Boom 🇧🇪
+DESCRIPTION:Početak: 21:30 (Europe/Madrid) · Belgijski kup\nStadion: Herm
+ an Vanderpoortenstadion\, Lier
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20101027-lierse-rupel-boom@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101027T193000Z
+DTEND:20101027T211500Z
+SUMMARY:Lierse 4-0 Rupel Boom
+DESCRIPTION:Belgijski kup
+LOCATION:Herman Vanderpoortenstadion\, Lier
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20101110-lierse-tournai-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101110
+DTEND;VALUE=DATE:20101111
+SUMMARY:LIERSE | Belgijski kup | 7. kolo | 🏟️ | Tournai 🇧🇪
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Belgijski kup\nStadion: Herm
+ an Vanderpoortenstadion\, Lier
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20101110-lierse-tournai@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101110T193000Z
+DTEND:20101110T211500Z
+SUMMARY:Lierse 4-1 Tournai
+DESCRIPTION:Belgijski kup
+LOCATION:Herman Vanderpoortenstadion\, Lier
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110126-westerlo-lierse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110126
+DTEND;VALUE=DATE:20110127
+SUMMARY:LIERSE | Belgijski kup | First legs | ✈️ | Westerlo 🇧🇪
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Belgijski kup\nStadion: Het 
+ Kuipje\, Westerlo
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110126-westerlo-lierse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110126T193000Z
+DTEND:20110126T211500Z
+SUMMARY:Westerlo 1-2 Lierse
+DESCRIPTION:Belgijski kup
+LOCATION:Het Kuipje\, Westerlo
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110302-lierse-westerlo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110302
+DTEND;VALUE=DATE:20110303
+SUMMARY:LIERSE | Belgijski kup | Second legs | 🏟️ | Westerlo 🇧🇪
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Belgijski kup\nStadion: Herm
+ an Vanderpoortenstadion\, Lier
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110302-lierse-westerlo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110302T194500Z
+DTEND:20110302T213000Z
+SUMMARY:Lierse 2-3 Westerlo
+DESCRIPTION:Belgijski kup
+LOCATION:Herman Vanderpoortenstadion\, Lier
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110921-turnhout-lierse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:LIERSE | Belgijski kup | 6. kolo | ✈️ | Turnhout 🇧🇪
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Belgijski kup\nStadion: Herm
+ an Vanderpoortenstadion\, Lier 1
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110921-turnhout-lierse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110921T183000Z
+DTEND:20110921T201500Z
+SUMMARY:Turnhout 0-1 Lierse
+DESCRIPTION:Belgijski kup
+LOCATION:Herman Vanderpoortenstadion\, Lier 1
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20111026-genk-lierse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111026
+DTEND;VALUE=DATE:20111027
+SUMMARY:LIERSE | Belgijski kup | 7. kolo | ✈️ | Genk 🇧🇪
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Belgijski kup\nStadion: Cris
+ tal Arena\, Genk
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20111026-genk-lierse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111026T183000Z
+DTEND:20111026T201500Z
+SUMMARY:Genk 0-2 Lierse
+DESCRIPTION:Belgijski kup
+LOCATION:Cristal Arena\, Genk
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20111221-lierse-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111221
+DTEND;VALUE=DATE:20111222
+SUMMARY:LIERSE | Belgijski kup | First legs | 🏟️ | Standard Liège 
+ 🇧🇪
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Belgijski kup\nStadion: Herm
+ an Vanderpoortenstadion\, Lier
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20111221-lierse-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111221T193000Z
+DTEND:20111221T211500Z
+SUMMARY:Lierse 1-2 Standard Liège
+DESCRIPTION:Belgijski kup
+LOCATION:Herman Vanderpoortenstadion\, Lier
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20120118-standard-liege-lierse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120118
+DTEND;VALUE=DATE:20120119
+SUMMARY:LIERSE | Belgijski kup | Second legs | ✈️ | Standard Liège 
+ 🇧🇪
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Belgijski kup\nStadion: Stad
+ e Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20120118-standard-liege-lierse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120118T193000Z
+DTEND:20120118T211500Z
+SUMMARY:Standard Liège 2-4 Lierse
+DESCRIPTION:Belgijski kup
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20120131-lokeren-lierse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120131
+DTEND;VALUE=DATE:20120201
+SUMMARY:LIERSE | Belgijski kup | First legs | ✈️ | Lokeren 🇧🇪
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Belgijski kup\nStadion: Dakn
+ amstadion\, Lokeren
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20120131-lokeren-lierse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120131T194500Z
+DTEND:20120131T213000Z
+SUMMARY:Lokeren 1-0 Lierse
+DESCRIPTION:Belgijski kup
+LOCATION:Daknamstadion\, Lokeren
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20120222-lierse-lokeren-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120222
+DTEND;VALUE=DATE:20120223
+SUMMARY:LIERSE | Belgijski kup | Second legs | 🏟️ | Lokeren 🇧🇪
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Belgijski kup\nStadion: Herm
+ an Vanderpoortenstadion\, Lier
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20120222-lierse-lokeren@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120222T173000Z
+DTEND:20120222T191500Z
+SUMMARY:Lierse 0-3 Lokeren
+DESCRIPTION:Belgijski kup
+LOCATION:Herman Vanderpoortenstadion\, Lier
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20120926-westerlo-lierse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120926
+DTEND;VALUE=DATE:20120927
+SUMMARY:LIERSE | Belgijski kup | 6. kolo | ✈️ | Westerlo 🇧🇪
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Belgijski kup\nStadion: Het 
+ Kuipje\, Westerlo
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20120926-westerlo-lierse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120926T180000Z
+DTEND:20120926T194500Z
+SUMMARY:Westerlo 2-0 Lierse
+DESCRIPTION:Belgijski kup
+LOCATION:Het Kuipje\, Westerlo
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20130925-lommel-united-lierse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:LIERSE | Belgijski kup | 6. kolo | ✈️ | Lommel United 🇧🇪
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Belgijski kup\nStadion: Soev
+ ereinstadion\, Lommel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20130925-lommel-united-lierse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130925T183000Z
+DTEND:20130925T201500Z
+SUMMARY:Lommel United 2-3 Lierse
+DESCRIPTION:Belgijski kup
+LOCATION:Soevereinstadion\, Lommel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20131204-oostende-lierse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131204
+DTEND;VALUE=DATE:20131205
+SUMMARY:LIERSE | Belgijski kup | 7. kolo | ✈️ | Oostende 🇧🇪
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Belgijski kup\nStadion: Albe
+ rtpark\, Ostend
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20131204-oostende-lierse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131204T190000Z
+DTEND:20131204T204500Z
+SUMMARY:Oostende 0-0 Lierse
+DESCRIPTION:Belgijski kup\nOostende won 8–7 on penalties.
+LOCATION:Albertpark\, Ostend
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20141203-zulte-waregem-lierse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141203
+DTEND;VALUE=DATE:20141204
+SUMMARY:LIERSE | Belgijski kup | Sedmo kolo | ✈️ | Zulte Waregem 🇧
+ 🇪
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Belgijski kup\nStadion: Rege
+ nboogstadion\, Waregem
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20141203-zulte-waregem-lierse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141203T190000Z
+DTEND:20141203T204500Z
+SUMMARY:Zulte Waregem 2-1 Lierse
+DESCRIPTION:Belgijski kup
+LOCATION:Regenboogstadion\, Waregem
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-ws-bruxelles-lierse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:LIERSE | Belgijski kup | Peto kolo | ✈️ | WS Bruxelles 🇧🇪
+DESCRIPTION:Belgijski kup\nStadion: Edmond Machtens Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-ws-bruxelles-lierse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:WS Bruxelles 2-0 Lierse
+DESCRIPTION:Belgijski kup
+LOCATION:Edmond Machtens Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20160921-lierse-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:LIERSE | Belgijski kup | Šesto kolo | 🏟️ | Gent 🇧🇪
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Belgijski kup\nStadion: Herm
+ an Vanderpoortenstadion\, Lier
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20160921-lierse-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T183000Z
+DTEND:20160921T201500Z
+SUMMARY:Lierse 1-2 Gent
+DESCRIPTION:Belgijski kup
+LOCATION:Herman Vanderpoortenstadion\, Lier
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20170919-antwerp-lierse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:LIERSE | Belgijski kup | Šesto kolo | ✈️ | Antwerp 🇧🇪
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Belgijski kup\nStadion: Bosu
+ ilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20170919-antwerp-lierse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170919T183000Z
+DTEND:20170919T201500Z
+SUMMARY:Antwerp 2-0 Lierse
+DESCRIPTION:Belgijski kup
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20250907-merelbeke-lierse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250907
+DTEND;VALUE=DATE:20250908
+SUMMARY:LIERSE | Belgijski kup | Šesto kolo | ✈️ | Merelbeke 🇧🇪
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Belgijski kup\nStadion: Spor
+ tpark Molenkouter\, Merelbeke
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20250907-merelbeke-lierse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250907T140000Z
+DTEND:20250907T154500Z
+SUMMARY:Merelbeke 0-2 Lierse
+DESCRIPTION:Belgijski kup
+LOCATION:Sportpark Molenkouter\, Merelbeke
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20251028-mechelen-lierse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251028
+DTEND;VALUE=DATE:20251029
+SUMMARY:LIERSE | Belgijski kup | Sedmo kolo | ✈️ | Mechelen 🇧🇪
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Belgijski kup\nStadion: Acht
+ er de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20251028-mechelen-lierse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251028T193000Z
+DTEND:20251028T211500Z
+SUMMARY:Mechelen 2-1 Lierse
+DESCRIPTION:Belgijski kup
+LOCATION:Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
 UID:challengerbe-20260815-virton-lierse-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:LIERSE | Challenger Pro League | K1 | ✈️ | Virton 🇧🇪
@@ -17,7 +361,7 @@ DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Challenger Pro League\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20260815-virton-lierse@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260815T180000Z
 DTEND:20260815T194500Z
 SUMMARY:Virton 3-0 Lierse
@@ -26,7 +370,7 @@ LOCATION:Stade Yvan Georges
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20260822-lierse-patro-eisden-maasmechelen-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:LIERSE | Challenger Pro League | K2 | 🏟️ | Patro Eisden Maasme
@@ -36,7 +380,7 @@ DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Challenger Pro League\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20260822-lierse-patro-eisden-maasmechelen@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T180000Z
 DTEND:20260822T194500Z
 SUMMARY:Lierse 2-1 Patro Eisden Maasmechelen
@@ -45,7 +389,7 @@ LOCATION:Herman Vanderpoortenstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20260830-seraing-lierse-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:LIERSE | Challenger Pro League | K3 | ✈️ | Seraing 🇧🇪
@@ -54,7 +398,7 @@ DESCRIPTION:Početak: 19:15 (Europe/Madrid) · Challenger Pro League\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20260830-seraing-lierse@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260830T171500Z
 DTEND:20260830T190000Z
 SUMMARY:Seraing 1-1 Lierse
@@ -63,7 +407,7 @@ LOCATION:Stade du Pairay
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20260906-lierse-rfc-liege-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:LIERSE | Challenger Pro League | K4 | 🏟️ | RFC Liège 🇧🇪
@@ -72,7 +416,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Challenger Pro League\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20260906-lierse-rfc-liege@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260906T140000Z
 DTEND:20260906T154500Z
 SUMMARY:Lierse 0-0 RFC Liège
@@ -81,7 +425,7 @@ LOCATION:Herman Vanderpoortenstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20260911-beerschot-lierse-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:LIERSE | Challenger Pro League | K5 | ✈️ | Beerschot 🇧🇪
@@ -90,7 +434,7 @@ DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Challenger Pro League\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20260911-beerschot-lierse@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260911T180000Z
 DTEND:20260911T194500Z
 SUMMARY:Beerschot 3-1 Lierse
@@ -99,7 +443,7 @@ LOCATION:Olympisch Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20260927-rochefort-lierse-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
 SUMMARY:LIERSE | Belgijski kup | Šesto kolo | ✈️ | Rochefort 🇧🇪
@@ -108,7 +452,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Belgijski kup\nStadion: Stad
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20260927-rochefort-lierse@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260927T140000Z
 DTEND:20260927T154500Z
 SUMMARY:Rochefort 3-2 Lierse
@@ -117,7 +461,7 @@ LOCATION:Stade du Parc des Roches\, Rochefort
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20261010-lierse-francs-borains-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:LIERSE | Challenger Pro League | K7 | 🏟️ | Francs Borains 🇧
@@ -127,7 +471,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Challenger Pro League\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20261010-lierse-francs-borains@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261010T140000Z
 DTEND:20261010T154500Z
 SUMMARY:Lierse 3-0 Francs Borains
@@ -136,7 +480,7 @@ LOCATION:Herman Vanderpoortenstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20261030-jong-kaa-gent-lierse-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:LIERSE | Challenger Pro League | K9 | ✈️ | Jong KAA Gent 🇧
@@ -146,7 +490,7 @@ DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Challenger Pro League\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20261030-jong-kaa-gent-lierse@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261030T190000Z
 DTEND:20261030T204500Z
 SUMMARY:Jong KAA Gent 2-0 Lierse
@@ -155,7 +499,7 @@ LOCATION:Chillax Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20261104-rsca-futures-lierse-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:LIERSE | Challenger Pro League | K8 | ✈️ | RSCA Futures 🇧
@@ -165,7 +509,7 @@ DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Challenger Pro League\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20261104-rsca-futures-lierse@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261104T190000Z
 DTEND:20261104T204500Z
 SUMMARY:RSCA Futures 1-0 Lierse
@@ -174,7 +518,7 @@ LOCATION:Dakota Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20261108-lierse-eupen-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:LIERSE | Challenger Pro League | K10 | 🏟️ | Eupen 🇧🇪
@@ -183,7 +527,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Challenger Pro League\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20261108-lierse-eupen@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261108T150000Z
 DTEND:20261108T164500Z
 SUMMARY:Lierse 2-3 Eupen
@@ -192,7 +536,7 @@ LOCATION:Herman Vanderpoortenstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20261120-lierse-lokeren-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:LIERSE | Challenger Pro League | K11 | 🏟️ | Lokeren 🇧🇪
@@ -201,7 +545,7 @@ DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Challenger Pro League\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20261120-lierse-lokeren@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261120T190000Z
 DTEND:20261120T204500Z
 SUMMARY:Lierse 1-0 Lokeren
@@ -210,7 +554,7 @@ LOCATION:Herman Vanderpoortenstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20261128-club-nxt-lierse-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:LIERSE | Challenger Pro League | K12 | ✈️ | Club NXT 🇧🇪
@@ -219,7 +563,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Challenger Pro League\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20261128-club-nxt-lierse@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Club NXT 2-1 Lierse
@@ -228,7 +572,7 @@ LOCATION:Schiervelde Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20261205-lierse-hasselt-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:LIERSE | Challenger Pro League | K13 | 🏟️ | Hasselt 🇧🇪
@@ -237,7 +581,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Challenger Pro League\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20261205-lierse-hasselt@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Lierse 3-2 Hasselt
@@ -246,7 +590,7 @@ LOCATION:Herman Vanderpoortenstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20261213-dender-eh-lierse-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:LIERSE | Challenger Pro League | K14 | ✈️ | Dender EH 🇧🇪
@@ -255,7 +599,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Challenger Pro League\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20261213-dender-eh-lierse@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261213T150000Z
 DTEND:20261213T164500Z
 SUMMARY:Dender EH 3-0 Lierse
@@ -264,7 +608,7 @@ LOCATION:Dender Football Complex
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20261220-lierse-jong-genk-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:LIERSE | Challenger Pro League | K15 | 🏟️ | Jong Genk 🇧🇪
@@ -273,7 +617,7 @@ DESCRIPTION:Početak: 19:15 (Europe/Madrid) · Challenger Pro League\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20261220-lierse-jong-genk@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261220T181500Z
 DTEND:20261220T200000Z
 SUMMARY:Lierse - Jong Genk
@@ -282,7 +626,7 @@ LOCATION:Herman Vanderpoortenstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270117-francs-borains-lierse-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:LIERSE | Challenger Pro League | K16 | ✈️ | Francs Borains 🇧
@@ -292,7 +636,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Challenger Pro League\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270117-francs-borains-lierse@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270117T150000Z
 DTEND:20270117T164500Z
 SUMMARY:Francs Borains - Lierse
@@ -301,7 +645,7 @@ LOCATION:Stade Robert Urbain
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270124-lierse-virton-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:LIERSE | Challenger Pro League | K17 | 🏟️ | Virton 🇧🇪
@@ -309,7 +653,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Challenger Pro League
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270124-lierse-virton@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Lierse - Virton · TBD
@@ -319,7 +663,7 @@ LOCATION:Herman Vanderpoortenstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270207-lierse-club-nxt-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:LIERSE | Challenger Pro League | K19 | 🏟️ | Club NXT 🇧🇪
@@ -327,7 +671,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Challenger Pro League
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270207-lierse-club-nxt@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Lierse - Club NXT · TBD
@@ -337,7 +681,7 @@ LOCATION:Herman Vanderpoortenstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270214-eupen-lierse-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:LIERSE | Challenger Pro League | K20 | ✈️ | Eupen 🇧🇪
@@ -345,7 +689,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Challenger Pro League
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270214-eupen-lierse@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Eupen - Lierse · TBD
@@ -355,7 +699,7 @@ LOCATION:Kehrwegstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270221-lierse-dender-eh-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:LIERSE | Challenger Pro League | K21 | 🏟️ | Dender EH 🇧🇪
@@ -363,7 +707,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Challenger Pro League
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270221-lierse-dender-eh@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Lierse - Dender EH · TBD
@@ -373,7 +717,7 @@ LOCATION:Herman Vanderpoortenstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270228-patro-eisden-maasmechelen-lierse-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:LIERSE | Challenger Pro League | K22 | ✈️ | Patro Eisden Maasme
@@ -382,7 +726,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Challenger Pro League
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270228-patro-eisden-maasmechelen-lierse@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Patro Eisden Maasmechelen - Lierse · TBD
@@ -392,7 +736,7 @@ LOCATION:Patro-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270307-jong-genk-lierse-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:LIERSE | Challenger Pro League | K23 | ✈️ | Jong Genk 🇧🇪
@@ -400,7 +744,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Challenger Pro League
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270307-jong-genk-lierse@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Jong Genk - Lierse · TBD
@@ -410,7 +754,7 @@ LOCATION:De Leunen
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270314-lierse-rsca-futures-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:LIERSE | Challenger Pro League | K24 | 🏟️ | RSCA Futures 🇧
@@ -419,7 +763,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Challenger Pro League
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270314-lierse-rsca-futures@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Lierse - RSCA Futures · TBD
@@ -429,7 +773,7 @@ LOCATION:Herman Vanderpoortenstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270321-rfc-liege-lierse-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:LIERSE | Challenger Pro League | K25 | ✈️ | RFC Liège 🇧🇪
@@ -437,7 +781,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Challenger Pro League
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270321-rfc-liege-lierse@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:RFC Liège - Lierse · TBD
@@ -447,7 +791,7 @@ LOCATION:Stade de Rocourt
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270404-lierse-beerschot-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:LIERSE | Challenger Pro League | K26 | 🏟️ | Beerschot 🇧🇪
@@ -455,7 +799,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Challenger Pro League
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270404-lierse-beerschot@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Lierse - Beerschot · TBD
@@ -465,7 +809,7 @@ LOCATION:Herman Vanderpoortenstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270411-hasselt-lierse-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:LIERSE | Challenger Pro League | K27 | ✈️ | Hasselt 🇧🇪
@@ -473,7 +817,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Challenger Pro League
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270411-hasselt-lierse@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Hasselt - Lierse · TBD
@@ -483,7 +827,7 @@ LOCATION:Stedelijk Sportstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270418-lierse-jong-kaa-gent-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:LIERSE | Challenger Pro League | K28 | 🏟️ | Jong KAA Gent 🇧
@@ -492,7 +836,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Challenger Pro League
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270418-lierse-jong-kaa-gent@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Lierse - Jong KAA Gent · TBD
@@ -502,7 +846,7 @@ LOCATION:Herman Vanderpoortenstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270425-lokeren-lierse-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:LIERSE | Challenger Pro League | K29 | ✈️ | Lokeren 🇧🇪
@@ -510,7 +854,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Challenger Pro League
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270425-lokeren-lierse@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Lokeren - Lierse · TBD
@@ -520,7 +864,7 @@ LOCATION:Daknamstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270502-lierse-seraing-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:LIERSE | Challenger Pro League | K30 | 🏟️ | Seraing 🇧🇪
@@ -528,7 +872,7 @@ DESCRIPTION:Vreme početka čeka potvrdu · Challenger Pro League
 END:VEVENT
 BEGIN:VEVENT
 UID:challengerbe-20270502-lierse-seraing@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Lierse - Seraing · TBD

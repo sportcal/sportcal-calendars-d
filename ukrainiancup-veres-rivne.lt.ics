@@ -7,8 +7,293 @@ X-WR-CALNAME:Veres Rivne · Ukrainos taurė
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:ukrainiancup-20150722-arsenal-kyiv-veres-rivne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150722
+DTEND;VALUE=DATE:20150723
+SUMMARY:VERES | Ukrainos taurė | Preliminary round (1/32) | ✈️ | Arsen
+ al Kyiv 🇺🇦
+DESCRIPTION:Rungtynių pradžia: 17:00 (Europe/Madrid) · Ukrainos taurė\n
+ Stadionas: Kolos\, Boryspil\, Kyiv Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150722-arsenal-kyiv-veres-rivne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150722T150000Z
+DTEND:20150722T164500Z
+SUMMARY:Arsenal Kyiv 1-0 Veres Rivne
+DESCRIPTION:Ukrainos taurė
+LOCATION:Kolos\, Boryspil\, Kyiv Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20160810-kolos-kovalivka-veres-rivne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160810
+DTEND;VALUE=DATE:20160811
+SUMMARY:VERES | Ukrainos taurė | Second Preliminary round (1/32) | ✈️ 
+ | Kolos Kovalivka 🇺🇦
+DESCRIPTION:Rungtynių pradžia: 17:00 (Europe/Madrid) · Ukrainos taurė\n
+ Stadionas: Kolos\, Kovalivka\, Kyiv Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20160810-kolos-kovalivka-veres-rivne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160810T150000Z
+DTEND:20160810T164500Z
+SUMMARY:Kolos Kovalivka 1-2 Veres Rivne
+DESCRIPTION:Ukrainos taurė
+LOCATION:Kolos\, Kovalivka\, Kyiv Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20160921-myr-hornostayivka-veres-rivne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:VERES | Ukrainos taurė | Šešioliktfinalis | ✈️ | Myr Hornost
+ ayivka 🇺🇦
+DESCRIPTION:Rungtynių pradžia: 15:30 (Europe/Madrid) · Ukrainos taurė\n
+ Stadionas: Zatys Stadium\, Hornostaivka\, Kherson Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20160921-myr-hornostayivka-veres-rivne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T133000Z
+DTEND:20160921T151500Z
+SUMMARY:Myr Hornostayivka 1-2 Veres Rivne
+DESCRIPTION:Ukrainos taurė
+LOCATION:Zatys Stadium\, Hornostaivka\, Kherson Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20161026-veres-rivne-vorskla-poltava-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161026
+DTEND;VALUE=DATE:20161027
+SUMMARY:VERES | Ukrainos taurė | Aštuntfinalis | 🏟️ | Vorskla Poltav
+ a 🇺🇦
+DESCRIPTION:Rungtynių pradžia: 14:00 (Europe/Madrid) · Ukrainos taurė\n
+ Stadionas: Avanhard Stadium\, Rivne
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20161026-veres-rivne-vorskla-poltava@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161026T120000Z
+DTEND:20161026T134500Z
+SUMMARY:Veres Rivne 0-1 Vorskla Poltava
+DESCRIPTION:Ukrainos taurė
+LOCATION:Avanhard Stadium\, Rivne
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20170920-ahrobiznes-volochysk-veres-rivne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:VERES | Ukrainos taurė | Šešioliktfinalis | ✈️ | Ahrobiznes 
+ Volochysk 🇺🇦
+DESCRIPTION:Rungtynių pradžia: 15:00 (Europe/Madrid) · Ukrainos taurė\n
+ Stadionas: Yunist\, Volochysk\, Khmelnytskyi Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20170920-ahrobiznes-volochysk-veres-rivne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170920T130000Z
+DTEND:20170920T144500Z
+SUMMARY:Ahrobiznes Volochysk 1-2 Veres Rivne
+DESCRIPTION:Ukrainos taurė
+LOCATION:Yunist\, Volochysk\, Khmelnytskyi Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20171025-arsenal-kyiv-veres-rivne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:VERES | Ukrainos taurė | Aštuntfinalis | ✈️ | Arsenal Kyiv 
+ 🇺🇦
+DESCRIPTION:Rungtynių pradžia: 12:00 (Europe/Madrid) · Ukrainos taurė\n
+ Stadionas: Arsenal-Arena\, Shchaslyve\, Kyiv Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20171025-arsenal-kyiv-veres-rivne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171025T100000Z
+DTEND:20171025T114500Z
+SUMMARY:Arsenal Kyiv 0-1 Veres Rivne
+DESCRIPTION:Ukrainos taurė
+LOCATION:Arsenal-Arena\, Shchaslyve\, Kyiv Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20171129-shakhtar-donetsk-veres-rivne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171129
+DTEND;VALUE=DATE:20171130
+SUMMARY:VERES | Ukrainos taurė | Quarterfinals (1/4) | ✈️ | Shakhtar D
+ onetsk 🇺🇦
+DESCRIPTION:Rungtynių pradžia: 18:30 (Europe/Madrid) · Ukrainos taurė\n
+ Stadionas: Metalist\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20171129-shakhtar-donetsk-veres-rivne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171129T173000Z
+DTEND:20171129T191500Z
+SUMMARY:Shakhtar Donetsk 4-0 Veres Rivne
+DESCRIPTION:Ukrainos taurė
+LOCATION:Metalist\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20180718-veres-rivne-fc-mynai-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180718
+DTEND;VALUE=DATE:20180719
+SUMMARY:VERES | Ukrainos taurė | First Preliminary round (1/64) | 🏟️ 
+ | FC Mynai 🇺🇦
+DESCRIPTION:Rungtynių pradžia: 17:00 (Europe/Madrid) · Ukrainos taurė\n
+ Stadionas: Kolos\, Mlyniv\, Rivne Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20180718-veres-rivne-fc-mynai@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180718T150000Z
+DTEND:20180718T164500Z
+SUMMARY:Veres Rivne 1-1 FC Mynai
+DESCRIPTION:Ukrainos taurė\nFC Mynai won 10–9 on penalties.
+LOCATION:Kolos\, Mlyniv\, Rivne Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20190820-veres-rivne-nyva-ternopil-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190820
+DTEND;VALUE=DATE:20190821
+SUMMARY:VERES | Ukrainos taurė | First Preliminary round (1/64) | 🏟️ 
+ | Nyva Ternopil 🇺🇦
+DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Ukrainos taurė\n
+ Stadionas: "Kolos"\, Mlyniv\, Rivne Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20190820-veres-rivne-nyva-ternopil@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190820T140000Z
+DTEND:20190820T154500Z
+SUMMARY:Veres Rivne 2-1 Nyva Ternopil
+DESCRIPTION:Ukrainos taurė
+LOCATION:"Kolos"\, Mlyniv\, Rivne Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20190827-veres-rivne-rukh-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190827
+DTEND;VALUE=DATE:20190828
+SUMMARY:VERES | Ukrainos taurė | Second Preliminary round (1/32) | 🏟️
+  | Rukh Lviv 🇺🇦
+DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Ukrainos taurė\n
+ Stadionas: Kolos\, Mlyniv\, Rivne Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20190827-veres-rivne-rukh-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190827T140000Z
+DTEND:20190827T154500Z
+SUMMARY:Veres Rivne 1-2 Rukh Lviv
+DESCRIPTION:Ukrainos taurė
+LOCATION:Kolos\, Mlyniv\, Rivne Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20240822-metalist-1925-kharkiv-veres-rivne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240822
+DTEND;VALUE=DATE:20240823
+SUMMARY:VERES | Ukrainos taurė | Third preliminary round (1/16) | ✈️ |
+  Metalist 1925 Kharkiv 🇺🇦
+DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Ukrainos taurė\n
+ Stadionas: Livyi Bereh\, Hnidyn\, Kyiv Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20240822-metalist-1925-kharkiv-veres-rivne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240822T140000Z
+DTEND:20240822T154500Z
+SUMMARY:Metalist 1925 Kharkiv 0-4 Veres Rivne
+DESCRIPTION:Ukrainos taurė
+LOCATION:Livyi Bereh\, Hnidyn\, Kyiv Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20241030-veres-rivne-obolon-kyiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:VERES | Ukrainos taurė | Aštuntfinalis | 🏟️ | Obolon Kyiv 
+ 🇺🇦
+DESCRIPTION:Rungtynių pradžia: 17:00 (Europe/Madrid) · Ukrainos taurė\n
+ Stadionas: Avanhard\, Rivne
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20241030-veres-rivne-obolon-kyiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241030T160000Z
+DTEND:20241030T174500Z
+SUMMARY:Veres Rivne 2-1 Obolon Kyiv
+DESCRIPTION:Ukrainos taurė
+LOCATION:Avanhard\, Rivne
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250402-veres-rivne-polissya-zhytomyr-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250402
+DTEND;VALUE=DATE:20250403
+SUMMARY:VERES | Ukrainos taurė | Quarter-finals (1/4) | 🏟️ | Polissya
+  Zhytomyr 🇺🇦
+DESCRIPTION:Rungtynių pradžia: 17:00 (Europe/Madrid) · Ukrainos taurė\n
+ Stadionas: Avanhard\, Rivne
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250402-veres-rivne-polissya-zhytomyr@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250402T150000Z
+DTEND:20250402T164500Z
+SUMMARY:Veres Rivne 0-1 Polissya Zhytomyr
+DESCRIPTION:Ukrainos taurė
+LOCATION:Avanhard\, Rivne
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250823-korosten-ahro-nyva-veres-rivne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250823
+DTEND;VALUE=DATE:20250824
+SUMMARY:VERES | Ukrainos taurė | 1/32 finalo | ✈️ | Korosten/Ahro-Nyva
+  🇺🇦
+DESCRIPTION:Rungtynių pradžia: 13:00 (Europe/Madrid) · Ukrainos taurė\n
+ Stadionas: Spartak\, Korosten\, Zhytomyr Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250823-korosten-ahro-nyva-veres-rivne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250823T110000Z
+DTEND:20250823T124500Z
+SUMMARY:Korosten/Ahro-Nyva 0-4 Veres Rivne
+DESCRIPTION:Ukrainos taurė
+LOCATION:Spartak\, Korosten\, Zhytomyr Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250924-lokomotyv-kyiv-veres-rivne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250924
+DTEND;VALUE=DATE:20250925
+SUMMARY:VERES | Ukrainos taurė | Šešioliktfinalis | ✈️ | Lokomotyv K
+ yiv 🇺🇦
+DESCRIPTION:Rungtynių pradžia: 14:30 (Europe/Madrid) · Ukrainos taurė\n
+ Stadionas: imeni Bannikova\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250924-lokomotyv-kyiv-veres-rivne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250924T123000Z
+DTEND:20250924T141500Z
+SUMMARY:Lokomotyv Kyiv 1-0 Veres Rivne
+DESCRIPTION:Ukrainos taurė
+LOCATION:imeni Bannikova\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
 UID:ukrainiancup-20260822-inhulets-petrove-veres-rivne-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:VERES | Ukrainos taurė | 1/32 finalo | ✈️ | Inhulets Petrove 
@@ -18,7 +303,7 @@ DESCRIPTION:Rungtynių pradžia: 14:00 (Europe/Madrid) · Ukrainos taurė\n
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260822-inhulets-petrove-veres-rivne@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T120000Z
 DTEND:20260822T134500Z
 SUMMARY:Inhulets Petrove 1-4 Veres Rivne
@@ -27,7 +312,7 @@ LOCATION:Inhulets Arena\, Petrove\, Kirovohrad Oblast
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260916-kulykiv-bilka-veres-rivne-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:VERES | Ukrainos taurė | Šešioliktfinalis | ✈️ | Kulykiv-Bil
@@ -37,7 +322,7 @@ DESCRIPTION:Rungtynių pradžia: 14:00 (Europe/Madrid) · Ukrainos taurė\n
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260916-kulykiv-bilka-veres-rivne@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260916T120000Z
 DTEND:20260916T134500Z
 SUMMARY:Kulykiv-Bilka 0-1 Veres Rivne
@@ -46,7 +331,7 @@ LOCATION:Arena Kulykiv\, Kulykiv\, Lviv Oblast
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20261027-livyi-bereh-kyiv-veres-rivne-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:VERES | Ukrainos taurė | Aštuntfinalis | ✈️ | Livyi Bereh Kyi
@@ -56,7 +341,7 @@ DESCRIPTION:Rungtynių pradžia: 12:00 (Europe/Madrid) · Ukrainos taurė\n
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20261027-livyi-bereh-kyiv-veres-rivne@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261027T110000Z
 DTEND:20261027T124500Z
 SUMMARY:Livyi Bereh Kyiv 0-1 Veres Rivne

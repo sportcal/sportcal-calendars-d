@@ -7,8 +7,44 @@ X-WR-CALNAME:Miory · Bikar Hvíta-Rússland
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:belarusiancup-20120613-miory-neman-mosty-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120613
+DTEND;VALUE=DATE:20120614
+SUMMARY:MIORY | Bikar Hvíta-Rússland | Fyrsta umferð | 🏟️ | Neman M
+ osty 🇧🇾
+DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Bikar Hvíta-Rússland\n
+ Leikvangur: Atlant Stadium\, Miory
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120613-miory-neman-mosty@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120613T150000Z
+DTEND:20120613T164500Z
+SUMMARY:Miory 0-1 Neman Mosty
+DESCRIPTION:Bikar Hvíta-Rússland
+LOCATION:Atlant Stadium\, Miory
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210508-miory-lepel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210508
+DTEND;VALUE=DATE:20210509
+SUMMARY:MIORY | Bikar Hvíta-Rússland | Forkeppnisumferð | 🏟️ | Lepe
+ l 🇧🇾
+DESCRIPTION:Upphaf leiks: 13:00 (Europe/Madrid) · Bikar Hvíta-Rússland
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210508-miory-lepel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210508T110000Z
+DTEND:20210508T124500Z
+SUMMARY:Miory 0-3 Lepel
+DESCRIPTION:Bikar Hvíta-Rússland
+END:VEVENT
+BEGIN:VEVENT
 UID:belarusiancup-20260503-gazovik-vitebsk-miory-dia@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260503
 DTEND;VALUE=DATE:20260504
 SUMMARY:MIORY | Bikar Hvíta-Rússland | Önnur umferð - Vitebsk Region | 
@@ -18,7 +54,7 @@ DESCRIPTION:Upphaf leiks: 05:00 (Europe/Madrid) · Bikar Hvíta-Rússland\n
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260503-gazovik-vitebsk-miory@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260503T030000Z
 DTEND:20260503T044500Z
 SUMMARY:Gazovik Vitebsk 1-0 Miory

@@ -7,8 +7,155 @@ X-WR-CALNAME:Veleçiku · Pokal Albanija
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:kupashqiperise-20201101-bylis-veleciku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201101
+DTEND;VALUE=DATE:20201102
+SUMMARY:VELEÇIKU | Pokal Albanija | Prvi krog | ✈️ | Bylis 🇦🇱
+DESCRIPTION:Začetek: 13:30 (Europe/Madrid) · Pokal Albanija\nStadion: Adu
+ sh Muça Stadium\, Ballsh
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20201101-bylis-veleciku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201101T123000Z
+DTEND:20201101T141500Z
+SUMMARY:Bylis 2-1 Veleçiku
+DESCRIPTION:Pokal Albanija
+LOCATION:Adush Muça Stadium\, Ballsh
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20210922-veleciku-skenderbeu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210922
+DTEND;VALUE=DATE:20210923
+SUMMARY:VELEÇIKU | Pokal Albanija | Prvi krog | 🏟️ | Skënderbeu 🇦
+ 🇱
+DESCRIPTION:Začetek: 16:00 (Europe/Madrid) · Pokal Albanija\nStadion: Res
+ hit Rusi Stadium\, Shkodër
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20210922-veleciku-skenderbeu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210922T140000Z
+DTEND:20210922T154500Z
+SUMMARY:Veleçiku 0-3 Skënderbeu
+DESCRIPTION:Pokal Albanija
+LOCATION:Reshit Rusi Stadium\, Shkodër
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20211013-skenderbeu-veleciku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211013
+DTEND;VALUE=DATE:20211014
+SUMMARY:VELEÇIKU | Pokal Albanija | Prvi krog | ✈️ | Skënderbeu 🇦
+ 🇱
+DESCRIPTION:Začetek: 13:30 (Europe/Madrid) · Pokal Albanija\nStadion: Tro
+ pikal Complex\, Durrës
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20211013-skenderbeu-veleciku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211013T113000Z
+DTEND:20211013T131500Z
+SUMMARY:Skënderbeu 4-0 Veleçiku
+DESCRIPTION:Pokal Albanija
+LOCATION:Tropikal Complex\, Durrës
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20220915-veleciku-murlani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220915
+DTEND;VALUE=DATE:20220916
+SUMMARY:VELEÇIKU | Pokal Albanija | Predkrog | 🏟️ | Murlani 🇦🇱
+DESCRIPTION:Začetek: 15:00 (Europe/Madrid) · Pokal Albanija\nStadion: Kom
+ pleksi Vëllezërit Duli\, Koplik
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20220915-veleciku-murlani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220915T130000Z
+DTEND:20220915T144500Z
+SUMMARY:Veleçiku 3-0 Murlani
+DESCRIPTION:Pokal Albanija
+LOCATION:Kompleksi Vëllezërit Duli\, Koplik
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20220928-veleciku-tirana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220928
+DTEND;VALUE=DATE:20220929
+SUMMARY:VELEÇIKU | Pokal Albanija | Prvi krog | 🏟️ | Tirana 🇦🇱
+DESCRIPTION:Začetek: 15:00 (Europe/Madrid) · Pokal Albanija\nStadion: Kom
+ pleksi Vëllezërit Duli\, Koplik
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20220928-veleciku-tirana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220928T130000Z
+DTEND:20220928T144500Z
+SUMMARY:Veleçiku 0-3 Tirana
+DESCRIPTION:Pokal Albanija
+LOCATION:Kompleksi Vëllezërit Duli\, Koplik
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20221012-tirana-veleciku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221012
+DTEND;VALUE=DATE:20221013
+SUMMARY:VELEÇIKU | Pokal Albanija | Prvi krog | ✈️ | Tirana 🇦🇱
+DESCRIPTION:Začetek: 14:00 (Europe/Madrid) · Pokal Albanija\nStadion: Sk
+ ënder Halili Complex\, Tirana
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20221012-tirana-veleciku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221012T120000Z
+DTEND:20221012T134500Z
+SUMMARY:Tirana 2-2 Veleçiku
+DESCRIPTION:Pokal Albanija
+LOCATION:Skënder Halili Complex\, Tirana
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20231018-turbina-veleciku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231018
+DTEND;VALUE=DATE:20231019
+SUMMARY:VELEÇIKU | Pokal Albanija | 1/32 finala | ✈️ | Turbina 🇦
+ 🇱
+DESCRIPTION:Začetek: 13:30 (Europe/Madrid) · Pokal Albanija\nStadion: Nex
+ hip Trungu Stadium\, Cërrik
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20231018-turbina-veleciku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231018T113000Z
+DTEND:20231018T131500Z
+SUMMARY:Turbina 4-0 Veleçiku
+DESCRIPTION:Pokal Albanija
+LOCATION:Nexhip Trungu Stadium\, Cërrik
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20241016-korabi-veleciku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241016
+DTEND;VALUE=DATE:20241017
+SUMMARY:VELEÇIKU | Pokal Albanija | 1/32 finala | ✈️ | Korabi 🇦🇱
+DESCRIPTION:Začetek: 13:30 (Europe/Madrid) · Pokal Albanija\nStadion: Fus
+ ha e Sportit Ahmetaq\, Ahmetaq
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20241016-korabi-veleciku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241016T113000Z
+DTEND:20241016T131500Z
+SUMMARY:Korabi 5-2 Veleçiku
+DESCRIPTION:Pokal Albanija
+LOCATION:Fusha e Sportit Ahmetaq\, Ahmetaq
+END:VEVENT
+BEGIN:VEVENT
 UID:kupashqiperise-20261007-iliria-veleciku-dia@sportcal
-DTSTAMP:20261212T025315Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:VELEÇIKU | Pokal Albanija | 1/32 finala | ✈️ | Iliria 🇦🇱
@@ -17,7 +164,7 @@ DESCRIPTION:Začetek: 13:30 (Europe/Madrid) · Pokal Albanija\nStadion: Tof
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20261007-iliria-veleciku@sportcal
-DTSTAMP:20261212T025315Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261007T113000Z
 DTEND:20261007T131500Z
 SUMMARY:Iliria 4-3 Veleçiku

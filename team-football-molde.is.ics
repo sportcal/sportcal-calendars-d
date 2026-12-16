@@ -8,8 +8,101 @@ X-WR-CALDESC:Totes les competicions: Conference League\, Eliteserien\, Euro
  pa League\, Norwegian Cup.
 X-SPORTCAL-COMBINED:conference,eliteserienno,europa,norwegiancup
 BEGIN:VEVENT
+UID:norwegiancup-20120501-sunndal-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120501
+DTEND;VALUE=DATE:20120502
+SUMMARY:MOLDE | Noregsbikarinn | Fyrsta umferð | ✈️ | Sunndal 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Sande Stadion\, Sunndalsøra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120501-sunndal-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120501T160000Z
+DTEND:20120501T174500Z
+SUMMARY:Sunndal 0-4 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Sande Stadion\, Sunndalsøra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120509-verdal-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120509
+DTEND;VALUE=DATE:20120510
+SUMMARY:MOLDE | Noregsbikarinn | Önnur umferð | ✈️ | Verdal 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Verdal Stadion\, Verdalsøra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120509-verdal-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120509T160000Z
+DTEND:20120509T174500Z
+SUMMARY:Verdal 0-2 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Verdal Stadion\, Verdalsøra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120620-molde-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120620
+DTEND;VALUE=DATE:20120621
+SUMMARY:MOLDE | Noregsbikarinn | Þriðja umferð | 🏟️ | HamKam 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120620-molde-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120620T160000Z
+DTEND:20120620T174500Z
+SUMMARY:Molde 3-2 HamKam
+DESCRIPTION:Noregsbikarinn
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120627-molde-rosenborg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120627
+DTEND;VALUE=DATE:20120628
+SUMMARY:MOLDE | Noregsbikarinn | Fjórða umferð | 🏟️ | Rosenborg 
+ 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120627-molde-rosenborg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120627T160000Z
+DTEND:20120627T174500Z
+SUMMARY:Molde 4-3 Rosenborg
+DESCRIPTION:Noregsbikarinn
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120818-molde-sandefjord-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120818
+DTEND;VALUE=DATE:20120819
+SUMMARY:MOLDE | Noregsbikarinn | Fjórðungsúrslit | 🏟️ | Sandefjord 
+ 🇳🇴
+DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120818-molde-sandefjord@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120818T150000Z
+DTEND:20120818T164500Z
+SUMMARY:Molde 2-1 Sandefjord
+DESCRIPTION:Noregsbikarinn
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20120920-fc-kopenhagen-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20120920
 DTEND;VALUE=DATE:20120921
 SUMMARY:MOLDE | Evrópudeildin | U1 | ✈️ | FC Kopenhagen 🇩🇰
@@ -18,7 +111,7 @@ DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120920-fc-kopenhagen-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20120920T170000Z
 DTEND:20120920T184500Z
 SUMMARY:FC Kopenhagen 2-1 Molde
@@ -26,8 +119,26 @@ DESCRIPTION:Evrópudeild UEFA
 LOCATION:Parken Stadium\, Copenhagen
 END:VEVENT
 BEGIN:VEVENT
+UID:norwegiancup-20120926-troms-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120926
+DTEND;VALUE=DATE:20120927
+SUMMARY:MOLDE | Noregsbikarinn | Undanúrslit | ✈️ | Tromsø 🇳🇴
+DESCRIPTION:Upphaf leiks: 20:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Alfheim Stadion\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120926-troms-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120926T180000Z
+DTEND:20120926T194500Z
+SUMMARY:Tromsø 2-1 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Alfheim Stadion\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20121004-molde-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20121004
 DTEND;VALUE=DATE:20121005
 SUMMARY:MOLDE | Evrópudeildin | U2 | 🏟️ | VfB Stuttgart 🇩🇪
@@ -36,7 +147,7 @@ DESCRIPTION:Upphaf leiks: 21:05 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121004-molde-vfb-stuttgart@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20121004T190500Z
 DTEND:20121004T205000Z
 SUMMARY:Molde 2-0 VfB Stuttgart
@@ -45,7 +156,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121025-fcsb-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20121025
 DTEND;VALUE=DATE:20121026
 SUMMARY:MOLDE | Evrópudeildin | U3 | ✈️ | FCSB
@@ -54,7 +165,7 @@ DESCRIPTION:Upphaf leiks: 21:05 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121025-fcsb-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20121025T190500Z
 DTEND:20121025T205000Z
 SUMMARY:FCSB 2-0 Molde
@@ -63,7 +174,7 @@ LOCATION:Arena Națională\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121108-molde-fcsb-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20121108
 DTEND;VALUE=DATE:20121109
 SUMMARY:MOLDE | Evrópudeildin | U4 | 🏟️ | FCSB
@@ -72,7 +183,7 @@ DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121108-molde-fcsb@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20121108T180000Z
 DTEND:20121108T194500Z
 SUMMARY:Molde 1-2 FCSB
@@ -81,7 +192,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121122-molde-fc-kopenhagen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20121122
 DTEND;VALUE=DATE:20121123
 SUMMARY:MOLDE | Evrópudeildin | U5 | 🏟️ | FC Kopenhagen 🇩🇰
@@ -90,7 +201,7 @@ DESCRIPTION:Upphaf leiks: 21:05 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121122-molde-fc-kopenhagen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20121122T200500Z
 DTEND:20121122T215000Z
 SUMMARY:Molde 1-2 FC Kopenhagen
@@ -99,7 +210,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121206-vfb-stuttgart-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20121206
 DTEND;VALUE=DATE:20121207
 SUMMARY:MOLDE | Evrópudeildin | U6 | ✈️ | VfB Stuttgart 🇩🇪
@@ -108,7 +219,7 @@ DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121206-vfb-stuttgart-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20121206T180000Z
 DTEND:20121206T194500Z
 SUMMARY:VfB Stuttgart 0-1 Molde
@@ -116,8 +227,364 @@ DESCRIPTION:Evrópudeild UEFA
 LOCATION:Mercedes-Benz Arena\, Stuttgart
 END:VEVENT
 BEGIN:VEVENT
+UID:norwegiancup-20130417-elnesvagen-omegn-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:MOLDE | Noregsbikarinn | Fyrsta umferð | ✈️ | Elnesvågen/Omeg
+ n 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Elnesvågen Stadion\, Elnesvågen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-elnesvagen-omegn-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130417T160000Z
+DTEND:20130417T174500Z
+SUMMARY:Elnesvågen/Omegn 0-5 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Elnesvågen Stadion\, Elnesvågen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130502-byasen-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130502
+DTEND;VALUE=DATE:20130503
+SUMMARY:MOLDE | Noregsbikarinn | Önnur umferð | ✈️ | Byåsen 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Byåsen Arena\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130502-byasen-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130502T160000Z
+DTEND:20130502T174500Z
+SUMMARY:Byåsen 1-5 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Byåsen Arena\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130529-h-dd-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130529
+DTEND;VALUE=DATE:20130530
+SUMMARY:MOLDE | Noregsbikarinn | Þriðja umferð | ✈️ | Hødd 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Høddvoll Stadion\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130529-h-dd-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130529T160000Z
+DTEND:20130529T174500Z
+SUMMARY:Hødd 2-2 Molde
+DESCRIPTION:Noregsbikarinn\nMolde won 5–4 on penalties.
+LOCATION:Høddvoll Stadion\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130619-molde-ranheim-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130619
+DTEND;VALUE=DATE:20130620
+SUMMARY:MOLDE | Noregsbikarinn | Fjórða umferð | 🏟️ | Ranheim 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130619-molde-ranheim@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130619T160000Z
+DTEND:20130619T174500Z
+SUMMARY:Molde 6-0 Ranheim
+DESCRIPTION:Noregsbikarinn
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130703-molde-mj-ndalen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130703
+DTEND;VALUE=DATE:20130704
+SUMMARY:MOLDE | Noregsbikarinn | Fjórðungsúrslit | 🏟️ | Mjøndalen 
+ 🇳🇴
+DESCRIPTION:Upphaf leiks: 19:35 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130703-molde-mj-ndalen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130703T173500Z
+DTEND:20130703T192000Z
+SUMMARY:Molde 2-0 Mjøndalen
+DESCRIPTION:Noregsbikarinn
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130926-lillestr-m-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130926
+DTEND;VALUE=DATE:20130927
+SUMMARY:MOLDE | Noregsbikarinn | Undanúrslit | ✈️ | Lillestrøm 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 20:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Åråsen Stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130926-lillestr-m-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130926T180000Z
+DTEND:20130926T194500Z
+SUMMARY:Lillestrøm 2-2 Molde
+DESCRIPTION:Noregsbikarinn\nMolde won 5–4 on penalties.
+LOCATION:Åråsen Stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20131124-rosenborg-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131124
+DTEND;VALUE=DATE:20131125
+SUMMARY:MOLDE | Noregsbikarinn | Úrslitaleikur | ✈️ | Rosenborg 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 13:15 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20131124-rosenborg-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131124T121500Z
+DTEND:20131124T140000Z
+SUMMARY:Rosenborg 2-4 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-surnadal-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140424
+DTEND;VALUE=DATE:20140425
+SUMMARY:MOLDE | Noregsbikarinn | Fyrsta umferð | ✈️ | Surnadal 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Syltøran Stadion\, Surnadalsøra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-surnadal-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140424T160000Z
+DTEND:20140424T174500Z
+SUMMARY:Surnadal 0-9 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Syltøran Stadion\, Surnadalsøra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140507-strindheim-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140507
+DTEND;VALUE=DATE:20140508
+SUMMARY:MOLDE | Noregsbikarinn | Önnur umferð | ✈️ | Strindheim 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Strindheim Kunstgress\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140507-strindheim-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140507T160000Z
+DTEND:20140507T174500Z
+SUMMARY:Strindheim 0-1 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Strindheim Kunstgress\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140604-flor-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140604
+DTEND;VALUE=DATE:20140605
+SUMMARY:MOLDE | Noregsbikarinn | Þriðja umferð | ✈️ | Florø 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Florø Stadion\, Florø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140604-flor-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140604T160000Z
+DTEND:20140604T174500Z
+SUMMARY:Florø 1-2 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Florø Stadion\, Florø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140627-molde-mj-ndalen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140627
+DTEND;VALUE=DATE:20140628
+SUMMARY:MOLDE | Noregsbikarinn | Fjórða umferð | 🏟️ | Mjøndalen 
+ 🇳🇴
+DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140627-molde-mj-ndalen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140627T170000Z
+DTEND:20140627T184500Z
+SUMMARY:Molde 4-1 Mjøndalen
+DESCRIPTION:Noregsbikarinn
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140813-molde-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140813
+DTEND;VALUE=DATE:20140814
+SUMMARY:MOLDE | Noregsbikarinn | Fjórðungsúrslit | 🏟️ | Viking 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 20:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140813-molde-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140813T180000Z
+DTEND:20140813T194500Z
+SUMMARY:Molde 5-1 Viking
+DESCRIPTION:Noregsbikarinn
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140924-stab-k-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140924
+DTEND;VALUE=DATE:20140925
+SUMMARY:MOLDE | Noregsbikarinn | Undanúrslit | ✈️ | Stabæk 🇳🇴
+DESCRIPTION:Upphaf leiks: 20:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Nadderud Stadion\, Bærum
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140924-stab-k-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140924T180000Z
+DTEND:20140924T194500Z
+SUMMARY:Stabæk 0-1 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Nadderud Stadion\, Bærum
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20141123-odd-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141123
+DTEND;VALUE=DATE:20141124
+SUMMARY:MOLDE | Noregsbikarinn | Úrslitaleikur | ✈️ | Odd 🇳🇴
+DESCRIPTION:Upphaf leiks: 13:15 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20141123-odd-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141123T121500Z
+DTEND:20141123T140000Z
+SUMMARY:Odd 0-2 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-brattvag-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150422
+DTEND;VALUE=DATE:20150423
+SUMMARY:MOLDE | Noregsbikarinn | Fyrsta umferð | ✈️ | Brattvåg 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Brattvåg gras\, Brattvåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-brattvag-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150422T160000Z
+DTEND:20150422T174500Z
+SUMMARY:Brattvåg 0-2 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Brattvåg gras\, Brattvåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150507-tr-ff-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150507
+DTEND;VALUE=DATE:20150508
+SUMMARY:MOLDE | Noregsbikarinn | Önnur umferð | ✈️ | Træff 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Reknesbanen\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150507-tr-ff-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150507T160000Z
+DTEND:20150507T174500Z
+SUMMARY:Træff 0-2 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Reknesbanen\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150602-fyllingsdalen-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150602
+DTEND;VALUE=DATE:20150603
+SUMMARY:MOLDE | Noregsbikarinn | Þriðja umferð | ✈️ | Fyllingsdalen 
+ 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Varden Amfi\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150602-fyllingsdalen-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150602T160000Z
+DTEND:20150602T174500Z
+SUMMARY:Fyllingsdalen 0-4 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Varden Amfi\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150624-molde-kvik-halden-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150624
+DTEND;VALUE=DATE:20150625
+SUMMARY:MOLDE | Noregsbikarinn | Fjórða umferð | 🏟️ | Kvik Halden 
+ 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150624-molde-kvik-halden@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150624T160000Z
+DTEND:20150624T174500Z
+SUMMARY:Molde 3-0 Kvik Halden
+DESCRIPTION:Noregsbikarinn
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150812-viking-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150812
+DTEND;VALUE=DATE:20150813
+SUMMARY:MOLDE | Noregsbikarinn | Fjórðungsúrslit | ✈️ | Viking 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 20:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Viking Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150812-viking-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150812T180000Z
+DTEND:20150812T194500Z
+SUMMARY:Viking 3-0 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Viking Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20150917-fenerbahce-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20150917
 DTEND;VALUE=DATE:20150918
 SUMMARY:MOLDE | Evrópudeildin | U1 | ✈️ | Fenerbahçe 🇹🇷
@@ -126,7 +593,7 @@ DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150917-fenerbahce-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20150917T170000Z
 DTEND:20150917T184500Z
 SUMMARY:Fenerbahçe 1-3 Molde
@@ -135,7 +602,7 @@ LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151001-molde-ajax-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20151001
 DTEND;VALUE=DATE:20151002
 SUMMARY:MOLDE | Evrópudeildin | U2 | 🏟️ | Ajax 🇳🇱
@@ -144,7 +611,7 @@ DESCRIPTION:Upphaf leiks: 21:05 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151001-molde-ajax@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20151001T190500Z
 DTEND:20151001T205000Z
 SUMMARY:Molde 1-1 Ajax
@@ -153,7 +620,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151022-molde-celtic-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20151022
 DTEND;VALUE=DATE:20151023
 SUMMARY:MOLDE | Evrópudeildin | U3 | 🏟️ | Celtic 🇬🇧
@@ -162,7 +629,7 @@ DESCRIPTION:Upphaf leiks: 21:05 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151022-molde-celtic@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20151022T190500Z
 DTEND:20151022T205000Z
 SUMMARY:Molde 3-1 Celtic
@@ -171,7 +638,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151105-celtic-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20151105
 DTEND;VALUE=DATE:20151106
 SUMMARY:MOLDE | Evrópudeildin | U4 | ✈️ | Celtic 🇬🇧
@@ -180,7 +647,7 @@ DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151105-celtic-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20151105T180000Z
 DTEND:20151105T194500Z
 SUMMARY:Celtic 1-2 Molde
@@ -189,7 +656,7 @@ LOCATION:Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151126-molde-fenerbahce-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20151126
 DTEND;VALUE=DATE:20151127
 SUMMARY:MOLDE | Evrópudeildin | U5 | 🏟️ | Fenerbahçe 🇹🇷
@@ -198,7 +665,7 @@ DESCRIPTION:Upphaf leiks: 21:05 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151126-molde-fenerbahce@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20151126T200500Z
 DTEND:20151126T215000Z
 SUMMARY:Molde 0-2 Fenerbahçe
@@ -207,7 +674,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151210-ajax-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20151210
 DTEND;VALUE=DATE:20151211
 SUMMARY:MOLDE | Evrópudeildin | U6 | ✈️ | Ajax 🇳🇱
@@ -216,7 +683,7 @@ DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151210-ajax-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20151210T180000Z
 DTEND:20151210T194500Z
 SUMMARY:Ajax 1-1 Molde
@@ -225,7 +692,7 @@ LOCATION:Amsterdam Arena\, Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160218-sevilla-fc-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20160218
 DTEND;VALUE=DATE:20160219
 SUMMARY:MOLDE | Evrópudeildin | 32-liða úrslit | ✈️ | Sevilla FC
@@ -234,7 +701,7 @@ DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160218-sevilla-fc-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20160218T180000Z
 DTEND:20160218T194500Z
 SUMMARY:Sevilla FC 3-0 Molde
@@ -243,7 +710,7 @@ LOCATION:Ramón Sánchez Pizjuán\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160225-molde-sevilla-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20160225
 DTEND;VALUE=DATE:20160226
 SUMMARY:MOLDE | Evrópudeildin | 32-liða úrslit | 🏟️ | Sevilla FC
@@ -252,7 +719,7 @@ DESCRIPTION:Upphaf leiks: 21:05 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160225-molde-sevilla-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20160225T200500Z
 DTEND:20160225T215000Z
 SUMMARY:Molde 1-0 Sevilla FC
@@ -260,8 +727,268 @@ DESCRIPTION:Evrópudeild UEFA
 LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
+UID:norwegiancup-20160413-kristiansund-fk-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160413
+DTEND;VALUE=DATE:20160414
+SUMMARY:MOLDE | Noregsbikarinn | Fyrsta umferð | ✈️ | Kristiansund FK 
+ 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Gressbanen\, Kristiansund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-kristiansund-fk-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160413T160000Z
+DTEND:20160413T174500Z
+SUMMARY:Kristiansund FK 0-6 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Gressbanen\, Kristiansund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160427-grorud-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160427
+DTEND;VALUE=DATE:20160428
+SUMMARY:MOLDE | Noregsbikarinn | Önnur umferð | ✈️ | Grorud 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Grorud Matchbane\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160427-grorud-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160427T160000Z
+DTEND:20160427T174500Z
+SUMMARY:Grorud 2-3 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Grorud Matchbane\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160504-stj-rdals-blink-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160504
+DTEND;VALUE=DATE:20160505
+SUMMARY:MOLDE | Noregsbikarinn | Þriðja umferð | ✈️ | Stjørdals-Bli
+ nk 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Nye Blinkbanen\, Stjørdalshalsen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160504-stj-rdals-blink-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160504T160000Z
+DTEND:20160504T174500Z
+SUMMARY:Stjørdals-Blink 2-1 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Nye Blinkbanen\, Stjørdalshalsen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-volda-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170426
+DTEND;VALUE=DATE:20170427
+SUMMARY:MOLDE | Noregsbikarinn | Fyrsta umferð | ✈️ | Volda 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Volda Stadion\, Volda
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-volda-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170426T160000Z
+DTEND:20170426T174500Z
+SUMMARY:Volda 2-3 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Volda Stadion\, Volda
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170524-h-dd-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170524
+DTEND;VALUE=DATE:20170525
+SUMMARY:MOLDE | Noregsbikarinn | Önnur umferð | ✈️ | Hødd 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Høddvoll Stadion\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170524-h-dd-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170524T160000Z
+DTEND:20170524T174500Z
+SUMMARY:Hødd 1-2 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Høddvoll Stadion\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170601-kfum-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170601
+DTEND;VALUE=DATE:20170602
+SUMMARY:MOLDE | Noregsbikarinn | Þriðja umferð | ✈️ | KFUM 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: KFUM Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170601-kfum-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170601T160000Z
+DTEND:20170601T174500Z
+SUMMARY:KFUM 1-2 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:KFUM Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170809-haugesund-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170809
+DTEND;VALUE=DATE:20170810
+SUMMARY:MOLDE | Noregsbikarinn | Fjórða umferð | ✈️ | Haugesund 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:30 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Haugesund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170809-haugesund-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170809T163000Z
+DTEND:20170809T181500Z
+SUMMARY:Haugesund 0-2 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Haugesund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170827-molde-kristiansund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170827
+DTEND;VALUE=DATE:20170828
+SUMMARY:MOLDE | Noregsbikarinn | Fjórðungsúrslit | 🏟️ | Kristiansun
+ d 🇳🇴
+DESCRIPTION:Upphaf leiks: 17:45 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170827-molde-kristiansund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170827T154500Z
+DTEND:20170827T173000Z
+SUMMARY:Molde 2-1 Kristiansund
+DESCRIPTION:Noregsbikarinn
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170921-molde-lillestr-m-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170921
+DTEND;VALUE=DATE:20170922
+SUMMARY:MOLDE | Noregsbikarinn | Undanúrslit | 🏟️ | Lillestrøm 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170921-molde-lillestr-m@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170921T170000Z
+DTEND:20170921T184500Z
+SUMMARY:Molde 0-3 Lillestrøm
+DESCRIPTION:Noregsbikarinn
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-tr-ff-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:MOLDE | Noregsbikarinn | Fyrsta umferð | ✈️ | Træff 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Reknesbanen\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-tr-ff-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T160000Z
+DTEND:20180418T174500Z
+SUMMARY:Træff 1-6 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Reknesbanen\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180502-brattvag-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180502
+DTEND;VALUE=DATE:20180503
+SUMMARY:MOLDE | Noregsbikarinn | Önnur umferð | ✈️ | Brattvåg 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Brattvåg gras\, Brattvåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180502-brattvag-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180502T160000Z
+DTEND:20180502T174500Z
+SUMMARY:Brattvåg 1-0 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Brattvåg gras\, Brattvåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-eide-omegn-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190501
+DTEND;VALUE=DATE:20190502
+SUMMARY:MOLDE | Noregsbikarinn | Fyrsta umferð | ✈️ | Eide/Omegn 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Eide Kunstgressbane\, Eide
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-eide-omegn-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190501T160000Z
+DTEND:20190501T174500Z
+SUMMARY:Eide/Omegn 0-5 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Eide Kunstgressbane\, Eide
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190523-sunndal-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190523
+DTEND;VALUE=DATE:20190524
+SUMMARY:MOLDE | Noregsbikarinn | Önnur umferð | ✈️ | Sunndal 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Sande Stadion\, Sunndalsøra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190523-sunndal-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190523T160000Z
+DTEND:20190523T174500Z
+SUMMARY:Sunndal 0-4 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Sande Stadion\, Sunndalsøra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190619-aalesund-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190619
+DTEND;VALUE=DATE:20190620
+SUMMARY:MOLDE | Noregsbikarinn | Þriðja umferð | ✈️ | Aalesund 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 20:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190619-aalesund-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190619T180000Z
+DTEND:20190619T194500Z
+SUMMARY:Aalesund 4-0 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20201022-dundalk-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201022
 DTEND;VALUE=DATE:20201023
 SUMMARY:MOLDE | Evrópudeildin | U1 | ✈️ | Dundalk
@@ -269,7 +996,7 @@ DESCRIPTION:Upphaf leiks: 18:55 (Europe/Madrid) · Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201022-dundalk-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201022T165500Z
 DTEND:20201022T184000Z
 SUMMARY:Dundalk 1-2 Molde
@@ -277,7 +1004,7 @@ DESCRIPTION:Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201029-molde-rapid-wien-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201029
 DTEND;VALUE=DATE:20201030
 SUMMARY:MOLDE | Evrópudeildin | U2 | 🏟️ | Rapid Wien
@@ -285,7 +1012,7 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201029-molde-rapid-wien@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201029T200000Z
 DTEND:20201029T214500Z
 SUMMARY:Molde 1-0 Rapid Wien
@@ -293,7 +1020,7 @@ DESCRIPTION:Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201105-arsenal-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201105
 DTEND;VALUE=DATE:20201106
 SUMMARY:MOLDE | Evrópudeildin | U3 | ✈️ | Arsenal 🇬🇧
@@ -301,7 +1028,7 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201105-arsenal-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201105T200000Z
 DTEND:20201105T214500Z
 SUMMARY:Arsenal 4-1 Molde
@@ -309,7 +1036,7 @@ DESCRIPTION:Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201126-molde-arsenal-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201126
 DTEND;VALUE=DATE:20201127
 SUMMARY:MOLDE | Evrópudeildin | U4 | 🏟️ | Arsenal 🇬🇧
@@ -317,7 +1044,7 @@ DESCRIPTION:Upphaf leiks: 18:55 (Europe/Madrid) · Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201126-molde-arsenal@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201126T175500Z
 DTEND:20201126T194000Z
 SUMMARY:Molde 0-3 Arsenal
@@ -325,7 +1052,7 @@ DESCRIPTION:Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201203-molde-dundalk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201203
 DTEND;VALUE=DATE:20201204
 SUMMARY:MOLDE | Evrópudeildin | U5 | 🏟️ | Dundalk
@@ -333,7 +1060,7 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201203-molde-dundalk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201203T200000Z
 DTEND:20201203T214500Z
 SUMMARY:Molde 3-1 Dundalk
@@ -341,7 +1068,7 @@ DESCRIPTION:Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201210-rapid-wien-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201210
 DTEND;VALUE=DATE:20201211
 SUMMARY:MOLDE | Evrópudeildin | U6 | ✈️ | Rapid Wien
@@ -349,7 +1076,7 @@ DESCRIPTION:Upphaf leiks: 18:55 (Europe/Madrid) · Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201210-rapid-wien-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201210T175500Z
 DTEND:20201210T194000Z
 SUMMARY:Rapid Wien 2-2 Molde
@@ -357,7 +1084,7 @@ DESCRIPTION:Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210218-molde-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210218
 DTEND;VALUE=DATE:20210219
 SUMMARY:MOLDE | Evrópudeildin | 32-liða úrslit | 🏟️ | 1899 Hoffenhe
@@ -366,7 +1093,7 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210218-molde-1899-hoffenheim@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210218T200000Z
 DTEND:20210218T214500Z
 SUMMARY:Molde 3-3 1899 Hoffenheim
@@ -374,7 +1101,7 @@ DESCRIPTION:Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210225-1899-hoffenheim-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210225
 DTEND;VALUE=DATE:20210226
 SUMMARY:MOLDE | Evrópudeildin | 32-liða úrslit | ✈️ | 1899 Hoffenhei
@@ -384,7 +1111,7 @@ DESCRIPTION:Upphaf leiks: 18:55 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210225-1899-hoffenheim-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210225T175500Z
 DTEND:20210225T194000Z
 SUMMARY:1899 Hoffenheim 0-2 Molde
@@ -393,7 +1120,7 @@ LOCATION:PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210311-granada-cf-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210311
 DTEND;VALUE=DATE:20210312
 SUMMARY:MOLDE | Evrópudeildin | 16-liða úrslit | ✈️ | Granada CF
@@ -401,7 +1128,7 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210311-granada-cf-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210311T200000Z
 DTEND:20210311T214500Z
 SUMMARY:Granada CF 2-0 Molde
@@ -409,7 +1136,7 @@ DESCRIPTION:Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210318-molde-granada-cf-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210318
 DTEND;VALUE=DATE:20210319
 SUMMARY:MOLDE | Evrópudeildin | 16-liða úrslit | 🏟️ | Granada CF
@@ -417,15 +1144,201 @@ DESCRIPTION:Upphaf leiks: 18:55 (Europe/Madrid) · Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210318-molde-granada-cf@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210318T175500Z
 DTEND:20210318T194000Z
 SUMMARY:Molde 2-1 Granada CF
 DESCRIPTION:Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
+UID:norwegiancup-20210725-spjelkavik-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210725
+DTEND;VALUE=DATE:20210726
+SUMMARY:MOLDE | Noregsbikarinn | Fyrsta umferð | ✈️ | Spjelkavik 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 15:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Spjelkavik Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-spjelkavik-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210725T130000Z
+DTEND:20210725T144500Z
+SUMMARY:Spjelkavik 1-4 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Spjelkavik Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210801-h-dd-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210801
+DTEND;VALUE=DATE:20210802
+SUMMARY:MOLDE | Noregsbikarinn | Önnur umferð | ✈️ | Hødd 🇳🇴
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Nye Høddvoll\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210801-h-dd-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210801T140000Z
+DTEND:20210801T154500Z
+SUMMARY:Hødd 1-2 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Nye Høddvoll\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210922-bryne-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210922
+DTEND;VALUE=DATE:20210923
+SUMMARY:MOLDE | Noregsbikarinn | Þriðja umferð | ✈️ | Bryne 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Bryne Stadion\, Bryne
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210922-bryne-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210922T160000Z
+DTEND:20210922T174500Z
+SUMMARY:Bryne 1-4 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Bryne Stadion\, Bryne
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220313-molde-odd-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220313
+DTEND;VALUE=DATE:20220314
+SUMMARY:MOLDE | Noregsbikarinn | Fjórða umferð | 🏟️ | Odd 🇳🇴
+DESCRIPTION:Upphaf leiks: 20:10 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220313-molde-odd@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220313T191000Z
+DTEND:20220313T205500Z
+SUMMARY:Molde 3-2 Odd
+DESCRIPTION:Noregsbikarinn
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220320-molde-sarpsborg-08-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220320
+DTEND;VALUE=DATE:20220321
+SUMMARY:MOLDE | Noregsbikarinn | Fjórðungsúrslit | 🏟️ | Sarpsborg 0
+ 8 🇳🇴
+DESCRIPTION:Upphaf leiks: 16:15 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220320-molde-sarpsborg-08@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220320T151500Z
+DTEND:20220320T170000Z
+SUMMARY:Molde 4-2 Sarpsborg 08
+DESCRIPTION:Noregsbikarinn
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220406-molde-str-msgodset-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220406
+DTEND;VALUE=DATE:20220407
+SUMMARY:MOLDE | Noregsbikarinn | Undanúrslit | 🏟️ | Strømsgodset 
+ 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220406-molde-str-msgodset@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220406T160000Z
+DTEND:20220406T174500Z
+SUMMARY:Molde 3-0 Strømsgodset
+DESCRIPTION:Noregsbikarinn
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220501-bod-glimt-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220501
+DTEND;VALUE=DATE:20220502
+SUMMARY:MOLDE | Noregsbikarinn | Úrslitaleikur | ✈️ | Bodø/Glimt 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220501-bod-glimt-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220501T140000Z
+DTEND:20220501T154500Z
+SUMMARY:Bodø/Glimt 0-1 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220518-herd-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220518
+DTEND;VALUE=DATE:20220519
+SUMMARY:MOLDE | Noregsbikarinn | Fyrsta umferð | ✈️ | Herd 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: AMFI Moa Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220518-herd-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220518T160000Z
+DTEND:20220518T174500Z
+SUMMARY:Herd 0-2 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:AMFI Moa Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220622-brattvag-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220622
+DTEND;VALUE=DATE:20220623
+SUMMARY:MOLDE | Noregsbikarinn | Önnur umferð | ✈️ | Brattvåg 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Brattvåg Kunstgress\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220622-brattvag-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220622T160000Z
+DTEND:20220622T174500Z
+SUMMARY:Brattvåg 2-4 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Brattvåg Kunstgress\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220629-eidsvold-turn-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220629
+DTEND;VALUE=DATE:20220630
+SUMMARY:MOLDE | Noregsbikarinn | Þriðja umferð | ✈️ | Eidsvold Turn 
+ 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Myhrer Stadion\, Eidsvoll
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220629-eidsvold-turn-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220629T160000Z
+DTEND:20220629T174500Z
+SUMMARY:Eidsvold Turn 1-4 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Myhrer Stadion\, Eidsvoll
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20220908-molde-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20220908
 DTEND;VALUE=DATE:20220909
 SUMMARY:MOLDE | Sambandsdeildin | U1 | 🏟️ | KAA Gent 🇧🇪
@@ -433,7 +1346,7 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220908-molde-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20220908T190000Z
 DTEND:20220908T204500Z
 SUMMARY:Molde 0-0 KAA Gent
@@ -441,7 +1354,7 @@ DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220915-djurgarden-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20220915
 DTEND;VALUE=DATE:20220916
 SUMMARY:MOLDE | Sambandsdeildin | U2 | ✈️ | Djurgården
@@ -449,7 +1362,7 @@ DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220915-djurgarden-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20220915T164500Z
 DTEND:20220915T183000Z
 SUMMARY:Djurgården 3-2 Molde
@@ -457,7 +1370,7 @@ DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221006-molde-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221006
 DTEND;VALUE=DATE:20221007
 SUMMARY:MOLDE | Sambandsdeildin | U3 | 🏟️ | Shamrock Rovers
@@ -465,7 +1378,7 @@ DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221006-molde-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221006T164500Z
 DTEND:20221006T183000Z
 SUMMARY:Molde 3-0 Shamrock Rovers
@@ -473,7 +1386,7 @@ DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221013-shamrock-rovers-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221013
 DTEND;VALUE=DATE:20221014
 SUMMARY:MOLDE | Sambandsdeildin | U4 | ✈️ | Shamrock Rovers
@@ -481,7 +1394,7 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221013-shamrock-rovers-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221013T190000Z
 DTEND:20221013T204500Z
 SUMMARY:Shamrock Rovers 0-2 Molde
@@ -489,7 +1402,7 @@ DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221027-molde-djurgarden-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221027
 DTEND;VALUE=DATE:20221028
 SUMMARY:MOLDE | Sambandsdeildin | U5 | 🏟️ | Djurgården
@@ -497,7 +1410,7 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221027-molde-djurgarden@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221027T190000Z
 DTEND:20221027T204500Z
 SUMMARY:Molde 2-3 Djurgården
@@ -505,7 +1418,7 @@ DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221103-kaa-gent-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221103
 DTEND;VALUE=DATE:20221104
 SUMMARY:MOLDE | Sambandsdeildin | U6 | ✈️ | KAA Gent 🇧🇪
@@ -514,7 +1427,7 @@ DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Sambandsdeild UEFA\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221103-kaa-gent-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221103T174500Z
 DTEND:20221103T193000Z
 SUMMARY:KAA Gent 4-0 Molde
@@ -522,8 +1435,139 @@ DESCRIPTION:Sambandsdeild UEFA
 LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
+UID:norwegiancup-20230312-skeid-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230312
+DTEND;VALUE=DATE:20230313
+SUMMARY:MOLDE | Noregsbikarinn | Fjórða umferð | ✈️ | Skeid 🇳🇴
+DESCRIPTION:Upphaf leiks: 15:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: LSK-Hallen\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230312-skeid-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230312T140000Z
+DTEND:20230312T154500Z
+SUMMARY:Skeid 1-3 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:LSK-Hallen\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230318-stab-k-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230318
+DTEND;VALUE=DATE:20230319
+SUMMARY:MOLDE | Noregsbikarinn | Fjórðungsúrslit | ✈️ | Stabæk 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 13:30 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: AJ Arena\, Bærum
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230318-stab-k-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230318T123000Z
+DTEND:20230318T141500Z
+SUMMARY:Stabæk 1-1 Molde
+DESCRIPTION:Noregsbikarinn\nStabæk won 9–8 on penalties.
+LOCATION:AJ Arena\, Bærum
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-surnadal-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230524
+DTEND;VALUE=DATE:20230525
+SUMMARY:MOLDE | Noregsbikarinn | Fyrsta umferð | ✈️ | Surnadal 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Syltøran Stadion\, Surnadal
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-surnadal-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230524T160000Z
+DTEND:20230524T174500Z
+SUMMARY:Surnadal 0-4 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Syltøran Stadion\, Surnadal
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-melhus-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230601
+DTEND;VALUE=DATE:20230602
+SUMMARY:MOLDE | Noregsbikarinn | Önnur umferð | ✈️ | Melhus 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Gruva Arena\, Melhus
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-melhus-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230601T160000Z
+DTEND:20230601T174500Z
+SUMMARY:Melhus 0-6 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Gruva Arena\, Melhus
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230607-kristiansund-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230607
+DTEND;VALUE=DATE:20230608
+SUMMARY:MOLDE | Noregsbikarinn | Þriðja umferð | ✈️ | Kristiansund 
+ 🇳🇴
+DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Kristiansund Stadion\, Kristiansund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230607-kristiansund-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230607T170000Z
+DTEND:20230607T184500Z
+SUMMARY:Kristiansund 0-1 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Kristiansund Stadion\, Kristiansund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230628-molde-str-msgodset-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230628
+DTEND;VALUE=DATE:20230629
+SUMMARY:MOLDE | Noregsbikarinn | Fjórða umferð | 🏟️ | Strømsgodset
+  🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230628-molde-str-msgodset@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230628T160000Z
+DTEND:20230628T174500Z
+SUMMARY:Molde 3-0 Strømsgodset
+DESCRIPTION:Noregsbikarinn
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230712-molde-sarpsborg-08-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230712
+DTEND;VALUE=DATE:20230713
+SUMMARY:MOLDE | Noregsbikarinn | Fjórðungsúrslit | 🏟️ | Sarpsborg 0
+ 8 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230712-molde-sarpsborg-08@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230712T160000Z
+DTEND:20230712T174500Z
+SUMMARY:Molde 3-1 Sarpsborg 08
+DESCRIPTION:Noregsbikarinn
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20230921-qarabag-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230921
 DTEND;VALUE=DATE:20230922
 SUMMARY:MOLDE | Evrópudeildin | U1 | ✈️ | Qarabağ
@@ -531,15 +1575,33 @@ DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20230921-qarabag-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230921T164500Z
 DTEND:20230921T183000Z
 SUMMARY:Qarabağ 1-0 Molde
 DESCRIPTION:Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
+UID:norwegiancup-20230927-kjelsas-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230927
+DTEND;VALUE=DATE:20230928
+SUMMARY:MOLDE | Noregsbikarinn | Undanúrslit | ✈️ | Kjelsås 🇳🇴
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Grefsen Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230927-kjelsas-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230927T140000Z
+DTEND:20230927T154500Z
+SUMMARY:Kjelsås 0-1 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Grefsen Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20231005-molde-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231005
 DTEND;VALUE=DATE:20231006
 SUMMARY:MOLDE | Evrópudeildin | U2 | 🏟️ | Bayer Leverkusen 🇩🇪
@@ -547,7 +1609,7 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231005-molde-bayer-leverkusen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231005T190000Z
 DTEND:20231005T204500Z
 SUMMARY:Molde 1-2 Bayer Leverkusen
@@ -555,7 +1617,7 @@ DESCRIPTION:Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231026-molde-hacken-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231026
 DTEND;VALUE=DATE:20231027
 SUMMARY:MOLDE | Evrópudeildin | U3 | 🏟️ | Häcken
@@ -563,7 +1625,7 @@ DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231026-molde-hacken@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231026T164500Z
 DTEND:20231026T183000Z
 SUMMARY:Molde 5-1 Häcken
@@ -571,7 +1633,7 @@ DESCRIPTION:Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231109-hacken-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231109
 DTEND;VALUE=DATE:20231110
 SUMMARY:MOLDE | Evrópudeildin | U4 | ✈️ | Häcken
@@ -579,7 +1641,7 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231109-hacken-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231109T200000Z
 DTEND:20231109T214500Z
 SUMMARY:Häcken 1-3 Molde
@@ -587,7 +1649,7 @@ DESCRIPTION:Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231130-molde-qarabag-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231130
 DTEND;VALUE=DATE:20231201
 SUMMARY:MOLDE | Evrópudeildin | U5 | 🏟️ | Qarabağ
@@ -595,15 +1657,34 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231130-molde-qarabag@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231130T200000Z
 DTEND:20231130T214500Z
 SUMMARY:Molde 2-2 Qarabağ
 DESCRIPTION:Evrópudeild UEFA
 END:VEVENT
 BEGIN:VEVENT
+UID:norwegiancup-20231209-bod-glimt-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231209
+DTEND;VALUE=DATE:20231210
+SUMMARY:MOLDE | Noregsbikarinn | Úrslitaleikur | ✈️ | Bodø/Glimt 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20231209-bod-glimt-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231209T150000Z
+DTEND:20231209T164500Z
+SUMMARY:Bodø/Glimt 0-1 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20231214-bayer-leverkusen-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231214
 DTEND;VALUE=DATE:20231215
 SUMMARY:MOLDE | Evrópudeildin | U6 | ✈️ | Bayer Leverkusen 🇩🇪
@@ -612,7 +1693,7 @@ DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231214-bayer-leverkusen-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231214T174500Z
 DTEND:20231214T193000Z
 SUMMARY:Bayer Leverkusen 5-1 Molde
@@ -621,7 +1702,7 @@ LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20240215-molde-legia-warszawa-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240215
 DTEND;VALUE=DATE:20240216
 SUMMARY:MOLDE | Sambandsdeildin | Umspil | 🏟️ | Legia Warszawa
@@ -629,7 +1710,7 @@ DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20240215-molde-legia-warszawa@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240215T174500Z
 DTEND:20240215T193000Z
 SUMMARY:Molde 3-2 Legia Warszawa
@@ -637,7 +1718,7 @@ DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20240222-legia-warszawa-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240222
 DTEND;VALUE=DATE:20240223
 SUMMARY:MOLDE | Sambandsdeildin | Umspil | ✈️ | Legia Warszawa
@@ -645,7 +1726,7 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20240222-legia-warszawa-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240222T200000Z
 DTEND:20240222T214500Z
 SUMMARY:Legia Warszawa 0-3 Molde
@@ -653,7 +1734,7 @@ DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20240307-molde-club-brugge-kv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240307
 DTEND;VALUE=DATE:20240308
 SUMMARY:MOLDE | Sambandsdeildin | 16-liða úrslit | 🏟️ | Club Brugge 
@@ -662,7 +1743,7 @@ DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20240307-molde-club-brugge-kv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240307T174500Z
 DTEND:20240307T193000Z
 SUMMARY:Molde 2-1 Club Brugge KV
@@ -670,7 +1751,7 @@ DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20240314-club-brugge-kv-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240314
 DTEND;VALUE=DATE:20240315
 SUMMARY:MOLDE | Sambandsdeildin | 16-liða úrslit | ✈️ | Club Brugge K
@@ -679,15 +1760,90 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20240314-club-brugge-kv-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240314T200000Z
 DTEND:20240314T214500Z
 SUMMARY:Club Brugge KV 3-0 Molde
 DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
+UID:norwegiancup-20240410-eide-omegn-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240410
+DTEND;VALUE=DATE:20240411
+SUMMARY:MOLDE | Noregsbikarinn | Fyrsta umferð | ✈️ | Eide/Omegn 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Eide Kunstgressbane\, Eide
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-eide-omegn-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240410T160000Z
+DTEND:20240410T174500Z
+SUMMARY:Eide/Omegn 0-5 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Eide Kunstgressbane\, Eide
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240424-strindheim-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240424
+DTEND;VALUE=DATE:20240425
+SUMMARY:MOLDE | Noregsbikarinn | Önnur umferð | ✈️ | Strindheim 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Strindheim kunstgress\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240424-strindheim-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240424T160000Z
+DTEND:20240424T174500Z
+SUMMARY:Strindheim 1-2 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Strindheim kunstgress\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240501-h-dd-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240501
+DTEND;VALUE=DATE:20240502
+SUMMARY:MOLDE | Noregsbikarinn | Þriðja umferð | ✈️ | Hødd 🇳🇴
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Høddvoll\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240501-h-dd-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240501T140000Z
+DTEND:20240501T154500Z
+SUMMARY:Hødd 1-3 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Høddvoll\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240508-molde-sarpsborg-08-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240508
+DTEND;VALUE=DATE:20240509
+SUMMARY:MOLDE | Noregsbikarinn | Fjórða umferð | 🏟️ | Sarpsborg 08 
+ 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240508-molde-sarpsborg-08@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240508T160000Z
+DTEND:20240508T174500Z
+SUMMARY:Molde 4-2 Sarpsborg 08
+DESCRIPTION:Noregsbikarinn
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20241003-molde-larne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241003
 DTEND;VALUE=DATE:20241004
 SUMMARY:MOLDE | Sambandsdeildin | U1 | 🏟️ | Larne
@@ -695,15 +1851,34 @@ DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241003-molde-larne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241003T164500Z
 DTEND:20241003T183000Z
 SUMMARY:Molde 3-0 Larne
 DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
+UID:norwegiancup-20241006-lillestr-m-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+SUMMARY:MOLDE | Noregsbikarinn | Fjórðungsúrslit | ✈️ | Lillestrøm 
+ 🇳🇴
+DESCRIPTION:Upphaf leiks: 17:15 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Åråsen Stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20241006-lillestr-m-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241006T151500Z
+DTEND:20241006T170000Z
+SUMMARY:Lillestrøm 1-2 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Åråsen Stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20241024-kaa-gent-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241024
 DTEND;VALUE=DATE:20241025
 SUMMARY:MOLDE | Sambandsdeildin | U2 | ✈️ | KAA Gent 🇧🇪
@@ -712,7 +1887,7 @@ DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Sambandsdeild UEFA\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241024-kaa-gent-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241024T164500Z
 DTEND:20241024T183000Z
 SUMMARY:KAA Gent 2-1 Molde
@@ -720,8 +1895,27 @@ DESCRIPTION:Sambandsdeild UEFA
 LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
+UID:norwegiancup-20241030-sandnes-ulf-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:MOLDE | Noregsbikarinn | Undanúrslit | ✈️ | Sandnes Ulf 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Øster Hus Arena\, Sandnes
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20241030-sandnes-ulf-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241030T170000Z
+DTEND:20241030T184500Z
+SUMMARY:Sandnes Ulf 0-2 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Øster Hus Arena\, Sandnes
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20241107-jagiellonia-bia-ystok-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241107
 DTEND;VALUE=DATE:20241108
 SUMMARY:MOLDE | Sambandsdeildin | U3 | ✈️ | Jagiellonia Białystok 🇵
@@ -730,7 +1924,7 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241107-jagiellonia-bia-ystok-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241107T200000Z
 DTEND:20241107T214500Z
 SUMMARY:Jagiellonia Białystok 3-0 Molde
@@ -738,7 +1932,7 @@ DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241128-molde-apoel-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241128
 DTEND;VALUE=DATE:20241129
 SUMMARY:MOLDE | Sambandsdeildin | U4 | 🏟️ | APOEL
@@ -746,15 +1940,34 @@ DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241128-molde-apoel@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241128T174500Z
 DTEND:20241128T193000Z
 SUMMARY:Molde 0-1 APOEL
 DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
+UID:norwegiancup-20241207-fredrikstad-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241207
+DTEND;VALUE=DATE:20241208
+SUMMARY:MOLDE | Noregsbikarinn | Úrslitaleikur | ✈️ | Fredrikstad 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20241207-fredrikstad-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241207T150000Z
+DTEND:20241207T164500Z
+SUMMARY:Fredrikstad 0-0 Molde
+DESCRIPTION:Noregsbikarinn\nFredrikstad won 5–4 on penalties.
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20241212-hjk-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241212
 DTEND;VALUE=DATE:20241213
 SUMMARY:MOLDE | Sambandsdeildin | U5 | ✈️ | HJK
@@ -762,7 +1975,7 @@ DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241212-hjk-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241212T174500Z
 DTEND:20241212T193000Z
 SUMMARY:HJK 2-2 Molde
@@ -770,7 +1983,7 @@ DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241219-molde-mlada-boleslav-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241219
 DTEND;VALUE=DATE:20241220
 SUMMARY:MOLDE | Sambandsdeildin | U6 | 🏟️ | Mladá Boleslav
@@ -778,7 +1991,7 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241219-molde-mlada-boleslav@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241219T200000Z
 DTEND:20241219T214500Z
 SUMMARY:Molde 4-3 Mladá Boleslav
@@ -786,7 +1999,7 @@ DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250213-molde-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250213
 DTEND;VALUE=DATE:20250214
 SUMMARY:MOLDE | Sambandsdeildin | Umspil | 🏟️ | Shamrock Rovers
@@ -794,7 +2007,7 @@ DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250213-molde-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250213T174500Z
 DTEND:20250213T193000Z
 SUMMARY:Molde 0-1 Shamrock Rovers
@@ -802,7 +2015,7 @@ DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250220-shamrock-rovers-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250220
 DTEND;VALUE=DATE:20250221
 SUMMARY:MOLDE | Sambandsdeildin | Umspil | ✈️ | Shamrock Rovers
@@ -810,7 +2023,7 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250220-shamrock-rovers-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250220T200000Z
 DTEND:20250220T214500Z
 SUMMARY:Shamrock Rovers 0-1 Molde
@@ -818,7 +2031,7 @@ DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250306-molde-legia-warszawa-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250306
 DTEND;VALUE=DATE:20250307
 SUMMARY:MOLDE | Sambandsdeildin | 16-liða úrslit | 🏟️ | Legia Warsza
@@ -827,7 +2040,7 @@ DESCRIPTION:Upphaf leiks: 18:45 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250306-molde-legia-warszawa@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250306T174500Z
 DTEND:20250306T193000Z
 SUMMARY:Molde 3-2 Legia Warszawa
@@ -835,7 +2048,7 @@ DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250313-legia-warszawa-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250313
 DTEND;VALUE=DATE:20250314
 SUMMARY:MOLDE | Sambandsdeildin | 16-liða úrslit | ✈️ | Legia Warszaw
@@ -844,15 +2057,89 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250313-legia-warszawa-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250313T200000Z
 DTEND:20250313T214500Z
 SUMMARY:Legia Warszawa 2-0 Molde
 DESCRIPTION:Sambandsdeild UEFA
 END:VEVENT
 BEGIN:VEVENT
+UID:norwegiancup-20250413-elnesvagen-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250413
+DTEND;VALUE=DATE:20250414
+SUMMARY:MOLDE | Noregsbikarinn | Fyrsta umferð | ✈️ | Elnesvågen 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Elnesvågen Stadion\, Elnesvågen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250413-elnesvagen-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250413T140000Z
+DTEND:20250413T154500Z
+SUMMARY:Elnesvågen 0-7 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Elnesvågen Stadion\, Elnesvågen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250424-tr-ff-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250424
+DTEND;VALUE=DATE:20250425
+SUMMARY:MOLDE | Noregsbikarinn | Önnur umferð | ✈️ | Træff 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Reknesbanen\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250424-tr-ff-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250424T160000Z
+DTEND:20250424T174500Z
+SUMMARY:Træff 1-1 Molde
+DESCRIPTION:Noregsbikarinn\nMolde won 12–11 on penalties.
+LOCATION:Reknesbanen\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250507-rana-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250507
+DTEND;VALUE=DATE:20250508
+SUMMARY:MOLDE | Noregsbikarinn | Þriðja umferð | ✈️ | Rana 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Sagbakken Stadion\, Mo i Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250507-rana-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250507T160000Z
+DTEND:20250507T174500Z
+SUMMARY:Rana 0-4 Molde
+DESCRIPTION:Noregsbikarinn
+LOCATION:Sagbakken Stadion\, Mo i Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250521-molde-kristiansund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250521
+DTEND;VALUE=DATE:20250522
+SUMMARY:MOLDE | Noregsbikarinn | Fjórða umferð | 🏟️ | Kristiansund 
+ 🇳🇴
+DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250521-molde-kristiansund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250521T170000Z
+DTEND:20250521T184500Z
+SUMMARY:Molde 3-4 Kristiansund
+DESCRIPTION:Noregsbikarinn
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
 UID:eliteserienno-20260314-molde-rosenborg-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260314
 DTEND;VALUE=DATE:20260315
 SUMMARY:MOLDE | Eliteserien | U1 | 🏟️ | Rosenborg 🇳🇴
@@ -861,7 +2148,7 @@ DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260314-molde-rosenborg@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260314T170000Z
 DTEND:20260314T184500Z
 SUMMARY:Molde 2-0 Rosenborg
@@ -870,7 +2157,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260321-viking-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
 SUMMARY:MOLDE | Eliteserien | U2 | ✈️ | Viking 🇳🇴
@@ -879,7 +2166,7 @@ DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260321-viking-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260321T170000Z
 DTEND:20260321T184500Z
 SUMMARY:Viking 4-1 Molde
@@ -888,7 +2175,7 @@ LOCATION:Øster Hus Arena\, Sandnes
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260406-molde-lillestr-m-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260406
 DTEND;VALUE=DATE:20260407
 SUMMARY:MOLDE | Eliteserien | U3 | 🏟️ | Lillestrøm 🇳🇴
@@ -897,7 +2184,7 @@ DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260406-molde-lillestr-m@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260406T150000Z
 DTEND:20260406T164500Z
 SUMMARY:Molde 0-1 Lillestrøm
@@ -906,7 +2193,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260412-molde-hamkam-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260412
 DTEND;VALUE=DATE:20260413
 SUMMARY:MOLDE | Eliteserien | U4 | 🏟️ | HamKam 🇳🇴
@@ -915,7 +2202,7 @@ DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260412-molde-hamkam@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260412T150000Z
 DTEND:20260412T164500Z
 SUMMARY:Molde 4-1 HamKam
@@ -924,7 +2211,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260419-start-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260419
 DTEND;VALUE=DATE:20260420
 SUMMARY:MOLDE | Eliteserien | U5 | ✈️ | Start 🇳🇴
@@ -933,7 +2220,7 @@ DESCRIPTION:Upphaf leiks: 19:15 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260419-start-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260419T171500Z
 DTEND:20260419T190000Z
 SUMMARY:Start 1-1 Molde
@@ -942,7 +2229,7 @@ LOCATION:Sør Arena\, Kristiansand
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260426-molde-valerenga-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260426
 DTEND;VALUE=DATE:20260427
 SUMMARY:MOLDE | Eliteserien | U6 | 🏟️ | Vålerenga 🇳🇴
@@ -951,7 +2238,7 @@ DESCRIPTION:Upphaf leiks: 14:30 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260426-molde-valerenga@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260426T123000Z
 DTEND:20260426T141500Z
 SUMMARY:Molde 5-1 Vålerenga
@@ -960,7 +2247,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260504-bod-glimt-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260504
 DTEND;VALUE=DATE:20260505
 SUMMARY:MOLDE | Eliteserien | U7 | ✈️ | Bodø/Glimt 🇳🇴
@@ -969,7 +2256,7 @@ DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260504-bod-glimt-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260504T170000Z
 DTEND:20260504T184500Z
 SUMMARY:Bodø/Glimt 0-1 Molde
@@ -978,7 +2265,7 @@ LOCATION:Aspmyra Stadion\, Bodø
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260510-troms-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260510
 DTEND;VALUE=DATE:20260511
 SUMMARY:MOLDE | Eliteserien | U8 | ✈️ | Tromsø 🇳🇴
@@ -987,7 +2274,7 @@ DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260510-troms-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260510T150000Z
 DTEND:20260510T164500Z
 SUMMARY:Tromsø 2-0 Molde
@@ -996,7 +2283,7 @@ LOCATION:Romssa Arena\, Tromsø
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260516-molde-kristiansund-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260516
 DTEND;VALUE=DATE:20260517
 SUMMARY:MOLDE | Eliteserien | U9 | 🏟️ | Kristiansund 🇳🇴
@@ -1005,7 +2292,7 @@ DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260516-molde-kristiansund@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260516T140000Z
 DTEND:20260516T154500Z
 SUMMARY:Molde 1-0 Kristiansund
@@ -1014,7 +2301,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260525-sarpsborg-08-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260525
 DTEND;VALUE=DATE:20260526
 SUMMARY:MOLDE | Eliteserien | U10 | ✈️ | Sarpsborg 08 🇳🇴
@@ -1023,7 +2310,7 @@ DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260525-sarpsborg-08-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260525T150000Z
 DTEND:20260525T164500Z
 SUMMARY:Sarpsborg 08 2-1 Molde
@@ -1032,7 +2319,7 @@ LOCATION:Sarpsborg Stadion\, Sarpsborg
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260530-molde-sandefjord-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260530
 DTEND;VALUE=DATE:20260531
 SUMMARY:MOLDE | Eliteserien | U11 | 🏟️ | Sandefjord 🇳🇴
@@ -1041,7 +2328,7 @@ DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260530-molde-sandefjord@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260530T140000Z
 DTEND:20260530T154500Z
 SUMMARY:Molde 2-1 Sandefjord
@@ -1050,7 +2337,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260711-aalesund-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260711
 DTEND;VALUE=DATE:20260712
 SUMMARY:MOLDE | Eliteserien | U13 | ✈️ | Aalesund 🇳🇴
@@ -1059,7 +2346,7 @@ DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260711-aalesund-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260711T140000Z
 DTEND:20260711T154500Z
 SUMMARY:Aalesund 2-2 Molde
@@ -1068,7 +2355,7 @@ LOCATION:Color Line Stadion\, Ålesund
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260718-molde-sk-brann-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260718
 DTEND;VALUE=DATE:20260719
 SUMMARY:MOLDE | Eliteserien | U14 | 🏟️ | SK Brann 🇳🇴
@@ -1077,7 +2364,7 @@ DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260718-molde-sk-brann@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260718T160000Z
 DTEND:20260718T174500Z
 SUMMARY:Molde 1-2 SK Brann
@@ -1086,7 +2373,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260726-kfum-oslo-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:MOLDE | Eliteserien | U15 | ✈️ | KFUM Oslo 🇳🇴
@@ -1095,7 +2382,7 @@ DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260726-kfum-oslo-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260726T150000Z
 DTEND:20260726T164500Z
 SUMMARY:KFUM Oslo 2-4 Molde
@@ -1104,7 +2391,7 @@ LOCATION:KFUM Arena\, Oslo
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260802-molde-sarpsborg-08-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:MOLDE | Eliteserien | U16 | 🏟️ | Sarpsborg 08 🇳🇴
@@ -1113,7 +2400,7 @@ DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260802-molde-sarpsborg-08@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260802T150000Z
 DTEND:20260802T164500Z
 SUMMARY:Molde 3-3 Sarpsborg 08
@@ -1122,7 +2409,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260809-kristiansund-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:MOLDE | Eliteserien | U17 | ✈️ | Kristiansund 🇳🇴
@@ -1131,7 +2418,7 @@ DESCRIPTION:Upphaf leiks: 19:15 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260809-kristiansund-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260809T171500Z
 DTEND:20260809T190000Z
 SUMMARY:Kristiansund 2-1 Molde
@@ -1140,7 +2427,7 @@ LOCATION:Kristiansund Stadion\, Kristiansund
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260816-molde-troms-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:MOLDE | Eliteserien | U18 | 🏟️ | Tromsø 🇳🇴
@@ -1149,7 +2436,7 @@ DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260816-molde-troms@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260816T150000Z
 DTEND:20260816T164500Z
 SUMMARY:Molde 3-2 Tromsø
@@ -1158,7 +2445,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260822-midsund-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:MOLDE | Noregsbikarinn | Fyrsta umferð | ✈️ | Midsund 🇳🇴
@@ -1167,7 +2454,7 @@ DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260822-midsund-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T140000Z
 DTEND:20260822T154500Z
 SUMMARY:Midsund 0-11 Molde
@@ -1176,7 +2463,7 @@ LOCATION:Midsund stadion\, Midsund
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260830-valerenga-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:MOLDE | Eliteserien | U19 | ✈️ | Vålerenga 🇳🇴
@@ -1185,7 +2472,7 @@ DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260830-valerenga-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260830T150000Z
 DTEND:20260830T164500Z
 SUMMARY:Vålerenga 3-4 Molde
@@ -1194,7 +2481,7 @@ LOCATION:Intility Arena\, Oslo
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260906-molde-kfum-oslo-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:MOLDE | Eliteserien | U20 | 🏟️ | KFUM Oslo 🇳🇴
@@ -1203,7 +2490,7 @@ DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260906-molde-kfum-oslo@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260906T150000Z
 DTEND:20260906T164500Z
 SUMMARY:Molde 2-0 KFUM Oslo
@@ -1212,7 +2499,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260913-hamkam-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:MOLDE | Eliteserien | U21 | ✈️ | HamKam 🇳🇴
@@ -1221,7 +2508,7 @@ DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260913-hamkam-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260913T150000Z
 DTEND:20260913T164500Z
 SUMMARY:HamKam 1-5 Molde
@@ -1230,7 +2517,7 @@ LOCATION:Briskeby Arena\, Hamar
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260916-trygg-lade-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:MOLDE | Noregsbikarinn | Önnur umferð | ✈️ | Trygg/Lade 🇳
@@ -1240,7 +2527,7 @@ DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260916-trygg-lade-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260916T160000Z
 DTEND:20260916T174500Z
 SUMMARY:Trygg/Lade 0-5 Molde
@@ -1249,7 +2536,7 @@ LOCATION:Obosbanen\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260919-molde-aalesund-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:MOLDE | Eliteserien | U22 | 🏟️ | Aalesund 🇳🇴
@@ -1258,7 +2545,7 @@ DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260919-molde-aalesund@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260919T160000Z
 DTEND:20260919T174500Z
 SUMMARY:Molde 1-2 Aalesund
@@ -1267,7 +2554,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261011-lillestr-m-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:MOLDE | Eliteserien | U23 | ✈️ | Lillestrøm 🇳🇴
@@ -1276,7 +2563,7 @@ DESCRIPTION:Upphaf leiks: 19:15 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261011-lillestr-m-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261011T171500Z
 DTEND:20261011T190000Z
 SUMMARY:Lillestrøm 2-2 Molde
@@ -1285,7 +2572,7 @@ LOCATION:Åråsen Stadion\, Lillestrøm
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261018-molde-start-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:MOLDE | Eliteserien | U24 | 🏟️ | Start 🇳🇴
@@ -1294,7 +2581,7 @@ DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261018-molde-start@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261018T150000Z
 DTEND:20261018T164500Z
 SUMMARY:Molde 6-1 Start
@@ -1303,7 +2590,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261025-molde-fredrikstad-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:MOLDE | Eliteserien | U12 | 🏟️ | Fredrikstad 🇳🇴
@@ -1312,7 +2599,7 @@ DESCRIPTION:Upphaf leiks: 19:15 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261025-molde-fredrikstad@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261025T181500Z
 DTEND:20261025T200000Z
 SUMMARY:Molde 5-1 Fredrikstad
@@ -1321,7 +2608,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261028-molde-str-msgodset-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:MOLDE | Noregsbikarinn | Þriðja umferð | 🏟️ | Strømsgodset
@@ -1331,7 +2618,7 @@ DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261028-molde-str-msgodset@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T170000Z
 DTEND:20261028T184500Z
 SUMMARY:Molde 4-1 Strømsgodset
@@ -1340,7 +2627,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261101-sk-brann-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:MOLDE | Eliteserien | U25 | ✈️ | SK Brann 🇳🇴
@@ -1349,7 +2636,7 @@ DESCRIPTION:Upphaf leiks: 14:30 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261101-sk-brann-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261101T133000Z
 DTEND:20261101T151500Z
 SUMMARY:SK Brann 3-2 Molde
@@ -1358,7 +2645,7 @@ LOCATION:Brann Stadion\, Bergen
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261108-sandefjord-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:MOLDE | Eliteserien | U26 | ✈️ | Sandefjord 🇳🇴
@@ -1367,7 +2654,7 @@ DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261108-sandefjord-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261108T160000Z
 DTEND:20261108T174500Z
 SUMMARY:Sandefjord 5-5 Molde
@@ -1376,7 +2663,7 @@ LOCATION:Jotun Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261120-molde-bod-glimt-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:MOLDE | Eliteserien | U27 | 🏟️ | Bodø/Glimt 🇳🇴
@@ -1385,7 +2672,7 @@ DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261120-molde-bod-glimt@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261120T180000Z
 DTEND:20261120T194500Z
 SUMMARY:Molde 2-4 Bodø/Glimt
@@ -1394,7 +2681,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261128-rosenborg-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:MOLDE | Eliteserien | U28 | ✈️ | Rosenborg 🇳🇴
@@ -1403,7 +2690,7 @@ DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261128-rosenborg-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261128T170000Z
 DTEND:20261128T184500Z
 SUMMARY:Rosenborg 2-1 Molde
@@ -1412,7 +2699,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261204-molde-viking-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:MOLDE | Eliteserien | U29 | 🏟️ | Viking 🇳🇴
@@ -1421,7 +2708,7 @@ DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261204-molde-viking@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261204T180000Z
 DTEND:20261204T194500Z
 SUMMARY:Molde 3-5 Viking
@@ -1430,7 +2717,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261213-fredrikstad-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:MOLDE | Eliteserien | U30 | ✈️ | Fredrikstad 🇳🇴
@@ -1439,7 +2726,7 @@ DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Eliteserien Noregs\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261213-fredrikstad-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261213T160000Z
 DTEND:20261213T174500Z
 SUMMARY:Fredrikstad 2-2 Molde
@@ -1448,7 +2735,7 @@ LOCATION:Fredrikstad Stadion\, Fredrikstad
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20270307-molde-odd-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:MOLDE | Noregsbikarinn | Fjórða umferð | 🏟️ | Odd 🇳🇴
@@ -1456,7 +2743,7 @@ DESCRIPTION:Tími óstaðfestur · Noregsbikarinn
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20270307-molde-odd@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Molde - Odd · TBD

@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Malmin Palloseura · Pokal Finska
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20230303-sapa-malmin-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230303
+DTEND;VALUE=DATE:20230304
+SUMMARY:MALMIN PALLOSEURA | Pokal Finska | 1. krog - Grup 1 | ✈️ | SAPA
+  🇫🇮
+DESCRIPTION:Pokal Finska\nStadion: Töölön Pallokenttä\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230303-sapa-malmin-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230303
+DTEND;VALUE=DATE:20230304
+SUMMARY:SAPA 0-5 Malmin Palloseura
+DESCRIPTION:Pokal Finska
+LOCATION:Töölön Pallokenttä\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230331-puistolan-urheilijat-malmin-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230331
+DTEND;VALUE=DATE:20230401
+SUMMARY:MALMIN PALLOSEURA | Pokal Finska | 2. krog - Grup 1 | ✈️ | Puis
+ tolan Urheilijat 🇫🇮
+DESCRIPTION:Pokal Finska\nStadion: Töölön Pallokenttä\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230331-puistolan-urheilijat-malmin-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230331
+DTEND;VALUE=DATE:20230401
+SUMMARY:Puistolan Urheilijat 2-0 Malmin Palloseura
+DESCRIPTION:Pokal Finska
+LOCATION:Töölön Pallokenttä\, Helsinki
+END:VEVENT
+END:VCALENDAR

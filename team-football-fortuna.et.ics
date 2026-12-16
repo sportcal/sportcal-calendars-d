@@ -1,0 +1,136 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Fortuna · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Finnish Cup\, Macedonian Cup\, Lithuan
+ ian Cup.
+X-SPORTCAL-COMBINED:finnishcup,kupmk,lithuaniancup
+BEGIN:VEVENT
+UID:kupmk-20180822-fortuna-rabotnichki-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180822
+DTEND;VALUE=DATE:20180823
+SUMMARY:FORTUNA | Põhja-Makedoonia karikas | Esimene ring | 🏟️ | Rabo
+ tnichki 🇲🇰
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Põhja-Makedoonia karika
+ s\nStaadion: Stadion Boris Trajkovski\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20180822-fortuna-rabotnichki@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180822T150000Z
+DTEND:20180822T164500Z
+SUMMARY:Fortuna 0-6 Rabotnichki
+DESCRIPTION:Põhja-Makedoonia karikas
+LOCATION:Stadion Boris Trajkovski\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20220914-fortuna-borec-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220914
+DTEND;VALUE=DATE:20220915
+SUMMARY:FORTUNA | Põhja-Makedoonia karikas | Esimene ring | 🏟️ | Bore
+ c 🇲🇰
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Põhja-Makedoonia karika
+ s\nStaadion: Hasanbeg Arena\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20220914-fortuna-borec@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220914T130000Z
+DTEND:20220914T144500Z
+SUMMARY:Fortuna 5-3 Borec
+DESCRIPTION:Põhja-Makedoonia karikas
+LOCATION:Hasanbeg Arena\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20221005-vardar-fortuna-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221005
+DTEND;VALUE=DATE:20221006
+SUMMARY:FORTUNA | Põhja-Makedoonia karikas | Teine ring | ✈️ | Vardar 
+ 🇲🇰
+DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Põhja-Makedoonia karika
+ s\nStaadion: Stadion Boris Trajkovski\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20221005-vardar-fortuna@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221005T120000Z
+DTEND:20221005T134500Z
+SUMMARY:Vardar 4-0 Fortuna
+DESCRIPTION:Põhja-Makedoonia karikas
+LOCATION:Stadion Boris Trajkovski\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230418-top-kickers-sfl-a-fortuna-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230418
+DTEND;VALUE=DATE:20230419
+SUMMARY:FORTŪNA | Leedu karikas | Round I | ✈️ | Top Kickers (SFL A) 
+ 🇱🇹
+DESCRIPTION:Leedu karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230418-top-kickers-sfl-a-fortuna@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230418
+DTEND;VALUE=DATE:20230419
+SUMMARY:Top Kickers (SFL A) 0-1 Fortūna
+DESCRIPTION:Leedu karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230510-fortuna-baltijos-futbolo-akademija-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230510
+DTEND;VALUE=DATE:20230511
+SUMMARY:FORTŪNA | Leedu karikas | Kuueteistkümnendikfinaal | 🏟️ | Ba
+ ltijos Futbolo Akademija 🇱🇹
+DESCRIPTION:Leedu karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230510-fortuna-baltijos-futbolo-akademija@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230510
+DTEND;VALUE=DATE:20230511
+SUMMARY:Fortūna 0-6 Baltijos Futbolo Akademija
+DESCRIPTION:Leedu karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240317-fc-fortuna-hoogee-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240317
+DTEND;VALUE=DATE:20240318
+SUMMARY:FC FORTUNA | Soome karikas | 1. ring - Grup 2 | 🏟️ | HooGee 
+ 🇫🇮
+DESCRIPTION:Mängu algus: 13:15 (Europe/Madrid) · Soome karikas\nStaadion:
+  Tali halli\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240317-fc-fortuna-hoogee@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240317T121500Z
+DTEND:20240317T140000Z
+SUMMARY:FC Fortuna 2-4 HooGee
+DESCRIPTION:Soome karikas
+LOCATION:Tali halli\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240420-fortuna-viltis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240420
+DTEND;VALUE=DATE:20240421
+SUMMARY:FORTŪNA | Leedu karikas | Round I | 🏟️ | Viltis 🇱🇹
+DESCRIPTION:Leedu karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240420-fortuna-viltis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240420
+DTEND;VALUE=DATE:20240421
+SUMMARY:Fortūna 1-2 Viltis
+DESCRIPTION:Leedu karikas
+END:VEVENT
+END:VCALENDAR

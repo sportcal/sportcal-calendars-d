@@ -7,8 +7,99 @@ X-WR-CALNAME:La Louvière · Belgijski kup
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:bekervanbelgie-20240907-mons-la-louviere-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240907
+DTEND;VALUE=DATE:20240908
+SUMMARY:LA LOUVIÈRE | Belgijski kup | Šesto kolo | ✈️ | Mons 🇧🇪
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Belgijski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20240907-mons-la-louviere@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240907T180000Z
+DTEND:20240907T194500Z
+SUMMARY:Mons 1-1 La Louvière
+DESCRIPTION:Belgijski kup\nLa Louvière won 5–4 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20241030-mechelen-la-louviere-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:LA LOUVIÈRE | Belgijski kup | Sedmo kolo | ✈️ | Mechelen 🇧
+ 🇪
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Belgijski kup\nStadion: Acht
+ er de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20241030-mechelen-la-louviere@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241030T190000Z
+DTEND:20241030T204500Z
+SUMMARY:Mechelen 3-1 La Louvière
+DESCRIPTION:Belgijski kup
+LOCATION:Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20251029-heist-la-louviere-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:LA LOUVIÈRE | Belgijski kup | Sedmo kolo | ✈️ | Heist 🇧🇪
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Belgijski kup\nStadion: Geme
+ entelijk Sportcentrum\, Heist-op-den-Berg
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20251029-heist-la-louviere@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251029T193000Z
+DTEND:20251029T211500Z
+SUMMARY:Heist 1-2 La Louvière
+DESCRIPTION:Belgijski kup
+LOCATION:Gemeentelijk Sportcentrum\, Heist-op-den-Berg
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20251202-beerschot-la-louviere-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251202
+DTEND;VALUE=DATE:20251203
+SUMMARY:LA LOUVIÈRE | Belgijski kup | Osmo kolo | ✈️ | Beerschot 🇧
+ 🇪
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Belgijski kup\nStadion: Olym
+ pisch Stadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20251202-beerschot-la-louviere@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251202T193000Z
+DTEND:20251202T211500Z
+SUMMARY:Beerschot 1-2 La Louvière
+DESCRIPTION:Belgijski kup
+LOCATION:Olympisch Stadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20260113-antwerp-la-louviere-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260113
+DTEND;VALUE=DATE:20260114
+SUMMARY:LA LOUVIÈRE | Belgijski kup | Četvrtfinala | ✈️ | Antwerp 
+ 🇧🇪
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Belgijski kup\nStadion: Bosu
+ ilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20260113-antwerp-la-louviere@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260113T193000Z
+DTEND:20260113T211500Z
+SUMMARY:Antwerp 2-1 La Louvière
+DESCRIPTION:Belgijski kup
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
 UID:bekervanbelgie-20261017-la-louviere-rfc-liege-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:LA LOUVIÈRE | Belgijski kup | Sedmo kolo | 🏟️ | RFC Liège 
@@ -18,7 +109,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Belgijski kup\nStadion: Easi
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20261017-la-louviere-rfc-liege@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261017T184500Z
 DTEND:20261017T203000Z
 SUMMARY:La Louvière 4-0 RFC Liège
@@ -27,7 +118,7 @@ LOCATION:Easi Arena\, La Louvière
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20261205-la-louviere-standard-liege-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:LA LOUVIÈRE | Belgijski kup | Osmo kolo | 🏟️ | Standard Lièg
@@ -37,7 +128,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Belgijski kup\nStadion: Easi
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20261205-la-louviere-standard-liege@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261205T194500Z
 DTEND:20261205T213000Z
 SUMMARY:La Louvière 2-1 Standard Liège
@@ -46,7 +137,7 @@ LOCATION:Easi Arena\, La Louvière
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20270203-la-louviere-rochefort-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:LA LOUVIÈRE | Belgijski kup | Četvrtfinala | 🏟️ | Rochefort 
@@ -56,7 +147,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Belgijski kup\nStadion: Easi
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20270203-la-louviere-rochefort@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270203T200000Z
 DTEND:20270203T214500Z
 SUMMARY:La Louvière - Rochefort

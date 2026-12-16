@@ -1,0 +1,115 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Payasspor · Tyrklandsbikarinn
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20170830-payasspor-k-r-khanspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170830
+DTEND;VALUE=DATE:20170831
+SUMMARY:PAYASSPOR | Tyrklandsbikarinn | Önnur umferð | 🏟️ | Kırıkh
+ anspor 🇹🇷
+DESCRIPTION:Tyrklandsbikarinn
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20170830-payasspor-k-r-khanspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170830
+DTEND;VALUE=DATE:20170831
+SUMMARY:Payasspor 1-0 Kırıkhanspor
+DESCRIPTION:Tyrklandsbikarinn
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20170919-payasspor-amed-sportif-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:PAYASSPOR | Tyrklandsbikarinn | Þriðja umferð | 🏟️ | Amed S
+ portif 🇹🇷
+DESCRIPTION:Tyrklandsbikarinn
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20170919-payasspor-amed-sportif@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:Payasspor 1-3 Amed Sportif
+DESCRIPTION:Tyrklandsbikarinn\nEftir framlengingu.
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180911-payasspor-kozan-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180911
+DTEND;VALUE=DATE:20180912
+SUMMARY:PAYASSPOR | Tyrklandsbikarinn | Önnur umferð | 🏟️ | Kozan Be
+ lediyespor 🇹🇷
+DESCRIPTION:Tyrklandsbikarinn
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180911-payasspor-kozan-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180911
+DTEND;VALUE=DATE:20180912
+SUMMARY:Payasspor 0-0 Kozan Belediyespor
+DESCRIPTION:Tyrklandsbikarinn
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180926-boluspor-payasspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:PAYASSPOR | Tyrklandsbikarinn | Þriðja umferð | ✈️ | Boluspo
+ r 🇹🇷
+DESCRIPTION:Tyrklandsbikarinn
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180926-boluspor-payasspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:Boluspor 4-1 Payasspor
+DESCRIPTION:Tyrklandsbikarinn
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201014-iskenderun-futbol-kulubu-payasspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201014
+DTEND;VALUE=DATE:20201015
+SUMMARY:PAYASSPOR | Tyrklandsbikarinn | Fyrsta umferð | ✈️ | İskender
+ un Futbol Kulübü 🇹🇷
+DESCRIPTION:Upphaf leiks: 12:30 (Europe/Madrid) · Tyrklandsbikarinn\nLeikv
+ angur: Payas İlçe\, Hatay
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201014-iskenderun-futbol-kulubu-payasspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201014T103000Z
+DTEND:20201014T121500Z
+SUMMARY:İskenderun Futbol Kulübü 2-2 Payasspor
+DESCRIPTION:Tyrklandsbikarinn\nPayasspor won 4–3 on penalties.
+LOCATION:Payas İlçe\, Hatay
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201020-icel-idmanyurdu-spor-payasspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201020
+DTEND;VALUE=DATE:20201021
+SUMMARY:PAYASSPOR | Tyrklandsbikarinn | Önnur umferð | ✈️ | İçel İ
+ dmanyurdu Spor 🇹🇷
+DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Tyrklandsbikarinn\nLeikv
+ angur: Mersin\, Mersin
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201020-icel-idmanyurdu-spor-payasspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201020T140000Z
+DTEND:20201020T154500Z
+SUMMARY:İçel İdmanyurdu Spor 6-0 Payasspor
+DESCRIPTION:Tyrklandsbikarinn
+LOCATION:Mersin\, Mersin
+END:VEVENT
+END:VCALENDAR

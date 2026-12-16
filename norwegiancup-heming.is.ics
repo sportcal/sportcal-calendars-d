@@ -7,8 +7,64 @@ X-WR-CALNAME:Heming · Noregsbikarinn
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:norwegiancup-20190501-heming-stab-k-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190501
+DTEND;VALUE=DATE:20190502
+SUMMARY:HEMING | Noregsbikarinn | Fyrsta umferð | 🏟️ | Stabæk 🇳
+ 🇴
+DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Heming Kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-heming-stab-k@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190501T150000Z
+DTEND:20190501T164500Z
+SUMMARY:Heming 1-3 Stabæk
+DESCRIPTION:Noregsbikarinn
+LOCATION:Heming Kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-heming-str-msgodset-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230524
+DTEND;VALUE=DATE:20230525
+SUMMARY:HEMING | Noregsbikarinn | Fyrsta umferð | 🏟️ | Strømsgodset 
+ 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Hemingbanen\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-heming-str-msgodset@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230524T160000Z
+DTEND:20230524T174500Z
+SUMMARY:Heming 0-1 Strømsgodset
+DESCRIPTION:Noregsbikarinn
+LOCATION:Hemingbanen\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-heming-lyn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240410
+DTEND;VALUE=DATE:20240411
+SUMMARY:HEMING | Noregsbikarinn | Fyrsta umferð | 🏟️ | Lyn 🇳🇴
+DESCRIPTION:Upphaf leiks: 18:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
+ ur: Hemingbanen\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-heming-lyn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240410T160000Z
+DTEND:20240410T174500Z
+SUMMARY:Heming 0-2 Lyn
+DESCRIPTION:Noregsbikarinn
+LOCATION:Hemingbanen\, Oslo
+END:VEVENT
+BEGIN:VEVENT
 UID:norwegiancup-20260822-heming-stab-k-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:HEMING | Noregsbikarinn | Fyrsta umferð | 🏟️ | Stabæk 🇳
@@ -18,7 +74,7 @@ DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Noregsbikarinn\nLeikvang
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260822-heming-stab-k@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T140000Z
 DTEND:20260822T154500Z
 SUMMARY:Heming 0-2 Stabæk

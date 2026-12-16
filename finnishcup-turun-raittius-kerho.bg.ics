@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Turun Raittius Kerho · Купа Финландия
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20230304-turun-raittius-kerho-salpa-2-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230304
+DTEND;VALUE=DATE:20230305
+SUMMARY:TURUN RAITTIUS KERHO | Купа Финландия | Кръг 1 - G
+ rup 3 | 🏟️ | Salpa 2 🇫🇮
+DESCRIPTION:Купа Финландия\nСтадион: Kupittaa\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230304-turun-raittius-kerho-salpa-2@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230304
+DTEND;VALUE=DATE:20230305
+SUMMARY:Turun Raittius Kerho 3-1 Salpa 2
+DESCRIPTION:Купа Финландия
+LOCATION:Kupittaa\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230427-euran-pallo-turun-raittius-kerho-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230427
+DTEND;VALUE=DATE:20230428
+SUMMARY:TURUN RAITTIUS KERHO | Купа Финландия | Кръг 3 - G
+ rup 2 | ✈️ | Euran Pallo 🇫🇮
+DESCRIPTION:Купа Финландия\nСтадион: Porin Prikaatin ke
+ nttä\, Säkylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230427-euran-pallo-turun-raittius-kerho@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230427
+DTEND;VALUE=DATE:20230428
+SUMMARY:Euran Pallo 1-2 Turun Raittius Kerho
+DESCRIPTION:Купа Финландия
+LOCATION:Porin Prikaatin kenttä\, Säkylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230521-turun-raittius-kerho-vg-62-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230521
+DTEND;VALUE=DATE:20230522
+SUMMARY:TURUN RAITTIUS KERHO | Купа Финландия | Кръг 4 - G
+ rup 2 | 🏟️ | VG-62 🇫🇮
+DESCRIPTION:Купа Финландия\nСтадион: Kupittaa\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230521-turun-raittius-kerho-vg-62@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230521
+DTEND;VALUE=DATE:20230522
+SUMMARY:Turun Raittius Kerho 1-0 VG-62
+DESCRIPTION:Купа Финландия
+LOCATION:Kupittaa\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230531-turun-raittius-kerho-ifk-mariehamn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230531
+DTEND;VALUE=DATE:20230601
+SUMMARY:TURUN RAITTIUS KERHO | Купа Финландия | Кръг 5 | 
+ 🏟️ | IFK Mariehamn 🇫🇮
+DESCRIPTION:Купа Финландия\nСтадион: Yläkenttä\, Turk
+ u
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230531-turun-raittius-kerho-ifk-mariehamn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230531
+DTEND;VALUE=DATE:20230601
+SUMMARY:Turun Raittius Kerho 0-7 IFK Mariehamn
+DESCRIPTION:Купа Финландия
+LOCATION:Yläkenttä\, Turku
+END:VEVENT
+END:VCALENDAR

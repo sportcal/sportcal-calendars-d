@@ -7,8 +7,44 @@ X-WR-CALNAME:Borjomi · Pohár Gruzínsko
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:georgiancup-20160824-borjomi-sapovnela-terjola-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160824
+DTEND;VALUE=DATE:20160825
+SUMMARY:BORJOMI | Pohár Gruzínsko | Prvé kolo | 🏟️ | Sapovnela Terj
+ ola 🇬🇪
+DESCRIPTION:Pohár Gruzínsko\nŠtadión: Stadioni Jemal Zeinklishvili\, Bo
+ rjomi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160824-borjomi-sapovnela-terjola@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160824
+DTEND;VALUE=DATE:20160825
+SUMMARY:Borjomi 4-0 Sapovnela Terjola
+DESCRIPTION:Pohár Gruzínsko
+LOCATION:Stadioni Jemal Zeinklishvili\, Borjomi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160921-borjomi-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:BORJOMI | Pohár Gruzínsko | Druhé kolo | 🏟️ | Dinamo Tbilis
+ i 🇬🇪
+DESCRIPTION:Pohár Gruzínsko
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160921-borjomi-dinamo-tbilisi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:Borjomi 0-3 Dinamo Tbilisi
+DESCRIPTION:Pohár Gruzínsko
+END:VEVENT
+BEGIN:VEVENT
 UID:georgiancup-20260524-rustavi-2-borjomi-dia@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260524
 DTEND;VALUE=DATE:20260525
 SUMMARY:BORJOMI | Pohár Gruzínsko | Prvé kolo | ✈️ | Rustavi-2 🇬
@@ -17,7 +53,7 @@ DESCRIPTION:Pohár Gruzínsko
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260524-rustavi-2-borjomi@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260524
 DTEND;VALUE=DATE:20260525
 SUMMARY:Rustavi-2 4-0 Borjomi

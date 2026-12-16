@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Miklavž · Slovēnijas kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20220824-jurovski-dol-miklavz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220824
+DTEND;VALUE=DATE:20220825
+SUMMARY:MIKLAVŽ | Slovēnijas kauss | MNZ Maribor | ✈️ | Jurovski Dol 
+ 🇸🇮
+DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Slovēnijas kauss\nSt
+ adions: Jurovski Dol Sports Park\, Jurovski Dol
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220824-jurovski-dol-miklavz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220824T150000Z
+DTEND:20220824T164500Z
+SUMMARY:Jurovski Dol 4-2 Miklavž
+DESCRIPTION:Slovēnijas kauss
+LOCATION:Jurovski Dol Sports Park\, Jurovski Dol
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250824-pobrezje-miklavz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250824
+DTEND;VALUE=DATE:20250825
+SUMMARY:MIKLAVŽ | Slovēnijas kauss | MNZ Maribor | ✈️ | Pobrežje 
+ 🇸🇮
+DESCRIPTION:Slovēnijas kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250824-pobrezje-miklavz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250824
+DTEND;VALUE=DATE:20250825
+SUMMARY:Pobrežje 0-8 Miklavž
+DESCRIPTION:Slovēnijas kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250903-roho-miklavz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:MIKLAVŽ | Slovēnijas kauss | MNZ Maribor | ✈️ | Roho 🇸🇮
+DESCRIPTION:Slovēnijas kauss
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250903-roho-miklavz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:Roho 4-0 Miklavž
+DESCRIPTION:Slovēnijas kauss
+END:VEVENT
+END:VCALENDAR

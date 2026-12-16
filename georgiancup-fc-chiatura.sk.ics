@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Chiatura · Pohár Gruzínsko
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:georgiancup-20150818-merani-martvili-fc-chiatura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150818
+DTEND;VALUE=DATE:20150819
+SUMMARY:FC CHIATURA | Pohár Gruzínsko | First legs | ✈️ | Merani Mart
+ vili 🇬🇪
+DESCRIPTION:Pohár Gruzínsko\nŠtadión: Tsentraluri Stadioni\, Martvili
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20150818-merani-martvili-fc-chiatura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150818
+DTEND;VALUE=DATE:20150819
+SUMMARY:Merani Martvili 0-1 FC Chiatura
+DESCRIPTION:Pohár Gruzínsko
+LOCATION:Tsentraluri Stadioni\, Martvili
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20150826-fc-chiatura-merani-martvili-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150826
+DTEND;VALUE=DATE:20150827
+SUMMARY:FC CHIATURA | Pohár Gruzínsko | Second legs | 🏟️ | Merani Ma
+ rtvili 🇬🇪
+DESCRIPTION:Pohár Gruzínsko\nŠtadión: Stadioni Temur Maghradze\, Chiatu
+ ra
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20150826-fc-chiatura-merani-martvili@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150826
+DTEND;VALUE=DATE:20150827
+SUMMARY:FC Chiatura 1-1 Merani Martvili
+DESCRIPTION:Pohár Gruzínsko
+LOCATION:Stadioni Temur Maghradze\, Chiatura
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20150916-fc-chiatura-torpedo-kutaisi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150916
+DTEND;VALUE=DATE:20150917
+SUMMARY:FC CHIATURA | Pohár Gruzínsko | First legs | 🏟️ | Torpedo Ku
+ taisi 🇬🇪
+DESCRIPTION:Pohár Gruzínsko\nŠtadión: Temur Maghradze Stadium\, Chiatur
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20150916-fc-chiatura-torpedo-kutaisi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150916
+DTEND;VALUE=DATE:20150917
+SUMMARY:FC Chiatura 0-1 Torpedo Kutaisi
+DESCRIPTION:Pohár Gruzínsko
+LOCATION:Temur Maghradze Stadium\, Chiatura
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20151027-torpedo-kutaisi-fc-chiatura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151027
+DTEND;VALUE=DATE:20151028
+SUMMARY:FC CHIATURA | Pohár Gruzínsko | Second legs | ✈️ | Torpedo Ku
+ taisi 🇬🇪
+DESCRIPTION:Pohár Gruzínsko\nŠtadión: Tsentraluri Stadioni\, Kutaisi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20151027-torpedo-kutaisi-fc-chiatura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151027
+DTEND;VALUE=DATE:20151028
+SUMMARY:Torpedo Kutaisi 6-1 FC Chiatura
+DESCRIPTION:Pohár Gruzínsko
+LOCATION:Tsentraluri Stadioni\, Kutaisi
+END:VEVENT
+END:VCALENDAR

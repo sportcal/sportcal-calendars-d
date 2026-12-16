@@ -1,0 +1,125 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Piikkiön Palloseura · Kup Finska
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220313-qppis-piikkion-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220313
+DTEND;VALUE=DATE:20220314
+SUMMARY:PIIKKIÖN PALLOSEURA | Kup Finska | Prvo kolo - Grup 1 | ✈️ | Q
+ ppis 🇫🇮
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Kup Finska\nStadion: Kupitta
+ a 5\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220313-qppis-piikkion-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220313T170000Z
+DTEND:20220313T184500Z
+SUMMARY:Qppis 0-3 Piikkiön Palloseura
+DESCRIPTION:Kup Finska
+LOCATION:Kupittaa 5\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220330-piikkion-palloseura-afc-campus-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220330
+DTEND;VALUE=DATE:20220331
+SUMMARY:PIIKKIÖN PALLOSEURA | Kup Finska | Drugo kolo - Grup 1 | 🏟️ |
+  AFC Campus 🇫🇮
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Kup Finska\nStadion: POP-Are
+ ena\, Piikkiö
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220330-piikkion-palloseura-afc-campus@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220330T163000Z
+DTEND:20220330T181500Z
+SUMMARY:Piikkiön Palloseura 0-0 AFC Campus
+DESCRIPTION:Kup Finska\nPiikkiön Palloseura won 4–2 on penalties.
+LOCATION:POP-Areena\, Piikkiö
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220412-fc-inter-m35-35-piikkion-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220412
+DTEND;VALUE=DATE:20220413
+SUMMARY:PIIKKIÖN PALLOSEURA | Kup Finska | Treće kolo - Grup 1 | ✈️ |
+  FC Inter M35 (+35) 🇫🇮
+DESCRIPTION:Početak: 19:15 (Europe/Madrid) · Kup Finska\nStadion: Turku E
+ nergia Areena\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220412-fc-inter-m35-35-piikkion-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220412T171500Z
+DTEND:20220412T190000Z
+SUMMARY:FC Inter M35 (+35) 0-5 Piikkiön Palloseura
+DESCRIPTION:Kup Finska
+LOCATION:Turku Energia Areena\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220503-piikkion-palloseura-hameenlinnan-jalkapalloseura-di
+ a@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220503
+DTEND;VALUE=DATE:20220504
+SUMMARY:PIIKKIÖN PALLOSEURA | Kup Finska | Četvrto kolo - Grup 1 | 🏟
+ ️ | Hämeenlinnan Jalkapalloseura 🇫🇮
+DESCRIPTION:Početak: 17:30 (Europe/Madrid) · Kup Finska\nStadion: POP-Are
+ ena\, Piikkiö\, Kaarina
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220503-piikkion-palloseura-hameenlinnan-jalkapalloseura@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220503T153000Z
+DTEND:20220503T171500Z
+SUMMARY:Piikkiön Palloseura 1-1 Hämeenlinnan Jalkapalloseura
+DESCRIPTION:Kup Finska\nHämeenlinnan Jalkapalloseura won 5–3 on penaltie
+ s.
+LOCATION:POP-Areena\, Piikkiö\, Kaarina
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230316-qppis-piikkion-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230316
+DTEND;VALUE=DATE:20230317
+SUMMARY:PIIKKIÖN PALLOSEURA | Kup Finska | 1. kolo - Grup 3 | ✈️ | Qpp
+ is 🇫🇮
+DESCRIPTION:Kup Finska\nStadion: Kupittaa\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230316-qppis-piikkion-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230316
+DTEND;VALUE=DATE:20230317
+SUMMARY:Qppis 0-4 Piikkiön Palloseura
+DESCRIPTION:Kup Finska
+LOCATION:Kupittaa\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230330-turake-piikkion-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230330
+DTEND;VALUE=DATE:20230331
+SUMMARY:PIIKKIÖN PALLOSEURA | Kup Finska | 2. kolo - Grup 2 | ✈️ | TuR
+ aKe 🇫🇮
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Kup Finska\nStadion: Kupitta
+ a\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230330-turake-piikkion-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230330T150000Z
+DTEND:20230330T164500Z
+SUMMARY:TuRaKe 2-0 Piikkiön Palloseura
+DESCRIPTION:Kup Finska
+LOCATION:Kupittaa\, Turku
+END:VEVENT
+END:VCALENDAR

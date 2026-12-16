@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Drenovets · Corn na Bulgáire
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bulgariancup-20190905-drenovets-litex-lovech-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190905
+DTEND;VALUE=DATE:20190906
+SUMMARY:DRENOVETS | Corn na Bulgáire | Babhta tosaigh | 🏟️ | Litex Lo
+ vech 🇧🇬
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Corn na Bulgáire\nS
+ taid: Stadion Drenovets\, Drenovets
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20190905-drenovets-litex-lovech@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190905T130000Z
+DTEND:20190905T144500Z
+SUMMARY:Drenovets 1-2 Litex Lovech
+DESCRIPTION:Corn na Bulgáire
+LOCATION:Stadion Drenovets\, Drenovets
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20200930-drenovets-strumska-slava-radomir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200930
+DTEND;VALUE=DATE:20201001
+SUMMARY:DRENOVETS | Corn na Bulgáire | Babhta tosaigh | 🏟️ | Strumska
+  Slava Radomir 🇧🇬
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Corn na Bulgáire\nS
+ taid: Stadion Drenovets\, Drenovets
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20200930-drenovets-strumska-slava-radomir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200930T130000Z
+DTEND:20200930T144500Z
+SUMMARY:Drenovets 2-1 Strumska Slava Radomir
+DESCRIPTION:Corn na Bulgáire
+LOCATION:Stadion Drenovets\, Drenovets
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20201021-drenovets-cska-1948-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201021
+DTEND;VALUE=DATE:20201022
+SUMMARY:DRENOVETS | Corn na Bulgáire | Babhta na 32 | 🏟️ | CSKA 1948 
+ Sofia 🇧🇬
+DESCRIPTION:Tús an chluiche: 14:00 (Europe/Madrid) · Corn na Bulgáire\nS
+ taid: Stadion Drenovets\, Drenovets
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20201021-drenovets-cska-1948-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201021T120000Z
+DTEND:20201021T134500Z
+SUMMARY:Drenovets 0-6 CSKA 1948 Sofia
+DESCRIPTION:Corn na Bulgáire
+LOCATION:Stadion Drenovets\, Drenovets
+END:VEVENT
+END:VCALENDAR

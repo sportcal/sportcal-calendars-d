@@ -1,0 +1,256 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Socol Copceac · Moldova taurė
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:moldovancup-20170722-socol-copceac-ceadir-lunga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170722
+DTEND;VALUE=DATE:20170723
+SUMMARY:SOCOL COPCEAC | Moldova taurė | Pirmasis preliminarus etapas | 
+ 🏟️ | Ceadîr-Lunga 🇲🇩
+DESCRIPTION:Rungtynių pradžia: 16:30 (Europe/Madrid) · Moldova taurė\nS
+ tadionas: Copceac Stadium\, Copceac
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20170722-socol-copceac-ceadir-lunga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170722T143000Z
+DTEND:20170722T161500Z
+SUMMARY:Socol Copceac 4-1 Ceadîr-Lunga
+DESCRIPTION:Moldova taurė
+LOCATION:Copceac Stadium\, Copceac
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20170812-socol-copceac-saxan-ceadir-lunga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170812
+DTEND;VALUE=DATE:20170813
+SUMMARY:SOCOL COPCEAC | Moldova taurė | Pirmasis etapas | 🏟️ | Saxan 
+ Ceadîr-Lunga 🇲🇩
+DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Moldova taurė\nS
+ tadionas: Copceac Stadium\, Copceac
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20170812-socol-copceac-saxan-ceadir-lunga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170812T140000Z
+DTEND:20170812T154500Z
+SUMMARY:Socol Copceac 3-2 Saxan Ceadîr-Lunga
+DESCRIPTION:Moldova taurė
+LOCATION:Copceac Stadium\, Copceac
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20171025-petrocub-hincesti-socol-copceac-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:SOCOL COPCEAC | Moldova taurė | Aštuntfinalis | ✈️ | Petrocub
+ -Hîncești 🇲🇩
+DESCRIPTION:Rungtynių pradžia: 12:30 (Europe/Madrid) · Moldova taurė\nS
+ tadionas: Stadionul Orășenesc\, Hîncești
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20171025-petrocub-hincesti-socol-copceac@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171025T103000Z
+DTEND:20171025T121500Z
+SUMMARY:Petrocub-Hîncești 18-0 Socol Copceac
+DESCRIPTION:Moldova taurė
+LOCATION:Stadionul Orășenesc\, Hîncești
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20200808-socol-copceac-slobozia-mare-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200808
+DTEND;VALUE=DATE:20200809
+SUMMARY:SOCOL COPCEAC | Moldova taurė | Preliminarus etapas | 🏟️ | Sl
+ obozia Mare 🇲🇩
+DESCRIPTION:Rungtynių pradžia: 16:30 (Europe/Madrid) · Moldova taurė\nS
+ tadionas: Copceac Stadium\, Copceac
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20200808-socol-copceac-slobozia-mare@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200808T143000Z
+DTEND:20200808T161500Z
+SUMMARY:Socol Copceac 3-1 Slobozia Mare
+DESCRIPTION:Moldova taurė
+LOCATION:Copceac Stadium\, Copceac
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20200815-socol-copceac-olimp-comrat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200815
+DTEND;VALUE=DATE:20200816
+SUMMARY:SOCOL COPCEAC | Moldova taurė | Pirmasis etapas | 🏟️ | Olimp 
+ Comrat 🇲🇩
+DESCRIPTION:Rungtynių pradžia: 16:30 (Europe/Madrid) · Moldova taurė\nS
+ tadionas: Copceac Stadium\, Copceac
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20200815-socol-copceac-olimp-comrat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200815T143000Z
+DTEND:20200815T161500Z
+SUMMARY:Socol Copceac 2-1 Olimp Comrat
+DESCRIPTION:Moldova taurė
+LOCATION:Copceac Stadium\, Copceac
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20200829-socol-copceac-spartanii-selemet-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200829
+DTEND;VALUE=DATE:20200830
+SUMMARY:SOCOL COPCEAC | Moldova taurė | Antrasis etapas | 🏟️ | Sparta
+ nii Selemet 🇲🇩
+DESCRIPTION:Rungtynių pradžia: 15:30 (Europe/Madrid) · Moldova taurė\nS
+ tadionas: Copceac Stadium\, Copceac
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20200829-socol-copceac-spartanii-selemet@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200829T133000Z
+DTEND:20200829T151500Z
+SUMMARY:Socol Copceac 2-0 Spartanii Selemet
+DESCRIPTION:Moldova taurė
+LOCATION:Copceac Stadium\, Copceac
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20201028-dinamo-auto-socol-copceac-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201028
+DTEND;VALUE=DATE:20201029
+SUMMARY:SOCOL COPCEAC | Moldova taurė | Aštuntfinalis | ✈️ | Dinamo-A
+ uto 🇲🇩
+DESCRIPTION:Rungtynių pradžia: 12:00 (Europe/Madrid) · Moldova taurė\nS
+ tadionas: Dinamo-Auto\, Tîrnauca
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20201028-dinamo-auto-socol-copceac@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201028T110000Z
+DTEND:20201028T124500Z
+SUMMARY:Dinamo-Auto 13-0 Socol Copceac
+DESCRIPTION:Moldova taurė
+LOCATION:Dinamo-Auto\, Tîrnauca
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20210824-maiak-chirsova-socol-copceac-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210824
+DTEND;VALUE=DATE:20210825
+SUMMARY:SOCOL COPCEAC | Moldova taurė | Pirmasis etapas | ✈️ | Maiak C
+ hirsova 🇲🇩
+DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Moldova taurė\nS
+ tadionas: Chirsova Stadium\, Chirsova
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20210824-maiak-chirsova-socol-copceac@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210824T140000Z
+DTEND:20210824T154500Z
+SUMMARY:Maiak Chirsova 5-0 Socol Copceac
+DESCRIPTION:Moldova taurė
+LOCATION:Chirsova Stadium\, Chirsova
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20220817-socol-copceac-congaz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220817
+DTEND;VALUE=DATE:20220818
+SUMMARY:SOCOL COPCEAC | Moldova taurė | Preliminarus etapas | 🏟️ | Co
+ ngaz 🇲🇩
+DESCRIPTION:Rungtynių pradžia: 16:30 (Europe/Madrid) · Moldova taurė\nS
+ tadionas: Copceac Stadium\, Copceac
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20220817-socol-copceac-congaz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220817T143000Z
+DTEND:20220817T161500Z
+SUMMARY:Socol Copceac 2-2 Congaz
+DESCRIPTION:Moldova taurė\nSocol Copceac won 11–10 on penalties.
+LOCATION:Copceac Stadium\, Copceac
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20220907-socol-copceac-vasieni-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220907
+DTEND;VALUE=DATE:20220908
+SUMMARY:SOCOL COPCEAC | Moldova taurė | Pirmasis etapas | 🏟️ | Văsie
+ ni 🇲🇩
+DESCRIPTION:Rungtynių pradžia: 15:00 (Europe/Madrid) · Moldova taurė\nS
+ tadionas: Copceac Stadium\, Copceac
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20220907-socol-copceac-vasieni@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220907T130000Z
+DTEND:20220907T144500Z
+SUMMARY:Socol Copceac 2-3 Văsieni
+DESCRIPTION:Moldova taurė
+LOCATION:Copceac Stadium\, Copceac
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20230816-constructorul-leova-socol-copceac-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230816
+DTEND;VALUE=DATE:20230817
+SUMMARY:SOCOL COPCEAC | Moldova taurė | Preliminarus etapas | ✈️ | Con
+ structorul Leova 🇲🇩
+DESCRIPTION:Rungtynių pradžia: 16:30 (Europe/Madrid) · Moldova taurė\nS
+ tadionas: Leova Stadium\, Leova
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20230816-constructorul-leova-socol-copceac@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230816T143000Z
+DTEND:20230816T161500Z
+SUMMARY:Constructorul Leova 5-2 Socol Copceac
+DESCRIPTION:Moldova taurė
+LOCATION:Leova Stadium\, Leova
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20240924-socol-copceac-stauceni-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240924
+DTEND;VALUE=DATE:20240925
+SUMMARY:SOCOL COPCEAC | Moldova taurė | Pirmasis etapas | 🏟️ | Stăuc
+ eni 🇲🇩
+DESCRIPTION:Rungtynių pradžia: 14:00 (Europe/Madrid) · Moldova taurė\nS
+ tadionas: Copceac Stadium\, Copceac
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20240924-socol-copceac-stauceni@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240924T120000Z
+DTEND:20240924T134500Z
+SUMMARY:Socol Copceac 1-6 Stăuceni
+DESCRIPTION:Moldova taurė
+LOCATION:Copceac Stadium\, Copceac
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20250917-socol-copceac-atletico-balti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:SOCOL COPCEAC | Moldova taurė | Antrasis preliminarus etapas | 
+ 🏟️ | Atletico Bălți 🇲🇩
+DESCRIPTION:Rungtynių pradžia: 15:00 (Europe/Madrid) · Moldova taurė\nS
+ tadionas: Copceac Stadium\, Copceac
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20250917-socol-copceac-atletico-balti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250917T130000Z
+DTEND:20250917T144500Z
+SUMMARY:Socol Copceac 1-8 Atletico Bălți
+DESCRIPTION:Moldova taurė
+LOCATION:Copceac Stadium\, Copceac
+END:VEVENT
+END:VCALENDAR

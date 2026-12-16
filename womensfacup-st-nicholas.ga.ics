@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St Nicholas · Corn FA na mBan
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20131201-forest-green-rovers-st-nicholas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131201
+DTEND;VALUE=DATE:20131202
+SUMMARY:ST NICHOLAS | Corn FA na mBan | First round proper | ✈️ | Fores
+ t Green Rovers 🇬🇧
+DESCRIPTION:Corn FA na mBan\nStaid: Thornhill Park\, Cambridge
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20131201-forest-green-rovers-st-nicholas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131201
+DTEND;VALUE=DATE:20131202
+SUMMARY:Forest Green Rovers 0-1 St Nicholas
+DESCRIPTION:Corn FA na mBan
+LOCATION:Thornhill Park\, Cambridge
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140112-cardiff-city-st-nicholas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140112
+DTEND;VALUE=DATE:20140113
+SUMMARY:ST NICHOLAS | Corn FA na mBan | Second round proper | ✈️ | Card
+ iff City 🇬🇧
+DESCRIPTION:Corn FA na mBan\nStaid: Cardiff International Sports Campus\, C
+ anton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140112-cardiff-city-st-nicholas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140112
+DTEND;VALUE=DATE:20140113
+SUMMARY:Cardiff City 3-0 St Nicholas
+DESCRIPTION:Corn FA na mBan
+LOCATION:Cardiff International Sports Campus\, Canton
+END:VEVENT
+END:VCALENDAR

@@ -7,8 +7,413 @@ X-WR-CALNAME:Waterford · Kup Irska
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:faicup-20170811-waterford-shelbourne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170811
+DTEND;VALUE=DATE:20170812
+SUMMARY:WATERFORD | Kup Irska | Prvo kolo | 🏟️ | Shelbourne 🇮🇪
+DESCRIPTION:Kup Irska\nStadion: Waterford Regional Sports Centre\, Waterfor
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170811-waterford-shelbourne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170811
+DTEND;VALUE=DATE:20170812
+SUMMARY:Waterford 0-3 Shelbourne
+DESCRIPTION:Kup Irska
+LOCATION:Waterford Regional Sports Centre\, Waterford
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180811-skerries-town-waterford-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180811
+DTEND;VALUE=DATE:20180812
+SUMMARY:WATERFORD | Kup Irska | Prvo kolo | ✈️ | Skerries Town 🇮🇪
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Kup Irska\nStadion: Skerries
+  Rugby Club\, Skerries
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180811-skerries-town-waterford@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180811T160000Z
+DTEND:20180811T174500Z
+SUMMARY:Skerries Town 1-4 Waterford
+DESCRIPTION:Kup Irska
+LOCATION:Skerries Rugby Club\, Skerries
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180824-drogheda-united-waterford-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180824
+DTEND;VALUE=DATE:20180825
+SUMMARY:WATERFORD | Kup Irska | Drugo kolo | ✈️ | Drogheda United 🇮
+ 🇪
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Irska\nStadion: United P
+ ark\, Drogheda
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180824-drogheda-united-waterford@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180824T184500Z
+DTEND:20180824T203000Z
+SUMMARY:Drogheda United 0-1 Waterford
+DESCRIPTION:Kup Irska
+LOCATION:United Park\, Drogheda
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180907-ucd-waterford-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180907
+DTEND;VALUE=DATE:20180908
+SUMMARY:WATERFORD | Kup Irska | Četvrtfinala | ✈️ | UCD 🇮🇪
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Irska\nStadion: UCD Bowl
+ \, Belfield
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180907-ucd-waterford@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180907T184500Z
+DTEND:20180907T203000Z
+SUMMARY:UCD 2-1 Waterford
+DESCRIPTION:Kup Irska
+LOCATION:UCD Bowl\, Belfield
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190811-maynooth-university-town-waterford-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190811
+DTEND;VALUE=DATE:20190812
+SUMMARY:WATERFORD | Kup Irska | Prvo kolo | ✈️ | Maynooth University To
+ wn 🇮🇪
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Kup Irska\nStadion: Rathcoff
+ ey Road\, Maynooth
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190811-maynooth-university-town-waterford@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190811T140000Z
+DTEND:20190811T154500Z
+SUMMARY:Maynooth University Town 0-2 Waterford
+DESCRIPTION:Kup Irska
+LOCATION:Rathcoffey Road\, Maynooth
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190824-glengad-united-waterford-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190824
+DTEND;VALUE=DATE:20190825
+SUMMARY:WATERFORD | Kup Irska | Drugo kolo | ✈️ | Glengad United 🇮
+ 🇪
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Kup Irska\nStadion: Maginn P
+ ark\, Buncrana
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190824-glengad-united-waterford@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190824T160000Z
+DTEND:20190824T174500Z
+SUMMARY:Glengad United 0-2 Waterford
+DESCRIPTION:Kup Irska
+LOCATION:Maginn Park\, Buncrana
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190909-waterford-dundalk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190909
+DTEND;VALUE=DATE:20190910
+SUMMARY:WATERFORD | Kup Irska | Četvrtfinala | 🏟️ | Dundalk 🇮🇪
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Irska\nStadion: Regional
+  Sports Centre\, Waterford
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190909-waterford-dundalk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190909T184500Z
+DTEND:20190909T203000Z
+SUMMARY:Waterford 1-3 Dundalk
+DESCRIPTION:Kup Irska
+LOCATION:Regional Sports Centre\, Waterford
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20200811-dundalk-waterford-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200811
+DTEND;VALUE=DATE:20200812
+SUMMARY:WATERFORD | Kup Irska | Prvo kolo | ✈️ | Dundalk 🇮🇪
+DESCRIPTION:Početak: 21:45 (Europe/Madrid) · Kup Irska\nStadion: Oriel Pa
+ rk\, Dundalk
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20200811-dundalk-waterford@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200811T194500Z
+DTEND:20200811T213000Z
+SUMMARY:Dundalk 1-0 Waterford
+DESCRIPTION:Kup Irska
+LOCATION:Oriel Park\, Dundalk
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20210723-athlone-town-waterford-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210723
+DTEND;VALUE=DATE:20210724
+SUMMARY:WATERFORD | Kup Irska | Prvo kolo | ✈️ | Athlone Town 🇮🇪
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Irska\nStadion: Athlone 
+ Town Stadium\, Athlone\, County Westmeath
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20210723-athlone-town-waterford@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210723T184500Z
+DTEND:20210723T203000Z
+SUMMARY:Athlone Town 4-4 Waterford
+DESCRIPTION:Kup Irska\nWaterford won 4–2 on penalties.
+LOCATION:Athlone Town Stadium\, Athlone\, County Westmeath
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20210827-waterford-kilnamanagh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210827
+DTEND;VALUE=DATE:20210828
+SUMMARY:WATERFORD | Kup Irska | Drugo kolo | 🏟️ | Kilnamanagh 🇮🇪
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Irska\nStadion: RSC\, Wa
+ terford City\, County Waterford
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20210827-waterford-kilnamanagh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210827T184500Z
+DTEND:20210827T203000Z
+SUMMARY:Waterford 4-1 Kilnamanagh
+DESCRIPTION:Kup Irska
+LOCATION:RSC\, Waterford City\, County Waterford
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20210917-ucd-waterford-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210917
+DTEND;VALUE=DATE:20210918
+SUMMARY:WATERFORD | Kup Irska | Četvrtfinala | ✈️ | UCD 🇮🇪
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Irska\nStadion: UCD Bowl
+ \, Belfield\, Dublin 4
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20210917-ucd-waterford@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210917T184500Z
+DTEND:20210917T203000Z
+SUMMARY:UCD 2-3 Waterford
+DESCRIPTION:Kup Irska
+LOCATION:UCD Bowl\, Belfield\, Dublin 4
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20211022-bohemians-waterford-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211022
+DTEND;VALUE=DATE:20211023
+SUMMARY:WATERFORD | Kup Irska | Polufinala | ✈️ | Bohemians 🇮🇪
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Irska\nStadion: Dalymoun
+ t Park\, Phibsborough\, Dublin 7
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20211022-bohemians-waterford@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211022T184500Z
+DTEND:20211022T203000Z
+SUMMARY:Bohemians 1-0 Waterford
+DESCRIPTION:Kup Irska
+LOCATION:Dalymount Park\, Phibsborough\, Dublin 7
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220731-st-patrick-s-athletic-waterford-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220731
+DTEND;VALUE=DATE:20220801
+SUMMARY:WATERFORD | Kup Irska | Prvo kolo | ✈️ | St Patrick's Athletic 
+ 🇮🇪
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Kup Irska\nStadion: Richmond
+  Park\, Inchicore\, Dublin 8
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220731-st-patrick-s-athletic-waterford@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220731T140000Z
+DTEND:20220731T154500Z
+SUMMARY:St Patrick's Athletic 2-3 Waterford
+DESCRIPTION:Kup Irska
+LOCATION:Richmond Park\, Inchicore\, Dublin 8
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220827-malahide-united-waterford-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220827
+DTEND;VALUE=DATE:20220828
+SUMMARY:WATERFORD | Kup Irska | Drugo kolo | ✈️ | Malahide United 🇮
+ 🇪
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Kup Irska\nStadion: Gannon P
+ ark\, Malahide\, County Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220827-malahide-united-waterford@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220827T160000Z
+DTEND:20220827T174500Z
+SUMMARY:Malahide United 0-6 Waterford
+DESCRIPTION:Kup Irska
+LOCATION:Gannon Park\, Malahide\, County Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220916-waterford-dundalk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220916
+DTEND;VALUE=DATE:20220917
+SUMMARY:WATERFORD | Kup Irska | Quarter-final | 🏟️ | Dundalk 🇮🇪
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Irska\nStadion: Waterfor
+ d Regional Sports Centre\, Waterford City\, County Waterford
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220916-waterford-dundalk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220916T184500Z
+DTEND:20220916T203000Z
+SUMMARY:Waterford 3-2 Dundalk
+DESCRIPTION:Kup Irska
+LOCATION:Waterford Regional Sports Centre\, Waterford City\, County Waterfo
+ rd
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20221016-waterford-shelbourne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221016
+DTEND;VALUE=DATE:20221017
+SUMMARY:WATERFORD | Kup Irska | Semi-final | 🏟️ | Shelbourne 🇮🇪
+DESCRIPTION:Početak: 17:45 (Europe/Madrid) · Kup Irska\nStadion: Waterfor
+ d Regional Sports Centre\, Waterford City\, County Waterford
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20221016-waterford-shelbourne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221016T154500Z
+DTEND:20221016T173000Z
+SUMMARY:Waterford 0-1 Shelbourne
+DESCRIPTION:Kup Irska
+LOCATION:Waterford Regional Sports Centre\, Waterford City\, County Waterfo
+ rd
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230722-st-michael-s-waterford-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230722
+DTEND;VALUE=DATE:20230723
+SUMMARY:WATERFORD | Kup Irska | Prvo kolo | ✈️ | St Michael's 🇮🇪
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Kup Irska\nStadion: Cooke Pa
+ rk\, Tipperary
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230722-st-michael-s-waterford@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230722T160000Z
+DTEND:20230722T174500Z
+SUMMARY:St Michael's 0-5 Waterford
+DESCRIPTION:Kup Irska
+LOCATION:Cooke Park\, Tipperary
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230821-cork-city-waterford-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230821
+DTEND;VALUE=DATE:20230822
+SUMMARY:WATERFORD | Kup Irska | Drugo kolo | ✈️ | Cork City 🇮🇪
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Irska\nStadion: Turners 
+ Cross\, Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230821-cork-city-waterford@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230821T184500Z
+DTEND:20230821T203000Z
+SUMMARY:Cork City 3-0 Waterford
+DESCRIPTION:Kup Irska
+LOCATION:Turners Cross\, Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240719-waterford-cockhill-celtic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240719
+DTEND;VALUE=DATE:20240720
+SUMMARY:WATERFORD | Kup Irska | Drugo kolo | 🏟️ | Cockhill Celtic 🇮
+ 🇪
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Irska\nStadion: RSC\, Wa
+ terford\, County Waterford
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240719-waterford-cockhill-celtic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240719T184500Z
+DTEND:20240719T203000Z
+SUMMARY:Waterford 2-1 Cockhill Celtic
+DESCRIPTION:Kup Irska
+LOCATION:RSC\, Waterford\, County Waterford
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240816-waterford-athlone-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240816
+DTEND;VALUE=DATE:20240817
+SUMMARY:WATERFORD | Kup Irska | Treće kolo | 🏟️ | Athlone Town 🇮
+ 🇪
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Irska\nStadion: RSC\, Wa
+ terford\, County Waterford
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240816-waterford-athlone-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240816T184500Z
+DTEND:20240816T203000Z
+SUMMARY:Waterford 2-3 Athlone Town
+DESCRIPTION:Kup Irska
+LOCATION:RSC\, Waterford\, County Waterford
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250718-waterford-st-mochta-s-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250718
+DTEND;VALUE=DATE:20250719
+SUMMARY:WATERFORD | Kup Irska | Drugo kolo | 🏟️ | St Mochta's 🇮🇪
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Irska\nStadion: RSC\, Wa
+ terford\, County Waterford
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250718-waterford-st-mochta-s@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250718T184500Z
+DTEND:20250718T203000Z
+SUMMARY:Waterford 5-1 St Mochta's
+DESCRIPTION:Kup Irska
+LOCATION:RSC\, Waterford\, County Waterford
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250815-cork-city-waterford-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250815
+DTEND;VALUE=DATE:20250816
+SUMMARY:WATERFORD | Kup Irska | Treće kolo | ✈️ | Cork City 🇮🇪
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Irska\nStadion: Turners 
+ Cross\, Turners Cross\, County Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250815-cork-city-waterford@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250815T184500Z
+DTEND:20250815T203000Z
+SUMMARY:Cork City 2-1 Waterford
+DESCRIPTION:Kup Irska
+LOCATION:Turners Cross\, Turners Cross\, County Cork
+END:VEVENT
+BEGIN:VEVENT
 UID:faicup-20260717-waterford-cobh-ramblers-dia@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260717
 DTEND;VALUE=DATE:20260718
 SUMMARY:WATERFORD | Kup Irska | Drugo kolo | 🏟️ | Cobh Ramblers 🇮
@@ -18,7 +423,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Irska\nStadion: RSC\, Wa
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260717-waterford-cobh-ramblers@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260717T184500Z
 DTEND:20260717T203000Z
 SUMMARY:Waterford 2-1 Cobh Ramblers
@@ -27,7 +432,7 @@ LOCATION:RSC\, Waterford\, County Waterford
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260814-waterford-athlone-town-dia@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260815
 SUMMARY:WATERFORD | Kup Irska | Treće kolo | 🏟️ | Athlone Town 🇮
@@ -37,7 +442,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Irska\nStadion: RSC\, Wa
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260814-waterford-athlone-town@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260814T184500Z
 DTEND:20260814T203000Z
 SUMMARY:Waterford 2-1 Athlone Town
@@ -46,7 +451,7 @@ LOCATION:RSC\, Waterford\, County Waterford
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260904-waterford-sligo-rovers-dia@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:WATERFORD | Kup Irska | Quarter Final | 🏟️ | Sligo Rovers 🇮
@@ -56,7 +461,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Irska\nStadion: RSC\, Wa
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260904-waterford-sligo-rovers@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260904T184500Z
 DTEND:20260904T203000Z
 SUMMARY:Waterford 3-0 Sligo Rovers
@@ -65,7 +470,7 @@ LOCATION:RSC\, Waterford\, County Waterford
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20261009-bohemians-waterford-dia@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:WATERFORD | Kup Irska | Semi Final | ✈️ | Bohemians 🇮🇪
@@ -74,7 +479,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Kup Irska\nStadion: Dalymoun
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20261009-bohemians-waterford@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261009T184500Z
 DTEND:20261009T203000Z
 SUMMARY:Bohemians 0-2 Waterford
@@ -83,7 +488,7 @@ LOCATION:Dalymount Park\, Phibsborough\, Dublin 7
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20261108-derry-city-waterford-dia@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:WATERFORD | Kup Irska | Details | ✈️ | Derry City 🇮🇪
@@ -92,7 +497,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Kup Irska\nStadion: Aviva St
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20261108-derry-city-waterford@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261108T150000Z
 DTEND:20261108T164500Z
 SUMMARY:Derry City 1-0 Waterford

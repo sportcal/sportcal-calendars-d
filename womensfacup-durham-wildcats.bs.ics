@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Durham Wildcats · Ženski FA kup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20121209-durham-wildcats-blackpool-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121209
+DTEND;VALUE=DATE:20121210
+SUMMARY:DURHAM WILDCATS | Ženski FA kup | First round proper | 🏟️ | B
+ lackpool 🇬🇧
+DESCRIPTION:Ženski FA kup\nStadion: Maiden Castle Sports Centre\, Durham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20121209-durham-wildcats-blackpool@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121209
+DTEND;VALUE=DATE:20121210
+SUMMARY:Durham Wildcats 4-0 Blackpool
+DESCRIPTION:Ženski FA kup
+LOCATION:Maiden Castle Sports Centre\, Durham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130106-sheffield-united-community-durham-wildcats-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130106
+DTEND;VALUE=DATE:20130107
+SUMMARY:DURHAM WILDCATS | Ženski FA kup | Second round proper | ✈️ | S
+ heffield United Community 🇬🇧
+DESCRIPTION:Ženski FA kup\nStadion: Cannon Park\, Retford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130106-sheffield-united-community-durham-wildcats@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130106
+DTEND;VALUE=DATE:20130107
+SUMMARY:Sheffield United Community 4-2 Durham Wildcats
+DESCRIPTION:Ženski FA kup
+LOCATION:Cannon Park\, Retford
+END:VEVENT
+END:VCALENDAR

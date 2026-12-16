@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Moghreb Tétouan · Svetovno klubsko prvenstvo
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20141210-moghreb-tetouan-auckland-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141210
+DTEND;VALUE=DATE:20141211
+SUMMARY:MOGHREB TÉTOUAN | Svetovno klubsko prvenstvo | Play-off for quarte
+ r-finals | 🏟️ | Auckland City
+DESCRIPTION:Začetek: 19:30 (Europe/Madrid) · Svetovno klubsko prvenstvo F
+ IFA\nStadion: Prince Moulay Abdellah Stadium\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20141210-moghreb-tetouan-auckland-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141210T183000Z
+DTEND:20141210T201500Z
+SUMMARY:Moghreb Tétouan 0-0 Auckland City
+DESCRIPTION:Svetovno klubsko prvenstvo FIFA\nAuckland City won 4–3 on pen
+ alties.
+LOCATION:Prince Moulay Abdellah Stadium\, Rabat
+END:VEVENT
+END:VCALENDAR

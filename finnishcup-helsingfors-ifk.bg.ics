@@ -1,0 +1,106 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Helsingfors IFK · Купа Финландия
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220503-fc-honka-helsingfors-ifk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220503
+DTEND;VALUE=DATE:20220504
+SUMMARY:HELSINGFORS IFK | Купа Финландия | Четвърти к
+ ръг - Grup 2 | ✈️ | FC Honka 🇫🇮
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Купа Финланд
+ ия\nСтадион: Myyrmäen jalkapallostadion\, Myyrmäki\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220503-fc-honka-helsingfors-ifk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220503T150000Z
+DTEND:20220503T164500Z
+SUMMARY:FC Honka 1-1 Helsingfors IFK
+DESCRIPTION:Купа Финландия\nHelsingfors IFK won 4–3 on penal
+ ties.
+LOCATION:Myyrmäen jalkapallostadion\, Myyrmäki\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220526-sexypoxyt-helsingfors-ifk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220526
+DTEND;VALUE=DATE:20220527
+SUMMARY:HELSINGFORS IFK | Купа Финландия | Пети кръг |
+  ✈️ | SexyPöxyt 🇫🇮
+DESCRIPTION:Начало: 12:00 (Europe/Madrid) · Купа Финланд
+ ия\nСтадион: Bolt Arena\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220526-sexypoxyt-helsingfors-ifk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220526T100000Z
+DTEND:20220526T114500Z
+SUMMARY:SexyPöxyt 0-7 Helsingfors IFK
+DESCRIPTION:Купа Финландия
+LOCATION:Bolt Arena\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230426-pallokerho-35-helsingfors-ifk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230426
+DTEND;VALUE=DATE:20230427
+SUMMARY:HELSINGFORS IFK | Купа Финландия | Кръг 3 - Grup 1
+  | ✈️ | Pallokerho-35 🇫🇮
+DESCRIPTION:Купа Финландия\nСтадион: Algeco Areena\, Pi
+ hlajamäki\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230426-pallokerho-35-helsingfors-ifk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230426
+DTEND;VALUE=DATE:20230427
+SUMMARY:Pallokerho-35 2-2 Helsingfors IFK
+DESCRIPTION:Купа Финландия\nHelsingfors IFK won 5–3 on penal
+ ties.
+LOCATION:Algeco Areena\, Pihlajamäki\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230517-espoon-palloseura-helsingfors-ifk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230517
+DTEND;VALUE=DATE:20230518
+SUMMARY:HELSINGFORS IFK | Купа Финландия | Кръг 4 - Grup 1
+  | ✈️ | Espoon Palloseura 🇫🇮
+DESCRIPTION:Купа Финландия\nСтадион: Espoonlahti 2\, Es
+ poonlahti\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230517-espoon-palloseura-helsingfors-ifk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230517
+DTEND;VALUE=DATE:20230518
+SUMMARY:Espoon Palloseura 1-4 Helsingfors IFK
+DESCRIPTION:Купа Финландия
+LOCATION:Espoonlahti 2\, Espoonlahti\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230530-fc-lahti-helsingfors-ifk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230530
+DTEND;VALUE=DATE:20230531
+SUMMARY:HELSINGFORS IFK | Купа Финландия | Кръг 5 | ✈️
+  | FC Lahti 🇫🇮
+DESCRIPTION:Купа Финландия\nСтадион: Lahti Stadium\, La
+ hti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230530-fc-lahti-helsingfors-ifk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230530
+DTEND;VALUE=DATE:20230531
+SUMMARY:FC Lahti 0-1 Helsingfors IFK
+DESCRIPTION:Купа Финландия
+LOCATION:Lahti Stadium\, Lahti
+END:VEVENT
+END:VCALENDAR

@@ -7,8 +7,65 @@ X-WR-CALNAME:Kastamonuspor · Turecký pohár
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:turkishcup-20201125-eskisehirspor-kastamonuspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201125
+DTEND;VALUE=DATE:20201126
+SUMMARY:KASTAMONUSPOR | Turecký pohár | Štvrté kolo | ✈️ | Eskişeh
+ irspor 🇹🇷
+DESCRIPTION:Začiatok: 12:30 (Europe/Madrid) · Turecký pohár\nŠtadión:
+  Eskişehir Yeni\, Eskisehir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201125-eskisehirspor-kastamonuspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201125T113000Z
+DTEND:20201125T131500Z
+SUMMARY:Eskişehirspor 2-0 Kastamonuspor
+DESCRIPTION:Turecký pohár
+LOCATION:Eskişehir Yeni\, Eskisehir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241205-ankara-demirspor-kastamonuspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241205
+DTEND;VALUE=DATE:20241206
+SUMMARY:KASTAMONUSPOR | Turecký pohár | Štvrté kolo | ✈️ | Ankara D
+ emirspor 🇹🇷
+DESCRIPTION:Začiatok: 11:30 (Europe/Madrid) · Turecký pohár\nŠtadión:
+  TCDD Ankara Demirspor\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241205-ankara-demirspor-kastamonuspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241205T103000Z
+DTEND:20241205T121500Z
+SUMMARY:Ankara Demirspor 1-3 Kastamonuspor
+DESCRIPTION:Turecký pohár
+LOCATION:TCDD Ankara Demirspor\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241218-kastamonuspor-bodrum-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241218
+DTEND;VALUE=DATE:20241219
+SUMMARY:KASTAMONUSPOR | Turecký pohár | Piate kolo | 🏟️ | Bodrum 
+ 🇹🇷
+DESCRIPTION:Začiatok: 11:00 (Europe/Madrid) · Turecký pohár\nŠtadión:
+  Gazi\, Kastamonu
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241218-kastamonuspor-bodrum@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241218T100000Z
+DTEND:20241218T114500Z
+SUMMARY:Kastamonuspor 1-6 Bodrum
+DESCRIPTION:Turecký pohár
+LOCATION:Gazi\, Kastamonu
+END:VEVENT
+BEGIN:VEVENT
 UID:turkishcup-20261028-kastamonuspor-erzincanspor-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:KASTAMONUSPOR | Turecký pohár | Tretie kolo | 🏟️ | Erzincans
@@ -18,7 +75,7 @@ DESCRIPTION:Začiatok: 11:30 (Europe/Madrid) · Turecký pohár\nŠtadión:
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261028-kastamonuspor-erzincanspor@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T103000Z
 DTEND:20261028T121500Z
 SUMMARY:Kastamonuspor 1-4 Erzincanspor

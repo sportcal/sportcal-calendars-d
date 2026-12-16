@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Austria Wien (B1) · Austria karikas
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20180722-austria-xiii-a-austria-wien-b1-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180722
+DTEND;VALUE=DATE:20180723
+SUMMARY:AUSTRIA WIEN (B1) | Austria karikas | Esimene ring | ✈️ | Austr
+ ia XIII (A) 🇦🇹
+DESCRIPTION:Mängu algus: 12:00 (Europe/Madrid) · Austria karikas\nStaadio
+ n: Sportclub-Platz\, Wien
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20180722-austria-xiii-a-austria-wien-b1@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180722T100000Z
+DTEND:20180722T114500Z
+SUMMARY:Austria XIII (A) 0-4 Austria Wien (B1)
+DESCRIPTION:Austria karikas
+LOCATION:Sportclub-Platz\, Wien
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20180926-austria-wien-b1-sturm-graz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:AUSTRIA WIEN (B1) | Austria karikas | Teine ring | 🏟️ | Sturm 
+ Graz 🇦🇹
+DESCRIPTION:Mängu algus: 21:30 (Europe/Madrid) · Austria karikas\nStaadio
+ n: Generali Arena\, Wien
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20180926-austria-wien-b1-sturm-graz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180926T193000Z
+DTEND:20180926T211500Z
+SUMMARY:Austria Wien (B1) 2-0 Sturm Graz
+DESCRIPTION:Austria karikas
+LOCATION:Generali Arena\, Wien
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20181030-austria-wien-b1-floridsdorfer-ac-2l-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181030
+DTEND;VALUE=DATE:20181031
+SUMMARY:AUSTRIA WIEN (B1) | Austria karikas | Kolmas ring | 🏟️ | Flori
+ dsdorfer AC (2L) 🇦🇹
+DESCRIPTION:Austria karikas\nStaadion: Generali Arena\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20181030-austria-wien-b1-floridsdorfer-ac-2l@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181030
+DTEND;VALUE=DATE:20181031
+SUMMARY:Austria Wien (B1) 3-1 Floridsdorfer AC (2L)
+DESCRIPTION:Austria karikas
+LOCATION:Generali Arena\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20190215-grazer-ak-r-austria-wien-b1-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190215
+DTEND;VALUE=DATE:20190216
+SUMMARY:AUSTRIA WIEN (B1) | Austria karikas | Veerandfinaalid | ✈️ | Gr
+ azer AK (R) 🇦🇹
+DESCRIPTION:Austria karikas\nStaadion: Merkur-Arena\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20190215-grazer-ak-r-austria-wien-b1@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190215
+DTEND;VALUE=DATE:20190216
+SUMMARY:Grazer AK (R) 2-1 Austria Wien (B1)
+DESCRIPTION:Austria karikas
+LOCATION:Merkur-Arena\, Graz
+END:VEVENT
+END:VCALENDAR

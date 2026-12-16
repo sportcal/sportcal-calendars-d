@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sireți · Moldova taurė
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:moldovancup-20170722-sireti-sparta-chisinau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170722
+DTEND;VALUE=DATE:20170723
+SUMMARY:SIREȚI | Moldova taurė | Pirmasis preliminarus etapas | 🏟️ |
+  Sparta Chișinău 🇲🇩
+DESCRIPTION:Rungtynių pradžia: 16:30 (Europe/Madrid) · Moldova taurė\nS
+ tadionas: Sireți Stadium\, Sireți
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20170722-sireti-sparta-chisinau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170722T143000Z
+DTEND:20170722T161500Z
+SUMMARY:Sireți 0-2 Sparta Chișinău
+DESCRIPTION:Moldova taurė
+LOCATION:Sireți Stadium\, Sireți
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20200816-manoilesti-sireti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200816
+DTEND;VALUE=DATE:20200817
+SUMMARY:SIREȚI | Moldova taurė | Pirmasis etapas | ✈️ | Mănoilești 
+ 🇲🇩
+DESCRIPTION:Rungtynių pradžia: 16:30 (Europe/Madrid) · Moldova taurė\nS
+ tadionas: Ungheni Stadium\, Ungheni
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20200816-manoilesti-sireti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200816T143000Z
+DTEND:20200816T161500Z
+SUMMARY:Mănoilești 1-4 Sireți
+DESCRIPTION:Moldova taurė
+LOCATION:Ungheni Stadium\, Ungheni
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20200828-iskra-ribnita-sireti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200828
+DTEND;VALUE=DATE:20200829
+SUMMARY:SIREȚI | Moldova taurė | Antrasis etapas | ✈️ | Iskra Rîbni
+ ța 🇲🇩
+DESCRIPTION:Rungtynių pradžia: 15:30 (Europe/Madrid) · Moldova taurė\nS
+ tadionas: Rîbnița Stadium\, Rîbnița
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20200828-iskra-ribnita-sireti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200828T133000Z
+DTEND:20200828T151500Z
+SUMMARY:Iskra Rîbnița 4-0 Sireți
+DESCRIPTION:Moldova taurė
+LOCATION:Rîbnița Stadium\, Rîbnița
+END:VEVENT
+END:VCALENDAR

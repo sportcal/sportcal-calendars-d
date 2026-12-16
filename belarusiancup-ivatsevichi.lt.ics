@@ -7,9 +7,103 @@ X-WR-CALNAME:Ivatsevichi · Baltarusija taurė
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:belarusiancup-20180512-dyussh-mtz-syabar-minsk-a-ivatsevichi-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180512
+DTEND;VALUE=DATE:20180513
+SUMMARY:IVATSEVICHI | Baltarusija taurė | Pirmasis etapas | ✈️ | DYuSS
+ h-MTZ-Syabar Minsk (A) 🇧🇾
+DESCRIPTION:Rungtynių pradžia: 14:00 (Europe/Madrid) · Baltarusija taur
+ ė\nStadionas: BGATU Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180512-dyussh-mtz-syabar-minsk-a-ivatsevichi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180512T120000Z
+DTEND:20180512T134500Z
+SUMMARY:DYuSSh-MTZ-Syabar Minsk (A) 1-0 Ivatsevichi
+DESCRIPTION:Baltarusija taurė
+LOCATION:BGATU Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200516-stroitel-kopyl-a-ivatsevichi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200516
+DTEND;VALUE=DATE:20200517
+SUMMARY:IVATSEVICHI | Baltarusija taurė | Pirmasis etapas | ✈️ | Stroi
+ tel Kopyl (A) 🇧🇾
+DESCRIPTION:Rungtynių pradžia: 14:00 (Europe/Madrid) · Baltarusija taur
+ ė\nStadionas: FOK Stadium\, Kopyl
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200516-stroitel-kopyl-a-ivatsevichi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200516T120000Z
+DTEND:20200516T134500Z
+SUMMARY:Stroitel Kopyl (A) 2-1 Ivatsevichi
+DESCRIPTION:Baltarusija taurė
+LOCATION:FOK Stadium\, Kopyl
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210508-ivatsevichi-ivanovo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210508
+DTEND;VALUE=DATE:20210509
+SUMMARY:IVATSEVICHI | Baltarusija taurė | Preliminarus etapas | 🏟️ | 
+ Ivanovo 🇧🇾
+DESCRIPTION:Rungtynių pradžia: 14:00 (Europe/Madrid) · Baltarusija taur
+ ė
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210508-ivatsevichi-ivanovo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210508T120000Z
+DTEND:20210508T134500Z
+SUMMARY:Ivatsevichi 3-0 Ivanovo
+DESCRIPTION:Baltarusija taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210523-dyussh-stolin-ivatsevichi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210523
+DTEND;VALUE=DATE:20210524
+SUMMARY:IVATSEVICHI | Baltarusija taurė | Pirmasis etapas | ✈️ | DYuSS
+ h Stolin 🇧🇾
+DESCRIPTION:Rungtynių pradžia: 12:00 (Europe/Madrid) · Baltarusija taur
+ ė
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210523-dyussh-stolin-ivatsevichi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210523T100000Z
+DTEND:20210523T114500Z
+SUMMARY:DYuSSh Stolin 2-8 Ivatsevichi
+DESCRIPTION:Baltarusija taurė
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210529-ivatsevichi-arsenal-dzerzhinsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210529
+DTEND;VALUE=DATE:20210530
+SUMMARY:IVATSEVICHI | Baltarusija taurė | Antrasis etapas | 🏟️ | Arse
+ nal Dzerzhinsk 🇧🇾
+DESCRIPTION:Rungtynių pradžia: 15:00 (Europe/Madrid) · Baltarusija taur
+ ė\nStadionas: Klenovka Arena\, Ivatsevichy
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210529-ivatsevichi-arsenal-dzerzhinsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210529T130000Z
+DTEND:20210529T144500Z
+SUMMARY:Ivatsevichi 0-5 Arsenal Dzerzhinsk
+DESCRIPTION:Baltarusija taurė
+LOCATION:Klenovka Arena\, Ivatsevichy
+END:VEVENT
+BEGIN:VEVENT
 UID:belarusiancup-20260503-kommunalnik-byelaazyorsk-ivatsevichi-dia@sportca
  l
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260503
 DTEND;VALUE=DATE:20260504
 SUMMARY:IVATSEVICHI | Baltarusija taurė | Antrasis etapas - Brest Region |
@@ -19,7 +113,7 @@ DESCRIPTION:Rungtynių pradžia: 03:00 (Europe/Madrid) · Baltarusija taur
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260503-kommunalnik-byelaazyorsk-ivatsevichi@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260503T010000Z
 DTEND:20260503T024500Z
 SUMMARY:Kommunalnik Byelaazyorsk 1-6 Ivatsevichi
@@ -28,7 +122,7 @@ LOCATION:Sports School Stadium\, Byelaazyorsk
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260520-ivatsevichi-slutsky-dia@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
 SUMMARY:IVATSEVICHI | Baltarusija taurė | Trečiasis etapas | 🏟️ | Sl
@@ -38,7 +132,7 @@ DESCRIPTION:Rungtynių pradžia: 05:00 (Europe/Madrid) · Baltarusija taur
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260520-ivatsevichi-slutsky@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260520T030000Z
 DTEND:20260520T044500Z
 SUMMARY:Ivatsevichi 1-3 Slutsky

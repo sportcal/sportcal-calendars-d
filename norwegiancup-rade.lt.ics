@@ -7,8 +7,122 @@ X-WR-CALNAME:Råde · Norvegijos taurė
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:norwegiancup-20220518-rade-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220518
+DTEND;VALUE=DATE:20220519
+SUMMARY:RÅDE | Norvegijos taurė | Pirmasis etapas | 🏟️ | Fredrikstad
+  🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Råde Kunstgress\, Råde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220518-rade-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220518T160000Z
+DTEND:20220518T174500Z
+SUMMARY:Råde 0-1 Fredrikstad
+DESCRIPTION:Norvegijos taurė
+LOCATION:Råde Kunstgress\, Råde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230525-rade-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230525
+DTEND;VALUE=DATE:20230526
+SUMMARY:RÅDE | Norvegijos taurė | Pirmasis etapas | 🏟️ | Vålerenga 
+ 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Råde idrettspark\, Råde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230525-rade-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230525T160000Z
+DTEND:20230525T174500Z
+SUMMARY:Råde 0-1 Vålerenga
+DESCRIPTION:Norvegijos taurė
+LOCATION:Råde idrettspark\, Råde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-rade-kvik-halden-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240410
+DTEND;VALUE=DATE:20240411
+SUMMARY:RÅDE | Norvegijos taurė | Pirmasis etapas | 🏟️ | Kvik Halden
+  🇳🇴
+DESCRIPTION:Rungtynių pradžia: 19:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Råde idrettspark\, Råde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-rade-kvik-halden@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240410T170000Z
+DTEND:20240410T184500Z
+SUMMARY:Råde 2-0 Kvik Halden
+DESCRIPTION:Norvegijos taurė
+LOCATION:Råde idrettspark\, Råde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240424-rade-moss-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240424
+DTEND;VALUE=DATE:20240425
+SUMMARY:RÅDE | Norvegijos taurė | Antrasis etapas | 🏟️ | Moss 🇳
+ 🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Råde idrettspark\, Råde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240424-rade-moss@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240424T160000Z
+DTEND:20240424T174500Z
+SUMMARY:Råde 2-1 Moss
+DESCRIPTION:Norvegijos taurė
+LOCATION:Råde idrettspark\, Råde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240501-rade-sarpsborg-08-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240501
+DTEND;VALUE=DATE:20240502
+SUMMARY:RÅDE | Norvegijos taurė | Trečiasis etapas | 🏟️ | Sarpsborg
+  08 🇳🇴
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Råde idrettspark\, Råde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240501-rade-sarpsborg-08@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240501T160000Z
+DTEND:20240501T174500Z
+SUMMARY:Råde 0-1 Sarpsborg 08
+DESCRIPTION:Norvegijos taurė
+LOCATION:Råde idrettspark\, Råde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250413-rade-lyn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250413
+DTEND;VALUE=DATE:20250414
+SUMMARY:RÅDE | Norvegijos taurė | Pirmasis etapas | 🏟️ | Lyn 🇳
+ 🇴
+DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · Norvegijos taurė
+ \nStadionas: Råde idrettspark\, Råde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250413-rade-lyn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250413T140000Z
+DTEND:20250413T154500Z
+SUMMARY:Råde 1-2 Lyn
+DESCRIPTION:Norvegijos taurė
+LOCATION:Råde idrettspark\, Råde
+END:VEVENT
+BEGIN:VEVENT
 UID:norwegiancup-20260822-rade-follo-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:RÅDE | Norvegijos taurė | Pirmasis etapas | 🏟️ | Follo 🇳
@@ -18,7 +132,7 @@ DESCRIPTION:Rungtynių pradžia: 15:00 (Europe/Madrid) · Norvegijos taurė
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260822-rade-follo@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T130000Z
 DTEND:20260822T144500Z
 SUMMARY:Råde 1-2 Follo

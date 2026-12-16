@@ -1,0 +1,120 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Glebe North · Airija taurė
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20110320-drumcondra-glebe-north-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110320
+DTEND;VALUE=DATE:20110321
+SUMMARY:GLEBE NORTH | Airija taurė | Pirmasis etapas | ✈️ | Drumcondra
+  🇮🇪
+DESCRIPTION:Airija taurė\nStadionas: Plunkett College VEC Ground
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110320-drumcondra-glebe-north@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110320
+DTEND;VALUE=DATE:20110321
+SUMMARY:Drumcondra 1-1 Glebe North
+DESCRIPTION:Airija taurė
+LOCATION:Plunkett College VEC Ground
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110328-glebe-north-drumcondra-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110328
+DTEND;VALUE=DATE:20110329
+SUMMARY:GLEBE NORTH | Airija taurė | Pirmasis etapas | 🏟️ | Drumcondr
+ a 🇮🇪
+DESCRIPTION:Airija taurė\nStadionas: Market Green
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110328-glebe-north-drumcondra@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110328
+DTEND;VALUE=DATE:20110329
+SUMMARY:Glebe North 2-0 Drumcondra
+DESCRIPTION:Airija taurė
+LOCATION:Market Green
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110417-glebe-north-douglas-hall-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110417
+DTEND;VALUE=DATE:20110418
+SUMMARY:GLEBE NORTH | Airija taurė | Antrasis etapas | 🏟️ | Douglas H
+ all 🇮🇪
+DESCRIPTION:Airija taurė\nStadionas: Market Green
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110417-glebe-north-douglas-hall@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110417
+DTEND;VALUE=DATE:20110418
+SUMMARY:Glebe North 0-1 Douglas Hall
+DESCRIPTION:Airija taurė
+LOCATION:Market Green
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190420-glebe-north-midleton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190420
+DTEND;VALUE=DATE:20190421
+SUMMARY:GLEBE NORTH | Airija taurė | Kvalifikacinis etapas | 🏟️ | Mid
+ leton 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 15:00 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Market Green\, Balbriggan
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190420-glebe-north-midleton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190420T130000Z
+DTEND:20190420T144500Z
+SUMMARY:Glebe North 2-1 Midleton
+DESCRIPTION:Airija taurė
+LOCATION:Market Green\, Balbriggan
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190809-glebe-north-sligo-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190809
+DTEND;VALUE=DATE:20190810
+SUMMARY:GLEBE NORTH | Airija taurė | Pirmasis etapas | 🏟️ | Sligo Rov
+ ers 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Market Green\, Balbriggan
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190809-glebe-north-sligo-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190809T184500Z
+DTEND:20190809T203000Z
+SUMMARY:Glebe North 0-8 Sligo Rovers
+DESCRIPTION:Airija taurė
+LOCATION:Market Green\, Balbriggan
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240519-wilton-united-glebe-north-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240519
+DTEND;VALUE=DATE:20240520
+SUMMARY:GLEBE NORTH | Airija taurė | Pirmasis etapas | ✈️ | Wilton Uni
+ ted 🇮🇪
+DESCRIPTION:Rungtynių pradžia: 15:30 (Europe/Madrid) · Airija taurė\nSt
+ adionas: Pat Bowdren Park\, Wilton\, County Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240519-wilton-united-glebe-north@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240519T133000Z
+DTEND:20240519T151500Z
+SUMMARY:Wilton United 1-0 Glebe North
+DESCRIPTION:Airija taurė
+LOCATION:Pat Bowdren Park\, Wilton\, County Cork
+END:VEVENT
+END:VCALENDAR

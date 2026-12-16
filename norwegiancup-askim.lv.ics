@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Askim · Norvēģijas kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20120501-askim-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120501
+DTEND;VALUE=DATE:20120502
+SUMMARY:ASKIM | Norvēģijas kauss | Pirmā kārta | 🏟️ | Fredrikstad 
+ 🇳🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Askim stadion\, Askim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120501-askim-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120501T160000Z
+DTEND:20120501T174500Z
+SUMMARY:Askim 1-3 Fredrikstad
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Askim stadion\, Askim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-kvik-halden-askim-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:ASKIM | Norvēģijas kauss | Pirmā kārta | ✈️ | Kvik Halden 
+ 🇳🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Halden Stadion\, Halden
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-kvik-halden-askim@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130417T160000Z
+DTEND:20130417T174500Z
+SUMMARY:Kvik Halden 2-0 Askim
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Halden Stadion\, Halden
+END:VEVENT
+END:VCALENDAR

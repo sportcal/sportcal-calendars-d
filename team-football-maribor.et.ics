@@ -8,8 +8,118 @@ X-WR-CALDESC:Totes les competicions: Champions\, Europa League\, PrvaLiga\,
   Slovenian Cup.
 X-SPORTCAL-COMBINED:champions,europa,prvaligasi,sloveniancup
 BEGIN:VEVENT
+UID:sloveniancup-20100915-dob-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100915
+DTEND;VALUE=DATE:20100916
+SUMMARY:MARIBOR | Sloveenia karikas | Teine ring | ✈️ | Dob 🇸🇮
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Dob Sports Park\, Dob
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20100915-dob-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100915T140000Z
+DTEND:20100915T154500Z
+SUMMARY:Dob 1-1 Maribor
+DESCRIPTION:Sloveenia karikas\nMaribor won 5–4 on penalties.
+LOCATION:Dob Sports Park\, Dob
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20101020-nafta-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101020
+DTEND;VALUE=DATE:20101021
+SUMMARY:MARIBOR | Sloveenia karikas | First legs | ✈️ | Nafta 🇸🇮
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Lendava Sports Park\, Lendava
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20101020-nafta-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101020T160000Z
+DTEND:20101020T174500Z
+SUMMARY:Nafta 1-1 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Lendava Sports Park\, Lendava
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20101027-maribor-nafta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:MARIBOR | Sloveenia karikas | Second legs | 🏟️ | Nafta 🇸
+ 🇮
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20101027-maribor-nafta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101027T160000Z
+DTEND:20101027T174500Z
+SUMMARY:Maribor 4-0 Nafta
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20110420-koper-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110420
+DTEND;VALUE=DATE:20110421
+SUMMARY:MARIBOR | Sloveenia karikas | First legs | ✈️ | Koper 🇸🇮
+DESCRIPTION:Mängu algus: 20:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Bonifika Stadium\, Koper
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20110420-koper-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110420T180000Z
+DTEND:20110420T194500Z
+SUMMARY:Koper 1-1 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Bonifika Stadium\, Koper
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20110426-maribor-koper-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110426
+DTEND;VALUE=DATE:20110427
+SUMMARY:MARIBOR | Sloveenia karikas | Second legs | 🏟️ | Koper 🇸
+ 🇮
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20110426-maribor-koper@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110426T160000Z
+DTEND:20110426T174500Z
+SUMMARY:Maribor 1-0 Koper
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20110525-domzale-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110525
+DTEND;VALUE=DATE:20110526
+SUMMARY:MARIBOR | Sloveenia karikas | Finaal | ✈️ | Domžale 🇸🇮
+DESCRIPTION:Mängu algus: 20:45 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Stožice\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20110525-domzale-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110525T184500Z
+DTEND:20110525T203000Z
+SUMMARY:Domžale 4-3 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Stožice\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20110915-club-brugge-kv-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20110915
 DTEND;VALUE=DATE:20110916
 SUMMARY:MARIBOR | Euroopa liiga | V1 | ✈️ | Club Brugge KV 🇧🇪
@@ -18,7 +128,7 @@ DESCRIPTION:Mängu algus: 21:05 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110915-club-brugge-kv-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20110915T190500Z
 DTEND:20110915T205000Z
 SUMMARY:Club Brugge KV 2-0 Maribor
@@ -27,7 +137,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110929-maribor-birmingham-city-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20110929
 DTEND;VALUE=DATE:20110930
 SUMMARY:MARIBOR | Euroopa liiga | V2 | 🏟️ | Birmingham City
@@ -36,7 +146,7 @@ DESCRIPTION:Mängu algus: 19:00 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110929-maribor-birmingham-city@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20110929T170000Z
 DTEND:20110929T184500Z
 SUMMARY:Maribor 1-2 Birmingham City
@@ -44,8 +154,27 @@ DESCRIPTION:UEFA Euroopa liiga
 LOCATION:Ljudski vrt\, Maribor
 END:VEVENT
 BEGIN:VEVENT
+UID:sloveniancup-20111008-adria-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111008
+DTEND;VALUE=DATE:20111009
+SUMMARY:MARIBOR | Sloveenia karikas | Kaheksandikfinaal | ✈️ | Adria 
+ 🇸🇮
+DESCRIPTION:Mängu algus: 15:30 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Pri Štantu Stadium\, Miren
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20111008-adria-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111008T133000Z
+DTEND:20111008T151500Z
+SUMMARY:Adria 0-2 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Pri Štantu Stadium\, Miren
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20111020-maribor-sporting-braga-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20111020
 DTEND;VALUE=DATE:20111021
 SUMMARY:MARIBOR | Euroopa liiga | V3 | 🏟️ | Sporting Braga 🇵🇹
@@ -54,7 +183,7 @@ DESCRIPTION:Mängu algus: 19:00 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111020-maribor-sporting-braga@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20111020T170000Z
 DTEND:20111020T184500Z
 SUMMARY:Maribor 1-1 Sporting Braga
@@ -62,8 +191,26 @@ DESCRIPTION:UEFA Euroopa liiga
 LOCATION:Ljudski vrt\, Maribor
 END:VEVENT
 BEGIN:VEVENT
+UID:sloveniancup-20111026-zavrc-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111026
+DTEND;VALUE=DATE:20111027
+SUMMARY:MARIBOR | Sloveenia karikas | First legs | ✈️ | Zavrč 🇸🇮
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Zavrč Sports Park\, Zavrč
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20111026-zavrc-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111026T130000Z
+DTEND:20111026T144500Z
+SUMMARY:Zavrč 3-3 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Zavrč Sports Park\, Zavrč
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20111103-sporting-braga-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20111103
 DTEND;VALUE=DATE:20111104
 SUMMARY:MARIBOR | Euroopa liiga | V4 | ✈️ | Sporting Braga 🇵🇹
@@ -72,7 +219,7 @@ DESCRIPTION:Mängu algus: 21:05 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111103-sporting-braga-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20111103T200500Z
 DTEND:20111103T215000Z
 SUMMARY:Sporting Braga 5-1 Maribor
@@ -80,8 +227,27 @@ DESCRIPTION:UEFA Euroopa liiga
 LOCATION:Estádio Municipal de Braga\, Braga
 END:VEVENT
 BEGIN:VEVENT
+UID:sloveniancup-20111116-maribor-zavrc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111116
+DTEND;VALUE=DATE:20111117
+SUMMARY:MARIBOR | Sloveenia karikas | Second legs | 🏟️ | Zavrč 🇸
+ 🇮
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20111116-maribor-zavrc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111116T170000Z
+DTEND:20111116T184500Z
+SUMMARY:Maribor 1-0 Zavrč
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20111130-maribor-club-brugge-kv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20111130
 DTEND;VALUE=DATE:20111201
 SUMMARY:MARIBOR | Euroopa liiga | V5 | 🏟️ | Club Brugge KV 🇧🇪
@@ -90,7 +256,7 @@ DESCRIPTION:Mängu algus: 19:00 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111130-maribor-club-brugge-kv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20111130T180000Z
 DTEND:20111130T194500Z
 SUMMARY:Maribor 3-4 Club Brugge KV
@@ -99,7 +265,7 @@ LOCATION:Ljudski vrt\, Maribor
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111215-birmingham-city-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20111215
 DTEND;VALUE=DATE:20111216
 SUMMARY:MARIBOR | Euroopa liiga | V6 | ✈️ | Birmingham City
@@ -108,7 +274,7 @@ DESCRIPTION:Mängu algus: 21:05 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111215-birmingham-city-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20111215T200500Z
 DTEND:20111215T215000Z
 SUMMARY:Birmingham City 1-0 Maribor
@@ -116,8 +282,64 @@ DESCRIPTION:UEFA Euroopa liiga
 LOCATION:St Andrew's\, Birmingham
 END:VEVENT
 BEGIN:VEVENT
+UID:sloveniancup-20120411-rudar-velenje-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120411
+DTEND;VALUE=DATE:20120412
+SUMMARY:MARIBOR | Sloveenia karikas | First legs | ✈️ | Rudar Velenje 
+ 🇸🇮
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ob Jezeru Stadium\, Velenje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20120411-rudar-velenje-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120411T160000Z
+DTEND:20120411T174500Z
+SUMMARY:Rudar Velenje 2-4 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ob Jezeru Stadium\, Velenje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20120418-maribor-rudar-velenje-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120418
+DTEND;VALUE=DATE:20120419
+SUMMARY:MARIBOR | Sloveenia karikas | Second legs | 🏟️ | Rudar Velenje
+  🇸🇮
+DESCRIPTION:Mängu algus: 17:30 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20120418-maribor-rudar-velenje@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120418T153000Z
+DTEND:20120418T171500Z
+SUMMARY:Maribor 4-2 Rudar Velenje
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20120523-celje-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120523
+DTEND;VALUE=DATE:20120524
+SUMMARY:MARIBOR | Sloveenia karikas | Finaal | ✈️ | Celje 🇸🇮
+DESCRIPTION:Mängu algus: 20:45 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Stožice\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20120523-celje-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120523T184500Z
+DTEND:20120523T203000Z
+SUMMARY:Celje 2-2 Maribor
+DESCRIPTION:Sloveenia karikas\nMaribor won 3–2 on penalties.
+LOCATION:Stožice\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20120920-maribor-panathinaikos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20120920
 DTEND;VALUE=DATE:20120921
 SUMMARY:MARIBOR | Euroopa liiga | V1 | 🏟️ | Panathinaikos 🇬🇷
@@ -126,7 +348,7 @@ DESCRIPTION:Mängu algus: 21:05 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120920-maribor-panathinaikos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20120920T190500Z
 DTEND:20120920T205000Z
 SUMMARY:Maribor 3-0 Panathinaikos
@@ -135,7 +357,7 @@ LOCATION:Ljudski vrt\, Maribor
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121004-s-s-lazio-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20121004
 DTEND;VALUE=DATE:20121005
 SUMMARY:MARIBOR | Euroopa liiga | V2 | ✈️ | S.S. Lazio
@@ -144,7 +366,7 @@ DESCRIPTION:Mängu algus: 19:00 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121004-s-s-lazio-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20121004T170000Z
 DTEND:20121004T184500Z
 SUMMARY:S.S. Lazio 1-0 Maribor
@@ -153,7 +375,7 @@ LOCATION:Stadio Olimpico\, Rome
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121025-maribor-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20121025
 DTEND;VALUE=DATE:20121026
 SUMMARY:MARIBOR | Euroopa liiga | V3 | 🏟️ | Tottenham Hotspur
@@ -162,7 +384,7 @@ DESCRIPTION:Mängu algus: 19:00 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121025-maribor-tottenham-hotspur@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20121025T170000Z
 DTEND:20121025T184500Z
 SUMMARY:Maribor 1-1 Tottenham Hotspur
@@ -170,8 +392,27 @@ DESCRIPTION:UEFA Euroopa liiga
 LOCATION:Ljudski vrt\, Maribor
 END:VEVENT
 BEGIN:VEVENT
+UID:sloveniancup-20121031-zavrc-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121031
+DTEND;VALUE=DATE:20121101
+SUMMARY:MARIBOR | Sloveenia karikas | Kaheksandikfinaal | ✈️ | Zavrč 
+ 🇸🇮
+DESCRIPTION:Mängu algus: 19:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Sports Park\, Zavrč
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20121031-zavrc-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121031T180000Z
+DTEND:20121031T194500Z
+SUMMARY:Zavrč 0-2 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Sports Park\, Zavrč
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20121108-tottenham-hotspur-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20121108
 DTEND;VALUE=DATE:20121109
 SUMMARY:MARIBOR | Euroopa liiga | V4 | ✈️ | Tottenham Hotspur
@@ -180,7 +421,7 @@ DESCRIPTION:Mängu algus: 21:05 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121108-tottenham-hotspur-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20121108T200500Z
 DTEND:20121108T215000Z
 SUMMARY:Tottenham Hotspur 3-1 Maribor
@@ -189,7 +430,7 @@ LOCATION:White Hart Lane\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121122-panathinaikos-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20121122
 DTEND;VALUE=DATE:20121123
 SUMMARY:MARIBOR | Euroopa liiga | V5 | ✈️ | Panathinaikos 🇬🇷
@@ -198,7 +439,7 @@ DESCRIPTION:Mängu algus: 19:00 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121122-panathinaikos-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20121122T180000Z
 DTEND:20121122T194500Z
 SUMMARY:Panathinaikos 1-0 Maribor
@@ -207,7 +448,7 @@ LOCATION:Olympic Stadium\, Athens
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121206-maribor-s-s-lazio-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20121206
 DTEND;VALUE=DATE:20121207
 SUMMARY:MARIBOR | Euroopa liiga | V6 | 🏟️ | S.S. Lazio
@@ -216,7 +457,7 @@ DESCRIPTION:Mängu algus: 21:05 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121206-maribor-s-s-lazio@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20121206T200500Z
 DTEND:20121206T215000Z
 SUMMARY:Maribor 1-4 S.S. Lazio
@@ -224,8 +465,102 @@ DESCRIPTION:UEFA Euroopa liiga
 LOCATION:Ljudski vrt\, Maribor
 END:VEVENT
 BEGIN:VEVENT
+UID:sloveniancup-20130227-olimpija-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130227
+DTEND;VALUE=DATE:20130228
+SUMMARY:MARIBOR | Sloveenia karikas | Veerandfinaalid - Esimene mäng | ✈
+ ️ | Olimpija 🇸🇮
+DESCRIPTION:Mängu algus: 18:30 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Stožice\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20130227-olimpija-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130227T173000Z
+DTEND:20130227T191500Z
+SUMMARY:Olimpija 1-3 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Stožice\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20130306-maribor-olimpija-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130306
+DTEND;VALUE=DATE:20130307
+SUMMARY:MARIBOR | Sloveenia karikas | Veerandfinaalid - Kordusmäng | 🏟
+ ️ | Olimpija 🇸🇮
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20130306-maribor-olimpija@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130306T160000Z
+DTEND:20130306T174500Z
+SUMMARY:Maribor 0-1 Olimpija
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20130501-triglav-kranj-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130501
+DTEND;VALUE=DATE:20130502
+SUMMARY:MARIBOR | Sloveenia karikas | Poolfinaalid - Esimene mäng | ✈️
+  | Triglav Kranj 🇸🇮
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Stanko Mlakar Stadium\, Kranj
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20130501-triglav-kranj-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130501T150000Z
+DTEND:20130501T164500Z
+SUMMARY:Triglav Kranj 2-2 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Stanko Mlakar Stadium\, Kranj
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20130508-maribor-triglav-kranj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130508
+DTEND;VALUE=DATE:20130509
+SUMMARY:MARIBOR | Sloveenia karikas | Poolfinaalid - Kordusmäng | 🏟️ 
+ | Triglav Kranj 🇸🇮
+DESCRIPTION:Mängu algus: 20:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20130508-maribor-triglav-kranj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130508T180000Z
+DTEND:20130508T194500Z
+SUMMARY:Maribor 3-0 Triglav Kranj
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20130529-maribor-celje-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130529
+DTEND;VALUE=DATE:20130530
+SUMMARY:MARIBOR | Sloveenia karikas | Finaal | 🏟️ | Celje 🇸🇮
+DESCRIPTION:Mängu algus: 20:45 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Bonifika\, Koper
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20130529-maribor-celje@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130529T184500Z
+DTEND:20130529T203000Z
+SUMMARY:Maribor 1-0 Celje
+DESCRIPTION:Sloveenia karikas
+LOCATION:Bonifika\, Koper
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20130919-maribor-rubin-kazan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20130919
 DTEND;VALUE=DATE:20130920
 SUMMARY:MARIBOR | Euroopa liiga | V1 | 🏟️ | Rubin Kazan
@@ -234,7 +569,7 @@ DESCRIPTION:Mängu algus: 19:00 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130919-maribor-rubin-kazan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20130919T170000Z
 DTEND:20130919T184500Z
 SUMMARY:Maribor 2-5 Rubin Kazan
@@ -243,7 +578,7 @@ LOCATION:Ljudski vrt\, Maribor
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131003-wigan-athletic-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20131003
 DTEND;VALUE=DATE:20131004
 SUMMARY:MARIBOR | Euroopa liiga | V2 | ✈️ | Wigan Athletic
@@ -252,7 +587,7 @@ DESCRIPTION:Mängu algus: 21:05 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131003-wigan-athletic-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20131003T190500Z
 DTEND:20131003T205000Z
 SUMMARY:Wigan Athletic 3-1 Maribor
@@ -261,7 +596,7 @@ LOCATION:DW Stadium\, Wigan
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131024-zulte-waregem-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20131024
 DTEND;VALUE=DATE:20131025
 SUMMARY:MARIBOR | Euroopa liiga | V3 | ✈️ | Zulte Waregem
@@ -270,7 +605,7 @@ DESCRIPTION:Mängu algus: 21:05 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131024-zulte-waregem-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20131024T190500Z
 DTEND:20131024T205000Z
 SUMMARY:Zulte Waregem 1-3 Maribor
@@ -278,8 +613,27 @@ DESCRIPTION:UEFA Euroopa liiga
 LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
+UID:sloveniancup-20131030-radomlje-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131030
+DTEND;VALUE=DATE:20131031
+SUMMARY:MARIBOR | Sloveenia karikas | Kaheksandikfinaal | ✈️ | Radomlje
+  🇸🇮
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Sports Park\, Domžale
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20131030-radomlje-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131030T170000Z
+DTEND:20131030T184500Z
+SUMMARY:Radomlje 1-4 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Sports Park\, Domžale
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20131107-maribor-zulte-waregem-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20131107
 DTEND;VALUE=DATE:20131108
 SUMMARY:MARIBOR | Euroopa liiga | V4 | 🏟️ | Zulte Waregem
@@ -288,7 +642,7 @@ DESCRIPTION:Mängu algus: 19:00 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131107-maribor-zulte-waregem@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20131107T180000Z
 DTEND:20131107T194500Z
 SUMMARY:Maribor 0-1 Zulte Waregem
@@ -296,8 +650,27 @@ DESCRIPTION:UEFA Euroopa liiga
 LOCATION:Ljudski vrt\, Maribor
 END:VEVENT
 BEGIN:VEVENT
+UID:sloveniancup-20131113-sencur-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:MARIBOR | Sloveenia karikas | Veerandfinaalid - Esimene mäng | ✈
+ ️ | Šenčur 🇸🇮
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Sports Park\, Šenčur
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20131113-sencur-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131113T170000Z
+DTEND:20131113T184500Z
+SUMMARY:Šenčur 2-5 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Sports Park\, Šenčur
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20131128-rubin-kazan-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20131128
 DTEND;VALUE=DATE:20131129
 SUMMARY:MARIBOR | Euroopa liiga | V5 | ✈️ | Rubin Kazan
@@ -306,7 +679,7 @@ DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131128-rubin-kazan-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20131128T170000Z
 DTEND:20131128T184500Z
 SUMMARY:Rubin Kazan 1-1 Maribor
@@ -314,8 +687,27 @@ DESCRIPTION:UEFA Euroopa liiga
 LOCATION:Central Stadium\, Kazan
 END:VEVENT
 BEGIN:VEVENT
+UID:sloveniancup-20131204-maribor-sencur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131204
+DTEND;VALUE=DATE:20131205
+SUMMARY:MARIBOR | Sloveenia karikas | Veerandfinaalid - Kordusmäng | 🏟
+ ️ | Šenčur 🇸🇮
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20131204-maribor-sencur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131204T160000Z
+DTEND:20131204T174500Z
+SUMMARY:Maribor 1-1 Šenčur
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20131212-maribor-wigan-athletic-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20131212
 DTEND;VALUE=DATE:20131213
 SUMMARY:MARIBOR | Euroopa liiga | V6 | 🏟️ | Wigan Athletic
@@ -324,7 +716,7 @@ DESCRIPTION:Mängu algus: 19:00 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131212-maribor-wigan-athletic@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20131212T180000Z
 DTEND:20131212T194500Z
 SUMMARY:Maribor 2-1 Wigan Athletic
@@ -333,7 +725,7 @@ LOCATION:Ljudski vrt\, Maribor
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140220-maribor-sevilla-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20140220
 DTEND;VALUE=DATE:20140221
 SUMMARY:MARIBOR | Euroopa liiga | Kuueteistkümnendikfinaal | 🏟️ | Sev
@@ -343,7 +735,7 @@ DESCRIPTION:Mängu algus: 21:05 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140220-maribor-sevilla-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20140220T200500Z
 DTEND:20140220T215000Z
 SUMMARY:Maribor 2-2 Sevilla FC
@@ -352,7 +744,7 @@ LOCATION:Ljudski vrt\, Maribor
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140227-sevilla-fc-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20140227
 DTEND;VALUE=DATE:20140228
 SUMMARY:MARIBOR | Euroopa liiga | Kuueteistkümnendikfinaal | ✈️ | Sevi
@@ -362,7 +754,7 @@ DESCRIPTION:Mängu algus: 19:00 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140227-sevilla-fc-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20140227T180000Z
 DTEND:20140227T194500Z
 SUMMARY:Sevilla FC 2-1 Maribor
@@ -370,8 +762,64 @@ DESCRIPTION:UEFA Euroopa liiga
 LOCATION:Ramón Sánchez Pizjuán\, Seville
 END:VEVENT
 BEGIN:VEVENT
+UID:sloveniancup-20140326-maribor-olimpija-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140326
+DTEND;VALUE=DATE:20140327
+SUMMARY:MARIBOR | Sloveenia karikas | Poolfinaalid - Esimene mäng | 🏟
+ ️ | Olimpija 🇸🇮
+DESCRIPTION:Mängu algus: 20:05 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20140326-maribor-olimpija@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140326T190500Z
+DTEND:20140326T205000Z
+SUMMARY:Maribor 1-0 Olimpija
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20140402-olimpija-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140402
+DTEND;VALUE=DATE:20140403
+SUMMARY:MARIBOR | Sloveenia karikas | Poolfinaalid - Kordusmäng | ✈️ |
+  Olimpija 🇸🇮
+DESCRIPTION:Mängu algus: 17:30 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Stožice\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20140402-olimpija-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140402T153000Z
+DTEND:20140402T171500Z
+SUMMARY:Olimpija 1-1 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Stožice\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20140521-maribor-gorica-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140521
+DTEND;VALUE=DATE:20140522
+SUMMARY:MARIBOR | Sloveenia karikas | Finaal | 🏟️ | Gorica 🇸🇮
+DESCRIPTION:Mängu algus: 20:30 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Bonifika\, Koper
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20140521-maribor-gorica@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140521T183000Z
+DTEND:20140521T201500Z
+SUMMARY:Maribor 0-2 Gorica
+DESCRIPTION:Sloveenia karikas
+LOCATION:Bonifika\, Koper
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20140917-maribor-sporting-portugal-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20140917
 DTEND;VALUE=DATE:20140918
 SUMMARY:MARIBOR | Meistrite liiga | V1 | 🏟️ | Sporting Portugal 🇵
@@ -380,7 +828,7 @@ DESCRIPTION:Mängu algus: 20:45 (Europe/Madrid) · UEFA Meistrite liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20140917-maribor-sporting-portugal@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20140917T184500Z
 DTEND:20140917T203000Z
 SUMMARY:Maribor 1-1 Sporting Portugal
@@ -388,7 +836,7 @@ DESCRIPTION:UEFA Meistrite liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20140930-schalke-04-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20140930
 DTEND;VALUE=DATE:20141001
 SUMMARY:MARIBOR | Meistrite liiga | V2 | ✈️ | Schalke 04
@@ -396,7 +844,7 @@ DESCRIPTION:Mängu algus: 20:45 (Europe/Madrid) · UEFA Meistrite liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20140930-schalke-04-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20140930T184500Z
 DTEND:20140930T203000Z
 SUMMARY:Schalke 04 1-1 Maribor
@@ -404,7 +852,7 @@ DESCRIPTION:UEFA Meistrite liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141021-chelsea-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20141021
 DTEND;VALUE=DATE:20141022
 SUMMARY:MARIBOR | Meistrite liiga | V3 | ✈️ | Chelsea
@@ -412,15 +860,34 @@ DESCRIPTION:Mängu algus: 20:45 (Europe/Madrid) · UEFA Meistrite liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141021-chelsea-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20141021T184500Z
 DTEND:20141021T203000Z
 SUMMARY:Chelsea 6-0 Maribor
 DESCRIPTION:UEFA Meistrite liiga
 END:VEVENT
 BEGIN:VEVENT
+UID:sloveniancup-20141028-maribor-radomlje-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141028
+DTEND;VALUE=DATE:20141029
+SUMMARY:MARIBOR | Sloveenia karikas | Kaheksandikfinaal | 🏟️ | Radomlj
+ e 🇸🇮
+DESCRIPTION:Mängu algus: 20:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20141028-maribor-radomlje@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141028T190000Z
+DTEND:20141028T204500Z
+SUMMARY:Maribor 1-0 Radomlje
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20141105-maribor-chelsea-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20141105
 DTEND;VALUE=DATE:20141106
 SUMMARY:MARIBOR | Meistrite liiga | V4 | 🏟️ | Chelsea
@@ -428,15 +895,34 @@ DESCRIPTION:Mängu algus: 20:45 (Europe/Madrid) · UEFA Meistrite liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141105-maribor-chelsea@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20141105T194500Z
 DTEND:20141105T213000Z
 SUMMARY:Maribor 1-1 Chelsea
 DESCRIPTION:UEFA Meistrite liiga
 END:VEVENT
 BEGIN:VEVENT
+UID:sloveniancup-20141119-krka-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141119
+DTEND;VALUE=DATE:20141120
+SUMMARY:MARIBOR | Sloveenia karikas | Veerandfinaalid - Esimene mäng | ✈
+ ️ | Krka 🇸🇮
+DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Portoval\, Novo Mesto
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20141119-krka-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141119T130000Z
+DTEND:20141119T144500Z
+SUMMARY:Krka 1-2 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Portoval\, Novo Mesto
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20141125-sporting-portugal-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20141125
 DTEND;VALUE=DATE:20141126
 SUMMARY:MARIBOR | Meistrite liiga | V5 | ✈️ | Sporting Portugal 🇵
@@ -446,7 +932,7 @@ DESCRIPTION:Mängu algus: 20:45 (Europe/Madrid) · UEFA Meistrite liiga\nSt
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141125-sporting-portugal-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20141125T194500Z
 DTEND:20141125T213000Z
 SUMMARY:Sporting Portugal 3-1 Maribor
@@ -454,8 +940,27 @@ DESCRIPTION:UEFA Meistrite liiga
 LOCATION:Estádio José Alvalade\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
+UID:sloveniancup-20141203-maribor-krka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141203
+DTEND;VALUE=DATE:20141204
+SUMMARY:MARIBOR | Sloveenia karikas | Veerandfinaalid - Kordusmäng | 🏟
+ ️ | Krka 🇸🇮
+DESCRIPTION:Mängu algus: 17:30 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20141203-maribor-krka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141203T163000Z
+DTEND:20141203T181500Z
+SUMMARY:Maribor 4-2 Krka
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20141210-maribor-schalke-04-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20141210
 DTEND;VALUE=DATE:20141211
 SUMMARY:MARIBOR | Meistrite liiga | V6 | 🏟️ | Schalke 04
@@ -463,15 +968,280 @@ DESCRIPTION:Mängu algus: 20:45 (Europe/Madrid) · UEFA Meistrite liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141210-maribor-schalke-04@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20141210T194500Z
 DTEND:20141210T213000Z
 SUMMARY:Maribor 0-1 Schalke 04
 DESCRIPTION:UEFA Meistrite liiga
 END:VEVENT
 BEGIN:VEVENT
+UID:sloveniancup-20150415-maribor-celje-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150415
+DTEND;VALUE=DATE:20150416
+SUMMARY:MARIBOR | Sloveenia karikas | Poolfinaalid - Esimene mäng | 🏟
+ ️ | Celje 🇸🇮
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20150415-maribor-celje@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150415T150000Z
+DTEND:20150415T164500Z
+SUMMARY:Maribor 2-3 Celje
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20150421-celje-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150421
+DTEND;VALUE=DATE:20150422
+SUMMARY:MARIBOR | Sloveenia karikas | Poolfinaalid - Kordusmäng | ✈️ |
+  Celje 🇸🇮
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Arena Petrol\, Celje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20150421-celje-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150421T150000Z
+DTEND:20150421T164500Z
+SUMMARY:Celje 0-0 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Arena Petrol\, Celje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20150916-tolmin-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150916
+DTEND;VALUE=DATE:20150917
+SUMMARY:MARIBOR | Sloveenia karikas | Kaheksandikfinaal | ✈️ | Tolmin 
+ 🇸🇮
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Brajda Sports Park\, Tolmin
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20150916-tolmin-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150916T140000Z
+DTEND:20150916T154500Z
+SUMMARY:Tolmin 0-3 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Brajda Sports Park\, Tolmin
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20151021-rudar-velenje-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151021
+DTEND;VALUE=DATE:20151022
+SUMMARY:MARIBOR | Sloveenia karikas | Veerandfinaalid - Esimene mäng | ✈
+ ️ | Rudar Velenje 🇸🇮
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ob Jezeru\, Velenje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20151021-rudar-velenje-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151021T160000Z
+DTEND:20151021T174500Z
+SUMMARY:Rudar Velenje 1-0 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ob Jezeru\, Velenje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20151028-maribor-rudar-velenje-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151028
+DTEND;VALUE=DATE:20151029
+SUMMARY:MARIBOR | Sloveenia karikas | Veerandfinaalid - Kordusmäng | 🏟
+ ️ | Rudar Velenje 🇸🇮
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20151028-maribor-rudar-velenje@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151028T170000Z
+DTEND:20151028T184500Z
+SUMMARY:Maribor 3-0 Rudar Velenje
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20160414-zavrc-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160414
+DTEND;VALUE=DATE:20160415
+SUMMARY:MARIBOR | Sloveenia karikas | Poolfinaalid - Esimene mäng | ✈️
+  | Zavrč 🇸🇮
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Sports Park\, Zavrč
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20160414-zavrc-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160414T160000Z
+DTEND:20160414T174500Z
+SUMMARY:Zavrč 2-1 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Sports Park\, Zavrč
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20160420-maribor-zavrc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160420
+DTEND;VALUE=DATE:20160421
+SUMMARY:MARIBOR | Sloveenia karikas | Poolfinaalid - Kordusmäng | 🏟️ 
+ | Zavrč 🇸🇮
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20160420-maribor-zavrc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160420T160000Z
+DTEND:20160420T174500Z
+SUMMARY:Maribor 5-1 Zavrč
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20160525-celje-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160525
+DTEND;VALUE=DATE:20160526
+SUMMARY:MARIBOR | Sloveenia karikas | Finaal | ✈️ | Celje 🇸🇮
+DESCRIPTION:Mängu algus: 20:30 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Bonifika\, Koper
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20160525-celje-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160525T183000Z
+DTEND:20160525T201500Z
+SUMMARY:Celje 2-2 Maribor
+DESCRIPTION:Sloveenia karikas\nMaribor won 7–6 on penalties.
+LOCATION:Bonifika\, Koper
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20160914-radomlje-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160914
+DTEND;VALUE=DATE:20160915
+SUMMARY:MARIBOR | Sloveenia karikas | Kaheksandikfinaal | ✈️ | Radomlje
+  🇸🇮
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Domžale Sports Park\, Domžale
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20160914-radomlje-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160914T160000Z
+DTEND:20160914T174500Z
+SUMMARY:Radomlje 0-2 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Domžale Sports Park\, Domžale
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20161019-gorica-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161019
+DTEND;VALUE=DATE:20161020
+SUMMARY:MARIBOR | Sloveenia karikas | Veerandfinaalid - Esimene mäng | ✈
+ ️ | Gorica 🇸🇮
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Nova Gorica Sports Park\, Nova Gorica
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20161019-gorica-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161019T160000Z
+DTEND:20161019T174500Z
+SUMMARY:Gorica 1-1 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Nova Gorica Sports Park\, Nova Gorica
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20161026-maribor-gorica-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161026
+DTEND;VALUE=DATE:20161027
+SUMMARY:MARIBOR | Sloveenia karikas | Veerandfinaalid - Kordusmäng | 🏟
+ ️ | Gorica 🇸🇮
+DESCRIPTION:Mängu algus: 17:15 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20161026-maribor-gorica@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161026T151500Z
+DTEND:20161026T170000Z
+SUMMARY:Maribor 0-0 Gorica
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20170405-olimpija-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170405
+DTEND;VALUE=DATE:20170406
+SUMMARY:MARIBOR | Sloveenia karikas | Poolfinaalid - Esimene mäng | ✈️
+  | Olimpija 🇸🇮
+DESCRIPTION:Mängu algus: 20:15 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Stožice\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20170405-olimpija-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170405T181500Z
+DTEND:20170405T200000Z
+SUMMARY:Olimpija 2-1 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Stožice\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20170412-maribor-olimpija-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170412
+DTEND;VALUE=DATE:20170413
+SUMMARY:MARIBOR | Sloveenia karikas | Poolfinaalid - Kordusmäng | 🏟️ 
+ | Olimpija 🇸🇮
+DESCRIPTION:Mängu algus: 17:15 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20170412-maribor-olimpija@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170412T151500Z
+DTEND:20170412T170000Z
+SUMMARY:Maribor 1-1 Olimpija
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20170905-tabor-sezana-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170905
+DTEND;VALUE=DATE:20170906
+SUMMARY:MARIBOR | Sloveenia karikas | Kaheksandikfinaal | ✈️ | Tabor Se
+ žana 🇸🇮
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Rajko Štolfa Stadium\, Sežana
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20170905-tabor-sezana-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170905T140000Z
+DTEND:20170905T154500Z
+SUMMARY:Tabor Sežana 0-3 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Rajko Štolfa Stadium\, Sežana
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20170913-maribor-spartak-moscow-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20170913
 DTEND;VALUE=DATE:20170914
 SUMMARY:MARIBOR | Meistrite liiga | V1 | 🏟️ | Spartak Moscow
@@ -479,7 +1249,7 @@ DESCRIPTION:Mängu algus: 20:45 (Europe/Madrid) · UEFA Meistrite liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20170913-maribor-spartak-moscow@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20170913T184500Z
 DTEND:20170913T203000Z
 SUMMARY:Maribor 1-1 Spartak Moscow
@@ -487,7 +1257,7 @@ DESCRIPTION:UEFA Meistrite liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20170926-sevilla-fc-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20170926
 DTEND;VALUE=DATE:20170927
 SUMMARY:MARIBOR | Meistrite liiga | V2 | ✈️ | Sevilla FC
@@ -495,7 +1265,7 @@ DESCRIPTION:Mängu algus: 20:45 (Europe/Madrid) · UEFA Meistrite liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20170926-sevilla-fc-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20170926T184500Z
 DTEND:20170926T203000Z
 SUMMARY:Sevilla FC 3-0 Maribor
@@ -503,7 +1273,7 @@ DESCRIPTION:UEFA Meistrite liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20171017-maribor-liverpool-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20171017
 DTEND;VALUE=DATE:20171018
 SUMMARY:MARIBOR | Meistrite liiga | V3 | 🏟️ | Liverpool 🇬🇧
@@ -511,7 +1281,7 @@ DESCRIPTION:Mängu algus: 20:45 (Europe/Madrid) · UEFA Meistrite liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20171017-maribor-liverpool@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20171017T184500Z
 DTEND:20171017T203000Z
 SUMMARY:Maribor 0-7 Liverpool
@@ -519,7 +1289,7 @@ DESCRIPTION:UEFA Meistrite liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20171101-liverpool-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20171101
 DTEND;VALUE=DATE:20171102
 SUMMARY:MARIBOR | Meistrite liiga | V4 | ✈️ | Liverpool 🇬🇧
@@ -528,7 +1298,7 @@ DESCRIPTION:Mängu algus: 20:45 (Europe/Madrid) · UEFA Meistrite liiga\nSt
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20171101-liverpool-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20171101T194500Z
 DTEND:20171101T213000Z
 SUMMARY:Liverpool 3-0 Maribor
@@ -536,8 +1306,27 @@ DESCRIPTION:UEFA Meistrite liiga
 LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
+UID:sloveniancup-20171111-olimpija-ljubljana-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171111
+DTEND;VALUE=DATE:20171112
+SUMMARY:MARIBOR | Sloveenia karikas | Veerandfinaalid - Esimene mäng | ✈
+ ️ | Olimpija Ljubljana 🇸🇮
+DESCRIPTION:Mängu algus: 17:15 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Stožice Stadium\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20171111-olimpija-ljubljana-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171111T161500Z
+DTEND:20171111T180000Z
+SUMMARY:Olimpija Ljubljana 3-0 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Stožice Stadium\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20171121-spartak-moscow-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20171121
 DTEND;VALUE=DATE:20171122
 SUMMARY:MARIBOR | Meistrite liiga | V5 | ✈️ | Spartak Moscow
@@ -545,15 +1334,34 @@ DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · UEFA Meistrite liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20171121-spartak-moscow-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20171121T170000Z
 DTEND:20171121T184500Z
 SUMMARY:Spartak Moscow 1-1 Maribor
 DESCRIPTION:UEFA Meistrite liiga
 END:VEVENT
 BEGIN:VEVENT
+UID:sloveniancup-20171129-maribor-olimpija-ljubljana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171129
+DTEND;VALUE=DATE:20171130
+SUMMARY:MARIBOR | Sloveenia karikas | Veerandfinaalid - Kordusmäng | 🏟
+ ️ | Olimpija Ljubljana 🇸🇮
+DESCRIPTION:Mängu algus: 20:15 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20171129-maribor-olimpija-ljubljana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171129T191500Z
+DTEND:20171129T210000Z
+SUMMARY:Maribor 1-1 Olimpija Ljubljana
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20171206-maribor-sevilla-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20171206
 DTEND;VALUE=DATE:20171207
 SUMMARY:MARIBOR | Meistrite liiga | V6 | 🏟️ | Sevilla FC
@@ -561,15 +1369,475 @@ DESCRIPTION:Mängu algus: 20:45 (Europe/Madrid) · UEFA Meistrite liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20171206-maribor-sevilla-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20171206T194500Z
 DTEND:20171206T213000Z
 SUMMARY:Maribor 1-1 Sevilla FC
 DESCRIPTION:UEFA Meistrite liiga
 END:VEVENT
 BEGIN:VEVENT
+UID:sloveniancup-20180912-bravo-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180912
+DTEND;VALUE=DATE:20180913
+SUMMARY:MARIBOR | Sloveenia karikas | Kaheksandikfinaal | ✈️ | Bravo 
+ 🇸🇮
+DESCRIPTION:Mängu algus: 15:30 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Šiška Sports Park\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20180912-bravo-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180912T133000Z
+DTEND:20180912T151500Z
+SUMMARY:Bravo 2-3 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Šiška Sports Park\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20181023-maribor-domzale-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181023
+DTEND;VALUE=DATE:20181024
+SUMMARY:MARIBOR | Sloveenia karikas | Veerandfinaalid - Esimene mäng | 
+ 🏟️ | Domžale 🇸🇮
+DESCRIPTION:Mängu algus: 16:30 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20181023-maribor-domzale@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181023T143000Z
+DTEND:20181023T161500Z
+SUMMARY:Maribor 1-0 Domžale
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20181031-domzale-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181031
+DTEND;VALUE=DATE:20181101
+SUMMARY:MARIBOR | Sloveenia karikas | Veerandfinaalid - Kordusmäng | ✈
+ ️ | Domžale 🇸🇮
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Domžale Sports Park\, Domžale
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20181031-domzale-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181031T160000Z
+DTEND:20181031T174500Z
+SUMMARY:Domžale 2-2 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Domžale Sports Park\, Domžale
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20190403-maribor-mura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190403
+DTEND;VALUE=DATE:20190404
+SUMMARY:MARIBOR | Sloveenia karikas | Poolfinaalid - Esimene mäng | 🏟
+ ️ | Mura 🇸🇮
+DESCRIPTION:Mängu algus: 20:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20190403-maribor-mura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190403T180000Z
+DTEND:20190403T194500Z
+SUMMARY:Maribor 1-0 Mura
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20190424-mura-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190424
+DTEND;VALUE=DATE:20190425
+SUMMARY:MARIBOR | Sloveenia karikas | Poolfinaalid - Kordusmäng | ✈️ |
+  Mura 🇸🇮
+DESCRIPTION:Mängu algus: 19:30 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Fazanerija City Stadium\, Murska Sobota
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20190424-mura-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190424T173000Z
+DTEND:20190424T191500Z
+SUMMARY:Mura 1-1 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Fazanerija City Stadium\, Murska Sobota
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20190530-olimpija-ljubljana-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190530
+DTEND;VALUE=DATE:20190531
+SUMMARY:MARIBOR | Sloveenia karikas | Finaal | ✈️ | Olimpija Ljubljana 
+ 🇸🇮
+DESCRIPTION:Mängu algus: 20:15 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Stadion Z'dežele\, Celje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20190530-olimpija-ljubljana-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190530T181500Z
+DTEND:20190530T200000Z
+SUMMARY:Olimpija Ljubljana 2-1 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Stadion Z'dežele\, Celje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20190918-koper-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190918
+DTEND;VALUE=DATE:20190919
+SUMMARY:MARIBOR | Sloveenia karikas | Kaheksandikfinaal | ✈️ | Koper 
+ 🇸🇮
+DESCRIPTION:Mängu algus: 16:30 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Bonifika Stadium\, Koper
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20190918-koper-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190918T143000Z
+DTEND:20190918T161500Z
+SUMMARY:Koper 3-2 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Bonifika Stadium\, Koper
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20201020-rudar-velenje-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201020
+DTEND;VALUE=DATE:20201021
+SUMMARY:MARIBOR | Sloveenia karikas | Kaheksandikfinaal | ✈️ | Rudar Ve
+ lenje 🇸🇮
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ob Jezeru City Stadium\, Velenje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20201020-rudar-velenje-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201020T160000Z
+DTEND:20201020T174500Z
+SUMMARY:Rudar Velenje 0-3 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ob Jezeru City Stadium\, Velenje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20210427-domzale-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210427
+DTEND;VALUE=DATE:20210428
+SUMMARY:MARIBOR | Sloveenia karikas | Veerandfinaalid | ✈️ | Domžale 
+ 🇸🇮
+DESCRIPTION:Mängu algus: 17:30 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Domžale Sports Park\, Domžale
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20210427-domzale-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210427T153000Z
+DTEND:20210427T171500Z
+SUMMARY:Domžale 2-1 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Domžale Sports Park\, Domžale
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20211028-maribor-domzale-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211028
+DTEND;VALUE=DATE:20211029
+SUMMARY:MARIBOR | Sloveenia karikas | Veerandfinaalid | 🏟️ | Domžale 
+ 🇸🇮
+DESCRIPTION:Mängu algus: 20:15 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20211028-maribor-domzale@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211028T181500Z
+DTEND:20211028T200000Z
+SUMMARY:Maribor 1-2 Domžale
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20221018-maribor-limbus-pekre-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221018
+DTEND;VALUE=DATE:20221019
+SUMMARY:MARIBOR | Sloveenia karikas | MNZ Maribor | 🏟️ | Limbuš-Pekre
+  🇸🇮
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20221018-maribor-limbus-pekre@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221018T160000Z
+DTEND:20221018T174500Z
+SUMMARY:Maribor 9-0 Limbuš-Pekre
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20221109-maribor-krka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221109
+DTEND;VALUE=DATE:20221110
+SUMMARY:MARIBOR | Sloveenia karikas | Kuueteistkümnendikfinaal | 🏟️ |
+  Krka 🇸🇮
+DESCRIPTION:Mängu algus: 20:15 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20221109-maribor-krka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221109T191500Z
+DTEND:20221109T210000Z
+SUMMARY:Maribor 3-1 Krka
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230308-rudar-velenje-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230308
+DTEND;VALUE=DATE:20230309
+SUMMARY:MARIBOR | Sloveenia karikas | Kaheksandikfinaal | ✈️ | Rudar Ve
+ lenje 🇸🇮
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ob Jezeru City Stadium\, Velenje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230308-rudar-velenje-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230308T140000Z
+DTEND:20230308T154500Z
+SUMMARY:Rudar Velenje 0-4 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ob Jezeru City Stadium\, Velenje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230405-maribor-primorje-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230405
+DTEND;VALUE=DATE:20230406
+SUMMARY:MARIBOR | Sloveenia karikas | Veerandfinaalid | 🏟️ | Primorje 
+ 🇸🇮
+DESCRIPTION:Mängu algus: 20:15 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230405-maribor-primorje@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230405T181500Z
+DTEND:20230405T200000Z
+SUMMARY:Maribor 3-1 Primorje
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230425-bistrica-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230425
+DTEND;VALUE=DATE:20230426
+SUMMARY:MARIBOR | Sloveenia karikas | Poolfinaalid | ✈️ | Bistrica 🇸
+ 🇮
+DESCRIPTION:Mängu algus: 16:30 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Slovenska Bistrica Sports Park\, Slovenska Bistrica
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230425-bistrica-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230425T143000Z
+DTEND:20230425T161500Z
+SUMMARY:Bistrica 1-3 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Slovenska Bistrica Sports Park\, Slovenska Bistrica
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230506-olimpija-ljubljana-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230506
+DTEND;VALUE=DATE:20230507
+SUMMARY:MARIBOR | Sloveenia karikas | Finaal | ✈️ | Olimpija Ljubljana 
+ 🇸🇮
+DESCRIPTION:Mängu algus: 20:30 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Stadion Z'dežele\, Celje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230506-olimpija-ljubljana-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230506T183000Z
+DTEND:20230506T201500Z
+SUMMARY:Olimpija Ljubljana 2-1 Maribor
+DESCRIPTION:Sloveenia karikas
+LOCATION:Stadion Z'dežele\, Celje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231031-maribor-jurovski-dol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231031
+DTEND;VALUE=DATE:20231101
+SUMMARY:MARIBOR | Sloveenia karikas | Teine ring | 🏟️ | Jurovski Dol 
+ 🇸🇮
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231031-maribor-jurovski-dol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231031
+DTEND;VALUE=DATE:20231101
+SUMMARY:Maribor 9-0 Jurovski Dol
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231123-primorje-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231123
+DTEND;VALUE=DATE:20231124
+SUMMARY:MARIBOR | Sloveenia karikas | Kuueteistkümnendikfinaal | ✈️ | 
+ Primorje 🇸🇮
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231123-primorje-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231123
+DTEND;VALUE=DATE:20231124
+SUMMARY:Primorje 1-3 Maribor
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240306-maribor-radomlje-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240306
+DTEND;VALUE=DATE:20240307
+SUMMARY:MARIBOR | Sloveenia karikas | Kaheksandikfinaal | 🏟️ | Radomlj
+ e 🇸🇮
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240306-maribor-radomlje@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240306
+DTEND;VALUE=DATE:20240307
+SUMMARY:Maribor 1-2 Radomlje
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240925-marjeta-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240925
+DTEND;VALUE=DATE:20240926
+SUMMARY:MARIBOR | Sloveenia karikas | Teine ring | ✈️ | Marjeta 🇸
+ 🇮
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240925-marjeta-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240925
+DTEND;VALUE=DATE:20240926
+SUMMARY:Marjeta 0-4 Maribor
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20241030-preddvor-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:MARIBOR | Sloveenia karikas | Kuueteistkümnendikfinaal | ✈️ | 
+ Preddvor 🇸🇮
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20241030-preddvor-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:Preddvor 1-2 Maribor
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250304-maribor-aluminij-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250304
+DTEND;VALUE=DATE:20250305
+SUMMARY:MARIBOR | Sloveenia karikas | Kaheksandikfinaal | 🏟️ | Alumini
+ j 🇸🇮
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250304-maribor-aluminij@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250304
+DTEND;VALUE=DATE:20250305
+SUMMARY:Maribor 2-0 Aluminij
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250402-maribor-celje-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250402
+DTEND;VALUE=DATE:20250403
+SUMMARY:MARIBOR | Sloveenia karikas | Veerandfinaalid | 🏟️ | Celje 
+ 🇸🇮
+DESCRIPTION:Mängu algus: 19:00 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250402-maribor-celje@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250402T170000Z
+DTEND:20250402T184500Z
+SUMMARY:Maribor 0-1 Celje
+DESCRIPTION:Sloveenia karikas
+LOCATION:Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250923-jurovski-dol-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250923
+DTEND;VALUE=DATE:20250924
+SUMMARY:MARIBOR | Sloveenia karikas | MNZ Maribor | ✈️ | Jurovski Dol 
+ 🇸🇮
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250923-jurovski-dol-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250923
+DTEND;VALUE=DATE:20250924
+SUMMARY:Jurovski Dol 0-13 Maribor
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20251029-brinje-grosuplje-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:MARIBOR | Sloveenia karikas | Kuueteistkümnendikfinaal | ✈️ | 
+ Brinje Grosuplje 🇸🇮
+DESCRIPTION:Sloveenia karikas\nStaadion: Brinje Football Park
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20251029-brinje-grosuplje-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:Brinje Grosuplje 1-1 Maribor
+DESCRIPTION:Sloveenia karikas\nBrinje Grosuplje won 4–2 on penalties.
+LOCATION:Brinje Football Park
+END:VEVENT
+BEGIN:VEVENT
 UID:prvaligasi-20260719-aluminij-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260719
 DTEND;VALUE=DATE:20260720
 SUMMARY:MARIBOR | PrvaLiga | V1 | ✈️ | Aluminij 🇸🇮
@@ -578,7 +1846,7 @@ DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Sloveenia PrvaLiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260719-aluminij-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260719T160000Z
 DTEND:20260719T174500Z
 SUMMARY:Aluminij 0-0 Maribor
@@ -587,7 +1855,7 @@ LOCATION:Kidričevo Sports Park
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260725-maribor-brinje-grosuplje-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:MARIBOR | PrvaLiga | V2 | 🏟️ | Brinje Grosuplje 🇸🇮
@@ -596,7 +1864,7 @@ DESCRIPTION:Mängu algus: 20:15 (Europe/Madrid) · Sloveenia PrvaLiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260725-maribor-brinje-grosuplje@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260725T181500Z
 DTEND:20260725T200000Z
 SUMMARY:Maribor 3-0 Brinje Grosuplje
@@ -605,7 +1873,7 @@ LOCATION:Ljudski vrt
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260801-celje-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:MARIBOR | PrvaLiga | V3 | ✈️ | Celje 🇸🇮
@@ -614,7 +1882,7 @@ DESCRIPTION:Mängu algus: 20:15 (Europe/Madrid) · Sloveenia PrvaLiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260801-celje-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260801T181500Z
 DTEND:20260801T200000Z
 SUMMARY:Celje 1-1 Maribor
@@ -623,7 +1891,7 @@ LOCATION:Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260809-maribor-koper-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:MARIBOR | PrvaLiga | V4 | 🏟️ | Koper 🇸🇮
@@ -632,7 +1900,7 @@ DESCRIPTION:Mängu algus: 20:15 (Europe/Madrid) · Sloveenia PrvaLiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260809-maribor-koper@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260809T181500Z
 DTEND:20260809T200000Z
 SUMMARY:Maribor 2-0 Koper
@@ -641,7 +1909,7 @@ LOCATION:Ljudski vrt
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260815-olimpija-ljubljana-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:MARIBOR | PrvaLiga | V5 | ✈️ | Olimpija Ljubljana 🇸🇮
@@ -650,7 +1918,7 @@ DESCRIPTION:Mängu algus: 20:15 (Europe/Madrid) · Sloveenia PrvaLiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260815-olimpija-ljubljana-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260815T181500Z
 DTEND:20260815T200000Z
 SUMMARY:Olimpija Ljubljana 1-1 Maribor
@@ -659,7 +1927,7 @@ LOCATION:Stožice Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260823-maribor-bravo-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:MARIBOR | PrvaLiga | V6 | 🏟️ | Bravo 🇸🇮
@@ -668,7 +1936,7 @@ DESCRIPTION:Mängu algus: 20:15 (Europe/Madrid) · Sloveenia PrvaLiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260823-maribor-bravo@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260823T181500Z
 DTEND:20260823T200000Z
 SUMMARY:Maribor 3-1 Bravo
@@ -677,7 +1945,7 @@ LOCATION:Ljudski vrt
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260830-nafta-1903-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:MARIBOR | PrvaLiga | V7 | ✈️ | Nafta 1903 🇸🇮
@@ -686,7 +1954,7 @@ DESCRIPTION:Mängu algus: 20:15 (Europe/Madrid) · Sloveenia PrvaLiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260830-nafta-1903-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260830T181500Z
 DTEND:20260830T200000Z
 SUMMARY:Nafta 1903 2-3 Maribor
@@ -695,7 +1963,7 @@ LOCATION:Lendava Sports Park
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20260902-slovenj-gradec-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:MARIBOR | Sloveenia karikas | Esimene ring | ✈️ | Slovenj Grade
@@ -705,7 +1973,7 @@ DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Sloveenia karikas\nStaad
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20260902-slovenj-gradec-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260902T150000Z
 DTEND:20260902T164500Z
 SUMMARY:Slovenj Gradec 0-7 Maribor
@@ -714,7 +1982,7 @@ LOCATION:Stadion Slovenj Gradec\, Slovenj Gradec
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260906-maribor-mura-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:MARIBOR | PrvaLiga | V8 | 🏟️ | Mura 🇸🇮
@@ -723,7 +1991,7 @@ DESCRIPTION:Mängu algus: 17:30 (Europe/Madrid) · Sloveenia PrvaLiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260906-maribor-mura@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260906T153000Z
 DTEND:20260906T171500Z
 SUMMARY:Maribor 1-1 Mura
@@ -732,7 +2000,7 @@ LOCATION:Ljudski vrt
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260913-radomlje-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:MARIBOR | PrvaLiga | V9 | ✈️ | Radomlje 🇸🇮
@@ -741,7 +2009,7 @@ DESCRIPTION:Mängu algus: 20:15 (Europe/Madrid) · Sloveenia PrvaLiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260913-radomlje-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260913T181500Z
 DTEND:20260913T200000Z
 SUMMARY:Radomlje 0-3 Maribor
@@ -750,7 +2018,7 @@ LOCATION:Športni park Domžale
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20260916-korotan-prevalje-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:MARIBOR | Sloveenia karikas | Teine ring | ✈️ | Korotan Prevalj
@@ -760,7 +2028,7 @@ DESCRIPTION:Mängu algus: 19:00 (Europe/Madrid) · Sloveenia karikas\nStaad
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20260916-korotan-prevalje-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260916T170000Z
 DTEND:20260916T184500Z
 SUMMARY:Korotan Prevalje 2-1 Maribor
@@ -769,7 +2037,7 @@ LOCATION:Športni park Ugasle peči\, Prevalje\, Prevalje
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260919-maribor-aluminij-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:MARIBOR | PrvaLiga | V10 | 🏟️ | Aluminij 🇸🇮
@@ -778,7 +2046,7 @@ DESCRIPTION:Mängu algus: 20:15 (Europe/Madrid) · Sloveenia PrvaLiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260919-maribor-aluminij@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260919T181500Z
 DTEND:20260919T200000Z
 SUMMARY:Maribor 2-2 Aluminij
@@ -787,7 +2055,7 @@ LOCATION:Ljudski vrt
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261011-brinje-grosuplje-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:MARIBOR | PrvaLiga | V11 | ✈️ | Brinje Grosuplje 🇸🇮
@@ -796,7 +2064,7 @@ DESCRIPTION:Mängu algus: 17:30 (Europe/Madrid) · Sloveenia PrvaLiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261011-brinje-grosuplje-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261011T153000Z
 DTEND:20261011T171500Z
 SUMMARY:Brinje Grosuplje 1-2 Maribor
@@ -805,7 +2073,7 @@ LOCATION:Brinje Football Park
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261018-maribor-celje-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:MARIBOR | PrvaLiga | V12 | 🏟️ | Celje 🇸🇮
@@ -814,7 +2082,7 @@ DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Sloveenia PrvaLiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261018-maribor-celje@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261018T160000Z
 DTEND:20261018T174500Z
 SUMMARY:Maribor 0-0 Celje
@@ -823,7 +2091,7 @@ LOCATION:Ljudski vrt
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261027-koper-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:MARIBOR | PrvaLiga | V13 | ✈️ | Koper 🇸🇮
@@ -832,7 +2100,7 @@ DESCRIPTION:Mängu algus: 19:00 (Europe/Madrid) · Sloveenia PrvaLiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261027-koper-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261027T180000Z
 DTEND:20261027T194500Z
 SUMMARY:Koper 4-0 Maribor
@@ -841,7 +2109,7 @@ LOCATION:Bonifika
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261031-maribor-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:MARIBOR | PrvaLiga | V14 | 🏟️ | Olimpija Ljubljana 🇸🇮
@@ -850,7 +2118,7 @@ DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Sloveenia PrvaLiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261031-maribor-olimpija-ljubljana@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261031T150000Z
 DTEND:20261031T164500Z
 SUMMARY:Maribor 0-1 Olimpija Ljubljana
@@ -859,7 +2127,7 @@ LOCATION:Ljudski vrt
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261107-bravo-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:MARIBOR | PrvaLiga | V15 | ✈️ | Bravo 🇸🇮
@@ -867,7 +2135,7 @@ DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Sloveenia PrvaLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261107-bravo-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261107T170000Z
 DTEND:20261107T184500Z
 SUMMARY:Bravo 2-1 Maribor
@@ -875,7 +2143,7 @@ DESCRIPTION:Sloveenia PrvaLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261122-maribor-nafta-1903-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:MARIBOR | PrvaLiga | V16 | 🏟️ | Nafta 1903 🇸🇮
@@ -884,7 +2152,7 @@ DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Sloveenia PrvaLiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261122-maribor-nafta-1903@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261122T140000Z
 DTEND:20261122T154500Z
 SUMMARY:Maribor 5-1 Nafta 1903
@@ -893,7 +2161,7 @@ LOCATION:Ljudski vrt
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261128-mura-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:MARIBOR | PrvaLiga | V17 | ✈️ | Mura 🇸🇮
@@ -901,7 +2169,7 @@ DESCRIPTION:Mängu algus: 17:30 (Europe/Madrid) · Sloveenia PrvaLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261128-mura-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261128T163000Z
 DTEND:20261128T181500Z
 SUMMARY:Mura 0-4 Maribor
@@ -909,7 +2177,7 @@ DESCRIPTION:Sloveenia PrvaLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261206-maribor-radomlje-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:MARIBOR | PrvaLiga | V18 | 🏟️ | Radomlje 🇸🇮
@@ -918,7 +2186,7 @@ DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Sloveenia PrvaLiga\nStaa
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261206-maribor-radomlje@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261206T140000Z
 DTEND:20261206T154500Z
 SUMMARY:Maribor 0-0 Radomlje
@@ -927,7 +2195,7 @@ LOCATION:Ljudski vrt
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270130-aluminij-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:MARIBOR | PrvaLiga | V19 | ✈️ | Aluminij 🇸🇮
@@ -935,7 +2203,7 @@ DESCRIPTION:Aeg kinnitamata · Sloveenia PrvaLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270130-aluminij-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Aluminij - Maribor · TBD
@@ -945,7 +2213,7 @@ LOCATION:Kidričevo Sports Park
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270206-maribor-brinje-grosuplje-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:MARIBOR | PrvaLiga | V20 | 🏟️ | Brinje Grosuplje 🇸🇮
@@ -953,7 +2221,7 @@ DESCRIPTION:Aeg kinnitamata · Sloveenia PrvaLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270206-maribor-brinje-grosuplje@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Maribor - Brinje Grosuplje · TBD
@@ -963,7 +2231,7 @@ LOCATION:Ljudski vrt
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270210-celje-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:MARIBOR | PrvaLiga | V21 | ✈️ | Celje 🇸🇮
@@ -971,7 +2239,7 @@ DESCRIPTION:Aeg kinnitamata · Sloveenia PrvaLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270210-celje-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Celje - Maribor · TBD
@@ -981,7 +2249,7 @@ LOCATION:Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270213-maribor-koper-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:MARIBOR | PrvaLiga | V22 | 🏟️ | Koper 🇸🇮
@@ -989,7 +2257,7 @@ DESCRIPTION:Aeg kinnitamata · Sloveenia PrvaLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270213-maribor-koper@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Maribor - Koper · TBD
@@ -999,7 +2267,7 @@ LOCATION:Ljudski vrt
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270220-olimpija-ljubljana-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:MARIBOR | PrvaLiga | V23 | ✈️ | Olimpija Ljubljana 🇸🇮
@@ -1007,7 +2275,7 @@ DESCRIPTION:Aeg kinnitamata · Sloveenia PrvaLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270220-olimpija-ljubljana-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Olimpija Ljubljana - Maribor · TBD
@@ -1017,7 +2285,7 @@ LOCATION:Stožice Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270227-maribor-bravo-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:MARIBOR | PrvaLiga | V24 | 🏟️ | Bravo 🇸🇮
@@ -1025,7 +2293,7 @@ DESCRIPTION:Aeg kinnitamata · Sloveenia PrvaLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270227-maribor-bravo@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Maribor - Bravo · TBD
@@ -1035,7 +2303,7 @@ LOCATION:Ljudski vrt
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270306-nafta-1903-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:MARIBOR | PrvaLiga | V25 | ✈️ | Nafta 1903 🇸🇮
@@ -1043,7 +2311,7 @@ DESCRIPTION:Aeg kinnitamata · Sloveenia PrvaLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270306-nafta-1903-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Nafta 1903 - Maribor · TBD
@@ -1053,7 +2321,7 @@ LOCATION:Lendava Sports Park
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270313-maribor-mura-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:MARIBOR | PrvaLiga | V26 | 🏟️ | Mura 🇸🇮
@@ -1061,7 +2329,7 @@ DESCRIPTION:Aeg kinnitamata · Sloveenia PrvaLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270313-maribor-mura@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Maribor - Mura · TBD
@@ -1071,7 +2339,7 @@ LOCATION:Ljudski vrt
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270320-radomlje-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:MARIBOR | PrvaLiga | V27 | ✈️ | Radomlje 🇸🇮
@@ -1079,7 +2347,7 @@ DESCRIPTION:Aeg kinnitamata · Sloveenia PrvaLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270320-radomlje-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Radomlje - Maribor · TBD
@@ -1089,7 +2357,7 @@ LOCATION:Športni park Domžale
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270403-maribor-aluminij-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:MARIBOR | PrvaLiga | V28 | 🏟️ | Aluminij 🇸🇮
@@ -1097,7 +2365,7 @@ DESCRIPTION:Aeg kinnitamata · Sloveenia PrvaLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270403-maribor-aluminij@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Maribor - Aluminij · TBD
@@ -1107,7 +2375,7 @@ LOCATION:Ljudski vrt
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270410-brinje-grosuplje-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:MARIBOR | PrvaLiga | V29 | ✈️ | Brinje Grosuplje 🇸🇮
@@ -1115,7 +2383,7 @@ DESCRIPTION:Aeg kinnitamata · Sloveenia PrvaLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270410-brinje-grosuplje-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Brinje Grosuplje - Maribor · TBD
@@ -1125,7 +2393,7 @@ LOCATION:Brinje Football Park
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270414-maribor-celje-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:MARIBOR | PrvaLiga | V30 | 🏟️ | Celje 🇸🇮
@@ -1133,7 +2401,7 @@ DESCRIPTION:Aeg kinnitamata · Sloveenia PrvaLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270414-maribor-celje@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:Maribor - Celje · TBD
@@ -1143,7 +2411,7 @@ LOCATION:Ljudski vrt
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270417-koper-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:MARIBOR | PrvaLiga | V31 | ✈️ | Koper 🇸🇮
@@ -1151,7 +2419,7 @@ DESCRIPTION:Aeg kinnitamata · Sloveenia PrvaLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270417-koper-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Koper - Maribor · TBD
@@ -1161,7 +2429,7 @@ LOCATION:Bonifika
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270424-maribor-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:MARIBOR | PrvaLiga | V32 | 🏟️ | Olimpija Ljubljana 🇸🇮
@@ -1169,7 +2437,7 @@ DESCRIPTION:Aeg kinnitamata · Sloveenia PrvaLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270424-maribor-olimpija-ljubljana@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Maribor - Olimpija Ljubljana · TBD
@@ -1179,7 +2447,7 @@ LOCATION:Ljudski vrt
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270501-bravo-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:MARIBOR | PrvaLiga | V33 | ✈️ | Bravo 🇸🇮
@@ -1187,7 +2455,7 @@ DESCRIPTION:Aeg kinnitamata · Sloveenia PrvaLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270501-bravo-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Bravo - Maribor · TBD
@@ -1196,7 +2464,7 @@ DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · Sloveenia
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270508-maribor-nafta-1903-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:MARIBOR | PrvaLiga | V34 | 🏟️ | Nafta 1903 🇸🇮
@@ -1204,7 +2472,7 @@ DESCRIPTION:Aeg kinnitamata · Sloveenia PrvaLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270508-maribor-nafta-1903@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Maribor - Nafta 1903 · TBD
@@ -1214,7 +2482,7 @@ LOCATION:Ljudski vrt
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270515-mura-maribor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:MARIBOR | PrvaLiga | V35 | ✈️ | Mura 🇸🇮
@@ -1222,7 +2490,7 @@ DESCRIPTION:Aeg kinnitamata · Sloveenia PrvaLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270515-mura-maribor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Mura - Maribor · TBD
@@ -1231,7 +2499,7 @@ DESCRIPTION:Kinnitust oodatakse: algusaeg ei ole veel ametlik. · Sloveenia
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270522-maribor-radomlje-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:MARIBOR | PrvaLiga | V36 | 🏟️ | Radomlje 🇸🇮
@@ -1239,7 +2507,7 @@ DESCRIPTION:Aeg kinnitamata · Sloveenia PrvaLiga
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270522-maribor-radomlje@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Maribor - Radomlje · TBD

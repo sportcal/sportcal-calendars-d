@@ -9,7 +9,7 @@ X-WR-CALDESC:Totes les competicions: Bulgarian Cup\, Bulgarian Super Cup\,
 X-SPORTCAL-COMBINED:bulgariancup,bulgariansupercup,europa,firstleaguebg
 BEGIN:VEVENT
 UID:europa-20100916-pfc-levski-sofia-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20100916
 DTEND;VALUE=DATE:20100917
 SUMMARY:LEVSKI | Лига Европа | К1 | 🏟️ | KAA Gent 🇧🇪
@@ -18,7 +18,7 @@ DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100916-pfc-levski-sofia-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20100916T170000Z
 DTEND:20100916T184500Z
 SUMMARY:PFC Levski Sofia 3-2 KAA Gent
@@ -27,7 +27,7 @@ LOCATION:Georgi Asparuhov Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-sporting-portugal-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20100930
 DTEND;VALUE=DATE:20101001
 SUMMARY:LEVSKI | Лига Европа | К2 | ✈️ | Sporting Portugal 
@@ -37,7 +37,7 @@ DESCRIPTION:Начало: 21:05 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-sporting-portugal-pfc-levski-sofia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20100930T190500Z
 DTEND:20100930T205000Z
 SUMMARY:Sporting Portugal 5-0 PFC Levski Sofia
@@ -46,7 +46,7 @@ LOCATION:Estádio José Alvalade\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-lille-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20101021
 DTEND;VALUE=DATE:20101022
 SUMMARY:LEVSKI | Лига Европа | К3 | ✈️ | Lille 🇫🇷
@@ -55,7 +55,7 @@ DESCRIPTION:Начало: 21:05 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-lille-pfc-levski-sofia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20101021T190500Z
 DTEND:20101021T205000Z
 SUMMARY:Lille 1-0 PFC Levski Sofia
@@ -64,7 +64,7 @@ LOCATION:Stadium Lille Métropole\, Villeneuve-d'Ascq
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-pfc-levski-sofia-lille-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20101104
 DTEND;VALUE=DATE:20101105
 SUMMARY:LEVSKI | Лига Европа | К4 | 🏟️ | Lille 🇫🇷
@@ -73,7 +73,7 @@ DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-pfc-levski-sofia-lille@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20101104T180000Z
 DTEND:20101104T194500Z
 SUMMARY:PFC Levski Sofia 2-2 Lille
@@ -81,8 +81,27 @@ DESCRIPTION:Лига Европа на УЕФА
 LOCATION:Georgi Asparuhov Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
+UID:bulgariancup-20101120-bansko-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101120
+DTEND;VALUE=DATE:20101121
+SUMMARY:LEVSKI | Купа на България | Втори кръг | ✈
+ ️ | Bansko 🇧🇬
+DESCRIPTION:Начало: 12:30 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Saint Peter\, Bansko
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20101120-bansko-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101120T113000Z
+DTEND:20101120T131500Z
+SUMMARY:Bansko 1-3 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Saint Peter\, Bansko
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20101201-kaa-gent-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20101201
 DTEND;VALUE=DATE:20101202
 SUMMARY:LEVSKI | Лига Европа | К5 | ✈️ | KAA Gent 🇧🇪
@@ -91,7 +110,7 @@ DESCRIPTION:Начало: 21:05 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101201-kaa-gent-pfc-levski-sofia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20101201T200500Z
 DTEND:20101201T215000Z
 SUMMARY:KAA Gent 1-0 PFC Levski Sofia
@@ -99,8 +118,27 @@ DESCRIPTION:Лига Европа на УЕФА
 LOCATION:Jules Ottenstadion\, Ghent
 END:VEVENT
 BEGIN:VEVENT
+UID:bulgariancup-20101208-pfc-levski-sofia-beroe-stara-zagora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101208
+DTEND;VALUE=DATE:20101209
+SUMMARY:LEVSKI | Купа на България | Трети кръг | 
+ 🏟️ | Beroe Stara Zagora 🇧🇬
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20101208-pfc-levski-sofia-beroe-stara-zagora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101208T140000Z
+DTEND:20101208T154500Z
+SUMMARY:PFC Levski Sofia 1-0 Beroe Stara Zagora
+DESCRIPTION:Купа на България
+LOCATION:Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20101216-pfc-levski-sofia-sporting-portugal-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20101216
 DTEND;VALUE=DATE:20101217
 SUMMARY:LEVSKI | Лига Европа | К6 | 🏟️ | Sporting Portugal 
@@ -110,7 +148,7 @@ DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101216-pfc-levski-sofia-sporting-portugal@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20101216T180000Z
 DTEND:20101216T194500Z
 SUMMARY:PFC Levski Sofia 1-0 Sporting Portugal
@@ -118,8 +156,1272 @@ DESCRIPTION:Лига Европа на УЕФА
 LOCATION:Georgi Asparuhov Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
+UID:bulgariancup-20110406-litex-lovech-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110406
+DTEND;VALUE=DATE:20110407
+SUMMARY:LEVSKI | Купа на България | Четвъртфинал
+ и | ✈️ | Litex Lovech 🇧🇬
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Gradski\, Lovech
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20110406-litex-lovech-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110406T160000Z
+DTEND:20110406T174500Z
+SUMMARY:Litex Lovech 1-1 PFC Levski Sofia
+DESCRIPTION:Купа на България\nLitex Lovech won 4–2 on penal
+ ties.
+LOCATION:Gradski\, Lovech
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20111123-bansko-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111123
+DTEND;VALUE=DATE:20111124
+SUMMARY:LEVSKI | Купа на България | Втори кръг | ✈
+ ️ | Bansko 🇧🇬
+DESCRIPTION:Начало: 12:30 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: St. Peter\, Bansko
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20111123-bansko-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111123T113000Z
+DTEND:20111123T131500Z
+SUMMARY:Bansko 0-1 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:St. Peter\, Bansko
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20111203-etar-1924-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111203
+DTEND;VALUE=DATE:20111204
+SUMMARY:LEVSKI | Купа на България | Трети кръг | ✈
+ ️ | Etar 1924 🇧🇬
+DESCRIPTION:Начало: 11:30 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Ivaylo\, Veliko Tarnovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20111203-etar-1924-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111203T103000Z
+DTEND:20111203T121500Z
+SUMMARY:Etar 1924 0-3 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Ivaylo\, Veliko Tarnovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20120315-lokomotiv-plovdiv-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120315
+DTEND;VALUE=DATE:20120316
+SUMMARY:LEVSKI | Купа на България | Четвъртфинал
+ и | ✈️ | Lokomotiv Plovdiv 🇧🇬
+DESCRIPTION:Начало: 12:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Lauta\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20120315-lokomotiv-plovdiv-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120315T110000Z
+DTEND:20120315T124500Z
+SUMMARY:Lokomotiv Plovdiv 2-1 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Lauta\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20121031-pfc-levski-sofia-pirin-razlog-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121031
+DTEND;VALUE=DATE:20121101
+SUMMARY:LEVSKI | Купа на България | First legs | 🏟️ | Pi
+ rin Razlog 🇧🇬
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20121031-pfc-levski-sofia-pirin-razlog@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121031T150000Z
+DTEND:20121031T164500Z
+SUMMARY:PFC Levski Sofia 3-0 Pirin Razlog
+DESCRIPTION:Купа на България
+LOCATION:Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20121124-pirin-razlog-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121124
+DTEND;VALUE=DATE:20121125
+SUMMARY:LEVSKI | Купа на България | Second legs | ✈️ | Pi
+ rin Razlog 🇧🇬
+DESCRIPTION:Начало: 12:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Gradski\, Razlog
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20121124-pirin-razlog-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121124T110000Z
+DTEND:20121124T124500Z
+SUMMARY:Pirin Razlog 0-1 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Gradski\, Razlog
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20121202-pfc-levski-sofia-cherno-more-varna-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121202
+DTEND;VALUE=DATE:20121203
+SUMMARY:LEVSKI | Купа на България | First legs | 🏟️ | Ch
+ erno More Varna 🇧🇬
+DESCRIPTION:Начало: 14:45 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20121202-pfc-levski-sofia-cherno-more-varna@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121202T134500Z
+DTEND:20121202T153000Z
+SUMMARY:PFC Levski Sofia 4-0 Cherno More Varna
+DESCRIPTION:Купа на България
+LOCATION:Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20121215-cherno-more-varna-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121215
+DTEND;VALUE=DATE:20121216
+SUMMARY:LEVSKI | Купа на България | Second legs | ✈️ | Ch
+ erno More Varna 🇧🇬
+DESCRIPTION:Начало: 12:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Ticha\, Varna
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20121215-cherno-more-varna-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121215T110000Z
+DTEND:20121215T124500Z
+SUMMARY:Cherno More Varna 1-0 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Ticha\, Varna
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20130313-pfc-levski-sofia-litex-lovech-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130313
+DTEND;VALUE=DATE:20130314
+SUMMARY:LEVSKI | Купа на България | First legs | 🏟️ | Li
+ tex Lovech 🇧🇬
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20130313-pfc-levski-sofia-litex-lovech@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130313T160000Z
+DTEND:20130313T174500Z
+SUMMARY:PFC Levski Sofia 1-0 Litex Lovech
+DESCRIPTION:Купа на България
+LOCATION:Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20130403-litex-lovech-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130403
+DTEND;VALUE=DATE:20130404
+SUMMARY:LEVSKI | Купа на България | Second legs | ✈️ | Li
+ tex Lovech 🇧🇬
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Lovech\, Lovech
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20130403-litex-lovech-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130403T160000Z
+DTEND:20130403T174500Z
+SUMMARY:Litex Lovech 2-1 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Lovech\, Lovech
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20130417-pfc-levski-sofia-lokomotiv-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:LEVSKI | Купа на България | First legs | 🏟️ | Lo
+ komotiv Sofia 🇧🇬
+DESCRIPTION:Начало: 17:45 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20130417-pfc-levski-sofia-lokomotiv-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130417T154500Z
+DTEND:20130417T173000Z
+SUMMARY:PFC Levski Sofia 3-1 Lokomotiv Sofia
+DESCRIPTION:Купа на България
+LOCATION:Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20130424-lokomotiv-sofia-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130424
+DTEND;VALUE=DATE:20130425
+SUMMARY:LEVSKI | Купа на България | Second legs | ✈️ | Lo
+ komotiv Sofia 🇧🇬
+DESCRIPTION:Начало: 15:30 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Lokomotiv\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20130424-lokomotiv-sofia-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130424T133000Z
+DTEND:20130424T151500Z
+SUMMARY:Lokomotiv Sofia 0-0 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Lokomotiv\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20130515-beroe-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130515
+DTEND;VALUE=DATE:20130516
+SUMMARY:LEVSKI | Купа на България | Финал | ✈️ | Ber
+ oe 🇧🇬
+DESCRIPTION:Начало: 17:30 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Gradski\, Lovech
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20130515-beroe-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130515T153000Z
+DTEND:20130515T171500Z
+SUMMARY:Beroe 3-3 PFC Levski Sofia
+DESCRIPTION:Купа на България\nBeroe won 3–1 on penalties.
+LOCATION:Gradski\, Lovech
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20130918-pfc-levski-sofia-pirin-gotse-delchev-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130918
+DTEND;VALUE=DATE:20130919
+SUMMARY:LEVSKI | Купа на България | First legs | 🏟️ | Pi
+ rin Gotse Delchev 🇧🇬
+DESCRIPTION:Начало: 16:30 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20130918-pfc-levski-sofia-pirin-gotse-delchev@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130918T143000Z
+DTEND:20130918T161500Z
+SUMMARY:PFC Levski Sofia 4-0 Pirin Gotse Delchev
+DESCRIPTION:Купа на България
+LOCATION:Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20131012-pirin-gotse-delchev-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131012
+DTEND;VALUE=DATE:20131013
+SUMMARY:LEVSKI | Купа на България | Second legs | ✈️ | Pi
+ rin Gotse Delchev 🇧🇬
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Gradski\, Gotse Delchev
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20131012-pirin-gotse-delchev-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131012T130000Z
+DTEND:20131012T144500Z
+SUMMARY:Pirin Gotse Delchev 0-5 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Gradski\, Gotse Delchev
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20131116-cska-sofia-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131116
+DTEND;VALUE=DATE:20131117
+SUMMARY:LEVSKI | Купа на България | First legs | ✈️ | CSK
+ A Sofia 🇧🇬
+DESCRIPTION:Начало: 14:15 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Vasil Levski\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20131116-cska-sofia-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131116T131500Z
+DTEND:20131116T150000Z
+SUMMARY:CSKA Sofia 0-0 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Vasil Levski\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20131219-pfc-levski-sofia-cska-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131219
+DTEND;VALUE=DATE:20131220
+SUMMARY:LEVSKI | Купа на България | Second legs | 🏟️ | C
+ SKA Sofia 🇧🇬
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Vasil Levski\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20131219-pfc-levski-sofia-cska-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131219T140000Z
+DTEND:20131219T154500Z
+SUMMARY:PFC Levski Sofia 0-0 CSKA Sofia
+DESCRIPTION:Купа на България\nPFC Levski Sofia won 7–6 on p
+ enalties.
+LOCATION:Vasil Levski\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20140312-pfc-levski-sofia-botev-plovdiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140312
+DTEND;VALUE=DATE:20140313
+SUMMARY:LEVSKI | Купа на България | First legs | 🏟️ | Bo
+ tev Plovdiv 🇧🇬
+DESCRIPTION:Начало: 15:15 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20140312-pfc-levski-sofia-botev-plovdiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140312T141500Z
+DTEND:20140312T160000Z
+SUMMARY:PFC Levski Sofia 3-1 Botev Plovdiv
+DESCRIPTION:Купа на България
+LOCATION:Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20140319-botev-plovdiv-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140319
+DTEND;VALUE=DATE:20140320
+SUMMARY:LEVSKI | Купа на България | Second legs | ✈️ | Bo
+ tev Plovdiv 🇧🇬
+DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Botev 1912 Football Complex\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20140319-botev-plovdiv-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140319T120000Z
+DTEND:20140319T134500Z
+SUMMARY:Botev Plovdiv 2-0 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Botev 1912 Football Complex\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20140923-spartak-varna-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140923
+DTEND;VALUE=DATE:20140924
+SUMMARY:LEVSKI | Купа на България | Първи кръг | ✈
+ ️ | Spartak Varna 🇧🇬
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Spartak\, Varna
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20140923-spartak-varna-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140923T130000Z
+DTEND:20140923T144500Z
+SUMMARY:Spartak Varna 1-7 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Spartak\, Varna
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20141029-montana-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141029
+DTEND;VALUE=DATE:20141030
+SUMMARY:LEVSKI | Купа на България | First legs | ✈️ | Mon
+ tana 🇧🇬
+DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Ogosta\, Montana
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20141029-montana-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141029T120000Z
+DTEND:20141029T134500Z
+SUMMARY:Montana 2-0 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Ogosta\, Montana
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20141203-pfc-levski-sofia-montana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141203
+DTEND;VALUE=DATE:20141204
+SUMMARY:LEVSKI | Купа на България | Second legs | 🏟️ | M
+ ontana 🇧🇬
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20141203-pfc-levski-sofia-montana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141203T140000Z
+DTEND:20141203T154500Z
+SUMMARY:PFC Levski Sofia 4-0 Montana
+DESCRIPTION:Купа на България
+LOCATION:Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20150221-pfc-levski-sofia-haskovo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150221
+DTEND;VALUE=DATE:20150222
+SUMMARY:LEVSKI | Купа на България | First legs | 🏟️ | Ha
+ skovo 🇧🇬
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20150221-pfc-levski-sofia-haskovo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150221T150000Z
+DTEND:20150221T164500Z
+SUMMARY:PFC Levski Sofia 3-0 Haskovo
+DESCRIPTION:Купа на България
+LOCATION:Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20150303-haskovo-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150303
+DTEND;VALUE=DATE:20150304
+SUMMARY:LEVSKI | Купа на България | Second legs | ✈️ | Ha
+ skovo 🇧🇬
+DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Haskovo\, Haskovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20150303-haskovo-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150303T120000Z
+DTEND:20150303T134500Z
+SUMMARY:Haskovo 1-1 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Haskovo\, Haskovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20150408-ludogorets-razgrad-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150408
+DTEND;VALUE=DATE:20150409
+SUMMARY:LEVSKI | Купа на България | First legs | ✈️ | Lud
+ ogorets Razgrad 🇧🇬
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Ludogorets Arena\, Razgrad
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20150408-ludogorets-razgrad-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150408T160000Z
+DTEND:20150408T174500Z
+SUMMARY:Ludogorets Razgrad 0-0 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Ludogorets Arena\, Razgrad
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20150429-pfc-levski-sofia-ludogorets-razgrad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150429
+DTEND;VALUE=DATE:20150430
+SUMMARY:LEVSKI | Купа на България | Second legs | 🏟️ | L
+ udogorets Razgrad 🇧🇬
+DESCRIPTION:Начало: 17:45 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20150429-pfc-levski-sofia-ludogorets-razgrad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150429T154500Z
+DTEND:20150429T173000Z
+SUMMARY:PFC Levski Sofia 1-0 Ludogorets Razgrad
+DESCRIPTION:Купа на България
+LOCATION:Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20150530-pfc-levski-sofia-cherno-more-varna-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150530
+DTEND;VALUE=DATE:20150531
+SUMMARY:LEVSKI | Купа на България | Финал | 🏟️ | Ch
+ erno More Varna 🇧🇬
+DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Lazur Stadium\, Burgas
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20150530-pfc-levski-sofia-cherno-more-varna@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150530T170000Z
+DTEND:20150530T184500Z
+SUMMARY:PFC Levski Sofia 1-2 Cherno More Varna
+DESCRIPTION:Купа на България
+LOCATION:Lazur Stadium\, Burgas
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20150924-pomorie-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150924
+DTEND;VALUE=DATE:20150925
+SUMMARY:LEVSKI | Купа на България | Първи кръг | ✈
+ ️ | Pomorie 🇧🇬
+DESCRIPTION:Начало: 17:45 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Stadion Lazur\, Burgas
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20150924-pomorie-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150924T154500Z
+DTEND:20150924T173000Z
+SUMMARY:Pomorie 0-0 PFC Levski Sofia
+DESCRIPTION:Купа на България\nPFC Levski Sofia won 4–2 on p
+ enalties.
+LOCATION:Stadion Lazur\, Burgas
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20151028-nesebar-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151028
+DTEND;VALUE=DATE:20151029
+SUMMARY:LEVSKI | Купа на България | Втори кръг | ✈
+ ️ | Nesebar 🇧🇬
+DESCRIPTION:Начало: 12:30 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Gradski stadion\, Nesebar
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20151028-nesebar-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151028T113000Z
+DTEND:20151028T131500Z
+SUMMARY:Nesebar 1-3 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Gradski stadion\, Nesebar
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20151208-litex-lovech-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151208
+DTEND;VALUE=DATE:20151209
+SUMMARY:LEVSKI | Купа на България | Четвъртфинал
+ и | ✈️ | Litex Lovech 🇧🇬
+DESCRIPTION:Начало: 16:30 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Stadion Lovech\, Lovech
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20151208-litex-lovech-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151208T153000Z
+DTEND:20151208T171500Z
+SUMMARY:Litex Lovech 3-0 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Stadion Lovech\, Lovech
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20160922-tsarsko-selo-sofia-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160922
+DTEND;VALUE=DATE:20160923
+SUMMARY:LEVSKI | Купа на България | 1/16 финал | ✈️ 
+ | Tsarsko Selo Sofia 🇧🇬
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Stadion Lokomotiv\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20160922-tsarsko-selo-sofia-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160922T130000Z
+DTEND:20160922T144500Z
+SUMMARY:Tsarsko Selo Sofia 0-2 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Stadion Lokomotiv\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20161026-pfc-levski-sofia-cherno-more-varna-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161026
+DTEND;VALUE=DATE:20161027
+SUMMARY:LEVSKI | Купа на България | Осминафинал | 
+ 🏟️ | Cherno More Varna 🇧🇬
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Stadion Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20161026-pfc-levski-sofia-cherno-more-varna@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161026T160000Z
+DTEND:20161026T174500Z
+SUMMARY:PFC Levski Sofia 2-3 Cherno More Varna
+DESCRIPTION:Купа на България
+LOCATION:Stadion Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20170919-botev-galabovo-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:LEVSKI | Купа на България | 1/16 финал | ✈️ 
+ | Botev Galabovo 🇧🇬
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Trace Arena\, Stara Zagora
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20170919-botev-galabovo-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170919T160000Z
+DTEND:20170919T174500Z
+SUMMARY:Botev Galabovo 0-1 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Trace Arena\, Stara Zagora
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20171025-montana-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:LEVSKI | Купа на България | Осминафинал | 
+ ✈️ | Montana 🇧🇬
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Vivacom Arena - Stadion Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20171025-montana-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171025T150000Z
+DTEND:20171025T164500Z
+SUMMARY:Montana 0-1 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Vivacom Arena - Stadion Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20171215-dunav-ruse-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171215
+DTEND;VALUE=DATE:20171216
+SUMMARY:LEVSKI | Купа на България | Четвъртфинал
+ и | ✈️ | Dunav Ruse 🇧🇬
+DESCRIPTION:Начало: 15:30 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Gradski stadion\, Ruse
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20171215-dunav-ruse-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171215T143000Z
+DTEND:20171215T161500Z
+SUMMARY:Dunav Ruse 0-2 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Gradski stadion\, Ruse
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20180411-cska-sofia-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180411
+DTEND;VALUE=DATE:20180412
+SUMMARY:LEVSKI | Купа на България | First legs | ✈️ | CSK
+ A Sofia 🇧🇬
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Natsionalen stadion Vasil Levski\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20180411-cska-sofia-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180411T150000Z
+DTEND:20180411T164500Z
+SUMMARY:CSKA Sofia 0-2 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Natsionalen stadion Vasil Levski\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20180425-pfc-levski-sofia-cska-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180425
+DTEND;VALUE=DATE:20180426
+SUMMARY:LEVSKI | Купа на България | Second legs | 🏟️ | C
+ SKA Sofia 🇧🇬
+DESCRIPTION:Начало: 17:30 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Natsionalen stadion Vasil Levski\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20180425-pfc-levski-sofia-cska-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180425T153000Z
+DTEND:20180425T171500Z
+SUMMARY:PFC Levski Sofia 2-2 CSKA Sofia
+DESCRIPTION:Купа на България
+LOCATION:Natsionalen stadion Vasil Levski\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20180509-slavia-sofia-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180509
+DTEND;VALUE=DATE:20180510
+SUMMARY:LEVSKI | Купа на България | Финал | ✈️ | Sla
+ via Sofia 🇧🇬
+DESCRIPTION:Начало: 18:30 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20180509-slavia-sofia-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180509T163000Z
+DTEND:20180509T181500Z
+SUMMARY:Slavia Sofia 0-0 PFC Levski Sofia
+DESCRIPTION:Купа на България\nSlavia Sofia won 4–2 on penal
+ ties.
+LOCATION:Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20180925-atletik-kuklen-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:LEVSKI | Купа на България | 1/16 финал | ✈️ 
+ | Atletik Kuklen 🇧🇬
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Stadion Lokomotiv\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20180925-atletik-kuklen-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180925T130000Z
+DTEND:20180925T144500Z
+SUMMARY:Atletik Kuklen 0-6 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Stadion Lokomotiv\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20181031-cherno-more-varna-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181031
+DTEND;VALUE=DATE:20181101
+SUMMARY:LEVSKI | Купа на България | Осминафинал | 
+ ✈️ | Cherno More Varna 🇧🇬
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Stadion Ticha\, Varna
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20181031-cherno-more-varna-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181031T140000Z
+DTEND:20181031T154500Z
+SUMMARY:Cherno More Varna 2-2 PFC Levski Sofia
+DESCRIPTION:Купа на България\nCherno More Varna won 5–4 on 
+ penalties.
+LOCATION:Stadion Ticha\, Varna
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20190925-spartak-varna-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190925
+DTEND;VALUE=DATE:20190926
+SUMMARY:LEVSKI | Купа на България | 1/16 финал | ✈️ 
+ | Spartak Varna 🇧🇬
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Stadion Balchik\, Balchik
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20190925-spartak-varna-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190925T130000Z
+DTEND:20190925T144500Z
+SUMMARY:Spartak Varna 1-5 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Stadion Balchik\, Balchik
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20191204-pfc-levski-sofia-cherno-more-varna-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191204
+DTEND;VALUE=DATE:20191205
+SUMMARY:LEVSKI | Купа на България | Осминафинал | 
+ 🏟️ | Cherno More Varna 🇧🇬
+DESCRIPTION:Начало: 16:30 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Stadion Vivacom Arena - Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20191204-pfc-levski-sofia-cherno-more-varna@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191204T153000Z
+DTEND:20191204T171500Z
+SUMMARY:PFC Levski Sofia 1-0 Cherno More Varna
+DESCRIPTION:Купа на България
+LOCATION:Stadion Vivacom Arena - Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20200305-pfc-levski-sofia-ludogorets-razgrad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200305
+DTEND;VALUE=DATE:20200306
+SUMMARY:LEVSKI | Купа на България | Четвъртфинал
+ и | 🏟️ | Ludogorets Razgrad 🇧🇬
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Stadion Vivacom Arena - Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20200305-pfc-levski-sofia-ludogorets-razgrad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200305T170000Z
+DTEND:20200305T184500Z
+SUMMARY:PFC Levski Sofia 0-0 Ludogorets Razgrad
+DESCRIPTION:Купа на България\nPFC Levski Sofia won 6–5 on p
+ enalties.
+LOCATION:Stadion Vivacom Arena - Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20200609-lokomotiv-plovdiv-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200609
+DTEND;VALUE=DATE:20200610
+SUMMARY:LEVSKI | Купа на България | First legs | ✈️ | Lok
+ omotiv Plovdiv 🇧🇬
+DESCRIPTION:Начало: 19:30 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Stadion Lokomotiv\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20200609-lokomotiv-plovdiv-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200609T173000Z
+DTEND:20200609T191500Z
+SUMMARY:Lokomotiv Plovdiv 2-0 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Stadion Lokomotiv\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20200623-pfc-levski-sofia-lokomotiv-plovdiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200623
+DTEND;VALUE=DATE:20200624
+SUMMARY:LEVSKI | Купа на България | Second legs | 🏟️ | L
+ okomotiv Plovdiv 🇧🇬
+DESCRIPTION:Начало: 19:30 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Stadion Vivacom Arena - Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20200623-pfc-levski-sofia-lokomotiv-plovdiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200623T173000Z
+DTEND:20200623T191500Z
+SUMMARY:PFC Levski Sofia 0-0 Lokomotiv Plovdiv
+DESCRIPTION:Купа на България
+LOCATION:Stadion Vivacom Arena - Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20201021-partizan-cherven-bryag-pfc-levski-sofia-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201021
+DTEND;VALUE=DATE:20201022
+SUMMARY:LEVSKI | Купа на България | 1/16 финал | ✈️ 
+ | Partizan Cherven Bryag 🇧🇬
+DESCRIPTION:Начало: 13:30 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Gradski stadion\, Cherven Bryag
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20201021-partizan-cherven-bryag-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201021T113000Z
+DTEND:20201021T131500Z
+SUMMARY:Partizan Cherven Bryag 1-4 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Gradski stadion\, Cherven Bryag
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20210303-pfc-levski-sofia-beroe-stara-zagora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210303
+DTEND;VALUE=DATE:20210304
+SUMMARY:LEVSKI | Купа на България | Осминафинал | 
+ 🏟️ | Beroe Stara Zagora 🇧🇬
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Stadion Vivacom Arena - Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20210303-pfc-levski-sofia-beroe-stara-zagora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210303T160000Z
+DTEND:20210303T174500Z
+SUMMARY:PFC Levski Sofia 3-1 Beroe Stara Zagora
+DESCRIPTION:Купа на България
+LOCATION:Stadion Vivacom Arena - Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20210317-slavia-sofia-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210317
+DTEND;VALUE=DATE:20210318
+SUMMARY:LEVSKI | Купа на България | Четвъртфинал
+ и | ✈️ | Slavia Sofia 🇧🇬
+DESCRIPTION:Начало: 17:30 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Stadion Slavia\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20210317-slavia-sofia-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210317T163000Z
+DTEND:20210317T181500Z
+SUMMARY:Slavia Sofia 2-1 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Stadion Slavia\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20210922-marek-dupnitsa-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210922
+DTEND;VALUE=DATE:20210923
+SUMMARY:LEVSKI | Купа на България | 1/16 финал | ✈️ 
+ | Marek Dupnitsa 🇧🇬
+DESCRIPTION:Начало: 12:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Stadion Bonchuk\, Dupnitsa
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20210922-marek-dupnitsa-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210922T100000Z
+DTEND:20210922T114500Z
+SUMMARY:Marek Dupnitsa 0-2 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Stadion Bonchuk\, Dupnitsa
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20211026-pfc-levski-sofia-septemvri-simitli-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211026
+DTEND;VALUE=DATE:20211027
+SUMMARY:LEVSKI | Купа на България | Осминафинал | 
+ 🏟️ | Septemvri Simitli 🇧🇬
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Stadion Vivacom Arena - Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20211026-pfc-levski-sofia-septemvri-simitli@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211026T160000Z
+DTEND:20211026T174500Z
+SUMMARY:PFC Levski Sofia 7-0 Septemvri Simitli
+DESCRIPTION:Купа на България
+LOCATION:Stadion Vivacom Arena - Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20220302-septemvri-sofia-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220302
+DTEND;VALUE=DATE:20220303
+SUMMARY:LEVSKI | Купа на България | Четвъртфинал
+ и | ✈️ | Septemvri Sofia 🇧🇬
+DESCRIPTION:Начало: 16:30 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Stadion Vivacom Arena - Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20220302-septemvri-sofia-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220302T153000Z
+DTEND:20220302T171500Z
+SUMMARY:Septemvri Sofia 0-2 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Stadion Vivacom Arena - Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20220413-ludogorets-razgrad-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220413
+DTEND;VALUE=DATE:20220414
+SUMMARY:LEVSKI | Купа на България | First legs | ✈️ | Lud
+ ogorets Razgrad 🇧🇬
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Huvepharma Arena\, Razgrad
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20220413-ludogorets-razgrad-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220413T160000Z
+DTEND:20220413T174500Z
+SUMMARY:Ludogorets Razgrad 2-3 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Huvepharma Arena\, Razgrad
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20220422-pfc-levski-sofia-ludogorets-razgrad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220422
+DTEND;VALUE=DATE:20220423
+SUMMARY:LEVSKI | Купа на България | Second legs | 🏟️ | L
+ udogorets Razgrad 🇧🇬
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Stadion Vivacom Arena - Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20220422-pfc-levski-sofia-ludogorets-razgrad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220422T160000Z
+DTEND:20220422T174500Z
+SUMMARY:PFC Levski Sofia 1-0 Ludogorets Razgrad
+DESCRIPTION:Купа на България
+LOCATION:Stadion Vivacom Arena - Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20220515-cska-sofia-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220515
+DTEND;VALUE=DATE:20220516
+SUMMARY:LEVSKI | Купа на България | Финал | ✈️ | CSK
+ A Sofia 🇧🇬
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20220515-cska-sofia-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220515T140000Z
+DTEND:20220515T154500Z
+SUMMARY:CSKA Sofia 0-1 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariansupercup-20220901-ludogorets-razgrad-pfc-levski-sofia-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220901
+DTEND;VALUE=DATE:20220902
+SUMMARY:LEVSKI | Суперкупа на България | Финал | 
+ ✈️ | Ludogorets Razgrad 🇧🇬
+DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Суперкупа на 
+ България\nСтадион: Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariansupercup-20220901-ludogorets-razgrad-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220901T170000Z
+DTEND:20220901T184500Z
+SUMMARY:Ludogorets Razgrad 2-2 PFC Levski Sofia
+DESCRIPTION:Суперкупа на България\nLudogorets Razgrad wo
+ n 4–3 on penalties.
+LOCATION:Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20221119-vihren-sandanski-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221119
+DTEND;VALUE=DATE:20221120
+SUMMARY:LEVSKI | Купа на България | 1/16 финал | ✈️ 
+ | Vihren Sandanski 🇧🇬
+DESCRIPTION:Начало: 12:30 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Stadion Spartak\, Sandanski
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20221119-vihren-sandanski-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221119T113000Z
+DTEND:20221119T131500Z
+SUMMARY:Vihren Sandanski 1-4 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Stadion Spartak\, Sandanski
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20221204-ludogorets-razgrad-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221204
+DTEND;VALUE=DATE:20221205
+SUMMARY:LEVSKI | Купа на България | Осминафинал | 
+ ✈️ | Ludogorets Razgrad 🇧🇬
+DESCRIPTION:Начало: 12:30 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Huvepharma Arena\, Razgrad
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20221204-ludogorets-razgrad-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221204T113000Z
+DTEND:20221204T131500Z
+SUMMARY:Ludogorets Razgrad 2-1 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Huvepharma Arena\, Razgrad
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20231122-dunav-ruse-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231122
+DTEND;VALUE=DATE:20231123
+SUMMARY:LEVSKI | Купа на България | 1/16 финал | ✈️ 
+ | Dunav Ruse 🇧🇬
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Gradski stadion\, Ruse
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20231122-dunav-ruse-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231122T160000Z
+DTEND:20231122T174500Z
+SUMMARY:Dunav Ruse 1-3 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Gradski stadion\, Ruse
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20231206-hebar-pazardzhik-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231206
+DTEND;VALUE=DATE:20231207
+SUMMARY:LEVSKI | Купа на България | Осминафинал | 
+ ✈️ | Hebar Pazardzhik 🇧🇬
+DESCRIPTION:Начало: 13:30 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Stadion Georgi Benkovski\, Pazardzhik
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20231206-hebar-pazardzhik-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231206T123000Z
+DTEND:20231206T141500Z
+SUMMARY:Hebar Pazardzhik 2-1 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Stadion Georgi Benkovski\, Pazardzhik
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20241030-pirin-blagoevgrad-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:LEVSKI | Купа на България | 1/16 финал | ✈️ 
+ | Pirin Blagoevgrad 🇧🇬
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Stadion Hristo Botev\, Blagoevgrad
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20241030-pirin-blagoevgrad-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241030T150000Z
+DTEND:20241030T164500Z
+SUMMARY:Pirin Blagoevgrad 0-2 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Stadion Hristo Botev\, Blagoevgrad
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20241214-pfc-levski-sofia-dunav-ruse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241214
+DTEND;VALUE=DATE:20241215
+SUMMARY:LEVSKI | Купа на България | Осминафинал | 
+ 🏟️ | Dunav Ruse 🇧🇬
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Stadion Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20241214-pfc-levski-sofia-dunav-ruse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241214T140000Z
+DTEND:20241214T154500Z
+SUMMARY:PFC Levski Sofia 1-0 Dunav Ruse
+DESCRIPTION:Купа на България
+LOCATION:Stadion Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20250226-cherno-more-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250226
+DTEND;VALUE=DATE:20250227
+SUMMARY:LEVSKI | Купа на България | Четвъртфинал
+ и | ✈️ | Cherno More 🇧🇬
+DESCRIPTION:Начало: 14:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Stadion Ticha\, Varna
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20250226-cherno-more-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250226T130000Z
+DTEND:20250226T144500Z
+SUMMARY:Cherno More 1-0 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Stadion Ticha\, Varna
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251029-hebar-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:LEVSKI | Купа на България | 1/16 финал | ✈️ 
+ | Hebar 🇧🇬
+DESCRIPTION:Начало: 15:30 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Stadion Georgi Benkovski\, Pazardzhik
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251029-hebar-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251029T143000Z
+DTEND:20251029T161500Z
+SUMMARY:Hebar 0-3 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Stadion Georgi Benkovski\, Pazardzhik
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251211-pfc-levski-sofia-vitosha-bistritsa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251211
+DTEND;VALUE=DATE:20251212
+SUMMARY:LEVSKI | Купа на България | Осминафинал | 
+ 🏟️ | Vitosha Bistritsa 🇧🇬
+DESCRIPTION:Начало: 16:30 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Stadion Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251211-pfc-levski-sofia-vitosha-bistritsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251211T153000Z
+DTEND:20251211T171500Z
+SUMMARY:PFC Levski Sofia 3-0 Vitosha Bistritsa
+DESCRIPTION:Купа на България
+LOCATION:Stadion Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariansupercup-20260203-ludogorets-razgrad-pfc-levski-sofia-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260203
+DTEND;VALUE=DATE:20260204
+SUMMARY:LEVSKI | Суперкупа на България | Финал | 
+ ✈️ | Ludogorets Razgrad 🇧🇬
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Суперкупа на 
+ България\nСтадион: Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariansupercup-20260203-ludogorets-razgrad-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260203T150000Z
+DTEND:20260203T164500Z
+SUMMARY:Ludogorets Razgrad 1-0 PFC Levski Sofia
+DESCRIPTION:Суперкупа на България
+LOCATION:Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20260211-ludogorets-razgrad-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260211
+DTEND;VALUE=DATE:20260212
+SUMMARY:LEVSKI | Купа на България | Четвъртфинал
+ и | ✈️ | Ludogorets Razgrad 🇧🇬
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Купа на Бълга
+ рия\nСтадион: Huvepharma Arena\, Razgrad
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20260211-ludogorets-razgrad-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260211T160000Z
+DTEND:20260211T174500Z
+SUMMARY:Ludogorets Razgrad 1-0 PFC Levski Sofia
+DESCRIPTION:Купа на България
+LOCATION:Huvepharma Arena\, Razgrad
+END:VEVENT
+BEGIN:VEVENT
 UID:firstleaguebg-20260717-pfc-levski-sofia-dunav-ruse-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260717
 DTEND;VALUE=DATE:20260718
 SUMMARY:LEVSKI | Първа лига | К1 | 🏟️ | Dunav Ruse 🇧🇬
@@ -128,7 +1430,7 @@ DESCRIPTION:Начало: 20:15 (Europe/Madrid) · Първа лига\nС
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260717-pfc-levski-sofia-dunav-ruse@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260717T181500Z
 DTEND:20260717T200000Z
 SUMMARY:PFC Levski Sofia 2-1 Dunav Ruse
@@ -137,7 +1439,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260725-lokomotiv-sofia-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:LEVSKI | Първа лига | К2 | ✈️ | Lokomotiv Sofia 🇧
@@ -147,7 +1449,7 @@ DESCRIPTION:Начало: 20:15 (Europe/Madrid) · Първа лига\nС
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260725-lokomotiv-sofia-pfc-levski-sofia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260725T181500Z
 DTEND:20260725T200000Z
 SUMMARY:Lokomotiv Sofia 1-2 PFC Levski Sofia
@@ -156,7 +1458,7 @@ LOCATION:Lokomotiv Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260801-pfc-levski-sofia-septemvri-sofia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:LEVSKI | Първа лига | К3 | 🏟️ | Septemvri Sofia 🇧
@@ -166,7 +1468,7 @@ DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Първа лига\nС
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260801-pfc-levski-sofia-septemvri-sofia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260801T160000Z
 DTEND:20260801T174500Z
 SUMMARY:PFC Levski Sofia 3-0 Septemvri Sofia
@@ -175,7 +1477,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260807-pfc-levski-sofia-lokomotiv-plovdiv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:LEVSKI | Първа лига | К4 | 🏟️ | Lokomotiv Plovdiv 
@@ -185,7 +1487,7 @@ DESCRIPTION:Начало: 20:15 (Europe/Madrid) · Първа лига\nС
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260807-pfc-levski-sofia-lokomotiv-plovdiv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260807T181500Z
 DTEND:20260807T200000Z
 SUMMARY:PFC Levski Sofia 2-0 Lokomotiv Plovdiv
@@ -194,7 +1496,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260822-pfc-levski-sofia-spartak-varna-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:LEVSKI | Първа лига | К6 | 🏟️ | Spartak Varna 🇧
@@ -204,7 +1506,7 @@ DESCRIPTION:Начало: 20:15 (Europe/Madrid) · Първа лига\nС
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260822-pfc-levski-sofia-spartak-varna@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T181500Z
 DTEND:20260822T200000Z
 SUMMARY:PFC Levski Sofia 6-0 Spartak Varna
@@ -213,7 +1515,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260830-botev-plovdiv-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:LEVSKI | Първа лига | К7 | ✈️ | Botev Plovdiv 🇧
@@ -223,7 +1525,7 @@ DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Първа лига\nС
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260830-botev-plovdiv-pfc-levski-sofia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260830T160000Z
 DTEND:20260830T174500Z
 SUMMARY:Botev Plovdiv 1-3 PFC Levski Sofia
@@ -232,7 +1534,7 @@ LOCATION:Hristo Botev Stadium\, Plovdiv
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260902-slavia-sofia-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:LEVSKI | Първа лига | К5 | ✈️ | Slavia Sofia 🇧🇬
@@ -241,7 +1543,7 @@ DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Първа лига\nС
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260902-slavia-sofia-pfc-levski-sofia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260902T170000Z
 DTEND:20260902T184500Z
 SUMMARY:Slavia Sofia 1-2 PFC Levski Sofia
@@ -250,7 +1552,7 @@ LOCATION:Stadion Aleksandar Shalamanov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260905-pfc-levski-sofia-cska-1948-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:LEVSKI | Първа лига | К8 | 🏟️ | CSKA 1948 🇧🇬
@@ -259,7 +1561,7 @@ DESCRIPTION:Начало: 20:15 (Europe/Madrid) · Първа лига\nС
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260905-pfc-levski-sofia-cska-1948@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260905T181500Z
 DTEND:20260905T200000Z
 SUMMARY:PFC Levski Sofia 1-0 CSKA 1948
@@ -268,7 +1570,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariansupercup-20260909-pfc-levski-sofia-cska-sofia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:LEVSKI | Суперкупа на България | Финал | 
@@ -278,7 +1580,7 @@ DESCRIPTION:Начало: 17:30 (Europe/Madrid) · Суперкупа на
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariansupercup-20260909-pfc-levski-sofia-cska-sofia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260909T153000Z
 DTEND:20260909T171500Z
 SUMMARY:PFC Levski Sofia 2-4 CSKA Sofia
@@ -287,7 +1589,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260913-botev-vratsa-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:LEVSKI | Първа лига | К9 | ✈️ | Botev Vratsa 🇧🇬
@@ -296,7 +1598,7 @@ DESCRIPTION:Начало: 16:45 (Europe/Madrid) · Първа лига\nС
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260913-botev-vratsa-pfc-levski-sofia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260913T144500Z
 DTEND:20260913T163000Z
 SUMMARY:Botev Vratsa 0-0 PFC Levski Sofia
@@ -305,7 +1607,7 @@ LOCATION:Hristo Botev Stadium\, Vratsa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260917-pfc-levski-sofia-rb-salzburg-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:LEVSKI | Лига Европа | К1 | 🏟️ | RB Salzburg 🇦
@@ -315,7 +1617,7 @@ DESCRIPTION:Начало: 18:45 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260917-pfc-levski-sofia-rb-salzburg@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260917T164500Z
 DTEND:20260917T183000Z
 SUMMARY:PFC Levski Sofia 0-1 RB Salzburg
@@ -324,7 +1626,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261011-cherno-more-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:LEVSKI | Първа лига | К11 | ✈️ | Cherno More 🇧🇬
@@ -333,7 +1635,7 @@ DESCRIPTION:Начало: 16:30 (Europe/Madrid) · Първа лига\nС
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261011-cherno-more-pfc-levski-sofia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261011T143000Z
 DTEND:20261011T161500Z
 SUMMARY:Cherno More 0-2 PFC Levski Sofia
@@ -342,7 +1644,7 @@ LOCATION:Stadion Ticha\, Varna
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-n-e-c-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:LEVSKI | Лига Европа | К2 | ✈️ | N.E.C. 🇳🇱
@@ -351,7 +1653,7 @@ DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-n-e-c-pfc-levski-sofia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261015T190000Z
 DTEND:20261015T204500Z
 SUMMARY:N.E.C. 1-1 PFC Levski Sofia
@@ -360,7 +1662,7 @@ LOCATION:Goffertstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20261018-spartak-pleven-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:LEVSKI | Купа на България | 1/16 финал | ✈️ 
@@ -370,7 +1672,7 @@ DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Купа на Бълга
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20261018-spartak-pleven-pfc-levski-sofia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261018T150000Z
 DTEND:20261018T164500Z
 SUMMARY:Spartak Pleven 0-2 PFC Levski Sofia
@@ -379,7 +1681,7 @@ LOCATION:Gradski stadion\, Lovech
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-fc-viktoria-plzen-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:LEVSKI | Лига Европа | К3 | ✈️ | FC Viktoria Plzen 
@@ -389,7 +1691,7 @@ DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-fc-viktoria-plzen-pfc-levski-sofia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261022T190000Z
 DTEND:20261022T204500Z
 SUMMARY:FC Viktoria Plzen 1-2 PFC Levski Sofia
@@ -398,7 +1700,7 @@ LOCATION:Doosan Arena\, Plzeň
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261027-arda-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:LEVSKI | Първа лига | К12 | ✈️ | Arda 🇧🇬
@@ -407,7 +1709,7 @@ DESCRIPTION:Начало: 18:30 (Europe/Madrid) · Първа лига\nС
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261027-arda-pfc-levski-sofia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261027T173000Z
 DTEND:20261027T191500Z
 SUMMARY:Arda 1-1 PFC Levski Sofia
@@ -416,7 +1718,7 @@ LOCATION:Arena Arda\, Kardzhali
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261031-dunav-ruse-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:LEVSKI | Първа лига | К14 | ✈️ | Dunav Ruse 🇧🇬
@@ -425,7 +1727,7 @@ DESCRIPTION:Начало: 15:30 (Europe/Madrid) · Първа лига\nС
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261031-dunav-ruse-pfc-levski-sofia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261031T143000Z
 DTEND:20261031T161500Z
 SUMMARY:Dunav Ruse 0-1 PFC Levski Sofia
@@ -434,7 +1736,7 @@ LOCATION:Gradski stadion\, Ruse
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-pfc-levski-sofia-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:LEVSKI | Лига Европа | К4 | 🏟️ | Jagiellonia Biały
@@ -444,7 +1746,7 @@ DESCRIPTION:Начало: 18:45 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-pfc-levski-sofia-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261105T174500Z
 DTEND:20261105T193000Z
 SUMMARY:PFC Levski Sofia 1-0 Jagiellonia Białystok
@@ -453,7 +1755,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261108-pfc-levski-sofia-cska-sofia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:LEVSKI | Първа лига | К13 | 🏟️ | CSKA Sofia 🇧🇬
@@ -462,7 +1764,7 @@ DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Първа лига\nС
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261108-pfc-levski-sofia-cska-sofia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261108T150000Z
 DTEND:20261108T164500Z
 SUMMARY:PFC Levski Sofia 0-3 CSKA Sofia
@@ -471,7 +1773,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261122-pfc-levski-sofia-lokomotiv-sofia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:LEVSKI | Първа лига | К15 | 🏟️ | Lokomotiv Sofia 
@@ -481,7 +1783,7 @@ DESCRIPTION:Начало: 14:30 (Europe/Madrid) · Първа лига\nС
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261122-pfc-levski-sofia-lokomotiv-sofia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261122T133000Z
 DTEND:20261122T151500Z
 SUMMARY:PFC Levski Sofia 4-1 Lokomotiv Sofia
@@ -490,7 +1792,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-olympique-marseille-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:LEVSKI | Лига Европа | К5 | ✈️ | Olympique Marseille
@@ -500,7 +1802,7 @@ DESCRIPTION:Начало: 18:45 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-olympique-marseille-pfc-levski-sofia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261126T174500Z
 DTEND:20261126T193000Z
 SUMMARY:Olympique Marseille 1-0 PFC Levski Sofia
@@ -509,7 +1811,7 @@ LOCATION:Orange Vélodrome\, Marseille
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261203-pfc-levski-sofia-ludogorets-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:LEVSKI | Първа лига | К10 | 🏟️ | Ludogorets 🇧🇬
@@ -518,7 +1820,7 @@ DESCRIPTION:Начало: 17:30 (Europe/Madrid) · Първа лига\nС
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261203-pfc-levski-sofia-ludogorets@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261203T163000Z
 DTEND:20261203T181500Z
 SUMMARY:PFC Levski Sofia 0-1 Ludogorets
@@ -527,7 +1829,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261206-lokomotiv-plovdiv-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:LEVSKI | Първа лига | К17 | ✈️ | Lokomotiv Plovdiv 
@@ -537,7 +1839,7 @@ DESCRIPTION:Начало: 14:15 (Europe/Madrid) · Първа лига\nС
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261206-lokomotiv-plovdiv-pfc-levski-sofia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261206T131500Z
 DTEND:20261206T150000Z
 SUMMARY:Lokomotiv Plovdiv 1-1 PFC Levski Sofia
@@ -546,7 +1848,7 @@ LOCATION:Hristo Bonev Stadium\, Plovdiv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-pfc-levski-sofia-lillestrom-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:LEVSKI | Лига Европа | К6 | 🏟️ | Lillestrom 🇳
@@ -556,7 +1858,7 @@ DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-pfc-levski-sofia-lillestrom@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261210T200000Z
 DTEND:20261210T214500Z
 SUMMARY:PFC Levski Sofia 3-3 Lillestrom
@@ -565,7 +1867,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20261215-pfc-levski-sofia-ludogorets-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:LEVSKI | Купа на България | Осминафинал | 
@@ -575,16 +1877,16 @@ DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Купа на Бълга
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20261215-pfc-levski-sofia-ludogorets@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261215T160000Z
 DTEND:20261215T174500Z
-SUMMARY:PFC Levski Sofia - Ludogorets
+SUMMARY:PFC Levski Sofia 2-1 Ludogorets
 DESCRIPTION:Купа на България
 LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-pfc-levski-sofia-ac-milan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:LEVSKI | Лига Европа | К7 | 🏟️ | AC Milan 🇮🇹
@@ -593,7 +1895,7 @@ DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-pfc-levski-sofia-ac-milan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270121T200000Z
 DTEND:20270121T214500Z
 SUMMARY:PFC Levski Sofia - AC Milan
@@ -602,7 +1904,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-sunderland-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:LEVSKI | Лига Европа | К8 | ✈️ | Sunderland 🇬🇧
@@ -611,7 +1913,7 @@ DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-sunderland-pfc-levski-sofia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270128T200000Z
 DTEND:20270128T214500Z
 SUMMARY:Sunderland - PFC Levski Sofia
@@ -620,7 +1922,7 @@ LOCATION:Stadium of Light\, Sunderland
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270213-pfc-levski-sofia-slavia-sofia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:LEVSKI | Първа лига | К18 | 🏟️ | Slavia Sofia 🇧
@@ -630,7 +1932,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270213-pfc-levski-sofia-slavia-sofia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:PFC Levski Sofia - Slavia Sofia · TBD
@@ -640,7 +1942,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270220-spartak-varna-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:LEVSKI | Първа лига | К19 | ✈️ | Spartak Varna 🇧
@@ -650,7 +1952,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270220-spartak-varna-pfc-levski-sofia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Spartak Varna - PFC Levski Sofia · TBD
@@ -660,7 +1962,7 @@ LOCATION:Stadion Spartak\, Varna
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270227-pfc-levski-sofia-botev-plovdiv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:LEVSKI | Първа лига | К20 | 🏟️ | Botev Plovdiv 🇧
@@ -670,7 +1972,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270227-pfc-levski-sofia-botev-plovdiv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:PFC Levski Sofia - Botev Plovdiv · TBD
@@ -680,7 +1982,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270306-cska-1948-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:LEVSKI | Първа лига | К21 | ✈️ | CSKA 1948 🇧🇬
@@ -689,7 +1991,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270306-cska-1948-pfc-levski-sofia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:CSKA 1948 - PFC Levski Sofia · TBD
@@ -699,7 +2001,7 @@ LOCATION:Stadion Bistritsa\, Bistritsa
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270313-pfc-levski-sofia-botev-vratsa-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:LEVSKI | Първа лига | К22 | 🏟️ | Botev Vratsa 🇧
@@ -709,7 +2011,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270313-pfc-levski-sofia-botev-vratsa@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:PFC Levski Sofia - Botev Vratsa · TBD
@@ -719,7 +2021,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270320-ludogorets-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:LEVSKI | Първа лига | К23 | ✈️ | Ludogorets 🇧🇬
@@ -728,7 +2030,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270320-ludogorets-pfc-levski-sofia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Ludogorets - PFC Levski Sofia · TBD
@@ -738,7 +2040,7 @@ LOCATION:Huvepharma Arena\, Razgrad
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270403-pfc-levski-sofia-cherno-more-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:LEVSKI | Първа лига | К24 | 🏟️ | Cherno More 🇧
@@ -748,7 +2050,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270403-pfc-levski-sofia-cherno-more@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:PFC Levski Sofia - Cherno More · TBD
@@ -758,7 +2060,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270410-pfc-levski-sofia-arda-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:LEVSKI | Първа лига | К25 | 🏟️ | Arda 🇧🇬
@@ -767,7 +2069,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270410-pfc-levski-sofia-arda@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:PFC Levski Sofia - Arda · TBD
@@ -777,7 +2079,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270417-cska-sofia-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:LEVSKI | Първа лига | К26 | ✈️ | CSKA Sofia 🇧🇬
@@ -786,7 +2088,7 @@ DESCRIPTION:Начален час в очакване на потвържд
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270417-cska-sofia-pfc-levski-sofia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:CSKA Sofia - PFC Levski Sofia · TBD

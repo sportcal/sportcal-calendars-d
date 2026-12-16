@@ -7,8 +7,227 @@ X-WR-CALNAME:UNA Strassen · Купа Люксембург
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:luxembourgcup-20231001-olympia-christnach-una-strassen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:UNA STRASSEN | Купа Люксембург | Втори кръг 
+ | ✈️ | Olympia Christnach 🇱🇺
+DESCRIPTION:Купа Люксембург
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231001-olympia-christnach-una-strassen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Olympia Christnach 0-5 UNA Strassen
+DESCRIPTION:Купа Люксембург
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231029-una-strassen-fola-esch-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231029
+DTEND;VALUE=DATE:20231030
+SUMMARY:UNA STRASSEN | Купа Люксембург | 1/16 финал | 
+ 🏟️ | Fola Esch 🇱🇺
+DESCRIPTION:Купа Люксембург
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231029-una-strassen-fola-esch@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231029
+DTEND;VALUE=DATE:20231030
+SUMMARY:UNA Strassen 4-3 Fola Esch
+DESCRIPTION:Купа Люксембург
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20240403-norden-02-una-strassen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240403
+DTEND;VALUE=DATE:20240404
+SUMMARY:UNA STRASSEN | Купа Люксембург | Осминафина
+ л | ✈️ | Norden 02 🇱🇺
+DESCRIPTION:Купа Люксембург\nСтадион: Stade Auf dem Ki
+ emel
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20240403-norden-02-una-strassen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240403
+DTEND;VALUE=DATE:20240404
+SUMMARY:Norden 02 1-1 UNA Strassen
+DESCRIPTION:Купа Люксембург\nUNA Strassen won 4–2 on penalt
+ ies. After extra time.
+LOCATION:Stade Auf dem Kiemel
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20240424-yellow-boys-una-strassen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240424
+DTEND;VALUE=DATE:20240425
+SUMMARY:UNA STRASSEN | Купа Люксембург | Четвъртфин
+ али | ✈️ | Yellow Boys 🇱🇺
+DESCRIPTION:Купа Люксембург\nСтадион: Stade Am Dieltch
+ en\, Weiler-la-Tour
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20240424-yellow-boys-una-strassen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240424
+DTEND;VALUE=DATE:20240425
+SUMMARY:Yellow Boys 0-2 UNA Strassen
+DESCRIPTION:Купа Люксембург
+LOCATION:Stade Am Dieltchen\, Weiler-la-Tour
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20240501-una-strassen-swift-hesperange-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240501
+DTEND;VALUE=DATE:20240502
+SUMMARY:UNA STRASSEN | Купа Люксембург | Полуфинали
+  | 🏟️ | Swift Hesperange 🇱🇺
+DESCRIPTION:Купа Люксембург\nСтадион: Complexe Sportif
+  Jean Wirtz\, Strassen
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20240501-una-strassen-swift-hesperange@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240501
+DTEND;VALUE=DATE:20240502
+SUMMARY:UNA Strassen 0-2 Swift Hesperange
+DESCRIPTION:Купа Люксембург
+LOCATION:Complexe Sportif Jean Wirtz\, Strassen
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241005-blo-waiss-medernach-una-strassen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241005
+DTEND;VALUE=DATE:20241006
+SUMMARY:UNA STRASSEN | Купа Люксембург | Втори кръг 
+ | ✈️ | Blo-Wäiss Medernach 🇱🇺
+DESCRIPTION:Купа Люксембург
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241005-blo-waiss-medernach-una-strassen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241005
+DTEND;VALUE=DATE:20241006
+SUMMARY:Blo-Wäiss Medernach 0-4 UNA Strassen
+DESCRIPTION:Купа Люксембург
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241110-union-kayl-tetange-una-strassen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241110
+DTEND;VALUE=DATE:20241111
+SUMMARY:UNA STRASSEN | Купа Люксембург | 1/16 финал | 
+ ✈️ | Union Kayl-Tétange 🇱🇺
+DESCRIPTION:Купа Люксембург\nСтадион: Stade Victor Mar
+ chal
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241110-union-kayl-tetange-una-strassen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241110
+DTEND;VALUE=DATE:20241111
+SUMMARY:Union Kayl-Tétange 0-8 UNA Strassen
+DESCRIPTION:Купа Люксембург
+LOCATION:Stade Victor Marchal
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250312-hostert-una-strassen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250312
+DTEND;VALUE=DATE:20250313
+SUMMARY:UNA STRASSEN | Купа Люксембург | Осминафина
+ л | ✈️ | Hostert 🇱🇺
+DESCRIPTION:Купа Люксембург
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250312-hostert-una-strassen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250312
+DTEND;VALUE=DATE:20250313
+SUMMARY:Hostert 1-2 UNA Strassen
+DESCRIPTION:Купа Люксембург
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250423-f91-dudelange-una-strassen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250423
+DTEND;VALUE=DATE:20250424
+SUMMARY:UNA STRASSEN | Купа Люксембург | Четвъртфин
+ али | ✈️ | F91 Dudelange 🇱🇺
+DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Купа Люксемб
+ ург\nСтадион: Stade Jos Nosbaum\, Dudelange
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250423-f91-dudelange-una-strassen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250423T180000Z
+DTEND:20250423T194500Z
+SUMMARY:F91 Dudelange 4-2 UNA Strassen
+DESCRIPTION:Купа Люксембург
+LOCATION:Stade Jos Nosbaum\, Dudelange
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250920-grevenmacher-una-strassen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250920
+DTEND;VALUE=DATE:20250921
+SUMMARY:UNA STRASSEN | Купа Люксембург | Втори кръг 
+ | ✈️ | Grevenmacher 🇱🇺
+DESCRIPTION:Купа Люксембург\nСтадион: Op Flohr Stadion
+ Grevenmacher
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250920-grevenmacher-una-strassen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250920
+DTEND;VALUE=DATE:20250921
+SUMMARY:Grevenmacher 0-3 UNA Strassen
+DESCRIPTION:Купа Люксембург
+LOCATION:Op Flohr StadionGrevenmacher
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20251109-the-belval-belvaux-una-strassen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251109
+DTEND;VALUE=DATE:20251110
+SUMMARY:UNA STRASSEN | Купа Люксембург | 1/16 финал | 
+ ✈️ | The Belval Belvaux 🇱🇺
+DESCRIPTION:Купа Люксембург\nСтадион: Stade FC The Bel
+ val
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20251109-the-belval-belvaux-una-strassen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251109
+DTEND;VALUE=DATE:20251110
+SUMMARY:The Belval Belvaux 2-4 UNA Strassen
+DESCRIPTION:Купа Люксембург
+LOCATION:Stade FC The Belval
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260304-differdange-03-una-strassen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
+SUMMARY:UNA STRASSEN | Купа Люксембург | Осминафина
+ л | ✈️ | Differdange 03 🇱🇺
+DESCRIPTION:Купа Люксембург
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260304-differdange-03-una-strassen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
+SUMMARY:Differdange 03 4-3 UNA Strassen
+DESCRIPTION:Купа Люксембург\nСлед продължения.
+END:VEVENT
+BEGIN:VEVENT
 UID:luxembourgcup-20260919-us-esch-una-strassen-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:UNA STRASSEN | Купа Люксембург | Втори кръг 
@@ -17,7 +236,7 @@ DESCRIPTION:Купа Люксембург\nСтадион: Stade Lankelz
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260919-us-esch-una-strassen@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:US Esch 0-8 UNA Strassen
@@ -26,7 +245,7 @@ LOCATION:Stade Lankelz
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-avenir-beggen-una-strassen-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:UNA STRASSEN | Купа Люксембург | 1/16 финал | 
@@ -36,7 +255,7 @@ DESCRIPTION:Купа Люксембург\nСтадион: Stade rue Henri
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-avenir-beggen-una-strassen@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Avenir Beggen 3-0 UNA Strassen

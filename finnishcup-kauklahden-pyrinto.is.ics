@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kauklahden Pyrintö · Bikar Finnland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20230304-kauklahden-pyrinto-mps-atletico-akatemia-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230304
+DTEND;VALUE=DATE:20230305
+SUMMARY:KAUKLAHDEN PYRINTÖ | Bikar Finnland | Ronda 0 - Grup 1 | 🏟️ |
+  MPS/Atletico Akatemia 🇫🇮
+DESCRIPTION:Bikar Finnland\nLeikvangur: Espoonlahti\, Espoonlahti\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230304-kauklahden-pyrinto-mps-atletico-akatemia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230304
+DTEND;VALUE=DATE:20230305
+SUMMARY:Kauklahden Pyrintö 1-0 MPS/Atletico Akatemia
+DESCRIPTION:Bikar Finnland
+LOCATION:Espoonlahti\, Espoonlahti\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230326-lps-7-kauklahden-pyrinto-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230326
+DTEND;VALUE=DATE:20230327
+SUMMARY:KAUKLAHDEN PYRINTÖ | Bikar Finnland | 1. umferð - Grup 1 | ✈️
+  | LPS/7 🇫🇮
+DESCRIPTION:Bikar Finnland\nLeikvangur: Töölön Pallokenttä\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230326-lps-7-kauklahden-pyrinto@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230326
+DTEND;VALUE=DATE:20230327
+SUMMARY:LPS/7 1-1 Kauklahden Pyrintö
+DESCRIPTION:Bikar Finnland\nKauklahden Pyrintö won 4–2 on penalties.
+LOCATION:Töölön Pallokenttä\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230411-kauklahden-pyrinto-ppj-ruoholahti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230411
+DTEND;VALUE=DATE:20230412
+SUMMARY:KAUKLAHDEN PYRINTÖ | Bikar Finnland | 2. umferð - Grup 1 | 🏟
+ ️ | PPJ/Ruoholahti 🇫🇮
+DESCRIPTION:Bikar Finnland\nLeikvangur: Hansavalkama\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230411-kauklahden-pyrinto-ppj-ruoholahti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230411
+DTEND;VALUE=DATE:20230412
+SUMMARY:Kauklahden Pyrintö 1-3 PPJ/Ruoholahti
+DESCRIPTION:Bikar Finnland
+LOCATION:Hansavalkama\, Espoo
+END:VEVENT
+END:VCALENDAR

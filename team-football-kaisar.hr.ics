@@ -4,11 +4,684 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Kaisar · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Kazakhstan Cup\, Premier League.
-X-SPORTCAL-COMBINED:kazcup,premierleaguekz
+X-WR-CALDESC:Totes les competicions: Kazakhstan Cup\, Kazakhstan Super Cup\
+ , Premier League.
+X-SPORTCAL-COMBINED:kazcup,kazsupercup,premierleaguekz
+BEGIN:VEVENT
+UID:kazcup-20140423-zhetysu-sunkar-kaisar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140423
+DTEND;VALUE=DATE:20140424
+SUMMARY:KAISAR | Kup Kazahstan | Prvo kolo | ✈️ | Zhetysu-Sunkar 🇰
+ 🇿
+DESCRIPTION:Početak: 12:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Zhet
+ ysu Stadium\, Taldykorgan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140423-zhetysu-sunkar-kaisar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140423T100000Z
+DTEND:20140423T114500Z
+SUMMARY:Zhetysu-Sunkar 0-2 Kaisar
+DESCRIPTION:Kup Kazahstan
+LOCATION:Zhetysu Stadium\, Taldykorgan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140514-kaisar-aktobe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140514
+DTEND;VALUE=DATE:20140515
+SUMMARY:KAISAR | Kup Kazahstan | Drugo kolo | 🏟️ | Aktobe 🇰🇿
+DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Gany
+  Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140514-kaisar-aktobe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140514T120000Z
+DTEND:20140514T134500Z
+SUMMARY:Kaisar 0-3 Aktobe
+DESCRIPTION:Kup Kazahstan
+LOCATION:Gany Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20150328-kaisar-spartak-semey-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150328
+DTEND;VALUE=DATE:20150329
+SUMMARY:KAISAR | Kup Kazahstan | Drugo kolo | 🏟️ | Spartak Semey 🇰
+ 🇿
+DESCRIPTION:Početak: 12:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Gany
+  Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20150328-kaisar-spartak-semey@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150328T110000Z
+DTEND:20150328T124500Z
+SUMMARY:Kaisar 1-0 Spartak Semey
+DESCRIPTION:Kup Kazahstan
+LOCATION:Gany Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20150520-kaisar-astana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150520
+DTEND;VALUE=DATE:20150521
+SUMMARY:KAISAR | Kup Kazahstan | Quarter finals | 🏟️ | Astana 🇰🇿
+DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Gany
+  Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20150520-kaisar-astana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150520T120000Z
+DTEND:20150520T134500Z
+SUMMARY:Kaisar 1-2 Astana
+DESCRIPTION:Kup Kazahstan
+LOCATION:Gany Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20160326-kaisar-kyran-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160326
+DTEND;VALUE=DATE:20160327
+SUMMARY:KAISAR | Kup Kazahstan | Grup stages - Skupina C | 🏟️ | Kyran 
+ 🇰🇿
+DESCRIPTION:Početak: 11:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Gani
+  Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20160326-kaisar-kyran@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160326T100000Z
+DTEND:20160326T114500Z
+SUMMARY:Kaisar 2-0 Kyran
+DESCRIPTION:Kup Kazahstan
+LOCATION:Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20160329-makhtaaral-kaisar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160329
+DTEND;VALUE=DATE:20160330
+SUMMARY:KAISAR | Kup Kazahstan | Grup stages - Skupina C | ✈️ | Makhtaa
+ ral 🇰🇿
+DESCRIPTION:Početak: 11:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Kazh
+ ymukan Munaitpasov Stadium\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20160329-makhtaaral-kaisar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160329T090000Z
+DTEND:20160329T104500Z
+SUMMARY:Makhtaaral 0-0 Kaisar
+DESCRIPTION:Kup Kazahstan
+LOCATION:Kazhymukan Munaitpasov Stadium\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20160427-ordabasy-kaisar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160427
+DTEND;VALUE=DATE:20160428
+SUMMARY:KAISAR | Kup Kazahstan | Last 16 | ✈️ | Ordabasy 🇰🇿
+DESCRIPTION:Početak: 12:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Kazh
+ ymukan Munaitpasov Stadium\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20160427-ordabasy-kaisar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160427T100000Z
+DTEND:20160427T114500Z
+SUMMARY:Ordabasy 2-0 Kaisar
+DESCRIPTION:Kup Kazahstan
+LOCATION:Kazhymukan Munaitpasov Stadium\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20170419-irtysh-pavlodar-kaisar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170419
+DTEND;VALUE=DATE:20170420
+SUMMARY:KAISAR | Kup Kazahstan | Last 16 | ✈️ | Irtysh Pavlodar 🇰
+ 🇿
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Cent
+ ral Stadium\, Pavlodar
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20170419-irtysh-pavlodar-kaisar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170419T130000Z
+DTEND:20170419T144500Z
+SUMMARY:Irtysh Pavlodar 3-2 Kaisar
+DESCRIPTION:Kup Kazahstan
+LOCATION:Central Stadium\, Pavlodar
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20180418-kaisar-aktobe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:KAISAR | Kup Kazahstan | Last 16 | 🏟️ | Aktobe 🇰🇿
+DESCRIPTION:Početak: 12:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Gani
+  Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20180418-kaisar-aktobe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T100000Z
+DTEND:20180418T114500Z
+SUMMARY:Kaisar 2-0 Aktobe
+DESCRIPTION:Kup Kazahstan
+LOCATION:Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20180523-shakhter-karagandy-kaisar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180523
+DTEND;VALUE=DATE:20180524
+SUMMARY:KAISAR | Kup Kazahstan | Četvrtfinala | ✈️ | Shakhter Karagand
+ y 🇰🇿
+DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Meta
+ llurg Stadium\, Temirtau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20180523-shakhter-karagandy-kaisar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180523T110000Z
+DTEND:20180523T124500Z
+SUMMARY:Shakhter Karagandy 2-1 Kaisar
+DESCRIPTION:Kup Kazahstan
+LOCATION:Metallurg Stadium\, Temirtau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190410-akademiya-ontustik-kaisar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190410
+DTEND;VALUE=DATE:20190411
+SUMMARY:KAISAR | Kup Kazahstan | Last 16 | ✈️ | Akademiya Ontustik 🇰
+ 🇿
+DESCRIPTION:Početak: 11:00 (Europe/Madrid) · Kup Kazahstan\nStadion: BIIK
+  Stadium\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190410-akademiya-ontustik-kaisar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190410T090000Z
+DTEND:20190410T104500Z
+SUMMARY:Akademiya Ontustik 1-2 Kaisar
+DESCRIPTION:Kup Kazahstan
+LOCATION:BIIK Stadium\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190508-irtysh-pavlodar-kaisar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190508
+DTEND;VALUE=DATE:20190509
+SUMMARY:KAISAR | Kup Kazahstan | Četvrtfinala | ✈️ | Irtysh Pavlodar 
+ 🇰🇿
+DESCRIPTION:Početak: 14:30 (Europe/Madrid) · Kup Kazahstan\nStadion: Cent
+ ral Stadium\, Pavlodar
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190508-irtysh-pavlodar-kaisar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190508T123000Z
+DTEND:20190508T141500Z
+SUMMARY:Irtysh Pavlodar 1-2 Kaisar
+DESCRIPTION:Kup Kazahstan
+LOCATION:Central Stadium\, Pavlodar
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190522-tobol-kaisar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190522
+DTEND;VALUE=DATE:20190523
+SUMMARY:KAISAR | Kup Kazahstan | Polufinala | ✈️ | Tobol 🇰🇿
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Cent
+ ral Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190522-tobol-kaisar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190522T130000Z
+DTEND:20190522T144500Z
+SUMMARY:Tobol 1-0 Kaisar
+DESCRIPTION:Kup Kazahstan
+LOCATION:Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190619-kaisar-tobol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190619
+DTEND;VALUE=DATE:20190620
+SUMMARY:KAISAR | Kup Kazahstan | Polufinala | 🏟️ | Tobol 🇰🇿
+DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Gani
+  Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190619-kaisar-tobol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190619T120000Z
+DTEND:20190619T134500Z
+SUMMARY:Kaisar 3-1 Tobol
+DESCRIPTION:Kup Kazahstan
+LOCATION:Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20191006-atyrau-kaisar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191006
+DTEND;VALUE=DATE:20191007
+SUMMARY:KAISAR | Kup Kazahstan | Finale | ✈️ | Atyrau 🇰🇿
+DESCRIPTION:Početak: 11:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Asta
+ na Arena\, Nur-Sultan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20191006-atyrau-kaisar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191006T090000Z
+DTEND:20191006T104500Z
+SUMMARY:Atyrau 1-2 Kaisar
+DESCRIPTION:Kup Kazahstan
+LOCATION:Astana Arena\, Nur-Sultan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazsupercup-20200229-astana-kaisar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200229
+DTEND;VALUE=DATE:20200301
+SUMMARY:KAISAR | Superkup Kazahstan | Finale | ✈️ | Astana 🇰🇿
+DESCRIPTION:Početak: 12:00 (Europe/Madrid) · Superkup Kazahstan\nStadion:
+  Tobol Arena\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazsupercup-20200229-astana-kaisar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200229T110000Z
+DTEND:20200229T124500Z
+SUMMARY:Astana 1-0 Kaisar
+DESCRIPTION:Superkup Kazahstan
+LOCATION:Tobol Arena\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210710-kaisar-astana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210710
+DTEND;VALUE=DATE:20210711
+SUMMARY:KAISAR | Kup Kazahstan | Grup stages - Skupina C | 🏟️ | Astana
+  🇰🇿
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Gani
+  Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210710-kaisar-astana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210710T160000Z
+DTEND:20210710T174500Z
+SUMMARY:Kaisar 0-0 Astana
+DESCRIPTION:Kup Kazahstan
+LOCATION:Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210717-akzhayik-kaisar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210717
+DTEND;VALUE=DATE:20210718
+SUMMARY:KAISAR | Kup Kazahstan | Grup stages - Skupina C | ✈️ | Akzhayi
+ k 🇰🇿
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Petr
+  Atoyan Stadium\, Oral
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210717-akzhayik-kaisar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210717T140000Z
+DTEND:20210717T154500Z
+SUMMARY:Akzhayik 0-0 Kaisar
+DESCRIPTION:Kup Kazahstan
+LOCATION:Petr Atoyan Stadium\, Oral
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210724-aktobe-kaisar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210724
+DTEND;VALUE=DATE:20210725
+SUMMARY:KAISAR | Kup Kazahstan | Grup stages - Skupina C | ✈️ | Aktobe 
+ 🇰🇿
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Cent
+ ral Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210724-aktobe-kaisar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210724T150000Z
+DTEND:20210724T164500Z
+SUMMARY:Aktobe 1-2 Kaisar
+DESCRIPTION:Kup Kazahstan
+LOCATION:Central Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210731-kaisar-aktobe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210731
+DTEND;VALUE=DATE:20210801
+SUMMARY:KAISAR | Kup Kazahstan | Grup stages - Skupina C | 🏟️ | Aktobe
+  🇰🇿
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Gani
+  Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210731-kaisar-aktobe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210731T160000Z
+DTEND:20210731T174500Z
+SUMMARY:Kaisar 1-0 Aktobe
+DESCRIPTION:Kup Kazahstan
+LOCATION:Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210808-astana-kaisar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210808
+DTEND;VALUE=DATE:20210809
+SUMMARY:KAISAR | Kup Kazahstan | Grup stages - Skupina C | ✈️ | Astana 
+ 🇰🇿
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Asta
+ na Arena\, Nur-Sultan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210808-astana-kaisar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210808T150000Z
+DTEND:20210808T164500Z
+SUMMARY:Astana 1-0 Kaisar
+DESCRIPTION:Kup Kazahstan
+LOCATION:Astana Arena\, Nur-Sultan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210814-kaisar-akzhayik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210814
+DTEND;VALUE=DATE:20210815
+SUMMARY:KAISAR | Kup Kazahstan | Grup stages - Skupina C | 🏟️ | Akzhay
+ ik 🇰🇿
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Gani
+  Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210814-kaisar-akzhayik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210814T150000Z
+DTEND:20210814T164500Z
+SUMMARY:Kaisar 3-0 Akzhayik
+DESCRIPTION:Kup Kazahstan
+LOCATION:Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210922-kairat-kaisar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210922
+DTEND;VALUE=DATE:20210923
+SUMMARY:KAISAR | Kup Kazahstan | Četvrtfinala | ✈️ | Kairat 🇰🇿
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Cent
+ ral Stadium\, Almaty
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210922-kairat-kaisar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210922T130000Z
+DTEND:20210922T144500Z
+SUMMARY:Kairat 3-0 Kaisar
+DESCRIPTION:Kup Kazahstan
+LOCATION:Central Stadium\, Almaty
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20211027-kaisar-kairat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211027
+DTEND;VALUE=DATE:20211028
+SUMMARY:KAISAR | Kup Kazahstan | Četvrtfinala | 🏟️ | Kairat 🇰🇿
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Gani
+  Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20211027-kaisar-kairat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211027T130000Z
+DTEND:20211027T144500Z
+SUMMARY:Kaisar 0-2 Kairat
+DESCRIPTION:Kup Kazahstan
+LOCATION:Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220406-kaisar-okzhetpes-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220406
+DTEND;VALUE=DATE:20220407
+SUMMARY:KAISAR | Kup Kazahstan | Prvo preliminarno kolo | 🏟️ | Okzhetp
+ es 🇰🇿
+DESCRIPTION:Početak: 12:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Kyzy
+ lorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220406-kaisar-okzhetpes@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220406T100000Z
+DTEND:20220406T114500Z
+SUMMARY:Kaisar 2-0 Okzhetpes
+DESCRIPTION:Kup Kazahstan
+LOCATION:Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220412-kaisar-zhas-sunkar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220412
+DTEND;VALUE=DATE:20220413
+SUMMARY:KAISAR | Kup Kazahstan | Drugo preliminarno kolo | 🏟️ | Zhas S
+ unkar 🇰🇿
+DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Gani
+  Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220412-kaisar-zhas-sunkar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220412T110000Z
+DTEND:20220412T124500Z
+SUMMARY:Kaisar 1-0 Zhas Sunkar
+DESCRIPTION:Kup Kazahstan
+LOCATION:Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220504-kaisar-yassi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220504
+DTEND;VALUE=DATE:20220505
+SUMMARY:KAISAR | Kup Kazahstan | Treće preliminarno kolo | 🏟️ | Yassi
+  🇰🇿
+DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Gani
+  Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220504-kaisar-yassi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220504T120000Z
+DTEND:20220504T134500Z
+SUMMARY:Kaisar 3-0 Yassi
+DESCRIPTION:Kup Kazahstan
+LOCATION:Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220708-kaisar-akzhayik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220708
+DTEND;VALUE=DATE:20220709
+SUMMARY:KAISAR | Kup Kazahstan | Grupna faza - Skupina B | 🏟️ | Akzhay
+ ik 🇰🇿
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Gani
+  Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220708-kaisar-akzhayik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220708T150000Z
+DTEND:20220708T164500Z
+SUMMARY:Kaisar 1-0 Akzhayik
+DESCRIPTION:Kup Kazahstan
+LOCATION:Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220716-kyzyl-zhar-kaisar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220716
+DTEND;VALUE=DATE:20220717
+SUMMARY:KAISAR | Kup Kazahstan | Grupna faza - Skupina B | ✈️ | Kyzyl-Z
+ har 🇰🇿
+DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Kara
+ sai Stadium\, Petropavl
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220716-kyzyl-zhar-kaisar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220716T120000Z
+DTEND:20220716T134500Z
+SUMMARY:Kyzyl-Zhar 1-2 Kaisar
+DESCRIPTION:Kup Kazahstan
+LOCATION:Karasai Stadium\, Petropavl
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220723-caspiy-kaisar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220723
+DTEND;VALUE=DATE:20220724
+SUMMARY:KAISAR | Kup Kazahstan | Grupna faza - Skupina B | ✈️ | Caspiy 
+ 🇰🇿
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Zhas
+  Kanat Stadium\, Aktau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220723-caspiy-kaisar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220723T130000Z
+DTEND:20220723T144500Z
+SUMMARY:Caspiy 1-2 Kaisar
+DESCRIPTION:Kup Kazahstan
+LOCATION:Zhas Kanat Stadium\, Aktau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220729-kaisar-caspiy-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220729
+DTEND;VALUE=DATE:20220730
+SUMMARY:KAISAR | Kup Kazahstan | Grupna faza - Skupina B | 🏟️ | Caspiy
+  🇰🇿
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Gani
+  Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220729-kaisar-caspiy@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220729T130000Z
+DTEND:20220729T144500Z
+SUMMARY:Kaisar 1-2 Caspiy
+DESCRIPTION:Kup Kazahstan
+LOCATION:Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220805-akzhayik-kaisar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220805
+DTEND;VALUE=DATE:20220806
+SUMMARY:KAISAR | Kup Kazahstan | Grupna faza - Skupina B | ✈️ | Akzhayi
+ k 🇰🇿
+DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Petr
+  Atoyan Stadium\, Oral
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220805-akzhayik-kaisar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220805T110000Z
+DTEND:20220805T124500Z
+SUMMARY:Akzhayik 2-2 Kaisar
+DESCRIPTION:Kup Kazahstan
+LOCATION:Petr Atoyan Stadium\, Oral
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220814-kaisar-kyzyl-zhar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220814
+DTEND;VALUE=DATE:20220815
+SUMMARY:KAISAR | Kup Kazahstan | Grupna faza - Skupina B | 🏟️ | Kyzyl-
+ Zhar 🇰🇿
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Gani
+  Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220814-kaisar-kyzyl-zhar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220814T150000Z
+DTEND:20220814T164500Z
+SUMMARY:Kaisar 3-1 Kyzyl-Zhar
+DESCRIPTION:Kup Kazahstan
+LOCATION:Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220831-kaisar-ordabasy-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220831
+DTEND;VALUE=DATE:20220901
+SUMMARY:KAISAR | Kup Kazahstan | Četvrtfinala | 🏟️ | Ordabasy 🇰
+ 🇿
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Gani
+  Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220831-kaisar-ordabasy@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220831T150000Z
+DTEND:20220831T164500Z
+SUMMARY:Kaisar 1-1 Ordabasy
+DESCRIPTION:Kup Kazahstan\nOrdabasy won 4–1 on penalties.
+LOCATION:Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230419-astana-kaisar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230419
+DTEND;VALUE=DATE:20230420
+SUMMARY:KAISAR | Kup Kazahstan | Osmina finala | ✈️ | Astana 🇰🇿
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Asta
+ na Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230419-astana-kaisar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230419T150000Z
+DTEND:20230419T164500Z
+SUMMARY:Astana 5-1 Kaisar
+DESCRIPTION:Kup Kazahstan
+LOCATION:Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230430-kaisar-astana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230430
+DTEND;VALUE=DATE:20230501
+SUMMARY:KAISAR | Kup Kazahstan | Osmina finala | 🏟️ | Astana 🇰🇿
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Gani
+  Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230430-kaisar-astana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230430T140000Z
+DTEND:20230430T154500Z
+SUMMARY:Kaisar 0-2 Astana
+DESCRIPTION:Kup Kazahstan
+LOCATION:Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260308-kaisar-zhenis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260308
 DTEND;VALUE=DATE:20260309
 SUMMARY:KAISAR | Premier liga Bjelorusija | K1 | 🏟️ | Zhenis 🇰🇿
@@ -16,7 +689,7 @@ DESCRIPTION:Premier liga Kazahstan\nStadion: Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260308-kaisar-zhenis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260308
 DTEND;VALUE=DATE:20260309
 SUMMARY:Kaisar 1-1 Zhenis
@@ -25,7 +698,7 @@ LOCATION:Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260316-kaisar-astana-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:KAISAR | Premier liga Bjelorusija | K2 | 🏟️ | Astana 🇰🇿
@@ -33,7 +706,7 @@ DESCRIPTION:Premier liga Kazahstan\nStadion: Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260316-kaisar-astana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:Kaisar 0-0 Astana
@@ -42,7 +715,7 @@ LOCATION:Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260320-ordabasy-kaisar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:KAISAR | Premier liga Bjelorusija | K3 | ✈️ | Ordabasy 🇰🇿
@@ -50,7 +723,7 @@ DESCRIPTION:Premier liga Kazahstan\nStadion: Kazhymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260320-ordabasy-kaisar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:Ordabasy 2-0 Kaisar
@@ -59,7 +732,7 @@ LOCATION:Kazhymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260404-kaisar-kyzylzhar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260404
 DTEND;VALUE=DATE:20260405
 SUMMARY:KAISAR | Premier liga Bjelorusija | K4 | 🏟️ | Kyzylzhar 🇰
@@ -68,7 +741,7 @@ DESCRIPTION:Premier liga Kazahstan\nStadion: Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260404-kaisar-kyzylzhar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260404
 DTEND;VALUE=DATE:20260405
 SUMMARY:Kaisar 0-0 Kyzylzhar
@@ -77,7 +750,7 @@ LOCATION:Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260408-talas-kaisar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260408
 DTEND;VALUE=DATE:20260409
 SUMMARY:KAISAR | Kup Kazahstan | Prvo kolo | ✈️ | Talas 🇰🇿
@@ -86,7 +759,7 @@ DESCRIPTION:Početak: 11:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Tala
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260408-talas-kaisar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260408T090000Z
 DTEND:20260408T104500Z
 SUMMARY:Talas 0-2 Kaisar
@@ -95,7 +768,7 @@ LOCATION:Talas Stadium\, Karatau
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260411-atyrau-kaisar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260412
 SUMMARY:KAISAR | Premier liga Bjelorusija | K5 | ✈️ | Atyrau 🇰🇿
@@ -103,7 +776,7 @@ DESCRIPTION:Premier liga Kazahstan\nStadion: Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260411-atyrau-kaisar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260412
 SUMMARY:Atyrau 2-0 Kaisar
@@ -112,7 +785,7 @@ LOCATION:Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260419-kaisar-altai-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260419
 DTEND;VALUE=DATE:20260420
 SUMMARY:KAISAR | Premier liga Bjelorusija | K6 | 🏟️ | Altai 🇰🇿
@@ -120,7 +793,7 @@ DESCRIPTION:Premier liga Kazahstan\nStadion: Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260419-kaisar-altai@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260419
 DTEND;VALUE=DATE:20260420
 SUMMARY:Kaisar 1-1 Altai
@@ -129,7 +802,7 @@ LOCATION:Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260425-okzhetpes-kaisar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:KAISAR | Premier liga Bjelorusija | K7 | ✈️ | Okzhetpes 🇰
@@ -138,7 +811,7 @@ DESCRIPTION:Premier liga Kazahstan\nStadion: Okzhetpes Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260425-okzhetpes-kaisar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:Okzhetpes 1-1 Kaisar
@@ -147,7 +820,7 @@ LOCATION:Okzhetpes Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260429-kaisar-kairat-almaty-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260429
 DTEND;VALUE=DATE:20260430
 SUMMARY:KAISAR | Kup Kazahstan | Drugo kolo | 🏟️ | Kairat Almaty 🇰
@@ -157,7 +830,7 @@ DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Gani
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260429-kaisar-kairat-almaty@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260429T150000Z
 DTEND:20260429T164500Z
 SUMMARY:Kaisar 2-1 Kairat Almaty
@@ -166,7 +839,7 @@ LOCATION:Gani Muratbayev Stadium\, Kyzylorda
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260502-kaisar-zhetysu-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260502
 DTEND;VALUE=DATE:20260503
 SUMMARY:KAISAR | Premier liga Bjelorusija | K8 | 🏟️ | Zhetysu 🇰🇿
@@ -174,7 +847,7 @@ DESCRIPTION:Premier liga Kazahstan\nStadion: Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260502-kaisar-zhetysu@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260502
 DTEND;VALUE=DATE:20260503
 SUMMARY:Kaisar 1-1 Zhetysu
@@ -183,7 +856,7 @@ LOCATION:Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260506-kaisar-kairat-almaty-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260506
 DTEND;VALUE=DATE:20260507
 SUMMARY:KAISAR | Premier liga Bjelorusija | K20 | 🏟️ | Kairat Almaty 
@@ -192,7 +865,7 @@ DESCRIPTION:Premier liga Kazahstan\nStadion: Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260506-kaisar-kairat-almaty@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260506
 DTEND;VALUE=DATE:20260507
 SUMMARY:Kaisar 1-2 Kairat Almaty
@@ -201,7 +874,7 @@ LOCATION:Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260510-aktobe-kaisar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260510
 DTEND;VALUE=DATE:20260511
 SUMMARY:KAISAR | Premier liga Bjelorusija | K9 | ✈️ | Aktobe 🇰🇿
@@ -209,7 +882,7 @@ DESCRIPTION:Premier liga Kazahstan\nStadion: Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260510-aktobe-kaisar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260510
 DTEND;VALUE=DATE:20260511
 SUMMARY:Aktobe 3-0 Kaisar
@@ -218,7 +891,7 @@ LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260513-kaisar-tobol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260513
 DTEND;VALUE=DATE:20260514
 SUMMARY:KAISAR | Kup Kazahstan | Četvrtfinala | 🏟️ | Tobol 🇰🇿
@@ -227,7 +900,7 @@ DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Gani
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260513-kaisar-tobol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260513T150000Z
 DTEND:20260513T164500Z
 SUMMARY:Kaisar 1-1 Tobol
@@ -236,7 +909,7 @@ LOCATION:Gani Muratbayev Stadium\, Kyzylorda
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260517-kaisar-tobol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:KAISAR | Premier liga Bjelorusija | K10 | 🏟️ | Tobol 🇰🇿
@@ -244,7 +917,7 @@ DESCRIPTION:Premier liga Kazahstan\nStadion: Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260517-kaisar-tobol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:Kaisar 2-1 Tobol
@@ -253,7 +926,7 @@ LOCATION:Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260523-kairat-almaty-kaisar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:KAISAR | Premier liga Bjelorusija | K11 | ✈️ | Kairat Almaty 
@@ -262,7 +935,7 @@ DESCRIPTION:Premier liga Kazahstan\nStadion: Almaty Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260523-kairat-almaty-kaisar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:Kairat Almaty 0-0 Kaisar
@@ -271,7 +944,7 @@ LOCATION:Almaty Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260528-kaisar-yelimay-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260528
 DTEND;VALUE=DATE:20260529
 SUMMARY:KAISAR | Premier liga Bjelorusija | K12 | 🏟️ | Yelimay 🇰
@@ -280,7 +953,7 @@ DESCRIPTION:Premier liga Kazahstan\nStadion: Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260528-kaisar-yelimay@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260528
 DTEND;VALUE=DATE:20260529
 SUMMARY:Kaisar 2-3 Yelimay
@@ -289,7 +962,7 @@ LOCATION:Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260614-kaspiy-kaisar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260614
 DTEND;VALUE=DATE:20260615
 SUMMARY:KAISAR | Premier liga Bjelorusija | K13 | ✈️ | Kaspiy 🇰🇿
@@ -297,7 +970,7 @@ DESCRIPTION:Premier liga Kazahstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260614-kaspiy-kaisar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260614
 DTEND;VALUE=DATE:20260615
 SUMMARY:Kaspiy 1-2 Kaisar
@@ -305,7 +978,7 @@ DESCRIPTION:Premier liga Kazahstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260620-kaisar-ulytau-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260620
 DTEND;VALUE=DATE:20260621
 SUMMARY:KAISAR | Premier liga Bjelorusija | K14 | 🏟️ | Ulytau 🇰🇿
@@ -313,7 +986,7 @@ DESCRIPTION:Premier liga Kazahstan\nStadion: Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260620-kaisar-ulytau@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260620
 DTEND;VALUE=DATE:20260621
 SUMMARY:Kaisar 0-0 Ulytau
@@ -322,7 +995,7 @@ LOCATION:Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260628-irtysh-pavlodar-kaisar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260628
 DTEND;VALUE=DATE:20260629
 SUMMARY:KAISAR | Premier liga Bjelorusija | K15 | ✈️ | Irtysh Pavlodar 
@@ -331,7 +1004,7 @@ DESCRIPTION:Premier liga Kazahstan\nStadion: Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260628-irtysh-pavlodar-kaisar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260628
 DTEND;VALUE=DATE:20260629
 SUMMARY:Irtysh Pavlodar 1-2 Kaisar
@@ -340,7 +1013,7 @@ LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260705-kaisar-irtysh-pavlodar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260705
 DTEND;VALUE=DATE:20260706
 SUMMARY:KAISAR | Premier liga Bjelorusija | K16 | 🏟️ | Irtysh Pavlodar
@@ -349,7 +1022,7 @@ DESCRIPTION:Premier liga Kazahstan\nStadion: Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260705-kaisar-irtysh-pavlodar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260705
 DTEND;VALUE=DATE:20260706
 SUMMARY:Kaisar 0-0 Irtysh Pavlodar
@@ -358,7 +1031,7 @@ LOCATION:Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260712-ulytau-kaisar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260712
 DTEND;VALUE=DATE:20260713
 SUMMARY:KAISAR | Premier liga Bjelorusija | K17 | ✈️ | Ulytau 🇰🇿
@@ -366,7 +1039,7 @@ DESCRIPTION:Premier liga Kazahstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260712-ulytau-kaisar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260712
 DTEND;VALUE=DATE:20260713
 SUMMARY:Ulytau 1-0 Kaisar
@@ -374,7 +1047,7 @@ DESCRIPTION:Premier liga Kazahstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260718-kaisar-kaspiy-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260718
 DTEND;VALUE=DATE:20260719
 SUMMARY:KAISAR | Premier liga Bjelorusija | K18 | 🏟️ | Kaspiy 🇰🇿
@@ -382,7 +1055,7 @@ DESCRIPTION:Premier liga Kazahstan\nStadion: Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260718-kaisar-kaspiy@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260718
 DTEND;VALUE=DATE:20260719
 SUMMARY:Kaisar 1-1 Kaspiy
@@ -391,7 +1064,7 @@ LOCATION:Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260726-yelimay-kaisar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:KAISAR | Premier liga Bjelorusija | K19 | ✈️ | Yelimay 🇰🇿
@@ -399,7 +1072,7 @@ DESCRIPTION:Premier liga Kazahstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260726-yelimay-kaisar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:Yelimay 1-1 Kaisar
@@ -407,7 +1080,7 @@ DESCRIPTION:Premier liga Kazahstan
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260729-kaisar-zhenis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260729
 DTEND;VALUE=DATE:20260730
 SUMMARY:KAISAR | Kup Kazahstan | Polufinala | 🏟️ | Zhenis 🇰🇿
@@ -416,7 +1089,7 @@ DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Gani
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260729-kaisar-zhenis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260729T150000Z
 DTEND:20260729T164500Z
 SUMMARY:Kaisar 3-1 Zhenis
@@ -425,7 +1098,7 @@ LOCATION:Gani Muratbayev Stadium\, Kyzylorda
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260815-kaisar-aktobe-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:KAISAR | Premier liga Bjelorusija | K22 | 🏟️ | Aktobe 🇰🇿
@@ -433,7 +1106,7 @@ DESCRIPTION:Premier liga Kazahstan\nStadion: Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260815-kaisar-aktobe@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:Kaisar 1-2 Aktobe
@@ -442,7 +1115,7 @@ LOCATION:Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260819-zhenis-kaisar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260819
 DTEND;VALUE=DATE:20260820
 SUMMARY:KAISAR | Kup Kazahstan | Polufinala | ✈️ | Zhenis 🇰🇿
@@ -451,7 +1124,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Asta
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260819-zhenis-kaisar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260819T140000Z
 DTEND:20260819T154500Z
 SUMMARY:Zhenis 3-2 Kaisar
@@ -460,7 +1133,7 @@ LOCATION:Astana Arena\, Astana
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260825-tobol-kaisar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260825
 DTEND;VALUE=DATE:20260826
 SUMMARY:KAISAR | Premier liga Bjelorusija | K21 | ✈️ | Tobol 🇰🇿
@@ -468,7 +1141,7 @@ DESCRIPTION:Premier liga Kazahstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260825-tobol-kaisar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260825
 DTEND;VALUE=DATE:20260826
 SUMMARY:Tobol 3-2 Kaisar
@@ -476,7 +1149,7 @@ DESCRIPTION:Premier liga Kazahstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260829-kaisar-okzhetpes-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:KAISAR | Premier liga Bjelorusija | K24 | 🏟️ | Okzhetpes 🇰
@@ -485,7 +1158,7 @@ DESCRIPTION:Premier liga Kazahstan\nStadion: Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260829-kaisar-okzhetpes@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Kaisar 2-3 Okzhetpes
@@ -494,7 +1167,7 @@ LOCATION:Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260906-altai-kaisar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:KAISAR | Premier liga Bjelorusija | K25 | ✈️ | Altai 🇰🇿
@@ -502,7 +1175,7 @@ DESCRIPTION:Premier liga Kazahstan\nStadion: Khan Tengri Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260906-altai-kaisar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Altai 2-0 Kaisar
@@ -511,7 +1184,7 @@ LOCATION:Khan Tengri Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260912-kaisar-atyrau-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:KAISAR | Premier liga Bjelorusija | K26 | 🏟️ | Atyrau 🇰🇿
@@ -519,7 +1192,7 @@ DESCRIPTION:Premier liga Kazahstan\nStadion: Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260912-kaisar-atyrau@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Kaisar 1-0 Atyrau
@@ -528,7 +1201,7 @@ LOCATION:Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260918-kyzylzhar-kaisar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:KAISAR | Premier liga Bjelorusija | K27 | ✈️ | Kyzylzhar 🇰
@@ -537,7 +1210,7 @@ DESCRIPTION:Premier liga Kazahstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260918-kyzylzhar-kaisar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Kyzylzhar 1-1 Kaisar
@@ -545,7 +1218,7 @@ DESCRIPTION:Premier liga Kazahstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261011-kaisar-ordabasy-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:KAISAR | Premier liga Bjelorusija | K28 | 🏟️ | Ordabasy 🇰
@@ -554,7 +1227,7 @@ DESCRIPTION:Premier liga Kazahstan\nStadion: Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261011-kaisar-ordabasy@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Kaisar 1-4 Ordabasy
@@ -563,7 +1236,7 @@ LOCATION:Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261017-zhetysu-kaisar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:KAISAR | Premier liga Bjelorusija | K23 | ✈️ | Zhetysu 🇰🇿
@@ -571,7 +1244,7 @@ DESCRIPTION:Premier liga Kazahstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261017-zhetysu-kaisar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Zhetysu 2-1 Kaisar
@@ -579,7 +1252,7 @@ DESCRIPTION:Premier liga Kazahstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261025-astana-kaisar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:KAISAR | Premier liga Bjelorusija | K29 | ✈️ | Astana 🇰🇿
@@ -587,7 +1260,7 @@ DESCRIPTION:Premier liga Kazahstan\nStadion: Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261025-astana-kaisar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Astana 0-0 Kaisar
@@ -596,7 +1269,7 @@ LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261031-zhenis-kaisar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:KAISAR | Premier liga Bjelorusija | K30 | ✈️ | Zhenis 🇰🇿
@@ -604,7 +1277,7 @@ DESCRIPTION:Premier liga Kazahstan\nStadion: Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261031-zhenis-kaisar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Zhenis 2-1 Kaisar
@@ -613,7 +1286,7 @@ LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20261107-ordabasy-kaisar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:KAISAR | Kup Kazahstan | Finale | ✈️ | Ordabasy 🇰🇿
@@ -622,7 +1295,7 @@ DESCRIPTION:Početak: 12:00 (Europe/Madrid) · Kup Kazahstan\nStadion: Turk
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20261107-ordabasy-kaisar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261107T110000Z
 DTEND:20261107T124500Z
 SUMMARY:Ordabasy 4-1 Kaisar

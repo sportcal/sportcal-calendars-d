@@ -7,8 +7,103 @@ X-WR-CALNAME:JJK Jyväskylä · Soome karikas
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:finnishcup-20170120-kups-jjk-jyvaskyla-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170120
+DTEND;VALUE=DATE:20170121
+SUMMARY:JJK JYVÄSKYLÄ | Soome karikas | Grupifaas - E-grupp | ✈️ | Ku
+ PS 🇫🇮
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  Kuopio-halli\, Kuopio
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170120-kups-jjk-jyvaskyla@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170120T160000Z
+DTEND:20170120T174500Z
+SUMMARY:KuPS 9-1 JJK Jyväskylä
+DESCRIPTION:Soome karikas
+LOCATION:Kuopio-halli\, Kuopio
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170128-fc-haka-jjk-jyvaskyla-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170128
+DTEND;VALUE=DATE:20170129
+SUMMARY:JJK JYVÄSKYLÄ | Soome karikas | Grupifaas - E-grupp | ✈️ | FC
+  Haka 🇫🇮
+DESCRIPTION:Mängu algus: 13:30 (Europe/Madrid) · Soome karikas\nStaadion:
+  Vkoski Sahara\, Valkeakoski
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170128-fc-haka-jjk-jyvaskyla@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170128T123000Z
+DTEND:20170128T141500Z
+SUMMARY:FC Haka 4-0 JJK Jyväskylä
+DESCRIPTION:Soome karikas
+LOCATION:Vkoski Sahara\, Valkeakoski
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170204-jjk-jyvaskyla-mp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170204
+DTEND;VALUE=DATE:20170205
+SUMMARY:JJK JYVÄSKYLÄ | Soome karikas | Grupifaas - E-grupp | 🏟️ | M
+ P 🇫🇮
+DESCRIPTION:Mängu algus: 12:30 (Europe/Madrid) · Soome karikas\nStaadion:
+  Vehkahalli\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170204-jjk-jyvaskyla-mp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170204T113000Z
+DTEND:20170204T131500Z
+SUMMARY:JJK Jyväskylä 4-2 MP
+DESCRIPTION:Soome karikas
+LOCATION:Vehkahalli\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170218-jjk-jyvaskyla-fc-ilves-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170218
+DTEND;VALUE=DATE:20170219
+SUMMARY:JJK JYVÄSKYLÄ | Soome karikas | Grupifaas - E-grupp | 🏟️ | F
+ C Ilves 🇫🇮
+DESCRIPTION:Mängu algus: 12:30 (Europe/Madrid) · Soome karikas\nStaadion:
+  Vehkahalli\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170218-jjk-jyvaskyla-fc-ilves@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170218T113000Z
+DTEND:20170218T131500Z
+SUMMARY:JJK Jyväskylä 0-1 FC Ilves
+DESCRIPTION:Soome karikas
+LOCATION:Vehkahalli\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170306-fc-lahti-jjk-jyvaskyla-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170306
+DTEND;VALUE=DATE:20170307
+SUMMARY:JJK JYVÄSKYLÄ | Soome karikas | Grupifaas - E-grupp | ✈️ | FC
+  Lahti 🇫🇮
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  Mukkula Halli TN\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170306-fc-lahti-jjk-jyvaskyla@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170306T160000Z
+DTEND:20170306T174500Z
+SUMMARY:FC Lahti 3-2 JJK Jyväskylä
+DESCRIPTION:Soome karikas
+LOCATION:Mukkula Halli TN\, Lahti
+END:VEVENT
+BEGIN:VEVENT
 UID:finnishcup-20260413-fc-vaajakoski-jjk-jyvaskyla-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260413
 DTEND;VALUE=DATE:20260414
 SUMMARY:JJK JYVÄSKYLÄ | Soome karikas | 3. ring - Grup 3 | ✈️ | FC Va
@@ -18,7 +113,7 @@ DESCRIPTION:Mängu algus: 17:30 (Europe/Madrid) · Soome karikas\nStaadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260413-fc-vaajakoski-jjk-jyvaskyla@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260413T153000Z
 DTEND:20260413T171500Z
 SUMMARY:FC Vaajakoski 0-1 JJK Jyväskylä
@@ -27,7 +122,7 @@ LOCATION:Viitaniemi TN\, Jyväskylä
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260428-pepo-jjk-jyvaskyla-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260428
 DTEND;VALUE=DATE:20260429
 SUMMARY:JJK JYVÄSKYLÄ | Soome karikas | 4. ring - Grup 3 | ✈️ | PEPO 
@@ -37,7 +132,7 @@ DESCRIPTION:Mängu algus: 17:30 (Europe/Madrid) · Soome karikas\nStaadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260428-pepo-jjk-jyvaskyla@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260428T153000Z
 DTEND:20260428T171500Z
 SUMMARY:PEPO 2-1 JJK Jyväskylä

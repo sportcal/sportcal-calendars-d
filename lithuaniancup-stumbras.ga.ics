@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stumbras · Corn an Liotuáin
+X-WR-CALDESC:Data from Wikipedia (lt.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:lithuaniancup-20170527-silute-stumbras-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170527
+DTEND;VALUE=DATE:20170528
+SUMMARY:STUMBRAS | Corn an Liotuáin | Babhta na 32 | ✈️ | Šilutė 
+ 🇱🇹
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn an Liotuáin\nS
+ taid: Šilutė Stadium\, Šilutė\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170527-silute-stumbras@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170527T140000Z
+DTEND:20170527T154500Z
+SUMMARY:Šilutė 0-1 Stumbras
+DESCRIPTION:Corn an Liotuáin
+LOCATION:Šilutė Stadium\, Šilutė\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170626-prelegentai-vet-stumbras-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170626
+DTEND;VALUE=DATE:20170627
+SUMMARY:STUMBRAS | Corn an Liotuáin | Babhta na 16 | ✈️ | Prelegentai 
+ (Vet) 🇱🇹
+DESCRIPTION:Tús an chluiche: 19:00 (Europe/Madrid) · Corn an Liotuáin\nS
+ taid: LFF Stadium\, Vilnius\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170626-prelegentai-vet-stumbras@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170626T170000Z
+DTEND:20170626T184500Z
+SUMMARY:Prelegentai (Vet) 0-8 Stumbras
+DESCRIPTION:Corn an Liotuáin
+LOCATION:LFF Stadium\, Vilnius\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170827-jonava-stumbras-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170827
+DTEND;VALUE=DATE:20170828
+SUMMARY:STUMBRAS | Corn an Liotuáin | Cluichí ceathrú ceannais | ✈️ 
+ | Jonava 🇱🇹
+DESCRIPTION:Tús an chluiche: 16:00 (Europe/Madrid) · Corn an Liotuáin\nS
+ taid: Central Stadium of Jonava\, Jonava\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170827-jonava-stumbras@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170827T140000Z
+DTEND:20170827T154500Z
+SUMMARY:Jonava 3-5 Stumbras
+DESCRIPTION:Corn an Liotuáin
+LOCATION:Central Stadium of Jonava\, Jonava\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170909-vilniaus-vytis-stumbras-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170909
+DTEND;VALUE=DATE:20170910
+SUMMARY:STUMBRAS | Corn an Liotuáin | Cluichí leathcheannais | ✈️ | V
+ ilniaus Vytis 🇱🇹
+DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Corn an Liotuáin\nS
+ taid: LFF Stadium\, Vilnius\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170909-vilniaus-vytis-stumbras@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170909T150000Z
+DTEND:20170909T164500Z
+SUMMARY:Vilniaus Vytis 1-1 Stumbras
+DESCRIPTION:Corn an Liotuáin\nStumbras won 4–2 on penalties.
+LOCATION:LFF Stadium\, Vilnius\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170924-zalgiris-stumbras-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170924
+DTEND;VALUE=DATE:20170925
+SUMMARY:STUMBRAS | Corn an Liotuáin | Cluiche ceannais | ✈️ | Žalgiri
+ s 🇱🇹
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Corn an Liotuáin\nS
+ taid: Aukštaitija Stadium\, Panevėžys
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170924-zalgiris-stumbras@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170924T130000Z
+DTEND:20170924T144500Z
+SUMMARY:Žalgiris 0-1 Stumbras
+DESCRIPTION:Corn an Liotuáin
+LOCATION:Aukštaitija Stadium\, Panevėžys
+END:VEVENT
+END:VCALENDAR

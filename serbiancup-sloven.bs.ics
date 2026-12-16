@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sloven · Kup Srbije
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:serbiancup-20250910-jedinstvo-1936-sloven-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250910
+DTEND;VALUE=DATE:20250911
+SUMMARY:SLOVEN | Kup Srbije | Preliminarno kolo | ✈️ | Jedinstvo 1936 
+ 🇷🇸
+DESCRIPTION:Početak: 15:30 (Europe/Madrid) · Kup Srbije\nStadion: Sportsk
+ i centar Jedinstvo 1936\, Kruševac
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20250910-jedinstvo-1936-sloven@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250910T133000Z
+DTEND:20250910T151500Z
+SUMMARY:Jedinstvo 1936 2-5 Sloven
+DESCRIPTION:Kup Srbije
+LOCATION:Sportski centar Jedinstvo 1936\, Kruševac
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20251119-sloven-red-star-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251119
+DTEND;VALUE=DATE:20251120
+SUMMARY:SLOVEN | Kup Srbije | Šesnaestina finala | 🏟️ | Red Star 🇷
+ 🇸
+DESCRIPTION:Početak: 13:00 (Europe/Madrid) · Kup Srbije\nStadion: Stadion
+  u Borkovačkoj dolini\, Ruma
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20251119-sloven-red-star@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251119T120000Z
+DTEND:20251119T134500Z
+SUMMARY:Sloven 0-2 Red Star
+DESCRIPTION:Kup Srbije
+LOCATION:Stadion u Borkovačkoj dolini\, Ruma
+END:VEVENT
+END:VCALENDAR

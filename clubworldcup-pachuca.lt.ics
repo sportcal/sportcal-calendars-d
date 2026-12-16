@@ -7,8 +7,104 @@ X-WR-CALNAME:Pachuca · Klubų pasaulio čempionatas
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:clubworldcup-20101210-tp-mazembe-pachuca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101210
+DTEND;VALUE=DATE:20101211
+SUMMARY:PACHUCA | Klubų pasaulio čempionatas | Ketvirtfinaliai | ✈️ |
+  TP Mazembe
+DESCRIPTION:Rungtynių pradžia: 17:00 (Europe/Madrid) · FIFA Klubų pasau
+ lio čempionatas\nStadionas: Mohammed Bin Zayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101210-tp-mazembe-pachuca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101210T160000Z
+DTEND:20101210T174500Z
+SUMMARY:TP Mazembe 1-0 Pachuca
+DESCRIPTION:FIFA Klubų pasaulio čempionatas
+LOCATION:Mohammed Bin Zayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101215-pachuca-al-wahda-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101215
+DTEND;VALUE=DATE:20101216
+SUMMARY:PACHUCA | Klubų pasaulio čempionatas | Match for fifth place | 
+ 🏟️ | Al-Wahda
+DESCRIPTION:Rungtynių pradžia: 15:00 (Europe/Madrid) · FIFA Klubų pasau
+ lio čempionatas\nStadionas: Zayed Sports City Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101215-pachuca-al-wahda@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101215T140000Z
+DTEND:20101215T154500Z
+SUMMARY:Pachuca 2-2 Al-Wahda
+DESCRIPTION:FIFA Klubų pasaulio čempionatas\nPachuca won 4–2 on penalti
+ es.
+LOCATION:Zayed Sports City Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20171209-pachuca-wydad-casablanca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171209
+DTEND;VALUE=DATE:20171210
+SUMMARY:PACHUCA | Klubų pasaulio čempionatas | Antrasis etapas | 🏟️ 
+ | Wydad Casablanca
+DESCRIPTION:Rungtynių pradžia: 14:00 (Europe/Madrid) · FIFA Klubų pasau
+ lio čempionatas\nStadionas: Zayed Sports City Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20171209-pachuca-wydad-casablanca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171209T130000Z
+DTEND:20171209T144500Z
+SUMMARY:Pachuca 1-0 Wydad Casablanca
+DESCRIPTION:FIFA Klubų pasaulio čempionatas
+LOCATION:Zayed Sports City Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20171212-gremio-pachuca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171212
+DTEND;VALUE=DATE:20171213
+SUMMARY:PACHUCA | Klubų pasaulio čempionatas | Pusfinaliai | ✈️ | Gr
+ êmio
+DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · FIFA Klubų pasau
+ lio čempionatas\nStadionas: Hazza bin Zayed Stadium\, Al Ain
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20171212-gremio-pachuca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171212T170000Z
+DTEND:20171212T184500Z
+SUMMARY:Grêmio 1-0 Pachuca
+DESCRIPTION:FIFA Klubų pasaulio čempionatas
+LOCATION:Hazza bin Zayed Stadium\, Al Ain
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20171216-al-jazira-pachuca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171216
+DTEND;VALUE=DATE:20171217
+SUMMARY:PACHUCA | Klubų pasaulio čempionatas | Match for third place | 
+ ✈️ | Al-Jazira
+DESCRIPTION:Rungtynių pradžia: 15:00 (Europe/Madrid) · FIFA Klubų pasau
+ lio čempionatas\nStadionas: Zayed Sports City Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20171216-al-jazira-pachuca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171216T140000Z
+DTEND:20171216T154500Z
+SUMMARY:Al-Jazira 1-4 Pachuca
+DESCRIPTION:FIFA Klubų pasaulio čempionatas
+LOCATION:Zayed Sports City Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
 UID:clubworldcup-20250619-pachuca-red-bull-salzburg-dia@sportcal
-DTSTAMP:20261211T112023Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250619
 DTEND;VALUE=DATE:20250620
 SUMMARY:PACHUCA | Klubų pasaulio čempionatas | H grupė | 🏟️ | Red B
@@ -18,7 +114,7 @@ DESCRIPTION:Rungtynių pradžia: 00:00 (Europe/Madrid) · FIFA Klubų pasau
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250619-pachuca-red-bull-salzburg@sportcal
-DTSTAMP:20261211T112023Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250618T220000Z
 DTEND:20250618T234500Z
 SUMMARY:Pachuca 1-2 Red Bull Salzburg
@@ -27,7 +123,7 @@ LOCATION:TQL Stadium\, Cincinnati
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250622-real-madrid-pachuca-dia@sportcal
-DTSTAMP:20261211T112023Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250622
 DTEND;VALUE=DATE:20250623
 SUMMARY:PACHUCA | Klubų pasaulio čempionatas | H grupė | ✈️ | Real M
@@ -37,7 +133,7 @@ DESCRIPTION:Rungtynių pradžia: 21:00 (Europe/Madrid) · FIFA Klubų pasau
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250622-real-madrid-pachuca@sportcal
-DTSTAMP:20261211T112023Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250622T190000Z
 DTEND:20250622T204500Z
 SUMMARY:Real Madrid 3-1 Pachuca
@@ -46,7 +142,7 @@ LOCATION:Bank of America Stadium\, Charlotte
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250627-al-hilal-pachuca-dia@sportcal
-DTSTAMP:20261211T112023Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250627
 DTEND;VALUE=DATE:20250628
 SUMMARY:PACHUCA | Klubų pasaulio čempionatas | H grupė | ✈️ | Al Hil
@@ -56,7 +152,7 @@ DESCRIPTION:Rungtynių pradžia: 03:00 (Europe/Madrid) · FIFA Klubų pasau
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250627-al-hilal-pachuca@sportcal
-DTSTAMP:20261211T112023Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250627T010000Z
 DTEND:20250627T024500Z
 SUMMARY:Al Hilal 2-0 Pachuca

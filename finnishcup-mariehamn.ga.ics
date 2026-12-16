@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mariehamn · Corn an Fhionlainn
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20230622-vifk-mariehamn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230622
+DTEND;VALUE=DATE:20230623
+SUMMARY:MARIEHAMN | Corn an Fhionlainn | Babhta 6 | ✈️ | VIFK 🇫🇮
+DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Corn an Fhionlainn\n
+ Staid: Lemonsoft Stadium\, Vassa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230622-vifk-mariehamn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230622T150000Z
+DTEND:20230622T164500Z
+SUMMARY:VIFK 0-1 Mariehamn
+DESCRIPTION:Corn an Fhionlainn
+LOCATION:Lemonsoft Stadium\, Vassa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230705-mariehamn-kups-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230705
+DTEND;VALUE=DATE:20230706
+SUMMARY:MARIEHAMN | Corn an Fhionlainn | Cluichí ceathrú ceannais | 🏟
+ ️ | KuPS 🇫🇮
+DESCRIPTION:Tús an chluiche: 17:00 (Europe/Madrid) · Corn an Fhionlainn\n
+ Staid: Wiklöf Holding Arena\, Mariehamn
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230705-mariehamn-kups@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230705T150000Z
+DTEND:20230705T164500Z
+SUMMARY:Mariehamn 1-1 KuPS
+DESCRIPTION:Corn an Fhionlainn\nMariehamn won 5–4 on penalties.
+LOCATION:Wiklöf Holding Arena\, Mariehamn
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230823-fc-honka-mariehamn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230823
+DTEND;VALUE=DATE:20230824
+SUMMARY:MARIEHAMN | Corn an Fhionlainn | Cluichí leathcheannais | ✈️ |
+  FC Honka 🇫🇮
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Corn an Fhionlainn\n
+ Staid: Tapiolan Urheilupuisto\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230823-fc-honka-mariehamn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230823T130000Z
+DTEND:20230823T144500Z
+SUMMARY:FC Honka 1-0 Mariehamn
+DESCRIPTION:Corn an Fhionlainn
+LOCATION:Tapiolan Urheilupuisto\, Espoo
+END:VEVENT
+END:VCALENDAR

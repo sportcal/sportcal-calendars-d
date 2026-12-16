@@ -1,0 +1,180 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ATS Buntentor · Sieviešu DFB kauss
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbf-20150823-ats-buntentor-holstein-kiel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:ATS BUNTENTOR | Sieviešu DFB kauss | Pirmā kārta | 🏟️ | Hol
+ stein Kiel 🇩🇪
+DESCRIPTION:Spēles sākums: 14:00 (Europe/Madrid) · Sieviešu DFB kauss\n
+ Stadions: BSA Kuhhirten\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20150823-ats-buntentor-holstein-kiel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150823T120000Z
+DTEND:20150823T134500Z
+SUMMARY:ATS Buntentor 2-6 Holstein Kiel
+DESCRIPTION:Sieviešu DFB kauss
+LOCATION:BSA Kuhhirten\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20200927-jahn-delmenhorst-ats-buntentor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200927
+DTEND;VALUE=DATE:20200928
+SUMMARY:ATS BUNTENTOR | Sieviešu DFB kauss | Pirmā kārta | ✈️ | Jahn
+  Delmenhorst 🇩🇪
+DESCRIPTION:Spēles sākums: 14:00 (Europe/Madrid) · Sieviešu DFB kauss\n
+ Stadions: Städtisches Stadion an der Düsternortstraße\, Delmenhorst
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20200927-jahn-delmenhorst-ats-buntentor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200927T120000Z
+DTEND:20200927T134500Z
+SUMMARY:Jahn Delmenhorst 8-1 ATS Buntentor
+DESCRIPTION:Sieviešu DFB kauss
+LOCATION:Städtisches Stadion an der Düsternortstraße\, Delmenhorst
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20210822-ats-buntentor-rb-leipzig-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210822
+DTEND;VALUE=DATE:20210823
+SUMMARY:ATS BUNTENTOR | Sieviešu DFB kauss | Pirmā kārta | 🏟️ | RB 
+ Leipzig 🇩🇪
+DESCRIPTION:Spēles sākums: 11:00 (Europe/Madrid) · Sieviešu DFB kauss\n
+ Stadions: BSA Kuhhirten\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20210822-ats-buntentor-rb-leipzig@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210822T090000Z
+DTEND:20210822T104500Z
+SUMMARY:ATS Buntentor 0-10 RB Leipzig
+DESCRIPTION:Sieviešu DFB kauss
+LOCATION:BSA Kuhhirten\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20220820-ats-buntentor-hamburger-sv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220820
+DTEND;VALUE=DATE:20220821
+SUMMARY:ATS BUNTENTOR | Sieviešu DFB kauss | Pirmā kārta | 🏟️ | Ham
+ burger SV 🇩🇪
+DESCRIPTION:Spēles sākums: 13:00 (Europe/Madrid) · Sieviešu DFB kauss\n
+ Stadions: BSA Kuhhirten\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20220820-ats-buntentor-hamburger-sv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220820T110000Z
+DTEND:20220820T124500Z
+SUMMARY:ATS Buntentor 3-3 Hamburger SV
+DESCRIPTION:Sieviešu DFB kauss\nATS Buntentor won 2–0 on penalties.
+LOCATION:BSA Kuhhirten\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20220911-ats-buntentor-sgs-essen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220911
+DTEND;VALUE=DATE:20220912
+SUMMARY:ATS BUNTENTOR | Sieviešu DFB kauss | Otrā kārta | 🏟️ | SGS 
+ Essen 🇩🇪
+DESCRIPTION:Spēles sākums: 13:00 (Europe/Madrid) · Sieviešu DFB kauss\n
+ Stadions: BSA Kuhhirten\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20220911-ats-buntentor-sgs-essen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220911T110000Z
+DTEND:20220911T124500Z
+SUMMARY:ATS Buntentor 1-6 SGS Essen
+DESCRIPTION:Sieviešu DFB kauss
+LOCATION:BSA Kuhhirten\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20230813-ats-buntentor-hamburger-sv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230813
+DTEND;VALUE=DATE:20230814
+SUMMARY:ATS BUNTENTOR | Sieviešu DFB kauss | Pirmā kārta | 🏟️ | Ham
+ burger SV 🇩🇪
+DESCRIPTION:Spēles sākums: 13:00 (Europe/Madrid) · Sieviešu DFB kauss\n
+ Stadions: BSA Kuhhirten\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20230813-ats-buntentor-hamburger-sv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230813T110000Z
+DTEND:20230813T124500Z
+SUMMARY:ATS Buntentor 1-4 Hamburger SV
+DESCRIPTION:Sieviešu DFB kauss
+LOCATION:BSA Kuhhirten\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20240817-hertha-bsc-ats-buntentor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240817
+DTEND;VALUE=DATE:20240818
+SUMMARY:ATS BUNTENTOR | Sieviešu DFB kauss | Pirmā kārta | ✈️ | Hert
+ ha BSC 🇩🇪
+DESCRIPTION:Spēles sākums: 14:00 (Europe/Madrid) · Sieviešu DFB kauss\n
+ Stadions: Stadion auf dem Wurfplatz\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20240817-hertha-bsc-ats-buntentor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240817T120000Z
+DTEND:20240817T134500Z
+SUMMARY:Hertha BSC 5-0 ATS Buntentor
+DESCRIPTION:Sieviešu DFB kauss
+LOCATION:Stadion auf dem Wurfplatz\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20250817-fsv-babelsberg-74-ats-buntentor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250817
+DTEND;VALUE=DATE:20250818
+SUMMARY:ATS BUNTENTOR | Sieviešu DFB kauss | Izslēgšanas spēles | ✈
+ ️ | FSV Babelsberg 74 🇩🇪
+DESCRIPTION:Spēles sākums: 14:00 (Europe/Madrid) · Sieviešu DFB kauss\n
+ Stadions: Sportanlage Am Stern\, Potsdam
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20250817-fsv-babelsberg-74-ats-buntentor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250817T120000Z
+DTEND:20250817T134500Z
+SUMMARY:FSV Babelsberg 74 1-1 ATS Buntentor
+DESCRIPTION:Sieviešu DFB kauss\nATS Buntentor won 4–1 on penalties.
+LOCATION:Sportanlage Am Stern\, Potsdam
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20250927-ats-buntentor-vfl-wolfsburg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250927
+DTEND;VALUE=DATE:20250928
+SUMMARY:ATS BUNTENTOR | Sieviešu DFB kauss | Pirmā kārta | 🏟️ | VfL
+  Wolfsburg 🇩🇪
+DESCRIPTION:Spēles sākums: 13:00 (Europe/Madrid) · Sieviešu DFB kauss\n
+ Stadions: SPA Stadtwerder\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20250927-ats-buntentor-vfl-wolfsburg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250927T110000Z
+DTEND:20250927T124500Z
+SUMMARY:ATS Buntentor 0-11 VfL Wolfsburg
+DESCRIPTION:Sieviešu DFB kauss
+LOCATION:SPA Stadtwerder\, Bremen
+END:VEVENT
+END:VCALENDAR

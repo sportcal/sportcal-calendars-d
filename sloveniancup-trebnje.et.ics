@@ -7,8 +7,95 @@ X-WR-CALNAME:Trebnje · Sloveenia karikas
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:sloveniancup-20220914-trebnje-zagorje-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220914
+DTEND;VALUE=DATE:20220915
+SUMMARY:TREBNJE | Sloveenia karikas | MNZ Ljubljana | 🏟️ | Zagorje 
+ 🇸🇮
+DESCRIPTION:Mängu algus: 16:30 (Europe/Madrid) · Sloveenia karikas\nStaad
+ ion: Cviblje Stadium\, Trebnje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220914-trebnje-zagorje@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220914T143000Z
+DTEND:20220914T161500Z
+SUMMARY:Trebnje 2-3 Zagorje
+DESCRIPTION:Sloveenia karikas
+LOCATION:Cviblje Stadium\, Trebnje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231004-trebnje-kresnice-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231004
+DTEND;VALUE=DATE:20231005
+SUMMARY:TREBNJE | Sloveenia karikas | Esimene ring | 🏟️ | Kresnice 
+ 🇸🇮
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231004-trebnje-kresnice@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231004
+DTEND;VALUE=DATE:20231005
+SUMMARY:Trebnje 2-2 Kresnice
+DESCRIPTION:Sloveenia karikas\nTrebnje won 5–4 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231031-trebnje-ib-1975-ljubljana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231031
+DTEND;VALUE=DATE:20231101
+SUMMARY:TREBNJE | Sloveenia karikas | Teine ring | 🏟️ | IB 1975 Ljublj
+ ana 🇸🇮
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231031-trebnje-ib-1975-ljubljana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231031
+DTEND;VALUE=DATE:20231101
+SUMMARY:Trebnje 1-1 IB 1975 Ljubljana
+DESCRIPTION:Sloveenia karikas\nIB 1975 Ljubljana won 4–2 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240821-trebnje-viktorija-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240821
+DTEND;VALUE=DATE:20240822
+SUMMARY:TREBNJE | Sloveenia karikas | Eelring | 🏟️ | Viktorija 🇸
+ 🇮
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240821-trebnje-viktorija@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240821
+DTEND;VALUE=DATE:20240822
+SUMMARY:Trebnje 5-1 Viktorija
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250819-trebnje-slovan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250819
+DTEND;VALUE=DATE:20250820
+SUMMARY:TREBNJE | Sloveenia karikas | MNZ Ljubljana | 🏟️ | Slovan 🇸
+ 🇮
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250819-trebnje-slovan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250819
+DTEND;VALUE=DATE:20250820
+SUMMARY:Trebnje 0-2 Slovan
+DESCRIPTION:Sloveenia karikas
+END:VEVENT
+BEGIN:VEVENT
 UID:sloveniancup-20260826-trebnje-svoboda-ljubljana-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:TREBNJE | Sloveenia karikas | Esimene ring | 🏟️ | Svoboda Ljub
@@ -18,7 +105,7 @@ DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Sloveenia karikas\nStaad
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20260826-trebnje-svoboda-ljubljana@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260826T150000Z
 DTEND:20260826T164500Z
 SUMMARY:Trebnje 1-2 Svoboda Ljubljana

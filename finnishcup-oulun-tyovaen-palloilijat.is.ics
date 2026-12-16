@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oulun Työväen Palloilijat · Bikar Finnland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20230429-oulun-tyovaen-palloilijat-gamlakarleby-bollklubb-di
+ a@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230429
+DTEND;VALUE=DATE:20230430
+SUMMARY:OULUN TYÖVÄEN PALLOILIJAT | Bikar Finnland | 3. umferð - Grup 4 
+ | 🏟️ | Gamlakarleby Bollklubb 🇫🇮
+DESCRIPTION:Bikar Finnland\nLeikvangur: Heinäpää tekonurmi\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230429-oulun-tyovaen-palloilijat-gamlakarleby-bollklubb@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230429
+DTEND;VALUE=DATE:20230430
+SUMMARY:Oulun Työväen Palloilijat 3-3 Gamlakarleby Bollklubb
+DESCRIPTION:Bikar Finnland\nOulun Työväen Palloilijat won 5–4 on penalt
+ ies.
+LOCATION:Heinäpää tekonurmi\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230517-oulun-luistinseura-oulun-tyovaen-palloilijat-dia@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230517
+DTEND;VALUE=DATE:20230518
+SUMMARY:OULUN TYÖVÄEN PALLOILIJAT | Bikar Finnland | 4. umferð - Grup 4 
+ | ✈️ | Oulun Luistinseura 🇫🇮
+DESCRIPTION:Bikar Finnland\nLeikvangur: Heinäpää\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230517-oulun-luistinseura-oulun-tyovaen-palloilijat@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230517
+DTEND;VALUE=DATE:20230518
+SUMMARY:Oulun Luistinseura 2-2 Oulun Työväen Palloilijat
+DESCRIPTION:Bikar Finnland\nOulun Työväen Palloilijat won 5–4 on penalt
+ ies.
+LOCATION:Heinäpää\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230530-vaasan-palloseura-oulun-tyovaen-palloilijat-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230530
+DTEND;VALUE=DATE:20230531
+SUMMARY:OULUN TYÖVÄEN PALLOILIJAT | Bikar Finnland | 5. umferð | ✈️ 
+ | Vaasan Palloseura 🇫🇮
+DESCRIPTION:Bikar Finnland\nLeikvangur: Lemonsoft Stadion\, Vaasa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230530-vaasan-palloseura-oulun-tyovaen-palloilijat@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230530
+DTEND;VALUE=DATE:20230531
+SUMMARY:Vaasan Palloseura 3-1 Oulun Työväen Palloilijat
+DESCRIPTION:Bikar Finnland
+LOCATION:Lemonsoft Stadion\, Vaasa
+END:VEVENT
+END:VCALENDAR

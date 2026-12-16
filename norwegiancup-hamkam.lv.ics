@@ -7,8 +7,749 @@ X-WR-CALNAME:HamKam · Norvēģijas kauss
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:norwegiancup-20120501-faaberg-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120501
+DTEND;VALUE=DATE:20120502
+SUMMARY:HAMKAM | Norvēģijas kauss | Pirmā kārta | ✈️ | Faaberg 🇳
+ 🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Stampesletta\, Fåberg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120501-faaberg-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120501T160000Z
+DTEND:20120501T174500Z
+SUMMARY:Faaberg 3-5 HamKam
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Stampesletta\, Fåberg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120509-hamkam-valdres-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120509
+DTEND;VALUE=DATE:20120510
+SUMMARY:HAMKAM | Norvēģijas kauss | Otrā kārta | 🏟️ | Valdres 🇳
+ 🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Briskeby Gressbane\, Hamar
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120509-hamkam-valdres@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120509T160000Z
+DTEND:20120509T174500Z
+SUMMARY:HamKam 5-1 Valdres
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Briskeby Gressbane\, Hamar
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120620-molde-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120620
+DTEND;VALUE=DATE:20120621
+SUMMARY:HAMKAM | Norvēģijas kauss | Trešā kārta | ✈️ | Molde 🇳
+ 🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120620-molde-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120620T160000Z
+DTEND:20120620T174500Z
+SUMMARY:Molde 3-2 HamKam
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-hauerseter-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:HAMKAM | Norvēģijas kauss | Pirmā kārta | ✈️ | Hauerseter 
+ 🇳🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: UKI Arena\, Jessheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-hauerseter-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130417T160000Z
+DTEND:20130417T174500Z
+SUMMARY:Hauerseter 0-6 HamKam
+DESCRIPTION:Norvēģijas kauss
+LOCATION:UKI Arena\, Jessheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130501-hamkam-kfum-oslo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130501
+DTEND;VALUE=DATE:20130502
+SUMMARY:HAMKAM | Norvēģijas kauss | Otrā kārta | 🏟️ | KFUM Oslo 
+ 🇳🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Briskeby gressbane\, Hamar
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130501-hamkam-kfum-oslo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130501T160000Z
+DTEND:20130501T174500Z
+SUMMARY:HamKam 3-1 KFUM Oslo
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Briskeby gressbane\, Hamar
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130530-kongsvinger-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130530
+DTEND;VALUE=DATE:20130531
+SUMMARY:HAMKAM | Norvēģijas kauss | Trešā kārta | ✈️ | Kongsvinger
+  🇳🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Gjemselund Stadion\, Kongsvinger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130530-kongsvinger-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130530T160000Z
+DTEND:20130530T174500Z
+SUMMARY:Kongsvinger 0-1 HamKam
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Gjemselund Stadion\, Kongsvinger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130619-mj-ndalen-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130619
+DTEND;VALUE=DATE:20130620
+SUMMARY:HAMKAM | Norvēģijas kauss | Ceturtā kārta | ✈️ | Mjøndalen
+  🇳🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Mjøndalen Stadion\, Mjøndalen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130619-mj-ndalen-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130619T160000Z
+DTEND:20130619T174500Z
+SUMMARY:Mjøndalen 3-2 HamKam
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Mjøndalen Stadion\, Mjøndalen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-ottestad-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140424
+DTEND;VALUE=DATE:20140425
+SUMMARY:HAMKAM | Norvēģijas kauss | Pirmā kārta | ✈️ | Ottestad 
+ 🇳🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Ottestad Idrettspark\, Ottestad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-ottestad-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140424T160000Z
+DTEND:20140424T174500Z
+SUMMARY:Ottestad 2-4 HamKam
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Ottestad Idrettspark\, Ottestad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140507-nybergsund-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140507
+DTEND;VALUE=DATE:20140508
+SUMMARY:HAMKAM | Norvēģijas kauss | Otrā kārta | ✈️ | Nybergsund 
+ 🇳🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Nybergsund Stadion\, Nybergsund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140507-nybergsund-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140507T160000Z
+DTEND:20140507T174500Z
+SUMMARY:Nybergsund 0-0 HamKam
+DESCRIPTION:Norvēģijas kauss\nHamKam won 4–3 on penalties.
+LOCATION:Nybergsund Stadion\, Nybergsund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140605-hamkam-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140605
+DTEND;VALUE=DATE:20140606
+SUMMARY:HAMKAM | Norvēģijas kauss | Trešā kārta | 🏟️ | Haugesund 
+ 🇳🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Briskeby Arena\, Hamar
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140605-hamkam-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140605T160000Z
+DTEND:20140605T174500Z
+SUMMARY:HamKam 0-1 Haugesund
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Briskeby Arena\, Hamar
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-hamkam-l-renskog-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150422
+DTEND;VALUE=DATE:20150423
+SUMMARY:HAMKAM | Norvēģijas kauss | Pirmā kārta | 🏟️ | Lørenskog 
+ 🇳🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Briskeby Arena\, Hamar
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-hamkam-l-renskog@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150422T160000Z
+DTEND:20150422T174500Z
+SUMMARY:HamKam 2-1 Lørenskog
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Briskeby Arena\, Hamar
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150506-hamkam-sogndal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150506
+DTEND;VALUE=DATE:20150507
+SUMMARY:HAMKAM | Norvēģijas kauss | Otrā kārta | 🏟️ | Sogndal 🇳
+ 🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Briskeby Arena\, Hamar
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150506-hamkam-sogndal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150506T160000Z
+DTEND:20150506T174500Z
+SUMMARY:HamKam 0-2 Sogndal
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Briskeby Arena\, Hamar
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-eidsvold-turn-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160413
+DTEND;VALUE=DATE:20160414
+SUMMARY:HAMKAM | Norvēģijas kauss | Pirmā kārta | ✈️ | Eidsvold Tur
+ n 🇳🇴
+DESCRIPTION:Spēles sākums: 19:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Myhrer stadion\, Eidsvoll
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-eidsvold-turn-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160413T170000Z
+DTEND:20160413T184500Z
+SUMMARY:Eidsvold Turn 0-0 HamKam
+DESCRIPTION:Norvēģijas kauss\nEidsvold Turn won 3–2 on penalties.
+LOCATION:Myhrer stadion\, Eidsvoll
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-hamkam-nybergsund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170426
+DTEND;VALUE=DATE:20170427
+SUMMARY:HAMKAM | Norvēģijas kauss | Pirmā kārta | 🏟️ | Nybergsund 
+ 🇳🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Briskeby Arena\, Hamar
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-hamkam-nybergsund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170426T160000Z
+DTEND:20170426T174500Z
+SUMMARY:HamKam 2-2 Nybergsund
+DESCRIPTION:Norvēģijas kauss\nNybergsund won 5–4 on penalties.
+LOCATION:Briskeby Arena\, Hamar
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-tynset-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:HAMKAM | Norvēģijas kauss | Pirmā kārta | ✈️ | Tynset 🇳
+ 🇴
+DESCRIPTION:Spēles sākums: 19:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Nytrømoen\, Tynset
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-tynset-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T170000Z
+DTEND:20180418T184500Z
+SUMMARY:Tynset 0-3 HamKam
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Nytrømoen\, Tynset
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180502-hamkam-h-nefoss-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180502
+DTEND;VALUE=DATE:20180503
+SUMMARY:HAMKAM | Norvēģijas kauss | Otrā kārta | 🏟️ | Hønefoss 
+ 🇳🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Briskeby Arena\, Hamar
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180502-hamkam-h-nefoss@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180502T160000Z
+DTEND:20180502T174500Z
+SUMMARY:HamKam 4-0 Hønefoss
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Briskeby Arena\, Hamar
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180510-hamkam-sarpsborg-08-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180510
+DTEND;VALUE=DATE:20180511
+SUMMARY:HAMKAM | Norvēģijas kauss | Trešā kārta | 🏟️ | Sarpsborg 
+ 08 🇳🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Briskeby Arena\, Hamar
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180510-hamkam-sarpsborg-08@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180510T160000Z
+DTEND:20180510T174500Z
+SUMMARY:HamKam 1-0 Sarpsborg 08
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Briskeby Arena\, Hamar
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180613-start-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180613
+DTEND;VALUE=DATE:20180614
+SUMMARY:HAMKAM | Norvēģijas kauss | Ceturtā kārta | ✈️ | Start 🇳
+ 🇴
+DESCRIPTION:Spēles sākums: 18:30 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Sør Arena\, Kristiansand
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180613-start-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180613T163000Z
+DTEND:20180613T181500Z
+SUMMARY:Start 1-1 HamKam
+DESCRIPTION:Norvēģijas kauss\nStart won 5–3 on penalties.
+LOCATION:Sør Arena\, Kristiansand
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-ottestad-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190501
+DTEND;VALUE=DATE:20190502
+SUMMARY:HAMKAM | Norvēģijas kauss | Pirmā kārta | ✈️ | Ottestad 
+ 🇳🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Ottestad Idrettspark\, Ottestad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-ottestad-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190501T160000Z
+DTEND:20190501T174500Z
+SUMMARY:Ottestad 0-1 HamKam
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Ottestad Idrettspark\, Ottestad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190522-grorud-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190522
+DTEND;VALUE=DATE:20190523
+SUMMARY:HAMKAM | Norvēģijas kauss | Otrā kārta | ✈️ | Grorud 🇳
+ 🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Grorud Matchbane\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190522-grorud-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190522T160000Z
+DTEND:20190522T174500Z
+SUMMARY:Grorud 1-0 HamKam
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Grorud Matchbane\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-brumunddal-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210725
+DTEND;VALUE=DATE:20210726
+SUMMARY:HAMKAM | Norvēģijas kauss | Pirmā kārta | ✈️ | Brumunddal 
+ 🇳🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Sveum Idrettspark\, Brumunddal
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-brumunddal-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210725T160000Z
+DTEND:20210725T174500Z
+SUMMARY:Brumunddal 1-2 HamKam
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Sveum Idrettspark\, Brumunddal
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210731-gj-vik-lyn-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210731
+DTEND;VALUE=DATE:20210801
+SUMMARY:HAMKAM | Norvēģijas kauss | Otrā kārta | ✈️ | Gjøvik-Lyn 
+ 🇳🇴
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Gjøvik Stadion\, Gjøvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210731-gj-vik-lyn-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210731T140000Z
+DTEND:20210731T154500Z
+SUMMARY:Gjøvik-Lyn 0-3 HamKam
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Gjøvik Stadion\, Gjøvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210922-hamkam-raufoss-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210922
+DTEND;VALUE=DATE:20210923
+SUMMARY:HAMKAM | Norvēģijas kauss | Trešā kārta | 🏟️ | Raufoss 
+ 🇳🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Briskeby Arena\, Hamar
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210922-hamkam-raufoss@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210922T160000Z
+DTEND:20210922T174500Z
+SUMMARY:HamKam 1-2 Raufoss
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Briskeby Arena\, Hamar
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220519-furnes-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220519
+DTEND;VALUE=DATE:20220520
+SUMMARY:HAMKAM | Norvēģijas kauss | Pirmā kārta | ✈️ | Furnes 🇳
+ 🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Gaalaasbana\, Ringsaker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220519-furnes-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220519T160000Z
+DTEND:20220519T174500Z
+SUMMARY:Furnes 0-7 HamKam
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Gaalaasbana\, Ringsaker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220622-elverum-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220622
+DTEND;VALUE=DATE:20220623
+SUMMARY:HAMKAM | Norvēģijas kauss | Otrā kārta | ✈️ | Elverum 🇳
+ 🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Elverum Stadion\, Elverum
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220622-elverum-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220622T160000Z
+DTEND:20220622T174500Z
+SUMMARY:Elverum 1-3 HamKam
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Elverum Stadion\, Elverum
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220817-hamkam-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220817
+DTEND;VALUE=DATE:20220818
+SUMMARY:HAMKAM | Norvēģijas kauss | Trešā kārta | 🏟️ | Tromsø 
+ 🇳🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Briskeby Arena\, Hamar
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220817-hamkam-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220817T160000Z
+DTEND:20220817T174500Z
+SUMMARY:HamKam 0-0 Tromsø
+DESCRIPTION:Norvēģijas kauss\nTromsø won 6–5 on penalties.
+LOCATION:Briskeby Arena\, Hamar
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-nybergsund-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230524
+DTEND;VALUE=DATE:20230525
+SUMMARY:HAMKAM | Norvēģijas kauss | Pirmā kārta | ✈️ | Nybergsund 
+ 🇳🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Nybergsund Stadion\, Nybergsund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-nybergsund-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230524T160000Z
+DTEND:20230524T174500Z
+SUMMARY:Nybergsund 0-5 HamKam
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Nybergsund Stadion\, Nybergsund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-mj-lner-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230601
+DTEND;VALUE=DATE:20230602
+SUMMARY:HAMKAM | Norvēģijas kauss | Otrā kārta | ✈️ | Mjølner 🇳
+ 🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Narvik kunstgress\, Narvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-mj-lner-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230601T160000Z
+DTEND:20230601T174500Z
+SUMMARY:Mjølner 0-8 HamKam
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Narvik kunstgress\, Narvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230607-b-rum-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230607
+DTEND;VALUE=DATE:20230608
+SUMMARY:HAMKAM | Norvēģijas kauss | Trešā kārta | ✈️ | Bærum 🇳
+ 🇴
+DESCRIPTION:Spēles sākums: 19:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: AJ Arena\, Sandvika
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230607-b-rum-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230607T170000Z
+DTEND:20230607T184500Z
+SUMMARY:Bærum 1-3 HamKam
+DESCRIPTION:Norvēģijas kauss
+LOCATION:AJ Arena\, Sandvika
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230628-gj-vik-lyn-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230628
+DTEND;VALUE=DATE:20230629
+SUMMARY:HAMKAM | Norvēģijas kauss | Ceturtā kārta | ✈️ | Gjøvik-Ly
+ n 🇳🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Gjøvik Stadion\, Gjøvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230628-gj-vik-lyn-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230628T160000Z
+DTEND:20230628T174500Z
+SUMMARY:Gjøvik-Lyn 0-5 HamKam
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Gjøvik Stadion\, Gjøvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230713-hamkam-bod-glimt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230713
+DTEND;VALUE=DATE:20230714
+SUMMARY:HAMKAM | Norvēģijas kauss | Ceturtdaļfināli | 🏟️ | Bodø/G
+ limt 🇳🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Briskeby Stadion\, Hamar
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230713-hamkam-bod-glimt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230713T160000Z
+DTEND:20230713T174500Z
+SUMMARY:HamKam 0-2 Bodø/Glimt
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Briskeby Stadion\, Hamar
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-ridabu-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240410
+DTEND;VALUE=DATE:20240411
+SUMMARY:HAMKAM | Norvēģijas kauss | Pirmā kārta | ✈️ | Ridabu 🇳
+ 🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Black River Park kunstgress\, Ridabu
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-ridabu-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240410T160000Z
+DTEND:20240410T174500Z
+SUMMARY:Ridabu 0-5 HamKam
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Black River Park kunstgress\, Ridabu
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240424-elverum-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240424
+DTEND;VALUE=DATE:20240425
+SUMMARY:HAMKAM | Norvēģijas kauss | Otrā kārta | ✈️ | Elverum 🇳
+ 🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Elverum Stadion\, Elverum
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240424-elverum-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240424T160000Z
+DTEND:20240424T174500Z
+SUMMARY:Elverum 2-4 HamKam
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Elverum Stadion\, Elverum
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240501-egersund-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240501
+DTEND;VALUE=DATE:20240502
+SUMMARY:HAMKAM | Norvēģijas kauss | Trešā kārta | ✈️ | Egersund 
+ 🇳🇴
+DESCRIPTION:Spēles sākums: 14:30 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Idrettsparken\, Egersund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240501-egersund-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240501T123000Z
+DTEND:20240501T141500Z
+SUMMARY:Egersund 1-3 HamKam
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Idrettsparken\, Egersund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240508-valerenga-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240508
+DTEND;VALUE=DATE:20240509
+SUMMARY:HAMKAM | Norvēģijas kauss | Ceturtā kārta | ✈️ | Vålerenga
+  🇳🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Intility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240508-valerenga-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240508T160000Z
+DTEND:20240508T174500Z
+SUMMARY:Vålerenga 2-2 HamKam
+DESCRIPTION:Norvēģijas kauss\nVålerenga won 4–3 on penalties.
+LOCATION:Intility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250412-lillehammer-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250412
+DTEND;VALUE=DATE:20250413
+SUMMARY:HAMKAM | Norvēģijas kauss | Pirmā kārta | ✈️ | Lillehammer 
+ 🇳🇴
+DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Stampesletta\, Lillehammer
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250412-lillehammer-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250412T130000Z
+DTEND:20250412T144500Z
+SUMMARY:Lillehammer 0-2 HamKam
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Stampesletta\, Lillehammer
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250424-l-renskog-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250424
+DTEND;VALUE=DATE:20250425
+SUMMARY:HAMKAM | Norvēģijas kauss | Otrā kārta | ✈️ | Lørenskog 
+ 🇳🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: LSK-Hallen\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250424-l-renskog-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250424T160000Z
+DTEND:20250424T174500Z
+SUMMARY:Lørenskog 0-1 HamKam
+DESCRIPTION:Norvēģijas kauss
+LOCATION:LSK-Hallen\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250507-lyn-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250507
+DTEND;VALUE=DATE:20250508
+SUMMARY:HAMKAM | Norvēģijas kauss | Trešā kārta | ✈️ | Lyn 🇳
+ 🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Bislett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250507-lyn-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250507T160000Z
+DTEND:20250507T174500Z
+SUMMARY:Lyn 0-2 HamKam
+DESCRIPTION:Norvēģijas kauss
+LOCATION:Bislett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250520-aalesund-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250520
+DTEND;VALUE=DATE:20250521
+SUMMARY:HAMKAM | Norvēģijas kauss | Ceturtā kārta | ✈️ | Aalesund 
+ 🇳🇴
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
+ tadions: Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250520-aalesund-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250520T160000Z
+DTEND:20250520T174500Z
+SUMMARY:Aalesund 2-2 HamKam
+DESCRIPTION:Norvēģijas kauss\nAalesund won 6–5 on penalties.
+LOCATION:Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
 UID:norwegiancup-20260823-trysil-hamkam-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:HAMKAM | Norvēģijas kauss | Pirmā kārta | ✈️ | Trysil 🇳
@@ -18,7 +759,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Norvēģijas kauss\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260823-trysil-hamkam@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260823T130000Z
 DTEND:20260823T144500Z
 SUMMARY:Trysil 0-5 HamKam
@@ -27,7 +768,7 @@ LOCATION:Trysil idrettsplass\, Innbygda
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260916-kjelsas-hamkam-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:HAMKAM | Norvēģijas kauss | Otrā kārta | ✈️ | Kjelsås 🇳
@@ -37,7 +778,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260916-kjelsas-hamkam@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260916T160000Z
 DTEND:20260916T174500Z
 SUMMARY:Kjelsås 0-2 HamKam
@@ -46,7 +787,7 @@ LOCATION:Grefsen Stadion\, Oslo
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261028-rosenborg-hamkam-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:HAMKAM | Norvēģijas kauss | Trešā kārta | ✈️ | Rosenborg 
@@ -56,7 +797,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Norvēģijas kauss\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261028-rosenborg-hamkam@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T170000Z
 DTEND:20261028T184500Z
 SUMMARY:Rosenborg 1-2 HamKam
@@ -65,7 +806,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20270307-hamkam-aalesund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:HAMKAM | Norvēģijas kauss | Ceturtā kārta | 🏟️ | Aalesund 
@@ -74,7 +815,7 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Norvēģijas kauss
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20270307-hamkam-aalesund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:HamKam - Aalesund · TBD

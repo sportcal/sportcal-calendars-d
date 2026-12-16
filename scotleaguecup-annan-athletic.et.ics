@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Annan Athletic · Liigakarikas
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scotleaguecup-20110730-annan-athletic-dunfermline-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110730
+DTEND;VALUE=DATE:20110731
+SUMMARY:ANNAN | Liigakarikas | Esimene ring | 🏟️ | Dunfermline Athleti
+ c 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Šotimaa liigakarikas\nS
+ taadion: Galabank
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110730-annan-athletic-dunfermline-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110730T140000Z
+DTEND:20110730T154500Z
+SUMMARY:Annan Athletic 1-2 Dunfermline Athletic
+DESCRIPTION:Šotimaa liigakarikas
+LOCATION:Galabank
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120804-hamilton-academical-annan-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120804
+DTEND;VALUE=DATE:20120805
+SUMMARY:ANNAN | Liigakarikas | Esimene ring | ✈️ | Hamilton Academical 
+ 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Šotimaa liigakarikas\nS
+ taadion: New Douglas Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120804-hamilton-academical-annan-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120804T140000Z
+DTEND:20120804T154500Z
+SUMMARY:Hamilton Academical 2-0 Annan Athletic
+DESCRIPTION:Šotimaa liigakarikas
+LOCATION:New Douglas Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130803-queen-of-the-south-annan-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130803
+DTEND;VALUE=DATE:20130804
+SUMMARY:ANNAN | Liigakarikas | Esimene ring | ✈️ | Queen of the South 
+ 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Šotimaa liigakarikas\nS
+ taadion: Palmerston Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130803-queen-of-the-south-annan-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130803T140000Z
+DTEND:20130803T154500Z
+SUMMARY:Queen of the South 3-0 Annan Athletic
+DESCRIPTION:Šotimaa liigakarikas
+LOCATION:Palmerston Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140802-dunfermline-athletic-annan-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140802
+DTEND;VALUE=DATE:20140803
+SUMMARY:ANNAN | Liigakarikas | Esimene ring | ✈️ | Dunfermline Athletic
+  🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Šotimaa liigakarikas\nS
+ taadion: East End Park\, Dunfermline
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140802-dunfermline-athletic-annan-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140802T140000Z
+DTEND:20140802T154500Z
+SUMMARY:Dunfermline Athletic 5-1 Annan Athletic
+DESCRIPTION:Šotimaa liigakarikas
+LOCATION:East End Park\, Dunfermline
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150801-annan-athletic-queen-of-the-south-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150801
+DTEND;VALUE=DATE:20150802
+SUMMARY:ANNAN | Liigakarikas | Esimene ring | 🏟️ | Queen of the South 
+ 🇬🇧
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Šotimaa liigakarikas\nS
+ taadion: Galabank\, Annan
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150801-annan-athletic-queen-of-the-south@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150801T140000Z
+DTEND:20150801T154500Z
+SUMMARY:Annan Athletic 3-4 Queen of the South
+DESCRIPTION:Šotimaa liigakarikas
+LOCATION:Galabank\, Annan
+END:VEVENT
+END:VCALENDAR

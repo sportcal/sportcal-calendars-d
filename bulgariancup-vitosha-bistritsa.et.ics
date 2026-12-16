@@ -1,0 +1,336 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vitosha Bistritsa · Bulgaaria karikas
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bulgariancup-20130918-bansko-vitosha-bistritsa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130918
+DTEND;VALUE=DATE:20130919
+SUMMARY:VITOSHA BISTRITSA | Bulgaaria karikas | First legs | ✈️ | Bansk
+ o 🇧🇬
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Bulgaaria karikas\nStaad
+ ion: St. Peter\, Bansko
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20130918-bansko-vitosha-bistritsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130918T140000Z
+DTEND:20130918T154500Z
+SUMMARY:Bansko 1-1 Vitosha Bistritsa
+DESCRIPTION:Bulgaaria karikas
+LOCATION:St. Peter\, Bansko
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20131013-vitosha-bistritsa-bansko-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131013
+DTEND;VALUE=DATE:20131014
+SUMMARY:VITOSHA BISTRITSA | Bulgaaria karikas | Second legs | 🏟️ | Ban
+ sko 🇧🇬
+DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Bulgaaria karikas\nStaad
+ ion: Lokomotiv\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20131013-vitosha-bistritsa-bansko@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131013T120000Z
+DTEND:20131013T134500Z
+SUMMARY:Vitosha Bistritsa 2-0 Bansko
+DESCRIPTION:Bulgaaria karikas
+LOCATION:Lokomotiv\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20131107-lokomotiv-plovdiv-vitosha-bistritsa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131107
+DTEND;VALUE=DATE:20131108
+SUMMARY:VITOSHA BISTRITSA | Bulgaaria karikas | First legs | ✈️ | Lokom
+ otiv Plovdiv 🇧🇬
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Bulgaaria karikas\nStaad
+ ion: Lokomotiv\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20131107-lokomotiv-plovdiv-vitosha-bistritsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131107T140000Z
+DTEND:20131107T154500Z
+SUMMARY:Lokomotiv Plovdiv 5-0 Vitosha Bistritsa
+DESCRIPTION:Bulgaaria karikas
+LOCATION:Lokomotiv\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20131116-vitosha-bistritsa-lokomotiv-plovdiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131116
+DTEND;VALUE=DATE:20131117
+SUMMARY:VITOSHA BISTRITSA | Bulgaaria karikas | Second legs | 🏟️ | Lok
+ omotiv Plovdiv 🇧🇬
+DESCRIPTION:Mängu algus: 12:15 (Europe/Madrid) · Bulgaaria karikas\nStaad
+ ion: Lokomotiv\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20131116-vitosha-bistritsa-lokomotiv-plovdiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131116T111500Z
+DTEND:20131116T130000Z
+SUMMARY:Vitosha Bistritsa 1-0 Lokomotiv Plovdiv
+DESCRIPTION:Bulgaaria karikas
+LOCATION:Lokomotiv\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20160921-vitosha-bistritsa-dunav-ruse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:VITOSHA BISTRITSA | Bulgaaria karikas | Kuueteistkümnendikfinaal |
+  🏟️ | Dunav Ruse 🇧🇬
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Bulgaaria karikas\nStaad
+ ion: Stadion Vitosha\, Bistritsa
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20160921-vitosha-bistritsa-dunav-ruse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T130000Z
+DTEND:20160921T144500Z
+SUMMARY:Vitosha Bistritsa 1-1 Dunav Ruse
+DESCRIPTION:Bulgaaria karikas\nDunav Ruse won 8–7 on penalties.
+LOCATION:Stadion Vitosha\, Bistritsa
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20170920-litex-lovech-vitosha-bistritsa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:VITOSHA BISTRITSA | Bulgaaria karikas | Kuueteistkümnendikfinaal |
+  ✈️ | Litex Lovech 🇧🇬
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Bulgaaria karikas\nStaad
+ ion: Stadion Lovech\, Lovech
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20170920-litex-lovech-vitosha-bistritsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170920T160000Z
+DTEND:20170920T174500Z
+SUMMARY:Litex Lovech 1-0 Vitosha Bistritsa
+DESCRIPTION:Bulgaaria karikas
+LOCATION:Stadion Lovech\, Lovech
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20180925-botev-galabovo-vitosha-bistritsa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:VITOSHA BISTRITSA | Bulgaaria karikas | Kuueteistkümnendikfinaal |
+  ✈️ | Botev Galabovo 🇧🇬
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Bulgaaria karikas\nStaad
+ ion: Stadion Energetik\, Galabovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20180925-botev-galabovo-vitosha-bistritsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180925T130000Z
+DTEND:20180925T144500Z
+SUMMARY:Botev Galabovo 0-0 Vitosha Bistritsa
+DESCRIPTION:Bulgaaria karikas\nVitosha Bistritsa won 9–8 on penalties.
+LOCATION:Stadion Energetik\, Galabovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20181030-cska-sofia-vitosha-bistritsa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181030
+DTEND;VALUE=DATE:20181031
+SUMMARY:VITOSHA BISTRITSA | Bulgaaria karikas | Kaheksandikfinaal | ✈️ 
+ | CSKA Sofia 🇧🇬
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Bulgaaria karikas\nStaad
+ ion: Balgarska Armiya\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20181030-cska-sofia-vitosha-bistritsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181030T170000Z
+DTEND:20181030T184500Z
+SUMMARY:CSKA Sofia 3-1 Vitosha Bistritsa
+DESCRIPTION:Bulgaaria karikas
+LOCATION:Balgarska Armiya\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20190926-chernomorets-balchik-vitosha-bistritsa-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190926
+DTEND;VALUE=DATE:20190927
+SUMMARY:VITOSHA BISTRITSA | Bulgaaria karikas | Kuueteistkümnendikfinaal |
+  ✈️ | Chernomorets Balchik 🇧🇬
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Bulgaaria karikas\nStaad
+ ion: Stadion Balchik\, Balchik
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20190926-chernomorets-balchik-vitosha-bistritsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190926T150000Z
+DTEND:20190926T164500Z
+SUMMARY:Chernomorets Balchik 0-4 Vitosha Bistritsa
+DESCRIPTION:Bulgaaria karikas
+LOCATION:Stadion Balchik\, Balchik
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20191204-botev-galabovo-vitosha-bistritsa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191204
+DTEND;VALUE=DATE:20191205
+SUMMARY:VITOSHA BISTRITSA | Bulgaaria karikas | Kaheksandikfinaal | ✈️ 
+ | Botev Galabovo 🇧🇬
+DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Bulgaaria karikas\nStaad
+ ion: Trace Arena\, Stara Zagora
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20191204-botev-galabovo-vitosha-bistritsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191204T130000Z
+DTEND:20191204T144500Z
+SUMMARY:Botev Galabovo 2-1 Vitosha Bistritsa
+DESCRIPTION:Bulgaaria karikas
+LOCATION:Trace Arena\, Stara Zagora
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20210907-vitosha-bistritsa-hebar-pazardzhik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210907
+DTEND;VALUE=DATE:20210908
+SUMMARY:VITOSHA BISTRITSA | Bulgaaria karikas | Eelring | 🏟️ | Hebar P
+ azardzhik 🇧🇬
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Bulgaaria karikas\nStaad
+ ion: Stadion Bistritsa\, Bistritsa
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20210907-vitosha-bistritsa-hebar-pazardzhik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210907T140000Z
+DTEND:20210907T154500Z
+SUMMARY:Vitosha Bistritsa 1-4 Hebar Pazardzhik
+DESCRIPTION:Bulgaaria karikas
+LOCATION:Stadion Bistritsa\, Bistritsa
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20220922-chernolomets-popovo-vitosha-bistritsa-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220922
+DTEND;VALUE=DATE:20220923
+SUMMARY:VITOSHA BISTRITSA | Bulgaaria karikas | Eelring | ✈️ | Chernolo
+ mets Popovo 🇧🇬
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Bulgaaria karikas\nStaad
+ ion: Stadion Stamo Kostov\, Popovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20220922-chernolomets-popovo-vitosha-bistritsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220922T130000Z
+DTEND:20220922T144500Z
+SUMMARY:Chernolomets Popovo 1-3 Vitosha Bistritsa
+DESCRIPTION:Bulgaaria karikas
+LOCATION:Stadion Stamo Kostov\, Popovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20221119-vitosha-bistritsa-botev-vratsa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221119
+DTEND;VALUE=DATE:20221120
+SUMMARY:VITOSHA BISTRITSA | Bulgaaria karikas | Kuueteistkümnendikfinaal |
+  🏟️ | Botev Vratsa 🇧🇬
+DESCRIPTION:Mängu algus: 12:30 (Europe/Madrid) · Bulgaaria karikas\nStaad
+ ion: Stadion Bistritsa\, Bistritsa
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20221119-vitosha-bistritsa-botev-vratsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221119T113000Z
+DTEND:20221119T131500Z
+SUMMARY:Vitosha Bistritsa 1-0 Botev Vratsa
+DESCRIPTION:Bulgaaria karikas
+LOCATION:Stadion Bistritsa\, Bistritsa
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20221128-lokomotiv-sofia-vitosha-bistritsa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221128
+DTEND;VALUE=DATE:20221129
+SUMMARY:VITOSHA BISTRITSA | Bulgaaria karikas | Kaheksandikfinaal | ✈️ 
+ | Lokomotiv Sofia 🇧🇬
+DESCRIPTION:Mängu algus: 11:00 (Europe/Madrid) · Bulgaaria karikas\nStaad
+ ion: Stadion Lokomotiv\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20221128-lokomotiv-sofia-vitosha-bistritsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221128T100000Z
+DTEND:20221128T114500Z
+SUMMARY:Lokomotiv Sofia 3-0 Vitosha Bistritsa
+DESCRIPTION:Bulgaaria karikas
+LOCATION:Stadion Lokomotiv\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251012-vitosha-bistritsa-lokomotiv-gorna-oryahovitsa-dia
+ @sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251012
+DTEND;VALUE=DATE:20251013
+SUMMARY:VITOSHA BISTRITSA | Bulgaaria karikas | Eelring | 🏟️ | Lokomot
+ iv Gorna Oryahovitsa 🇧🇬
+DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Bulgaaria karikas\nStaad
+ ion: Stadion Bistritsa\, Bistritsa
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251012-vitosha-bistritsa-lokomotiv-gorna-oryahovitsa@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251012T120000Z
+DTEND:20251012T134500Z
+SUMMARY:Vitosha Bistritsa 2-1 Lokomotiv Gorna Oryahovitsa
+DESCRIPTION:Bulgaaria karikas
+LOCATION:Stadion Bistritsa\, Bistritsa
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251029-vitosha-bistritsa-beroe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:VITOSHA BISTRITSA | Bulgaaria karikas | Kuueteistkümnendikfinaal |
+  🏟️ | Beroe 🇧🇬
+DESCRIPTION:Mängu algus: 12:30 (Europe/Madrid) · Bulgaaria karikas\nStaad
+ ion: Stadion Bistritsa\, Bistritsa
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251029-vitosha-bistritsa-beroe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251029T113000Z
+DTEND:20251029T131500Z
+SUMMARY:Vitosha Bistritsa 0-0 Beroe
+DESCRIPTION:Bulgaaria karikas\nVitosha Bistritsa won 4–3 on penalties.
+LOCATION:Stadion Bistritsa\, Bistritsa
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251211-pfc-levski-sofia-vitosha-bistritsa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251211
+DTEND;VALUE=DATE:20251212
+SUMMARY:VITOSHA BISTRITSA | Bulgaaria karikas | Kaheksandikfinaal | ✈️ 
+ | PFC Levski Sofia 🇧🇬
+DESCRIPTION:Mängu algus: 16:30 (Europe/Madrid) · Bulgaaria karikas\nStaad
+ ion: Stadion Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251211-pfc-levski-sofia-vitosha-bistritsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251211T153000Z
+DTEND:20251211T171500Z
+SUMMARY:PFC Levski Sofia 3-0 Vitosha Bistritsa
+DESCRIPTION:Bulgaaria karikas
+LOCATION:Stadion Georgi Asparuhov\, Sofia
+END:VEVENT
+END:VCALENDAR

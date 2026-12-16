@@ -1,0 +1,136 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Amed Sportif · Turecký pohár
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20170919-payasspor-amed-sportif-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:AMED SPORTIF | Turecký pohár | Tretie kolo | ✈️ | Payasspor 
+ 🇹🇷
+DESCRIPTION:Turecký pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20170919-payasspor-amed-sportif@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:Payasspor 1-3 Amed Sportif
+DESCRIPTION:Turecký pohár\nPo predĺžení.
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171025-bucaspor-amed-sportif-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:AMED SPORTIF | Turecký pohár | Štvrté kolo | ✈️ | Bucaspor 
+ 🇹🇷
+DESCRIPTION:Turecký pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171025-bucaspor-amed-sportif@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:Bucaspor 2-1 Amed Sportif
+DESCRIPTION:Turecký pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180927-bal-kesirspor-baltok-amed-sportif-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180927
+DTEND;VALUE=DATE:20180928
+SUMMARY:AMED SPORTIF | Turecký pohár | Tretie kolo | ✈️ | Balıkesirs
+ por Baltok 🇹🇷
+DESCRIPTION:Turecký pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180927-bal-kesirspor-baltok-amed-sportif@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180927
+DTEND;VALUE=DATE:20180928
+SUMMARY:Balıkesirspor Baltok 5-0 Amed Sportif
+DESCRIPTION:Turecký pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211026-amed-sportif-tarsus-idman-yurdu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211026
+DTEND;VALUE=DATE:20211027
+SUMMARY:AMED SPORTIF | Turecký pohár | Tretie kolo | 🏟️ | Tarsus İd
+ man Yurdu 🇹🇷
+DESCRIPTION:Začiatok: 13:00 (Europe/Madrid) · Turecký pohár\nŠtadión:
+  Diyarbakır\, Diyarbakir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211026-amed-sportif-tarsus-idman-yurdu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211026T110000Z
+DTEND:20211026T124500Z
+SUMMARY:Amed Sportif 3-2 Tarsus İdman Yurdu
+DESCRIPTION:Turecký pohár
+LOCATION:Diyarbakır\, Diyarbakir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211130-antalyaspor-amed-sportif-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211130
+DTEND;VALUE=DATE:20211201
+SUMMARY:AMED SPORTIF | Turecký pohár | Štvrté kolo | ✈️ | Antalyasp
+ or 🇹🇷
+DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Turecký pohár\nŠtadión:
+  Antalya\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211130-antalyaspor-amed-sportif@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211130T180000Z
+DTEND:20211130T194500Z
+SUMMARY:Antalyaspor 4-0 Amed Sportif
+DESCRIPTION:Turecký pohár
+LOCATION:Antalya\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221108-mke-ankaragucu-amed-sportif-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221108
+DTEND;VALUE=DATE:20221109
+SUMMARY:AMED SPORTIF | Turecký pohár | Štvrté kolo | ✈️ | MKE Ankar
+ agücü 🇹🇷
+DESCRIPTION:Začiatok: 15:00 (Europe/Madrid) · Turecký pohár\nŠtadión:
+  -\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221108-mke-ankaragucu-amed-sportif@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221108T140000Z
+DTEND:20221108T154500Z
+SUMMARY:MKE Ankaragücü 6-2 Amed Sportif
+DESCRIPTION:Turecký pohár
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231206-boluspor-amed-sportif-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231206
+DTEND;VALUE=DATE:20231207
+SUMMARY:AMED SPORTIF | Turecký pohár | Štvrté kolo | ✈️ | Boluspor 
+ 🇹🇷
+DESCRIPTION:Začiatok: 12:00 (Europe/Madrid) · Turecký pohár\nŠtadión:
+  Bolu Atatürk\, Bolu
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231206-boluspor-amed-sportif@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231206T110000Z
+DTEND:20231206T124500Z
+SUMMARY:Boluspor 1-0 Amed Sportif
+DESCRIPTION:Turecký pohár
+LOCATION:Bolu Atatürk\, Bolu
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jäntevä · Bikar Finnland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220312-virkkalan-tarmo-janteva-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220312
+DTEND;VALUE=DATE:20220313
+SUMMARY:JÄNTEVÄ | Bikar Finnland | Fyrsta umferð - Grup 4 | ✈️ | Vir
+ kkalan Tarmo 🇫🇮
+DESCRIPTION:Upphaf leiks: 14:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Certos Areena\, Nummela
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220312-virkkalan-tarmo-janteva@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220312T130000Z
+DTEND:20220312T144500Z
+SUMMARY:Virkkalan Tarmo 1-3 Jäntevä
+DESCRIPTION:Bikar Finnland
+LOCATION:Certos Areena\, Nummela
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240310-nopsa-janteva-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240310
+DTEND;VALUE=DATE:20240311
+SUMMARY:JÄNTEVÄ | Bikar Finnland | 1. umferð - Grup 6 | ✈️ | Nopsa 
+ 🇫🇮
+DESCRIPTION:Upphaf leiks: 17:30 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Kisapuisto Stadion\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240310-nopsa-janteva@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240310T163000Z
+DTEND:20240310T181500Z
+SUMMARY:Nopsa 2-4 Jäntevä
+DESCRIPTION:Bikar Finnland
+LOCATION:Kisapuisto Stadion\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240401-siu-janteva-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240401
+DTEND;VALUE=DATE:20240402
+SUMMARY:JÄNTEVÄ | Bikar Finnland | 2. umferð - Grup 5 | ✈️ | SiU 
+ 🇫🇮
+DESCRIPTION:Upphaf leiks: 15:00 (Europe/Madrid) · Bikar Finnland\nLeikvang
+ ur: Keskuskenttä\, Simpele
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240401-siu-janteva@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240401T130000Z
+DTEND:20240401T144500Z
+SUMMARY:SiU 2-0 Jäntevä
+DESCRIPTION:Bikar Finnland
+LOCATION:Keskuskenttä\, Simpele
+END:VEVENT
+END:VCALENDAR

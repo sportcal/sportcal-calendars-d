@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Downpatrick · Bikar Northern Ireland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:irishcup-20130907-downpatrick-saintfield-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130907
+DTEND;VALUE=DATE:20130908
+SUMMARY:DOWNPATRICK | Bikar Northern Ireland | Fyrsta umferð | 🏟️ | S
+ aintfield United 🇬🇧
+DESCRIPTION:Bikar Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130907-downpatrick-saintfield-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130907
+DTEND;VALUE=DATE:20130908
+SUMMARY:Downpatrick 5-2 Saintfield United
+DESCRIPTION:Bikar Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131012-downpatrick-uuj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131012
+DTEND;VALUE=DATE:20131013
+SUMMARY:DOWNPATRICK | Bikar Northern Ireland | Önnur umferð | 🏟️ | U
+ UJ 🇬🇧
+DESCRIPTION:Bikar Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131012-downpatrick-uuj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131012
+DTEND;VALUE=DATE:20131013
+SUMMARY:Downpatrick 5-0 UUJ
+DESCRIPTION:Bikar Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131109-newry-city-downpatrick-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131109
+DTEND;VALUE=DATE:20131110
+SUMMARY:DOWNPATRICK | Bikar Northern Ireland | Þriðja umferð | ✈️ | 
+ Newry City 🇬🇧
+DESCRIPTION:Bikar Northern Ireland\nLeikvangur: The Showgrounds\, County Do
+ wn
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131109-newry-city-downpatrick@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131109
+DTEND;VALUE=DATE:20131110
+SUMMARY:Newry City 0-0 Downpatrick
+DESCRIPTION:Bikar Northern Ireland\nEftir framlengingu.
+LOCATION:The Showgrounds\, County Down
+END:VEVENT
+END:VCALENDAR

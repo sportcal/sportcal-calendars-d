@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Espoon Tikka · Corn an Fhionlainn
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20230322-espoon-tikka-kurvin-vauhti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230322
+DTEND;VALUE=DATE:20230323
+SUMMARY:ESPOON TIKKA | Corn an Fhionlainn | Babhta 1 - Grup 2 | 🏟️ | K
+ urvin Vauhti 🇫🇮
+DESCRIPTION:Corn an Fhionlainn\nStaid: Espoonlahti\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230322-espoon-tikka-kurvin-vauhti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230322
+DTEND;VALUE=DATE:20230323
+SUMMARY:Espoon Tikka 0-0 Kurvin Vauhti
+DESCRIPTION:Corn an Fhionlainn\nEspoon Tikka won 5–4 on penalties.
+LOCATION:Espoonlahti\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230405-tote-taiskin-tykit-espoon-tikka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230405
+DTEND;VALUE=DATE:20230406
+SUMMARY:ESPOON TIKKA | Corn an Fhionlainn | Babhta 2 - Grup 1 | ✈️ | To
+ Te/Taiskin Tykit 🇫🇮
+DESCRIPTION:Corn an Fhionlainn\nStaid: Espoonlahti\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230405-tote-taiskin-tykit-espoon-tikka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230405
+DTEND;VALUE=DATE:20230406
+SUMMARY:ToTe/Taiskin Tykit 2-2 Espoon Tikka
+DESCRIPTION:Corn an Fhionlainn\nToTe/Taiskin Tykit won 3–1 on penalties.
+LOCATION:Espoonlahti\, Espoo
+END:VEVENT
+END:VCALENDAR

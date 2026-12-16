@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dogoše · Pokal Slovenije
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20100825-dogose-primorje-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100825
+DTEND;VALUE=DATE:20100826
+SUMMARY:DOGOŠE | Pokal Slovenije | Prvi krog | 🏟️ | Primorje 🇸🇮
+DESCRIPTION:Začetek: 16:30 (Europe/Madrid) · Pokal Slovenije\nStadion: Do
+ goše Stadium\, Dogoše
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20100825-dogose-primorje@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100825T143000Z
+DTEND:20100825T161500Z
+SUMMARY:Dogoše 0-4 Primorje
+DESCRIPTION:Pokal Slovenije
+LOCATION:Dogoše Stadium\, Dogoše
+END:VEVENT
+END:VCALENDAR
