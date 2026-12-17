@@ -8,17 +8,16 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
 UID:icelandiccup-20140529-kfg-rottur-reykjavik-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140529
 DTEND;VALUE=DATE:20140530
-SUMMARY:ÞRÓTTUR REYKJAVÍK | Island karikas | Kolmas ring | ✈️ | KFG 
- 🇮🇸
+SUMMARY:ÞRÓTTUR | Island karikas | Kolmas ring | ✈️ | KFG 🇮🇸
 DESCRIPTION:Mängu algus: 00:30 (Europe/Madrid) · Island karikas\nStaadion
  : Samsung völlurinn\, Garðabær
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20140529-kfg-rottur-reykjavik@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140528T223000Z
 DTEND:20140529T001500Z
 SUMMARY:KFG 0-4 Þróttur Reykjavík
@@ -27,17 +26,17 @@ LOCATION:Samsung völlurinn\, Garðabær
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20140619-stjarnan-rottur-reykjavik-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140619
 DTEND;VALUE=DATE:20140620
-SUMMARY:ÞRÓTTUR REYKJAVÍK | Island karikas | Neljas ring | ✈️ | Stja
- rnan 🇮🇸
+SUMMARY:ÞRÓTTUR | Island karikas | Neljas ring | ✈️ | Stjarnan 🇮
+ 🇸
 DESCRIPTION:Mängu algus: 00:15 (Europe/Madrid) · Island karikas\nStaadion
  : Samsung völlurinn\, Garðabær
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20140619-stjarnan-rottur-reykjavik@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140618T221500Z
 DTEND:20140619T000000Z
 SUMMARY:Stjarnan 0-1 Þróttur Reykjavík
@@ -46,17 +45,17 @@ LOCATION:Samsung völlurinn\, Garðabær
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20140707-rottur-reykjavik-ibv-vestmannaeyjar-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140707
 DTEND;VALUE=DATE:20140708
-SUMMARY:ÞRÓTTUR REYKJAVÍK | Island karikas | Veerandfinaalid | 🏟️ |
-  ÍBV Vestmannaeyjar 🇮🇸
+SUMMARY:ÞRÓTTUR | Island karikas | Veerandfinaalid | 🏟️ | ÍBV Vestm
+ annaeyjar 🇮🇸
 DESCRIPTION:Mängu algus: 23:00 (Europe/Madrid) · Island karikas\nStaadion
  : Valbjarnarvöllur\, Reykjavík
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20140707-rottur-reykjavik-ibv-vestmannaeyjar@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140707T210000Z
 DTEND:20140707T224500Z
 SUMMARY:Þróttur Reykjavík 0-1 ÍBV Vestmannaeyjar
@@ -65,16 +64,16 @@ LOCATION:Valbjarnarvöllur\, Reykjavík
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20160525-rottur-reykjavik-volsungur-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160525
 DTEND;VALUE=DATE:20160526
-SUMMARY:ÞRÓTTUR REYKJAVÍK | Island karikas | Kuueteistkümnendikfinaal |
-  🏟️ | Völsungur 🇮🇸
+SUMMARY:ÞRÓTTUR | Island karikas | Kuueteistkümnendikfinaal | 🏟️ | 
+ Völsungur 🇮🇸
 DESCRIPTION:Island karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20160525-rottur-reykjavik-volsungur@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160525
 DTEND;VALUE=DATE:20160526
 SUMMARY:Þróttur Reykjavík 3-1 Völsungur
@@ -82,16 +81,16 @@ DESCRIPTION:Island karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20160608-rottur-reykjavik-grotta-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160608
 DTEND;VALUE=DATE:20160609
-SUMMARY:ÞRÓTTUR REYKJAVÍK | Island karikas | Kaheksandikfinaal | 🏟️
-  | Grótta 🇮🇸
+SUMMARY:ÞRÓTTUR | Island karikas | Kaheksandikfinaal | 🏟️ | Grótta 
+ 🇮🇸
 DESCRIPTION:Island karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20160608-rottur-reykjavik-grotta@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160608
 DTEND;VALUE=DATE:20160609
 SUMMARY:Þróttur Reykjavík 4-0 Grótta
@@ -99,16 +98,16 @@ DESCRIPTION:Island karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20160704-rottur-reykjavik-fh-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160704
 DTEND;VALUE=DATE:20160705
-SUMMARY:ÞRÓTTUR REYKJAVÍK | Island karikas | Veerandfinaalid | 🏟️ |
-  FH 🇮🇸
+SUMMARY:ÞRÓTTUR | Island karikas | Veerandfinaalid | 🏟️ | FH 🇮
+ 🇸
 DESCRIPTION:Island karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20160704-rottur-reykjavik-fh@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160704
 DTEND;VALUE=DATE:20160705
 SUMMARY:Þróttur Reykjavík 0-3 FH
@@ -116,16 +115,16 @@ DESCRIPTION:Island karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20190418-rottur-reykjavik-reynir-s-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190418
 DTEND;VALUE=DATE:20190419
-SUMMARY:ÞRÓTTUR REYKJAVÍK | Island karikas | Teine ring | 🏟️ | Reyn
- ir S. 🇮🇸
+SUMMARY:ÞRÓTTUR | Island karikas | Teine ring | 🏟️ | Reynir S. 🇮
+ 🇸
 DESCRIPTION:Island karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20190418-rottur-reykjavik-reynir-s@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190418
 DTEND;VALUE=DATE:20190419
 SUMMARY:Þróttur Reykjavík 2-0 Reynir S.
@@ -133,16 +132,16 @@ DESCRIPTION:Island karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20190430-gir-rottur-reykjavik-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190430
 DTEND;VALUE=DATE:20190501
-SUMMARY:ÞRÓTTUR REYKJAVÍK | Island karikas | Kuueteistkümnendikfinaal |
-  ✈️ | Ægir 🇮🇸
+SUMMARY:ÞRÓTTUR | Island karikas | Kuueteistkümnendikfinaal | ✈️ | 
+ Ægir 🇮🇸
 DESCRIPTION:Island karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20190430-gir-rottur-reykjavik@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190430
 DTEND;VALUE=DATE:20190501
 SUMMARY:Ægir 0-4 Þróttur Reykjavík
@@ -150,16 +149,16 @@ DESCRIPTION:Island karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20190530-rottur-reykjavik-fylkir-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190530
 DTEND;VALUE=DATE:20190531
-SUMMARY:ÞRÓTTUR REYKJAVÍK | Island karikas | Kaheksandikfinaal | 🏟️
-  | Fylkir 🇮🇸
+SUMMARY:ÞRÓTTUR | Island karikas | Kaheksandikfinaal | 🏟️ | Fylkir 
+ 🇮🇸
 DESCRIPTION:Island karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20190530-rottur-reykjavik-fylkir@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190530
 DTEND;VALUE=DATE:20190531
 SUMMARY:Þróttur Reykjavík 1-3 Fylkir
@@ -167,17 +166,17 @@ DESCRIPTION:Island karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20200606-rottur-reykjavik-alafoss-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20200606
 DTEND;VALUE=DATE:20200607
-SUMMARY:ÞRÓTTUR REYKJAVÍK | Island karikas | Esimene ring | 🏟️ | Á
- lafoss 🇮🇸
+SUMMARY:ÞRÓTTUR | Island karikas | Esimene ring | 🏟️ | Álafoss 🇮
+ 🇸
 DESCRIPTION:Mängu algus: 20:00 (Europe/Madrid) · Island karikas\nStaadion
  : Valbjarnarvöllur\, Reykjavík
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20200606-rottur-reykjavik-alafoss@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20200606T180000Z
 DTEND:20200606T194500Z
 SUMMARY:Þróttur Reykjavík 1-0 Álafoss
@@ -186,17 +185,16 @@ LOCATION:Valbjarnarvöllur\, Reykjavík
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20200613-rottur-reykjavik-vestri-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20200613
 DTEND;VALUE=DATE:20200614
-SUMMARY:ÞRÓTTUR REYKJAVÍK | Island karikas | Teine ring | 🏟️ | Vest
- ri 🇮🇸
+SUMMARY:ÞRÓTTUR | Island karikas | Teine ring | 🏟️ | Vestri 🇮🇸
 DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Island karikas\nStaadion
  : Valbjarnarvöllur\, Reykjavík
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20200613-rottur-reykjavik-vestri@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20200613T140000Z
 DTEND:20200613T154500Z
 SUMMARY:Þróttur Reykjavík 3-1 Vestri
@@ -205,16 +203,15 @@ LOCATION:Valbjarnarvöllur\, Reykjavík
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20220408-kf-rottur-reykjavik-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220408
 DTEND;VALUE=DATE:20220409
-SUMMARY:ÞRÓTTUR REYKJAVÍK | Island karikas | Esimene ring | ✈️ | KF 
- 🇮🇸
+SUMMARY:ÞRÓTTUR | Island karikas | Esimene ring | ✈️ | KF 🇮🇸
 DESCRIPTION:Island karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20220408-kf-rottur-reykjavik@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220408
 DTEND;VALUE=DATE:20220409
 SUMMARY:KF 0-1 Þróttur Reykjavík
@@ -222,16 +219,16 @@ DESCRIPTION:Island karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20220423-rottur-reykjavik-hk-kopavogur-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220423
 DTEND;VALUE=DATE:20220424
-SUMMARY:ÞRÓTTUR REYKJAVÍK | Island karikas | Teine ring | 🏟️ | HK K
- ópavogur 🇮🇸
+SUMMARY:ÞRÓTTUR | Island karikas | Teine ring | 🏟️ | HK Kópavogur 
+ 🇮🇸
 DESCRIPTION:Island karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20220423-rottur-reykjavik-hk-kopavogur@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220423
 DTEND;VALUE=DATE:20220424
 SUMMARY:Þróttur Reykjavík 0-3 HK Kópavogur
@@ -239,16 +236,16 @@ DESCRIPTION:Island karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20240413-v-ngir-jupiters-rottur-reykjavik-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240413
 DTEND;VALUE=DATE:20240414
-SUMMARY:ÞRÓTTUR REYKJAVÍK | Island karikas | Teine ring | ✈️ | Væng
- ir Júpiters 🇮🇸
+SUMMARY:ÞRÓTTUR | Island karikas | Teine ring | ✈️ | Vængir Júpiter
+ s 🇮🇸
 DESCRIPTION:Island karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20240413-v-ngir-jupiters-rottur-reykjavik@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240413
 DTEND;VALUE=DATE:20240414
 SUMMARY:Vængir Júpiters 1-7 Þróttur Reykjavík
@@ -256,16 +253,16 @@ DESCRIPTION:Island karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20240424-rottur-reykjavik-hk-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240424
 DTEND;VALUE=DATE:20240425
-SUMMARY:ÞRÓTTUR REYKJAVÍK | Island karikas | Kuueteistkümnendikfinaal |
-  🏟️ | HK 🇮🇸
+SUMMARY:ÞRÓTTUR | Island karikas | Kuueteistkümnendikfinaal | 🏟️ | 
+ HK 🇮🇸
 DESCRIPTION:Island karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20240424-rottur-reykjavik-hk@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240424
 DTEND;VALUE=DATE:20240425
 SUMMARY:Þróttur Reykjavík 1-2 HK
@@ -273,16 +270,15 @@ DESCRIPTION:Island karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20250405-rottur-reykjavik-hafnir-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250405
 DTEND;VALUE=DATE:20250406
-SUMMARY:ÞRÓTTUR REYKJAVÍK | Island karikas | Teine ring | 🏟️ | Hafn
- ir 🇮🇸
+SUMMARY:ÞRÓTTUR | Island karikas | Teine ring | 🏟️ | Hafnir 🇮🇸
 DESCRIPTION:Island karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20250405-rottur-reykjavik-hafnir@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250405
 DTEND;VALUE=DATE:20250406
 SUMMARY:Þróttur Reykjavík 7-0 Hafnir
@@ -290,16 +286,16 @@ DESCRIPTION:Island karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20250418-volsungur-rottur-reykjavik-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250418
 DTEND;VALUE=DATE:20250419
-SUMMARY:ÞRÓTTUR REYKJAVÍK | Island karikas | Kuueteistkümnendikfinaal |
-  ✈️ | Völsungur 🇮🇸
+SUMMARY:ÞRÓTTUR | Island karikas | Kuueteistkümnendikfinaal | ✈️ | V
+ ölsungur 🇮🇸
 DESCRIPTION:Island karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20250418-volsungur-rottur-reykjavik@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250418
 DTEND;VALUE=DATE:20250419
 SUMMARY:Völsungur 2-3 Þróttur Reykjavík
@@ -307,16 +303,16 @@ DESCRIPTION:Island karikas\nPärast lisaaega.
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20250514-valur-rottur-reykjavik-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250514
 DTEND;VALUE=DATE:20250515
-SUMMARY:ÞRÓTTUR REYKJAVÍK | Island karikas | Kaheksandikfinaal | ✈️ 
- | Valur 🇮🇸
+SUMMARY:ÞRÓTTUR | Island karikas | Kaheksandikfinaal | ✈️ | Valur 
+ 🇮🇸
 DESCRIPTION:Island karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20250514-valur-rottur-reykjavik@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250514
 DTEND;VALUE=DATE:20250515
 SUMMARY:Valur 2-1 Þróttur Reykjavík

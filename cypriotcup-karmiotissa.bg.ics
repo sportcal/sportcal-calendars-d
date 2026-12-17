@@ -1,0 +1,180 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Karmiotissa · Купа на Кипър
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cypriotcup-20161026-karmiotissa-ayia-napa-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20161026
+DTEND;VALUE=DATE:20161027
+SUMMARY:KARMIOTISSA | Купа на Кипър | Първи кръг | 🏟
+ ️ | Ayia Napa 🇨🇾
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа на Кипър
+ \nСтадион: GSZ Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20161026-karmiotissa-ayia-napa@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20161026T130000Z
+DTEND:20161026T144500Z
+SUMMARY:Karmiotissa 3-1 Ayia Napa
+DESCRIPTION:Купа на Кипър
+LOCATION:GSZ Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170111-aek-larnaca-karmiotissa-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20170111
+DTEND;VALUE=DATE:20170112
+SUMMARY:KARMIOTISSA | Купа на Кипър | Втори кръг - Пъ
+ рви мач | ✈️ | AEK Larnaca 🇨🇾
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Купа на Кипър
+ \nСтадион: AEK Arena\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170111-aek-larnaca-karmiotissa@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20170111T160000Z
+DTEND:20170111T174500Z
+SUMMARY:AEK Larnaca 2-1 Karmiotissa
+DESCRIPTION:Купа на Кипър
+LOCATION:AEK Arena\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170118-karmiotissa-aek-larnaca-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20170118
+DTEND;VALUE=DATE:20170119
+SUMMARY:KARMIOTISSA | Купа на Кипър | Втори кръг - Ре
+ ванш | 🏟️ | AEK Larnaca 🇨🇾
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа на Кипър
+ \nСтадион: GSZ Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170118-karmiotissa-aek-larnaca@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20170118T140000Z
+DTEND:20170118T154500Z
+SUMMARY:Karmiotissa 1-6 AEK Larnaca
+DESCRIPTION:Купа на Кипър
+LOCATION:GSZ Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180110-paeek-karmiotissa-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20180110
+DTEND;VALUE=DATE:20180111
+SUMMARY:KARMIOTISSA | Купа на Кипър | Втори кръг - Пъ
+ рви мач | ✈️ | PAEEK 🇨🇾
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Кипър
+ \nСтадион: Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180110-paeek-karmiotissa@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20180110T150000Z
+DTEND:20180110T164500Z
+SUMMARY:PAEEK 5-1 Karmiotissa
+DESCRIPTION:Купа на Кипър
+LOCATION:Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180221-karmiotissa-paeek-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20180221
+DTEND;VALUE=DATE:20180222
+SUMMARY:KARMIOTISSA | Купа на Кипър | Втори кръг - Ре
+ ванш | 🏟️ | PAEEK 🇨🇾
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Кипър
+ \nСтадион: GSZ Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180221-karmiotissa-paeek@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20180221T150000Z
+DTEND:20180221T164500Z
+SUMMARY:Karmiotissa 1-0 PAEEK
+DESCRIPTION:Купа на Кипър
+LOCATION:GSZ Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190123-karmiotissa-ethnikos-achna-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20190123
+DTEND;VALUE=DATE:20190124
+SUMMARY:KARMIOTISSA | Купа на Кипър | Втори кръг - Пъ
+ рви мач | 🏟️ | Ethnikos Achna 🇨🇾
+DESCRIPTION:Начало: 11:29 (Europe/Madrid) · Купа на Кипър
+ \nСтадион: GSZ Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190123-karmiotissa-ethnikos-achna@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20190123T102900Z
+DTEND:20190123T121400Z
+SUMMARY:Karmiotissa 2-1 Ethnikos Achna
+DESCRIPTION:Купа на Кипър
+LOCATION:GSZ Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190220-ethnikos-achna-karmiotissa-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20190220
+DTEND;VALUE=DATE:20190221
+SUMMARY:KARMIOTISSA | Купа на Кипър | Втори кръг - Ре
+ ванш | ✈️ | Ethnikos Achna 🇨🇾
+DESCRIPTION:Начало: 14:00 (Europe/Madrid) · Купа на Кипър
+ \nСтадион: Dasaki Stadium\, Dasaki Achnas
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190220-ethnikos-achna-karmiotissa@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20190220T130000Z
+DTEND:20190220T144500Z
+SUMMARY:Ethnikos Achna 1-3 Karmiotissa
+DESCRIPTION:Купа на Кипър
+LOCATION:Dasaki Stadium\, Dasaki Achnas
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190227-karmiotissa-apollon-limassol-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20190227
+DTEND;VALUE=DATE:20190228
+SUMMARY:KARMIOTISSA | Купа на Кипър | Четвъртфинали
+  - Първи мач | 🏟️ | Apollon Limassol 🇨🇾
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Кипър
+ \nСтадион: GSZ Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190227-karmiotissa-apollon-limassol@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20190227T150000Z
+DTEND:20190227T164500Z
+SUMMARY:Karmiotissa 1-5 Apollon Limassol
+DESCRIPTION:Купа на Кипър
+LOCATION:GSZ Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190306-apollon-limassol-karmiotissa-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20190306
+DTEND;VALUE=DATE:20190307
+SUMMARY:KARMIOTISSA | Купа на Кипър | Четвъртфинали
+  - Реванш | ✈️ | Apollon Limassol 🇨🇾
+DESCRIPTION:Начало: 14:02 (Europe/Madrid) · Купа на Кипър
+ \nСтадион: Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190306-apollon-limassol-karmiotissa@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20190306T130200Z
+DTEND:20190306T144700Z
+SUMMARY:Apollon Limassol 2-1 Karmiotissa
+DESCRIPTION:Купа на Кипър
+LOCATION:Tsirio Stadium\, Limassol
+END:VEVENT
+END:VCALENDAR

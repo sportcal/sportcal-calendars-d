@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AEL · Meistrite liiga
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:champions-19880907-ael-neuchatel-xamax-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:AEL | Meistrite liiga | Esimene ring | 🏟️ | Neuchâtel Xamax
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · UEFA Meistrite liiga\nSt
+ aadion: Alcazar Stadium\, Larissa
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19880907-ael-neuchatel-xamax@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19880907T140000Z
+DTEND:19880907T154500Z
+SUMMARY:AEL 2-1 Neuchâtel Xamax
+DESCRIPTION:UEFA Meistrite liiga
+LOCATION:Alcazar Stadium\, Larissa
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19881005-neuchatel-xamax-ael-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:AEL | Meistrite liiga | Esimene ring | ✈️ | Neuchâtel Xamax
+DESCRIPTION:UEFA Meistrite liiga\nStaadion: Stade de la Maladière\, Neuch
+ âtel
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19881005-neuchatel-xamax-ael@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:Neuchâtel Xamax 2-1 AEL
+DESCRIPTION:UEFA Meistrite liiga
+LOCATION:Stade de la Maladière\, Neuchâtel
+END:VEVENT
+END:VCALENDAR

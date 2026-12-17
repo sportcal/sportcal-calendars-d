@@ -9,7 +9,7 @@ X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:dfbf-20250816-sv-67-weinberg-greuther-furth-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T183654Z
 DTSTART;VALUE=DATE:20250816
 DTEND;VALUE=DATE:20250817
 SUMMARY:GREUTHER FÜRTH | Купа на Германия за жени | П
@@ -19,7 +19,7 @@ DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа на Герма
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbf-20250816-sv-67-weinberg-greuther-furth@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T183654Z
 DTSTART:20250816T130000Z
 DTEND:20250816T144500Z
 SUMMARY:SV 67 Weinberg 2-3 Greuther Fürth
@@ -27,21 +27,21 @@ DESCRIPTION:Купа на Германия за жени
 LOCATION:Sportanlage Aurach\, Aurach
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbf-20250928-greuther-furth-tsg-hoffenheim-dia@sportcal
-DTSTAMP:20261216T004403Z
+UID:dfbf-20250928-greuther-furth-1899-hoffenheim-dia@sportcal
+DTSTAMP:20261216T183654Z
 DTSTART;VALUE=DATE:20250928
 DTEND;VALUE=DATE:20250929
 SUMMARY:GREUTHER FÜRTH | Купа на Германия за жени | П
- ърви кръг | 🏟️ | TSG Hoffenheim 🇩🇪
+ ърви кръг | 🏟️ | 1899 Hoffenheim 🇩🇪
 DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа на Герма
  ния за жени\nСтадион: Julius Hirsch Sportzentrum\, Fürth
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbf-20250928-greuther-furth-tsg-hoffenheim@sportcal
-DTSTAMP:20261216T004403Z
+UID:dfbf-20250928-greuther-furth-1899-hoffenheim@sportcal
+DTSTAMP:20261216T183654Z
 DTSTART:20250928T130000Z
 DTEND:20250928T144500Z
-SUMMARY:Greuther Fürth 1-2 TSG Hoffenheim
+SUMMARY:Greuther Fürth 1-2 1899 Hoffenheim
 DESCRIPTION:Купа на Германия за жени
 LOCATION:Julius Hirsch Sportzentrum\, Fürth
 END:VEVENT

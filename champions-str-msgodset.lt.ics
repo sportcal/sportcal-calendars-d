@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Strømsgodset · Čempionų lyga
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:champions-19710915-str-msgodset-arsenal-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19710915
+DTEND;VALUE=DATE:19710916
+SUMMARY:STRØMSGODSET | Čempionų lyga | Pirmasis etapas | 🏟️ | Arsen
+ al 🇬🇧
+DESCRIPTION:UEFA Čempionų lyga\nStadionas: Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19710915-str-msgodset-arsenal@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19710915
+DTEND;VALUE=DATE:19710916
+SUMMARY:Strømsgodset 1-3 Arsenal
+DESCRIPTION:UEFA Čempionų lyga
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19710929-arsenal-str-msgodset-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:STRØMSGODSET | Čempionų lyga | Pirmasis etapas | ✈️ | Arsena
+ l 🇬🇧
+DESCRIPTION:UEFA Čempionų lyga\nStadionas: Highbury\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19710929-arsenal-str-msgodset@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:Arsenal 4-0 Strømsgodset
+DESCRIPTION:UEFA Čempionų lyga
+LOCATION:Highbury\, London
+END:VEVENT
+END:VCALENDAR

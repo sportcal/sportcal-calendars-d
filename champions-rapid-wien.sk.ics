@@ -1,0 +1,1118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rapid Wien · Liga majstrov
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:champions-19550921-rapid-wien-psv-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19550921
+DTEND;VALUE=DATE:19550922
+SUMMARY:RAPID WIEN | Liga majstrov | Prvé kolo | 🏟️ | PSV 🇳🇱
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Pfarrwiese\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19550921-rapid-wien-psv@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19550921T150000Z
+DTEND:19550921T164500Z
+SUMMARY:Rapid Wien 6-1 PSV
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Pfarrwiese\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19551101-psv-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19551101
+DTEND;VALUE=DATE:19551102
+SUMMARY:RAPID WIEN | Liga majstrov | Prvé kolo | ✈️ | PSV 🇳🇱
+DESCRIPTION:Začiatok: 14:15 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Philips Sportpark\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19551101-psv-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19551101T131500Z
+DTEND:19551101T150000Z
+SUMMARY:PSV 1-0 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Philips Sportpark\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19560118-rapid-wien-ac-milan-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19560118
+DTEND;VALUE=DATE:19560119
+SUMMARY:RAPID WIEN | Liga majstrov | Štvrťfinále | 🏟️ | AC Milan 
+ 🇮🇹
+DESCRIPTION:Začiatok: 14:15 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Pfarrwiese\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19560118-rapid-wien-ac-milan@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19560118T131500Z
+DTEND:19560118T150000Z
+SUMMARY:Rapid Wien 1-1 AC Milan
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Pfarrwiese\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19560212-ac-milan-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19560212
+DTEND;VALUE=DATE:19560213
+SUMMARY:RAPID WIEN | Liga majstrov | Štvrťfinále | ✈️ | AC Milan 
+ 🇮🇹
+DESCRIPTION:Začiatok: 15:00 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19560212-ac-milan-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19560212T140000Z
+DTEND:19560212T154500Z
+SUMMARY:AC Milan 7-2 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19561101-real-madrid-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19561101
+DTEND;VALUE=DATE:19561102
+SUMMARY:RAPID WIEN | Liga majstrov | Prvé kolo | ✈️ | Real Madrid 🇪
+ 🇸
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19561101-real-madrid-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19561101T150000Z
+DTEND:19561101T164500Z
+SUMMARY:Real Madrid 4-2 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19561114-rapid-wien-real-madrid-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19561114
+DTEND;VALUE=DATE:19561115
+SUMMARY:RAPID WIEN | Liga majstrov | Prvé kolo | 🏟️ | Real Madrid 
+ 🇪🇸
+DESCRIPTION:Začiatok: 19:30 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19561114-rapid-wien-real-madrid@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19561114T183000Z
+DTEND:19561114T201500Z
+SUMMARY:Rapid Wien 3-1 Real Madrid
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19561213-real-madrid-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19561213
+DTEND;VALUE=DATE:19561214
+SUMMARY:RAPID WIEN | Liga majstrov | Prvé kolo | ✈️ | Real Madrid 🇪
+ 🇸
+DESCRIPTION:Začiatok: 15:30 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19561213-real-madrid-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19561213T143000Z
+DTEND:19561213T161500Z
+SUMMARY:Real Madrid 2-0 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19571002-ac-milan-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19571002
+DTEND;VALUE=DATE:19571003
+SUMMARY:RAPID WIEN | Liga majstrov | Predkolo | ✈️ | AC Milan 🇮🇹
+DESCRIPTION:Začiatok: 21:30 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19571002-ac-milan-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19571002T203000Z
+DTEND:19571002T221500Z
+SUMMARY:AC Milan 4-1 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19571009-rapid-wien-ac-milan-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19571009
+DTEND;VALUE=DATE:19571010
+SUMMARY:RAPID WIEN | Liga majstrov | Predkolo | 🏟️ | AC Milan 🇮🇹
+DESCRIPTION:Začiatok: 19:30 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19571009-rapid-wien-ac-milan@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19571009T183000Z
+DTEND:19571009T201500Z
+SUMMARY:Rapid Wien 5-2 AC Milan
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19571030-ac-milan-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19571030
+DTEND;VALUE=DATE:19571031
+SUMMARY:RAPID WIEN | Liga majstrov | Predkolo | ✈️ | AC Milan 🇮🇹
+DESCRIPTION:Začiatok: 20:15 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Hardturm\, Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19571030-ac-milan-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19571030T191500Z
+DTEND:19571030T210000Z
+SUMMARY:AC Milan 4-2 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Hardturm\, Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19600914-rapid-wien-besiktas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19600914
+DTEND;VALUE=DATE:19600915
+SUMMARY:RAPID WIEN | Liga majstrov | Predkolo | 🏟️ | Beşiktaş 🇹
+ 🇷
+DESCRIPTION:Začiatok: 20:30 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19600914-rapid-wien-besiktas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19600914T193000Z
+DTEND:19600914T211500Z
+SUMMARY:Rapid Wien 4-0 Beşiktaş
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19600928-besiktas-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19600928
+DTEND;VALUE=DATE:19600929
+SUMMARY:RAPID WIEN | Liga majstrov | Predkolo | ✈️ | Beşiktaş 🇹
+ 🇷
+DESCRIPTION:Začiatok: 14:30 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Mithatpaşa Stadyumu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19600928-besiktas-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19600928T133000Z
+DTEND:19600928T151500Z
+SUMMARY:Beşiktaş 1-0 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Mithatpaşa Stadyumu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19601109-rapid-wien-wismut-karl-marx-stadt-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19601109
+DTEND;VALUE=DATE:19601110
+SUMMARY:RAPID WIEN | Liga majstrov | Prvé kolo | 🏟️ | Wismut Karl-Mar
+ x-Stadt
+DESCRIPTION:Začiatok: 19:30 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19601109-rapid-wien-wismut-karl-marx-stadt@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19601109T183000Z
+DTEND:19601109T201500Z
+SUMMARY:Rapid Wien 3-1 Wismut Karl-Marx-Stadt
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19601123-wismut-karl-marx-stadt-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19601123
+DTEND;VALUE=DATE:19601124
+SUMMARY:RAPID WIEN | Liga majstrov | Prvé kolo | ✈️ | Wismut Karl-Marx
+ -Stadt
+DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Otto-Grotewohl-Stadion\, Aue
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19601123-wismut-karl-marx-stadt-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19601123T130000Z
+DTEND:19601123T144500Z
+SUMMARY:Wismut Karl-Marx-Stadt 2-0 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Otto-Grotewohl-Stadion\, Aue
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19601221-rapid-wien-wismut-karl-marx-stadt-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19601221
+DTEND;VALUE=DATE:19601222
+SUMMARY:RAPID WIEN | Liga majstrov | Prvé kolo | 🏟️ | Wismut Karl-Mar
+ x-Stadt
+DESCRIPTION:Začiatok: 20:30 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: St. Jakob Stadium\, Basel
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19601221-rapid-wien-wismut-karl-marx-stadt@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19601221T193000Z
+DTEND:19601221T211500Z
+SUMMARY:Rapid Wien 1-0 Wismut Karl-Marx-Stadt
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:St. Jakob Stadium\, Basel
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19610322-rapid-wien-ifk-malmo-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19610322
+DTEND;VALUE=DATE:19610323
+SUMMARY:RAPID WIEN | Liga majstrov | Štvrťfinále | 🏟️ | IFK Malmö
+DESCRIPTION:Začiatok: 19:30 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19610322-rapid-wien-ifk-malmo@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19610322T183000Z
+DTEND:19610322T201500Z
+SUMMARY:Rapid Wien 2-0 IFK Malmö
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19610403-ifk-malmo-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19610403
+DTEND;VALUE=DATE:19610404
+SUMMARY:RAPID WIEN | Liga majstrov | Štvrťfinále | ✈️ | IFK Malmö
+DESCRIPTION:Začiatok: 13:30 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Malmö Stadion\, Malmö
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19610403-ifk-malmo-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19610403T123000Z
+DTEND:19610403T141500Z
+SUMMARY:IFK Malmö 0-2 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Malmö Stadion\, Malmö
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19610426-benfica-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19610426
+DTEND;VALUE=DATE:19610427
+SUMMARY:RAPID WIEN | Liga majstrov | Semifinále | ✈️ | Benfica 🇵
+ 🇹
+DESCRIPTION:Začiatok: 22:45 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19610426-benfica-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19610426T214500Z
+DTEND:19610426T233000Z
+SUMMARY:Benfica 3-0 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19610504-rapid-wien-benfica-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19610504
+DTEND;VALUE=DATE:19610505
+SUMMARY:RAPID WIEN | Liga majstrov | Semifinále | 🏟️ | Benfica 🇵
+ 🇹
+DESCRIPTION:Začiatok: 19:30 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19610504-rapid-wien-benfica@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19610504T183000Z
+DTEND:19610504T201500Z
+SUMMARY:Rapid Wien 1-1 Benfica
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19640916-rapid-wien-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19640916
+DTEND;VALUE=DATE:19640917
+SUMMARY:RAPID WIEN | Liga majstrov | Predkolo | 🏟️ | Shamrock Rovers
+DESCRIPTION:Začiatok: 20:30 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19640916-rapid-wien-shamrock-rovers@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19640916T193000Z
+DTEND:19640916T211500Z
+SUMMARY:Rapid Wien 3-0 Shamrock Rovers
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19640930-shamrock-rovers-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19640930
+DTEND;VALUE=DATE:19641001
+SUMMARY:RAPID WIEN | Liga majstrov | Predkolo | ✈️ | Shamrock Rovers
+DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19640930-shamrock-rovers-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19640930T200000Z
+DTEND:19640930T214500Z
+SUMMARY:Shamrock Rovers 0-2 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19641118-rangers-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19641118
+DTEND;VALUE=DATE:19641119
+SUMMARY:RAPID WIEN | Liga majstrov | Prvé kolo | ✈️ | Rangers
+DESCRIPTION:Začiatok: 21:30 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Ibrox Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19641118-rangers-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19641118T203000Z
+DTEND:19641118T221500Z
+SUMMARY:Rangers 1-0 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Ibrox Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19641208-rapid-wien-rangers-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19641208
+DTEND;VALUE=DATE:19641209
+SUMMARY:RAPID WIEN | Liga majstrov | Prvé kolo | 🏟️ | Rangers
+DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19641208-rapid-wien-rangers@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19641208T130000Z
+DTEND:19641208T144500Z
+SUMMARY:Rapid Wien 0-2 Rangers
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19670913-besiktas-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19670913
+DTEND;VALUE=DATE:19670914
+SUMMARY:RAPID WIEN | Liga majstrov | Prvé kolo | ✈️ | Beşiktaş 🇹
+ 🇷
+DESCRIPTION:Liga majstrov UEFA\nŠtadión: Mithatpaşa Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19670913-besiktas-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19670913
+DTEND;VALUE=DATE:19670914
+SUMMARY:Beşiktaş 0-1 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Mithatpaşa Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19670919-rapid-wien-besiktas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19670919
+DTEND;VALUE=DATE:19670920
+SUMMARY:RAPID WIEN | Liga majstrov | Prvé kolo | 🏟️ | Beşiktaş 🇹
+ 🇷
+DESCRIPTION:Liga majstrov UEFA\nŠtadión: Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19670919-rapid-wien-besiktas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19670919
+DTEND;VALUE=DATE:19670920
+SUMMARY:Rapid Wien 3-0 Beşiktaş
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19671115-rapid-wien-eintracht-braunschweig-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19671115
+DTEND;VALUE=DATE:19671116
+SUMMARY:RAPID WIEN | Liga majstrov | Druhé kolo | 🏟️ | Eintracht Brau
+ nschweig
+DESCRIPTION:Liga majstrov UEFA\nŠtadión: Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19671115-rapid-wien-eintracht-braunschweig@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19671115
+DTEND;VALUE=DATE:19671116
+SUMMARY:Rapid Wien 1-0 Eintracht Braunschweig
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19671129-eintracht-braunschweig-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19671129
+DTEND;VALUE=DATE:19671130
+SUMMARY:RAPID WIEN | Liga majstrov | Druhé kolo | ✈️ | Eintracht Braun
+ schweig
+DESCRIPTION:Liga majstrov UEFA\nŠtadión: Eintracht-Stadion\, Braunschweig
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19671129-eintracht-braunschweig-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19671129
+DTEND;VALUE=DATE:19671130
+SUMMARY:Eintracht Braunschweig 2-0 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Eintracht-Stadion\, Braunschweig
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19680918-rosenborg-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19680918
+DTEND;VALUE=DATE:19680919
+SUMMARY:RAPID WIEN | Liga majstrov | Prvé kolo | ✈️ | Rosenborg
+DESCRIPTION:Liga majstrov UEFA\nŠtadión: Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19680918-rosenborg-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19680918
+DTEND;VALUE=DATE:19680919
+SUMMARY:Rosenborg 1-3 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19681002-rapid-wien-rosenborg-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19681002
+DTEND;VALUE=DATE:19681003
+SUMMARY:RAPID WIEN | Liga majstrov | Prvé kolo | 🏟️ | Rosenborg
+DESCRIPTION:Liga majstrov UEFA\nŠtadión: Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19681002-rapid-wien-rosenborg@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19681002
+DTEND;VALUE=DATE:19681003
+SUMMARY:Rapid Wien 3-3 Rosenborg
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19681120-rapid-wien-real-madrid-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19681120
+DTEND;VALUE=DATE:19681121
+SUMMARY:RAPID WIEN | Liga majstrov | Druhé kolo | 🏟️ | Real Madrid 
+ 🇪🇸
+DESCRIPTION:Liga majstrov UEFA\nŠtadión: Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19681120-rapid-wien-real-madrid@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19681120
+DTEND;VALUE=DATE:19681121
+SUMMARY:Rapid Wien 1-0 Real Madrid
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19681204-real-madrid-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19681204
+DTEND;VALUE=DATE:19681205
+SUMMARY:RAPID WIEN | Liga majstrov | Druhé kolo | ✈️ | Real Madrid 
+ 🇪🇸
+DESCRIPTION:Liga majstrov UEFA\nŠtadión: Santiago Bernabéu Stadium\, Mad
+ rid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19681204-real-madrid-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19681204
+DTEND;VALUE=DATE:19681205
+SUMMARY:Real Madrid 2-1 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Santiago Bernabéu Stadium\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19690226-manchester-united-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19690226
+DTEND;VALUE=DATE:19690227
+SUMMARY:RAPID WIEN | Liga majstrov | Štvrťfinále | ✈️ | Manchester U
+ nited 🇬🇧
+DESCRIPTION:Liga majstrov UEFA\nŠtadión: Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19690226-manchester-united-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19690226
+DTEND;VALUE=DATE:19690227
+SUMMARY:Manchester United 3-0 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19690305-rapid-wien-manchester-united-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19690305
+DTEND;VALUE=DATE:19690306
+SUMMARY:RAPID WIEN | Liga majstrov | Štvrťfinále | 🏟️ | Manchester 
+ United 🇬🇧
+DESCRIPTION:Liga majstrov UEFA\nŠtadión: Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19690305-rapid-wien-manchester-united@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19690305
+DTEND;VALUE=DATE:19690306
+SUMMARY:Rapid Wien 0-0 Manchester United
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19820915-avenir-beggen-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19820915
+DTEND;VALUE=DATE:19820916
+SUMMARY:RAPID WIEN | Liga majstrov | Prvé kolo | ✈️ | Avenir Beggen
+DESCRIPTION:Liga majstrov UEFA\nŠtadión: Stade Josy Barthel\, Luxembourg 
+ City
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19820915-avenir-beggen-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19820915
+DTEND;VALUE=DATE:19820916
+SUMMARY:Avenir Beggen 0-5 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Stade Josy Barthel\, Luxembourg City
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19820929-rapid-wien-avenir-beggen-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:RAPID WIEN | Liga majstrov | Prvé kolo | 🏟️ | Avenir Beggen
+DESCRIPTION:Liga majstrov UEFA\nŠtadión: Gerhard-Hanappi-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19820929-rapid-wien-avenir-beggen@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:Rapid Wien 8-0 Avenir Beggen
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Gerhard-Hanappi-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19821020-rapid-wien-widzew-odz-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19821020
+DTEND;VALUE=DATE:19821021
+SUMMARY:RAPID WIEN | Liga majstrov | Druhé kolo | 🏟️ | Widzew Łódź
+DESCRIPTION:Liga majstrov UEFA\nŠtadión: Gerhard-Hanappi-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19821020-rapid-wien-widzew-odz@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19821020
+DTEND;VALUE=DATE:19821021
+SUMMARY:Rapid Wien 2-1 Widzew Łódź
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Gerhard-Hanappi-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19821103-widzew-odz-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19821103
+DTEND;VALUE=DATE:19821104
+SUMMARY:RAPID WIEN | Liga majstrov | Druhé kolo | ✈️ | Widzew Łódź
+DESCRIPTION:Liga majstrov UEFA\nŠtadión: ŁKS Stadium\, Łódź
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19821103-widzew-odz-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19821103
+DTEND;VALUE=DATE:19821104
+SUMMARY:Widzew Łódź 5-3 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:ŁKS Stadium\, Łódź
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19830914-rapid-wien-nantes-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19830914
+DTEND;VALUE=DATE:19830915
+SUMMARY:RAPID WIEN | Liga majstrov | Prvé kolo | 🏟️ | Nantes
+DESCRIPTION:Liga majstrov UEFA\nŠtadión: Gerhard-Hanappi-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19830914-rapid-wien-nantes@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19830914
+DTEND;VALUE=DATE:19830915
+SUMMARY:Rapid Wien 3-0 Nantes
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Gerhard-Hanappi-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19830928-nantes-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19830928
+DTEND;VALUE=DATE:19830929
+SUMMARY:RAPID WIEN | Liga majstrov | Prvé kolo | ✈️ | Nantes
+DESCRIPTION:Liga majstrov UEFA\nŠtadión: Stade Marcel-Saupin\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19830928-nantes-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19830928
+DTEND;VALUE=DATE:19830929
+SUMMARY:Nantes 3-1 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Stade Marcel-Saupin\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19831019-bohemians-prague-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19831019
+DTEND;VALUE=DATE:19831020
+SUMMARY:RAPID WIEN | Liga majstrov | Druhé kolo | ✈️ | Bohemians Pragu
+ e
+DESCRIPTION:Liga majstrov UEFA\nŠtadión: Ďolíček\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19831019-bohemians-prague-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19831019
+DTEND;VALUE=DATE:19831020
+SUMMARY:Bohemians Prague 2-1 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Ďolíček\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19831102-rapid-wien-bohemians-prague-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19831102
+DTEND;VALUE=DATE:19831103
+SUMMARY:RAPID WIEN | Liga majstrov | Druhé kolo | 🏟️ | Bohemians Prag
+ ue
+DESCRIPTION:Liga majstrov UEFA\nŠtadión: Gerhard-Hanappi-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19831102-rapid-wien-bohemians-prague@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19831102
+DTEND;VALUE=DATE:19831103
+SUMMARY:Rapid Wien 1-0 Bohemians Prague
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Gerhard-Hanappi-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19840307-rapid-wien-dundee-united-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19840307
+DTEND;VALUE=DATE:19840308
+SUMMARY:RAPID WIEN | Liga majstrov | Štvrťfinále | 🏟️ | Dundee Unit
+ ed
+DESCRIPTION:Liga majstrov UEFA\nŠtadión: Gerhard-Hanappi-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19840307-rapid-wien-dundee-united@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19840307
+DTEND;VALUE=DATE:19840308
+SUMMARY:Rapid Wien 2-1 Dundee United
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Gerhard-Hanappi-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19840321-dundee-united-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19840321
+DTEND;VALUE=DATE:19840322
+SUMMARY:RAPID WIEN | Liga majstrov | Štvrťfinále | ✈️ | Dundee Unite
+ d
+DESCRIPTION:Liga majstrov UEFA\nŠtadión: Tannadice Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19840321-dundee-united-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19840321
+DTEND;VALUE=DATE:19840322
+SUMMARY:Dundee United 1-0 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Tannadice Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19870916-rapid-wien-amrun-spartans-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:RAPID WIEN | Liga majstrov | Prvé kolo | 🏟️ | Ħamrun Spartan
+ s
+DESCRIPTION:Začiatok: 19:30 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Gerhard Hanappi Stadium\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19870916-rapid-wien-amrun-spartans@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19870916T173000Z
+DTEND:19870916T191500Z
+SUMMARY:Rapid Wien 6-0 Ħamrun Spartans
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Gerhard Hanappi Stadium\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19870930-amrun-spartans-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:RAPID WIEN | Liga majstrov | Prvé kolo | ✈️ | Ħamrun Spartans
+DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: National Stadium\, Attard
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19870930-amrun-spartans-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19870930T130000Z
+DTEND:19870930T144500Z
+SUMMARY:Ħamrun Spartans 0-1 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:National Stadium\, Attard
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19871021-rapid-wien-psv-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19871021
+DTEND;VALUE=DATE:19871022
+SUMMARY:RAPID WIEN | Liga majstrov | Druhé kolo | 🏟️ | PSV 🇳🇱
+DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Gerhard Hanappi Stadium\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19871021-rapid-wien-psv@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19871021T173000Z
+DTEND:19871021T191500Z
+SUMMARY:Rapid Wien 1-2 PSV
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Gerhard Hanappi Stadium\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19871104-psv-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19871104
+DTEND;VALUE=DATE:19871105
+SUMMARY:RAPID WIEN | Liga majstrov | Druhé kolo | ✈️ | PSV 🇳🇱
+DESCRIPTION:Začiatok: 19:30 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19871104-psv-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19871104T183000Z
+DTEND:19871104T201500Z
+SUMMARY:PSV 2-0 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19880907-rapid-wien-galatasaray-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:RAPID WIEN | Liga majstrov | Prvé kolo | 🏟️ | Galatasaray 
+ 🇹🇷
+DESCRIPTION:Začiatok: 19:30 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Gerhard-Hanappi-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19880907-rapid-wien-galatasaray@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19880907T173000Z
+DTEND:19880907T191500Z
+SUMMARY:Rapid Wien 2-1 Galatasaray
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Gerhard-Hanappi-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19881005-galatasaray-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:RAPID WIEN | Liga majstrov | Prvé kolo | ✈️ | Galatasaray 🇹
+ 🇷
+DESCRIPTION:Liga majstrov UEFA\nŠtadión: Ali Sami Yen Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19881005-galatasaray-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:Galatasaray 2-0 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Ali Sami Yen Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19960911-rapid-wien-fenerbahce-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19960911
+DTEND;VALUE=DATE:19960912
+SUMMARY:RAPID WIEN | Liga majstrov | K1 | 🏟️ | Fenerbahçe 🇹🇷
+DESCRIPTION:Začiatok: 20:30 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Ernst-Happel-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19960911-rapid-wien-fenerbahce@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19960911T183000Z
+DTEND:19960911T201500Z
+SUMMARY:Rapid Wien 1-1 Fenerbahçe
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Ernst-Happel-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19960925-manchester-united-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19960925
+DTEND;VALUE=DATE:19960926
+SUMMARY:RAPID WIEN | Liga majstrov | K2 | ✈️ | Manchester United 🇬
+ 🇧
+DESCRIPTION:Začiatok: 19:30 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19960925-manchester-united-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19960925T173000Z
+DTEND:19960925T191500Z
+SUMMARY:Manchester United 2-0 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19961016-rapid-wien-juventus-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19961016
+DTEND;VALUE=DATE:19961017
+SUMMARY:RAPID WIEN | Liga majstrov | K3 | 🏟️ | Juventus 🇮🇹
+DESCRIPTION:Začiatok: 20:30 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Ernst-Happel-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19961016-rapid-wien-juventus@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19961016T183000Z
+DTEND:19961016T201500Z
+SUMMARY:Rapid Wien 1-1 Juventus
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Ernst-Happel-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19961030-juventus-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19961030
+DTEND;VALUE=DATE:19961031
+SUMMARY:RAPID WIEN | Liga majstrov | K4 | ✈️ | Juventus 🇮🇹
+DESCRIPTION:Začiatok: 20:30 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Stadio delle Alpi\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19961030-juventus-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19961030T193000Z
+DTEND:19961030T211500Z
+SUMMARY:Juventus 5-0 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Stadio delle Alpi\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19961120-fenerbahce-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19961120
+DTEND;VALUE=DATE:19961121
+SUMMARY:RAPID WIEN | Liga majstrov | K5 | ✈️ | Fenerbahçe 🇹🇷
+DESCRIPTION:Začiatok: 21:30 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19961120-fenerbahce-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19961120T203000Z
+DTEND:19961120T221500Z
+SUMMARY:Fenerbahçe 1-0 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19961204-rapid-wien-manchester-united-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19961204
+DTEND;VALUE=DATE:19961205
+SUMMARY:RAPID WIEN | Liga majstrov | K6 | 🏟️ | Manchester United 🇬
+ 🇧
+DESCRIPTION:Začiatok: 20:30 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Ernst-Happel-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19961204-rapid-wien-manchester-united@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19961204T193000Z
+DTEND:19961204T211500Z
+SUMMARY:Rapid Wien 0-2 Manchester United
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Ernst-Happel-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20050914-rapid-wien-bayern-munchen-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20050914
+DTEND;VALUE=DATE:20050915
+SUMMARY:RAPID WIEN | Liga majstrov | K1 | 🏟️ | Bayern München 🇩
+ 🇪
+DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Ernst-Happel-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20050914-rapid-wien-bayern-munchen@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20050914T184500Z
+DTEND:20050914T203000Z
+SUMMARY:Rapid Wien 0-1 Bayern München
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Ernst-Happel-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20050927-juventus-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20050927
+DTEND;VALUE=DATE:20050928
+SUMMARY:RAPID WIEN | Liga majstrov | K2 | ✈️ | Juventus 🇮🇹
+DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Stadio delle Alpi\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20050927-juventus-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20050927T184500Z
+DTEND:20050927T203000Z
+SUMMARY:Juventus 3-0 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Stadio delle Alpi\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20051018-rapid-wien-club-brugge-kv-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20051018
+DTEND;VALUE=DATE:20051019
+SUMMARY:RAPID WIEN | Liga majstrov | K3 | 🏟️ | Club Brugge KV 🇧🇪
+DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Ernst-Happel-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20051018-rapid-wien-club-brugge-kv@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20051018T184500Z
+DTEND:20051018T203000Z
+SUMMARY:Rapid Wien 0-1 Club Brugge KV
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Ernst-Happel-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20051102-club-brugge-kv-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20051102
+DTEND;VALUE=DATE:20051103
+SUMMARY:RAPID WIEN | Liga majstrov | K4 | ✈️ | Club Brugge KV 🇧🇪
+DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Jan Breydel Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20051102-club-brugge-kv-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20051102T194500Z
+DTEND:20051102T213000Z
+SUMMARY:Club Brugge KV 3-2 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Jan Breydel Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20051122-bayern-munchen-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20051122
+DTEND;VALUE=DATE:20051123
+SUMMARY:RAPID WIEN | Liga majstrov | K5 | ✈️ | Bayern München 🇩🇪
+DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Allianz Arena\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20051122-bayern-munchen-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20051122T194500Z
+DTEND:20051122T213000Z
+SUMMARY:Bayern München 4-0 Rapid Wien
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Allianz Arena\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20051207-rapid-wien-juventus-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20051207
+DTEND;VALUE=DATE:20051208
+SUMMARY:RAPID WIEN | Liga majstrov | K6 | 🏟️ | Juventus 🇮🇹
+DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
+ ón: Ernst-Happel-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20051207-rapid-wien-juventus@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20051207T194500Z
+DTEND:20051207T213000Z
+SUMMARY:Rapid Wien 1-3 Juventus
+DESCRIPTION:Liga majstrov UEFA
+LOCATION:Ernst-Happel-Stadion\, Vienna
+END:VEVENT
+END:VCALENDAR

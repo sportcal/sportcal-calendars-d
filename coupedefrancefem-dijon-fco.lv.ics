@@ -8,26 +8,26 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:coupedefrancefem-20260110-dijon-fco-toulouse-fc-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T215439Z
 DTSTART;VALUE=DATE:20260110
 DTEND;VALUE=DATE:20260111
 SUMMARY:DIJON | Francijas sieviešu kauss | Sešpadsmitdaļfināls | 🏟
- ️ | Toulouse FC 🇫🇷
+ ️ | Toulouse 🇫🇷
 DESCRIPTION:Spēles sākums: 12:30 (Europe/Madrid) · Francijas sieviešu k
  auss\nStadions: Stade Gaston Gérard\, Dijon
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrancefem-20260110-dijon-fco-toulouse-fc@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T215439Z
 DTSTART:20260110T113000Z
 DTEND:20260110T131500Z
-SUMMARY:Dijon FCO 4-1 Toulouse FC
+SUMMARY:Dijon FCO 4-1 Toulouse
 DESCRIPTION:Francijas sieviešu kauss
 LOCATION:Stade Gaston Gérard\, Dijon
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrancefem-20260125-dijon-fco-fc-fleury-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T215439Z
 DTSTART;VALUE=DATE:20260125
 DTEND;VALUE=DATE:20260126
 SUMMARY:DIJON | Francijas sieviešu kauss | Astotdaļfināls | 🏟️ | FC
@@ -37,7 +37,7 @@ DESCRIPTION:Spēles sākums: 14:30 (Europe/Madrid) · Francijas sieviešu k
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrancefem-20260125-dijon-fco-fc-fleury@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T215439Z
 DTSTART:20260125T133000Z
 DTEND:20260125T151500Z
 SUMMARY:Dijon FCO 1-0 FC Fleury
@@ -45,8 +45,8 @@ DESCRIPTION:Francijas sieviešu kauss
 LOCATION:Stade Gaston Gérard\, Dijon
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrancefem-20260318-dijon-fco-paris-saint-germain-dia@sportcal
-DTSTAMP:20261216T004403Z
+UID:coupedefrancefem-20260318-dijon-fco-paris-saint-germain-fc-dia@sportcal
+DTSTAMP:20261216T215439Z
 DTSTART;VALUE=DATE:20260318
 DTEND;VALUE=DATE:20260319
 SUMMARY:DIJON | Francijas sieviešu kauss | Ceturtdaļfināli | 🏟️ | P
@@ -55,8 +55,8 @@ DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Francijas sieviešu k
  auss\nStadions: Stade Gaston Gérard\, Dijon
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrancefem-20260318-dijon-fco-paris-saint-germain@sportcal
-DTSTAMP:20261216T004403Z
+UID:coupedefrancefem-20260318-dijon-fco-paris-saint-germain-fc@sportcal
+DTSTAMP:20261216T215439Z
 DTSTART:20260318T160000Z
 DTEND:20260318T174500Z
 SUMMARY:Dijon FCO 1-2 Paris Saint-Germain

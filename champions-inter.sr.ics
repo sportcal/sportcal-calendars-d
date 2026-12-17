@@ -7,8 +7,2510 @@ X-WR-CALNAME:Inter · Liga šampiona
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
+UID:champions-19630918-everton-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19630918
+DTEND;VALUE=DATE:19630919
+SUMMARY:INTER | Liga šampiona | Preliminarno kolo | ✈️ | Everton
+DESCRIPTION:Početak: 21:30 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19630918-everton-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19630918T203000Z
+DTEND:19630918T221500Z
+SUMMARY:Everton 0-0 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19630925-inter-everton-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19630925
+DTEND;VALUE=DATE:19630926
+SUMMARY:INTER | Liga šampiona | Preliminarno kolo | 🏟️ | Everton
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19630925-inter-everton@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19630925T200000Z
+DTEND:19630925T214500Z
+SUMMARY:Inter 1-0 Everton
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19631127-inter-as-monaco-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19631127
+DTEND;VALUE=DATE:19631128
+SUMMARY:INTER | Liga šampiona | Prvo kolo | 🏟️ | AS Monaco 🇲🇨
+DESCRIPTION:Početak: 21:15 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19631127-inter-as-monaco@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19631127T201500Z
+DTEND:19631127T220000Z
+SUMMARY:Inter 1-0 AS Monaco
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19631204-as-monaco-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19631204
+DTEND;VALUE=DATE:19631205
+SUMMARY:INTER | Liga šampiona | Prvo kolo | ✈️ | AS Monaco 🇲🇨
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19631204-as-monaco-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19631204T140000Z
+DTEND:19631204T154500Z
+SUMMARY:AS Monaco 1-3 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19640226-partizan-belgrade-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19640226
+DTEND;VALUE=DATE:19640227
+SUMMARY:INTER | Liga šampiona | Četvrtfinala | ✈️ | Partizan Belgrade
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19640226-partizan-belgrade-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19640226T140000Z
+DTEND:19640226T154500Z
+SUMMARY:Partizan Belgrade 0-2 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19640304-inter-partizan-belgrade-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19640304
+DTEND;VALUE=DATE:19640305
+SUMMARY:INTER | Liga šampiona | Četvrtfinala | 🏟️ | Partizan Belgrad
+ e
+DESCRIPTION:Početak: 15:30 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19640304-inter-partizan-belgrade@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19640304T143000Z
+DTEND:19640304T161500Z
+SUMMARY:Inter 2-1 Partizan Belgrade
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19640415-borussia-dortmund-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19640415
+DTEND;VALUE=DATE:19640416
+SUMMARY:INTER | Liga šampiona | Polufinala | ✈️ | Borussia Dortmund 
+ 🇩🇪
+DESCRIPTION:Početak: 19:30 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Stadion Rote Erde\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19640415-borussia-dortmund-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19640415T183000Z
+DTEND:19640415T201500Z
+SUMMARY:Borussia Dortmund 2-2 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Stadion Rote Erde\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19640429-inter-borussia-dortmund-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19640429
+DTEND;VALUE=DATE:19640430
+SUMMARY:INTER | Liga šampiona | Polufinala | 🏟️ | Borussia Dortmund 
+ 🇩🇪
+DESCRIPTION:Početak: 21:15 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19640429-inter-borussia-dortmund@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19640429T201500Z
+DTEND:19640429T220000Z
+SUMMARY:Inter 2-0 Borussia Dortmund
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19640527-inter-real-madrid-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19640527
+DTEND;VALUE=DATE:19640528
+SUMMARY:INTER | Liga šampiona | Finale | 🏟️ | Real Madrid 🇪🇸
+DESCRIPTION:UEFA Liga šampiona\nStadion: Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19640527-inter-real-madrid@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19640527
+DTEND;VALUE=DATE:19640528
+SUMMARY:Inter 3-1 Real Madrid
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19641111-inter-dinamo-bucuresti-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19641111
+DTEND;VALUE=DATE:19641112
+SUMMARY:INTER | Liga šampiona | Prvo kolo | 🏟️ | Dinamo București
+DESCRIPTION:Početak: 19:15 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19641111-inter-dinamo-bucuresti@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19641111T181500Z
+DTEND:19641111T200000Z
+SUMMARY:Inter 6-0 Dinamo București
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19641203-dinamo-bucuresti-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19641203
+DTEND;VALUE=DATE:19641204
+SUMMARY:INTER | Liga šampiona | Prvo kolo | ✈️ | Dinamo București
+DESCRIPTION:Početak: 12:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Stadionul August 23\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19641203-dinamo-bucuresti-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19641203T114500Z
+DTEND:19641203T133000Z
+SUMMARY:Dinamo București 0-1 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Stadionul August 23\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19650217-inter-rangers-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19650217
+DTEND;VALUE=DATE:19650218
+SUMMARY:INTER | Liga šampiona | Četvrtfinala | 🏟️ | Rangers
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19650217-inter-rangers@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19650217T200000Z
+DTEND:19650217T214500Z
+SUMMARY:Inter 3-1 Rangers
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19650303-rangers-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19650303
+DTEND;VALUE=DATE:19650304
+SUMMARY:INTER | Liga šampiona | Četvrtfinala | ✈️ | Rangers
+DESCRIPTION:Početak: 21:30 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Ibrox Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19650303-rangers-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19650303T203000Z
+DTEND:19650303T221500Z
+SUMMARY:Rangers 1-0 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Ibrox Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19650504-liverpool-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19650504
+DTEND;VALUE=DATE:19650505
+SUMMARY:INTER | Liga šampiona | Polufinala | ✈️ | Liverpool 🇬🇧
+DESCRIPTION:Početak: 19:30 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19650504-liverpool-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19650504T183000Z
+DTEND:19650504T201500Z
+SUMMARY:Liverpool 3-1 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19650512-inter-liverpool-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19650512
+DTEND;VALUE=DATE:19650513
+SUMMARY:INTER | Liga šampiona | Polufinala | 🏟️ | Liverpool 🇬🇧
+DESCRIPTION:Početak: 21:15 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19650512-inter-liverpool@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19650512T201500Z
+DTEND:19650512T220000Z
+SUMMARY:Inter 3-0 Liverpool
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19650527-inter-benfica-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19650527
+DTEND;VALUE=DATE:19650528
+SUMMARY:INTER | Liga šampiona | Finale | 🏟️ | Benfica 🇵🇹
+DESCRIPTION:Početak: 21:30 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19650527-inter-benfica@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19650527T203000Z
+DTEND:19650527T221500Z
+SUMMARY:Inter 1-0 Benfica
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19651201-dinamo-bucuresti-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19651201
+DTEND;VALUE=DATE:19651202
+SUMMARY:INTER | Liga šampiona | Prvo kolo | ✈️ | Dinamo București
+DESCRIPTION:UEFA Liga šampiona\nStadion: Stadionul August 23\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19651201-dinamo-bucuresti-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19651201
+DTEND;VALUE=DATE:19651202
+SUMMARY:Dinamo București 2-1 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Stadionul August 23\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19651216-inter-dinamo-bucuresti-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19651216
+DTEND;VALUE=DATE:19651217
+SUMMARY:INTER | Liga šampiona | Prvo kolo | 🏟️ | Dinamo București
+DESCRIPTION:UEFA Liga šampiona\nStadion: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19651216-inter-dinamo-bucuresti@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19651216
+DTEND;VALUE=DATE:19651217
+SUMMARY:Inter 2-0 Dinamo București
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660223-inter-ferencvarosi-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19660223
+DTEND;VALUE=DATE:19660224
+SUMMARY:INTER | Liga šampiona | Četvrtfinala | 🏟️ | Ferencvarosi 
+ 🇭🇺
+DESCRIPTION:UEFA Liga šampiona\nStadion: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660223-inter-ferencvarosi@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19660223
+DTEND;VALUE=DATE:19660224
+SUMMARY:Inter 4-0 Ferencvarosi
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660302-ferencvarosi-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19660302
+DTEND;VALUE=DATE:19660303
+SUMMARY:INTER | Liga šampiona | Četvrtfinala | ✈️ | Ferencvarosi 🇭
+ 🇺
+DESCRIPTION:UEFA Liga šampiona\nStadion: Népstadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660302-ferencvarosi-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19660302
+DTEND;VALUE=DATE:19660303
+SUMMARY:Ferencvarosi 1-1 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Népstadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660413-real-madrid-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19660413
+DTEND;VALUE=DATE:19660414
+SUMMARY:INTER | Liga šampiona | Polufinala | ✈️ | Real Madrid 🇪🇸
+DESCRIPTION:UEFA Liga šampiona\nStadion: Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660413-real-madrid-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19660413
+DTEND;VALUE=DATE:19660414
+SUMMARY:Real Madrid 1-0 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660420-inter-real-madrid-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19660420
+DTEND;VALUE=DATE:19660421
+SUMMARY:INTER | Liga šampiona | Polufinala | 🏟️ | Real Madrid 🇪
+ 🇸
+DESCRIPTION:UEFA Liga šampiona\nStadion: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660420-inter-real-madrid@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19660420
+DTEND;VALUE=DATE:19660421
+SUMMARY:Inter 1-1 Real Madrid
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660928-inter-torpedo-moscow-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19660928
+DTEND;VALUE=DATE:19660929
+SUMMARY:INTER | Liga šampiona | Prvo kolo | 🏟️ | Torpedo Moscow
+DESCRIPTION:UEFA Liga šampiona\nStadion: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660928-inter-torpedo-moscow@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19660928
+DTEND;VALUE=DATE:19660929
+SUMMARY:Inter 1-0 Torpedo Moscow
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19661012-torpedo-moscow-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19661012
+DTEND;VALUE=DATE:19661013
+SUMMARY:INTER | Liga šampiona | Prvo kolo | ✈️ | Torpedo Moscow
+DESCRIPTION:UEFA Liga šampiona\nStadion: Central Lenin Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19661012-torpedo-moscow-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19661012
+DTEND;VALUE=DATE:19661013
+SUMMARY:Torpedo Moscow 0-0 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Central Lenin Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19661116-inter-vasas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19661116
+DTEND;VALUE=DATE:19661117
+SUMMARY:INTER | Liga šampiona | Drugo kolo | 🏟️ | Vasas
+DESCRIPTION:UEFA Liga šampiona\nStadion: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19661116-inter-vasas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19661116
+DTEND;VALUE=DATE:19661117
+SUMMARY:Inter 2-1 Vasas
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19661208-vasas-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19661208
+DTEND;VALUE=DATE:19661209
+SUMMARY:INTER | Liga šampiona | Drugo kolo | ✈️ | Vasas
+DESCRIPTION:UEFA Liga šampiona\nStadion: Népstadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19661208-vasas-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19661208
+DTEND;VALUE=DATE:19661209
+SUMMARY:Vasas 0-2 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Népstadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19670215-inter-real-madrid-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19670215
+DTEND;VALUE=DATE:19670216
+SUMMARY:INTER | Liga šampiona | Četvrtfinala | 🏟️ | Real Madrid 🇪
+ 🇸
+DESCRIPTION:UEFA Liga šampiona\nStadion: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19670215-inter-real-madrid@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19670215
+DTEND;VALUE=DATE:19670216
+SUMMARY:Inter 1-0 Real Madrid
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19670301-real-madrid-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19670301
+DTEND;VALUE=DATE:19670302
+SUMMARY:INTER | Liga šampiona | Četvrtfinala | ✈️ | Real Madrid 🇪
+ 🇸
+DESCRIPTION:UEFA Liga šampiona\nStadion: Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19670301-real-madrid-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19670301
+DTEND;VALUE=DATE:19670302
+SUMMARY:Real Madrid 0-2 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19670419-inter-cska-sofia-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19670419
+DTEND;VALUE=DATE:19670420
+SUMMARY:INTER | Liga šampiona | Polufinala | 🏟️ | CSKA Sofia 🇧🇬
+DESCRIPTION:UEFA Liga šampiona\nStadion: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19670419-inter-cska-sofia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19670419
+DTEND;VALUE=DATE:19670420
+SUMMARY:Inter 1-1 CSKA Sofia
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19670426-cska-sofia-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19670426
+DTEND;VALUE=DATE:19670427
+SUMMARY:INTER | Liga šampiona | Polufinala | ✈️ | CSKA Sofia 🇧🇬
+DESCRIPTION:UEFA Liga šampiona\nStadion: Vasil Levski National Stadium\, S
+ ofia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19670426-cska-sofia-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19670426
+DTEND;VALUE=DATE:19670427
+SUMMARY:CSKA Sofia 1-1 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19670503-inter-cska-sofia-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19670503
+DTEND;VALUE=DATE:19670504
+SUMMARY:INTER | Liga šampiona | Polufinala | 🏟️ | CSKA Sofia 🇧🇬
+DESCRIPTION:UEFA Liga šampiona\nStadion: Stadio Comunale\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19670503-inter-cska-sofia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19670503
+DTEND;VALUE=DATE:19670504
+SUMMARY:Inter 1-0 CSKA Sofia
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Stadio Comunale\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19670525-inter-celtic-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19670525
+DTEND;VALUE=DATE:19670526
+SUMMARY:INTER | Liga šampiona | Finale | 🏟️ | Celtic 🇬🇧
+DESCRIPTION:UEFA Liga šampiona\nStadion: Estádio Nacional\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19670525-inter-celtic@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19670525
+DTEND;VALUE=DATE:19670526
+SUMMARY:Inter 1-2 Celtic
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Estádio Nacional\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19710915-inter-aek-athene-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19710915
+DTEND;VALUE=DATE:19710916
+SUMMARY:INTER | Liga šampiona | Prvo kolo | 🏟️ | AEK Athene 🇬🇷
+DESCRIPTION:UEFA Liga šampiona\nStadion: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19710915-inter-aek-athene@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19710915
+DTEND;VALUE=DATE:19710916
+SUMMARY:Inter 4-1 AEK Athene
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19710929-aek-athene-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:INTER | Liga šampiona | Prvo kolo | ✈️ | AEK Athene 🇬🇷
+DESCRIPTION:UEFA Liga šampiona\nStadion: AEK Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19710929-aek-athene-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:AEK Athene 3-2 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:AEK Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19711020-borussia-monchengladbach-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19711020
+DTEND;VALUE=DATE:19711021
+SUMMARY:INTER | Liga šampiona | Drugo kolo | ✈️ | Borussia Mönchengla
+ dbach
+DESCRIPTION:UEFA Liga šampiona\nStadion: Bökelbergstadion\, Mönchengladb
+ ach
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19711020-borussia-monchengladbach-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19711020
+DTEND;VALUE=DATE:19711021
+SUMMARY:Borussia Mönchengladbach 7-1 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Bökelbergstadion\, Mönchengladbach
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19711103-inter-borussia-monchengladbach-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19711103
+DTEND;VALUE=DATE:19711104
+SUMMARY:INTER | Liga šampiona | Drugo kolo | 🏟️ | Borussia Mönchengl
+ adbach
+DESCRIPTION:UEFA Liga šampiona\nStadion: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19711103-inter-borussia-monchengladbach@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19711103
+DTEND;VALUE=DATE:19711104
+SUMMARY:Inter 4-2 Borussia Mönchengladbach
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19711201-borussia-monchengladbach-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19711201
+DTEND;VALUE=DATE:19711202
+SUMMARY:INTER | Liga šampiona | Drugo kolo | ✈️ | Borussia Mönchengla
+ dbach
+DESCRIPTION:UEFA Liga šampiona\nStadion: Olympiastadion\, West Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19711201-borussia-monchengladbach-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19711201
+DTEND;VALUE=DATE:19711202
+SUMMARY:Borussia Mönchengladbach 0-0 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Olympiastadion\, West Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19720308-inter-standard-liege-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19720308
+DTEND;VALUE=DATE:19720309
+SUMMARY:INTER | Liga šampiona | Četvrtfinala | 🏟️ | Standard Liège
+DESCRIPTION:UEFA Liga šampiona\nStadion: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19720308-inter-standard-liege@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19720308
+DTEND;VALUE=DATE:19720309
+SUMMARY:Inter 1-0 Standard Liège
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19720322-standard-liege-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19720322
+DTEND;VALUE=DATE:19720323
+SUMMARY:INTER | Liga šampiona | Četvrtfinala | ✈️ | Standard Liège
+DESCRIPTION:UEFA Liga šampiona\nStadion: Sclessin\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19720322-standard-liege-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19720322
+DTEND;VALUE=DATE:19720323
+SUMMARY:Standard Liège 2-1 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Sclessin\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19720405-inter-celtic-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19720405
+DTEND;VALUE=DATE:19720406
+SUMMARY:INTER | Liga šampiona | Polufinala | 🏟️ | Celtic 🇬🇧
+DESCRIPTION:UEFA Liga šampiona\nStadion: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19720405-inter-celtic@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19720405
+DTEND;VALUE=DATE:19720406
+SUMMARY:Inter 0-0 Celtic
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19720419-celtic-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19720419
+DTEND;VALUE=DATE:19720420
+SUMMARY:INTER | Liga šampiona | Polufinala | ✈️ | Celtic 🇬🇧
+DESCRIPTION:UEFA Liga šampiona\nStadion: Celtic Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19720419-celtic-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19720419
+DTEND;VALUE=DATE:19720420
+SUMMARY:Celtic 0-0 Inter
+DESCRIPTION:UEFA Liga šampiona\nInter won 5–4 on penalties.
+LOCATION:Celtic Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19720531-inter-ajax-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19720531
+DTEND;VALUE=DATE:19720601
+SUMMARY:INTER | Liga šampiona | Finale | 🏟️ | Ajax 🇳🇱
+DESCRIPTION:UEFA Liga šampiona\nStadion: De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19720531-inter-ajax@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19720531
+DTEND;VALUE=DATE:19720601
+SUMMARY:Inter 0-2 Ajax
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19800917-inter-cs-universitatea-craiova-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19800917
+DTEND;VALUE=DATE:19800918
+SUMMARY:INTER | Liga šampiona | Prvo kolo | 🏟️ | CS Universitatea Cra
+ iova 🇷🇴
+DESCRIPTION:UEFA Liga šampiona\nStadion: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19800917-inter-cs-universitatea-craiova@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19800917
+DTEND;VALUE=DATE:19800918
+SUMMARY:Inter 2-0 CS Universitatea Craiova
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19801001-cs-universitatea-craiova-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:INTER | Liga šampiona | Prvo kolo | ✈️ | CS Universitatea Crai
+ ova 🇷🇴
+DESCRIPTION:UEFA Liga šampiona\nStadion: Stadionul Central\, Craiova
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19801001-cs-universitatea-craiova-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:CS Universitatea Craiova 1-1 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Stadionul Central\, Craiova
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19801022-nantes-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19801022
+DTEND;VALUE=DATE:19801023
+SUMMARY:INTER | Liga šampiona | Drugo kolo | ✈️ | Nantes
+DESCRIPTION:UEFA Liga šampiona\nStadion: Stade Marcel Saupin\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19801022-nantes-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19801022
+DTEND;VALUE=DATE:19801023
+SUMMARY:Nantes 1-2 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Stade Marcel Saupin\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19801105-inter-nantes-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19801105
+DTEND;VALUE=DATE:19801106
+SUMMARY:INTER | Liga šampiona | Drugo kolo | 🏟️ | Nantes
+DESCRIPTION:UEFA Liga šampiona\nStadion: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19801105-inter-nantes@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19801105
+DTEND;VALUE=DATE:19801106
+SUMMARY:Inter 1-1 Nantes
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19810304-inter-red-star-belgrade-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19810304
+DTEND;VALUE=DATE:19810305
+SUMMARY:INTER | Liga šampiona | Četvrtfinala | 🏟️ | Red Star Belgrad
+ e 🇷🇸
+DESCRIPTION:UEFA Liga šampiona\nStadion: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19810304-inter-red-star-belgrade@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19810304
+DTEND;VALUE=DATE:19810305
+SUMMARY:Inter 1-1 Red Star Belgrade
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19810318-red-star-belgrade-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19810318
+DTEND;VALUE=DATE:19810319
+SUMMARY:INTER | Liga šampiona | Četvrtfinala | ✈️ | Red Star Belgrade
+  🇷🇸
+DESCRIPTION:UEFA Liga šampiona\nStadion: Marakana\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19810318-red-star-belgrade-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19810318
+DTEND;VALUE=DATE:19810319
+SUMMARY:Red Star Belgrade 0-1 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Marakana\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19810408-real-madrid-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19810408
+DTEND;VALUE=DATE:19810409
+SUMMARY:INTER | Liga šampiona | Polufinala | ✈️ | Real Madrid 🇪🇸
+DESCRIPTION:UEFA Liga šampiona\nStadion: Santiago Bernabéu Stadium\, Madr
+ id
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19810408-real-madrid-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19810408
+DTEND;VALUE=DATE:19810409
+SUMMARY:Real Madrid 2-0 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Santiago Bernabéu Stadium\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19810422-inter-real-madrid-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19810422
+DTEND;VALUE=DATE:19810423
+SUMMARY:INTER | Liga šampiona | Polufinala | 🏟️ | Real Madrid 🇪
+ 🇸
+DESCRIPTION:UEFA Liga šampiona\nStadion: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19810422-inter-real-madrid@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19810422
+DTEND;VALUE=DATE:19810423
+SUMMARY:Inter 1-0 Real Madrid
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19890913-malmo-ff-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19890913
+DTEND;VALUE=DATE:19890914
+SUMMARY:INTER | Liga šampiona | Prvo kolo | ✈️ | Malmö FF 🇸🇪
+DESCRIPTION:UEFA Liga šampiona\nStadion: Malmö Stadion\, Malmö
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19890913-malmo-ff-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19890913
+DTEND;VALUE=DATE:19890914
+SUMMARY:Malmö FF 1-0 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Malmö Stadion\, Malmö
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19890927-inter-malmo-ff-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19890927
+DTEND;VALUE=DATE:19890928
+SUMMARY:INTER | Liga šampiona | Prvo kolo | 🏟️ | Malmö FF 🇸🇪
+DESCRIPTION:UEFA Liga šampiona\nStadion: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19890927-inter-malmo-ff@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19890927
+DTEND;VALUE=DATE:19890928
+SUMMARY:Inter 1-1 Malmö FF
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19980916-real-madrid-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19980916
+DTEND;VALUE=DATE:19980917
+SUMMARY:INTER | Liga šampiona | K1 | ✈️ | Real Madrid 🇪🇸
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Ramón Sánchez Pizjuán\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19980916-real-madrid-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19980916T184500Z
+DTEND:19980916T203000Z
+SUMMARY:Real Madrid 2-0 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Ramón Sánchez Pizjuán\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19980930-inter-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19980930
+DTEND;VALUE=DATE:19981001
+SUMMARY:INTER | Liga šampiona | K2 | 🏟️ | SK Sturm Graz 🇦🇹
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19980930-inter-sk-sturm-graz@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19980930T184500Z
+DTEND:19980930T203000Z
+SUMMARY:Inter 1-0 SK Sturm Graz
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19981021-inter-spartak-moscow-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19981021
+DTEND;VALUE=DATE:19981022
+SUMMARY:INTER | Liga šampiona | K3 | 🏟️ | Spartak Moscow
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19981021-inter-spartak-moscow@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19981021T184500Z
+DTEND:19981021T203000Z
+SUMMARY:Inter 2-1 Spartak Moscow
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19981104-spartak-moscow-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19981104
+DTEND;VALUE=DATE:19981105
+SUMMARY:INTER | Liga šampiona | K4 | ✈️ | Spartak Moscow
+DESCRIPTION:Početak: 15:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Luzhniki Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19981104-spartak-moscow-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19981104T144500Z
+DTEND:19981104T163000Z
+SUMMARY:Spartak Moscow 1-1 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Luzhniki Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19981125-inter-real-madrid-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19981125
+DTEND;VALUE=DATE:19981126
+SUMMARY:INTER | Liga šampiona | K5 | 🏟️ | Real Madrid 🇪🇸
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19981125-inter-real-madrid@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19981125T194500Z
+DTEND:19981125T213000Z
+SUMMARY:Inter 3-1 Real Madrid
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19981209-sk-sturm-graz-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19981209
+DTEND;VALUE=DATE:19981210
+SUMMARY:INTER | Liga šampiona | K6 | ✈️ | SK Sturm Graz 🇦🇹
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Arnold Schwarzenegger-Stadion\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19981209-sk-sturm-graz-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19981209T194500Z
+DTEND:19981209T213000Z
+SUMMARY:SK Sturm Graz 0-2 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Arnold Schwarzenegger-Stadion\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19990303-manchester-united-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19990303
+DTEND;VALUE=DATE:19990304
+SUMMARY:INTER | Liga šampiona | Četvrtfinala | ✈️ | Manchester United
+  🇬🇧
+DESCRIPTION:Početak: 19:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19990303-manchester-united-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19990303T184500Z
+DTEND:19990303T203000Z
+SUMMARY:Manchester United 2-0 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19990317-inter-manchester-united-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19990317
+DTEND;VALUE=DATE:19990318
+SUMMARY:INTER | Liga šampiona | Četvrtfinala | 🏟️ | Manchester Unite
+ d 🇬🇧
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19990317-inter-manchester-united@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19990317T194500Z
+DTEND:19990317T213000Z
+SUMMARY:Inter 1-1 Manchester United
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20020917-rosenborg-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20020917
+DTEND;VALUE=DATE:20020918
+SUMMARY:INTER | Liga šampiona | K1 | ✈️ | Rosenborg
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20020917-rosenborg-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20020917T184500Z
+DTEND:20020917T203000Z
+SUMMARY:Rosenborg 2-2 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20020925-inter-ajax-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20020925
+DTEND;VALUE=DATE:20020926
+SUMMARY:INTER | Liga šampiona | K2 | 🏟️ | Ajax 🇳🇱
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20020925-inter-ajax@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20020925T184500Z
+DTEND:20020925T203000Z
+SUMMARY:Inter 1-0 Ajax
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20021002-inter-olympique-lyonnais-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20021002
+DTEND;VALUE=DATE:20021003
+SUMMARY:INTER | Liga šampiona | K3 | 🏟️ | Olympique Lyonnais 🇫🇷
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20021002-inter-olympique-lyonnais@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20021002T184500Z
+DTEND:20021002T203000Z
+SUMMARY:Inter 1-2 Olympique Lyonnais
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20021022-olympique-lyonnais-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20021022
+DTEND;VALUE=DATE:20021023
+SUMMARY:INTER | Liga šampiona | K4 | ✈️ | Olympique Lyonnais 🇫🇷
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Stade de Gerland\, Lyon
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20021022-olympique-lyonnais-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20021022T184500Z
+DTEND:20021022T203000Z
+SUMMARY:Olympique Lyonnais 3-3 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Stade de Gerland\, Lyon
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20021030-inter-rosenborg-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20021030
+DTEND;VALUE=DATE:20021031
+SUMMARY:INTER | Liga šampiona | K5 | 🏟️ | Rosenborg
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20021030-inter-rosenborg@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20021030T194500Z
+DTEND:20021030T213000Z
+SUMMARY:Inter 3-0 Rosenborg
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20021112-ajax-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20021112
+DTEND;VALUE=DATE:20021113
+SUMMARY:INTER | Liga šampiona | K6 | ✈️ | Ajax 🇳🇱
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Amsterdam Arena\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20021112-ajax-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20021112T194500Z
+DTEND:20021112T213000Z
+SUMMARY:Ajax 1-2 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Amsterdam Arena\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20021127-newcastle-united-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20021127
+DTEND;VALUE=DATE:20021128
+SUMMARY:INTER | Liga šampiona | Second group stage - K1 | ✈️ | Newcast
+ le United
+DESCRIPTION:Početak: 21:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : St James' Park\, Newcastle
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20021127-newcastle-united-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20021127T204500Z
+DTEND:20021127T223000Z
+SUMMARY:Newcastle United 1-4 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:St James' Park\, Newcastle
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20021210-inter-bayer-leverkusen-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20021210
+DTEND;VALUE=DATE:20021211
+SUMMARY:INTER | Liga šampiona | Second group stage - K2 | 🏟️ | Bayer 
+ Leverkusen 🇩🇪
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Stadio Giuseppe Meazza\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20021210-inter-bayer-leverkusen@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20021210T194500Z
+DTEND:20021210T213000Z
+SUMMARY:Inter 3-2 Bayer Leverkusen
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Stadio Giuseppe Meazza\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20030218-fc-barcelona-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20030218
+DTEND;VALUE=DATE:20030219
+SUMMARY:INTER | Liga šampiona | Second group stage - K4 | ✈️ | FC Barc
+ elona 🇪🇸
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20030218-fc-barcelona-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20030218T194500Z
+DTEND:20030218T213000Z
+SUMMARY:FC Barcelona 3-0 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20030226-inter-fc-barcelona-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20030226
+DTEND;VALUE=DATE:20030227
+SUMMARY:INTER | Liga šampiona | Second group stage - K5 | 🏟️ | FC Bar
+ celona 🇪🇸
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Stadio Giuseppe Meazza\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20030226-inter-fc-barcelona@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20030226T194500Z
+DTEND:20030226T213000Z
+SUMMARY:Inter 0-0 FC Barcelona
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Stadio Giuseppe Meazza\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20030311-inter-newcastle-united-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20030311
+DTEND;VALUE=DATE:20030312
+SUMMARY:INTER | Liga šampiona | Second group stage - K6 | 🏟️ | Newcas
+ tle United
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Stadio Giuseppe Meazza\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20030311-inter-newcastle-united@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20030311T194500Z
+DTEND:20030311T213000Z
+SUMMARY:Inter 2-2 Newcastle United
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Stadio Giuseppe Meazza\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20030319-bayer-leverkusen-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20030319
+DTEND;VALUE=DATE:20030320
+SUMMARY:INTER | Liga šampiona | Second group stage - K3 | ✈️ | Bayer L
+ everkusen 🇩🇪
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : BayArena\, Leverkusen
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20030319-bayer-leverkusen-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20030319T194500Z
+DTEND:20030319T213000Z
+SUMMARY:Bayer Leverkusen 0-2 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:BayArena\, Leverkusen
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20030409-inter-valencia-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20030409
+DTEND;VALUE=DATE:20030410
+SUMMARY:INTER | Liga šampiona | Četvrtfinala | 🏟️ | Valencia
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20030409-inter-valencia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20030409T184500Z
+DTEND:20030409T203000Z
+SUMMARY:Inter 1-0 Valencia
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20030422-valencia-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20030422
+DTEND;VALUE=DATE:20030423
+SUMMARY:INTER | Liga šampiona | Četvrtfinala | ✈️ | Valencia
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Mestalla\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20030422-valencia-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20030422T184500Z
+DTEND:20030422T203000Z
+SUMMARY:Valencia 2-1 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Mestalla\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20030507-ac-milan-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20030507
+DTEND;VALUE=DATE:20030508
+SUMMARY:INTER | Liga šampiona | Polufinala | ✈️ | AC Milan 🇮🇹
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20030507-ac-milan-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20030507T184500Z
+DTEND:20030507T203000Z
+SUMMARY:AC Milan 0-0 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20030513-inter-ac-milan-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20030513
+DTEND;VALUE=DATE:20030514
+SUMMARY:INTER | Liga šampiona | Polufinala | 🏟️ | AC Milan 🇮🇹
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20030513-inter-ac-milan@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20030513T184500Z
+DTEND:20030513T203000Z
+SUMMARY:Inter 1-1 AC Milan
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20030917-arsenal-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20030917
+DTEND;VALUE=DATE:20030918
+SUMMARY:INTER | Liga šampiona | K1 | ✈️ | Arsenal 🇬🇧
+DESCRIPTION:Početak: 21:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Highbury\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20030917-arsenal-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20030917T194500Z
+DTEND:20030917T213000Z
+SUMMARY:Arsenal 0-3 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Highbury\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20030930-inter-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20030930
+DTEND;VALUE=DATE:20031001
+SUMMARY:INTER | Liga šampiona | K2 | 🏟️ | Dynamo Kyiv
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20030930-inter-dynamo-kyiv@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20030930T184500Z
+DTEND:20030930T203000Z
+SUMMARY:Inter 2-1 Dynamo Kyiv
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031021-lokomotiv-moscow-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20031021
+DTEND;VALUE=DATE:20031022
+SUMMARY:INTER | Liga šampiona | K3 | ✈️ | Lokomotiv Moscow
+DESCRIPTION:Početak: 16:30 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Lokomotiv Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031021-lokomotiv-moscow-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20031021T143000Z
+DTEND:20031021T161500Z
+SUMMARY:Lokomotiv Moscow 3-0 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Lokomotiv Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031105-inter-lokomotiv-moscow-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20031105
+DTEND;VALUE=DATE:20031106
+SUMMARY:INTER | Liga šampiona | K4 | 🏟️ | Lokomotiv Moscow
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031105-inter-lokomotiv-moscow@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20031105T194500Z
+DTEND:20031105T213000Z
+SUMMARY:Inter 1-1 Lokomotiv Moscow
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031125-inter-arsenal-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20031125
+DTEND;VALUE=DATE:20031126
+SUMMARY:INTER | Liga šampiona | K5 | 🏟️ | Arsenal 🇬🇧
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031125-inter-arsenal@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20031125T194500Z
+DTEND:20031125T213000Z
+SUMMARY:Inter 1-5 Arsenal
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031210-dynamo-kyiv-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20031210
+DTEND;VALUE=DATE:20031211
+SUMMARY:INTER | Liga šampiona | K6 | ✈️ | Dynamo Kyiv
+DESCRIPTION:Početak: 19:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Olimpiyskiy NSC\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031210-dynamo-kyiv-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20031210T184500Z
+DTEND:20031210T203000Z
+SUMMARY:Dynamo Kyiv 1-1 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Olimpiyskiy NSC\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20040914-inter-werder-bremen-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20040914
+DTEND;VALUE=DATE:20040915
+SUMMARY:INTER | Liga šampiona | K1 | 🏟️ | Werder Bremen
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20040914-inter-werder-bremen@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20040914T184500Z
+DTEND:20040914T203000Z
+SUMMARY:Inter 2-0 Werder Bremen
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20040929-rsc-anderlecht-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20040929
+DTEND;VALUE=DATE:20040930
+SUMMARY:INTER | Liga šampiona | K2 | ✈️ | RSC Anderlecht 🇧🇪
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20040929-rsc-anderlecht-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20040929T184500Z
+DTEND:20040929T203000Z
+SUMMARY:RSC Anderlecht 1-3 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20041020-valencia-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20041020
+DTEND;VALUE=DATE:20041021
+SUMMARY:INTER | Liga šampiona | K3 | ✈️ | Valencia
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Mestalla\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20041020-valencia-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20041020T184500Z
+DTEND:20041020T203000Z
+SUMMARY:Valencia 1-5 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Mestalla\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20041102-inter-valencia-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20041102
+DTEND;VALUE=DATE:20041103
+SUMMARY:INTER | Liga šampiona | K4 | 🏟️ | Valencia
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20041102-inter-valencia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20041102T194500Z
+DTEND:20041102T213000Z
+SUMMARY:Inter 0-0 Valencia
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20041124-werder-bremen-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20041124
+DTEND;VALUE=DATE:20041125
+SUMMARY:INTER | Liga šampiona | K5 | ✈️ | Werder Bremen
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Weserstadion\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20041124-werder-bremen-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20041124T194500Z
+DTEND:20041124T213000Z
+SUMMARY:Werder Bremen 1-1 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Weserstadion\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20041207-inter-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20041207
+DTEND;VALUE=DATE:20041208
+SUMMARY:INTER | Liga šampiona | K6 | 🏟️ | RSC Anderlecht 🇧🇪
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20041207-inter-rsc-anderlecht@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20041207T194500Z
+DTEND:20041207T213000Z
+SUMMARY:Inter 3-0 RSC Anderlecht
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20050223-fc-porto-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20050223
+DTEND;VALUE=DATE:20050224
+SUMMARY:INTER | Liga šampiona | Osmina finala | ✈️ | FC Porto 🇵🇹
+DESCRIPTION:Početak: 21:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Estádio do Dragão\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20050223-fc-porto-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20050223T204500Z
+DTEND:20050223T223000Z
+SUMMARY:FC Porto 1-1 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Estádio do Dragão\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20050315-inter-fc-porto-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20050315
+DTEND;VALUE=DATE:20050316
+SUMMARY:INTER | Liga šampiona | Osmina finala | 🏟️ | FC Porto 🇵
+ 🇹
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20050315-inter-fc-porto@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20050315T194500Z
+DTEND:20050315T213000Z
+SUMMARY:Inter 3-1 FC Porto
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20050406-ac-milan-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20050406
+DTEND;VALUE=DATE:20050407
+SUMMARY:INTER | Liga šampiona | Četvrtfinala | ✈️ | AC Milan 🇮🇹
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20050406-ac-milan-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20050406T184500Z
+DTEND:20050406T203000Z
+SUMMARY:AC Milan 2-0 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20050412-inter-ac-milan-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20050412
+DTEND;VALUE=DATE:20050413
+SUMMARY:INTER | Liga šampiona | Četvrtfinala | 🏟️ | AC Milan 🇮
+ 🇹
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20050412-inter-ac-milan@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20050412T184500Z
+DTEND:20050412T203000Z
+SUMMARY:Inter 0-3 AC Milan
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20050913-artmedia-bratislava-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20050913
+DTEND;VALUE=DATE:20050914
+SUMMARY:INTER | Liga šampiona | K1 | ✈️ | Artmedia Bratislava
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20050913-artmedia-bratislava-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20050913T184500Z
+DTEND:20050913T203000Z
+SUMMARY:Artmedia Bratislava 0-1 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20050928-inter-rangers-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20050928
+DTEND;VALUE=DATE:20050929
+SUMMARY:INTER | Liga šampiona | K2 | 🏟️ | Rangers
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20050928-inter-rangers@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20050928T184500Z
+DTEND:20050928T203000Z
+SUMMARY:Inter 1-0 Rangers
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20051019-fc-porto-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20051019
+DTEND;VALUE=DATE:20051020
+SUMMARY:INTER | Liga šampiona | K3 | ✈️ | FC Porto 🇵🇹
+DESCRIPTION:Početak: 21:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Estádio do Dragão\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20051019-fc-porto-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20051019T194500Z
+DTEND:20051019T213000Z
+SUMMARY:FC Porto 2-0 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Estádio do Dragão\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20051101-inter-fc-porto-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20051101
+DTEND;VALUE=DATE:20051102
+SUMMARY:INTER | Liga šampiona | K4 | 🏟️ | FC Porto 🇵🇹
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20051101-inter-fc-porto@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20051101T194500Z
+DTEND:20051101T213000Z
+SUMMARY:Inter 2-1 FC Porto
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20051123-inter-artmedia-bratislava-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20051123
+DTEND;VALUE=DATE:20051124
+SUMMARY:INTER | Liga šampiona | K5 | 🏟️ | Artmedia Bratislava
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20051123-inter-artmedia-bratislava@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20051123T194500Z
+DTEND:20051123T213000Z
+SUMMARY:Inter 4-0 Artmedia Bratislava
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20051206-rangers-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20051206
+DTEND;VALUE=DATE:20051207
+SUMMARY:INTER | Liga šampiona | K6 | ✈️ | Rangers
+DESCRIPTION:Početak: 21:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20051206-rangers-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20051206T204500Z
+DTEND:20051206T223000Z
+SUMMARY:Rangers 1-1 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20060222-ajax-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20060222
+DTEND;VALUE=DATE:20060223
+SUMMARY:INTER | Liga šampiona | Osmina finala | ✈️ | Ajax 🇳🇱
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Amsterdam Arena\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20060222-ajax-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20060222T194500Z
+DTEND:20060222T213000Z
+SUMMARY:Ajax 2-2 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Amsterdam Arena\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20060314-inter-ajax-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20060314
+DTEND;VALUE=DATE:20060315
+SUMMARY:INTER | Liga šampiona | Osmina finala | 🏟️ | Ajax 🇳🇱
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20060314-inter-ajax@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20060314T194500Z
+DTEND:20060314T213000Z
+SUMMARY:Inter 1-0 Ajax
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20060329-inter-villarreal-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20060329
+DTEND;VALUE=DATE:20060330
+SUMMARY:INTER | Liga šampiona | Četvrtfinala | 🏟️ | Villarreal 🇪
+ 🇸
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20060329-inter-villarreal@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20060329T184500Z
+DTEND:20060329T203000Z
+SUMMARY:Inter 2-1 Villarreal
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20060404-villarreal-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20060404
+DTEND;VALUE=DATE:20060405
+SUMMARY:INTER | Liga šampiona | Četvrtfinala | ✈️ | Villarreal 🇪
+ 🇸
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Estadio El Madrigal\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20060404-villarreal-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20060404T184500Z
+DTEND:20060404T203000Z
+SUMMARY:Villarreal 1-0 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Estadio El Madrigal\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20060912-sporting-portugal-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20060912
+DTEND;VALUE=DATE:20060913
+SUMMARY:INTER | Liga šampiona | K1 | ✈️ | Sporting Portugal 🇵🇹
+DESCRIPTION:Početak: 21:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20060912-sporting-portugal-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20060912T194500Z
+DTEND:20060912T213000Z
+SUMMARY:Sporting Portugal 1-0 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20060927-inter-bayern-munchen-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20060927
+DTEND;VALUE=DATE:20060928
+SUMMARY:INTER | Liga šampiona | K2 | 🏟️ | Bayern München 🇩🇪
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20060927-inter-bayern-munchen@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20060927T184500Z
+DTEND:20060927T203000Z
+SUMMARY:Inter 0-2 Bayern München
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20061018-inter-spartak-moscow-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20061018
+DTEND;VALUE=DATE:20061019
+SUMMARY:INTER | Liga šampiona | K3 | 🏟️ | Spartak Moscow
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20061018-inter-spartak-moscow@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20061018T184500Z
+DTEND:20061018T203000Z
+SUMMARY:Inter 2-1 Spartak Moscow
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20061031-spartak-moscow-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20061031
+DTEND;VALUE=DATE:20061101
+SUMMARY:INTER | Liga šampiona | K4 | ✈️ | Spartak Moscow
+DESCRIPTION:Početak: 16:30 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Luzhniki Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20061031-spartak-moscow-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20061031T153000Z
+DTEND:20061031T171500Z
+SUMMARY:Spartak Moscow 0-1 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Luzhniki Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20061122-inter-sporting-portugal-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20061122
+DTEND;VALUE=DATE:20061123
+SUMMARY:INTER | Liga šampiona | K5 | 🏟️ | Sporting Portugal 🇵🇹
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20061122-inter-sporting-portugal@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20061122T194500Z
+DTEND:20061122T213000Z
+SUMMARY:Inter 1-0 Sporting Portugal
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20061205-bayern-munchen-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20061205
+DTEND;VALUE=DATE:20061206
+SUMMARY:INTER | Liga šampiona | K6 | ✈️ | Bayern München 🇩🇪
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Allianz Arena\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20061205-bayern-munchen-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20061205T194500Z
+DTEND:20061205T213000Z
+SUMMARY:Bayern München 1-1 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Allianz Arena\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20070221-inter-valencia-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20070221
+DTEND;VALUE=DATE:20070222
+SUMMARY:INTER | Liga šampiona | Osmina finala | 🏟️ | Valencia
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20070221-inter-valencia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20070221T194500Z
+DTEND:20070221T213000Z
+SUMMARY:Inter 2-2 Valencia
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20070306-valencia-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20070306
+DTEND;VALUE=DATE:20070307
+SUMMARY:INTER | Liga šampiona | Osmina finala | ✈️ | Valencia
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Mestalla\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20070306-valencia-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20070306T194500Z
+DTEND:20070306T213000Z
+SUMMARY:Valencia 0-0 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Mestalla\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20070919-fenerbahce-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20070919
+DTEND;VALUE=DATE:20070920
+SUMMARY:INTER | Liga šampiona | K1 | ✈️ | Fenerbahçe 🇹🇷
+DESCRIPTION:Početak: 19:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20070919-fenerbahce-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20070919T174500Z
+DTEND:20070919T193000Z
+SUMMARY:Fenerbahçe 1-0 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20071002-inter-psv-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20071002
+DTEND;VALUE=DATE:20071003
+SUMMARY:INTER | Liga šampiona | K2 | 🏟️ | PSV 🇳🇱
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20071002-inter-psv@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20071002T184500Z
+DTEND:20071002T203000Z
+SUMMARY:Inter 2-0 PSV
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20071023-cska-moscow-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20071023
+DTEND;VALUE=DATE:20071024
+SUMMARY:INTER | Liga šampiona | K3 | ✈️ | CSKA Moscow
+DESCRIPTION:Početak: 17:30 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Lokomotiv Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20071023-cska-moscow-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20071023T153000Z
+DTEND:20071023T171500Z
+SUMMARY:CSKA Moscow 1-2 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Lokomotiv Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20071107-inter-cska-moscow-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20071107
+DTEND;VALUE=DATE:20071108
+SUMMARY:INTER | Liga šampiona | K4 | 🏟️ | CSKA Moscow
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20071107-inter-cska-moscow@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20071107T194500Z
+DTEND:20071107T213000Z
+SUMMARY:Inter 4-2 CSKA Moscow
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20071127-inter-fenerbahce-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20071127
+DTEND;VALUE=DATE:20071128
+SUMMARY:INTER | Liga šampiona | K5 | 🏟️ | Fenerbahçe 🇹🇷
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20071127-inter-fenerbahce@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20071127T194500Z
+DTEND:20071127T213000Z
+SUMMARY:Inter 3-0 Fenerbahçe
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20071212-psv-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20071212
+DTEND;VALUE=DATE:20071213
+SUMMARY:INTER | Liga šampiona | K6 | ✈️ | PSV 🇳🇱
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20071212-psv-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20071212T194500Z
+DTEND:20071212T213000Z
+SUMMARY:PSV 0-1 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20080219-liverpool-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20080219
+DTEND;VALUE=DATE:20080220
+SUMMARY:INTER | Liga šampiona | Osmina finala | ✈️ | Liverpool 🇬
+ 🇧
+DESCRIPTION:Početak: 21:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20080219-liverpool-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20080219T204500Z
+DTEND:20080219T223000Z
+SUMMARY:Liverpool 2-0 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20080311-inter-liverpool-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20080311
+DTEND;VALUE=DATE:20080312
+SUMMARY:INTER | Liga šampiona | Osmina finala | 🏟️ | Liverpool 🇬
+ 🇧
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20080311-inter-liverpool@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20080311T194500Z
+DTEND:20080311T213000Z
+SUMMARY:Inter 0-1 Liverpool
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20080916-panathinaikos-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20080916
+DTEND;VALUE=DATE:20080917
+SUMMARY:INTER | Liga šampiona | K1 | ✈️ | Panathinaikos 🇬🇷
+DESCRIPTION:Početak: 19:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Olympic Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20080916-panathinaikos-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20080916T174500Z
+DTEND:20080916T193000Z
+SUMMARY:Panathinaikos 0-2 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Olympic Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20081001-inter-werder-bremen-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20081001
+DTEND;VALUE=DATE:20081002
+SUMMARY:INTER | Liga šampiona | K2 | 🏟️ | Werder Bremen
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20081001-inter-werder-bremen@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20081001T184500Z
+DTEND:20081001T203000Z
+SUMMARY:Inter 1-1 Werder Bremen
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20081022-inter-anorthosis-famagusta-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20081022
+DTEND;VALUE=DATE:20081023
+SUMMARY:INTER | Liga šampiona | K3 | 🏟️ | Anorthosis Famagusta
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20081022-inter-anorthosis-famagusta@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20081022T184500Z
+DTEND:20081022T203000Z
+SUMMARY:Inter 1-0 Anorthosis Famagusta
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20081104-anorthosis-famagusta-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20081104
+DTEND;VALUE=DATE:20081105
+SUMMARY:INTER | Liga šampiona | K4 | ✈️ | Anorthosis Famagusta
+DESCRIPTION:Početak: 19:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20081104-anorthosis-famagusta-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20081104T184500Z
+DTEND:20081104T203000Z
+SUMMARY:Anorthosis Famagusta 3-3 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20081126-inter-panathinaikos-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20081126
+DTEND;VALUE=DATE:20081127
+SUMMARY:INTER | Liga šampiona | K5 | 🏟️ | Panathinaikos 🇬🇷
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20081126-inter-panathinaikos@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20081126T194500Z
+DTEND:20081126T213000Z
+SUMMARY:Inter 0-1 Panathinaikos
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20081209-werder-bremen-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20081209
+DTEND;VALUE=DATE:20081210
+SUMMARY:INTER | Liga šampiona | K6 | ✈️ | Werder Bremen
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Weserstadion\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20081209-werder-bremen-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20081209T194500Z
+DTEND:20081209T213000Z
+SUMMARY:Werder Bremen 2-1 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Weserstadion\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20090224-inter-manchester-united-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20090224
+DTEND;VALUE=DATE:20090225
+SUMMARY:INTER | Liga šampiona | Osmina finala | 🏟️ | Manchester Unite
+ d 🇬🇧
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20090224-inter-manchester-united@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20090224T194500Z
+DTEND:20090224T213000Z
+SUMMARY:Inter 0-0 Manchester United
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20090311-manchester-united-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20090311
+DTEND;VALUE=DATE:20090312
+SUMMARY:INTER | Liga šampiona | Osmina finala | ✈️ | Manchester United
+  🇬🇧
+DESCRIPTION:Početak: 21:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20090311-manchester-united-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20090311T204500Z
+DTEND:20090311T223000Z
+SUMMARY:Manchester United 2-0 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20090916-inter-fc-barcelona-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20090916
+DTEND;VALUE=DATE:20090917
+SUMMARY:INTER | Liga šampiona | K1 | 🏟️ | FC Barcelona 🇪🇸
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20090916-inter-fc-barcelona@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20090916T184500Z
+DTEND:20090916T203000Z
+SUMMARY:Inter 0-0 FC Barcelona
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20090929-rubin-kazan-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20090929
+DTEND;VALUE=DATE:20090930
+SUMMARY:INTER | Liga šampiona | K2 | ✈️ | Rubin Kazan
+DESCRIPTION:Početak: 16:30 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Central Stadium\, Kazan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20090929-rubin-kazan-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20090929T143000Z
+DTEND:20090929T161500Z
+SUMMARY:Rubin Kazan 1-1 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Central Stadium\, Kazan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20091020-inter-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20091020
+DTEND;VALUE=DATE:20091021
+SUMMARY:INTER | Liga šampiona | K3 | 🏟️ | Dynamo Kyiv
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20091020-inter-dynamo-kyiv@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20091020T184500Z
+DTEND:20091020T203000Z
+SUMMARY:Inter 2-2 Dynamo Kyiv
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20091104-dynamo-kyiv-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20091104
+DTEND;VALUE=DATE:20091105
+SUMMARY:INTER | Liga šampiona | K4 | ✈️ | Dynamo Kyiv
+DESCRIPTION:Početak: 19:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Valeriy Lobanovskyi Dynamo Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20091104-dynamo-kyiv-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20091104T184500Z
+DTEND:20091104T203000Z
+SUMMARY:Dynamo Kyiv 1-2 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Valeriy Lobanovskyi Dynamo Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20091124-fc-barcelona-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20091124
+DTEND;VALUE=DATE:20091125
+SUMMARY:INTER | Liga šampiona | K5 | ✈️ | FC Barcelona 🇪🇸
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20091124-fc-barcelona-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20091124T194500Z
+DTEND:20091124T213000Z
+SUMMARY:FC Barcelona 2-0 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20091209-inter-rubin-kazan-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20091209
+DTEND;VALUE=DATE:20091210
+SUMMARY:INTER | Liga šampiona | K6 | 🏟️ | Rubin Kazan
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20091209-inter-rubin-kazan@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20091209T194500Z
+DTEND:20091209T213000Z
+SUMMARY:Inter 2-0 Rubin Kazan
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20100224-inter-chelsea-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20100224
+DTEND;VALUE=DATE:20100225
+SUMMARY:INTER | Liga šampiona | Osmina finala | 🏟️ | Chelsea
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20100224-inter-chelsea@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20100224T194500Z
+DTEND:20100224T213000Z
+SUMMARY:Inter 2-1 Chelsea
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20100316-chelsea-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20100316
+DTEND;VALUE=DATE:20100317
+SUMMARY:INTER | Liga šampiona | Osmina finala | ✈️ | Chelsea
+DESCRIPTION:Početak: 21:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Stamford Bridge\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20100316-chelsea-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20100316T204500Z
+DTEND:20100316T223000Z
+SUMMARY:Chelsea 0-1 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Stamford Bridge\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20100331-inter-cska-moscow-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20100331
+DTEND;VALUE=DATE:20100401
+SUMMARY:INTER | Liga šampiona | Četvrtfinala | 🏟️ | CSKA Moscow
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20100331-inter-cska-moscow@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20100331T184500Z
+DTEND:20100331T203000Z
+SUMMARY:Inter 1-0 CSKA Moscow
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20100406-cska-moscow-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20100406
+DTEND;VALUE=DATE:20100407
+SUMMARY:INTER | Liga šampiona | Četvrtfinala | ✈️ | CSKA Moscow
+DESCRIPTION:Početak: 16:30 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Luzhniki Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20100406-cska-moscow-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20100406T143000Z
+DTEND:20100406T161500Z
+SUMMARY:CSKA Moscow 0-1 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Luzhniki Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20100420-inter-fc-barcelona-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20100420
+DTEND;VALUE=DATE:20100421
+SUMMARY:INTER | Liga šampiona | Polufinala | 🏟️ | FC Barcelona 🇪
+ 🇸
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20100420-inter-fc-barcelona@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20100420T184500Z
+DTEND:20100420T203000Z
+SUMMARY:Inter 3-1 FC Barcelona
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20100428-fc-barcelona-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20100428
+DTEND;VALUE=DATE:20100429
+SUMMARY:INTER | Liga šampiona | Polufinala | ✈️ | FC Barcelona 🇪
+ 🇸
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20100428-fc-barcelona-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20100428T184500Z
+DTEND:20100428T203000Z
+SUMMARY:FC Barcelona 1-0 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20100522-bayern-munchen-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20100522
+DTEND;VALUE=DATE:20100523
+SUMMARY:INTER | Liga šampiona | Finale | ✈️ | Bayern München 🇩🇪
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
+ : Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20100522-bayern-munchen-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20100522T184500Z
+DTEND:20100522T203000Z
+SUMMARY:Bayern München 0-2 Inter
+DESCRIPTION:UEFA Liga šampiona
+LOCATION:Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20100914-fc-twente-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20100914
 DTEND;VALUE=DATE:20100915
 SUMMARY:INTER | Liga šampiona | K1 | ✈️ | FC Twente 🇳🇱
@@ -17,7 +2519,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20100914-fc-twente-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20100914T184500Z
 DTEND:20100914T203000Z
 SUMMARY:FC Twente 2-2 Inter
@@ -26,7 +2528,7 @@ LOCATION:De Grolsch Veste\, Enschede
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20100929-inter-werder-bremen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20100929
 DTEND;VALUE=DATE:20100930
 SUMMARY:INTER | Liga šampiona | K2 | 🏟️ | Werder Bremen
@@ -35,7 +2537,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20100929-inter-werder-bremen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20100929T184500Z
 DTEND:20100929T203000Z
 SUMMARY:Inter 4-0 Werder Bremen
@@ -44,7 +2546,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101020-inter-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101020
 DTEND;VALUE=DATE:20101021
 SUMMARY:INTER | Liga šampiona | K3 | 🏟️ | Tottenham Hotspur
@@ -53,7 +2555,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101020-inter-tottenham-hotspur@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101020T184500Z
 DTEND:20101020T203000Z
 SUMMARY:Inter 4-3 Tottenham Hotspur
@@ -62,7 +2564,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101102-tottenham-hotspur-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101102
 DTEND;VALUE=DATE:20101103
 SUMMARY:INTER | Liga šampiona | K4 | ✈️ | Tottenham Hotspur
@@ -71,7 +2573,7 @@ DESCRIPTION:Početak: 21:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101102-tottenham-hotspur-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101102T204500Z
 DTEND:20101102T223000Z
 SUMMARY:Tottenham Hotspur 3-1 Inter
@@ -80,7 +2582,7 @@ LOCATION:White Hart Lane\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101124-inter-fc-twente-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101124
 DTEND;VALUE=DATE:20101125
 SUMMARY:INTER | Liga šampiona | K5 | 🏟️ | FC Twente 🇳🇱
@@ -89,7 +2591,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101124-inter-fc-twente@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101124T194500Z
 DTEND:20101124T213000Z
 SUMMARY:Inter 1-0 FC Twente
@@ -98,7 +2600,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101207-werder-bremen-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101207
 DTEND;VALUE=DATE:20101208
 SUMMARY:INTER | Liga šampiona | K6 | ✈️ | Werder Bremen
@@ -107,7 +2609,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101207-werder-bremen-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101207T194500Z
 DTEND:20101207T213000Z
 SUMMARY:Werder Bremen 3-0 Inter
@@ -116,7 +2618,7 @@ LOCATION:Weserstadion\, Bremen
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20110223-inter-bayern-munchen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110223
 DTEND;VALUE=DATE:20110224
 SUMMARY:INTER | Liga šampiona | Osmina finala | 🏟️ | Bayern München 
@@ -126,7 +2628,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20110223-inter-bayern-munchen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110223T194500Z
 DTEND:20110223T213000Z
 SUMMARY:Inter 0-1 Bayern München
@@ -135,7 +2637,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20110315-bayern-munchen-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110315
 DTEND;VALUE=DATE:20110316
 SUMMARY:INTER | Liga šampiona | Osmina finala | ✈️ | Bayern München 
@@ -145,7 +2647,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20110315-bayern-munchen-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110315T194500Z
 DTEND:20110315T213000Z
 SUMMARY:Bayern München 2-3 Inter
@@ -154,7 +2656,7 @@ LOCATION:Allianz Arena\, Munich
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20110405-inter-schalke-04-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110405
 DTEND;VALUE=DATE:20110406
 SUMMARY:INTER | Liga šampiona | Četvrtfinala | 🏟️ | Schalke 04
@@ -163,7 +2665,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20110405-inter-schalke-04@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110405T184500Z
 DTEND:20110405T203000Z
 SUMMARY:Inter 2-5 Schalke 04
@@ -172,7 +2674,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20110413-schalke-04-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110413
 DTEND;VALUE=DATE:20110414
 SUMMARY:INTER | Liga šampiona | Četvrtfinala | ✈️ | Schalke 04
@@ -181,7 +2683,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20110413-schalke-04-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110413T184500Z
 DTEND:20110413T203000Z
 SUMMARY:Schalke 04 2-1 Inter
@@ -190,7 +2692,7 @@ LOCATION:Veltins-Arena\, Gelsenkirchen
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20110914-inter-trabzonspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110914
 DTEND;VALUE=DATE:20110915
 SUMMARY:INTER | Liga šampiona | K1 | 🏟️ | Trabzonspor 🇹🇷
@@ -199,7 +2701,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20110914-inter-trabzonspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110914T184500Z
 DTEND:20110914T203000Z
 SUMMARY:Inter 0-1 Trabzonspor
@@ -208,7 +2710,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20110927-cska-moscow-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110927
 DTEND;VALUE=DATE:20110928
 SUMMARY:INTER | Liga šampiona | K2 | ✈️ | CSKA Moscow
@@ -216,7 +2718,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20110927-cska-moscow-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110927T160000Z
 DTEND:20110927T174500Z
 SUMMARY:CSKA Moscow 2-3 Inter
@@ -224,7 +2726,7 @@ DESCRIPTION:UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111018-lille-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111018
 DTEND;VALUE=DATE:20111019
 SUMMARY:INTER | Liga šampiona | K3 | ✈️ | Lille 🇫🇷
@@ -233,7 +2735,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111018-lille-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20111018T184500Z
 DTEND:20111018T203000Z
 SUMMARY:Lille 0-1 Inter
@@ -242,7 +2744,7 @@ LOCATION:Decathlon Arena – Stade Pierre-Mauroy\, Lille
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111102-inter-lille-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111102
 DTEND;VALUE=DATE:20111103
 SUMMARY:INTER | Liga šampiona | K4 | 🏟️ | Lille 🇫🇷
@@ -251,7 +2753,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111102-inter-lille@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20111102T194500Z
 DTEND:20111102T213000Z
 SUMMARY:Inter 2-1 Lille
@@ -260,7 +2762,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111122-trabzonspor-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111122
 DTEND;VALUE=DATE:20111123
 SUMMARY:INTER | Liga šampiona | K5 | ✈️ | Trabzonspor 🇹🇷
@@ -268,7 +2770,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111122-trabzonspor-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20111122T194500Z
 DTEND:20111122T213000Z
 SUMMARY:Trabzonspor 1-1 Inter
@@ -276,7 +2778,7 @@ DESCRIPTION:UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111207-inter-cska-moscow-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111207
 DTEND;VALUE=DATE:20111208
 SUMMARY:INTER | Liga šampiona | K6 | 🏟️ | CSKA Moscow
@@ -285,7 +2787,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111207-inter-cska-moscow@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20111207T194500Z
 DTEND:20111207T213000Z
 SUMMARY:Inter 1-2 CSKA Moscow
@@ -294,7 +2796,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20120222-olympique-marseille-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120222
 DTEND;VALUE=DATE:20120223
 SUMMARY:INTER | Liga šampiona | Osmina finala | ✈️ | Olympique Marseil
@@ -303,7 +2805,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20120222-olympique-marseille-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120222T194500Z
 DTEND:20120222T213000Z
 SUMMARY:Olympique Marseille 1-0 Inter
@@ -311,7 +2813,7 @@ DESCRIPTION:UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20120313-inter-olympique-marseille-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120313
 DTEND;VALUE=DATE:20120314
 SUMMARY:INTER | Liga šampiona | Osmina finala | 🏟️ | Olympique Marsei
@@ -321,7 +2823,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20120313-inter-olympique-marseille@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120313T194500Z
 DTEND:20120313T213000Z
 SUMMARY:Inter 2-1 Olympique Marseille
@@ -330,7 +2832,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20180918-inter-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20180918
 DTEND;VALUE=DATE:20180919
 SUMMARY:INTER | Liga šampiona | K1 | 🏟️ | Tottenham Hotspur
@@ -339,7 +2841,7 @@ DESCRIPTION:Početak: 18:55 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20180918-inter-tottenham-hotspur@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20180918T165500Z
 DTEND:20180918T184000Z
 SUMMARY:Inter 2-1 Tottenham Hotspur
@@ -348,7 +2850,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20181003-psv-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20181003
 DTEND;VALUE=DATE:20181004
 SUMMARY:INTER | Liga šampiona | K2 | ✈️ | PSV 🇳🇱
@@ -357,7 +2859,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20181003-psv-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20181003T190000Z
 DTEND:20181003T204500Z
 SUMMARY:PSV 1-2 Inter
@@ -366,7 +2868,7 @@ LOCATION:Philips Stadion\, Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20181024-fc-barcelona-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20181024
 DTEND;VALUE=DATE:20181025
 SUMMARY:INTER | Liga šampiona | K3 | ✈️ | FC Barcelona 🇪🇸
@@ -375,7 +2877,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20181024-fc-barcelona-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20181024T190000Z
 DTEND:20181024T204500Z
 SUMMARY:FC Barcelona 2-0 Inter
@@ -384,7 +2886,7 @@ LOCATION:Spotify Camp Nou\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20181106-inter-fc-barcelona-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20181106
 DTEND;VALUE=DATE:20181107
 SUMMARY:INTER | Liga šampiona | K4 | 🏟️ | FC Barcelona 🇪🇸
@@ -393,7 +2895,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20181106-inter-fc-barcelona@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20181106T200000Z
 DTEND:20181106T214500Z
 SUMMARY:Inter 1-1 FC Barcelona
@@ -402,7 +2904,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20181128-tottenham-hotspur-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20181128
 DTEND;VALUE=DATE:20181129
 SUMMARY:INTER | Liga šampiona | K5 | ✈️ | Tottenham Hotspur
@@ -410,7 +2912,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20181128-tottenham-hotspur-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20181128T200000Z
 DTEND:20181128T214500Z
 SUMMARY:Tottenham Hotspur 1-0 Inter
@@ -418,7 +2920,7 @@ DESCRIPTION:UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20181211-inter-psv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20181211
 DTEND;VALUE=DATE:20181212
 SUMMARY:INTER | Liga šampiona | K6 | 🏟️ | PSV 🇳🇱
@@ -427,7 +2929,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20181211-inter-psv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20181211T200000Z
 DTEND:20181211T214500Z
 SUMMARY:Inter 1-1 PSV
@@ -436,7 +2938,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20190917-inter-sk-slavia-praha-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190917
 DTEND;VALUE=DATE:20190918
 SUMMARY:INTER | Liga šampiona | K1 | 🏟️ | SK Slavia Praha 🇨🇿
@@ -445,7 +2947,7 @@ DESCRIPTION:Početak: 18:55 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20190917-inter-sk-slavia-praha@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20190917T165500Z
 DTEND:20190917T184000Z
 SUMMARY:Inter 1-1 SK Slavia Praha
@@ -454,7 +2956,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20191002-fc-barcelona-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20191002
 DTEND;VALUE=DATE:20191003
 SUMMARY:INTER | Liga šampiona | K2 | ✈️ | FC Barcelona 🇪🇸
@@ -463,7 +2965,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20191002-fc-barcelona-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20191002T190000Z
 DTEND:20191002T204500Z
 SUMMARY:FC Barcelona 2-1 Inter
@@ -472,7 +2974,7 @@ LOCATION:Spotify Camp Nou\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20191023-inter-borussia-dortmund-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20191023
 DTEND;VALUE=DATE:20191024
 SUMMARY:INTER | Liga šampiona | K3 | 🏟️ | Borussia Dortmund 🇩🇪
@@ -481,7 +2983,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20191023-inter-borussia-dortmund@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20191023T190000Z
 DTEND:20191023T204500Z
 SUMMARY:Inter 2-0 Borussia Dortmund
@@ -490,7 +2992,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20191105-borussia-dortmund-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20191105
 DTEND;VALUE=DATE:20191106
 SUMMARY:INTER | Liga šampiona | K4 | ✈️ | Borussia Dortmund 🇩🇪
@@ -499,7 +3001,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20191105-borussia-dortmund-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20191105T200000Z
 DTEND:20191105T214500Z
 SUMMARY:Borussia Dortmund 3-2 Inter
@@ -508,7 +3010,7 @@ LOCATION:Signal Iduna Park\, Dortmund
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20191127-sk-slavia-praha-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20191127
 DTEND;VALUE=DATE:20191128
 SUMMARY:INTER | Liga šampiona | K5 | ✈️ | SK Slavia Praha 🇨🇿
@@ -517,7 +3019,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20191127-sk-slavia-praha-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20191127T200000Z
 DTEND:20191127T214500Z
 SUMMARY:SK Slavia Praha 1-3 Inter
@@ -526,7 +3028,7 @@ LOCATION:Fortuna Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20191210-inter-fc-barcelona-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20191210
 DTEND;VALUE=DATE:20191211
 SUMMARY:INTER | Liga šampiona | K6 | 🏟️ | FC Barcelona 🇪🇸
@@ -535,7 +3037,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20191210-inter-fc-barcelona@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20191210T200000Z
 DTEND:20191210T214500Z
 SUMMARY:Inter 1-2 FC Barcelona
@@ -544,7 +3046,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201021-inter-borussia-monchengladbach-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20201021
 DTEND;VALUE=DATE:20201022
 SUMMARY:INTER | Liga šampiona | K1 | 🏟️ | Borussia Mönchengladbach
@@ -553,7 +3055,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201021-inter-borussia-monchengladbach@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20201021T190000Z
 DTEND:20201021T204500Z
 SUMMARY:Inter 2-2 Borussia Mönchengladbach
@@ -562,7 +3064,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201027-shakhtar-donetsk-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20201027
 DTEND;VALUE=DATE:20201028
 SUMMARY:INTER | Liga šampiona | K2 | ✈️ | Shakhtar Donetsk 🇺🇦
@@ -571,7 +3073,7 @@ DESCRIPTION:Početak: 18:55 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201027-shakhtar-donetsk-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20201027T175500Z
 DTEND:20201027T194000Z
 SUMMARY:Shakhtar Donetsk 0-0 Inter
@@ -580,7 +3082,7 @@ LOCATION:Stadion Miejski im. Henryka Reymana\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201103-real-madrid-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20201103
 DTEND;VALUE=DATE:20201104
 SUMMARY:INTER | Liga šampiona | K3 | ✈️ | Real Madrid 🇪🇸
@@ -589,7 +3091,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201103-real-madrid-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20201103T200000Z
 DTEND:20201103T214500Z
 SUMMARY:Real Madrid 3-2 Inter
@@ -598,7 +3100,7 @@ LOCATION:Santiago Bernabéu\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201125-inter-real-madrid-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20201125
 DTEND;VALUE=DATE:20201126
 SUMMARY:INTER | Liga šampiona | K4 | 🏟️ | Real Madrid 🇪🇸
@@ -607,7 +3109,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201125-inter-real-madrid@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20201125T200000Z
 DTEND:20201125T214500Z
 SUMMARY:Inter 0-2 Real Madrid
@@ -616,7 +3118,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201201-borussia-monchengladbach-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20201201
 DTEND;VALUE=DATE:20201202
 SUMMARY:INTER | Liga šampiona | K5 | ✈️ | Borussia Mönchengladbach
@@ -624,7 +3126,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201201-borussia-monchengladbach-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20201201T200000Z
 DTEND:20201201T214500Z
 SUMMARY:Borussia Mönchengladbach 2-3 Inter
@@ -632,7 +3134,7 @@ DESCRIPTION:UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201209-inter-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20201209
 DTEND;VALUE=DATE:20201210
 SUMMARY:INTER | Liga šampiona | K6 | 🏟️ | Shakhtar Donetsk 🇺🇦
@@ -641,7 +3143,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201209-inter-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20201209T200000Z
 DTEND:20201209T214500Z
 SUMMARY:Inter 0-0 Shakhtar Donetsk
@@ -650,7 +3152,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20210915-inter-real-madrid-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210915
 DTEND;VALUE=DATE:20210916
 SUMMARY:INTER | Liga šampiona | K1 | 🏟️ | Real Madrid 🇪🇸
@@ -659,7 +3161,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20210915-inter-real-madrid@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20210915T190000Z
 DTEND:20210915T204500Z
 SUMMARY:Inter 0-1 Real Madrid
@@ -668,7 +3170,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20210928-shakhtar-donetsk-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210928
 DTEND;VALUE=DATE:20210929
 SUMMARY:INTER | Liga šampiona | K2 | ✈️ | Shakhtar Donetsk 🇺🇦
@@ -677,7 +3179,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20210928-shakhtar-donetsk-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20210928T164500Z
 DTEND:20210928T183000Z
 SUMMARY:Shakhtar Donetsk 0-0 Inter
@@ -686,7 +3188,7 @@ LOCATION:Stadion Miejski im. Henryka Reymana\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20211019-inter-sheriff-tiraspol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211019
 DTEND;VALUE=DATE:20211020
 SUMMARY:INTER | Liga šampiona | K3 | 🏟️ | Sheriff Tiraspol
@@ -695,7 +3197,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20211019-inter-sheriff-tiraspol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211019T190000Z
 DTEND:20211019T204500Z
 SUMMARY:Inter 3-1 Sheriff Tiraspol
@@ -704,7 +3206,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20211103-sheriff-tiraspol-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211103
 DTEND;VALUE=DATE:20211104
 SUMMARY:INTER | Liga šampiona | K4 | ✈️ | Sheriff Tiraspol
@@ -712,7 +3214,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20211103-sheriff-tiraspol-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211103T200000Z
 DTEND:20211103T214500Z
 SUMMARY:Sheriff Tiraspol 1-3 Inter
@@ -720,7 +3222,7 @@ DESCRIPTION:UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20211124-inter-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211124
 DTEND;VALUE=DATE:20211125
 SUMMARY:INTER | Liga šampiona | K5 | 🏟️ | Shakhtar Donetsk 🇺🇦
@@ -729,7 +3231,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20211124-inter-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211124T174500Z
 DTEND:20211124T193000Z
 SUMMARY:Inter 2-0 Shakhtar Donetsk
@@ -738,7 +3240,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20211207-real-madrid-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211207
 DTEND;VALUE=DATE:20211208
 SUMMARY:INTER | Liga šampiona | K6 | ✈️ | Real Madrid 🇪🇸
@@ -747,7 +3249,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20211207-real-madrid-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211207T200000Z
 DTEND:20211207T214500Z
 SUMMARY:Real Madrid 2-0 Inter
@@ -756,7 +3258,7 @@ LOCATION:Santiago Bernabéu\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20220216-inter-liverpool-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220216
 DTEND;VALUE=DATE:20220217
 SUMMARY:INTER | Liga šampiona | Osmina finala | 🏟️ | Liverpool 🇬
@@ -766,7 +3268,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20220216-inter-liverpool@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20220216T200000Z
 DTEND:20220216T214500Z
 SUMMARY:Inter 0-2 Liverpool
@@ -775,7 +3277,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20220308-liverpool-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220308
 DTEND;VALUE=DATE:20220309
 SUMMARY:INTER | Liga šampiona | Osmina finala | ✈️ | Liverpool 🇬
@@ -785,7 +3287,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20220308-liverpool-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20220308T200000Z
 DTEND:20220308T214500Z
 SUMMARY:Liverpool 0-1 Inter
@@ -794,7 +3296,7 @@ LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20220907-inter-bayern-munchen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220907
 DTEND;VALUE=DATE:20220908
 SUMMARY:INTER | Liga šampiona | K1 | 🏟️ | Bayern München 🇩🇪
@@ -803,7 +3305,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20220907-inter-bayern-munchen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20220907T190000Z
 DTEND:20220907T204500Z
 SUMMARY:Inter 0-2 Bayern München
@@ -812,7 +3314,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20220913-fc-viktoria-plzen-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220913
 DTEND;VALUE=DATE:20220914
 SUMMARY:INTER | Liga šampiona | K2 | ✈️ | FC Viktoria Plzen 🇨🇿
@@ -820,7 +3322,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20220913-fc-viktoria-plzen-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20220913T164500Z
 DTEND:20220913T183000Z
 SUMMARY:FC Viktoria Plzen 0-2 Inter
@@ -828,7 +3330,7 @@ DESCRIPTION:UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20221004-inter-fc-barcelona-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221004
 DTEND;VALUE=DATE:20221005
 SUMMARY:INTER | Liga šampiona | K3 | 🏟️ | FC Barcelona 🇪🇸
@@ -837,7 +3339,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20221004-inter-fc-barcelona@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20221004T190000Z
 DTEND:20221004T204500Z
 SUMMARY:Inter 1-0 FC Barcelona
@@ -846,7 +3348,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20221012-fc-barcelona-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221012
 DTEND;VALUE=DATE:20221013
 SUMMARY:INTER | Liga šampiona | K4 | ✈️ | FC Barcelona 🇪🇸
@@ -855,7 +3357,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20221012-fc-barcelona-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20221012T190000Z
 DTEND:20221012T204500Z
 SUMMARY:FC Barcelona 3-3 Inter
@@ -864,7 +3366,7 @@ LOCATION:Spotify Camp Nou\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20221026-inter-fc-viktoria-plzen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221026
 DTEND;VALUE=DATE:20221027
 SUMMARY:INTER | Liga šampiona | K5 | 🏟️ | FC Viktoria Plzen 🇨🇿
@@ -873,7 +3375,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20221026-inter-fc-viktoria-plzen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20221026T164500Z
 DTEND:20221026T183000Z
 SUMMARY:Inter 4-0 FC Viktoria Plzen
@@ -882,7 +3384,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20221101-bayern-munchen-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221101
 DTEND;VALUE=DATE:20221102
 SUMMARY:INTER | Liga šampiona | K6 | ✈️ | Bayern München 🇩🇪
@@ -891,7 +3393,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20221101-bayern-munchen-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20221101T200000Z
 DTEND:20221101T214500Z
 SUMMARY:Bayern München 2-0 Inter
@@ -900,7 +3402,7 @@ LOCATION:Allianz Arena\, Munich
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20230222-inter-fc-porto-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230222
 DTEND;VALUE=DATE:20230223
 SUMMARY:INTER | Liga šampiona | Osmina finala | 🏟️ | FC Porto 🇵
@@ -910,7 +3412,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20230222-inter-fc-porto@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20230222T200000Z
 DTEND:20230222T214500Z
 SUMMARY:Inter 1-0 FC Porto
@@ -919,7 +3421,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20230314-fc-porto-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230314
 DTEND;VALUE=DATE:20230315
 SUMMARY:INTER | Liga šampiona | Osmina finala | ✈️ | FC Porto 🇵🇹
@@ -928,7 +3430,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20230314-fc-porto-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20230314T200000Z
 DTEND:20230314T214500Z
 SUMMARY:FC Porto 0-0 Inter
@@ -937,7 +3439,7 @@ LOCATION:Estádio do Dragão\, Porto
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20230411-benfica-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230411
 DTEND;VALUE=DATE:20230412
 SUMMARY:INTER | Liga šampiona | Četvrtfinala | ✈️ | Benfica 🇵🇹
@@ -945,7 +3447,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20230411-benfica-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20230411T190000Z
 DTEND:20230411T204500Z
 SUMMARY:Benfica 0-2 Inter
@@ -953,7 +3455,7 @@ DESCRIPTION:UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20230419-inter-benfica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230419
 DTEND;VALUE=DATE:20230420
 SUMMARY:INTER | Liga šampiona | Četvrtfinala | 🏟️ | Benfica 🇵🇹
@@ -962,7 +3464,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20230419-inter-benfica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20230419T190000Z
 DTEND:20230419T204500Z
 SUMMARY:Inter 3-3 Benfica
@@ -971,7 +3473,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20230510-ac-milan-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230510
 DTEND;VALUE=DATE:20230511
 SUMMARY:INTER | Liga šampiona | Polufinala | ✈️ | AC Milan 🇮🇹
@@ -979,7 +3481,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20230510-ac-milan-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20230510T190000Z
 DTEND:20230510T204500Z
 SUMMARY:AC Milan 0-2 Inter
@@ -987,7 +3489,7 @@ DESCRIPTION:UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20230516-inter-ac-milan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230516
 DTEND;VALUE=DATE:20230517
 SUMMARY:INTER | Liga šampiona | Polufinala | 🏟️ | AC Milan 🇮🇹
@@ -996,7 +3498,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20230516-inter-ac-milan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20230516T190000Z
 DTEND:20230516T204500Z
 SUMMARY:Inter 1-0 AC Milan
@@ -1005,7 +3507,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20230610-manchester-city-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230610
 DTEND;VALUE=DATE:20230611
 SUMMARY:INTER | Liga šampiona | Finale | ✈️ | Manchester City 🇬🇧
@@ -1013,7 +3515,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20230610-manchester-city-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20230610T190000Z
 DTEND:20230610T204500Z
 SUMMARY:Manchester City 1-0 Inter
@@ -1021,7 +3523,7 @@ DESCRIPTION:UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20230920-real-sociedad-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230920
 DTEND;VALUE=DATE:20230921
 SUMMARY:INTER | Liga šampiona | K1 | ✈️ | Real Sociedad 🇪🇸
@@ -1029,7 +3531,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20230920-real-sociedad-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20230920T190000Z
 DTEND:20230920T204500Z
 SUMMARY:Real Sociedad 1-1 Inter
@@ -1037,7 +3539,7 @@ DESCRIPTION:UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20231003-inter-benfica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231003
 DTEND;VALUE=DATE:20231004
 SUMMARY:INTER | Liga šampiona | K2 | 🏟️ | Benfica 🇵🇹
@@ -1046,7 +3548,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20231003-inter-benfica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20231003T190000Z
 DTEND:20231003T204500Z
 SUMMARY:Inter 1-0 Benfica
@@ -1055,7 +3557,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20231024-inter-rb-salzburg-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231024
 DTEND;VALUE=DATE:20231025
 SUMMARY:INTER | Liga šampiona | K3 | 🏟️ | RB Salzburg 🇦🇹
@@ -1064,7 +3566,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20231024-inter-rb-salzburg@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20231024T164500Z
 DTEND:20231024T183000Z
 SUMMARY:Inter 2-1 RB Salzburg
@@ -1073,7 +3575,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20231108-rb-salzburg-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231108
 DTEND;VALUE=DATE:20231109
 SUMMARY:INTER | Liga šampiona | K4 | ✈️ | RB Salzburg 🇦🇹
@@ -1081,7 +3583,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20231108-rb-salzburg-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20231108T200000Z
 DTEND:20231108T214500Z
 SUMMARY:RB Salzburg 0-1 Inter
@@ -1089,7 +3591,7 @@ DESCRIPTION:UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20231129-benfica-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231129
 DTEND;VALUE=DATE:20231130
 SUMMARY:INTER | Liga šampiona | K5 | ✈️ | Benfica 🇵🇹
@@ -1097,7 +3599,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20231129-benfica-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20231129T200000Z
 DTEND:20231129T214500Z
 SUMMARY:Benfica 3-3 Inter
@@ -1105,7 +3607,7 @@ DESCRIPTION:UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20231212-inter-real-sociedad-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231212
 DTEND;VALUE=DATE:20231213
 SUMMARY:INTER | Liga šampiona | K6 | 🏟️ | Real Sociedad 🇪🇸
@@ -1114,7 +3616,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20231212-inter-real-sociedad@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20231212T200000Z
 DTEND:20231212T214500Z
 SUMMARY:Inter 0-0 Real Sociedad
@@ -1123,7 +3625,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20240220-inter-atletico-madrid-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240220
 DTEND;VALUE=DATE:20240221
 SUMMARY:INTER | Liga šampiona | Osmina finala | 🏟️ | Atlético de Mad
@@ -1133,7 +3635,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20240220-inter-atletico-madrid@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20240220T200000Z
 DTEND:20240220T214500Z
 SUMMARY:Inter 1-0 Atlético de Madrid
@@ -1142,7 +3644,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20240313-atletico-madrid-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240313
 DTEND;VALUE=DATE:20240314
 SUMMARY:INTER | Liga šampiona | Osmina finala | ✈️ | Atlético de Madr
@@ -1152,7 +3654,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20240313-atletico-madrid-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20240313T200000Z
 DTEND:20240313T214500Z
 SUMMARY:Atlético de Madrid 2-1 Inter
@@ -1161,7 +3663,7 @@ LOCATION:Riyadh Air Metropolitano\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20240918-manchester-city-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240918
 DTEND;VALUE=DATE:20240919
 SUMMARY:INTER | Liga šampiona | K1 | ✈️ | Manchester City 🇬🇧
@@ -1170,7 +3672,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20240918-manchester-city-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20240918T190000Z
 DTEND:20240918T204500Z
 SUMMARY:Manchester City 0-0 Inter
@@ -1179,7 +3681,7 @@ LOCATION:Etihad Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241001-inter-red-star-belgrade-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241001
 DTEND;VALUE=DATE:20241002
 SUMMARY:INTER | Liga šampiona | K2 | 🏟️ | Red Star Belgrade 🇷🇸
@@ -1188,7 +3690,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241001-inter-red-star-belgrade@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20241001T190000Z
 DTEND:20241001T204500Z
 SUMMARY:Inter 4-0 Red Star Belgrade
@@ -1197,7 +3699,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241023-young-boys-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241023
 DTEND;VALUE=DATE:20241024
 SUMMARY:INTER | Liga šampiona | K3 | ✈️ | Young Boys
@@ -1205,7 +3707,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241023-young-boys-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20241023T190000Z
 DTEND:20241023T204500Z
 SUMMARY:Young Boys 0-1 Inter
@@ -1213,7 +3715,7 @@ DESCRIPTION:UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241106-inter-arsenal-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241106
 DTEND;VALUE=DATE:20241107
 SUMMARY:INTER | Liga šampiona | K4 | 🏟️ | Arsenal 🇬🇧
@@ -1222,7 +3724,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241106-inter-arsenal@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20241106T200000Z
 DTEND:20241106T214500Z
 SUMMARY:Inter 1-0 Arsenal
@@ -1231,7 +3733,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241126-inter-rb-leipzig-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241126
 DTEND;VALUE=DATE:20241127
 SUMMARY:INTER | Liga šampiona | K5 | 🏟️ | RB Leipzig 🇩🇪
@@ -1240,7 +3742,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241126-inter-rb-leipzig@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20241126T200000Z
 DTEND:20241126T214500Z
 SUMMARY:Inter 1-0 RB Leipzig
@@ -1249,7 +3751,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241210-bayer-leverkusen-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241210
 DTEND;VALUE=DATE:20241211
 SUMMARY:INTER | Liga šampiona | K6 | ✈️ | Bayer Leverkusen 🇩🇪
@@ -1257,7 +3759,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241210-bayer-leverkusen-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20241210T200000Z
 DTEND:20241210T214500Z
 SUMMARY:Bayer Leverkusen 1-0 Inter
@@ -1265,7 +3767,7 @@ DESCRIPTION:UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250122-sparta-praag-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250122
 DTEND;VALUE=DATE:20250123
 SUMMARY:INTER | Liga šampiona | K7 | ✈️ | Sparta Praag 🇨🇿
@@ -1273,7 +3775,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250122-sparta-praag-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20250122T200000Z
 DTEND:20250122T214500Z
 SUMMARY:Sparta Praag 0-1 Inter
@@ -1281,7 +3783,7 @@ DESCRIPTION:UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250129-inter-as-monaco-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250129
 DTEND;VALUE=DATE:20250130
 SUMMARY:INTER | Liga šampiona | K8 | 🏟️ | AS Monaco 🇲🇨
@@ -1290,7 +3792,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250129-inter-as-monaco@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20250129T200000Z
 DTEND:20250129T214500Z
 SUMMARY:Inter 3-0 AS Monaco
@@ -1299,7 +3801,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250305-feyenoord-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250305
 DTEND;VALUE=DATE:20250306
 SUMMARY:INTER | Liga šampiona | Osmina finala | ✈️ | Feyenoord 🇳
@@ -1309,7 +3811,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250305-feyenoord-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20250305T174500Z
 DTEND:20250305T193000Z
 SUMMARY:Feyenoord 0-2 Inter
@@ -1318,7 +3820,7 @@ LOCATION:De Kuip\, Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250311-inter-feyenoord-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250311
 DTEND;VALUE=DATE:20250312
 SUMMARY:INTER | Liga šampiona | Osmina finala | 🏟️ | Feyenoord 🇳
@@ -1328,7 +3830,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250311-inter-feyenoord@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20250311T200000Z
 DTEND:20250311T214500Z
 SUMMARY:Inter 2-1 Feyenoord
@@ -1337,7 +3839,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250408-bayern-munchen-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250408
 DTEND;VALUE=DATE:20250409
 SUMMARY:INTER | Liga šampiona | Četvrtfinala | ✈️ | Bayern München 
@@ -1347,7 +3849,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250408-bayern-munchen-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20250408T190000Z
 DTEND:20250408T204500Z
 SUMMARY:Bayern München 1-2 Inter
@@ -1356,7 +3858,7 @@ LOCATION:Allianz Arena\, Munich
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250416-inter-bayern-munchen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250416
 DTEND;VALUE=DATE:20250417
 SUMMARY:INTER | Liga šampiona | Četvrtfinala | 🏟️ | Bayern München 
@@ -1366,7 +3868,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250416-inter-bayern-munchen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20250416T190000Z
 DTEND:20250416T204500Z
 SUMMARY:Inter 2-2 Bayern München
@@ -1375,7 +3877,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250430-fc-barcelona-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250430
 DTEND;VALUE=DATE:20250501
 SUMMARY:INTER | Liga šampiona | Polufinala | ✈️ | FC Barcelona 🇪
@@ -1385,7 +3887,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250430-fc-barcelona-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20250430T190000Z
 DTEND:20250430T204500Z
 SUMMARY:FC Barcelona 3-3 Inter
@@ -1394,7 +3896,7 @@ LOCATION:Spotify Camp Nou\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250506-inter-fc-barcelona-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250506
 DTEND;VALUE=DATE:20250507
 SUMMARY:INTER | Liga šampiona | Polufinala | 🏟️ | FC Barcelona 🇪
@@ -1404,7 +3906,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250506-inter-fc-barcelona@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20250506T190000Z
 DTEND:20250506T204500Z
 SUMMARY:Inter 4-3 FC Barcelona
@@ -1413,7 +3915,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250531-paris-saint-germain-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250531
 DTEND;VALUE=DATE:20250601
 SUMMARY:INTER | Liga šampiona | Finale | ✈️ | Paris Saint-Germain 🇫
@@ -1422,7 +3924,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250531-paris-saint-germain-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20250531T190000Z
 DTEND:20250531T204500Z
 SUMMARY:Paris Saint-Germain 5-0 Inter
@@ -1430,7 +3932,7 @@ DESCRIPTION:UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250917-ajax-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250917
 DTEND;VALUE=DATE:20250918
 SUMMARY:INTER | Liga šampiona | K1 | ✈️ | Ajax 🇳🇱
@@ -1438,7 +3940,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250917-ajax-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20250917T190000Z
 DTEND:20250917T204500Z
 SUMMARY:Ajax 0-2 Inter
@@ -1446,7 +3948,7 @@ DESCRIPTION:UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250930-inter-sk-slavia-praha-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250930
 DTEND;VALUE=DATE:20251001
 SUMMARY:INTER | Liga šampiona | K2 | 🏟️ | SK Slavia Praha 🇨🇿
@@ -1455,7 +3957,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250930-inter-sk-slavia-praha@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20250930T190000Z
 DTEND:20250930T204500Z
 SUMMARY:Inter 3-0 SK Slavia Praha
@@ -1464,7 +3966,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20251021-union-saint-gilloise-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20251021
 DTEND;VALUE=DATE:20251022
 SUMMARY:INTER | Liga šampiona | K3 | ✈️ | Union Saint-Gilloise 🇧
@@ -1473,7 +3975,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20251021-union-saint-gilloise-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20251021T190000Z
 DTEND:20251021T204500Z
 SUMMARY:Union Saint-Gilloise 0-4 Inter
@@ -1481,7 +3983,7 @@ DESCRIPTION:UEFA Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20251105-inter-kairat-almaty-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20251105
 DTEND;VALUE=DATE:20251106
 SUMMARY:INTER | Liga šampiona | K4 | 🏟️ | Kairat Almaty 🇰🇿
@@ -1490,7 +3992,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20251105-inter-kairat-almaty@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20251105T200000Z
 DTEND:20251105T214500Z
 SUMMARY:Inter 2-1 Kairat Almaty
@@ -1499,7 +4001,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20251126-atletico-madrid-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20251126
 DTEND;VALUE=DATE:20251127
 SUMMARY:INTER | Liga šampiona | K5 | ✈️ | Atlético de Madrid 🇪🇸
@@ -1508,7 +4010,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20251126-atletico-madrid-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20251126T200000Z
 DTEND:20251126T214500Z
 SUMMARY:Atlético de Madrid 2-1 Inter
@@ -1517,7 +4019,7 @@ LOCATION:Riyadh Air Metropolitano\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20251209-inter-liverpool-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20251209
 DTEND;VALUE=DATE:20251210
 SUMMARY:INTER | Liga šampiona | K6 | 🏟️ | Liverpool 🇬🇧
@@ -1526,7 +4028,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20251209-inter-liverpool@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20251209T200000Z
 DTEND:20251209T214500Z
 SUMMARY:Inter 0-1 Liverpool
@@ -1535,7 +4037,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260120-inter-arsenal-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260120
 DTEND;VALUE=DATE:20260121
 SUMMARY:INTER | Liga šampiona | K7 | 🏟️ | Arsenal 🇬🇧
@@ -1544,7 +4046,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260120-inter-arsenal@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260120T200000Z
 DTEND:20260120T214500Z
 SUMMARY:Inter 1-3 Arsenal
@@ -1553,7 +4055,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260128-borussia-dortmund-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260128
 DTEND;VALUE=DATE:20260129
 SUMMARY:INTER | Liga šampiona | K8 | ✈️ | Borussia Dortmund 🇩🇪
@@ -1562,7 +4064,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260128-borussia-dortmund-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260128T200000Z
 DTEND:20260128T214500Z
 SUMMARY:Borussia Dortmund 0-2 Inter
@@ -1571,7 +4073,7 @@ LOCATION:Signal Iduna Park\, Dortmund
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260218-bod-glimt-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260218
 DTEND;VALUE=DATE:20260219
 SUMMARY:INTER | Liga šampiona | Plej-of | ✈️ | Bodø/Glimt 🇳🇴
@@ -1580,7 +4082,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260218-bod-glimt-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260218T200000Z
 DTEND:20260218T214500Z
 SUMMARY:Bodø/Glimt 3-1 Inter
@@ -1589,7 +4091,7 @@ LOCATION:Aspmyra Stadion\, Bodø
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260224-inter-bod-glimt-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260224
 DTEND;VALUE=DATE:20260225
 SUMMARY:INTER | Liga šampiona | Plej-of | 🏟️ | Bodø/Glimt 🇳🇴
@@ -1598,7 +4100,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260224-inter-bod-glimt@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260224T200000Z
 DTEND:20260224T214500Z
 SUMMARY:Inter 1-2 Bodø/Glimt
@@ -1607,7 +4109,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260908-real-madrid-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:INTER | Liga šampiona | K1 | ✈️ | Real Madrid 🇪🇸
@@ -1616,7 +4118,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260908-real-madrid-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260908T190000Z
 DTEND:20260908T204500Z
 SUMMARY:Real Madrid 2-1 Inter
@@ -1625,7 +4127,7 @@ LOCATION:Santiago Bernabéu\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261013-inter-club-brugge-kv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:INTER | Liga šampiona | K2 | 🏟️ | Club Brugge KV 🇧🇪
@@ -1634,7 +4136,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261013-inter-club-brugge-kv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261013T190000Z
 DTEND:20261013T204500Z
 SUMMARY:Inter 3-4 Club Brugge KV
@@ -1643,7 +4145,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261021-inter-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261022
 SUMMARY:INTER | Liga šampiona | K3 | 🏟️ | Shakhtar Donetsk 🇺🇦
@@ -1652,7 +4154,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261021-inter-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261021T190000Z
 DTEND:20261021T204500Z
 SUMMARY:Inter 1-0 Shakhtar Donetsk
@@ -1661,7 +4163,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261103-feyenoord-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:INTER | Liga šampiona | K4 | ✈️ | Feyenoord 🇳🇱
@@ -1670,7 +4172,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261103-feyenoord-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261103T200000Z
 DTEND:20261103T214500Z
 SUMMARY:Feyenoord 0-3 Inter
@@ -1679,7 +4181,7 @@ LOCATION:De Kuip\, Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261125-inter-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:INTER | Liga šampiona | K5 | 🏟️ | VfB Stuttgart 🇩🇪
@@ -1688,7 +4190,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261125-inter-vfb-stuttgart@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261125T200000Z
 DTEND:20261125T214500Z
 SUMMARY:Inter 2-0 VfB Stuttgart
@@ -1697,7 +4199,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261209-borussia-dortmund-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:INTER | Liga šampiona | K6 | ✈️ | Borussia Dortmund 🇩🇪
@@ -1706,7 +4208,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261209-borussia-dortmund-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261209T200000Z
 DTEND:20261209T214500Z
 SUMMARY:Borussia Dortmund 2-1 Inter
@@ -1715,7 +4217,7 @@ LOCATION:Signal Iduna Park\, Dortmund
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270119-inter-liverpool-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:INTER | Liga šampiona | K7 | 🏟️ | Liverpool 🇬🇧
@@ -1724,7 +4226,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270119-inter-liverpool@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20270119T200000Z
 DTEND:20270119T214500Z
 SUMMARY:Inter - Liverpool
@@ -1733,7 +4235,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-sk-slovan-bratislava-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:INTER | Liga šampiona | K8 | ✈️ | SK Slovan Bratislava 🇸
@@ -1743,7 +4245,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga šampiona\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-sk-slovan-bratislava-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20270127T200000Z
 DTEND:20270127T214500Z
 SUMMARY:SK Slovan Bratislava - Inter

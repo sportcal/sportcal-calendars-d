@@ -1,0 +1,125 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sloga Gornje Crnjelovo · Bosnia ja Hertsegoviina karikas
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20180919-sloga-gornje-crnjelovo-slavija-sarajevo-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20180919
+DTEND;VALUE=DATE:20180920
+SUMMARY:SLOGA GORNJE CRNJELOVO | Bosnia ja Hertsegoviina karikas | Kuueteis
+ tkümnendikfinaal | 🏟️ | Slavija Sarajevo 🇧🇦
+DESCRIPTION:Mängu algus: 16:30 (Europe/Madrid) · Bosnia ja Hertsegoviina 
+ karikas\nStaadion: Lukovača\, Crnjelovo Gornje
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20180919-sloga-gornje-crnjelovo-slavija-sarajevo@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20180919T143000Z
+DTEND:20180919T161500Z
+SUMMARY:Sloga Gornje Crnjelovo 4-0 Slavija Sarajevo
+DESCRIPTION:Bosnia ja Hertsegoviina karikas
+LOCATION:Lukovača\, Crnjelovo Gornje
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20181003-mladost-kikaci-sloga-gornje-crnjelovo-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20181003
+DTEND;VALUE=DATE:20181004
+SUMMARY:SLOGA GORNJE CRNJELOVO | Bosnia ja Hertsegoviina karikas | Kaheksan
+ dikfinaal | ✈️ | Mladost Kikači 🇧🇦
+DESCRIPTION:Mängu algus: 15:30 (Europe/Madrid) · Bosnia ja Hertsegoviina 
+ karikas\nStaadion: "TOM CAT" Arena\, Kikači
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20181003-mladost-kikaci-sloga-gornje-crnjelovo@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20181003T133000Z
+DTEND:20181003T151500Z
+SUMMARY:Mladost Kikači 2-2 Sloga Gornje Crnjelovo
+DESCRIPTION:Bosnia ja Hertsegoviina karikas
+LOCATION:"TOM CAT" Arena\, Kikači
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20190305-sloga-gornje-crnjelovo-klis-buturovic-polje-dia@sportca
+ l
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20190305
+DTEND;VALUE=DATE:20190306
+SUMMARY:SLOGA GORNJE CRNJELOVO | Bosnia ja Hertsegoviina karikas | Veerandf
+ inaalid - Esimene mäng | 🏟️ | Klis Buturović Polje 🇧🇦
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Bosnia ja Hertsegoviina 
+ karikas\nStaadion: Gradski stadion\, Velika Obarska
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20190305-sloga-gornje-crnjelovo-klis-buturovic-polje@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20190305T140000Z
+DTEND:20190305T154500Z
+SUMMARY:Sloga Gornje Crnjelovo 1-1 Klis Buturović Polje
+DESCRIPTION:Bosnia ja Hertsegoviina karikas
+LOCATION:Gradski stadion\, Velika Obarska
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20190313-klis-buturovic-polje-sloga-gornje-crnjelovo-dia@sportca
+ l
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20190313
+DTEND;VALUE=DATE:20190314
+SUMMARY:SLOGA GORNJE CRNJELOVO | Bosnia ja Hertsegoviina karikas | Veerandf
+ inaalid - Kordusmäng | ✈️ | Klis Buturović Polje 🇧🇦
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Bosnia ja Hertsegoviina 
+ karikas\nStaadion: Gradski stadion\, Konjic
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20190313-klis-buturovic-polje-sloga-gornje-crnjelovo@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20190313T140000Z
+DTEND:20190313T154500Z
+SUMMARY:Klis Buturović Polje 2-2 Sloga Gornje Crnjelovo
+DESCRIPTION:Bosnia ja Hertsegoviina karikas
+LOCATION:Gradski stadion\, Konjic
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20190403-sloga-gornje-crnjelovo-sarajevo-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20190403
+DTEND;VALUE=DATE:20190404
+SUMMARY:SLOGA GORNJE CRNJELOVO | Bosnia ja Hertsegoviina karikas | Poolfina
+ alid - Esimene mäng | 🏟️ | Sarajevo 🇧🇦
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Bosnia ja Hertsegoviina 
+ karikas\nStaadion: Gradski stadion Bijeljina\, Bijeljina
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20190403-sloga-gornje-crnjelovo-sarajevo@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20190403T140000Z
+DTEND:20190403T154500Z
+SUMMARY:Sloga Gornje Crnjelovo 1-4 Sarajevo
+DESCRIPTION:Bosnia ja Hertsegoviina karikas
+LOCATION:Gradski stadion Bijeljina\, Bijeljina
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20190410-sarajevo-sloga-gornje-crnjelovo-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20190410
+DTEND;VALUE=DATE:20190411
+SUMMARY:SLOGA GORNJE CRNJELOVO | Bosnia ja Hertsegoviina karikas | Poolfina
+ alid - Kordusmäng | ✈️ | Sarajevo 🇧🇦
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Bosnia ja Hertsegoviina 
+ karikas\nStaadion: Asim Ferhatović Hase\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20190410-sarajevo-sloga-gornje-crnjelovo@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20190410T160000Z
+DTEND:20190410T174500Z
+SUMMARY:Sarajevo 5-0 Sloga Gornje Crnjelovo
+DESCRIPTION:Bosnia ja Hertsegoviina karikas
+LOCATION:Asim Ferhatović Hase\, Sarajevo
+END:VEVENT
+END:VCALENDAR

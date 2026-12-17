@@ -9,7 +9,7 @@ X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:dfbf-20200927-vfl-bochum-viktoria-berlin-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T183654Z
 DTSTART;VALUE=DATE:20200927
 DTEND;VALUE=DATE:20200928
 SUMMARY:VIKTORIA BERLIN | Купа на Германия за жени | П
@@ -20,7 +20,7 @@ DESCRIPTION:Начало: 14:00 (Europe/Madrid) · Купа на Герма
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbf-20200927-vfl-bochum-viktoria-berlin@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T183654Z
 DTSTART:20200927T120000Z
 DTEND:20200927T134500Z
 SUMMARY:VfL Bochum 3-0 Viktoria Berlin
@@ -29,7 +29,7 @@ LOCATION:Leichtathletikplatz am Vonovia Ruhrstadion\, Bochum
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbf-20210822-arminia-bielefeld-viktoria-berlin-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T183654Z
 DTSTART;VALUE=DATE:20210822
 DTEND;VALUE=DATE:20210823
 SUMMARY:VIKTORIA BERLIN | Купа на Германия за жени | П
@@ -39,7 +39,7 @@ DESCRIPTION:Начало: 14:00 (Europe/Madrid) · Купа на Герма
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbf-20210822-arminia-bielefeld-viktoria-berlin@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T183654Z
 DTSTART:20210822T120000Z
 DTEND:20210822T134500Z
 SUMMARY:Arminia Bielefeld 1-1 Viktoria Berlin
@@ -49,7 +49,7 @@ LOCATION:EDIMedien Arena\, Bielefeld
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbf-20220821-bsg-stahl-brandenburg-viktoria-berlin-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T183654Z
 DTSTART;VALUE=DATE:20220821
 DTEND;VALUE=DATE:20220822
 SUMMARY:VIKTORIA BERLIN | Купа на Германия за жени | П
@@ -60,7 +60,7 @@ DESCRIPTION:Начало: 14:00 (Europe/Madrid) · Купа на Герма
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbf-20220821-bsg-stahl-brandenburg-viktoria-berlin@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T183654Z
 DTSTART:20220821T120000Z
 DTEND:20220821T134500Z
 SUMMARY:BSG Stahl Brandenburg 0-7 Viktoria Berlin
@@ -68,28 +68,28 @@ DESCRIPTION:Купа на Германия за жени
 LOCATION:Stadion am Quenz\, Brandenburg an der Havel
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbf-20220911-viktoria-berlin-turbine-potsdam-dia@sportcal
-DTSTAMP:20261216T004403Z
+UID:dfbf-20220911-viktoria-berlin-1-ffc-turbine-potsdam-dia@sportcal
+DTSTAMP:20261216T183654Z
 DTSTART;VALUE=DATE:20220911
 DTEND;VALUE=DATE:20220912
 SUMMARY:VIKTORIA BERLIN | Купа на Германия за жени | В
- тори кръг | 🏟️ | Turbine Potsdam 🇩🇪
+ тори кръг | 🏟️ | 1. FFC Turbine Potsdam 🇩🇪
 DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Купа на Герма
  ния за жени\nСтадион: Stadion Lichterfelde\, Berlin
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbf-20220911-viktoria-berlin-turbine-potsdam@sportcal
-DTSTAMP:20261216T004403Z
+UID:dfbf-20220911-viktoria-berlin-1-ffc-turbine-potsdam@sportcal
+DTSTAMP:20261216T183654Z
 DTSTART:20220911T140000Z
 DTEND:20220911T154500Z
-SUMMARY:Viktoria Berlin 4-4 Turbine Potsdam
+SUMMARY:Viktoria Berlin 4-4 1. FFC Turbine Potsdam
 DESCRIPTION:Купа на Германия за жени\nTurbine Potsdam w
  on 3–2 on penalties.
 LOCATION:Stadion Lichterfelde\, Berlin
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbf-20230813-viktoria-berlin-tsv-barmke-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T183654Z
 DTSTART;VALUE=DATE:20230813
 DTEND;VALUE=DATE:20230814
 SUMMARY:VIKTORIA BERLIN | Купа на Германия за жени | П
@@ -99,7 +99,7 @@ DESCRIPTION:Начало: 14:00 (Europe/Madrid) · Купа на Герма
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbf-20230813-viktoria-berlin-tsv-barmke@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T183654Z
 DTSTART:20230813T120000Z
 DTEND:20230813T134500Z
 SUMMARY:Viktoria Berlin 3-1 TSV Barmke
@@ -108,7 +108,7 @@ LOCATION:Stadion Lichterfelde\, Berlin
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbf-20230909-viktoria-berlin-sv-henstedt-ulzburg-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T183654Z
 DTSTART;VALUE=DATE:20230909
 DTEND;VALUE=DATE:20230910
 SUMMARY:VIKTORIA BERLIN | Купа на Германия за жени | В
@@ -118,7 +118,7 @@ DESCRIPTION:Начало: 16:30 (Europe/Madrid) · Купа на Герма
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbf-20230909-viktoria-berlin-sv-henstedt-ulzburg@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T183654Z
 DTSTART:20230909T143000Z
 DTEND:20230909T161500Z
 SUMMARY:Viktoria Berlin 4-0 SV Henstedt-Ulzburg
@@ -127,7 +127,7 @@ LOCATION:Stadion Lichterfelde\, Berlin
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbf-20231125-viktoria-berlin-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T183654Z
 DTSTART;VALUE=DATE:20231125
 DTEND;VALUE=DATE:20231126
 SUMMARY:VIKTORIA BERLIN | Купа на Германия за жени | О
@@ -137,7 +137,7 @@ DESCRIPTION:Начало: 14:00 (Europe/Madrid) · Купа на Герма
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbf-20231125-viktoria-berlin-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T183654Z
 DTSTART:20231125T130000Z
 DTEND:20231125T144500Z
 SUMMARY:Viktoria Berlin 1-3 Carl Zeiss Jena
@@ -146,7 +146,7 @@ LOCATION:Stadion Lichterfelde\, Berlin
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbf-20240818-sv-henstedt-ulzburg-viktoria-berlin-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T183654Z
 DTSTART;VALUE=DATE:20240818
 DTEND;VALUE=DATE:20240819
 SUMMARY:VIKTORIA BERLIN | Купа на Германия за жени | П
@@ -157,7 +157,7 @@ DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа на Герма
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbf-20240818-sv-henstedt-ulzburg-viktoria-berlin@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T183654Z
 DTSTART:20240818T130000Z
 DTEND:20240818T144500Z
 SUMMARY:SV Henstedt-Ulzburg 1-4 Viktoria Berlin
@@ -165,27 +165,27 @@ DESCRIPTION:Купа на Германия за жени
 LOCATION:Beckersbergstadion\, Henstedt-Ulzburg
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbf-20240908-viktoria-berlin-turbine-potsdam-dia@sportcal
-DTSTAMP:20261216T004403Z
+UID:dfbf-20240908-viktoria-berlin-1-ffc-turbine-potsdam-dia@sportcal
+DTSTAMP:20261216T183654Z
 DTSTART;VALUE=DATE:20240908
 DTEND;VALUE=DATE:20240909
 SUMMARY:VIKTORIA BERLIN | Купа на Германия за жени | В
- тори кръг | 🏟️ | Turbine Potsdam 🇩🇪
+ тори кръг | 🏟️ | 1. FFC Turbine Potsdam 🇩🇪
 DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Купа на Герма
  ния за жени\nСтадион: Stadion Lichterfelde\, Berlin
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbf-20240908-viktoria-berlin-turbine-potsdam@sportcal
-DTSTAMP:20261216T004403Z
+UID:dfbf-20240908-viktoria-berlin-1-ffc-turbine-potsdam@sportcal
+DTSTAMP:20261216T183654Z
 DTSTART:20240908T130000Z
 DTEND:20240908T144500Z
-SUMMARY:Viktoria Berlin 0-2 Turbine Potsdam
+SUMMARY:Viktoria Berlin 0-2 1. FFC Turbine Potsdam
 DESCRIPTION:Купа на Германия за жени
 LOCATION:Stadion Lichterfelde\, Berlin
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbf-20250817-viktoria-berlin-vfl-bochum-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T183654Z
 DTSTART;VALUE=DATE:20250817
 DTEND;VALUE=DATE:20250818
 SUMMARY:VIKTORIA BERLIN | Купа на Германия за жени | П
@@ -195,7 +195,7 @@ DESCRIPTION:Начало: 12:00 (Europe/Madrid) · Купа на Герма
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbf-20250817-viktoria-berlin-vfl-bochum@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T183654Z
 DTSTART:20250817T100000Z
 DTEND:20250817T114500Z
 SUMMARY:Viktoria Berlin 2-1 VfL Bochum
@@ -204,7 +204,7 @@ LOCATION:Stadion Lichterfelde\, Berlin
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbf-20250928-viktoria-berlin-eintracht-frankfurt-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T183654Z
 DTSTART;VALUE=DATE:20250928
 DTEND;VALUE=DATE:20250929
 SUMMARY:VIKTORIA BERLIN | Купа на Германия за жени | П
@@ -214,7 +214,7 @@ DESCRIPTION:Начало: 14:00 (Europe/Madrid) · Купа на Герма
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbf-20250928-viktoria-berlin-eintracht-frankfurt@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T183654Z
 DTSTART:20250928T120000Z
 DTEND:20250928T134500Z
 SUMMARY:Viktoria Berlin 1-3 Eintracht Frankfurt

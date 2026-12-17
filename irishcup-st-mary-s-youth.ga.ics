@@ -8,19 +8,20 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260912-maiden-city-st-mary-s-youth-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:ST MARY'S YOUTH | Corn Northern Ireland | Dara babhta | ✈️ | Ma
  iden City 🇬🇧
-DESCRIPTION:Corn Northern Ireland
+DESCRIPTION:Corn Northern Ireland\nStaid: Brandywell Stadium\, Derry
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-maiden-city-st-mary-s-youth@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Maiden City 3-1 St Mary's Youth
 DESCRIPTION:Corn Northern Ireland
+LOCATION:Brandywell Stadium\, Derry
 END:VEVENT
 END:VCALENDAR

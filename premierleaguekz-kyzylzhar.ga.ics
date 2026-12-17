@@ -8,58 +8,61 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
 UID:premierleaguekz-20260308-kyzylzhar-kaspiy-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260308
 DTEND;VALUE=DATE:20260309
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B1 | 🏟️ | Kaspiy 
  🇰🇿
-DESCRIPTION:Príomhshraith an Chasacstáin
+DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260308-kyzylzhar-kaspiy@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260308
 DTEND;VALUE=DATE:20260309
 SUMMARY:Kyzylzhar 2-1 Kaspiy
 DESCRIPTION:Príomhshraith an Chasacstáin
+LOCATION:Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260316-ulytau-kyzylzhar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B2 | ✈️ | Ulytau 
  🇰🇿
-DESCRIPTION:Príomhshraith an Chasacstáin
+DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Metallurg Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260316-ulytau-kyzylzhar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:Ulytau 1-0 Kyzylzhar
 DESCRIPTION:Príomhshraith an Chasacstáin
+LOCATION:Metallurg Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260320-kyzylzhar-irtysh-pavlodar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B3 | 🏟️ | Irtysh P
  avlodar 🇰🇿
-DESCRIPTION:Príomhshraith an Chasacstáin
+DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260320-kyzylzhar-irtysh-pavlodar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:Kyzylzhar 2-2 Irtysh Pavlodar
 DESCRIPTION:Príomhshraith an Chasacstáin
+LOCATION:Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260404-kaisar-kyzylzhar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260404
 DTEND;VALUE=DATE:20260405
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B4 | ✈️ | Kaisar 
@@ -68,7 +71,7 @@ DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260404-kaisar-kyzylzhar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260404
 DTEND;VALUE=DATE:20260405
 SUMMARY:Kaisar 0-0 Kyzylzhar
@@ -77,24 +80,25 @@ LOCATION:Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260412-kyzylzhar-zhenis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260412
 DTEND;VALUE=DATE:20260413
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B5 | 🏟️ | Zhenis 
  🇰🇿
-DESCRIPTION:Príomhshraith an Chasacstáin
+DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260412-kyzylzhar-zhenis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260412
 DTEND;VALUE=DATE:20260413
 SUMMARY:Kyzylzhar 4-0 Zhenis
 DESCRIPTION:Príomhshraith an Chasacstáin
+LOCATION:Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260419-atyrau-kyzylzhar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260419
 DTEND;VALUE=DATE:20260420
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B6 | ✈️ | Atyrau 
@@ -103,7 +107,7 @@ DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260419-atyrau-kyzylzhar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260419
 DTEND;VALUE=DATE:20260420
 SUMMARY:Atyrau 0-1 Kyzylzhar
@@ -112,41 +116,43 @@ LOCATION:Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260425-kyzylzhar-ordabasy-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B7 | 🏟️ | Ordabasy
   🇰🇿
-DESCRIPTION:Príomhshraith an Chasacstáin
+DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260425-kyzylzhar-ordabasy@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:Kyzylzhar 1-2 Ordabasy
 DESCRIPTION:Príomhshraith an Chasacstáin
+LOCATION:Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260502-kyzylzhar-okzhetpes-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260502
 DTEND;VALUE=DATE:20260503
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B8 | 🏟️ | Okzhetpe
  s 🇰🇿
-DESCRIPTION:Príomhshraith an Chasacstáin
+DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260502-kyzylzhar-okzhetpes@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260502
 DTEND;VALUE=DATE:20260503
 SUMMARY:Kyzylzhar 0-1 Okzhetpes
 DESCRIPTION:Príomhshraith an Chasacstáin
+LOCATION:Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260509-astana-kyzylzhar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260510
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B9 | ✈️ | Astana 
@@ -155,7 +161,7 @@ DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260509-astana-kyzylzhar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260510
 SUMMARY:Astana 2-1 Kyzylzhar
@@ -164,24 +170,25 @@ LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260517-kyzylzhar-altai-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B10 | 🏟️ | Altai 
  🇰🇿
-DESCRIPTION:Príomhshraith an Chasacstáin
+DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260517-kyzylzhar-altai@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:Kyzylzhar 1-2 Altai
 DESCRIPTION:Príomhshraith an Chasacstáin
+LOCATION:Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260523-aktobe-kyzylzhar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B11 | ✈️ | Aktobe 
@@ -190,7 +197,7 @@ DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260523-aktobe-kyzylzhar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:Aktobe 0-0 Kyzylzhar
@@ -199,41 +206,43 @@ LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260528-kyzylzhar-zhetysu-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260528
 DTEND;VALUE=DATE:20260529
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B12 | 🏟️ | Zhetysu
   🇰🇿
-DESCRIPTION:Príomhshraith an Chasacstáin
+DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260528-kyzylzhar-zhetysu@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260528
 DTEND;VALUE=DATE:20260529
 SUMMARY:Kyzylzhar 3-2 Zhetysu
 DESCRIPTION:Príomhshraith an Chasacstáin
+LOCATION:Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260613-tobol-kyzylzhar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260613
 DTEND;VALUE=DATE:20260614
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B13 | ✈️ | Tobol 
  🇰🇿
-DESCRIPTION:Príomhshraith an Chasacstáin
+DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Kostanay Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260613-tobol-kyzylzhar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260613
 DTEND;VALUE=DATE:20260614
 SUMMARY:Tobol 2-0 Kyzylzhar
 DESCRIPTION:Príomhshraith an Chasacstáin
+LOCATION:Kostanay Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260617-kairat-almaty-kyzylzhar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260617
 DTEND;VALUE=DATE:20260618
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B17 | ✈️ | Kairat A
@@ -242,7 +251,7 @@ DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Almaty Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260617-kairat-almaty-kyzylzhar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260617
 DTEND;VALUE=DATE:20260618
 SUMMARY:Kairat Almaty 3-0 Kyzylzhar
@@ -251,109 +260,115 @@ LOCATION:Almaty Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260621-kyzylzhar-kairat-almaty-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B14 | 🏟️ | Kairat 
  Almaty 🇰🇿
-DESCRIPTION:Príomhshraith an Chasacstáin
+DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260621-kyzylzhar-kairat-almaty@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
 SUMMARY:Kyzylzhar 2-4 Kairat Almaty
 DESCRIPTION:Príomhshraith an Chasacstáin
+LOCATION:Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260627-yelimay-kyzylzhar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B15 | ✈️ | Yelimay 
  🇰🇿
-DESCRIPTION:Príomhshraith an Chasacstáin
+DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Spartak Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260627-yelimay-kyzylzhar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:Yelimay 2-0 Kyzylzhar
 DESCRIPTION:Príomhshraith an Chasacstáin
+LOCATION:Spartak Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260704-kyzylzhar-yelimay-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260704
 DTEND;VALUE=DATE:20260705
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B16 | 🏟️ | Yelimay
   🇰🇿
-DESCRIPTION:Príomhshraith an Chasacstáin
+DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260704-kyzylzhar-yelimay@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260704
 DTEND;VALUE=DATE:20260705
 SUMMARY:Kyzylzhar 0-1 Yelimay
 DESCRIPTION:Príomhshraith an Chasacstáin
+LOCATION:Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260718-kyzylzhar-tobol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260718
 DTEND;VALUE=DATE:20260719
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B18 | 🏟️ | Tobol 
  🇰🇿
-DESCRIPTION:Príomhshraith an Chasacstáin
+DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260718-kyzylzhar-tobol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260718
 DTEND;VALUE=DATE:20260719
 SUMMARY:Kyzylzhar 1-1 Tobol
 DESCRIPTION:Príomhshraith an Chasacstáin
+LOCATION:Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260725-zhetysu-kyzylzhar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B19 | ✈️ | Zhetysu 
  🇰🇿
-DESCRIPTION:Príomhshraith an Chasacstáin
+DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Zhetysu Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260725-zhetysu-kyzylzhar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Zhetysu 1-2 Kyzylzhar
 DESCRIPTION:Príomhshraith an Chasacstáin
+LOCATION:Zhetysu Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260801-kyzylzhar-aktobe-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B20 | 🏟️ | Aktobe 
  🇰🇿
-DESCRIPTION:Príomhshraith an Chasacstáin
+DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260801-kyzylzhar-aktobe@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:Kyzylzhar 3-1 Aktobe
 DESCRIPTION:Príomhshraith an Chasacstáin
+LOCATION:Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260808-altai-kyzylzhar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B21 | ✈️ | Altai 
@@ -362,7 +377,7 @@ DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Khan Tengri Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260808-altai-kyzylzhar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Altai 3-0 Kyzylzhar
@@ -371,24 +386,25 @@ LOCATION:Khan Tengri Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260816-kyzylzhar-astana-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B22 | 🏟️ | Astana 
  🇰🇿
-DESCRIPTION:Príomhshraith an Chasacstáin
+DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260816-kyzylzhar-astana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:Kyzylzhar 1-1 Astana
 DESCRIPTION:Príomhshraith an Chasacstáin
+LOCATION:Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260829-ordabasy-kyzylzhar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B24 | ✈️ | Ordabasy
@@ -398,7 +414,7 @@ DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Kazhymukan Munaitpasov S
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260829-ordabasy-kyzylzhar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Ordabasy 3-0 Kyzylzhar
@@ -407,24 +423,25 @@ LOCATION:Kazhymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260905-kyzylzhar-atyrau-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B25 | 🏟️ | Atyrau 
  🇰🇿
-DESCRIPTION:Príomhshraith an Chasacstáin
+DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260905-kyzylzhar-atyrau@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Kyzylzhar 0-1 Atyrau
 DESCRIPTION:Príomhshraith an Chasacstáin
+LOCATION:Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260912-zhenis-kyzylzhar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B26 | ✈️ | Zhenis 
@@ -433,7 +450,7 @@ DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260912-zhenis-kyzylzhar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Zhenis 3-1 Kyzylzhar
@@ -442,24 +459,25 @@ LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260918-kyzylzhar-kaisar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B27 | 🏟️ | Kaisar 
  🇰🇿
-DESCRIPTION:Príomhshraith an Chasacstáin
+DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260918-kyzylzhar-kaisar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Kyzylzhar 1-1 Kaisar
 DESCRIPTION:Príomhshraith an Chasacstáin
+LOCATION:Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261010-irtysh-pavlodar-kyzylzhar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B28 | ✈️ | Irtysh P
@@ -468,7 +486,7 @@ DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261010-irtysh-pavlodar-kyzylzhar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:Irtysh Pavlodar 0-2 Kyzylzhar
@@ -477,7 +495,7 @@ LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261017-okzhetpes-kyzylzhar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B23 | ✈️ | Okzhetpe
@@ -486,7 +504,7 @@ DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Okzhetpes Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261017-okzhetpes-kyzylzhar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Okzhetpes 1-0 Kyzylzhar
@@ -495,36 +513,38 @@ LOCATION:Okzhetpes Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261024-kyzylzhar-ulytau-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B29 | 🏟️ | Ulytau 
  🇰🇿
-DESCRIPTION:Príomhshraith an Chasacstáin
+DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261024-kyzylzhar-ulytau@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Kyzylzhar 1-0 Ulytau
 DESCRIPTION:Príomhshraith an Chasacstáin
+LOCATION:Karasay Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261031-kaspiy-kyzylzhar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:KYZYLZHAR | Príomhshraith an Bhealarúis | B30 | ✈️ | Kaspiy 
  🇰🇿
-DESCRIPTION:Príomhshraith an Chasacstáin
+DESCRIPTION:Príomhshraith an Chasacstáin\nStaid: Jas Qanat Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261031-kaspiy-kyzylzhar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Kaspiy 1-2 Kyzylzhar
 DESCRIPTION:Príomhshraith an Chasacstáin
+LOCATION:Jas Qanat Stadium
 END:VEVENT
 END:VCALENDAR

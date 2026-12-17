@@ -3,44 +3,42 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Anderlecht Women · UWCL
+X-WR-CALNAME:RSC Anderlecht · UWCL
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:uwcl-20190912-anderlecht-women-biik-kazygurt-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T183529Z
 DTSTART;VALUE=DATE:20190912
 DTEND;VALUE=DATE:20190913
-SUMMARY:ANDERLECHT WOMEN | UWCL | Šešioliktfinalis | 🏟️ | BIIK Kazyg
- urt
+SUMMARY:ANDERLECHT | UWCL | Šešioliktfinalis | 🏟️ | BIIK Kazygurt
 DESCRIPTION:Rungtynių pradžia: 20:00 (Europe/Madrid) · UEFA moterų Čem
  pionų lyga\nStadionas: Constant Vanden Stock Stadium\, Anderlecht
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20190912-anderlecht-women-biik-kazygurt@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T183529Z
 DTSTART:20190912T180000Z
 DTEND:20190912T194500Z
-SUMMARY:Anderlecht Women 1-1 BIIK Kazygurt
+SUMMARY:RSC Anderlecht 1-1 BIIK Kazygurt
 DESCRIPTION:UEFA moterų Čempionų lyga
 LOCATION:Constant Vanden Stock Stadium\, Anderlecht
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20190925-biik-kazygurt-anderlecht-women-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T183529Z
 DTSTART;VALUE=DATE:20190925
 DTEND;VALUE=DATE:20190926
-SUMMARY:ANDERLECHT WOMEN | UWCL | Šešioliktfinalis | ✈️ | BIIK Kazygu
- rt
+SUMMARY:ANDERLECHT | UWCL | Šešioliktfinalis | ✈️ | BIIK Kazygurt
 DESCRIPTION:Rungtynių pradžia: 12:00 (Europe/Madrid) · UEFA moterų Čem
  pionų lyga\nStadionas: Kazhymukan Munaitpasov Stadium\, Shymkent
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20190925-biik-kazygurt-anderlecht-women@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T183529Z
 DTSTART:20190925T100000Z
 DTEND:20190925T114500Z
-SUMMARY:BIIK Kazygurt 2-0 Anderlecht Women
+SUMMARY:BIIK Kazygurt 2-0 RSC Anderlecht
 DESCRIPTION:UEFA moterų Čempionų lyga
 LOCATION:Kazhymukan Munaitpasov Stadium\, Shymkent
 END:VEVENT

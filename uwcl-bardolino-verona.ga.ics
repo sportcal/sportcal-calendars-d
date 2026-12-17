@@ -8,45 +8,43 @@ X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:uwcl-20120926-birmingham-city-women-bardolino-verona-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T183529Z
 DTSTART;VALUE=DATE:20120926
 DTEND;VALUE=DATE:20120927
-SUMMARY:BARDOLINO VERONA | UWCL | Babhta na 32 | ✈️ | Birmingham City W
- omen
+SUMMARY:BARDOLINO VERONA | UWCL | Babhta na 32 | ✈️ | Birmingham City
 DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Sraith Seaimpíní B
  an UEFA\nStaid: DCS Stadium\, Stratford upon Avon
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20120926-birmingham-city-women-bardolino-verona@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T183529Z
 DTSTART:20120926T130000Z
 DTEND:20120926T144500Z
-SUMMARY:Birmingham City Women 2-0 Bardolino Verona
+SUMMARY:Birmingham City 2-0 Bardolino Verona
 DESCRIPTION:Sraith Seaimpíní Ban UEFA
 LOCATION:DCS Stadium\, Stratford upon Avon
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20121003-bardolino-verona-birmingham-city-women-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T183529Z
 DTSTART;VALUE=DATE:20121003
 DTEND;VALUE=DATE:20121004
-SUMMARY:BARDOLINO VERONA | UWCL | Babhta na 32 | 🏟️ | Birmingham City 
- Women
+SUMMARY:BARDOLINO VERONA | UWCL | Babhta na 32 | 🏟️ | Birmingham City
 DESCRIPTION:Tús an chluiche: 20:30 (Europe/Madrid) · Sraith Seaimpíní B
  an UEFA\nStaid: Stadio Marc'Antonio Bentegodi\, Verona
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20121003-bardolino-verona-birmingham-city-women@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T183529Z
 DTSTART:20121003T183000Z
 DTEND:20121003T201500Z
-SUMMARY:Bardolino Verona 3-0 Birmingham City Women
+SUMMARY:Bardolino Verona 3-0 Birmingham City
 DESCRIPTION:Sraith Seaimpíní Ban UEFA
 LOCATION:Stadio Marc'Antonio Bentegodi\, Verona
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20121031-malmo-bardolino-verona-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T183529Z
 DTSTART;VALUE=DATE:20121031
 DTEND;VALUE=DATE:20121101
 SUMMARY:BARDOLINO VERONA | UWCL | Babhta na 16 | ✈️ | Malmö
@@ -55,7 +53,7 @@ DESCRIPTION:Tús an chluiche: 19:00 (Europe/Madrid) · Sraith Seaimpíní B
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20121031-malmo-bardolino-verona@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T183529Z
 DTSTART:20121031T180000Z
 DTEND:20121031T194500Z
 SUMMARY:Malmö 1-0 Bardolino Verona
@@ -64,7 +62,7 @@ LOCATION:Malmö Stadion\, Malmö
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20121107-bardolino-verona-malmo-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T183529Z
 DTSTART;VALUE=DATE:20121107
 DTEND;VALUE=DATE:20121108
 SUMMARY:BARDOLINO VERONA | UWCL | Babhta na 16 | 🏟️ | Malmö
@@ -73,7 +71,7 @@ DESCRIPTION:Tús an chluiche: 20:30 (Europe/Madrid) · Sraith Seaimpíní B
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20121107-bardolino-verona-malmo@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T183529Z
 DTSTART:20121107T193000Z
 DTEND:20121107T211500Z
 SUMMARY:Bardolino Verona 0-2 Malmö

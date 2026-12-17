@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AEZ Zakakiou · Kipras kauss
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cypriotcup-20131023-aez-zakakiou-aek-kouklia-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20131023
+DTEND;VALUE=DATE:20131024
+SUMMARY:AEZ ZAKAKIOU | Kipras kauss | Pirmā kārta | 🏟️ | AEK Kouklia
+  🇨🇾
+DESCRIPTION:Spēles sākums: 14:00 (Europe/Madrid) · Kipras kauss\nStadion
+ s: Zakaki Municipal Stadium\, Zakaki
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20131023-aez-zakakiou-aek-kouklia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20131023T120000Z
+DTEND:20131023T134500Z
+SUMMARY:AEZ Zakakiou 2-5 AEK Kouklia
+DESCRIPTION:Kipras kauss
+LOCATION:Zakaki Municipal Stadium\, Zakaki
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20151028-aez-zakakiou-ethnikos-achna-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20151028
+DTEND;VALUE=DATE:20151029
+SUMMARY:AEZ ZAKAKIOU | Kipras kauss | Pirmā kārta | 🏟️ | Ethnikos Ac
+ hna 🇨🇾
+DESCRIPTION:Spēles sākums: 13:00 (Europe/Madrid) · Kipras kauss\nStadion
+ s: Akrotiri Community Stadium\, Akrotiri
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20151028-aez-zakakiou-ethnikos-achna@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20151028T120000Z
+DTEND:20151028T134500Z
+SUMMARY:AEZ Zakakiou 0-3 Ethnikos Achna
+DESCRIPTION:Kipras kauss
+LOCATION:Akrotiri Community Stadium\, Akrotiri
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20161026-enosis-neon-paralimni-aez-zakakiou-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20161026
+DTEND;VALUE=DATE:20161027
+SUMMARY:AEZ ZAKAKIOU | Kipras kauss | Pirmā kārta | ✈️ | Enosis Neon 
+ Paralimni 🇨🇾
+DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Kipras kauss\nStadion
+ s: Tasos Markou\, Paralimni
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20161026-enosis-neon-paralimni-aez-zakakiou@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20161026T130000Z
+DTEND:20161026T144500Z
+SUMMARY:Enosis Neon Paralimni 2-4 AEZ Zakakiou
+DESCRIPTION:Kipras kauss
+LOCATION:Tasos Markou\, Paralimni
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170201-apollon-limassol-aez-zakakiou-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20170201
+DTEND;VALUE=DATE:20170202
+SUMMARY:AEZ ZAKAKIOU | Kipras kauss | Otrā kārta - Pirmā spēle | ✈️
+  | Apollon Limassol 🇨🇾
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Kipras kauss\nStadion
+ s: Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170201-apollon-limassol-aez-zakakiou@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20170201T150000Z
+DTEND:20170201T164500Z
+SUMMARY:Apollon Limassol 2-0 AEZ Zakakiou
+DESCRIPTION:Kipras kauss
+LOCATION:Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170208-aez-zakakiou-apollon-limassol-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20170208
+DTEND;VALUE=DATE:20170209
+SUMMARY:AEZ ZAKAKIOU | Kipras kauss | Otrā kārta - Atbildes spēle | 🏟
+ ️ | Apollon Limassol 🇨🇾
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Kipras kauss\nStadion
+ s: Pafiako Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170208-aez-zakakiou-apollon-limassol@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20170208T150000Z
+DTEND:20170208T164500Z
+SUMMARY:AEZ Zakakiou 0-2 Apollon Limassol
+DESCRIPTION:Kipras kauss
+LOCATION:Pafiako Stadium\, Paphos
+END:VEVENT
+END:VCALENDAR

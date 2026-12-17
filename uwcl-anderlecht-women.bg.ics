@@ -3,46 +3,46 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Anderlecht Women · Женска Шампионска лига
+X-WR-CALNAME:RSC Anderlecht · Женска Шампионска лига
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:uwcl-20190912-anderlecht-women-biik-kazygurt-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T183529Z
 DTSTART;VALUE=DATE:20190912
 DTEND;VALUE=DATE:20190913
-SUMMARY:ANDERLECHT WOMEN | Женска Шампионска лига | 1/1
- 6 финал | 🏟️ | BIIK Kazygurt
+SUMMARY:ANDERLECHT | Женска Шампионска лига | 1/16 фи
+ нал | 🏟️ | BIIK Kazygurt
 DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Женска Шампи
  онска лига на УЕФА\nСтадион: Constant Vanden Stock S
  tadium\, Anderlecht
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20190912-anderlecht-women-biik-kazygurt@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T183529Z
 DTSTART:20190912T180000Z
 DTEND:20190912T194500Z
-SUMMARY:Anderlecht Women 1-1 BIIK Kazygurt
+SUMMARY:RSC Anderlecht 1-1 BIIK Kazygurt
 DESCRIPTION:Женска Шампионска лига на УЕФА
 LOCATION:Constant Vanden Stock Stadium\, Anderlecht
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20190925-biik-kazygurt-anderlecht-women-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T183529Z
 DTSTART;VALUE=DATE:20190925
 DTEND;VALUE=DATE:20190926
-SUMMARY:ANDERLECHT WOMEN | Женска Шампионска лига | 1/1
- 6 финал | ✈️ | BIIK Kazygurt
+SUMMARY:ANDERLECHT | Женска Шампионска лига | 1/16 фи
+ нал | ✈️ | BIIK Kazygurt
 DESCRIPTION:Начало: 12:00 (Europe/Madrid) · Женска Шампи
  онска лига на УЕФА\nСтадион: Kazhymukan Munaitpasov 
  Stadium\, Shymkent
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20190925-biik-kazygurt-anderlecht-women@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T183529Z
 DTSTART:20190925T100000Z
 DTEND:20190925T114500Z
-SUMMARY:BIIK Kazygurt 2-0 Anderlecht Women
+SUMMARY:BIIK Kazygurt 2-0 RSC Anderlecht
 DESCRIPTION:Женска Шампионска лига на УЕФА
 LOCATION:Kazhymukan Munaitpasov Stadium\, Shymkent
 END:VEVENT

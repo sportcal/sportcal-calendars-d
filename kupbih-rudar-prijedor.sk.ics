@@ -7,8 +7,287 @@ X-WR-CALNAME:Rudar Prijedor · Pohár Bosna a Hercegovina
 X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
+UID:kupbih-20110914-rudar-prijedor-unis-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:RUDAR PRIJEDOR | Pohár Bosna a Hercegovina | Šestnásťfinále | 
+ 🏟️ | UNIS 🇧🇦
+DESCRIPTION:Pohár Bosna a Hercegovina
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20110914-rudar-prijedor-unis@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:Rudar Prijedor 1-0 UNIS
+DESCRIPTION:Pohár Bosna a Hercegovina
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20110928-sarajevo-rudar-prijedor-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20110928
+DTEND;VALUE=DATE:20110929
+SUMMARY:RUDAR PRIJEDOR | Pohár Bosna a Hercegovina | Osemfinále - Prvý z
+ ápas | ✈️ | Sarajevo 🇧🇦
+DESCRIPTION:Začiatok: 15:30 (Europe/Madrid) · Pohár Bosna a Hercegovina\
+ nŠtadión: Asim Ferhatović Hase\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20110928-sarajevo-rudar-prijedor@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20110928T133000Z
+DTEND:20110928T151500Z
+SUMMARY:Sarajevo 3-0 Rudar Prijedor
+DESCRIPTION:Pohár Bosna a Hercegovina
+LOCATION:Asim Ferhatović Hase\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20111019-rudar-prijedor-sarajevo-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20111019
+DTEND;VALUE=DATE:20111020
+SUMMARY:RUDAR PRIJEDOR | Pohár Bosna a Hercegovina | Osemfinále - Odveta 
+ | 🏟️ | Sarajevo 🇧🇦
+DESCRIPTION:Začiatok: 15:00 (Europe/Madrid) · Pohár Bosna a Hercegovina\
+ nŠtadión: Gradski stadion\, Prijedor
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20111019-rudar-prijedor-sarajevo@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20111019T130000Z
+DTEND:20111019T144500Z
+SUMMARY:Rudar Prijedor 5-4 Sarajevo
+DESCRIPTION:Pohár Bosna a Hercegovina
+LOCATION:Gradski stadion\, Prijedor
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20120919-rudar-prijedor-zrinjski-mostar-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20120919
+DTEND;VALUE=DATE:20120920
+SUMMARY:RUDAR PRIJEDOR | Pohár Bosna a Hercegovina | Šestnásťfinále | 
+ 🏟️ | Zrinjski Mostar 🇧🇦
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Pohár Bosna a Hercegovina\
+ nŠtadión: Gradski\, Prijedor
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20120919-rudar-prijedor-zrinjski-mostar@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20120919T140000Z
+DTEND:20120919T154500Z
+SUMMARY:Rudar Prijedor 0-1 Zrinjski Mostar
+DESCRIPTION:Pohár Bosna a Hercegovina
+LOCATION:Gradski\, Prijedor
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20130917-zrinjski-mostar-rudar-prijedor-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20130917
+DTEND;VALUE=DATE:20130918
+SUMMARY:RUDAR PRIJEDOR | Pohár Bosna a Hercegovina | Šestnásťfinále | 
+ ✈️ | Zrinjski Mostar 🇧🇦
+DESCRIPTION:Pohár Bosna a Hercegovina\nŠtadión: HŠK 'Zrinjski'
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20130917-zrinjski-mostar-rudar-prijedor@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20130917
+DTEND;VALUE=DATE:20130918
+SUMMARY:Zrinjski Mostar 1-1 Rudar Prijedor
+DESCRIPTION:Pohár Bosna a Hercegovina\nZrinjski Mostar won 5–4 on penalt
+ ies.
+LOCATION:HŠK 'Zrinjski'
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20150922-siroki-brijeg-rudar-prijedor-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20150922
+DTEND;VALUE=DATE:20150923
+SUMMARY:RUDAR PRIJEDOR | Pohár Bosna a Hercegovina | Šestnásťfinále | 
+ ✈️ | Široki Brijeg 🇧🇦
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Pohár Bosna a Hercegovina\
+ nŠtadión: Pecara\, Široki Brijeg
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20150922-siroki-brijeg-rudar-prijedor@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20150922T140000Z
+DTEND:20150922T154500Z
+SUMMARY:Široki Brijeg 5-0 Rudar Prijedor
+DESCRIPTION:Pohár Bosna a Hercegovina
+LOCATION:Pecara\, Široki Brijeg
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20160921-mladost-doboj-kakanj-rudar-prijedor-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:RUDAR PRIJEDOR | Pohár Bosna a Hercegovina | Šestnásťfinále | 
+ ✈️ | Mladost Doboj Kakanj 🇧🇦
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Pohár Bosna a Hercegovina\
+ nŠtadión: Mladost\, Kakanj
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20160921-mladost-doboj-kakanj-rudar-prijedor@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20160921T140000Z
+DTEND:20160921T154500Z
+SUMMARY:Mladost Doboj Kakanj 1-0 Rudar Prijedor
+DESCRIPTION:Pohár Bosna a Hercegovina
+LOCATION:Mladost\, Kakanj
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20170919-rudar-prijedor-tekstilac-derventa-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:RUDAR PRIJEDOR | Pohár Bosna a Hercegovina | Šestnásťfinále | 
+ 🏟️ | Tekstilac Derventa 🇧🇦
+DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Pohár Bosna a Hercegovina\
+ nŠtadión: Gradski stadion\, Prijedor
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20170919-rudar-prijedor-tekstilac-derventa@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20170919T140000Z
+DTEND:20170919T154500Z
+SUMMARY:Rudar Prijedor 1-1 Tekstilac Derventa
+DESCRIPTION:Pohár Bosna a Hercegovina
+LOCATION:Gradski stadion\, Prijedor
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20171025-rudar-prijedor-celik-zenica-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:RUDAR PRIJEDOR | Pohár Bosna a Hercegovina | Osemfinále | 🏟️
+  | Čelik Zenica 🇧🇦
+DESCRIPTION:Začiatok: 15:00 (Europe/Madrid) · Pohár Bosna a Hercegovina\
+ nŠtadión: Gradski stadion\, Prijedor
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20171025-rudar-prijedor-celik-zenica@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20171025T130000Z
+DTEND:20171025T144500Z
+SUMMARY:Rudar Prijedor 2-1 Čelik Zenica
+DESCRIPTION:Pohár Bosna a Hercegovina
+LOCATION:Gradski stadion\, Prijedor
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20171122-rudar-prijedor-krupa-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20171122
+DTEND;VALUE=DATE:20171123
+SUMMARY:RUDAR PRIJEDOR | Pohár Bosna a Hercegovina | Štvrťfinále - Prv
+ ý zápas | 🏟️ | Krupa 🇧🇦
+DESCRIPTION:Začiatok: 13:00 (Europe/Madrid) · Pohár Bosna a Hercegovina\
+ nŠtadión: Gradski stadion\, Prijedor
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20171122-rudar-prijedor-krupa@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20171122T120000Z
+DTEND:20171122T134500Z
+SUMMARY:Rudar Prijedor 0-3 Krupa
+DESCRIPTION:Pohár Bosna a Hercegovina
+LOCATION:Gradski stadion\, Prijedor
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20171129-krupa-rudar-prijedor-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20171129
+DTEND;VALUE=DATE:20171130
+SUMMARY:RUDAR PRIJEDOR | Pohár Bosna a Hercegovina | Štvrťfinále - Odve
+ ta | ✈️ | Krupa 🇧🇦
+DESCRIPTION:Začiatok: 13:00 (Europe/Madrid) · Pohár Bosna a Hercegovina\
+ nŠtadión: Krupa na Vrbasu\, Krupa na Vrbasu
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20171129-krupa-rudar-prijedor@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20171129T120000Z
+DTEND:20171129T134500Z
+SUMMARY:Krupa 3-2 Rudar Prijedor
+DESCRIPTION:Pohár Bosna a Hercegovina
+LOCATION:Krupa na Vrbasu\, Krupa na Vrbasu
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20180919-igman-konjic-rudar-prijedor-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20180919
+DTEND;VALUE=DATE:20180920
+SUMMARY:RUDAR PRIJEDOR | Pohár Bosna a Hercegovina | Šestnásťfinále | 
+ ✈️ | Igman Konjic 🇧🇦
+DESCRIPTION:Začiatok: 16:30 (Europe/Madrid) · Pohár Bosna a Hercegovina\
+ nŠtadión: Gradski stadion\, Konjic
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20180919-igman-konjic-rudar-prijedor@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20180919T143000Z
+DTEND:20180919T161500Z
+SUMMARY:Igman Konjic 0-2 Rudar Prijedor
+DESCRIPTION:Pohár Bosna a Hercegovina
+LOCATION:Gradski stadion\, Konjic
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20181003-rudar-prijedor-klis-buturovic-polje-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20181003
+DTEND;VALUE=DATE:20181004
+SUMMARY:RUDAR PRIJEDOR | Pohár Bosna a Hercegovina | Osemfinále | 🏟️
+  | Klis Buturović Polje 🇧🇦
+DESCRIPTION:Začiatok: 15:30 (Europe/Madrid) · Pohár Bosna a Hercegovina\
+ nŠtadión: Gradski stadion Prijedor\, Prijedor
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20181003-rudar-prijedor-klis-buturovic-polje@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20181003T133000Z
+DTEND:20181003T151500Z
+SUMMARY:Rudar Prijedor 2-2 Klis Buturović Polje
+DESCRIPTION:Pohár Bosna a Hercegovina
+LOCATION:Gradski stadion Prijedor\, Prijedor
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20190918-rudar-prijedor-slavija-sarajevo-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20190918
+DTEND;VALUE=DATE:20190919
+SUMMARY:RUDAR PRIJEDOR | Pohár Bosna a Hercegovina | Šestnásťfinále | 
+ 🏟️ | Slavija Sarajevo 🇧🇦
+DESCRIPTION:Pohár Bosna a Hercegovina
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20190918-rudar-prijedor-slavija-sarajevo@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20190918
+DTEND;VALUE=DATE:20190919
+SUMMARY:Rudar Prijedor 4-1 Slavija Sarajevo
+DESCRIPTION:Pohár Bosna a Hercegovina
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20191002-rudar-prijedor-rudar-kakanj-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20191002
+DTEND;VALUE=DATE:20191003
+SUMMARY:RUDAR PRIJEDOR | Pohár Bosna a Hercegovina | Osemfinále | 🏟️
+  | Rudar Kakanj 🇧🇦
+DESCRIPTION:Pohár Bosna a Hercegovina
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20191002-rudar-prijedor-rudar-kakanj@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20191002
+DTEND;VALUE=DATE:20191003
+SUMMARY:Rudar Prijedor 0-0 Rudar Kakanj
+DESCRIPTION:Pohár Bosna a Hercegovina
+END:VEVENT
+BEGIN:VEVENT
 UID:kupbih-20261028-tosk-tesanj-rudar-prijedor-dia@sportcal
-DTSTAMP:20261212T025311Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:RUDAR PRIJEDOR | Pohár Bosna a Hercegovina | Šestnásťfinále | 
@@ -18,7 +297,7 @@ DESCRIPTION:Začiatok: 13:00 (Europe/Madrid) · Pohár Bosna a Hercegovina\
 END:VEVENT
 BEGIN:VEVENT
 UID:kupbih-20261028-tosk-tesanj-rudar-prijedor@sportcal
-DTSTAMP:20261212T025311Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261028T120000Z
 DTEND:20261028T134500Z
 SUMMARY:TOŠK Tešanj 5-2 Rudar Prijedor

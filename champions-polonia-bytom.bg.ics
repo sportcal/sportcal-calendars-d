@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Polonia Bytom · Шампионска лига
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:champions-19580917-polonia-bytom-mtk-budapest-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19580917
+DTEND;VALUE=DATE:19580918
+SUMMARY:POLONIA BYTOM | Шампионска лига | Предварит
+ елен кръг | 🏟️ | MTK Budapest
+DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Шампионска л
+ ига на УЕФА\nСтадион: Stadion Polonii\, Bytom
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19580917-polonia-bytom-mtk-budapest@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19580917T200000Z
+DTEND:19580917T214500Z
+SUMMARY:Polonia Bytom 0-3 MTK Budapest
+DESCRIPTION:Шампионска лига на УЕФА
+LOCATION:Stadion Polonii\, Bytom
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19581001-mtk-budapest-polonia-bytom-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19581001
+DTEND;VALUE=DATE:19581002
+SUMMARY:POLONIA BYTOM | Шампионска лига | Предварит
+ елен кръг | ✈️ | MTK Budapest
+DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Шампионска л
+ ига на УЕФА\nСтадион: Hungária Körút\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19581001-mtk-budapest-polonia-bytom@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19581001T190000Z
+DTEND:19581001T204500Z
+SUMMARY:MTK Budapest 3-0 Polonia Bytom
+DESCRIPTION:Шампионска лига на УЕФА
+LOCATION:Hungária Körút\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19620912-polonia-bytom-panathinaikos-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19620912
+DTEND;VALUE=DATE:19620913
+SUMMARY:POLONIA BYTOM | Шампионска лига | Предварит
+ елен кръг | 🏟️ | Panathinaikos 🇬🇷
+DESCRIPTION:Шампионска лига на УЕФА\nСтадион: St
+ adion Śląski\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19620912-polonia-bytom-panathinaikos@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19620912
+DTEND;VALUE=DATE:19620913
+SUMMARY:Polonia Bytom 2-1 Panathinaikos
+DESCRIPTION:Шампионска лига на УЕФА
+LOCATION:Stadion Śląski\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19620919-panathinaikos-polonia-bytom-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19620919
+DTEND;VALUE=DATE:19620920
+SUMMARY:POLONIA BYTOM | Шампионска лига | Предварит
+ елен кръг | ✈️ | Panathinaikos 🇬🇷
+DESCRIPTION:Шампионска лига на УЕФА\nСтадион: Le
+ oforos Alexandras Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19620919-panathinaikos-polonia-bytom@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19620919
+DTEND;VALUE=DATE:19620920
+SUMMARY:Panathinaikos 1-4 Polonia Bytom
+DESCRIPTION:Шампионска лига на УЕФА
+LOCATION:Leoforos Alexandras Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19621107-galatasaray-polonia-bytom-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19621107
+DTEND;VALUE=DATE:19621108
+SUMMARY:POLONIA BYTOM | Шампионска лига | Първи кръг
+  | ✈️ | Galatasaray 🇹🇷
+DESCRIPTION:Шампионска лига на УЕФА\nСтадион: Mi
+ thatpaşa Stadyumu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19621107-galatasaray-polonia-bytom@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19621107
+DTEND;VALUE=DATE:19621108
+SUMMARY:Galatasaray 4-1 Polonia Bytom
+DESCRIPTION:Шампионска лига на УЕФА
+LOCATION:Mithatpaşa Stadyumu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19621118-polonia-bytom-galatasaray-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19621118
+DTEND;VALUE=DATE:19621119
+SUMMARY:POLONIA BYTOM | Шампионска лига | Първи кръг
+  | 🏟️ | Galatasaray 🇹🇷
+DESCRIPTION:Шампионска лига на УЕФА\nСтадион: St
+ adion Śląski\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19621118-polonia-bytom-galatasaray@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19621118
+DTEND;VALUE=DATE:19621119
+SUMMARY:Polonia Bytom 1-0 Galatasaray
+DESCRIPTION:Шампионска лига на УЕФА
+LOCATION:Stadion Śląski\, Chorzów
+END:VEVENT
+END:VCALENDAR
