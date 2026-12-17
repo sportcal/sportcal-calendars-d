@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bayer 05 Uerdingen · Evropska liga
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-19860917-bayer-05-uerdingen-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19860917
+DTEND;VALUE=DATE:19860918
+SUMMARY:BAYER 05 UERDINGEN | Evropska liga | Prvi krog | 🏟️ | Carl Zei
+ ss Jena
+DESCRIPTION:Začetek: 20:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Grotenburg-Stadion\, Krefeld
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19860917-bayer-05-uerdingen-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19860917T180000Z
+DTEND:19860917T194500Z
+SUMMARY:Bayer 05 Uerdingen 3-0 Carl Zeiss Jena
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Grotenburg-Stadion\, Krefeld
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861001-carl-zeiss-jena-bayer-05-uerdingen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19861001
+DTEND;VALUE=DATE:19861002
+SUMMARY:BAYER 05 UERDINGEN | Evropska liga | Prvi krog | ✈️ | Carl Zeis
+ s Jena
+DESCRIPTION:Začetek: 19:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861001-carl-zeiss-jena-bayer-05-uerdingen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19861001T180000Z
+DTEND:19861001T194500Z
+SUMMARY:Carl Zeiss Jena 0-4 Bayer 05 Uerdingen
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861022-widzew-odz-bayer-05-uerdingen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19861022
+DTEND;VALUE=DATE:19861023
+SUMMARY:BAYER 05 UERDINGEN | Evropska liga | Drugi krog | ✈️ | Widzew 
+ Łódź
+DESCRIPTION:Začetek: 16:30 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Stadion Widzewa\, Łódź
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861022-widzew-odz-bayer-05-uerdingen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19861022T153000Z
+DTEND:19861022T171500Z
+SUMMARY:Widzew Łódź 0-0 Bayer 05 Uerdingen
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Stadion Widzewa\, Łódź
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861105-bayer-05-uerdingen-widzew-odz-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19861105
+DTEND;VALUE=DATE:19861106
+SUMMARY:BAYER 05 UERDINGEN | Evropska liga | Drugi krog | 🏟️ | Widzew 
+ Łódź
+DESCRIPTION:Začetek: 20:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Grotenburg-Stadion\, Krefeld
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861105-bayer-05-uerdingen-widzew-odz@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19861105T190000Z
+DTEND:19861105T204500Z
+SUMMARY:Bayer 05 Uerdingen 2-0 Widzew Łódź
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Grotenburg-Stadion\, Krefeld
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861126-bayer-05-uerdingen-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19861126
+DTEND;VALUE=DATE:19861127
+SUMMARY:BAYER 05 UERDINGEN | Evropska liga | Tretji krog | 🏟️ | FC Bar
+ celona 🇪🇸
+DESCRIPTION:Začetek: 20:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Grotenburg-Stadion\, Krefeld
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861126-bayer-05-uerdingen-fc-barcelona@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19861126T190000Z
+DTEND:19861126T204500Z
+SUMMARY:Bayer 05 Uerdingen 0-2 FC Barcelona
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Grotenburg-Stadion\, Krefeld
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861210-fc-barcelona-bayer-05-uerdingen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19861210
+DTEND;VALUE=DATE:19861211
+SUMMARY:BAYER 05 UERDINGEN | Evropska liga | Tretji krog | ✈️ | FC Barc
+ elona 🇪🇸
+DESCRIPTION:Začetek: 21:15 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861210-fc-barcelona-bayer-05-uerdingen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19861210T201500Z
+DTEND:19861210T220000Z
+SUMMARY:FC Barcelona 2-0 Bayer 05 Uerdingen
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Camp Nou\, Barcelona
+END:VEVENT
+END:VCALENDAR

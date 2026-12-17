@@ -3,112 +3,110 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Espanyol Women · UWCL
+X-WR-CALNAME:Espanyol · UWCL
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:uwcl-20060808-hibernian-women-espanyol-women-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060808
 DTEND;VALUE=DATE:20060809
-SUMMARY:ESPANYOL WOMEN | UWCL | Céad babhta cáilithe | ✈️ | Hibernian
+SUMMARY:ESPANYOL | UWCL | Céad babhta cáilithe | ✈️ | Hibernian
 DESCRIPTION:Sraith Seaimpíní Ban UEFA\nStaid: Almondvale Stadium\, Living
  ston
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060808-hibernian-women-espanyol-women@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060808
 DTEND;VALUE=DATE:20060809
-SUMMARY:Hibernian 1-4 Espanyol Women
+SUMMARY:Hibernian 1-4 Espanyol
 DESCRIPTION:Sraith Seaimpíní Ban UEFA
 LOCATION:Almondvale Stadium\, Livingston
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060810-juvisy-espanyol-women-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060810
 DTEND;VALUE=DATE:20060811
-SUMMARY:ESPANYOL WOMEN | UWCL | Céad babhta cáilithe | ✈️ | Juvisy
+SUMMARY:ESPANYOL | UWCL | Céad babhta cáilithe | ✈️ | Juvisy
 DESCRIPTION:Sraith Seaimpíní Ban UEFA\nStaid: Almondvale Stadium\, Living
  ston
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060810-juvisy-espanyol-women@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060810
 DTEND;VALUE=DATE:20060811
-SUMMARY:Juvisy 0-1 Espanyol Women
+SUMMARY:Juvisy 0-1 Espanyol
 DESCRIPTION:Sraith Seaimpíní Ban UEFA
 LOCATION:Almondvale Stadium\, Livingston
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060813-espanyol-women-ki-klaksvik-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060813
 DTEND;VALUE=DATE:20060814
-SUMMARY:ESPANYOL WOMEN | UWCL | Céad babhta cáilithe | 🏟️ | KÍ Klak
- svík
+SUMMARY:ESPANYOL | UWCL | Céad babhta cáilithe | 🏟️ | KÍ Klaksvík
 DESCRIPTION:Sraith Seaimpíní Ban UEFA\nStaid: Prestonfield\, Linlithgow
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060813-espanyol-women-ki-klaksvik@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060813
 DTEND;VALUE=DATE:20060814
-SUMMARY:Espanyol Women 7-0 KÍ Klaksvík
+SUMMARY:Espanyol 7-0 KÍ Klaksvík
 DESCRIPTION:Sraith Seaimpíní Ban UEFA
 LOCATION:Prestonfield\, Linlithgow
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060912-kolbotn-espanyol-women-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060912
 DTEND;VALUE=DATE:20060913
-SUMMARY:ESPANYOL WOMEN | UWCL | Dara babhta cáilithe | ✈️ | Kolbotn
+SUMMARY:ESPANYOL | UWCL | Dara babhta cáilithe | ✈️ | Kolbotn
 DESCRIPTION:Sraith Seaimpíní Ban UEFA\nStaid: Sofiemyr stadion\, Kolbotn
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060912-kolbotn-espanyol-women@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060912
 DTEND;VALUE=DATE:20060913
-SUMMARY:Kolbotn 4-2 Espanyol Women
+SUMMARY:Kolbotn 4-2 Espanyol
 DESCRIPTION:Sraith Seaimpíní Ban UEFA
 LOCATION:Sofiemyr stadion\, Kolbotn
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060914-umea-espanyol-women-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060914
 DTEND;VALUE=DATE:20060915
-SUMMARY:ESPANYOL WOMEN | UWCL | Dara babhta cáilithe | ✈️ | Umeå
+SUMMARY:ESPANYOL | UWCL | Dara babhta cáilithe | ✈️ | Umeå
 DESCRIPTION:Sraith Seaimpíní Ban UEFA\nStaid: Sofiemyr stadion\, Kolbotn
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060914-umea-espanyol-women@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060914
 DTEND;VALUE=DATE:20060915
-SUMMARY:Umeå 3-0 Espanyol Women
+SUMMARY:Umeå 3-0 Espanyol
 DESCRIPTION:Sraith Seaimpíní Ban UEFA
 LOCATION:Sofiemyr stadion\, Kolbotn
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060917-espanyol-women-lehenda-cheksil-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060917
 DTEND;VALUE=DATE:20060918
-SUMMARY:ESPANYOL WOMEN | UWCL | Dara babhta cáilithe | 🏟️ | Lehenda-C
- heksil
+SUMMARY:ESPANYOL | UWCL | Dara babhta cáilithe | 🏟️ | Lehenda-Cheksil
 DESCRIPTION:Sraith Seaimpíní Ban UEFA\nStaid: Askim kunstgress\, Askim
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060917-espanyol-women-lehenda-cheksil@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060917
 DTEND;VALUE=DATE:20060918
-SUMMARY:Espanyol Women 5-0 Lehenda-Cheksil
+SUMMARY:Espanyol 5-0 Lehenda-Cheksil
 DESCRIPTION:Sraith Seaimpíní Ban UEFA
 LOCATION:Askim kunstgress\, Askim
 END:VEVENT

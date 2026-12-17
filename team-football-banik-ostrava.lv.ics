@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Baník Ostrava · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Czech F
- irst League\, Fairs Cup.
-X-SPORTCAL-COMBINED:champions,cupwinnerscup,czechfirst,fairscup
+ irst League\, Europa League\, Fairs Cup.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,czechfirst,europa,fairscup
 BEGIN:VEVENT
 UID:fairscup-19690910-vitoria-de-guimaraes-banik-ostrava-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19690910
 DTEND;VALUE=DATE:19690911
 SUMMARY:BANÍK OSTRAVA | Fairs Cup | Pirmā kārta | ✈️ | Vitória de G
@@ -19,7 +19,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadions: Estádio D. Afonso Henriques\
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690910-vitoria-de-guimaraes-banik-ostrava@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19690910
 DTEND;VALUE=DATE:19690911
 SUMMARY:Vitória de Guimarães 1-0 Baník Ostrava
@@ -28,7 +28,7 @@ LOCATION:Estádio D. Afonso Henriques\, Guimarães
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691002-banik-ostrava-vitoria-de-guimaraes-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19691002
 DTEND;VALUE=DATE:19691003
 SUMMARY:BANÍK OSTRAVA | Fairs Cup | Pirmā kārta | 🏟️ | Vitória de 
@@ -37,7 +37,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadions: Bazaly\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691002-banik-ostrava-vitoria-de-guimaraes@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19691002
 DTEND;VALUE=DATE:19691003
 SUMMARY:Baník Ostrava 1-1 Vitória de Guimarães
@@ -45,8 +45,151 @@ DESCRIPTION:Inter-Cities Fairs Cup
 LOCATION:Bazaly\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19740918-real-sociedad-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19740918
+DTEND;VALUE=DATE:19740919
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Pirmā kārta | ✈️ | Real Soci
+ edad 🇪🇸
+DESCRIPTION:UEFA Eiropas līga\nStadions: Atotxa Stadium\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740918-real-sociedad-banik-ostrava@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19740918
+DTEND;VALUE=DATE:19740919
+SUMMARY:Real Sociedad 0-1 Baník Ostrava
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Atotxa Stadium\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741002-banik-ostrava-real-sociedad-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19741002
+DTEND;VALUE=DATE:19741003
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Pirmā kārta | 🏟️ | Real Soc
+ iedad 🇪🇸
+DESCRIPTION:UEFA Eiropas līga\nStadions: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741002-banik-ostrava-real-sociedad@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19741002
+DTEND;VALUE=DATE:19741003
+SUMMARY:Baník Ostrava 4-0 Real Sociedad
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741023-nantes-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19741023
+DTEND;VALUE=DATE:19741024
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Otrā kārta | ✈️ | Nantes
+DESCRIPTION:UEFA Eiropas līga\nStadions: Stade Marcel Saupin\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741023-nantes-banik-ostrava@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19741023
+DTEND;VALUE=DATE:19741024
+SUMMARY:Nantes 1-0 Baník Ostrava
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Stade Marcel Saupin\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741106-banik-ostrava-nantes-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19741106
+DTEND;VALUE=DATE:19741107
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Otrā kārta | 🏟️ | Nantes
+DESCRIPTION:UEFA Eiropas līga\nStadions: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741106-banik-ostrava-nantes@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19741106
+DTEND;VALUE=DATE:19741107
+SUMMARY:Baník Ostrava 2-0 Nantes
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741127-napoli-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19741127
+DTEND;VALUE=DATE:19741128
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Trešā kārta | ✈️ | Napoli 
+ 🇮🇹
+DESCRIPTION:UEFA Eiropas līga\nStadions: Stadio San Paolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741127-napoli-banik-ostrava@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19741127
+DTEND;VALUE=DATE:19741128
+SUMMARY:Napoli 0-2 Baník Ostrava
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Stadio San Paolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741211-banik-ostrava-napoli-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19741211
+DTEND;VALUE=DATE:19741212
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Trešā kārta | 🏟️ | Napoli 
+ 🇮🇹
+DESCRIPTION:UEFA Eiropas līga\nStadions: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741211-banik-ostrava-napoli@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19741211
+DTEND;VALUE=DATE:19741212
+SUMMARY:Baník Ostrava 1-1 Napoli
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750305-banik-ostrava-borussia-monchengladbach-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19750305
+DTEND;VALUE=DATE:19750306
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Ceturtdaļfināli | 🏟️ | Boru
+ ssia Mönchengladbach
+DESCRIPTION:UEFA Eiropas līga\nStadions: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750305-banik-ostrava-borussia-monchengladbach@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19750305
+DTEND;VALUE=DATE:19750306
+SUMMARY:Baník Ostrava 0-1 Borussia Mönchengladbach
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750319-borussia-monchengladbach-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19750319
+DTEND;VALUE=DATE:19750320
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Ceturtdaļfināli | ✈️ | Borus
+ sia Mönchengladbach
+DESCRIPTION:UEFA Eiropas līga\nStadions: Bökelbergstadion\, Mönchengladb
+ ach
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750319-borussia-monchengladbach-banik-ostrava@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19750319
+DTEND;VALUE=DATE:19750320
+SUMMARY:Borussia Mönchengladbach 3-1 Baník Ostrava
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Bökelbergstadion\, Mönchengladbach
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19760915-viking-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19760915
 DTEND;VALUE=DATE:19760916
 SUMMARY:BANÍK OSTRAVA | Čempionu līga | Pirmā kārta | ✈️ | Viking
@@ -54,7 +197,7 @@ DESCRIPTION:UEFA Čempionu līga\nStadions: Stavanger Stadion\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19760915-viking-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19760915
 DTEND;VALUE=DATE:19760916
 SUMMARY:Viking 2-1 Baník Ostrava
@@ -63,7 +206,7 @@ LOCATION:Stavanger Stadion\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19760929-banik-ostrava-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19760929
 DTEND;VALUE=DATE:19760930
 SUMMARY:BANÍK OSTRAVA | Čempionu līga | Pirmā kārta | 🏟️ | Viking
@@ -71,7 +214,7 @@ DESCRIPTION:UEFA Čempionu līga\nStadions: Bazaly\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19760929-banik-ostrava-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19760929
 DTEND;VALUE=DATE:19760930
 SUMMARY:Baník Ostrava 2-0 Viking
@@ -80,7 +223,7 @@ LOCATION:Bazaly\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19761020-banik-ostrava-bayern-munchen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19761020
 DTEND;VALUE=DATE:19761021
 SUMMARY:BANÍK OSTRAVA | Čempionu līga | Otrā kārta | 🏟️ | Bayern 
@@ -89,7 +232,7 @@ DESCRIPTION:UEFA Čempionu līga\nStadions: Bazaly\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19761020-banik-ostrava-bayern-munchen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19761020
 DTEND;VALUE=DATE:19761021
 SUMMARY:Baník Ostrava 2-1 Bayern München
@@ -98,7 +241,7 @@ LOCATION:Bazaly\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19761103-bayern-munchen-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19761103
 DTEND;VALUE=DATE:19761104
 SUMMARY:BANÍK OSTRAVA | Čempionu līga | Otrā kārta | ✈️ | Bayern M
@@ -107,7 +250,7 @@ DESCRIPTION:UEFA Čempionu līga\nStadions: Olympiastadion\, Munich
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19761103-bayern-munchen-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19761103
 DTEND;VALUE=DATE:19761104
 SUMMARY:Bayern München 5-0 Baník Ostrava
@@ -115,8 +258,80 @@ DESCRIPTION:UEFA Čempionu līga
 LOCATION:Olympiastadion\, Munich
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19790919-orduspor-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Pirmā kārta | ✈️ | Orduspor
+DESCRIPTION:UEFA Eiropas līga\nStadions: 19 Eylül Stadium\, Ordu
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19790919-orduspor-banik-ostrava@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:Orduspor 2-0 Baník Ostrava
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:19 Eylül Stadium\, Ordu
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-banik-ostrava-orduspor-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Pirmā kārta | 🏟️ | Orduspor
+DESCRIPTION:UEFA Eiropas līga\nStadions: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-banik-ostrava-orduspor@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:Baník Ostrava 6-0 Orduspor
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791024-banik-ostrava-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19791024
+DTEND;VALUE=DATE:19791025
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Otrā kārta | 🏟️ | Dynamo Ky
+ iv
+DESCRIPTION:Spēles sākums: 13:45 (Europe/Madrid) · UEFA Eiropas līga\nS
+ tadions: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791024-banik-ostrava-dynamo-kyiv@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19791024T124500Z
+DTEND:19791024T143000Z
+SUMMARY:Baník Ostrava 1-0 Dynamo Kyiv
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791107-dynamo-kyiv-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19791107
+DTEND;VALUE=DATE:19791108
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Otrā kārta | ✈️ | Dynamo Kyi
+ v
+DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · UEFA Eiropas līga\nS
+ tadions: Dynamo Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791107-dynamo-kyiv-banik-ostrava@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19791107T160000Z
+DTEND:19791107T174500Z
+SUMMARY:Dynamo Kyiv 2-0 Baník Ostrava
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Dynamo Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19800917-ibv-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19800917
 DTEND;VALUE=DATE:19800918
 SUMMARY:BANÍK OSTRAVA | Čempionu līga | Pirmā kārta | ✈️ | ÍBV
@@ -124,7 +339,7 @@ DESCRIPTION:UEFA Čempionu līga\nStadions: Kópavogsvöllur\, Kópavogur
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19800917-ibv-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19800917
 DTEND;VALUE=DATE:19800918
 SUMMARY:ÍBV 1-1 Baník Ostrava
@@ -133,7 +348,7 @@ LOCATION:Kópavogsvöllur\, Kópavogur
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19801001-banik-ostrava-ibv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19801001
 DTEND;VALUE=DATE:19801002
 SUMMARY:BANÍK OSTRAVA | Čempionu līga | Pirmā kārta | 🏟️ | ÍBV
@@ -141,7 +356,7 @@ DESCRIPTION:UEFA Čempionu līga\nStadions: Bazaly\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19801001-banik-ostrava-ibv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19801001
 DTEND;VALUE=DATE:19801002
 SUMMARY:Baník Ostrava 1-0 ÍBV
@@ -150,7 +365,7 @@ LOCATION:Bazaly\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19801022-banik-ostrava-bfc-dynamo-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19801022
 DTEND;VALUE=DATE:19801023
 SUMMARY:BANÍK OSTRAVA | Čempionu līga | Otrā kārta | 🏟️ | BFC Dyn
@@ -159,7 +374,7 @@ DESCRIPTION:UEFA Čempionu līga\nStadions: Bazaly\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19801022-banik-ostrava-bfc-dynamo@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19801022
 DTEND;VALUE=DATE:19801023
 SUMMARY:Baník Ostrava 0-0 BFC Dynamo
@@ -168,7 +383,7 @@ LOCATION:Bazaly\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19801105-bfc-dynamo-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19801105
 DTEND;VALUE=DATE:19801106
 SUMMARY:BANÍK OSTRAVA | Čempionu līga | Otrā kārta | ✈️ | BFC Dyna
@@ -178,7 +393,7 @@ DESCRIPTION:UEFA Čempionu līga\nStadions: Friedrich-Ludwig-Jahn-Stadion\,
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19801105-bfc-dynamo-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19801105
 DTEND;VALUE=DATE:19801106
 SUMMARY:BFC Dynamo 1-1 Baník Ostrava
@@ -187,7 +402,7 @@ LOCATION:Friedrich-Ludwig-Jahn-Stadion\, East Berlin
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19810304-bayern-munchen-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19810304
 DTEND;VALUE=DATE:19810305
 SUMMARY:BANÍK OSTRAVA | Čempionu līga | Ceturtdaļfināli | ✈️ | Bay
@@ -196,7 +411,7 @@ DESCRIPTION:UEFA Čempionu līga\nStadions: Olympiastadion\, Munich
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19810304-bayern-munchen-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19810304
 DTEND;VALUE=DATE:19810305
 SUMMARY:Bayern München 2-0 Baník Ostrava
@@ -205,7 +420,7 @@ LOCATION:Olympiastadion\, Munich
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19810318-banik-ostrava-bayern-munchen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19810318
 DTEND;VALUE=DATE:19810319
 SUMMARY:BANÍK OSTRAVA | Čempionu līga | Ceturtdaļfināli | 🏟️ | Ba
@@ -214,7 +429,7 @@ DESCRIPTION:UEFA Čempionu līga\nStadions: Bazaly\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19810318-banik-ostrava-bayern-munchen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19810318
 DTEND;VALUE=DATE:19810319
 SUMMARY:Baník Ostrava 2-4 Bayern München
@@ -223,7 +438,7 @@ LOCATION:Bazaly\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19810916-ferencvarosi-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19810916
 DTEND;VALUE=DATE:19810917
 SUMMARY:BANÍK OSTRAVA | Čempionu līga | Pirmā kārta | ✈️ | Ferencv
@@ -232,7 +447,7 @@ DESCRIPTION:UEFA Čempionu līga\nStadions: Üllői út\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19810916-ferencvarosi-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19810916
 DTEND;VALUE=DATE:19810917
 SUMMARY:Ferencvarosi 3-2 Baník Ostrava
@@ -241,7 +456,7 @@ LOCATION:Üllői út\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19810930-banik-ostrava-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19810930
 DTEND;VALUE=DATE:19811001
 SUMMARY:BANÍK OSTRAVA | Čempionu līga | Pirmā kārta | 🏟️ | Ferenc
@@ -250,7 +465,7 @@ DESCRIPTION:UEFA Čempionu līga\nStadions: Bazaly\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19810930-banik-ostrava-ferencvarosi@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19810930
 DTEND;VALUE=DATE:19811001
 SUMMARY:Baník Ostrava 3-0 Ferencvarosi
@@ -259,7 +474,7 @@ LOCATION:Bazaly\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19811021-banik-ostrava-red-star-belgrade-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19811021
 DTEND;VALUE=DATE:19811022
 SUMMARY:BANÍK OSTRAVA | Čempionu līga | Otrā kārta | 🏟️ | Red Sta
@@ -268,7 +483,7 @@ DESCRIPTION:UEFA Čempionu līga\nStadions: Bazaly\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19811021-banik-ostrava-red-star-belgrade@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19811021
 DTEND;VALUE=DATE:19811022
 SUMMARY:Baník Ostrava 3-1 Red Star Belgrade
@@ -277,7 +492,7 @@ LOCATION:Bazaly\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19811104-red-star-belgrade-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19811104
 DTEND;VALUE=DATE:19811105
 SUMMARY:BANÍK OSTRAVA | Čempionu līga | Otrā kārta | ✈️ | Red Star
@@ -286,7 +501,7 @@ DESCRIPTION:UEFA Čempionu līga\nStadions: Marakana\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19811104-red-star-belgrade-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19811104
 DTEND;VALUE=DATE:19811105
 SUMMARY:Red Star Belgrade 3-0 Baník Ostrava
@@ -294,8 +509,301 @@ DESCRIPTION:UEFA Čempionu līga
 LOCATION:Marakana\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19820915-glentoran-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19820915
+DTEND;VALUE=DATE:19820916
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Pirmā kārta | ✈️ | Glentoran
+DESCRIPTION:Spēles sākums: 20:30 (Europe/Madrid) · UEFA Eiropas līga\nS
+ tadions: The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820915-glentoran-banik-ostrava@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19820915T183000Z
+DTEND:19820915T201500Z
+SUMMARY:Glentoran 1-3 Baník Ostrava
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820929-banik-ostrava-glentoran-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Pirmā kārta | 🏟️ | Glentora
+ n
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · UEFA Eiropas līga\nS
+ tadions: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820929-banik-ostrava-glentoran@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19820929T150000Z
+DTEND:19820929T164500Z
+SUMMARY:Baník Ostrava 1-0 Glentoran
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821020-valencia-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19821020
+DTEND;VALUE=DATE:19821021
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Otrā kārta | ✈️ | Valencia
+DESCRIPTION:Spēles sākums: 20:00 (Europe/Madrid) · UEFA Eiropas līga\nS
+ tadions: Estadio Luis Casanova\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821020-valencia-banik-ostrava@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19821020T190000Z
+DTEND:19821020T204500Z
+SUMMARY:Valencia 1-0 Baník Ostrava
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Estadio Luis Casanova\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821103-banik-ostrava-valencia-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19821103
+DTEND;VALUE=DATE:19821104
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Otrā kārta | 🏟️ | Valencia
+DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · UEFA Eiropas līga\nS
+ tadions: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821103-banik-ostrava-valencia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19821103T150000Z
+DTEND:19821103T164500Z
+SUMMARY:Baník Ostrava 0-0 Valencia
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830914-banik-ostrava-b-1903-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19830914
+DTEND;VALUE=DATE:19830915
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Pirmā kārta | 🏟️ | B 1903
+DESCRIPTION:Spēles sākums: 15:15 (Europe/Madrid) · UEFA Eiropas līga\nS
+ tadions: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830914-banik-ostrava-b-1903@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19830914T131500Z
+DTEND:19830914T150000Z
+SUMMARY:Baník Ostrava 5-0 B 1903
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830928-b-1903-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19830928
+DTEND;VALUE=DATE:19830929
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Pirmā kārta | ✈️ | B 1903
+DESCRIPTION:Spēles sākums: 17:30 (Europe/Madrid) · UEFA Eiropas līga\nS
+ tadions: Gentofte Stadion\, Gentofte
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830928-b-1903-banik-ostrava@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19830928T163000Z
+DTEND:19830928T181500Z
+SUMMARY:B 1903 1-1 Baník Ostrava
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Gentofte Stadion\, Gentofte
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831019-rsc-anderlecht-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19831019
+DTEND;VALUE=DATE:19831020
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Otrā kārta | ✈️ | RSC Anderl
+ echt 🇧🇪
+DESCRIPTION:Spēles sākums: 19:00 (Europe/Madrid) · UEFA Eiropas līga\nS
+ tadions: Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831019-rsc-anderlecht-banik-ostrava@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19831019T180000Z
+DTEND:19831019T194500Z
+SUMMARY:RSC Anderlecht 2-0 Baník Ostrava
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831102-banik-ostrava-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19831102
+DTEND;VALUE=DATE:19831103
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Otrā kārta | 🏟️ | RSC Ander
+ lecht 🇧🇪
+DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · UEFA Eiropas līga\nS
+ tadions: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831102-banik-ostrava-rsc-anderlecht@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19831102T160000Z
+DTEND:19831102T174500Z
+SUMMARY:Baník Ostrava 2-2 RSC Anderlecht
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19850918-lask-linz-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Pirmā kārta | ✈️ | LASK Linz
+  🇦🇹
+DESCRIPTION:UEFA Eiropas līga\nStadions: Linzer Stadion\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19850918-lask-linz-banik-ostrava@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:LASK Linz 2-0 Baník Ostrava
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Linzer Stadion\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851001-banik-ostrava-lask-linz-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851001
+DTEND;VALUE=DATE:19851002
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Pirmā kārta | 🏟️ | LASK Lin
+ z 🇦🇹
+DESCRIPTION:UEFA Eiropas līga\nStadions: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851001-banik-ostrava-lask-linz@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851001
+DTEND;VALUE=DATE:19851002
+SUMMARY:Baník Ostrava 0-1 LASK Linz
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890912-hansa-rostock-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19890912
+DTEND;VALUE=DATE:19890913
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Pirmā kārta | ✈️ | Hansa Ros
+ tock
+DESCRIPTION:UEFA Eiropas līga\nStadions: Ostseestadion\, Rostock
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890912-hansa-rostock-banik-ostrava@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19890912
+DTEND;VALUE=DATE:19890913
+SUMMARY:Hansa Rostock 2-3 Baník Ostrava
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Ostseestadion\, Rostock
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890926-banik-ostrava-hansa-rostock-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19890926
+DTEND;VALUE=DATE:19890927
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Pirmā kārta | 🏟️ | Hansa Ro
+ stock
+DESCRIPTION:UEFA Eiropas līga\nStadions: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890926-banik-ostrava-hansa-rostock@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19890926
+DTEND;VALUE=DATE:19890927
+SUMMARY:Baník Ostrava 4-0 Hansa Rostock
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19891017-dynamo-kyiv-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19891017
+DTEND;VALUE=DATE:19891018
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Otrā kārta | ✈️ | Dynamo Kyi
+ v
+DESCRIPTION:UEFA Eiropas līga\nStadions: Republican Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19891017-dynamo-kyiv-banik-ostrava@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19891017
+DTEND;VALUE=DATE:19891018
+SUMMARY:Dynamo Kyiv 3-0 Baník Ostrava
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Republican Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19891031-banik-ostrava-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19891031
+DTEND;VALUE=DATE:19891101
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Otrā kārta | 🏟️ | Dynamo Ky
+ iv
+DESCRIPTION:UEFA Eiropas līga\nStadions: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19891031-banik-ostrava-dynamo-kyiv@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19891031
+DTEND;VALUE=DATE:19891101
+SUMMARY:Baník Ostrava 1-1 Dynamo Kyiv
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-aston-villa-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19900919
+DTEND;VALUE=DATE:19900920
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Pirmā kārta | ✈️ | Aston Vil
+ la 🇬🇧
+DESCRIPTION:Spēles sākums: 20:30 (Europe/Madrid) · UEFA Eiropas līga\nS
+ tadions: Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-aston-villa-banik-ostrava@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19900919T183000Z
+DTEND:19900919T201500Z
+SUMMARY:Aston Villa 3-1 Baník Ostrava
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-banik-ostrava-aston-villa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19901003
+DTEND;VALUE=DATE:19901004
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Pirmā kārta | 🏟️ | Aston Vi
+ lla 🇬🇧
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · UEFA Eiropas līga\nS
+ tadions: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-banik-ostrava-aston-villa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19901003T170000Z
+DTEND:19901003T184500Z
+SUMMARY:Baník Ostrava 1-2 Aston Villa
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19910918-odense-banik-ostrava-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19910918
 DTEND;VALUE=DATE:19910919
 SUMMARY:BANÍK OSTRAVA | Cup Winners' Cup | Pirmā kārta | ✈️ | Odense
@@ -303,7 +811,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadions: Odense Stadion\, Odense
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910918-odense-banik-ostrava@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19910918
 DTEND;VALUE=DATE:19910919
 SUMMARY:Odense 0-2 Baník Ostrava
@@ -312,7 +820,7 @@ LOCATION:Odense Stadion\, Odense
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911002-banik-ostrava-odense-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19911002
 DTEND;VALUE=DATE:19911003
 SUMMARY:BANÍK OSTRAVA | Cup Winners' Cup | Pirmā kārta | 🏟️ | Odens
@@ -321,7 +829,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadions: Bazaly\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911002-banik-ostrava-odense@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19911002
 DTEND;VALUE=DATE:19911003
 SUMMARY:Baník Ostrava 2-1 Odense
@@ -330,7 +838,7 @@ LOCATION:Bazaly\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911023-galatasaray-banik-ostrava-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19911023
 DTEND;VALUE=DATE:19911024
 SUMMARY:BANÍK OSTRAVA | Cup Winners' Cup | Otrā kārta | ✈️ | Galatas
@@ -340,7 +848,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadions: Ali Sami Yen Stadium\, Ist
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911023-galatasaray-banik-ostrava@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19911023
 DTEND;VALUE=DATE:19911024
 SUMMARY:Galatasaray 0-1 Baník Ostrava
@@ -349,7 +857,7 @@ LOCATION:Ali Sami Yen Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911106-banik-ostrava-galatasaray-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19911106
 DTEND;VALUE=DATE:19911107
 SUMMARY:BANÍK OSTRAVA | Cup Winners' Cup | Otrā kārta | 🏟️ | Galata
@@ -358,7 +866,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadions: Bazaly\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911106-banik-ostrava-galatasaray@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19911106
 DTEND;VALUE=DATE:19911107
 SUMMARY:Baník Ostrava 1-2 Galatasaray
@@ -366,8 +874,122 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Bazaly\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-20040916-middlesbrough-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20040916
+DTEND;VALUE=DATE:20040917
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Pirmā kārta | ✈️ | Middlesbr
+ ough
+DESCRIPTION:Spēles sākums: 21:00 (Europe/Madrid) · UEFA Eiropas līga\nS
+ tadions: Riverside Stadium\, Middlesbrough
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040916-middlesbrough-banik-ostrava@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20040916T190000Z
+DTEND:20040916T204500Z
+SUMMARY:Middlesbrough 3-0 Baník Ostrava
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Riverside Stadium\, Middlesbrough
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-banik-ostrava-middlesbrough-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20040930
+DTEND;VALUE=DATE:20041001
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Pirmā kārta | 🏟️ | Middlesb
+ rough
+DESCRIPTION:Spēles sākums: 20:45 (Europe/Madrid) · UEFA Eiropas līga\nS
+ tadions: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-banik-ostrava-middlesbrough@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20040930T184500Z
+DTEND:20040930T203000Z
+SUMMARY:Baník Ostrava 1-1 Middlesbrough
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-banik-ostrava-sc-heerenveen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20050915
+DTEND;VALUE=DATE:20050916
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Pirmā kārta | 🏟️ | sc Heere
+ nveen
+DESCRIPTION:Spēles sākums: 21:00 (Europe/Madrid) · UEFA Eiropas līga\nS
+ tadions: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-banik-ostrava-sc-heerenveen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20050915T190000Z
+DTEND:20050915T204500Z
+SUMMARY:Baník Ostrava 2-0 sc Heerenveen
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-sc-heerenveen-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20050929
+DTEND;VALUE=DATE:20050930
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Pirmā kārta | ✈️ | sc Heeren
+ veen
+DESCRIPTION:Spēles sākums: 21:15 (Europe/Madrid) · UEFA Eiropas līga\nS
+ tadions: Abe Lenstra Stadion\, Heerenveen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-sc-heerenveen-banik-ostrava@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20050929T191500Z
+DTEND:20050929T210000Z
+SUMMARY:sc Heerenveen 5-0 Baník Ostrava
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Abe Lenstra Stadion\, Heerenveen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080918-banik-ostrava-spartak-moscow-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20080918
+DTEND;VALUE=DATE:20080919
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Pirmā kārta | 🏟️ | Spartak 
+ Moscow
+DESCRIPTION:Spēles sākums: 18:45 (Europe/Madrid) · UEFA Eiropas līga\nS
+ tadions: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080918-banik-ostrava-spartak-moscow@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20080918T164500Z
+DTEND:20080918T183000Z
+SUMMARY:Baník Ostrava 0-1 Spartak Moscow
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081002-spartak-moscow-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20081002
+DTEND;VALUE=DATE:20081003
+SUMMARY:BANÍK OSTRAVA | Eiropas līga | Pirmā kārta | ✈️ | Spartak M
+ oscow
+DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · UEFA Eiropas līga\nS
+ tadions: Luzhniki Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081002-spartak-moscow-banik-ostrava@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20081002T160000Z
+DTEND:20081002T174500Z
+SUMMARY:Spartak Moscow 1-1 Baník Ostrava
+DESCRIPTION:UEFA Eiropas līga
+LOCATION:Luzhniki Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
 UID:czechfirst-20180723-banik-ostrava-fk-jablonec-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180723
 DTEND;VALUE=DATE:20180724
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K1 | 🏟️ | FK Jablonec
@@ -377,7 +999,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20180723-banik-ostrava-fk-jablonec@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180723T160000Z
 DTEND:20180723T174500Z
 SUMMARY:Baník Ostrava 1-0 FK Jablonec
@@ -386,7 +1008,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20180728-1-fc-slovacko-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180728
 DTEND;VALUE=DATE:20180729
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K2 | ✈️ | 1.FC Slovác
@@ -397,7 +1019,7 @@ DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20180728-1-fc-slovacko-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180728T150000Z
 DTEND:20180728T164500Z
 SUMMARY:1.FC Slovácko 2-1 Baník Ostrava
@@ -407,7 +1029,7 @@ LOCATION:Městský fotbalový stadion Miroslava Valenty\, Uherské Hradišt
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20180804-banik-ostrava-1-fk-pribram-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180804
 DTEND;VALUE=DATE:20180805
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K3 | 🏟️ | 1. FK Pří
@@ -417,7 +1039,7 @@ DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20180804-banik-ostrava-1-fk-pribram@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180804T150000Z
 DTEND:20180804T164500Z
 SUMMARY:Baník Ostrava 3-0 1. FK Příbram
@@ -426,7 +1048,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20180813-bohemians-praha-1905-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180813
 DTEND;VALUE=DATE:20180814
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K4 | ✈️ | Bohemians Pr
@@ -435,7 +1057,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20180813-bohemians-praha-1905-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180813T160000Z
 DTEND:20180813T174500Z
 SUMMARY:Bohemians Praha 1905 0-1 Baník Ostrava
@@ -443,7 +1065,7 @@ DESCRIPTION:Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20180820-sigma-olomouc-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180820
 DTEND;VALUE=DATE:20180821
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K5 | ✈️ | Sigma Olomou
@@ -453,7 +1075,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20180820-sigma-olomouc-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180820T160000Z
 DTEND:20180820T174500Z
 SUMMARY:Sigma Olomouc 1-4 Baník Ostrava
@@ -462,7 +1084,7 @@ LOCATION:Andrův stadion\, Olomouc
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20180825-banik-ostrava-fk-dukla-praha-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180825
 DTEND;VALUE=DATE:20180826
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K6 | 🏟️ | FK Dukla Pr
@@ -472,7 +1094,7 @@ DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20180825-banik-ostrava-fk-dukla-praha@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180825T150000Z
 DTEND:20180825T164500Z
 SUMMARY:Baník Ostrava 2-0 FK Dukla Praha
@@ -481,7 +1103,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20180901-slovan-liberec-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180901
 DTEND;VALUE=DATE:20180902
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K7 | ✈️ | Slovan Liber
@@ -491,7 +1113,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20180901-slovan-liberec-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180901T130000Z
 DTEND:20180901T144500Z
 SUMMARY:Slovan Liberec 0-0 Baník Ostrava
@@ -500,7 +1122,7 @@ LOCATION:Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20180917-banik-ostrava-sparta-praha-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180917
 DTEND;VALUE=DATE:20180918
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K8 | 🏟️ | Sparta Prah
@@ -510,7 +1132,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20180917-banik-ostrava-sparta-praha@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180917T160000Z
 DTEND:20180917T174500Z
 SUMMARY:Baník Ostrava 0-1 Sparta Praha
@@ -519,7 +1141,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20180921-fc-fastav-zlin-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180921
 DTEND;VALUE=DATE:20180922
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K9 | ✈️ | FC Fastav Zl
@@ -529,7 +1151,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20180921-fc-fastav-zlin-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180921T160000Z
 DTEND:20180921T174500Z
 SUMMARY:FC Fastav Zlín 1-2 Baník Ostrava
@@ -538,7 +1160,7 @@ LOCATION:Letná Stadion\, Zlín
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20180930-banik-ostrava-slavia-praha-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180930
 DTEND;VALUE=DATE:20181001
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K10 | 🏟️ | Slavia Pra
@@ -548,7 +1170,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20180930-banik-ostrava-slavia-praha@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180930T130000Z
 DTEND:20180930T144500Z
 SUMMARY:Baník Ostrava 2-1 Slavia Praha
@@ -557,7 +1179,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20181006-fk-mlada-boleslav-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181006
 DTEND;VALUE=DATE:20181007
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K11 | ✈️ | FK Mladá B
@@ -567,7 +1189,7 @@ DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20181006-fk-mlada-boleslav-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181006T150000Z
 DTEND:20181006T164500Z
 SUMMARY:FK Mladá Boleslav 2-2 Baník Ostrava
@@ -576,7 +1198,7 @@ LOCATION:Městský stadion\, Mladá Boleslav II
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20181020-banik-ostrava-mfk-karvina-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181020
 DTEND;VALUE=DATE:20181021
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K12 | 🏟️ | MFK Karvin
@@ -586,7 +1208,7 @@ DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20181020-banik-ostrava-mfk-karvina@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181020T150000Z
 DTEND:20181020T164500Z
 SUMMARY:Baník Ostrava 1-1 MFK Karviná
@@ -595,7 +1217,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20181026-fk-teplice-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181026
 DTEND;VALUE=DATE:20181027
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K13 | ✈️ | FK Teplice 
@@ -605,7 +1227,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20181026-fk-teplice-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181026T160000Z
 DTEND:20181026T174500Z
 SUMMARY:FK Teplice 0-1 Baník Ostrava
@@ -614,7 +1236,7 @@ LOCATION:Na Stínadlech\, Teplice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20181103-banik-ostrava-viktoria-plzen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181103
 DTEND;VALUE=DATE:20181104
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K14 | 🏟️ | Viktoria P
@@ -624,7 +1246,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20181103-banik-ostrava-viktoria-plzen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181103T140000Z
 DTEND:20181103T154500Z
 SUMMARY:Baník Ostrava 0-1 Viktoria Plzeň
@@ -633,7 +1255,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20181111-sfc-opava-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181111
 DTEND;VALUE=DATE:20181112
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K15 | ✈️ | SFC Opava 
@@ -642,7 +1264,7 @@ DESCRIPTION:Spēles sākums: 14:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20181111-sfc-opava-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181111T130000Z
 DTEND:20181111T144500Z
 SUMMARY:SFC Opava 2-1 Baník Ostrava
@@ -650,7 +1272,7 @@ DESCRIPTION:Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20181124-banik-ostrava-1-fc-slovacko-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181124
 DTEND;VALUE=DATE:20181125
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K16 | 🏟️ | 1.FC Slov
@@ -660,7 +1282,7 @@ DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20181124-banik-ostrava-1-fc-slovacko@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181124T160000Z
 DTEND:20181124T174500Z
 SUMMARY:Baník Ostrava 0-3 1.FC Slovácko
@@ -669,7 +1291,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20181202-1-fk-pribram-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181202
 DTEND;VALUE=DATE:20181203
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K17 | ✈️ | 1. FK Pří
@@ -678,7 +1300,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20181202-1-fk-pribram-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181202T140000Z
 DTEND:20181202T154500Z
 SUMMARY:1. FK Příbram 0-2 Baník Ostrava
@@ -686,7 +1308,7 @@ DESCRIPTION:Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20181208-banik-ostrava-bohemians-praha-1905-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181208
 DTEND;VALUE=DATE:20181209
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K18 | 🏟️ | Bohemians 
@@ -696,7 +1318,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20181208-banik-ostrava-bohemians-praha-1905@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181208T140000Z
 DTEND:20181208T154500Z
 SUMMARY:Baník Ostrava 2-0 Bohemians Praha 1905
@@ -705,7 +1327,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20181214-banik-ostrava-sigma-olomouc-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181214
 DTEND;VALUE=DATE:20181215
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K19 | 🏟️ | Sigma Olom
@@ -715,7 +1337,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20181214-banik-ostrava-sigma-olomouc@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181214T170000Z
 DTEND:20181214T184500Z
 SUMMARY:Baník Ostrava 0-0 Sigma Olomouc
@@ -724,7 +1346,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190208-fk-dukla-praha-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190208
 DTEND;VALUE=DATE:20190209
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K20 | ✈️ | FK Dukla Pr
@@ -733,7 +1355,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190208-fk-dukla-praha-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190208T170000Z
 DTEND:20190208T184500Z
 SUMMARY:FK Dukla Praha 1-1 Baník Ostrava
@@ -741,7 +1363,7 @@ DESCRIPTION:Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190216-banik-ostrava-slovan-liberec-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190216
 DTEND;VALUE=DATE:20190217
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K21 | 🏟️ | Slovan Lib
@@ -751,7 +1373,7 @@ DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190216-banik-ostrava-slovan-liberec@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190216T160000Z
 DTEND:20190216T174500Z
 SUMMARY:Baník Ostrava 2-1 Slovan Liberec
@@ -760,7 +1382,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190224-sparta-praha-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190224
 DTEND;VALUE=DATE:20190225
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K22 | ✈️ | Sparta Prah
@@ -770,7 +1392,7 @@ DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190224-sparta-praha-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190224T160000Z
 DTEND:20190224T174500Z
 SUMMARY:Sparta Praha 3-2 Baník Ostrava
@@ -779,7 +1401,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190301-banik-ostrava-fc-fastav-zlin-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190301
 DTEND;VALUE=DATE:20190302
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K23 | 🏟️ | FC Fastav 
@@ -789,7 +1411,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190301-banik-ostrava-fc-fastav-zlin@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190301T170000Z
 DTEND:20190301T184500Z
 SUMMARY:Baník Ostrava 1-2 FC Fastav Zlín
@@ -798,7 +1420,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190310-slavia-praha-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190310
 DTEND;VALUE=DATE:20190311
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K24 | ✈️ | Slavia Prah
@@ -808,7 +1430,7 @@ DESCRIPTION:Spēles sākums: 17:30 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190310-slavia-praha-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190310T163000Z
 DTEND:20190310T181500Z
 SUMMARY:Slavia Praha 4-0 Baník Ostrava
@@ -817,7 +1439,7 @@ LOCATION:Fortuna Arena\, Vršovice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190316-banik-ostrava-fk-mlada-boleslav-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190316
 DTEND;VALUE=DATE:20190317
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K25 | 🏟️ | FK Mladá 
@@ -827,7 +1449,7 @@ DESCRIPTION:Spēles sākums: 14:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190316-banik-ostrava-fk-mlada-boleslav@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190316T130000Z
 DTEND:20190316T144500Z
 SUMMARY:Baník Ostrava 1-1 FK Mladá Boleslav
@@ -836,7 +1458,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190329-mfk-karvina-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190329
 DTEND;VALUE=DATE:20190330
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K26 | ✈️ | MFK Karvin
@@ -845,7 +1467,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190329-mfk-karvina-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190329T170000Z
 DTEND:20190329T184500Z
 SUMMARY:MFK Karviná 2-0 Baník Ostrava
@@ -853,7 +1475,7 @@ DESCRIPTION:Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190407-banik-ostrava-fk-teplice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190407
 DTEND;VALUE=DATE:20190408
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K27 | 🏟️ | FK Teplice
@@ -863,7 +1485,7 @@ DESCRIPTION:Spēles sākums: 15:30 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190407-banik-ostrava-fk-teplice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190407T133000Z
 DTEND:20190407T151500Z
 SUMMARY:Baník Ostrava 3-1 FK Teplice
@@ -872,7 +1494,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190413-viktoria-plzen-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190413
 DTEND;VALUE=DATE:20190414
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K28 | ✈️ | Viktoria Pl
@@ -882,7 +1504,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190413-viktoria-plzen-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190413T160000Z
 DTEND:20190413T174500Z
 SUMMARY:Viktoria Plzeň 2-1 Baník Ostrava
@@ -891,7 +1513,7 @@ LOCATION:Doosan Arena\, Plzeň
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190421-banik-ostrava-sfc-opava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190421
 DTEND;VALUE=DATE:20190422
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K29 | 🏟️ | SFC Opava 
@@ -901,7 +1523,7 @@ DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190421-banik-ostrava-sfc-opava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190421T150000Z
 DTEND:20190421T164500Z
 SUMMARY:Baník Ostrava 2-0 SFC Opava
@@ -910,7 +1532,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190427-fk-jablonec-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190427
 DTEND;VALUE=DATE:20190428
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K30 | ✈️ | FK Jablonec
@@ -920,7 +1542,7 @@ DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190427-fk-jablonec-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190427T150000Z
 DTEND:20190427T164500Z
 SUMMARY:FK Jablonec 4-0 Baník Ostrava
@@ -929,7 +1551,7 @@ LOCATION:Chance Arena\, Jablonec nad Nisou
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190504-sparta-praha-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190504
 DTEND;VALUE=DATE:20190505
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K1 | ✈️ | Sparta Praha
@@ -939,7 +1561,7 @@ DESCRIPTION:Spēles sākums: 17:30 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190504-sparta-praha-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190504T153000Z
 DTEND:20190504T171500Z
 SUMMARY:Sparta Praha 3-0 Baník Ostrava
@@ -948,7 +1570,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190511-fk-jablonec-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190511
 DTEND;VALUE=DATE:20190512
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K2 | ✈️ | FK Jablonec 
@@ -958,7 +1580,7 @@ DESCRIPTION:Spēles sākums: 17:30 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190511-fk-jablonec-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190511T153000Z
 DTEND:20190511T171500Z
 SUMMARY:FK Jablonec 2-0 Baník Ostrava
@@ -967,7 +1589,7 @@ LOCATION:Chance Arena\, Jablonec nad Nisou
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190514-banik-ostrava-slovan-liberec-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190514
 DTEND;VALUE=DATE:20190515
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K3 | 🏟️ | Slovan Libe
@@ -977,7 +1599,7 @@ DESCRIPTION:Spēles sākums: 20:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190514-banik-ostrava-slovan-liberec@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190514T180000Z
 DTEND:20190514T194500Z
 SUMMARY:Baník Ostrava 0-1 Slovan Liberec
@@ -986,7 +1608,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190519-banik-ostrava-slavia-praha-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190519
 DTEND;VALUE=DATE:20190520
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K4 | 🏟️ | Slavia Prah
@@ -996,7 +1618,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190519-banik-ostrava-slavia-praha@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190519T130000Z
 DTEND:20190519T144500Z
 SUMMARY:Baník Ostrava 0-0 Slavia Praha
@@ -1005,7 +1627,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190526-viktoria-plzen-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190526
 DTEND;VALUE=DATE:20190527
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K5 | ✈️ | Viktoria Plz
@@ -1015,7 +1637,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190526-viktoria-plzen-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190526T130000Z
 DTEND:20190526T144500Z
 SUMMARY:Viktoria Plzeň 1-1 Baník Ostrava
@@ -1024,7 +1646,7 @@ LOCATION:Doosan Arena\, Plzeň
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190601-fk-mlada-boleslav-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190601
 DTEND;VALUE=DATE:20190602
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | Izslēgšanas spēles | 
@@ -1034,7 +1656,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20190601-fk-mlada-boleslav-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190601T130000Z
 DTEND:20190601T144500Z
 SUMMARY:FK Mladá Boleslav 1-0 Baník Ostrava
@@ -1043,7 +1665,7 @@ LOCATION:Městský stadion\, Mladá Boleslav II
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20200823-mfk-karvina-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200823
 DTEND;VALUE=DATE:20200824
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K1 | ✈️ | MFK Karviná
@@ -1052,7 +1674,7 @@ DESCRIPTION:Spēles sākums: 16:30 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20200823-mfk-karvina-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200823T143000Z
 DTEND:20200823T161500Z
 SUMMARY:MFK Karviná 0-0 Baník Ostrava
@@ -1060,7 +1682,7 @@ DESCRIPTION:Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20200828-banik-ostrava-dynamo-ceske-budejovice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200828
 DTEND;VALUE=DATE:20200829
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K2 | 🏟️ | Dynamo Čes
@@ -1070,7 +1692,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20200828-banik-ostrava-dynamo-ceske-budejovice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200828T160000Z
 DTEND:20200828T174500Z
 SUMMARY:Baník Ostrava 2-2 Dynamo České Budějovice
@@ -1079,7 +1701,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20200912-fk-jablonec-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200912
 DTEND;VALUE=DATE:20200913
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K3 | ✈️ | FK Jablonec 
@@ -1089,7 +1711,7 @@ DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20200912-fk-jablonec-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200912T150000Z
 DTEND:20200912T164500Z
 SUMMARY:FK Jablonec 2-0 Baník Ostrava
@@ -1098,7 +1720,7 @@ LOCATION:Chance Arena\, Jablonec nad Nisou
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20200919-banik-ostrava-fk-pardubice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200919
 DTEND;VALUE=DATE:20200920
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K4 | 🏟️ | FK Pardubic
@@ -1108,7 +1730,7 @@ DESCRIPTION:Spēles sākums: 16:30 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20200919-banik-ostrava-fk-pardubice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200919T143000Z
 DTEND:20200919T161500Z
 SUMMARY:Baník Ostrava 3-0 FK Pardubice
@@ -1117,7 +1739,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20200926-fk-teplice-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200926
 DTEND;VALUE=DATE:20200927
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K5 | ✈️ | FK Teplice 
@@ -1127,7 +1749,7 @@ DESCRIPTION:Spēles sākums: 16:30 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20200926-fk-teplice-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200926T143000Z
 DTEND:20200926T161500Z
 SUMMARY:FK Teplice 2-1 Baník Ostrava
@@ -1136,7 +1758,7 @@ LOCATION:Na Stínadlech\, Teplice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201004-banik-ostrava-slavia-praha-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201004
 DTEND;VALUE=DATE:20201005
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K6 | 🏟️ | Slavia Prah
@@ -1146,7 +1768,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201004-banik-ostrava-slavia-praha@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201004T160000Z
 DTEND:20201004T174500Z
 SUMMARY:Baník Ostrava 0-1 Slavia Praha
@@ -1155,7 +1777,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201107-1-fk-pribram-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201107
 DTEND;VALUE=DATE:20201108
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K7 | ✈️ | 1. FK Příb
@@ -1164,7 +1786,7 @@ DESCRIPTION:Spēles sākums: 18:15 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201107-1-fk-pribram-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201107T171500Z
 DTEND:20201107T190000Z
 SUMMARY:1. FK Příbram 0-4 Baník Ostrava
@@ -1172,7 +1794,7 @@ DESCRIPTION:Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201205-sfc-opava-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201205
 DTEND;VALUE=DATE:20201206
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K10 | ✈️ | SFC Opava 
@@ -1181,7 +1803,7 @@ DESCRIPTION:Spēles sākums: 14:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201205-sfc-opava-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201205T130000Z
 DTEND:20201205T144500Z
 SUMMARY:SFC Opava 1-2 Baník Ostrava
@@ -1189,7 +1811,7 @@ DESCRIPTION:Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201211-banik-ostrava-bohemians-praha-1905-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201211
 DTEND;VALUE=DATE:20201212
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K11 | 🏟️ | Bohemians 
@@ -1199,7 +1821,7 @@ DESCRIPTION:Spēles sākums: 18:30 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201211-banik-ostrava-bohemians-praha-1905@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201211T173000Z
 DTEND:20201211T191500Z
 SUMMARY:Baník Ostrava 1-0 Bohemians Praha 1905
@@ -1208,7 +1830,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201215-fk-mlada-boleslav-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201215
 DTEND;VALUE=DATE:20201216
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K12 | ✈️ | FK Mladá B
@@ -1218,7 +1840,7 @@ DESCRIPTION:Spēles sākums: 14:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201215-fk-mlada-boleslav-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201215T130000Z
 DTEND:20201215T144500Z
 SUMMARY:FK Mladá Boleslav 1-3 Baník Ostrava
@@ -1227,7 +1849,7 @@ LOCATION:Městský stadion\, Mladá Boleslav II
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201218-banik-ostrava-sigma-olomouc-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201218
 DTEND;VALUE=DATE:20201219
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K13 | 🏟️ | Sigma Olom
@@ -1237,7 +1859,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201218-banik-ostrava-sigma-olomouc@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201218T170000Z
 DTEND:20201218T184500Z
 SUMMARY:Baník Ostrava 1-1 Sigma Olomouc
@@ -1246,7 +1868,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201223-zbrojovka-brno-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201223
 DTEND;VALUE=DATE:20201224
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K14 | ✈️ | Zbrojovka B
@@ -1256,7 +1878,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201223-zbrojovka-brno-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201223T140000Z
 DTEND:20201223T154500Z
 SUMMARY:Zbrojovka Brno 0-1 Baník Ostrava
@@ -1265,7 +1887,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210117-banik-ostrava-sparta-praha-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210117
 DTEND;VALUE=DATE:20210118
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K15 | 🏟️ | Sparta Pra
@@ -1275,7 +1897,7 @@ DESCRIPTION:Spēles sākums: 18:30 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210117-banik-ostrava-sparta-praha@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210117T173000Z
 DTEND:20210117T191500Z
 SUMMARY:Baník Ostrava 0-0 Sparta Praha
@@ -1284,7 +1906,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210120-banik-ostrava-1-fc-slovacko-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210120
 DTEND;VALUE=DATE:20210121
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K8 | 🏟️ | 1.FC Slová
@@ -1294,7 +1916,7 @@ DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210120-banik-ostrava-1-fc-slovacko@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210120T150000Z
 DTEND:20210120T164500Z
 SUMMARY:Baník Ostrava 1-2 1.FC Slovácko
@@ -1303,7 +1925,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210123-fc-fastav-zlin-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210123
 DTEND;VALUE=DATE:20210124
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K16 | ✈️ | FC Fastav Z
@@ -1313,7 +1935,7 @@ DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210123-fc-fastav-zlin-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210123T150000Z
 DTEND:20210123T164500Z
 SUMMARY:FC Fastav Zlín 1-1 Baník Ostrava
@@ -1322,7 +1944,7 @@ LOCATION:Letná Stadion\, Zlín
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210127-banik-ostrava-slovan-liberec-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210127
 DTEND;VALUE=DATE:20210128
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K9 | 🏟️ | Slovan Libe
@@ -1332,7 +1954,7 @@ DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210127-banik-ostrava-slovan-liberec@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210127T150000Z
 DTEND:20210127T164500Z
 SUMMARY:Baník Ostrava 1-0 Slovan Liberec
@@ -1341,7 +1963,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210131-banik-ostrava-viktoria-plzen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210131
 DTEND;VALUE=DATE:20210201
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K17 | 🏟️ | Viktoria P
@@ -1351,7 +1973,7 @@ DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210131-banik-ostrava-viktoria-plzen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210131T150000Z
 DTEND:20210131T164500Z
 SUMMARY:Baník Ostrava 0-2 Viktoria Plzeň
@@ -1360,7 +1982,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210205-dynamo-ceske-budejovice-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210205
 DTEND;VALUE=DATE:20210206
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K18 | ✈️ | Dynamo Čes
@@ -1369,7 +1991,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210205-dynamo-ceske-budejovice-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210205T170000Z
 DTEND:20210205T184500Z
 SUMMARY:Dynamo České Budějovice 1-0 Baník Ostrava
@@ -1377,7 +1999,7 @@ DESCRIPTION:Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210214-banik-ostrava-fk-jablonec-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210214
 DTEND;VALUE=DATE:20210215
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K19 | 🏟️ | FK Jablone
@@ -1387,7 +2009,7 @@ DESCRIPTION:Spēles sākums: 14:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210214-banik-ostrava-fk-jablonec@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210214T130000Z
 DTEND:20210214T144500Z
 SUMMARY:Baník Ostrava 2-1 FK Jablonec
@@ -1396,7 +2018,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210220-fk-pardubice-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210220
 DTEND;VALUE=DATE:20210221
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K20 | ✈️ | FK Pardubic
@@ -1406,7 +2028,7 @@ DESCRIPTION:Spēles sākums: 14:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210220-fk-pardubice-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210220T130000Z
 DTEND:20210220T144500Z
 SUMMARY:FK Pardubice 3-2 Baník Ostrava
@@ -1415,7 +2037,7 @@ LOCATION:Pod Vinicí\, Pardubice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210227-banik-ostrava-fk-teplice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210227
 DTEND;VALUE=DATE:20210228
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K21 | 🏟️ | FK Teplice
@@ -1425,7 +2047,7 @@ DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210227-banik-ostrava-fk-teplice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210227T150000Z
 DTEND:20210227T164500Z
 SUMMARY:Baník Ostrava 1-1 FK Teplice
@@ -1434,7 +2056,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210307-slavia-praha-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210307
 DTEND;VALUE=DATE:20210308
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K22 | ✈️ | Slavia Prah
@@ -1444,7 +2066,7 @@ DESCRIPTION:Spēles sākums: 18:30 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210307-slavia-praha-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210307T173000Z
 DTEND:20210307T191500Z
 SUMMARY:Slavia Praha 2-1 Baník Ostrava
@@ -1453,7 +2075,7 @@ LOCATION:Fortuna Arena\, Vršovice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210313-banik-ostrava-1-fk-pribram-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210313
 DTEND;VALUE=DATE:20210314
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K23 | 🏟️ | 1. FK Př
@@ -1463,7 +2085,7 @@ DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210313-banik-ostrava-1-fk-pribram@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210313T150000Z
 DTEND:20210313T164500Z
 SUMMARY:Baník Ostrava 5-0 1. FK Příbram
@@ -1472,7 +2094,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210321-1-fc-slovacko-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210321
 DTEND;VALUE=DATE:20210322
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K24 | ✈️ | 1.FC Slová
@@ -1483,7 +2105,7 @@ DESCRIPTION:Spēles sākums: 14:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210321-1-fc-slovacko-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210321T130000Z
 DTEND:20210321T144500Z
 SUMMARY:1.FC Slovácko 2-1 Baník Ostrava
@@ -1493,7 +2115,7 @@ LOCATION:Městský fotbalový stadion Miroslava Valenty\, Uherské Hradišt
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210403-slovan-liberec-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210403
 DTEND;VALUE=DATE:20210404
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K25 | ✈️ | Slovan Libe
@@ -1503,7 +2125,7 @@ DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210403-slovan-liberec-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210403T140000Z
 DTEND:20210403T154500Z
 SUMMARY:Slovan Liberec 0-0 Baník Ostrava
@@ -1512,7 +2134,7 @@ LOCATION:Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210410-banik-ostrava-sfc-opava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210410
 DTEND;VALUE=DATE:20210411
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K26 | 🏟️ | SFC Opava 
@@ -1522,7 +2144,7 @@ DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210410-banik-ostrava-sfc-opava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210410T140000Z
 DTEND:20210410T154500Z
 SUMMARY:Baník Ostrava 3-0 SFC Opava
@@ -1531,7 +2153,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210416-bohemians-praha-1905-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210416
 DTEND;VALUE=DATE:20210417
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K27 | ✈️ | Bohemians P
@@ -1540,7 +2162,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210416-bohemians-praha-1905-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210416T160000Z
 DTEND:20210416T174500Z
 SUMMARY:Bohemians Praha 1905 1-1 Baník Ostrava
@@ -1548,7 +2170,7 @@ DESCRIPTION:Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210420-banik-ostrava-fk-mlada-boleslav-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210420
 DTEND;VALUE=DATE:20210421
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K28 | 🏟️ | FK Mladá 
@@ -1558,7 +2180,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210420-banik-ostrava-fk-mlada-boleslav@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210420T130000Z
 DTEND:20210420T144500Z
 SUMMARY:Baník Ostrava 2-1 FK Mladá Boleslav
@@ -1567,7 +2189,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210424-sigma-olomouc-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210424
 DTEND;VALUE=DATE:20210425
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K29 | ✈️ | Sigma Olomo
@@ -1577,7 +2199,7 @@ DESCRIPTION:Spēles sākums: 14:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210424-sigma-olomouc-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210424T120000Z
 DTEND:20210424T134500Z
 SUMMARY:Sigma Olomouc 0-2 Baník Ostrava
@@ -1586,7 +2208,7 @@ LOCATION:Andrův stadion\, Olomouc
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210501-banik-ostrava-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210501
 DTEND;VALUE=DATE:20210502
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K30 | 🏟️ | Zbrojovka 
@@ -1596,7 +2218,7 @@ DESCRIPTION:Spēles sākums: 19:30 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210501-banik-ostrava-zbrojovka-brno@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210501T173000Z
 DTEND:20210501T191500Z
 SUMMARY:Baník Ostrava 1-1 Zbrojovka Brno
@@ -1605,7 +2227,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210509-sparta-praha-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210509
 DTEND;VALUE=DATE:20210510
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K31 | ✈️ | Sparta Prah
@@ -1615,7 +2237,7 @@ DESCRIPTION:Spēles sākums: 19:30 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210509-sparta-praha-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210509T173000Z
 DTEND:20210509T191500Z
 SUMMARY:Sparta Praha 3-1 Baník Ostrava
@@ -1624,7 +2246,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210515-banik-ostrava-fc-fastav-zlin-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210515
 DTEND;VALUE=DATE:20210516
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K32 | 🏟️ | FC Fastav 
@@ -1634,7 +2256,7 @@ DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210515-banik-ostrava-fc-fastav-zlin@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210515T150000Z
 DTEND:20210515T164500Z
 SUMMARY:Baník Ostrava 4-2 FC Fastav Zlín
@@ -1643,7 +2265,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210523-viktoria-plzen-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210523
 DTEND;VALUE=DATE:20210524
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K33 | ✈️ | Viktoria Pl
@@ -1653,7 +2275,7 @@ DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210523-viktoria-plzen-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210523T150000Z
 DTEND:20210523T164500Z
 SUMMARY:Viktoria Plzeň 4-0 Baník Ostrava
@@ -1662,7 +2284,7 @@ LOCATION:Doosan Arena\, Plzeň
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210529-banik-ostrava-mfk-karvina-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210529
 DTEND;VALUE=DATE:20210530
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K34 | 🏟️ | MFK Karvin
@@ -1672,7 +2294,7 @@ DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210529-banik-ostrava-mfk-karvina@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210529T150000Z
 DTEND:20210529T164500Z
 SUMMARY:Baník Ostrava 1-1 MFK Karviná
@@ -1681,7 +2303,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20230723-slovan-liberec-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230723
 DTEND;VALUE=DATE:20230724
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K1 | ✈️ | Slovan Liber
@@ -1691,7 +2313,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20230723-slovan-liberec-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230723T130000Z
 DTEND:20230723T144500Z
 SUMMARY:Slovan Liberec 3-1 Baník Ostrava
@@ -1700,7 +2322,7 @@ LOCATION:Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20230729-banik-ostrava-1-fc-slovacko-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230729
 DTEND;VALUE=DATE:20230730
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K2 | 🏟️ | 1.FC Slová
@@ -1710,7 +2332,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20230729-banik-ostrava-1-fc-slovacko@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230729T160000Z
 DTEND:20230729T174500Z
 SUMMARY:Baník Ostrava 0-0 1.FC Slovácko
@@ -1719,7 +2341,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20230806-viktoria-plzen-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230806
 DTEND;VALUE=DATE:20230807
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K3 | ✈️ | Viktoria Plz
@@ -1729,7 +2351,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20230806-viktoria-plzen-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230806T130000Z
 DTEND:20230806T144500Z
 SUMMARY:Viktoria Plzeň 3-1 Baník Ostrava
@@ -1738,7 +2360,7 @@ LOCATION:Doosan Arena\, Plzeň
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20230812-banik-ostrava-hradec-kralove-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230812
 DTEND;VALUE=DATE:20230813
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K4 | 🏟️ | Hradec Krá
@@ -1748,7 +2370,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20230812-banik-ostrava-hradec-kralove@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230812T130000Z
 DTEND:20230812T144500Z
 SUMMARY:Baník Ostrava 2-0 Hradec Králové
@@ -1757,7 +2379,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20230820-slavia-praha-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230820
 DTEND;VALUE=DATE:20230821
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K5 | ✈️ | Slavia Praha
@@ -1767,7 +2389,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20230820-slavia-praha-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230820T160000Z
 DTEND:20230820T174500Z
 SUMMARY:Slavia Praha 1-0 Baník Ostrava
@@ -1776,7 +2398,7 @@ LOCATION:Fortuna Arena\, Vršovice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20230826-banik-ostrava-dynamo-ceske-budejovice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230826
 DTEND;VALUE=DATE:20230827
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K6 | 🏟️ | Dynamo Čes
@@ -1786,7 +2408,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20230826-banik-ostrava-dynamo-ceske-budejovice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230826T160000Z
 DTEND:20230826T174500Z
 SUMMARY:Baník Ostrava 2-0 Dynamo České Budějovice
@@ -1795,7 +2417,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20230902-banik-ostrava-fk-mlada-boleslav-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230902
 DTEND;VALUE=DATE:20230903
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K7 | 🏟️ | FK Mladá B
@@ -1805,7 +2427,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20230902-banik-ostrava-fk-mlada-boleslav@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230902T160000Z
 DTEND:20230902T174500Z
 SUMMARY:Baník Ostrava 2-0 FK Mladá Boleslav
@@ -1814,7 +2436,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20230916-bohemians-praha-1905-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230916
 DTEND;VALUE=DATE:20230917
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K8 | ✈️ | Bohemians Pr
@@ -1823,7 +2445,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20230916-bohemians-praha-1905-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230916T130000Z
 DTEND:20230916T144500Z
 SUMMARY:Bohemians Praha 1905 1-1 Baník Ostrava
@@ -1831,7 +2453,7 @@ DESCRIPTION:Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20230923-banik-ostrava-fc-zlin-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230923
 DTEND;VALUE=DATE:20230924
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K9 | 🏟️ | FC Zlín 
@@ -1841,7 +2463,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20230923-banik-ostrava-fc-zlin@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230923T130000Z
 DTEND:20230923T144500Z
 SUMMARY:Baník Ostrava 5-1 FC Zlín
@@ -1850,7 +2472,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20230930-sigma-olomouc-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230930
 DTEND;VALUE=DATE:20231001
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K10 | ✈️ | Sigma Olomo
@@ -1860,7 +2482,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20230930-sigma-olomouc-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230930T130000Z
 DTEND:20230930T144500Z
 SUMMARY:Sigma Olomouc 0-3 Baník Ostrava
@@ -1869,7 +2491,7 @@ LOCATION:Andrův stadion\, Olomouc
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20231007-banik-ostrava-fk-pardubice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231007
 DTEND;VALUE=DATE:20231008
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K11 | 🏟️ | FK Pardubi
@@ -1879,7 +2501,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20231007-banik-ostrava-fk-pardubice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231007T160000Z
 DTEND:20231007T174500Z
 SUMMARY:Baník Ostrava 1-1 FK Pardubice
@@ -1888,7 +2510,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20231022-fk-teplice-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231022
 DTEND;VALUE=DATE:20231023
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K12 | ✈️ | FK Teplice 
@@ -1898,7 +2520,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20231022-fk-teplice-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231022T130000Z
 DTEND:20231022T144500Z
 SUMMARY:FK Teplice 0-1 Baník Ostrava
@@ -1907,7 +2529,7 @@ LOCATION:Na Stínadlech\, Teplice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20231028-banik-ostrava-fk-jablonec-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231028
 DTEND;VALUE=DATE:20231029
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K13 | 🏟️ | FK Jablone
@@ -1917,7 +2539,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20231028-banik-ostrava-fk-jablonec@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231028T160000Z
 DTEND:20231028T174500Z
 SUMMARY:Baník Ostrava 0-1 FK Jablonec
@@ -1926,7 +2548,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20231105-mfk-karvina-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231105
 DTEND;VALUE=DATE:20231106
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K14 | ✈️ | MFK Karvin
@@ -1935,7 +2557,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20231105-mfk-karvina-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231105T140000Z
 DTEND:20231105T154500Z
 SUMMARY:MFK Karviná 1-3 Baník Ostrava
@@ -1943,7 +2565,7 @@ DESCRIPTION:Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20231112-banik-ostrava-sparta-praha-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231112
 DTEND;VALUE=DATE:20231113
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K15 | 🏟️ | Sparta Pra
@@ -1953,7 +2575,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20231112-banik-ostrava-sparta-praha@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231112T140000Z
 DTEND:20231112T154500Z
 SUMMARY:Baník Ostrava 0-1 Sparta Praha
@@ -1962,7 +2584,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20231126-1-fc-slovacko-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231126
 DTEND;VALUE=DATE:20231127
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K16 | ✈️ | 1.FC Slová
@@ -1973,7 +2595,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20231126-1-fc-slovacko-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231126T140000Z
 DTEND:20231126T154500Z
 SUMMARY:1.FC Slovácko 2-0 Baník Ostrava
@@ -1983,7 +2605,7 @@ LOCATION:Městský fotbalový stadion Miroslava Valenty\, Uherské Hradišt
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20231209-hradec-kralove-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231209
 DTEND;VALUE=DATE:20231210
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K18 | ✈️ | Hradec Krá
@@ -1993,7 +2615,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20231209-hradec-kralove-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231209T170000Z
 DTEND:20231209T184500Z
 SUMMARY:Hradec Králové 2-3 Baník Ostrava
@@ -2002,7 +2624,7 @@ LOCATION:Malšovická aréna
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20231217-banik-ostrava-slavia-praha-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231217
 DTEND;VALUE=DATE:20231218
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K19 | 🏟️ | Slavia Pra
@@ -2012,7 +2634,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20231217-banik-ostrava-slavia-praha@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231217T140000Z
 DTEND:20231217T154500Z
 SUMMARY:Baník Ostrava 2-3 Slavia Praha
@@ -2021,7 +2643,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240210-dynamo-ceske-budejovice-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240210
 DTEND;VALUE=DATE:20240211
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K20 | ✈️ | Dynamo Čes
@@ -2030,7 +2652,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240210-dynamo-ceske-budejovice-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240210T140000Z
 DTEND:20240210T154500Z
 SUMMARY:Dynamo České Budějovice 3-0 Baník Ostrava
@@ -2038,7 +2660,7 @@ DESCRIPTION:Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240213-banik-ostrava-viktoria-plzen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240213
 DTEND;VALUE=DATE:20240214
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K17 | 🏟️ | Viktoria P
@@ -2048,7 +2670,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240213-banik-ostrava-viktoria-plzen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240213T170000Z
 DTEND:20240213T184500Z
 SUMMARY:Baník Ostrava 0-1 Viktoria Plzeň
@@ -2057,7 +2679,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240217-fk-mlada-boleslav-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240217
 DTEND;VALUE=DATE:20240218
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K21 | ✈️ | FK Mladá B
@@ -2067,7 +2689,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240217-fk-mlada-boleslav-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240217T140000Z
 DTEND:20240217T154500Z
 SUMMARY:FK Mladá Boleslav 1-3 Baník Ostrava
@@ -2076,7 +2698,7 @@ LOCATION:Městský stadion\, Mladá Boleslav II
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240224-banik-ostrava-bohemians-praha-1905-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240224
 DTEND;VALUE=DATE:20240225
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K22 | 🏟️ | Bohemians 
@@ -2086,7 +2708,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240224-banik-ostrava-bohemians-praha-1905@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240224T140000Z
 DTEND:20240224T154500Z
 SUMMARY:Baník Ostrava 1-1 Bohemians Praha 1905
@@ -2095,7 +2717,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240303-fc-zlin-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240303
 DTEND;VALUE=DATE:20240304
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K23 | ✈️ | FC Zlín 
@@ -2104,7 +2726,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240303-fc-zlin-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240303T140000Z
 DTEND:20240303T154500Z
 SUMMARY:FC Zlín 0-1 Baník Ostrava
@@ -2112,7 +2734,7 @@ DESCRIPTION:Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240309-banik-ostrava-sigma-olomouc-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240309
 DTEND;VALUE=DATE:20240310
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K24 | 🏟️ | Sigma Olom
@@ -2122,7 +2744,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240309-banik-ostrava-sigma-olomouc@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240309T170000Z
 DTEND:20240309T184500Z
 SUMMARY:Baník Ostrava 1-2 Sigma Olomouc
@@ -2131,7 +2753,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240317-fk-pardubice-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240317
 DTEND;VALUE=DATE:20240318
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K25 | ✈️ | FK Pardubic
@@ -2141,7 +2763,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240317-fk-pardubice-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240317T140000Z
 DTEND:20240317T154500Z
 SUMMARY:FK Pardubice 0-1 Baník Ostrava
@@ -2150,7 +2772,7 @@ LOCATION:Pod Vinicí\, Pardubice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240331-banik-ostrava-fk-teplice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240331
 DTEND;VALUE=DATE:20240401
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K26 | 🏟️ | FK Teplice
@@ -2160,7 +2782,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240331-banik-ostrava-fk-teplice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240331T130000Z
 DTEND:20240331T144500Z
 SUMMARY:Baník Ostrava 4-1 FK Teplice
@@ -2169,7 +2791,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240407-fk-jablonec-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240407
 DTEND;VALUE=DATE:20240408
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K27 | ✈️ | FK Jablonec
@@ -2179,7 +2801,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240407-fk-jablonec-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240407T130000Z
 DTEND:20240407T144500Z
 SUMMARY:FK Jablonec 2-3 Baník Ostrava
@@ -2188,7 +2810,7 @@ LOCATION:Chance Arena\, Jablonec nad Nisou
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240414-banik-ostrava-mfk-karvina-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240414
 DTEND;VALUE=DATE:20240415
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K28 | 🏟️ | MFK Karvin
@@ -2198,7 +2820,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240414-banik-ostrava-mfk-karvina@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240414T130000Z
 DTEND:20240414T144500Z
 SUMMARY:Baník Ostrava 2-2 MFK Karviná
@@ -2207,7 +2829,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240420-sparta-praha-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240420
 DTEND;VALUE=DATE:20240421
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K29 | ✈️ | Sparta Prah
@@ -2217,7 +2839,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240420-sparta-praha-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240420T130000Z
 DTEND:20240420T144500Z
 SUMMARY:Sparta Praha 4-3 Baník Ostrava
@@ -2226,7 +2848,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240428-banik-ostrava-slovan-liberec-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240428
 DTEND;VALUE=DATE:20240429
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K30 | 🏟️ | Slovan Lib
@@ -2236,7 +2858,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240428-banik-ostrava-slovan-liberec@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240428T130000Z
 DTEND:20240428T144500Z
 SUMMARY:Baník Ostrava 2-2 Slovan Liberec
@@ -2245,7 +2867,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240504-slavia-praha-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240504
 DTEND;VALUE=DATE:20240505
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K1 | ✈️ | Slavia Praha
@@ -2255,7 +2877,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240504-slavia-praha-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240504T160000Z
 DTEND:20240504T174500Z
 SUMMARY:Slavia Praha 5-0 Baník Ostrava
@@ -2264,7 +2886,7 @@ LOCATION:Fortuna Arena\, Vršovice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240511-banik-ostrava-fk-mlada-boleslav-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240511
 DTEND;VALUE=DATE:20240512
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K2 | 🏟️ | FK Mladá B
@@ -2274,7 +2896,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240511-banik-ostrava-fk-mlada-boleslav@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240511T130000Z
 DTEND:20240511T144500Z
 SUMMARY:Baník Ostrava 0-1 FK Mladá Boleslav
@@ -2283,7 +2905,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240514-sparta-praha-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240514
 DTEND;VALUE=DATE:20240515
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K3 | ✈️ | Sparta Praha
@@ -2293,7 +2915,7 @@ DESCRIPTION:Spēles sākums: 19:30 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240514-sparta-praha-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240514T173000Z
 DTEND:20240514T191500Z
 SUMMARY:Sparta Praha 2-1 Baník Ostrava
@@ -2302,7 +2924,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240518-viktoria-plzen-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240518
 DTEND;VALUE=DATE:20240519
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K4 | ✈️ | Viktoria Plz
@@ -2312,7 +2934,7 @@ DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240518-viktoria-plzen-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240518T150000Z
 DTEND:20240518T164500Z
 SUMMARY:Viktoria Plzeň 1-1 Baník Ostrava
@@ -2321,7 +2943,7 @@ LOCATION:Doosan Arena\, Plzeň
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240526-banik-ostrava-1-fc-slovacko-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240526
 DTEND;VALUE=DATE:20240527
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K5 | 🏟️ | 1.FC Slová
@@ -2331,7 +2953,7 @@ DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240526-banik-ostrava-1-fc-slovacko@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240526T140000Z
 DTEND:20240526T154500Z
 SUMMARY:Baník Ostrava 6-0 1.FC Slovácko
@@ -2340,7 +2962,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240720-bohemians-praha-1905-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240720
 DTEND;VALUE=DATE:20240721
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K1 | ✈️ | Bohemians Pr
@@ -2349,7 +2971,7 @@ DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240720-bohemians-praha-1905-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240720T150000Z
 DTEND:20240720T164500Z
 SUMMARY:Bohemians Praha 1905 2-1 Baník Ostrava
@@ -2357,7 +2979,7 @@ DESCRIPTION:Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240728-banik-ostrava-fk-jablonec-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240728
 DTEND;VALUE=DATE:20240729
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K2 | 🏟️ | FK Jablonec
@@ -2367,7 +2989,7 @@ DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240728-banik-ostrava-fk-jablonec@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240728T150000Z
 DTEND:20240728T164500Z
 SUMMARY:Baník Ostrava 1-0 FK Jablonec
@@ -2376,7 +2998,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240811-banik-ostrava-hradec-kralove-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240811
 DTEND;VALUE=DATE:20240812
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K4 | 🏟️ | Hradec Krá
@@ -2386,7 +3008,7 @@ DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240811-banik-ostrava-hradec-kralove@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240811T150000Z
 DTEND:20240811T164500Z
 SUMMARY:Baník Ostrava 1-0 Hradec Králové
@@ -2395,7 +3017,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240818-1-fc-slovacko-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240818
 DTEND;VALUE=DATE:20240819
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K5 | ✈️ | 1.FC Slovác
@@ -2406,7 +3028,7 @@ DESCRIPTION:Spēles sākums: 20:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240818-1-fc-slovacko-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240818T180000Z
 DTEND:20240818T194500Z
 SUMMARY:1.FC Slovácko 1-0 Baník Ostrava
@@ -2416,7 +3038,7 @@ LOCATION:Městský fotbalový stadion Miroslava Valenty\, Uherské Hradišt
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240825-banik-ostrava-slovan-liberec-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240825
 DTEND;VALUE=DATE:20240826
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K6 | 🏟️ | Slovan Libe
@@ -2426,7 +3048,7 @@ DESCRIPTION:Spēles sākums: 14:30 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240825-banik-ostrava-slovan-liberec@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240825T123000Z
 DTEND:20240825T141500Z
 SUMMARY:Baník Ostrava 2-0 Slovan Liberec
@@ -2435,7 +3057,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240828-mfk-karvina-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240828
 DTEND;VALUE=DATE:20240829
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K3 | ✈️ | MFK Karviná
@@ -2444,7 +3066,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240828-mfk-karvina-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240828T160000Z
 DTEND:20240828T174500Z
 SUMMARY:MFK Karviná 0-0 Baník Ostrava
@@ -2452,7 +3074,7 @@ DESCRIPTION:Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240901-sigma-olomouc-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240901
 DTEND;VALUE=DATE:20240902
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K7 | ✈️ | Sigma Olomou
@@ -2462,7 +3084,7 @@ DESCRIPTION:Spēles sākums: 14:30 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240901-sigma-olomouc-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240901T123000Z
 DTEND:20240901T141500Z
 SUMMARY:Sigma Olomouc 2-2 Baník Ostrava
@@ -2471,7 +3093,7 @@ LOCATION:Andrův stadion\, Olomouc
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240921-fk-teplice-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240921
 DTEND;VALUE=DATE:20240922
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K9 | ✈️ | FK Teplice 
@@ -2481,7 +3103,7 @@ DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240921-fk-teplice-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240921T140000Z
 DTEND:20240921T154500Z
 SUMMARY:FK Teplice 2-3 Baník Ostrava
@@ -2490,7 +3112,7 @@ LOCATION:Na Stínadlech\, Teplice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240929-banik-ostrava-dynamo-ceske-budejovice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240929
 DTEND;VALUE=DATE:20240930
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K10 | 🏟️ | Dynamo Če
@@ -2500,7 +3122,7 @@ DESCRIPTION:Spēles sākums: 13:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20240929-banik-ostrava-dynamo-ceske-budejovice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240929T110000Z
 DTEND:20240929T124500Z
 SUMMARY:Baník Ostrava 2-1 Dynamo České Budějovice
@@ -2509,7 +3131,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20241006-fk-mlada-boleslav-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241006
 DTEND;VALUE=DATE:20241007
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K11 | ✈️ | FK Mladá B
@@ -2519,7 +3141,7 @@ DESCRIPTION:Spēles sākums: 15:30 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20241006-fk-mlada-boleslav-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241006T133000Z
 DTEND:20241006T151500Z
 SUMMARY:FK Mladá Boleslav 0-0 Baník Ostrava
@@ -2528,7 +3150,7 @@ LOCATION:Městský stadion\, Mladá Boleslav II
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20241019-banik-ostrava-viktoria-plzen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241019
 DTEND;VALUE=DATE:20241020
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K12 | 🏟️ | Viktoria P
@@ -2538,7 +3160,7 @@ DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20241019-banik-ostrava-viktoria-plzen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241019T140000Z
 DTEND:20241019T154500Z
 SUMMARY:Baník Ostrava 1-3 Viktoria Plzeň
@@ -2547,7 +3169,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20241026-fk-pardubice-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241026
 DTEND;VALUE=DATE:20241027
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K13 | ✈️ | FK Pardubic
@@ -2557,7 +3179,7 @@ DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20241026-fk-pardubice-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241026T140000Z
 DTEND:20241026T154500Z
 SUMMARY:FK Pardubice 2-3 Baník Ostrava
@@ -2566,7 +3188,7 @@ LOCATION:Pod Vinicí\, Pardubice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20241102-sparta-praha-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241102
 DTEND;VALUE=DATE:20241103
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K14 | ✈️ | Sparta Prah
@@ -2576,7 +3198,7 @@ DESCRIPTION:Spēles sākums: 19:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20241102-sparta-praha-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241102T180000Z
 DTEND:20241102T194500Z
 SUMMARY:Sparta Praha 1-3 Baník Ostrava
@@ -2585,7 +3207,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20241109-banik-ostrava-fk-dukla-praha-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241109
 DTEND;VALUE=DATE:20241110
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K15 | 🏟️ | FK Dukla P
@@ -2595,7 +3217,7 @@ DESCRIPTION:Spēles sākums: 13:30 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20241109-banik-ostrava-fk-dukla-praha@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241109T123000Z
 DTEND:20241109T141500Z
 SUMMARY:Baník Ostrava 6-0 FK Dukla Praha
@@ -2604,7 +3226,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20241123-fk-jablonec-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241123
 DTEND;VALUE=DATE:20241124
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K16 | ✈️ | FK Jablonec
@@ -2614,7 +3236,7 @@ DESCRIPTION:Spēles sākums: 13:30 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20241123-fk-jablonec-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241123T123000Z
 DTEND:20241123T141500Z
 SUMMARY:FK Jablonec 3-1 Baník Ostrava
@@ -2623,7 +3245,7 @@ LOCATION:Chance Arena\, Jablonec nad Nisou
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20241130-banik-ostrava-mfk-karvina-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241130
 DTEND;VALUE=DATE:20241201
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K17 | 🏟️ | MFK Karvin
@@ -2633,7 +3255,7 @@ DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20241130-banik-ostrava-mfk-karvina@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241130T150000Z
 DTEND:20241130T164500Z
 SUMMARY:Baník Ostrava 2-1 MFK Karviná
@@ -2642,7 +3264,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20241205-banik-ostrava-slavia-praha-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241205
 DTEND;VALUE=DATE:20241206
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K8 | 🏟️ | Slavia Prah
@@ -2652,7 +3274,7 @@ DESCRIPTION:Spēles sākums: 17:30 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20241205-banik-ostrava-slavia-praha@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241205T163000Z
 DTEND:20241205T181500Z
 SUMMARY:Baník Ostrava 0-1 Slavia Praha
@@ -2661,7 +3283,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20241208-hradec-kralove-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241208
 DTEND;VALUE=DATE:20241209
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K18 | ✈️ | Hradec Krá
@@ -2671,7 +3293,7 @@ DESCRIPTION:Spēles sākums: 18:30 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20241208-hradec-kralove-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241208T173000Z
 DTEND:20241208T191500Z
 SUMMARY:Hradec Králové 0-1 Baník Ostrava
@@ -2680,7 +3302,7 @@ LOCATION:Malšovická aréna
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20241214-banik-ostrava-1-fc-slovacko-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241214
 DTEND;VALUE=DATE:20241215
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K19 | 🏟️ | 1.FC Slov
@@ -2690,7 +3312,7 @@ DESCRIPTION:Spēles sākums: 19:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20241214-banik-ostrava-1-fc-slovacko@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241214T180000Z
 DTEND:20241214T194500Z
 SUMMARY:Baník Ostrava 3-1 1.FC Slovácko
@@ -2699,7 +3321,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250201-slovan-liberec-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250201
 DTEND;VALUE=DATE:20250202
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K20 | ✈️ | Slovan Libe
@@ -2709,7 +3331,7 @@ DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250201-slovan-liberec-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250201T150000Z
 DTEND:20250201T164500Z
 SUMMARY:Slovan Liberec 0-1 Baník Ostrava
@@ -2718,7 +3340,7 @@ LOCATION:Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250209-banik-ostrava-sigma-olomouc-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250209
 DTEND;VALUE=DATE:20250210
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K21 | 🏟️ | Sigma Olom
@@ -2728,7 +3350,7 @@ DESCRIPTION:Spēles sākums: 15:30 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250209-banik-ostrava-sigma-olomouc@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250209T143000Z
 DTEND:20250209T161500Z
 SUMMARY:Baník Ostrava 1-0 Sigma Olomouc
@@ -2737,7 +3359,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250216-slavia-praha-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250216
 DTEND;VALUE=DATE:20250217
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K22 | ✈️ | Slavia Prah
@@ -2747,7 +3369,7 @@ DESCRIPTION:Spēles sākums: 18:30 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250216-slavia-praha-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250216T173000Z
 DTEND:20250216T191500Z
 SUMMARY:Slavia Praha 1-0 Baník Ostrava
@@ -2756,7 +3378,7 @@ LOCATION:Fortuna Arena\, Vršovice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250222-banik-ostrava-fk-teplice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250222
 DTEND;VALUE=DATE:20250223
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K23 | 🏟️ | FK Teplice
@@ -2766,7 +3388,7 @@ DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250222-banik-ostrava-fk-teplice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250222T150000Z
 DTEND:20250222T164500Z
 SUMMARY:Baník Ostrava 2-0 FK Teplice
@@ -2775,7 +3397,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250301-dynamo-ceske-budejovice-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250301
 DTEND;VALUE=DATE:20250302
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K24 | ✈️ | Dynamo Čes
@@ -2784,7 +3406,7 @@ DESCRIPTION:Spēles sākums: 13:30 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250301-dynamo-ceske-budejovice-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250301T123000Z
 DTEND:20250301T141500Z
 SUMMARY:Dynamo České Budějovice 0-4 Baník Ostrava
@@ -2792,7 +3414,7 @@ DESCRIPTION:Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250309-banik-ostrava-fk-mlada-boleslav-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250309
 DTEND;VALUE=DATE:20250310
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K25 | 🏟️ | FK Mladá 
@@ -2802,7 +3424,7 @@ DESCRIPTION:Spēles sākums: 13:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250309-banik-ostrava-fk-mlada-boleslav@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250309T120000Z
 DTEND:20250309T134500Z
 SUMMARY:Baník Ostrava 2-1 FK Mladá Boleslav
@@ -2811,7 +3433,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250316-viktoria-plzen-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250316
 DTEND;VALUE=DATE:20250317
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K26 | ✈️ | Viktoria Pl
@@ -2821,7 +3443,7 @@ DESCRIPTION:Spēles sākums: 15:30 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250316-viktoria-plzen-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250316T143000Z
 DTEND:20250316T161500Z
 SUMMARY:Viktoria Plzeň 0-1 Baník Ostrava
@@ -2830,7 +3452,7 @@ LOCATION:Doosan Arena\, Plzeň
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250329-banik-ostrava-fk-pardubice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250329
 DTEND;VALUE=DATE:20250330
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K27 | 🏟️ | FK Pardubi
@@ -2840,7 +3462,7 @@ DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250329-banik-ostrava-fk-pardubice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250329T150000Z
 DTEND:20250329T164500Z
 SUMMARY:Baník Ostrava 5-2 FK Pardubice
@@ -2849,7 +3471,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250405-banik-ostrava-sparta-praha-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250405
 DTEND;VALUE=DATE:20250406
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K28 | 🏟️ | Sparta Pra
@@ -2859,7 +3481,7 @@ DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250405-banik-ostrava-sparta-praha@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250405T140000Z
 DTEND:20250405T154500Z
 SUMMARY:Baník Ostrava 1-1 Sparta Praha
@@ -2868,7 +3490,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250412-fk-dukla-praha-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250412
 DTEND;VALUE=DATE:20250413
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K29 | ✈️ | FK Dukla Pr
@@ -2877,7 +3499,7 @@ DESCRIPTION:Spēles sākums: 19:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250412-fk-dukla-praha-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250412T170000Z
 DTEND:20250412T184500Z
 SUMMARY:FK Dukla Praha 1-2 Baník Ostrava
@@ -2885,7 +3507,7 @@ DESCRIPTION:Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250419-banik-ostrava-bohemians-praha-1905-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250419
 DTEND;VALUE=DATE:20250420
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K30 | 🏟️ | Bohemians 
@@ -2895,7 +3517,7 @@ DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250419-banik-ostrava-bohemians-praha-1905@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250419T140000Z
 DTEND:20250419T154500Z
 SUMMARY:Baník Ostrava 1-0 Bohemians Praha 1905
@@ -2904,7 +3526,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250427-banik-ostrava-fk-jablonec-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250427
 DTEND;VALUE=DATE:20250428
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K1 | 🏟️ | FK Jablonec
@@ -2914,7 +3536,7 @@ DESCRIPTION:Spēles sākums: 15:30 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250427-banik-ostrava-fk-jablonec@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250427T133000Z
 DTEND:20250427T151500Z
 SUMMARY:Baník Ostrava 1-2 FK Jablonec
@@ -2923,7 +3545,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250503-banik-ostrava-sigma-olomouc-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250503
 DTEND;VALUE=DATE:20250504
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K2 | 🏟️ | Sigma Olomo
@@ -2933,7 +3555,7 @@ DESCRIPTION:Spēles sākums: 19:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250503-banik-ostrava-sigma-olomouc@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250503T170000Z
 DTEND:20250503T184500Z
 SUMMARY:Baník Ostrava 0-0 Sigma Olomouc
@@ -2942,7 +3564,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250511-viktoria-plzen-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250511
 DTEND;VALUE=DATE:20250512
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K3 | ✈️ | Viktoria Plz
@@ -2952,7 +3574,7 @@ DESCRIPTION:Spēles sākums: 17:30 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250511-viktoria-plzen-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250511T153000Z
 DTEND:20250511T171500Z
 SUMMARY:Viktoria Plzeň 1-2 Baník Ostrava
@@ -2961,7 +3583,7 @@ LOCATION:Doosan Arena\, Plzeň
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250518-banik-ostrava-sparta-praha-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250518
 DTEND;VALUE=DATE:20250519
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K4 | 🏟️ | Sparta Prah
@@ -2971,7 +3593,7 @@ DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250518-banik-ostrava-sparta-praha@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250518T150000Z
 DTEND:20250518T164500Z
 SUMMARY:Baník Ostrava 3-2 Sparta Praha
@@ -2980,7 +3602,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250524-slavia-praha-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250524
 DTEND;VALUE=DATE:20250525
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K5 | ✈️ | Slavia Praha
@@ -2990,7 +3612,7 @@ DESCRIPTION:Spēles sākums: 16:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20250524-slavia-praha-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250524T140000Z
 DTEND:20250524T154500Z
 SUMMARY:Slavia Praha 3-0 Baník Ostrava
@@ -2999,7 +3621,7 @@ LOCATION:Fortuna Arena\, Vršovice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260725-fc-fastav-zlin-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K1 | ✈️ | FC Fastav Zl
@@ -3009,7 +3631,7 @@ DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260725-fc-fastav-zlin-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260725T150000Z
 DTEND:20260725T164500Z
 SUMMARY:FC Fastav Zlín 0-1 Baník Ostrava
@@ -3018,7 +3640,7 @@ LOCATION:Letná Stadion\, Zlín
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260801-banik-ostrava-slavia-praha-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K2 | 🏟️ | Slavia Prah
@@ -3028,7 +3650,7 @@ DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260801-banik-ostrava-slavia-praha@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260801T150000Z
 DTEND:20260801T164500Z
 SUMMARY:Baník Ostrava 0-4 Slavia Praha
@@ -3037,7 +3659,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260809-hradec-kralove-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K3 | ✈️ | Hradec Král
@@ -3047,7 +3669,7 @@ DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260809-hradec-kralove-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260809T150000Z
 DTEND:20260809T164500Z
 SUMMARY:Hradec Králové 2-1 Baník Ostrava
@@ -3056,7 +3678,7 @@ LOCATION:Malšovická aréna
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260816-banik-ostrava-artis-brno-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K4 | 🏟️ | Artis Brno 
@@ -3066,7 +3688,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260816-banik-ostrava-artis-brno@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260816T130000Z
 DTEND:20260816T144500Z
 SUMMARY:Baník Ostrava 1-0 Artis Brno
@@ -3075,7 +3697,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260829-banik-ostrava-sigma-olomouc-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K6 | 🏟️ | Sigma Olomo
@@ -3085,7 +3707,7 @@ DESCRIPTION:Spēles sākums: 20:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260829-banik-ostrava-sigma-olomouc@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260829T180000Z
 DTEND:20260829T194500Z
 SUMMARY:Baník Ostrava 1-0 Sigma Olomouc
@@ -3094,7 +3716,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260906-fk-mlada-boleslav-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K7 | ✈️ | FK Mladá Bo
@@ -3104,7 +3726,7 @@ DESCRIPTION:Spēles sākums: 13:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260906-fk-mlada-boleslav-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260906T110000Z
 DTEND:20260906T124500Z
 SUMMARY:FK Mladá Boleslav 4-0 Baník Ostrava
@@ -3113,7 +3735,7 @@ LOCATION:Městský stadion\, Mladá Boleslav II
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260909-fk-jablonec-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K5 | ✈️ | FK Jablonec 
@@ -3123,7 +3745,7 @@ DESCRIPTION:Spēles sākums: 17:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260909-fk-jablonec-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260909T150000Z
 DTEND:20260909T164500Z
 SUMMARY:FK Jablonec 3-0 Baník Ostrava
@@ -3132,7 +3754,7 @@ LOCATION:Chance Arena\, Jablonec nad Nisou
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260913-banik-ostrava-fk-pardubice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K8 | 🏟️ | FK Pardubic
@@ -3142,7 +3764,7 @@ DESCRIPTION:Spēles sākums: 13:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260913-banik-ostrava-fk-pardubice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260913T110000Z
 DTEND:20260913T124500Z
 SUMMARY:Baník Ostrava 1-2 FK Pardubice
@@ -3151,7 +3773,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260919-1-fc-slovacko-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K9 | ✈️ | 1.FC Slovác
@@ -3162,7 +3784,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260919-1-fc-slovacko-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260919T160000Z
 DTEND:20260919T174500Z
 SUMMARY:1.FC Slovácko 2-2 Baník Ostrava
@@ -3172,7 +3794,7 @@ LOCATION:Městský fotbalový stadion Miroslava Valenty\, Uherské Hradišt
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261010-bohemians-1905-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K10 | ✈️ | Bohemians 1
@@ -3182,7 +3804,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261010-bohemians-1905-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261010T160000Z
 DTEND:20261010T174500Z
 SUMMARY:Bohemians 1905 1-0 Baník Ostrava
@@ -3191,7 +3813,7 @@ LOCATION:Ďolíček\, Vršovice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261018-banik-ostrava-sparta-praha-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K11 | 🏟️ | Sparta Pra
@@ -3201,7 +3823,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261018-banik-ostrava-sparta-praha@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261018T130000Z
 DTEND:20261018T144500Z
 SUMMARY:Baník Ostrava 0-0 Sparta Praha
@@ -3210,7 +3832,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261024-slovan-liberec-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K12 | ✈️ | Slovan Libe
@@ -3220,7 +3842,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261024-slovan-liberec-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261024T130000Z
 DTEND:20261024T144500Z
 SUMMARY:Slovan Liberec 3-1 Baník Ostrava
@@ -3229,7 +3851,7 @@ LOCATION:Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261101-banik-ostrava-viktoria-plzen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K13 | 🏟️ | Viktoria P
@@ -3239,7 +3861,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261101-banik-ostrava-viktoria-plzen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261101T140000Z
 DTEND:20261101T154500Z
 SUMMARY:Baník Ostrava 0-4 Viktoria Plzeň
@@ -3248,7 +3870,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261107-zbrojovka-brno-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K14 | ✈️ | Zbrojovka B
@@ -3258,7 +3880,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261107-zbrojovka-brno-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261107T170000Z
 DTEND:20261107T184500Z
 SUMMARY:Zbrojovka Brno 1-3 Baník Ostrava
@@ -3267,7 +3889,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261121-banik-ostrava-fk-teplice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K15 | 🏟️ | FK Teplice
@@ -3277,7 +3899,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261121-banik-ostrava-fk-teplice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261121T140000Z
 DTEND:20261121T154500Z
 SUMMARY:Baník Ostrava 1-2 FK Teplice
@@ -3286,7 +3908,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261129-slavia-praha-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K16 | ✈️ | Slavia Prah
@@ -3296,7 +3918,7 @@ DESCRIPTION:Spēles sākums: 13:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261129-slavia-praha-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261129T120000Z
 DTEND:20261129T134500Z
 SUMMARY:Slavia Praha 3-2 Baník Ostrava
@@ -3305,7 +3927,7 @@ LOCATION:Fortuna Arena\, Vršovice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261206-banik-ostrava-hradec-kralove-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K17 | 🏟️ | Hradec Kr
@@ -3315,7 +3937,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261206-banik-ostrava-hradec-kralove@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261206T170000Z
 DTEND:20261206T184500Z
 SUMMARY:Baník Ostrava 0-1 Hradec Králové
@@ -3324,7 +3946,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261212-artis-brno-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K18 | ✈️ | Artis Brno 
@@ -3334,7 +3956,7 @@ DESCRIPTION:Spēles sākums: 15:00 (Europe/Madrid) · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261212-artis-brno-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261212T140000Z
 DTEND:20261212T154500Z
 SUMMARY:Artis Brno 1-4 Baník Ostrava
@@ -3343,7 +3965,7 @@ LOCATION:Městský fotbalový stadion Srbská
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270130-banik-ostrava-fk-jablonec-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K19 | 🏟️ | FK Jablone
@@ -3352,7 +3974,7 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270130-banik-ostrava-fk-jablonec@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Baník Ostrava - FK Jablonec · TBD
@@ -3362,7 +3984,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270206-sigma-olomouc-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K20 | ✈️ | Sigma Olomo
@@ -3371,7 +3993,7 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270206-sigma-olomouc-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Sigma Olomouc - Baník Ostrava · TBD
@@ -3381,7 +4003,7 @@ LOCATION:Andrův stadion\, Olomouc
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270213-banik-ostrava-fk-mlada-boleslav-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K21 | 🏟️ | FK Mladá 
@@ -3390,7 +4012,7 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270213-banik-ostrava-fk-mlada-boleslav@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Baník Ostrava - FK Mladá Boleslav · TBD
@@ -3400,7 +4022,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270220-fk-pardubice-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K22 | ✈️ | FK Pardubic
@@ -3409,7 +4031,7 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270220-fk-pardubice-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:FK Pardubice - Baník Ostrava · TBD
@@ -3419,7 +4041,7 @@ LOCATION:Pod Vinicí\, Pardubice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270227-banik-ostrava-1-fc-slovacko-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K23 | 🏟️ | 1.FC Slov
@@ -3428,7 +4050,7 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270227-banik-ostrava-1-fc-slovacko@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Baník Ostrava - 1.FC Slovácko · TBD
@@ -3438,7 +4060,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270306-banik-ostrava-bohemians-1905-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K24 | 🏟️ | Bohemians 
@@ -3447,7 +4069,7 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270306-banik-ostrava-bohemians-1905@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Baník Ostrava - Bohemians 1905 · TBD
@@ -3457,7 +4079,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270313-sparta-praha-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K25 | ✈️ | Sparta Prah
@@ -3466,7 +4088,7 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270313-sparta-praha-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Sparta Praha - Baník Ostrava · TBD
@@ -3476,7 +4098,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270320-banik-ostrava-slovan-liberec-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K26 | 🏟️ | Slovan Lib
@@ -3485,7 +4107,7 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270320-banik-ostrava-slovan-liberec@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Baník Ostrava - Slovan Liberec · TBD
@@ -3495,7 +4117,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270403-viktoria-plzen-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K27 | ✈️ | Viktoria Pl
@@ -3504,7 +4126,7 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270403-viktoria-plzen-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Viktoria Plzeň - Baník Ostrava · TBD
@@ -3514,7 +4136,7 @@ LOCATION:Doosan Arena\, Plzeň
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270410-banik-ostrava-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K28 | 🏟️ | Zbrojovka 
@@ -3523,7 +4145,7 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270410-banik-ostrava-zbrojovka-brno@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Baník Ostrava - Zbrojovka Brno · TBD
@@ -3533,7 +4155,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270417-fk-teplice-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K29 | ✈️ | FK Teplice 
@@ -3542,7 +4164,7 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270417-fk-teplice-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:FK Teplice - Baník Ostrava · TBD
@@ -3552,7 +4174,7 @@ LOCATION:Na Stínadlech\, Teplice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270424-banik-ostrava-fc-fastav-zlin-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:BANÍK OSTRAVA | Čehijas Pirmā līga | K30 | 🏟️ | FC Fastav 
@@ -3561,7 +4183,7 @@ DESCRIPTION:Laiks gaida apstiprinājumu · Čehijas Pirmā līga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270424-banik-ostrava-fc-fastav-zlin@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Baník Ostrava - FC Fastav Zlín · TBD

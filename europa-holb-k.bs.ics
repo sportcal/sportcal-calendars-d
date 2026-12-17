@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Holbæk · Evropska liga
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-19760915-eintracht-braunschweig-holb-k-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19760915
+DTEND;VALUE=DATE:19760916
+SUMMARY:HOLBÆK | Evropska liga | Prvo kolo | ✈️ | Eintracht Braunschwe
+ ig
+DESCRIPTION:UEFA Evropska liga\nStadion: Eintracht-Stadion\, Braunschweig
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760915-eintracht-braunschweig-holb-k@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19760915
+DTEND;VALUE=DATE:19760916
+SUMMARY:Eintracht Braunschweig 7-0 Holbæk
+DESCRIPTION:UEFA Evropska liga
+LOCATION:Eintracht-Stadion\, Braunschweig
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760929-holb-k-eintracht-braunschweig-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19760929
+DTEND;VALUE=DATE:19760930
+SUMMARY:HOLBÆK | Evropska liga | Prvo kolo | 🏟️ | Eintracht Braunschw
+ eig
+DESCRIPTION:UEFA Evropska liga\nStadion: Holbæk Stadium\, Holbæk
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760929-holb-k-eintracht-braunschweig@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19760929
+DTEND;VALUE=DATE:19760930
+SUMMARY:Holbæk 1-0 Eintracht Braunschweig
+DESCRIPTION:UEFA Evropska liga
+LOCATION:Holbæk Stadium\, Holbæk
+END:VEVENT
+END:VCALENDAR

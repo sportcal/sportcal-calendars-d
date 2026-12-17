@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sepahan · Svjetsko klupsko prvenstvo
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20071207-sepahan-waitakere-united-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20071207
+DTEND;VALUE=DATE:20071208
+SUMMARY:SEPAHAN | Svjetsko klupsko prvenstvo | Play-off for quarter-finals 
+ | 🏟️ | Waitakere United
+DESCRIPTION:Početak: 11:45 (Europe/Madrid) · FIFA Svjetsko klupsko prvens
+ tvo\nStadion: National Stadium\, Tokyo
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20071207-sepahan-waitakere-united@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20071207T104500Z
+DTEND:20071207T123000Z
+SUMMARY:Sepahan 3-1 Waitakere United
+DESCRIPTION:FIFA Svjetsko klupsko prvenstvo
+LOCATION:National Stadium\, Tokyo
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20071210-sepahan-urawa-red-diamonds-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20071210
+DTEND;VALUE=DATE:20071211
+SUMMARY:SEPAHAN | Svjetsko klupsko prvenstvo | Četvrtfinala | 🏟️ | Ur
+ awa Red Diamonds
+DESCRIPTION:Početak: 11:30 (Europe/Madrid) · FIFA Svjetsko klupsko prvens
+ tvo\nStadion: Toyota Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20071210-sepahan-urawa-red-diamonds@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20071210T103000Z
+DTEND:20071210T121500Z
+SUMMARY:Sepahan 1-3 Urawa Red Diamonds
+DESCRIPTION:FIFA Svjetsko klupsko prvenstvo
+LOCATION:Toyota Stadium
+END:VEVENT
+END:VCALENDAR

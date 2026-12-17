@@ -1,0 +1,554 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Jazz · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Europa League\, Finnish Cup.
+X-SPORTCAL-COMBINED:europa,finnishcup
+BEGIN:VEVENT
+UID:europa-19940809-fc-kopenhagen-jazz-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19940809
+DTEND;VALUE=DATE:19940810
+SUMMARY:JAZZ | Euroopa liiga | Eelring | ✈️ | FC Kopenhagen 🇩🇰
+DESCRIPTION:Mängu algus: 19:00 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
+ dion: Parken\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940809-fc-kopenhagen-jazz@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19940809T170000Z
+DTEND:19940809T184500Z
+SUMMARY:FC Kopenhagen 0-1 Jazz
+DESCRIPTION:UEFA Euroopa liiga
+LOCATION:Parken\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940823-jazz-fc-kopenhagen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19940823
+DTEND;VALUE=DATE:19940824
+SUMMARY:JAZZ | Euroopa liiga | Eelring | 🏟️ | FC Kopenhagen 🇩🇰
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
+ dion: Porin stadion\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940823-jazz-fc-kopenhagen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19940823T150000Z
+DTEND:19940823T164500Z
+SUMMARY:Jazz 0-4 FC Kopenhagen
+DESCRIPTION:UEFA Euroopa liiga
+LOCATION:Porin stadion\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960717-jazz-gi-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960717
+DTEND;VALUE=DATE:19960718
+SUMMARY:JAZZ | Euroopa liiga | Eelring | 🏟️ | GÍ
+DESCRIPTION:Mängu algus: 17:30 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
+ dion: Porin stadion\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960717-jazz-gi@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960717T153000Z
+DTEND:19960717T171500Z
+SUMMARY:Jazz 3-1 GÍ
+DESCRIPTION:UEFA Euroopa liiga
+LOCATION:Porin stadion\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960724-gi-jazz-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960724
+DTEND;VALUE=DATE:19960725
+SUMMARY:JAZZ | Euroopa liiga | Eelring | ✈️ | GÍ
+DESCRIPTION:Mängu algus: 20:00 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
+ dion: Svangaskarð\, Toftir
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960724-gi-jazz@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960724T180000Z
+DTEND:19960724T194500Z
+SUMMARY:GÍ 0-1 Jazz
+DESCRIPTION:UEFA Euroopa liiga
+LOCATION:Svangaskarð\, Toftir
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970916-jazz-1860-munich-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19970916
+DTEND;VALUE=DATE:19970917
+SUMMARY:JAZZ | Euroopa liiga | Esimene ring | 🏟️ | 1860 Munich
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
+ dion: Tampereen stadion\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970916-jazz-1860-munich@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19970916T140000Z
+DTEND:19970916T154500Z
+SUMMARY:Jazz 0-1 1860 Munich
+DESCRIPTION:UEFA Euroopa liiga
+LOCATION:Tampereen stadion\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970930-1860-munich-jazz-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19970930
+DTEND;VALUE=DATE:19971001
+SUMMARY:JAZZ | Euroopa liiga | Esimene ring | ✈️ | 1860 Munich
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
+ dion: Olympiastadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970930-1860-munich-jazz@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19970930T160000Z
+DTEND:19970930T174500Z
+SUMMARY:1860 Munich 6-1 Jazz
+DESCRIPTION:UEFA Euroopa liiga
+LOCATION:Olympiastadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20110326-sjk-fc-jazz-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20110326
+DTEND;VALUE=DATE:20110327
+SUMMARY:FC JAZZ | Soome karikas | 5. ring | ✈️ | SJK 🇫🇮
+DESCRIPTION:Mängu algus: 13:30 (Europe/Madrid) · Soome karikas\nStaadion:
+  Wallsport Areena\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20110326-sjk-fc-jazz@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20110326T123000Z
+DTEND:20110326T141500Z
+SUMMARY:SJK 4-0 FC Jazz
+DESCRIPTION:Soome karikas
+LOCATION:Wallsport Areena\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20120324-fc-jazz-sjk-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20120324
+DTEND;VALUE=DATE:20120325
+SUMMARY:FC JAZZ | Soome karikas | 5. ring | 🏟️ | SJK 🇫🇮
+DESCRIPTION:Mängu algus: 14:30 (Europe/Madrid) · Soome karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20120324-fc-jazz-sjk@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20120324T133000Z
+DTEND:20120324T151500Z
+SUMMARY:FC Jazz 3-2 SJK
+DESCRIPTION:Soome karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20120415-atlantis-fc-fc-jazz-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20120415
+DTEND;VALUE=DATE:20120416
+SUMMARY:FC JAZZ | Soome karikas | 6. ring | ✈️ | Atlantis FC 🇫🇮
+DESCRIPTION:Soome karikas
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20120415-atlantis-fc-fc-jazz@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20120415
+DTEND;VALUE=DATE:20120416
+SUMMARY:Atlantis FC 2-2 FC Jazz
+DESCRIPTION:Soome karikas\nAtlantis FC won 4–2 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130322-hameenlinnan-harma-fc-jazz-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20130322
+DTEND;VALUE=DATE:20130323
+SUMMARY:FC JAZZ | Soome karikas | 4. ring | ✈️ | Hämeenlinnan Härmä 
+ 🇫🇮
+DESCRIPTION:Mängu algus: 19:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  Säästöpankki Areena\, Hämeenlinna
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130322-hameenlinnan-harma-fc-jazz@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20130322T180000Z
+DTEND:20130322T194500Z
+SUMMARY:Hämeenlinnan Härmä 0-7 FC Jazz
+DESCRIPTION:Soome karikas
+LOCATION:Säästöpankki Areena\, Hämeenlinna
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130410-fc-viikingit-2-fc-jazz-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20130410
+DTEND;VALUE=DATE:20130411
+SUMMARY:FC JAZZ | Soome karikas | 5. ring | ✈️ | FC Viikingit/2 🇫
+ 🇮
+DESCRIPTION:Mängu algus: 17:30 (Europe/Madrid) · Soome karikas\nStaadion:
+  Kartanon tekonurmi\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130410-fc-viikingit-2-fc-jazz@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20130410T153000Z
+DTEND:20130410T171500Z
+SUMMARY:FC Viikingit/2 0-1 FC Jazz
+DESCRIPTION:Soome karikas
+LOCATION:Kartanon tekonurmi\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130425-fc-jazz-jippo-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20130425
+DTEND;VALUE=DATE:20130426
+SUMMARY:FC JAZZ | Soome karikas | 6. ring | 🏟️ | JIPPO 🇫🇮
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  Porin Stadion\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130425-fc-jazz-jippo@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20130425T150000Z
+DTEND:20130425T164500Z
+SUMMARY:FC Jazz 1-0 JIPPO
+DESCRIPTION:Soome karikas
+LOCATION:Porin Stadion\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130520-fc-jazz-rops-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20130520
+DTEND;VALUE=DATE:20130521
+SUMMARY:FC JAZZ | Soome karikas | Veerandfinaalid | 🏟️ | RoPS 🇫🇮
+DESCRIPTION:Soome karikas\nStaadion: Pori Stadium\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130520-fc-jazz-rops@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20130520
+DTEND;VALUE=DATE:20130521
+SUMMARY:FC Jazz 0-3 RoPS
+DESCRIPTION:Soome karikas
+LOCATION:Pori Stadium\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150227-aifk-fc-jazz-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20150227
+DTEND;VALUE=DATE:20150228
+SUMMARY:FC JAZZ | Soome karikas | Kolmas ring | ✈️ | ÅIFK 🇫🇮
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  Urheilupuiston yläkenttä\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150227-aifk-fc-jazz@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20150227T150000Z
+DTEND:20150227T164500Z
+SUMMARY:ÅIFK 2-6 FC Jazz
+DESCRIPTION:Soome karikas
+LOCATION:Urheilupuiston yläkenttä\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150314-tps-fc-jazz-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20150314
+DTEND;VALUE=DATE:20150315
+SUMMARY:FC JAZZ | Soome karikas | Neljas ring | ✈️ | TPS 🇫🇮
+DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  Urheilupuiston yläkenttä\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150314-tps-fc-jazz@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20150314T140000Z
+DTEND:20150314T154500Z
+SUMMARY:TPS 2-0 FC Jazz
+DESCRIPTION:Soome karikas
+LOCATION:Urheilupuiston yläkenttä\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160312-fc-espoo-fc-jazz-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20160312
+DTEND;VALUE=DATE:20160313
+SUMMARY:FC JAZZ | Soome karikas | Neljas ring | ✈️ | FC Espoo 🇫🇮
+DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  Espoonlahti 1 TN\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160312-fc-espoo-fc-jazz@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20160312T130000Z
+DTEND:20160312T144500Z
+SUMMARY:FC Espoo 0-3 FC Jazz
+DESCRIPTION:Soome karikas
+LOCATION:Espoonlahti 1 TN\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160402-fc-jazz-narpes-kraft-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20160402
+DTEND;VALUE=DATE:20160403
+SUMMARY:FC JAZZ | Soome karikas | Viies ring | 🏟️ | Närpes Kraft 🇫
+ 🇮
+DESCRIPTION:Mängu algus: 12:15 (Europe/Madrid) · Soome karikas\nStaadion:
+  Pori Urheilukeskus TN\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160402-fc-jazz-narpes-kraft@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20160402T101500Z
+DTEND:20160402T120000Z
+SUMMARY:FC Jazz 2-1 Närpes Kraft
+DESCRIPTION:Soome karikas
+LOCATION:Pori Urheilukeskus TN\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160419-jjk-fc-jazz-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20160419
+DTEND;VALUE=DATE:20160420
+SUMMARY:FC JAZZ | Soome karikas | Kuues ring | ✈️ | JJK 🇫🇮
+DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  Viitaniemi\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160419-jjk-fc-jazz@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20160419T140000Z
+DTEND:20160419T154500Z
+SUMMARY:JJK 2-2 FC Jazz
+DESCRIPTION:Soome karikas\nFC Jazz won 3–1 on penalties.
+LOCATION:Viitaniemi\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160615-fc-jazz-fc-lahti-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20160615
+DTEND;VALUE=DATE:20160616
+SUMMARY:FC JAZZ | Soome karikas | Veerandfinaalid | 🏟️ | FC Lahti 🇫
+ 🇮
+DESCRIPTION:Mängu algus: 17:30 (Europe/Madrid) · Soome karikas\nStaadion:
+  Pori Stadion\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160615-fc-jazz-fc-lahti@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20160615T153000Z
+DTEND:20160615T171500Z
+SUMMARY:FC Jazz 0-1 FC Lahti
+DESCRIPTION:Soome karikas
+LOCATION:Pori Stadion\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170128-vps-fc-jazz-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20170128
+DTEND;VALUE=DATE:20170129
+SUMMARY:FC JAZZ | Soome karikas | Grupifaas - B-grupp | ✈️ | VPS 🇫
+ 🇮
+DESCRIPTION:Mängu algus: 16:45 (Europe/Madrid) · Soome karikas\nStaadion:
+  Fennia Arena\, Vaasa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170128-vps-fc-jazz@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20170128T154500Z
+DTEND:20170128T173000Z
+SUMMARY:VPS 5-1 FC Jazz
+DESCRIPTION:Soome karikas
+LOCATION:Fennia Arena\, Vaasa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170205-musa-fc-jazz-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20170205
+DTEND;VALUE=DATE:20170206
+SUMMARY:FC JAZZ | Soome karikas | Grupifaas - B-grupp | ✈️ | MuSa 🇫
+ 🇮
+DESCRIPTION:Mängu algus: 17:30 (Europe/Madrid) · Soome karikas\nStaadion:
+  Karhuhalli\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170205-musa-fc-jazz@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20170205T163000Z
+DTEND:20170205T181500Z
+SUMMARY:MuSa 0-3 FC Jazz
+DESCRIPTION:Soome karikas
+LOCATION:Karhuhalli\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170211-fc-jazz-sjk-akatemia-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20170211
+DTEND;VALUE=DATE:20170212
+SUMMARY:FC JAZZ | Soome karikas | Grupifaas - B-grupp | 🏟️ | SJK Akate
+ mia 🇫🇮
+DESCRIPTION:Mängu algus: 17:30 (Europe/Madrid) · Soome karikas\nStaadion:
+  Karhuhalli\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170211-fc-jazz-sjk-akatemia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20170211T163000Z
+DTEND:20170211T181500Z
+SUMMARY:FC Jazz 3-2 SJK Akatemia
+DESCRIPTION:Soome karikas
+LOCATION:Karhuhalli\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170218-fc-jazz-sjk-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20170218
+DTEND;VALUE=DATE:20170219
+SUMMARY:FC JAZZ | Soome karikas | Grupifaas - B-grupp | 🏟️ | SJK 🇫
+ 🇮
+DESCRIPTION:Mängu algus: 17:30 (Europe/Madrid) · Soome karikas\nStaadion:
+  Karhuhalli\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170218-fc-jazz-sjk@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20170218T163000Z
+DTEND:20170218T181500Z
+SUMMARY:FC Jazz 0-6 SJK
+DESCRIPTION:Soome karikas
+LOCATION:Karhuhalli\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170304-ff-jaro-fc-jazz-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20170304
+DTEND;VALUE=DATE:20170305
+SUMMARY:FC JAZZ | Soome karikas | Grupifaas - B-grupp | ✈️ | FF Jaro 
+ 🇫🇮
+DESCRIPTION:Mängu algus: 14:15 (Europe/Madrid) · Soome karikas\nStaadion:
+  Tellushallen\, Jakobstad
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170304-ff-jaro-fc-jazz@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20170304T131500Z
+DTEND:20170304T150000Z
+SUMMARY:FF Jaro 6-1 FC Jazz
+DESCRIPTION:Soome karikas
+LOCATION:Tellushallen\, Jakobstad
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220409-fc-jazz-musan-salama-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20220409
+DTEND;VALUE=DATE:20220410
+SUMMARY:FC JAZZ | Soome karikas | Kolmas ring - Grup 1 | 🏟️ | Musan Sa
+ lama 🇫🇮
+DESCRIPTION:Mängu algus: 13:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  Porin Urheilukeskuksen tekonurmi\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220409-fc-jazz-musan-salama@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20220409T110000Z
+DTEND:20220409T124500Z
+SUMMARY:FC Jazz 2-2 Musan Salama
+DESCRIPTION:Soome karikas\nMusan Salama won 4–3 on penalties.
+LOCATION:Porin Urheilukeskuksen tekonurmi\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230429-fc-jazz-ilves-kissat-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20230429
+DTEND;VALUE=DATE:20230430
+SUMMARY:FC JAZZ | Soome karikas | 3. ring - Grup 2 | 🏟️ | Ilves-Kissat
+  🇫🇮
+DESCRIPTION:Soome karikas\nStaadion: Herralahti\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230429-fc-jazz-ilves-kissat@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20230429
+DTEND;VALUE=DATE:20230430
+SUMMARY:FC Jazz 4-2 Ilves-Kissat
+DESCRIPTION:Soome karikas
+LOCATION:Herralahti\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230517-fc-jazz-hameenlinnan-jalkapalloseura-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20230517
+DTEND;VALUE=DATE:20230518
+SUMMARY:FC JAZZ | Soome karikas | 4. ring - Grup 2 | 🏟️ | Hämeenlinna
+ n Jalkapalloseura 🇫🇮
+DESCRIPTION:Soome karikas\nStaadion: Pori Stadium\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230517-fc-jazz-hameenlinnan-jalkapalloseura@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20230517
+DTEND;VALUE=DATE:20230518
+SUMMARY:FC Jazz 4-1 Hämeenlinnan Jalkapalloseura
+DESCRIPTION:Soome karikas
+LOCATION:Pori Stadium\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230531-fc-jazz-vasa-ifk-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20230531
+DTEND;VALUE=DATE:20230601
+SUMMARY:FC JAZZ | Soome karikas | 5. ring | 🏟️ | Vasa IFK 🇫🇮
+DESCRIPTION:Soome karikas\nStaadion: Pori Stadium\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230531-fc-jazz-vasa-ifk@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20230531
+DTEND;VALUE=DATE:20230601
+SUMMARY:FC Jazz 0-2 Vasa IFK
+DESCRIPTION:Soome karikas
+LOCATION:Pori Stadium\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240417-vg-62-fc-jazz-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20240417
+DTEND;VALUE=DATE:20240418
+SUMMARY:FC JAZZ | Soome karikas | 3. ring - Grup 2 | ✈️ | VG-62 🇫
+ 🇮
+DESCRIPTION:Mängu algus: 17:30 (Europe/Madrid) · Soome karikas\nStaadion:
+  Karvetti\, Naantali
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240417-vg-62-fc-jazz@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20240417T153000Z
+DTEND:20240417T171500Z
+SUMMARY:VG-62 1-3 FC Jazz
+DESCRIPTION:Soome karikas
+LOCATION:Karvetti\, Naantali
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240509-fc-jazz-tps-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20240509
+DTEND;VALUE=DATE:20240510
+SUMMARY:FC JAZZ | Soome karikas | 4. ring - Grup 2 | 🏟️ | TPS 🇫🇮
+DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Soome karikas\nStaadion:
+  Pori Stadium\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240509-fc-jazz-tps@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20240509T120000Z
+DTEND:20240509T134500Z
+SUMMARY:FC Jazz 1-1 TPS
+DESCRIPTION:Soome karikas\nTPS won 7–6 on penalties.
+LOCATION:Pori Stadium\, Pori
+END:VEVENT
+END:VCALENDAR

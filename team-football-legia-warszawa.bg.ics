@@ -10,7 +10,7 @@ X-SPORTCAL-COMBINED:champions,conference,cupwinnerscup,europa,fairscup,puch
  arpolski
 BEGIN:VEVENT
 UID:champions-19560912-sk-slovan-bratislava-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19560912
 DTEND;VALUE=DATE:19560913
 SUMMARY:LEGIA | Шампионска лига | Предварителен 
@@ -20,7 +20,7 @@ DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Шампионска л
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19560912-sk-slovan-bratislava-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19560912T190000Z
 DTEND:19560912T204500Z
 SUMMARY:SK Slovan Bratislava 4-0 Legia Warszawa
@@ -29,7 +29,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19560919-legia-warszawa-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19560919
 DTEND;VALUE=DATE:19560920
 SUMMARY:LEGIA | Шампионска лига | Предварителен 
@@ -39,7 +39,7 @@ DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Шампионска л
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19560919-legia-warszawa-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19560919T190000Z
 DTEND:19560919T204500Z
 SUMMARY:Legia Warszawa 2-0 SK Slovan Bratislava
@@ -48,7 +48,7 @@ LOCATION:Stadion Wojska Polskiego\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19600921-agf-aarhus-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19600921
 DTEND;VALUE=DATE:19600922
 SUMMARY:LEGIA | Шампионска лига | Предварителен 
@@ -58,7 +58,7 @@ DESCRIPTION:Шампионска лига на УЕФА\nСтадион: Aa
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19600921-agf-aarhus-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19600921
 DTEND;VALUE=DATE:19600922
 SUMMARY:AGF Aarhus 3-0 Legia Warszawa
@@ -67,7 +67,7 @@ LOCATION:Aarhus Stadium\, Aarhus
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19601005-legia-warszawa-agf-aarhus-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19601005
 DTEND;VALUE=DATE:19601006
 SUMMARY:LEGIA | Шампионска лига | Предварителен 
@@ -77,7 +77,7 @@ DESCRIPTION:Шампионска лига на УЕФА\nСтадион: St
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19601005-legia-warszawa-agf-aarhus@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19601005
 DTEND;VALUE=DATE:19601006
 SUMMARY:Legia Warszawa 1-0 AGF Aarhus
@@ -86,7 +86,7 @@ LOCATION:Stadion Wojska Polskiego\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19640902-admira-wacker-legia-warszawa-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19640902
 DTEND;VALUE=DATE:19640903
 SUMMARY:LEGIA | Cup Winners' Cup | Първи кръг | ✈️ | Admira Wa
@@ -96,7 +96,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадион: Praterstadion\, Vien
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19640902-admira-wacker-legia-warszawa@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19640902
 DTEND;VALUE=DATE:19640903
 SUMMARY:Admira Wacker 1-3 Legia Warszawa
@@ -105,7 +105,7 @@ LOCATION:Praterstadion\, Vienna
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19640923-legia-warszawa-admira-wacker-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19640923
 DTEND;VALUE=DATE:19640924
 SUMMARY:LEGIA | Cup Winners' Cup | Първи кръг | 🏟️ | Admira W
@@ -115,7 +115,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадион: Polish Army Stadium\
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19640923-legia-warszawa-admira-wacker@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19640923
 DTEND;VALUE=DATE:19640924
 SUMMARY:Legia Warszawa 1-0 Admira Wacker
@@ -124,7 +124,7 @@ LOCATION:Polish Army Stadium\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19641118-legia-warszawa-galatasaray-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19641118
 DTEND;VALUE=DATE:19641119
 SUMMARY:LEGIA | Cup Winners' Cup | Втори кръг | 🏟️ | Galatasa
@@ -134,7 +134,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадион: Polish Army Stadium\
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19641118-legia-warszawa-galatasaray@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19641118
 DTEND;VALUE=DATE:19641119
 SUMMARY:Legia Warszawa 2-1 Galatasaray
@@ -143,7 +143,7 @@ LOCATION:Polish Army Stadium\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19641203-galatasaray-legia-warszawa-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19641203
 DTEND;VALUE=DATE:19641204
 SUMMARY:LEGIA | Cup Winners' Cup | Втори кръг | ✈️ | Galatasar
@@ -153,7 +153,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадион: Ali Sami Yen Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19641203-galatasaray-legia-warszawa@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19641203
 DTEND;VALUE=DATE:19641204
 SUMMARY:Galatasaray 1-0 Legia Warszawa
@@ -162,7 +162,7 @@ LOCATION:Ali Sami Yen Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19641210-legia-warszawa-galatasaray-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19641210
 DTEND;VALUE=DATE:19641211
 SUMMARY:LEGIA | Cup Winners' Cup | Втори кръг | 🏟️ | Galatasa
@@ -172,7 +172,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадион: Stadionul August 23\
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19641210-legia-warszawa-galatasaray@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19641210
 DTEND;VALUE=DATE:19641211
 SUMMARY:Legia Warszawa 1-0 Galatasaray
@@ -181,7 +181,7 @@ LOCATION:Stadionul August 23\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19650303-legia-warszawa-1860-munchen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19650303
 DTEND;VALUE=DATE:19650304
 SUMMARY:LEGIA | Cup Winners' Cup | Четвъртфинали | 🏟️ | 1
@@ -191,7 +191,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадион: Polish Army Stadium\
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19650303-legia-warszawa-1860-munchen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19650303
 DTEND;VALUE=DATE:19650304
 SUMMARY:Legia Warszawa 0-4 1860 München
@@ -200,7 +200,7 @@ LOCATION:Polish Army Stadium\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19650317-1860-munchen-legia-warszawa-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19650317
 DTEND;VALUE=DATE:19650318
 SUMMARY:LEGIA | Cup Winners' Cup | Четвъртфинали | ✈️ | 18
@@ -210,7 +210,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадион: Stadion an der Grün
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19650317-1860-munchen-legia-warszawa@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19650317
 DTEND;VALUE=DATE:19650318
 SUMMARY:1860 München 0-0 Legia Warszawa
@@ -219,7 +219,7 @@ LOCATION:Stadion an der Grünwalder Straße\, Munich
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19660928-bsg-chemie-leipzig-legia-warszawa-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19660928
 DTEND;VALUE=DATE:19660929
 SUMMARY:LEGIA | Cup Winners' Cup | Първи кръг | ✈️ | BSG Chemi
@@ -229,7 +229,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадион: Zentralstadion\, Lei
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19660928-bsg-chemie-leipzig-legia-warszawa@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19660928
 DTEND;VALUE=DATE:19660929
 SUMMARY:BSG Chemie Leipzig 3-0 Legia Warszawa
@@ -238,7 +238,7 @@ LOCATION:Zentralstadion\, Leipzig
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19661012-legia-warszawa-bsg-chemie-leipzig-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19661012
 DTEND;VALUE=DATE:19661013
 SUMMARY:LEGIA | Cup Winners' Cup | Първи кръг | 🏟️ | BSG Chem
@@ -248,7 +248,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадион: Polish Army Stadium\
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19661012-legia-warszawa-bsg-chemie-leipzig@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19661012
 DTEND;VALUE=DATE:19661013
 SUMMARY:Legia Warszawa 2-2 BSG Chemie Leipzig
@@ -257,7 +257,7 @@ LOCATION:Polish Army Stadium\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681002-legia-warszawa-tsv-1860-munchen-dia@sportcal
-DTSTAMP:20261217T060843Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19681002
 DTEND;VALUE=DATE:19681003
 SUMMARY:LEGIA | Fairs Cup | Първи кръг | 🏟️ | TSV 1860 Münch
@@ -266,7 +266,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681002-legia-warszawa-tsv-1860-munchen@sportcal
-DTSTAMP:20261217T060843Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19681002
 DTEND;VALUE=DATE:19681003
 SUMMARY:Legia Warszawa 6-0 TSV 1860 München
@@ -274,7 +274,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681009-tsv-1860-munchen-legia-warszawa-dia@sportcal
-DTSTAMP:20261217T060843Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19681009
 DTEND;VALUE=DATE:19681010
 SUMMARY:LEGIA | Fairs Cup | Първи кръг | ✈️ | TSV 1860 Münche
@@ -283,7 +283,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681009-tsv-1860-munchen-legia-warszawa@sportcal
-DTSTAMP:20261217T060843Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19681009
 DTEND;VALUE=DATE:19681010
 SUMMARY:TSV 1860 München 2-3 Legia Warszawa
@@ -291,7 +291,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681106-waregem-legia-warszawa-dia@sportcal
-DTSTAMP:20261217T060843Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19681106
 DTEND;VALUE=DATE:19681107
 SUMMARY:LEGIA | Fairs Cup | Втори кръг | ✈️ | Waregem
@@ -299,7 +299,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681106-waregem-legia-warszawa@sportcal
-DTSTAMP:20261217T060843Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19681106
 DTEND;VALUE=DATE:19681107
 SUMMARY:Waregem 1-0 Legia Warszawa
@@ -307,7 +307,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681112-legia-warszawa-ujpest-dia@sportcal
-DTSTAMP:20261217T060843Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19681112
 DTEND;VALUE=DATE:19681113
 SUMMARY:LEGIA | Fairs Cup | Трети кръг | 🏟️ | Újpest
@@ -315,7 +315,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681112-legia-warszawa-ujpest@sportcal
-DTSTAMP:20261217T060843Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19681112
 DTEND;VALUE=DATE:19681113
 SUMMARY:Legia Warszawa 0-1 Újpest
@@ -323,7 +323,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681112-legia-warszawa-waregem-dia@sportcal
-DTSTAMP:20261217T060843Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19681112
 DTEND;VALUE=DATE:19681113
 SUMMARY:LEGIA | Fairs Cup | Втори кръг | 🏟️ | Waregem
@@ -331,7 +331,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681112-legia-warszawa-waregem@sportcal
-DTSTAMP:20261217T060843Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19681112
 DTEND;VALUE=DATE:19681113
 SUMMARY:Legia Warszawa 2-0 Waregem
@@ -339,7 +339,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681112-ujpest-legia-warszawa-dia@sportcal
-DTSTAMP:20261217T060843Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19681112
 DTEND;VALUE=DATE:19681113
 SUMMARY:LEGIA | Fairs Cup | Трети кръг | ✈️ | Újpest
@@ -347,7 +347,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681112-ujpest-legia-warszawa@sportcal
-DTSTAMP:20261217T060843Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19681112
 DTEND;VALUE=DATE:19681113
 SUMMARY:Újpest 2-2 Legia Warszawa
@@ -355,7 +355,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19690917-uta-arad-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19690917
 DTEND;VALUE=DATE:19690918
 SUMMARY:LEGIA | Шампионска лига | Първи кръг | ✈
@@ -365,7 +365,7 @@ DESCRIPTION:Шампионска лига на УЕФА\nСтадион: Fr
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19690917-uta-arad-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19690917
 DTEND;VALUE=DATE:19690918
 SUMMARY:UTA Arad 1-2 Legia Warszawa
@@ -374,7 +374,7 @@ LOCATION:Francisc von Neumann Stadium\, Arad
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19691001-legia-warszawa-uta-arad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19691001
 DTEND;VALUE=DATE:19691002
 SUMMARY:LEGIA | Шампионска лига | Първи кръг | 🏟
@@ -384,7 +384,7 @@ DESCRIPTION:Шампионска лига на УЕФА\nСтадион: St
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19691001-legia-warszawa-uta-arad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19691001
 DTEND;VALUE=DATE:19691002
 SUMMARY:Legia Warszawa 8-0 UTA Arad
@@ -393,7 +393,7 @@ LOCATION:Stadion Wojska Polskiego\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19691112-legia-warszawa-saint-etienne-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19691112
 DTEND;VALUE=DATE:19691113
 SUMMARY:LEGIA | Шампионска лига | Втори кръг | 🏟
@@ -403,7 +403,7 @@ DESCRIPTION:Шампионска лига на УЕФА\nСтадион: St
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19691112-legia-warszawa-saint-etienne@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19691112
 DTEND;VALUE=DATE:19691113
 SUMMARY:Legia Warszawa 2-1 Saint-Étienne
@@ -412,7 +412,7 @@ LOCATION:Stadion Wojska Polskiego\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19691124-saint-etienne-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19691124
 DTEND;VALUE=DATE:19691125
 SUMMARY:LEGIA | Шампионска лига | Втори кръг | ✈
@@ -422,7 +422,7 @@ DESCRIPTION:Шампионска лига на УЕФА\nСтадион: St
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19691124-saint-etienne-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19691124
 DTEND;VALUE=DATE:19691125
 SUMMARY:Saint-Étienne 0-1 Legia Warszawa
@@ -431,7 +431,7 @@ LOCATION:Stade Geoffroy-Guichard\, Saint-Étienne
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19700304-galatasaray-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700304
 DTEND;VALUE=DATE:19700305
 SUMMARY:LEGIA | Шампионска лига | Четвъртфинали 
@@ -441,7 +441,7 @@ DESCRIPTION:Шампионска лига на УЕФА\nСтадион: Mi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19700304-galatasaray-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700304
 DTEND;VALUE=DATE:19700305
 SUMMARY:Galatasaray 1-1 Legia Warszawa
@@ -450,7 +450,7 @@ LOCATION:Mithat Paşa Stadyumu\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19700318-legia-warszawa-galatasaray-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700318
 DTEND;VALUE=DATE:19700319
 SUMMARY:LEGIA | Шампионска лига | Четвъртфинали 
@@ -460,7 +460,7 @@ DESCRIPTION:Шампионска лига на УЕФА\nСтадион: St
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19700318-legia-warszawa-galatasaray@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700318
 DTEND;VALUE=DATE:19700319
 SUMMARY:Legia Warszawa 2-0 Galatasaray
@@ -469,7 +469,7 @@ LOCATION:Stadion Wojska Polskiego\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19700401-legia-warszawa-feyenoord-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700401
 DTEND;VALUE=DATE:19700402
 SUMMARY:LEGIA | Шампионска лига | Полуфинали | 🏟
@@ -479,7 +479,7 @@ DESCRIPTION:Шампионска лига на УЕФА\nСтадион: St
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19700401-legia-warszawa-feyenoord@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700401
 DTEND;VALUE=DATE:19700402
 SUMMARY:Legia Warszawa 0-0 Feyenoord
@@ -488,7 +488,7 @@ LOCATION:Stadion Wojska Polskiego\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19700415-feyenoord-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700415
 DTEND;VALUE=DATE:19700416
 SUMMARY:LEGIA | Шампионска лига | Полуфинали | ✈
@@ -498,7 +498,7 @@ DESCRIPTION:Шампионска лига на УЕФА\nСтадион: Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19700415-feyenoord-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700415
 DTEND;VALUE=DATE:19700416
 SUMMARY:Feyenoord 2-0 Legia Warszawa
@@ -507,7 +507,7 @@ LOCATION:Feijenoord Stadion\, Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19700916-ifk-goteborg-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700916
 DTEND;VALUE=DATE:19700917
 SUMMARY:LEGIA | Шампионска лига | Първи кръг | ✈
@@ -517,7 +517,7 @@ DESCRIPTION:Шампионска лига на УЕФА\nСтадион: Ul
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19700916-ifk-goteborg-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700916
 DTEND;VALUE=DATE:19700917
 SUMMARY:IFK Göteborg 0-4 Legia Warszawa
@@ -526,7 +526,7 @@ LOCATION:Ullevi Stadion\, Gothemburg
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19701001-legia-warszawa-ifk-goteborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19701001
 DTEND;VALUE=DATE:19701002
 SUMMARY:LEGIA | Шампионска лига | Първи кръг | 🏟
@@ -536,7 +536,7 @@ DESCRIPTION:Шампионска лига на УЕФА\nСтадион: St
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19701001-legia-warszawa-ifk-goteborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19701001
 DTEND;VALUE=DATE:19701002
 SUMMARY:Legia Warszawa 2-1 IFK Göteborg
@@ -545,7 +545,7 @@ LOCATION:Stadion Wojska Polskiego\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19701021-standard-liege-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19701021
 DTEND;VALUE=DATE:19701022
 SUMMARY:LEGIA | Шампионска лига | Втори кръг | ✈
@@ -555,7 +555,7 @@ DESCRIPTION:Шампионска лига на УЕФА\nСтадион: Sc
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19701021-standard-liege-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19701021
 DTEND;VALUE=DATE:19701022
 SUMMARY:Standard Liège 1-0 Legia Warszawa
@@ -564,7 +564,7 @@ LOCATION:Sclessin\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19701104-legia-warszawa-standard-liege-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19701104
 DTEND;VALUE=DATE:19701105
 SUMMARY:LEGIA | Шампионска лига | Втори кръг | 🏟
@@ -574,7 +574,7 @@ DESCRIPTION:Шампионска лига на УЕФА\nСтадион: St
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19701104-legia-warszawa-standard-liege@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19701104
 DTEND;VALUE=DATE:19701105
 SUMMARY:Legia Warszawa 2-0 Standard Liège
@@ -583,7 +583,7 @@ LOCATION:Stadion Wojska Polskiego\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19710310-atletico-madrid-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19710310
 DTEND;VALUE=DATE:19710311
 SUMMARY:LEGIA | Шампионска лига | Четвъртфинали 
@@ -593,7 +593,7 @@ DESCRIPTION:Шампионска лига на УЕФА\nСтадион: Es
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19710310-atletico-madrid-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19710310
 DTEND;VALUE=DATE:19710311
 SUMMARY:Atlético de Madrid 1-0 Legia Warszawa
@@ -602,7 +602,7 @@ LOCATION:Estadio Manzanares\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19710324-legia-warszawa-atletico-madrid-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19710324
 DTEND;VALUE=DATE:19710325
 SUMMARY:LEGIA | Шампионска лига | Четвъртфинали 
@@ -612,7 +612,7 @@ DESCRIPTION:Шампионска лига на УЕФА\nСтадион: St
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19710324-legia-warszawa-atletico-madrid@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19710324
 DTEND;VALUE=DATE:19710325
 SUMMARY:Legia Warszawa 2-1 Atlético de Madrid
@@ -620,8 +620,122 @@ DESCRIPTION:Шампионска лига на УЕФА
 LOCATION:Stadion Wojska Polskiego\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19710915-fc-lugano-legia-warszawa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19710915
+DTEND;VALUE=DATE:19710916
+SUMMARY:LEGIA | Лига Европа | Първи кръг | ✈️ | FC L
+ ugano 🇨🇭
+DESCRIPTION:Лига Европа на УЕФА\nСтадион: Cornaredo 
+ Stadium\, Lugano
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710915-fc-lugano-legia-warszawa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19710915
+DTEND;VALUE=DATE:19710916
+SUMMARY:FC Lugano 1-3 Legia Warszawa
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Cornaredo Stadium\, Lugano
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710929-legia-warszawa-fc-lugano-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:LEGIA | Лига Европа | Първи кръг | 🏟️ | FC 
+ Lugano 🇨🇭
+DESCRIPTION:Лига Европа на УЕФА\nСтадион: Polish Arm
+ y Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710929-legia-warszawa-fc-lugano@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:Legia Warszawa 0-0 FC Lugano
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711019-rapid-bucuresti-legia-warszawa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19711019
+DTEND;VALUE=DATE:19711020
+SUMMARY:LEGIA | Лига Европа | Втори кръг | ✈️ | Rapi
+ d București
+DESCRIPTION:Лига Европа на УЕФА\nСтадион: Stadionul 
+ August 23\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711019-rapid-bucuresti-legia-warszawa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19711019
+DTEND;VALUE=DATE:19711020
+SUMMARY:Rapid București 4-0 Legia Warszawa
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Stadionul August 23\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711103-legia-warszawa-rapid-bucuresti-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19711103
+DTEND;VALUE=DATE:19711104
+SUMMARY:LEGIA | Лига Европа | Втори кръг | 🏟️ | Rap
+ id București
+DESCRIPTION:Лига Европа на УЕФА\nСтадион: Polish Arm
+ y Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711103-legia-warszawa-rapid-bucuresti@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19711103
+DTEND;VALUE=DATE:19711104
+SUMMARY:Legia Warszawa 2-0 Rapid București
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740918-nantes-legia-warszawa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19740918
+DTEND;VALUE=DATE:19740919
+SUMMARY:LEGIA | Лига Европа | Първи кръг | ✈️ | Nant
+ es
+DESCRIPTION:Лига Европа на УЕФА\nСтадион: Stade Marc
+ el Saupin\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740918-nantes-legia-warszawa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19740918
+DTEND;VALUE=DATE:19740919
+SUMMARY:Nantes 2-2 Legia Warszawa
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Stade Marcel Saupin\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741002-legia-warszawa-nantes-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19741002
+DTEND;VALUE=DATE:19741003
+SUMMARY:LEGIA | Лига Европа | Първи кръг | 🏟️ | Nan
+ tes
+DESCRIPTION:Лига Европа на УЕФА\nСтадион: Stadion Wo
+ jska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741002-legia-warszawa-nantes@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19741002
+DTEND;VALUE=DATE:19741003
+SUMMARY:Legia Warszawa 0-1 Nantes
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19810916-valerenga-legia-warszawa-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19810916
 DTEND;VALUE=DATE:19810917
 SUMMARY:LEGIA | Cup Winners' Cup | Първи кръг | ✈️ | Vålereng
@@ -631,7 +745,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадион: Bislett Stadium\, Os
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19810916-valerenga-legia-warszawa@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19810916
 DTEND;VALUE=DATE:19810917
 SUMMARY:Vålerenga 2-2 Legia Warszawa
@@ -640,7 +754,7 @@ LOCATION:Bislett Stadium\, Oslo
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19810930-legia-warszawa-valerenga-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19810930
 DTEND;VALUE=DATE:19811001
 SUMMARY:LEGIA | Cup Winners' Cup | Първи кръг | 🏟️ | Våleren
@@ -650,7 +764,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадион: Stadion Wojska Polsk
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19810930-legia-warszawa-valerenga@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19810930
 DTEND;VALUE=DATE:19811001
 SUMMARY:Legia Warszawa 4-1 Vålerenga
@@ -659,7 +773,7 @@ LOCATION:Stadion Wojska Polskiego\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19811021-legia-warszawa-lausanne-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19811021
 DTEND;VALUE=DATE:19811022
 SUMMARY:LEGIA | Cup Winners' Cup | Втори кръг | 🏟️ | Lausanne
@@ -668,7 +782,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадион: Stadion Wojska Polsk
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19811021-legia-warszawa-lausanne@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19811021
 DTEND;VALUE=DATE:19811022
 SUMMARY:Legia Warszawa 2-1 Lausanne
@@ -677,7 +791,7 @@ LOCATION:Stadion Wojska Polskiego\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19811104-lausanne-legia-warszawa-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19811104
 DTEND;VALUE=DATE:19811105
 SUMMARY:LEGIA | Cup Winners' Cup | Втори кръг | ✈️ | Lausanne
@@ -686,7 +800,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадион: Stade olympique de l
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19811104-lausanne-legia-warszawa@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19811104
 DTEND;VALUE=DATE:19811105
 SUMMARY:Lausanne 1-1 Legia Warszawa
@@ -695,7 +809,7 @@ LOCATION:Stade olympique de la Pontaise\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19820303-legia-warszawa-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19820303
 DTEND;VALUE=DATE:19820304
 SUMMARY:LEGIA | Cup Winners' Cup | Четвъртфинали | 🏟️ | D
@@ -705,7 +819,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадион: Stadion Wojska Polsk
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19820303-legia-warszawa-dinamo-tbilisi@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19820303
 DTEND;VALUE=DATE:19820304
 SUMMARY:Legia Warszawa 0-1 Dinamo Tbilisi
@@ -714,7 +828,7 @@ LOCATION:Stadion Wojska Polskiego\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19820317-dinamo-tbilisi-legia-warszawa-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19820317
 DTEND;VALUE=DATE:19820318
 SUMMARY:LEGIA | Cup Winners' Cup | Четвъртфинали | ✈️ | Di
@@ -724,7 +838,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадион: Lenin Dinamo Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19820317-dinamo-tbilisi-legia-warszawa@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19820317
 DTEND;VALUE=DATE:19820318
 SUMMARY:Dinamo Tbilisi 1-0 Legia Warszawa
@@ -732,8 +846,236 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Lenin Dinamo Stadium\, Tbilisi
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19850918-legia-warszawa-viking-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:LEGIA | Лига Европа | Първи кръг | 🏟️ | Vik
+ ing
+DESCRIPTION:Лига Европа на УЕФА\nСтадион: Stadion Wo
+ jska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19850918-legia-warszawa-viking@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:Legia Warszawa 3-0 Viking
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851002-viking-legia-warszawa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:LEGIA | Лига Европа | Първи кръг | ✈️ | Viki
+ ng
+DESCRIPTION:Лига Европа на УЕФА\nСтадион: Stavanger 
+ Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851002-viking-legia-warszawa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:Viking 1-1 Legia Warszawa
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Stavanger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851023-fehervar-legia-warszawa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851023
+DTEND;VALUE=DATE:19851024
+SUMMARY:LEGIA | Лига Европа | Втори кръг | ✈️ | Feh
+ érvár
+DESCRIPTION:Лига Европа на УЕФА\nСтадион: Sóstói S
+ tadion\, Székesfehérvár
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851023-fehervar-legia-warszawa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851023
+DTEND;VALUE=DATE:19851024
+SUMMARY:Fehérvár 0-1 Legia Warszawa
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Sóstói Stadion\, Székesfehérvár
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851106-legia-warszawa-fehervar-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851106
+DTEND;VALUE=DATE:19851107
+SUMMARY:LEGIA | Лига Европа | Втори кръг | 🏟️ | Feh
+ érvár
+DESCRIPTION:Лига Европа на УЕФА\nСтадион: Stadion Wo
+ jska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851106-legia-warszawa-fehervar@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851106
+DTEND;VALUE=DATE:19851107
+SUMMARY:Legia Warszawa 1-1 Fehérvár
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851127-inter-legia-warszawa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851127
+DTEND;VALUE=DATE:19851128
+SUMMARY:LEGIA | Лига Европа | Трети кръг | ✈️ | Inte
+ r 🇮🇹
+DESCRIPTION:Лига Европа на УЕФА\nСтадион: San Siro\,
+  Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851127-inter-legia-warszawa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851127
+DTEND;VALUE=DATE:19851128
+SUMMARY:Inter 0-0 Legia Warszawa
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851211-legia-warszawa-inter-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851211
+DTEND;VALUE=DATE:19851212
+SUMMARY:LEGIA | Лига Европа | Трети кръг | 🏟️ | Int
+ er 🇮🇹
+DESCRIPTION:Лига Европа на УЕФА\nСтадион: Stadion Wo
+ jska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851211-legia-warszawa-inter@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851211
+DTEND;VALUE=DATE:19851212
+SUMMARY:Legia Warszawa 0-1 Inter
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19860917-legia-warszawa-dnepr-dnepropetrovsk-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19860917
+DTEND;VALUE=DATE:19860918
+SUMMARY:LEGIA | Лига Европа | Първи кръг | 🏟️ | Dne
+ pr Dnepropetrovsk
+DESCRIPTION:Начало: 17:30 (Europe/Madrid) · Лига Европа н
+ а УЕФА\nСтадион: Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19860917-legia-warszawa-dnepr-dnepropetrovsk@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19860917T153000Z
+DTEND:19860917T171500Z
+SUMMARY:Legia Warszawa 0-0 Dnepr Dnepropetrovsk
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861001-dnepr-dnepropetrovsk-legia-warszawa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19861001
+DTEND;VALUE=DATE:19861002
+SUMMARY:LEGIA | Лига Европа | Първи кръг | ✈️ | Dnep
+ r Dnepropetrovsk
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Лига Европа н
+ а УЕФА\nСтадион: Stadion Metalurh\, Kryvyi Rih
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861001-dnepr-dnepropetrovsk-legia-warszawa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19861001T160000Z
+DTEND:19861001T174500Z
+SUMMARY:Dnepr Dnepropetrovsk 0-1 Legia Warszawa
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Stadion Metalurh\, Kryvyi Rih
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861022-legia-warszawa-inter-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19861022
+DTEND;VALUE=DATE:19861023
+SUMMARY:LEGIA | Лига Европа | Втори кръг | 🏟️ | Int
+ er 🇮🇹
+DESCRIPTION:Начало: 16:30 (Europe/Madrid) · Лига Европа н
+ а УЕФА\nСтадион: Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861022-legia-warszawa-inter@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19861022T153000Z
+DTEND:19861022T171500Z
+SUMMARY:Legia Warszawa 3-2 Inter
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861105-inter-legia-warszawa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19861105
+DTEND;VALUE=DATE:19861106
+SUMMARY:LEGIA | Лига Европа | Втори кръг | ✈️ | Inte
+ r 🇮🇹
+DESCRIPTION:Начало: 18:45 (Europe/Madrid) · Лига Европа н
+ а УЕФА\nСтадион: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861105-inter-legia-warszawa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19861105T174500Z
+DTEND:19861105T193000Z
+SUMMARY:Inter 1-0 Legia Warszawa
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-bayern-munchen-legia-warszawa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:LEGIA | Лига Европа | Първи кръг | ✈️ | Baye
+ rn München 🇩🇪
+DESCRIPTION:Лига Европа на УЕФА\nСтадион: Olympiasta
+ dion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-bayern-munchen-legia-warszawa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:Bayern München 3-1 Legia Warszawa
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Olympiastadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-legia-warszawa-bayern-munchen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:LEGIA | Лига Европа | Първи кръг | 🏟️ | Bay
+ ern München 🇩🇪
+DESCRIPTION:Лига Европа на УЕФА\nСтадион: Stadion Wo
+ jska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-legia-warszawa-bayern-munchen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:Legia Warszawa 3-7 Bayern München
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19890913-fc-barcelona-legia-warszawa-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890913
 DTEND;VALUE=DATE:19890914
 SUMMARY:LEGIA | Cup Winners' Cup | Първи кръг | ✈️ | FC Barcel
@@ -742,7 +1084,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадион: Camp Nou\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890913-fc-barcelona-legia-warszawa@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890913
 DTEND;VALUE=DATE:19890914
 SUMMARY:FC Barcelona 1-1 Legia Warszawa
@@ -751,7 +1093,7 @@ LOCATION:Camp Nou\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890926-legia-warszawa-fc-barcelona-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890926
 DTEND;VALUE=DATE:19890927
 SUMMARY:LEGIA | Cup Winners' Cup | Първи кръг | 🏟️ | FC Barce
@@ -761,7 +1103,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадион: Stadion Wojska Polsk
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890926-legia-warszawa-fc-barcelona@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890926
 DTEND;VALUE=DATE:19890927
 SUMMARY:Legia Warszawa 0-1 FC Barcelona
@@ -770,7 +1112,7 @@ LOCATION:Stadion Wojska Polskiego\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19900919-legia-warszawa-swift-hesperange-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19900919
 DTEND;VALUE=DATE:19900920
 SUMMARY:LEGIA | Cup Winners' Cup | Първи кръг | 🏟️ | Swift He
@@ -780,7 +1122,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадион: Stadion Wojska Polsk
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19900919-legia-warszawa-swift-hesperange@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19900919
 DTEND;VALUE=DATE:19900920
 SUMMARY:Legia Warszawa 3-0 Swift Hesperange
@@ -789,7 +1131,7 @@ LOCATION:Stadion Wojska Polskiego\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901003-swift-hesperange-legia-warszawa-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19901003
 DTEND;VALUE=DATE:19901004
 SUMMARY:LEGIA | Cup Winners' Cup | Първи кръг | ✈️ | Swift Hes
@@ -799,7 +1141,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадион: Stade de la Frontiè
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901003-swift-hesperange-legia-warszawa@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19901003
 DTEND;VALUE=DATE:19901004
 SUMMARY:Swift Hesperange 0-3 Legia Warszawa
@@ -808,7 +1150,7 @@ LOCATION:Stade de la Frontière\, Esch-sur-Alzette
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901024-aberdeen-legia-warszawa-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19901024
 DTEND;VALUE=DATE:19901025
 SUMMARY:LEGIA | Cup Winners' Cup | Втори кръг | ✈️ | Aberdeen
@@ -817,7 +1159,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадион: Pittodrie Stadium\,
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901024-aberdeen-legia-warszawa@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19901024
 DTEND;VALUE=DATE:19901025
 SUMMARY:Aberdeen 0-0 Legia Warszawa
@@ -826,7 +1168,7 @@ LOCATION:Pittodrie Stadium\, Aberdeen
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901107-legia-warszawa-aberdeen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19901107
 DTEND;VALUE=DATE:19901108
 SUMMARY:LEGIA | Cup Winners' Cup | Втори кръг | 🏟️ | Aberdeen
@@ -835,7 +1177,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадион: Stadion Wojska Polsk
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901107-legia-warszawa-aberdeen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19901107
 DTEND;VALUE=DATE:19901108
 SUMMARY:Legia Warszawa 1-0 Aberdeen
@@ -844,7 +1186,7 @@ LOCATION:Stadion Wojska Polskiego\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910306-legia-warszawa-sampdoria-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19910306
 DTEND;VALUE=DATE:19910307
 SUMMARY:LEGIA | Cup Winners' Cup | Четвъртфинали | 🏟️ | S
@@ -854,7 +1196,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадион: Stadion Wojska Polsk
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910306-legia-warszawa-sampdoria@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19910306
 DTEND;VALUE=DATE:19910307
 SUMMARY:Legia Warszawa 1-0 Sampdoria
@@ -863,7 +1205,7 @@ LOCATION:Stadion Wojska Polskiego\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910320-sampdoria-legia-warszawa-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19910320
 DTEND;VALUE=DATE:19910321
 SUMMARY:LEGIA | Cup Winners' Cup | Четвъртфинали | ✈️ | Sa
@@ -873,7 +1215,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадион: Stadio Luigi Ferrari
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910320-sampdoria-legia-warszawa@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19910320
 DTEND;VALUE=DATE:19910321
 SUMMARY:Sampdoria 2-2 Legia Warszawa
@@ -882,7 +1224,7 @@ LOCATION:Stadio Luigi Ferraris\, Genoa
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910410-legia-warszawa-manchester-united-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19910410
 DTEND;VALUE=DATE:19910411
 SUMMARY:LEGIA | Cup Winners' Cup | Полуфинали | 🏟️ | Manches
@@ -892,7 +1234,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадион: Stadion Wojska Polsk
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910410-legia-warszawa-manchester-united@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19910410
 DTEND;VALUE=DATE:19910411
 SUMMARY:Legia Warszawa 1-3 Manchester United
@@ -901,7 +1243,7 @@ LOCATION:Stadion Wojska Polskiego\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910424-manchester-united-legia-warszawa-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19910424
 DTEND;VALUE=DATE:19910425
 SUMMARY:LEGIA | Cup Winners' Cup | Полуфинали | ✈️ | Manchest
@@ -911,7 +1253,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадион: Old Trafford\, Manch
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910424-manchester-united-legia-warszawa@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19910424
 DTEND;VALUE=DATE:19910425
 SUMMARY:Manchester United 1-1 Legia Warszawa
@@ -920,7 +1262,7 @@ LOCATION:Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19950913-legia-warszawa-rosenborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19950913
 DTEND;VALUE=DATE:19950914
 SUMMARY:LEGIA | Шампионска лига | К1 | 🏟️ | Rosenborg
@@ -929,7 +1271,7 @@ DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Шампионска л
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19950913-legia-warszawa-rosenborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19950913T183000Z
 DTEND:19950913T201500Z
 SUMMARY:Legia Warszawa 3-1 Rosenborg
@@ -938,7 +1280,7 @@ LOCATION:Polish Army Stadium\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19950927-spartak-moscow-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19950927
 DTEND;VALUE=DATE:19950928
 SUMMARY:LEGIA | Шампионска лига | К2 | ✈️ | Spartak Mosc
@@ -948,7 +1290,7 @@ DESCRIPTION:Начало: 15:30 (Europe/Madrid) · Шампионска л
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19950927-spartak-moscow-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19950927T143000Z
 DTEND:19950927T161500Z
 SUMMARY:Spartak Moscow 2-1 Legia Warszawa
@@ -957,7 +1299,7 @@ LOCATION:Luzhniki Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19951018-legia-warszawa-blackburn-rovers-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19951018
 DTEND;VALUE=DATE:19951019
 SUMMARY:LEGIA | Шампионска лига | К3 | 🏟️ | Blackburn R
@@ -967,7 +1309,7 @@ DESCRIPTION:Начало: 19:30 (Europe/Madrid) · Шампионска л
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19951018-legia-warszawa-blackburn-rovers@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19951018T183000Z
 DTEND:19951018T201500Z
 SUMMARY:Legia Warszawa 1-0 Blackburn Rovers
@@ -976,7 +1318,7 @@ LOCATION:Polish Army Stadium\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19951101-blackburn-rovers-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19951101
 DTEND;VALUE=DATE:19951102
 SUMMARY:LEGIA | Шампионска лига | К4 | ✈️ | Blackburn Ro
@@ -986,7 +1328,7 @@ DESCRIPTION:Начало: 19:30 (Europe/Madrid) · Шампионска л
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19951101-blackburn-rovers-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19951101T183000Z
 DTEND:19951101T201500Z
 SUMMARY:Blackburn Rovers 0-0 Legia Warszawa
@@ -995,7 +1337,7 @@ LOCATION:Ewood Park\, Blackburn
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19951122-rosenborg-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19951122
 DTEND;VALUE=DATE:19951123
 SUMMARY:LEGIA | Шампионска лига | К5 | ✈️ | Rosenborg
@@ -1004,7 +1346,7 @@ DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Шампионска л
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19951122-rosenborg-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19951122T193000Z
 DTEND:19951122T211500Z
 SUMMARY:Rosenborg 4-0 Legia Warszawa
@@ -1013,7 +1355,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19951206-legia-warszawa-spartak-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19951206
 DTEND;VALUE=DATE:19951207
 SUMMARY:LEGIA | Шампионска лига | К6 | 🏟️ | Spartak Mos
@@ -1023,7 +1365,7 @@ DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Шампионска л
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19951206-legia-warszawa-spartak-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19951206T193000Z
 DTEND:19951206T211500Z
 SUMMARY:Legia Warszawa 0-1 Spartak Moscow
@@ -1032,7 +1374,7 @@ LOCATION:Polish Army Stadium\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19960306-legia-warszawa-panathinaikos-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19960306
 DTEND;VALUE=DATE:19960307
 SUMMARY:LEGIA | Шампионска лига | Четвъртфинали 
@@ -1042,7 +1384,7 @@ DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Шампионска л
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19960306-legia-warszawa-panathinaikos@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19960306T193000Z
 DTEND:19960306T211500Z
 SUMMARY:Legia Warszawa 0-0 Panathinaikos
@@ -1051,7 +1393,7 @@ LOCATION:Polish Army Stadium\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19960320-panathinaikos-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19960320
 DTEND;VALUE=DATE:19960321
 SUMMARY:LEGIA | Шампионска лига | Четвъртфинали 
@@ -1061,7 +1403,7 @@ DESCRIPTION:Начало: 19:30 (Europe/Madrid) · Шампионска л
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19960320-panathinaikos-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19960320T183000Z
 DTEND:19960320T201500Z
 SUMMARY:Panathinaikos 3-0 Legia Warszawa
@@ -1069,8 +1411,122 @@ DESCRIPTION:Шампионска лига на УЕФА
 LOCATION:O.A.K.A.\, Athens
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19960717-jeunesse-esch-legia-warszawa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960717
+DTEND;VALUE=DATE:19960718
+SUMMARY:LEGIA | Лига Европа | Предварителен кръг
+  | ✈️ | Jeunesse Esch
+DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Лига Европа н
+ а УЕФА\nСтадион: Stade de la Frontière\, Esch-sur-Alzette
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960717-jeunesse-esch-legia-warszawa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960717T170000Z
+DTEND:19960717T184500Z
+SUMMARY:Jeunesse Esch 2-4 Legia Warszawa
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Stade de la Frontière\, Esch-sur-Alzette
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960724-legia-warszawa-jeunesse-esch-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960724
+DTEND;VALUE=DATE:19960725
+SUMMARY:LEGIA | Лига Европа | Предварителен кръг
+  | 🏟️ | Jeunesse Esch
+DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Лига Европа н
+ а УЕФА\nСтадион: Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960724-legia-warszawa-jeunesse-esch@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960724T170000Z
+DTEND:19960724T184500Z
+SUMMARY:Legia Warszawa 3-0 Jeunesse Esch
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960911-panathinaikos-legia-warszawa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960911
+DTEND;VALUE=DATE:19960912
+SUMMARY:LEGIA | Лига Европа | Първи кръг | ✈️ | Pana
+ thinaikos 🇬🇷
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Лига Европа н
+ а УЕФА\nСтадион: Olympic Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960911-panathinaikos-legia-warszawa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960911T160000Z
+DTEND:19960911T174500Z
+SUMMARY:Panathinaikos 4-2 Legia Warszawa
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Olympic Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960924-legia-warszawa-panathinaikos-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960924
+DTEND;VALUE=DATE:19960925
+SUMMARY:LEGIA | Лига Европа | Първи кръг | 🏟️ | Pan
+ athinaikos 🇬🇷
+DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Лига Европа н
+ а УЕФА\nСтадион: Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960924-legia-warszawa-panathinaikos@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960924T183000Z
+DTEND:19960924T201500Z
+SUMMARY:Legia Warszawa 2-0 Panathinaikos
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961015-legia-warszawa-besiktas-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19961015
+DTEND;VALUE=DATE:19961016
+SUMMARY:LEGIA | Лига Европа | Втори кръг | 🏟️ | Be
+ şiktaş 🇹🇷
+DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Лига Европа н
+ а УЕФА\nСтадион: Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961015-legia-warszawa-besiktas@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19961015T170000Z
+DTEND:19961015T184500Z
+SUMMARY:Legia Warszawa 1-1 Beşiktaş
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961029-besiktas-legia-warszawa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19961029
+DTEND;VALUE=DATE:19961030
+SUMMARY:LEGIA | Лига Европа | Втори кръг | ✈️ | Beş
+ iktaş 🇹🇷
+DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Лига Европа н
+ а УЕФА\nСтадион: BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961029-besiktas-legia-warszawa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19961029T190000Z
+DTEND:19961029T204500Z
+SUMMARY:Beşiktaş 2-1 Legia Warszawa
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19970814-glenavon-legia-warszawa-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19970814
 DTEND;VALUE=DATE:19970815
 SUMMARY:LEGIA | Cup Winners' Cup | Квалификационен кръг 
@@ -1080,7 +1536,7 @@ DESCRIPTION:Начало: 18:00 (Europe/Madrid) · European Cup Winners' Cu
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19970814-glenavon-legia-warszawa@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19970814T160000Z
 DTEND:19970814T174500Z
 SUMMARY:Glenavon 1-1 Legia Warszawa
@@ -1089,7 +1545,7 @@ LOCATION:Mourneview Park\, Lurgan
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19970828-legia-warszawa-glenavon-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19970828
 DTEND;VALUE=DATE:19970829
 SUMMARY:LEGIA | Cup Winners' Cup | Квалификационен кръг 
@@ -1099,7 +1555,7 @@ DESCRIPTION:Начало: 19:00 (Europe/Madrid) · European Cup Winners' Cu
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19970828-legia-warszawa-glenavon@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19970828T170000Z
 DTEND:19970828T184500Z
 SUMMARY:Legia Warszawa 4-0 Glenavon
@@ -1108,7 +1564,7 @@ LOCATION:Polish Army Stadium\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19970918-vicenza-legia-warszawa-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19970918
 DTEND;VALUE=DATE:19970919
 SUMMARY:LEGIA | Cup Winners' Cup | Първи кръг | ✈️ | Vicenza
@@ -1117,7 +1573,7 @@ DESCRIPTION:Начало: 20:45 (Europe/Madrid) · European Cup Winners' Cu
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19970918-vicenza-legia-warszawa@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19970918T184500Z
 DTEND:19970918T203000Z
 SUMMARY:Vicenza 2-0 Legia Warszawa
@@ -1126,7 +1582,7 @@ LOCATION:Stadio Romeo Menti\, Vicenza
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19971002-legia-warszawa-vicenza-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19971002
 DTEND;VALUE=DATE:19971003
 SUMMARY:LEGIA | Cup Winners' Cup | Първи кръг | 🏟️ | Vicenza
@@ -1135,7 +1591,7 @@ DESCRIPTION:Начало: 20:45 (Europe/Madrid) · European Cup Winners' Cu
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19971002-legia-warszawa-vicenza@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19971002T184500Z
 DTEND:19971002T203000Z
 SUMMARY:Legia Warszawa 1-1 Vicenza
@@ -1143,8 +1599,312 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Polish Army Stadium\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19990916-anorthosis-famagusta-legia-warszawa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19990916
+DTEND;VALUE=DATE:19990917
+SUMMARY:LEGIA | Лига Европа | Първи кръг | ✈️ | Anor
+ thosis Famagusta
+DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Лига Европа н
+ а УЕФА\nСтадион: Antonis Papadopoulos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990916-anorthosis-famagusta-legia-warszawa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19990916T170000Z
+DTEND:19990916T184500Z
+SUMMARY:Anorthosis Famagusta 1-0 Legia Warszawa
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Antonis Papadopoulos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-legia-warszawa-anorthosis-famagusta-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19990930
+DTEND;VALUE=DATE:19991001
+SUMMARY:LEGIA | Лига Европа | Първи кръг | 🏟️ | Ano
+ rthosis Famagusta
+DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Лига Европа н
+ а УЕФА\nСтадион: Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-legia-warszawa-anorthosis-famagusta@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19990930T180000Z
+DTEND:19990930T194500Z
+SUMMARY:Legia Warszawa 2-0 Anorthosis Famagusta
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991019-udinese-legia-warszawa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19991019
+DTEND;VALUE=DATE:19991020
+SUMMARY:LEGIA | Лига Европа | Втори кръг | ✈️ | Udin
+ ese
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Лига Европа н
+ а УЕФА\nСтадион: Stadio Friuli\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991019-udinese-legia-warszawa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19991019T160000Z
+DTEND:19991019T174500Z
+SUMMARY:Udinese 1-0 Legia Warszawa
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Stadio Friuli\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991104-legia-warszawa-udinese-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19991104
+DTEND;VALUE=DATE:19991105
+SUMMARY:LEGIA | Лига Европа | Втори кръг | 🏟️ | Udi
+ nese
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Лига Европа н
+ а УЕФА\nСтадион: Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991104-legia-warszawa-udinese@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19991104T170000Z
+DTEND:19991104T184500Z
+SUMMARY:Legia Warszawa 1-1 Udinese
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010920-legia-warszawa-elfsborg-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20010920
+DTEND;VALUE=DATE:20010921
+SUMMARY:LEGIA | Лига Европа | Първи кръг | 🏟️ | Elf
+ sborg
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Лига Европа н
+ а УЕФА\nСтадион: Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010920-legia-warszawa-elfsborg@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20010920T130000Z
+DTEND:20010920T144500Z
+SUMMARY:Legia Warszawa 4-1 Elfsborg
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010927-elfsborg-legia-warszawa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20010927
+DTEND;VALUE=DATE:20010928
+SUMMARY:LEGIA | Лига Европа | Първи кръг | ✈️ | Elfs
+ borg
+DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига Европа н
+ а УЕФА\nСтадион: Ryavallen\, Borås
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010927-elfsborg-legia-warszawa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20010927T190000Z
+DTEND:20010927T204500Z
+SUMMARY:Elfsborg 1-6 Legia Warszawa
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Ryavallen\, Borås
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011018-legia-warszawa-valencia-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20011018
+DTEND;VALUE=DATE:20011019
+SUMMARY:LEGIA | Лига Европа | Втори кръг | 🏟️ | Val
+ encia
+DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Лига Европа н
+ а УЕФА\nСтадион: Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011018-legia-warszawa-valencia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20011018T170000Z
+DTEND:20011018T184500Z
+SUMMARY:Legia Warszawa 1-1 Valencia
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011101-valencia-legia-warszawa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20011101
+DTEND;VALUE=DATE:20011102
+SUMMARY:LEGIA | Лига Европа | Втори кръг | ✈️ | Vale
+ ncia
+DESCRIPTION:Начало: 21:30 (Europe/Madrid) · Лига Европа н
+ а УЕФА\nСтадион: Estadi de Mestalla\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011101-valencia-legia-warszawa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20011101T203000Z
+DTEND:20011101T221500Z
+SUMMARY:Valencia 6-1 Legia Warszawa
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Estadi de Mestalla\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-legia-warszawa-fc-utrecht-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20020919
+DTEND;VALUE=DATE:20020920
+SUMMARY:LEGIA | Лига Европа | Първи кръг | 🏟️ | FC 
+ Utrecht
+DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Лига Европа н
+ а УЕФА\nСтадион: Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-legia-warszawa-fc-utrecht@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20020919T170000Z
+DTEND:20020919T184500Z
+SUMMARY:Legia Warszawa 4-1 FC Utrecht
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-fc-utrecht-legia-warszawa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20021003
+DTEND;VALUE=DATE:20021004
+SUMMARY:LEGIA | Лига Европа | Първи кръг | ✈️ | FC U
+ trecht
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Лига Европа н
+ а УЕФА\nСтадион: Stadion Galgenwaard\, Utrecht
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-fc-utrecht-legia-warszawa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20021003T184500Z
+DTEND:20021003T203000Z
+SUMMARY:FC Utrecht 1-3 Legia Warszawa
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Stadion Galgenwaard\, Utrecht
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021029-legia-warszawa-schalke-04-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20021029
+DTEND;VALUE=DATE:20021030
+SUMMARY:LEGIA | Лига Европа | Втори кръг | 🏟️ | Sch
+ alke 04
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Лига Европа н
+ а УЕФА\nСтадион: Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021029-legia-warszawa-schalke-04@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20021029T170000Z
+DTEND:20021029T184500Z
+SUMMARY:Legia Warszawa 2-3 Schalke 04
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021114-schalke-04-legia-warszawa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20021114
+DTEND;VALUE=DATE:20021115
+SUMMARY:LEGIA | Лига Европа | Втори кръг | ✈️ | Scha
+ lke 04
+DESCRIPTION:Начало: 17:30 (Europe/Madrid) · Лига Европа н
+ а УЕФА\nСтадион: Arena AufSchalke\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021114-schalke-04-legia-warszawa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20021114T163000Z
+DTEND:20021114T181500Z
+SUMMARY:Schalke 04 0-0 Legia Warszawa
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Arena AufSchalke\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040916-austria-wien-legia-warszawa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20040916
+DTEND;VALUE=DATE:20040917
+SUMMARY:LEGIA | Лига Европа | Първи кръг | ✈️ | Aust
+ ria Wien
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Лига Европа н
+ а УЕФА\nСтадион: Ernst-Happel-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040916-austria-wien-legia-warszawa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20040916T184500Z
+DTEND:20040916T203000Z
+SUMMARY:Austria Wien 1-0 Legia Warszawa
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Ernst-Happel-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-legia-warszawa-austria-wien-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20040930
+DTEND;VALUE=DATE:20041001
+SUMMARY:LEGIA | Лига Европа | Първи кръг | 🏟️ | Aus
+ tria Wien
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Лига Европа н
+ а УЕФА\nСтадион: Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-legia-warszawa-austria-wien@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20040930T184500Z
+DTEND:20040930T203000Z
+SUMMARY:Legia Warszawa 1-3 Austria Wien
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-legia-warszawa-austria-wien-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20060914
+DTEND;VALUE=DATE:20060915
+SUMMARY:LEGIA | Лига Европа | Първи кръг | 🏟️ | Aus
+ tria Wien
+DESCRIPTION:Начало: 17:30 (Europe/Madrid) · Лига Европа н
+ а УЕФА\nСтадион: Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-legia-warszawa-austria-wien@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20060914T153000Z
+DTEND:20060914T171500Z
+SUMMARY:Legia Warszawa 1-1 Austria Wien
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-austria-wien-legia-warszawa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20060928
+DTEND;VALUE=DATE:20060929
+SUMMARY:LEGIA | Лига Европа | Първи кръг | ✈️ | Aust
+ ria Wien
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Лига Европа н
+ а УЕФА\nСтадион: Ernst-Happel-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-austria-wien-legia-warszawa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20060928T184500Z
+DTEND:20060928T203000Z
+SUMMARY:Austria Wien 1-0 Legia Warszawa
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Ernst-Happel-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
 UID:pucharpolski-20100921-pogon-szczecin-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100921
 DTEND;VALUE=DATE:20100922
 SUMMARY:LEGIA | Купа на Полша | Кръг 2 | ✈️ | Pogoń Szc
@@ -1153,7 +1913,7 @@ DESCRIPTION:Купа на Полша
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20100921-pogon-szczecin-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100921
 DTEND;VALUE=DATE:20100922
 SUMMARY:Pogoń Szczecin 0-1 Legia Warszawa
@@ -1161,7 +1921,7 @@ DESCRIPTION:Купа на Полша
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110915-psv-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110915
 DTEND;VALUE=DATE:20110916
 SUMMARY:LEGIA | Лига Европа | К1 | ✈️ | PSV 🇳🇱
@@ -1170,7 +1930,7 @@ DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110915-psv-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110915T170000Z
 DTEND:20110915T184500Z
 SUMMARY:PSV 1-0 Legia Warszawa
@@ -1179,7 +1939,7 @@ LOCATION:Philips Stadion\, Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110929-legia-warszawa-hapoel-tel-aviv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110929
 DTEND;VALUE=DATE:20110930
 SUMMARY:LEGIA | Лига Европа | К2 | 🏟️ | Hapoel Tel Aviv 
@@ -1189,7 +1949,7 @@ DESCRIPTION:Начало: 21:05 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110929-legia-warszawa-hapoel-tel-aviv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110929T190500Z
 DTEND:20110929T205000Z
 SUMMARY:Legia Warszawa 3-2 Hapoel Tel Aviv
@@ -1198,7 +1958,7 @@ LOCATION:Pepsi Arena\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111020-rapid-bucuresti-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20111020
 DTEND;VALUE=DATE:20111021
 SUMMARY:LEGIA | Лига Европа | К3 | ✈️ | Rapid București
@@ -1207,7 +1967,7 @@ DESCRIPTION:Начало: 21:05 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111020-rapid-bucuresti-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20111020T190500Z
 DTEND:20111020T205000Z
 SUMMARY:Rapid București 0-1 Legia Warszawa
@@ -1216,7 +1976,7 @@ LOCATION:Arena Națională\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111103-legia-warszawa-rapid-bucuresti-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20111103
 DTEND;VALUE=DATE:20111104
 SUMMARY:LEGIA | Лига Европа | К4 | 🏟️ | Rapid București
@@ -1225,7 +1985,7 @@ DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111103-legia-warszawa-rapid-bucuresti@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20111103T180000Z
 DTEND:20111103T194500Z
 SUMMARY:Legia Warszawa 3-1 Rapid București
@@ -1234,7 +1994,7 @@ LOCATION:Pepsi Arena\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111130-legia-warszawa-psv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20111130
 DTEND;VALUE=DATE:20111201
 SUMMARY:LEGIA | Лига Европа | К5 | 🏟️ | PSV 🇳🇱
@@ -1243,7 +2003,7 @@ DESCRIPTION:Начало: 21:05 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111130-legia-warszawa-psv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20111130T200500Z
 DTEND:20111130T215000Z
 SUMMARY:Legia Warszawa 0-3 PSV
@@ -1252,7 +2012,7 @@ LOCATION:Pepsi Arena\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111215-hapoel-tel-aviv-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20111215
 DTEND;VALUE=DATE:20111216
 SUMMARY:LEGIA | Лига Европа | К6 | ✈️ | Hapoel Tel Aviv 🇮
@@ -1262,7 +2022,7 @@ DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111215-hapoel-tel-aviv-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20111215T180000Z
 DTEND:20111215T194500Z
 SUMMARY:Hapoel Tel Aviv 2-0 Legia Warszawa
@@ -1271,7 +2031,7 @@ LOCATION:Bloomfield Stadium\, Tel Aviv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120216-legia-warszawa-sporting-portugal-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120216
 DTEND;VALUE=DATE:20120217
 SUMMARY:LEGIA | Лига Европа | 1/16 финал | 🏟️ | Sportin
@@ -1281,7 +2041,7 @@ DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120216-legia-warszawa-sporting-portugal@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120216T180000Z
 DTEND:20120216T194500Z
 SUMMARY:Legia Warszawa 2-2 Sporting Portugal
@@ -1290,7 +2050,7 @@ LOCATION:Stadion Wojska Polskiego\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120223-sporting-portugal-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120223
 DTEND;VALUE=DATE:20120224
 SUMMARY:LEGIA | Лига Европа | 1/16 финал | ✈️ | Sporting
@@ -1300,7 +2060,7 @@ DESCRIPTION:Начало: 21:05 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120223-sporting-portugal-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120223T200500Z
 DTEND:20120223T215000Z
 SUMMARY:Sporting Portugal 1-0 Legia Warszawa
@@ -1309,7 +2069,7 @@ LOCATION:Estádio José Alvalade\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130919-s-s-lazio-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130919
 DTEND;VALUE=DATE:20130920
 SUMMARY:LEGIA | Лига Европа | К1 | ✈️ | S.S. Lazio
@@ -1318,7 +2078,7 @@ DESCRIPTION:Начало: 21:05 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130919-s-s-lazio-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130919T190500Z
 DTEND:20130919T205000Z
 SUMMARY:S.S. Lazio 1-0 Legia Warszawa
@@ -1327,7 +2087,7 @@ LOCATION:Stadio Olimpico\, Rome
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131003-legia-warszawa-apollon-limassol-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20131003
 DTEND;VALUE=DATE:20131004
 SUMMARY:LEGIA | Лига Европа | К2 | 🏟️ | Apollon Limassol
@@ -1336,7 +2096,7 @@ DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131003-legia-warszawa-apollon-limassol@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20131003T170000Z
 DTEND:20131003T184500Z
 SUMMARY:Legia Warszawa 0-1 Apollon Limassol
@@ -1345,7 +2105,7 @@ LOCATION:Pepsi Arena\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131024-trabzonspor-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20131024
 DTEND;VALUE=DATE:20131025
 SUMMARY:LEGIA | Лига Европа | К3 | ✈️ | Trabzonspor 🇹🇷
@@ -1354,7 +2114,7 @@ DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131024-trabzonspor-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20131024T170000Z
 DTEND:20131024T184500Z
 SUMMARY:Trabzonspor 2-0 Legia Warszawa
@@ -1363,7 +2123,7 @@ LOCATION:Hüseyin Avni Aker Stadium\, Trabzon
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131107-legia-warszawa-trabzonspor-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20131107
 DTEND;VALUE=DATE:20131108
 SUMMARY:LEGIA | Лига Европа | К4 | 🏟️ | Trabzonspor 🇹
@@ -1373,7 +2133,7 @@ DESCRIPTION:Начало: 21:05 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131107-legia-warszawa-trabzonspor@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20131107T200500Z
 DTEND:20131107T215000Z
 SUMMARY:Legia Warszawa 0-2 Trabzonspor
@@ -1382,7 +2142,7 @@ LOCATION:Pepsi Arena\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131128-legia-warszawa-s-s-lazio-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20131128
 DTEND;VALUE=DATE:20131129
 SUMMARY:LEGIA | Лига Европа | К5 | 🏟️ | S.S. Lazio
@@ -1391,7 +2151,7 @@ DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131128-legia-warszawa-s-s-lazio@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20131128T180000Z
 DTEND:20131128T194500Z
 SUMMARY:Legia Warszawa 0-2 S.S. Lazio
@@ -1400,7 +2160,7 @@ LOCATION:Pepsi Arena\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131212-apollon-limassol-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20131212
 DTEND;VALUE=DATE:20131213
 SUMMARY:LEGIA | Лига Европа | К6 | ✈️ | Apollon Limassol
@@ -1409,7 +2169,7 @@ DESCRIPTION:Начало: 21:05 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131212-apollon-limassol-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20131212T200500Z
 DTEND:20131212T215000Z
 SUMMARY:Apollon Limassol 0-2 Legia Warszawa
@@ -1418,7 +2178,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140918-legia-warszawa-lokeren-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140918
 DTEND;VALUE=DATE:20140919
 SUMMARY:LEGIA | Лига Европа | К1 | 🏟️ | Lokeren
@@ -1427,7 +2187,7 @@ DESCRIPTION:Начало: 21:05 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140918-legia-warszawa-lokeren@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140918T190500Z
 DTEND:20140918T205000Z
 SUMMARY:Legia Warszawa 1-0 Lokeren
@@ -1436,7 +2196,7 @@ LOCATION:Polish Army Stadium\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141002-trabzonspor-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20141002
 DTEND;VALUE=DATE:20141003
 SUMMARY:LEGIA | Лига Европа | К2 | ✈️ | Trabzonspor 🇹🇷
@@ -1445,7 +2205,7 @@ DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141002-trabzonspor-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20141002T170000Z
 DTEND:20141002T184500Z
 SUMMARY:Trabzonspor 0-1 Legia Warszawa
@@ -1454,7 +2214,7 @@ LOCATION:Hüseyin Avni Aker Stadium\, Trabzon
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141022-metalist-kharkiv-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20141022
 DTEND;VALUE=DATE:20141023
 SUMMARY:LEGIA | Лига Европа | К3 | ✈️ | Metalist Kharkiv
@@ -1463,7 +2223,7 @@ DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141022-metalist-kharkiv-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20141022T160000Z
 DTEND:20141022T174500Z
 SUMMARY:Metalist Kharkiv 0-1 Legia Warszawa
@@ -1472,7 +2232,7 @@ LOCATION:Valeriy Lobanovskyi Dynamo Stadium\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141106-legia-warszawa-metalist-kharkiv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20141106
 DTEND;VALUE=DATE:20141107
 SUMMARY:LEGIA | Лига Европа | К4 | 🏟️ | Metalist Kharkiv
@@ -1481,7 +2241,7 @@ DESCRIPTION:Начало: 21:05 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141106-legia-warszawa-metalist-kharkiv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20141106T200500Z
 DTEND:20141106T215000Z
 SUMMARY:Legia Warszawa 2-1 Metalist Kharkiv
@@ -1490,7 +2250,7 @@ LOCATION:Polish Army Stadium\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141127-lokeren-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20141127
 DTEND;VALUE=DATE:20141128
 SUMMARY:LEGIA | Лига Европа | К5 | ✈️ | Lokeren
@@ -1499,7 +2259,7 @@ DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141127-lokeren-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20141127T180000Z
 DTEND:20141127T194500Z
 SUMMARY:Lokeren 1-0 Legia Warszawa
@@ -1508,7 +2268,7 @@ LOCATION:Daknamstadion\, Lokeren
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141211-legia-warszawa-trabzonspor-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20141211
 DTEND;VALUE=DATE:20141212
 SUMMARY:LEGIA | Лига Европа | К6 | 🏟️ | Trabzonspor 🇹
@@ -1518,7 +2278,7 @@ DESCRIPTION:Начало: 21:05 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141211-legia-warszawa-trabzonspor@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20141211T200500Z
 DTEND:20141211T215000Z
 SUMMARY:Legia Warszawa 2-0 Trabzonspor
@@ -1527,7 +2287,7 @@ LOCATION:Polish Army Stadium\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150219-ajax-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150219
 DTEND;VALUE=DATE:20150220
 SUMMARY:LEGIA | Лига Европа | 1/16 финал | ✈️ | Ajax 
@@ -1537,7 +2297,7 @@ DESCRIPTION:Начало: 21:05 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150219-ajax-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150219T200500Z
 DTEND:20150219T215000Z
 SUMMARY:Ajax 1-0 Legia Warszawa
@@ -1546,7 +2306,7 @@ LOCATION:Amsterdam Arena\, Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150226-legia-warszawa-ajax-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150226
 DTEND;VALUE=DATE:20150227
 SUMMARY:LEGIA | Лига Европа | 1/16 финал | 🏟️ | Ajax 
@@ -1556,7 +2316,7 @@ DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150226-legia-warszawa-ajax@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150226T180000Z
 DTEND:20150226T194500Z
 SUMMARY:Legia Warszawa 0-3 Ajax
@@ -1565,7 +2325,7 @@ LOCATION:Polish Army Stadium\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150917-fc-midtjylland-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150917
 DTEND;VALUE=DATE:20150918
 SUMMARY:LEGIA | Лига Европа | К1 | ✈️ | FC Midtjylland 🇩
@@ -1575,7 +2335,7 @@ DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150917-fc-midtjylland-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150917T170000Z
 DTEND:20150917T184500Z
 SUMMARY:FC Midtjylland 1-0 Legia Warszawa
@@ -1584,7 +2344,7 @@ LOCATION:MCH Arena\, Herning
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151001-legia-warszawa-napoli-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20151001
 DTEND;VALUE=DATE:20151002
 SUMMARY:LEGIA | Лига Европа | К2 | 🏟️ | Napoli 🇮🇹
@@ -1593,7 +2353,7 @@ DESCRIPTION:Начало: 21:05 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151001-legia-warszawa-napoli@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20151001T190500Z
 DTEND:20151001T205000Z
 SUMMARY:Legia Warszawa 0-2 Napoli
@@ -1602,7 +2362,7 @@ LOCATION:Polish Army Stadium\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151022-legia-warszawa-club-brugge-kv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20151022
 DTEND;VALUE=DATE:20151023
 SUMMARY:LEGIA | Лига Европа | К3 | 🏟️ | Club Brugge KV 🇧
@@ -1612,7 +2372,7 @@ DESCRIPTION:Начало: 21:05 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151022-legia-warszawa-club-brugge-kv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20151022T190500Z
 DTEND:20151022T205000Z
 SUMMARY:Legia Warszawa 1-1 Club Brugge KV
@@ -1621,7 +2381,7 @@ LOCATION:Polish Army Stadium\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151105-club-brugge-kv-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20151105
 DTEND;VALUE=DATE:20151106
 SUMMARY:LEGIA | Лига Европа | К4 | ✈️ | Club Brugge KV 🇧
@@ -1631,7 +2391,7 @@ DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151105-club-brugge-kv-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20151105T180000Z
 DTEND:20151105T194500Z
 SUMMARY:Club Brugge KV 1-0 Legia Warszawa
@@ -1640,7 +2400,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151126-legia-warszawa-fc-midtjylland-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20151126
 DTEND;VALUE=DATE:20151127
 SUMMARY:LEGIA | Лига Европа | К5 | 🏟️ | FC Midtjylland 🇩
@@ -1650,7 +2410,7 @@ DESCRIPTION:Начало: 21:05 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151126-legia-warszawa-fc-midtjylland@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20151126T200500Z
 DTEND:20151126T215000Z
 SUMMARY:Legia Warszawa 1-0 FC Midtjylland
@@ -1659,7 +2419,7 @@ LOCATION:Polish Army Stadium\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151210-napoli-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20151210
 DTEND;VALUE=DATE:20151211
 SUMMARY:LEGIA | Лига Европа | К6 | ✈️ | Napoli 🇮🇹
@@ -1668,7 +2428,7 @@ DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151210-napoli-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20151210T180000Z
 DTEND:20151210T194500Z
 SUMMARY:Napoli 5-2 Legia Warszawa
@@ -1677,7 +2437,7 @@ LOCATION:Stadio San Paolo\, Naples
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20160914-legia-warszawa-borussia-dortmund-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160914
 DTEND;VALUE=DATE:20160915
 SUMMARY:LEGIA | Шампионска лига | К1 | 🏟️ | Borussia Do
@@ -1687,7 +2447,7 @@ DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Шампионска л
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20160914-legia-warszawa-borussia-dortmund@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20160914T184500Z
 DTEND:20160914T203000Z
 SUMMARY:Legia Warszawa 0-6 Borussia Dortmund
@@ -1695,7 +2455,7 @@ DESCRIPTION:Шампионска лига на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20160927-sporting-portugal-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160927
 DTEND;VALUE=DATE:20160928
 SUMMARY:LEGIA | Шампионска лига | К2 | ✈️ | Sporting Por
@@ -1705,7 +2465,7 @@ DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Шампионска л
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20160927-sporting-portugal-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20160927T184500Z
 DTEND:20160927T203000Z
 SUMMARY:Sporting Portugal 2-0 Legia Warszawa
@@ -1714,7 +2474,7 @@ LOCATION:Estádio José Alvalade\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20161018-real-madrid-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20161018
 DTEND;VALUE=DATE:20161019
 SUMMARY:LEGIA | Шампионска лига | К3 | ✈️ | Real Madrid 
@@ -1724,7 +2484,7 @@ DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Шампионска л
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20161018-real-madrid-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20161018T184500Z
 DTEND:20161018T203000Z
 SUMMARY:Real Madrid 5-1 Legia Warszawa
@@ -1733,7 +2493,7 @@ LOCATION:Santiago Bernabéu\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20161102-legia-warszawa-real-madrid-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20161102
 DTEND;VALUE=DATE:20161103
 SUMMARY:LEGIA | Шампионска лига | К4 | 🏟️ | Real Madrid
@@ -1743,7 +2503,7 @@ DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Шампионска л
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20161102-legia-warszawa-real-madrid@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20161102T194500Z
 DTEND:20161102T213000Z
 SUMMARY:Legia Warszawa 3-3 Real Madrid
@@ -1751,7 +2511,7 @@ DESCRIPTION:Шампионска лига на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20161122-borussia-dortmund-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20161122
 DTEND;VALUE=DATE:20161123
 SUMMARY:LEGIA | Шампионска лига | К5 | ✈️ | Borussia Dor
@@ -1761,7 +2521,7 @@ DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Шампионска л
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20161122-borussia-dortmund-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20161122T194500Z
 DTEND:20161122T213000Z
 SUMMARY:Borussia Dortmund 8-4 Legia Warszawa
@@ -1770,7 +2530,7 @@ LOCATION:Signal Iduna Park\, Dortmund
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20161207-legia-warszawa-sporting-portugal-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20161207
 DTEND;VALUE=DATE:20161208
 SUMMARY:LEGIA | Шампионска лига | К6 | 🏟️ | Sporting Po
@@ -1780,7 +2540,7 @@ DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Шампионска л
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20161207-legia-warszawa-sporting-portugal@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20161207T194500Z
 DTEND:20161207T213000Z
 SUMMARY:Legia Warszawa 1-0 Sporting Portugal
@@ -1788,7 +2548,7 @@ DESCRIPTION:Шампионска лига на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170216-legia-warszawa-ajax-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170216
 DTEND;VALUE=DATE:20170217
 SUMMARY:LEGIA | Лига Европа | 1/16 финал | 🏟️ | Ajax 
@@ -1798,7 +2558,7 @@ DESCRIPTION:Начало: 21:05 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170216-legia-warszawa-ajax@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170216T200500Z
 DTEND:20170216T215000Z
 SUMMARY:Legia Warszawa 0-0 Ajax
@@ -1807,7 +2567,7 @@ LOCATION:Polish Army Stadium\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170223-ajax-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170223
 DTEND;VALUE=DATE:20170224
 SUMMARY:LEGIA | Лига Европа | 1/16 финал | ✈️ | Ajax 
@@ -1817,7 +2577,7 @@ DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170223-ajax-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170223T180000Z
 DTEND:20170223T194500Z
 SUMMARY:Ajax 1-0 Legia Warszawa
@@ -1826,7 +2586,7 @@ LOCATION:Amsterdam Arena\, Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210915-spartak-moscow-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210915
 DTEND;VALUE=DATE:20210916
 SUMMARY:LEGIA | Лига Европа | К1 | ✈️ | Spartak Moscow
@@ -1835,7 +2595,7 @@ DESCRIPTION:Начало: 16:30 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210915-spartak-moscow-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210915T143000Z
 DTEND:20210915T161500Z
 SUMMARY:Spartak Moscow 0-1 Legia Warszawa
@@ -1843,7 +2603,7 @@ DESCRIPTION:Лига Европа на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210930-legia-warszawa-leicester-city-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210930
 DTEND;VALUE=DATE:20211001
 SUMMARY:LEGIA | Лига Европа | К3 | 🏟️ | Leicester City
@@ -1852,7 +2612,7 @@ DESCRIPTION:Начало: 18:45 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210930-legia-warszawa-leicester-city@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210930T164500Z
 DTEND:20210930T183000Z
 SUMMARY:Legia Warszawa 1-0 Leicester City
@@ -1860,7 +2620,7 @@ DESCRIPTION:Лига Европа на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211021-napoli-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211021
 DTEND;VALUE=DATE:20211022
 SUMMARY:LEGIA | Лига Европа | К5 | ✈️ | Napoli 🇮🇹
@@ -1869,7 +2629,7 @@ DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211021-napoli-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211021T190000Z
 DTEND:20211021T204500Z
 SUMMARY:Napoli 3-0 Legia Warszawa
@@ -1877,7 +2637,7 @@ DESCRIPTION:Лига Европа на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211104-legia-warszawa-napoli-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211104
 DTEND;VALUE=DATE:20211105
 SUMMARY:LEGIA | Лига Европа | К4 | 🏟️ | Napoli 🇮🇹
@@ -1886,7 +2646,7 @@ DESCRIPTION:Начало: 18:45 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211104-legia-warszawa-napoli@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211104T174500Z
 DTEND:20211104T193000Z
 SUMMARY:Legia Warszawa 1-4 Napoli
@@ -1894,7 +2654,7 @@ DESCRIPTION:Лига Европа на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211125-leicester-city-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211125
 DTEND;VALUE=DATE:20211126
 SUMMARY:LEGIA | Лига Европа | К6 | ✈️ | Leicester City
@@ -1903,7 +2663,7 @@ DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211125-leicester-city-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211125T200000Z
 DTEND:20211125T214500Z
 SUMMARY:Leicester City 3-1 Legia Warszawa
@@ -1911,7 +2671,7 @@ DESCRIPTION:Лига Европа на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211209-legia-warszawa-spartak-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211209
 DTEND;VALUE=DATE:20211210
 SUMMARY:LEGIA | Лига Европа | К2 | 🏟️ | Spartak Moscow
@@ -1920,7 +2680,7 @@ DESCRIPTION:Начало: 18:45 (Europe/Madrid) · Лига Европа н
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211209-legia-warszawa-spartak-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211209T174500Z
 DTEND:20211209T193000Z
 SUMMARY:Legia Warszawa 0-1 Spartak Moscow
@@ -1928,7 +2688,7 @@ DESCRIPTION:Лига Европа на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230921-legia-warszawa-aston-villa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230921
 DTEND;VALUE=DATE:20230922
 SUMMARY:LEGIA | Лига на конференциите | К1 | 🏟️ | 
@@ -1938,7 +2698,7 @@ DESCRIPTION:Начало: 18:45 (Europe/Madrid) · Лига на конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230921-legia-warszawa-aston-villa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230921T164500Z
 DTEND:20230921T183000Z
 SUMMARY:Legia Warszawa 3-2 Aston Villa
@@ -1946,7 +2706,7 @@ DESCRIPTION:Лига на конференциите на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231005-az-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231005
 DTEND;VALUE=DATE:20231006
 SUMMARY:LEGIA | Лига на конференциите | К2 | ✈️ | A
@@ -1956,7 +2716,7 @@ DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига на конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231005-az-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231005T190000Z
 DTEND:20231005T204500Z
 SUMMARY:AZ 1-0 Legia Warszawa
@@ -1964,7 +2724,7 @@ DESCRIPTION:Лига на конференциите на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231026-zrinjski-mostar-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231026
 DTEND;VALUE=DATE:20231027
 SUMMARY:LEGIA | Лига на конференциите | К3 | ✈️ | Z
@@ -1974,7 +2734,7 @@ DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига на конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231026-zrinjski-mostar-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231026T190000Z
 DTEND:20231026T204500Z
 SUMMARY:Zrinjski Mostar 1-2 Legia Warszawa
@@ -1982,7 +2742,7 @@ DESCRIPTION:Лига на конференциите на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231109-legia-warszawa-zrinjski-mostar-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231109
 DTEND;VALUE=DATE:20231110
 SUMMARY:LEGIA | Лига на конференциите | К4 | 🏟️ | 
@@ -1992,7 +2752,7 @@ DESCRIPTION:Начало: 18:45 (Europe/Madrid) · Лига на конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231109-legia-warszawa-zrinjski-mostar@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231109T174500Z
 DTEND:20231109T193000Z
 SUMMARY:Legia Warszawa 2-0 Zrinjski Mostar
@@ -2000,7 +2760,7 @@ DESCRIPTION:Лига на конференциите на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231130-aston-villa-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231130
 DTEND;VALUE=DATE:20231201
 SUMMARY:LEGIA | Лига на конференциите | К5 | ✈️ | A
@@ -2010,7 +2770,7 @@ DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига на конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231130-aston-villa-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231130T200000Z
 DTEND:20231130T214500Z
 SUMMARY:Aston Villa 2-1 Legia Warszawa
@@ -2018,7 +2778,7 @@ DESCRIPTION:Лига на конференциите на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231214-legia-warszawa-az-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231214
 DTEND;VALUE=DATE:20231215
 SUMMARY:LEGIA | Лига на конференциите | К6 | 🏟️ | 
@@ -2028,7 +2788,7 @@ DESCRIPTION:Начало: 18:45 (Europe/Madrid) · Лига на конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231214-legia-warszawa-az@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231214T174500Z
 DTEND:20231214T193000Z
 SUMMARY:Legia Warszawa 2-0 AZ
@@ -2036,7 +2796,7 @@ DESCRIPTION:Лига на конференциите на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20240215-molde-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240215
 DTEND;VALUE=DATE:20240216
 SUMMARY:LEGIA | Лига на конференциите | Плейофи |
@@ -2046,7 +2806,7 @@ DESCRIPTION:Начало: 18:45 (Europe/Madrid) · Лига на конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20240215-molde-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240215T174500Z
 DTEND:20240215T193000Z
 SUMMARY:Molde 3-2 Legia Warszawa
@@ -2054,7 +2814,7 @@ DESCRIPTION:Лига на конференциите на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20240222-legia-warszawa-molde-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240222
 DTEND;VALUE=DATE:20240223
 SUMMARY:LEGIA | Лига на конференциите | Плейофи |
@@ -2064,7 +2824,7 @@ DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига на конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20240222-legia-warszawa-molde@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240222T200000Z
 DTEND:20240222T214500Z
 SUMMARY:Legia Warszawa 0-3 Molde
@@ -2072,7 +2832,7 @@ DESCRIPTION:Лига на конференциите на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241003-legia-warszawa-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241003
 DTEND;VALUE=DATE:20241004
 SUMMARY:LEGIA | Лига на конференциите | К1 | 🏟️ | 
@@ -2082,7 +2842,7 @@ DESCRIPTION:Начало: 18:45 (Europe/Madrid) · Лига на конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241003-legia-warszawa-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241003T164500Z
 DTEND:20241003T183000Z
 SUMMARY:Legia Warszawa 1-0 Real Betis
@@ -2090,7 +2850,7 @@ DESCRIPTION:Лига на конференциите на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241024-tsc-backa-topola-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241024
 DTEND;VALUE=DATE:20241025
 SUMMARY:LEGIA | Лига на конференциите | К2 | ✈️ | T
@@ -2100,7 +2860,7 @@ DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига на конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241024-tsc-backa-topola-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241024T190000Z
 DTEND:20241024T204500Z
 SUMMARY:TSC Bačka Topola 0-3 Legia Warszawa
@@ -2108,7 +2868,7 @@ DESCRIPTION:Лига на конференциите на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241107-legia-warszawa-dinamo-minsk-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241107
 DTEND;VALUE=DATE:20241108
 SUMMARY:LEGIA | Лига на конференциите | К3 | 🏟️ | 
@@ -2118,7 +2878,7 @@ DESCRIPTION:Начало: 18:45 (Europe/Madrid) · Лига на конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241107-legia-warszawa-dinamo-minsk@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241107T174500Z
 DTEND:20241107T193000Z
 SUMMARY:Legia Warszawa 4-0 Dinamo Minsk
@@ -2126,7 +2886,7 @@ DESCRIPTION:Лига на конференциите на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241128-omonia-nicosia-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241128
 DTEND;VALUE=DATE:20241129
 SUMMARY:LEGIA | Лига на конференциите | К4 | ✈️ | O
@@ -2136,7 +2896,7 @@ DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига на конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241128-omonia-nicosia-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241128T200000Z
 DTEND:20241128T214500Z
 SUMMARY:Omonia Nicosia 0-3 Legia Warszawa
@@ -2144,7 +2904,7 @@ DESCRIPTION:Лига на конференциите на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241212-legia-warszawa-fc-lugano-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241212
 DTEND;VALUE=DATE:20241213
 SUMMARY:LEGIA | Лига на конференциите | К5 | 🏟️ | 
@@ -2154,7 +2914,7 @@ DESCRIPTION:Начало: 18:45 (Europe/Madrid) · Лига на конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241212-legia-warszawa-fc-lugano@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241212T174500Z
 DTEND:20241212T193000Z
 SUMMARY:Legia Warszawa 1-2 FC Lugano
@@ -2162,7 +2922,7 @@ DESCRIPTION:Лига на конференциите на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241219-djurgarden-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241219
 DTEND;VALUE=DATE:20241220
 SUMMARY:LEGIA | Лига на конференциите | К6 | ✈️ | D
@@ -2172,7 +2932,7 @@ DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига на конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241219-djurgarden-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241219T200000Z
 DTEND:20241219T214500Z
 SUMMARY:Djurgården 3-1 Legia Warszawa
@@ -2180,7 +2940,7 @@ DESCRIPTION:Лига на конференциите на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250306-molde-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250306
 DTEND;VALUE=DATE:20250307
 SUMMARY:LEGIA | Лига на конференциите | Осминафи
@@ -2190,7 +2950,7 @@ DESCRIPTION:Начало: 18:45 (Europe/Madrid) · Лига на конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250306-molde-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250306T174500Z
 DTEND:20250306T193000Z
 SUMMARY:Molde 3-2 Legia Warszawa
@@ -2198,7 +2958,7 @@ DESCRIPTION:Лига на конференциите на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250313-legia-warszawa-molde-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250313
 DTEND;VALUE=DATE:20250314
 SUMMARY:LEGIA | Лига на конференциите | Осминафи
@@ -2208,7 +2968,7 @@ DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига на конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250313-legia-warszawa-molde@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250313T200000Z
 DTEND:20250313T214500Z
 SUMMARY:Legia Warszawa 2-0 Molde
@@ -2216,7 +2976,7 @@ DESCRIPTION:Лига на конференциите на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250410-legia-warszawa-chelsea-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250410
 DTEND;VALUE=DATE:20250411
 SUMMARY:LEGIA | Лига на конференциите | Четвъртф
@@ -2226,7 +2986,7 @@ DESCRIPTION:Начало: 18:45 (Europe/Madrid) · Лига на конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250410-legia-warszawa-chelsea@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250410T164500Z
 DTEND:20250410T183000Z
 SUMMARY:Legia Warszawa 0-3 Chelsea
@@ -2234,7 +2994,7 @@ DESCRIPTION:Лига на конференциите на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250417-chelsea-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250417
 DTEND;VALUE=DATE:20250418
 SUMMARY:LEGIA | Лига на конференциите | Четвъртф
@@ -2244,7 +3004,7 @@ DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига на конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250417-chelsea-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250417T190000Z
 DTEND:20250417T204500Z
 SUMMARY:Chelsea 1-2 Legia Warszawa
@@ -2252,7 +3012,7 @@ DESCRIPTION:Лига на конференциите на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251002-legia-warszawa-samsunspor-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251002
 DTEND;VALUE=DATE:20251003
 SUMMARY:LEGIA | Лига на конференциите | К1 | 🏟️ | 
@@ -2263,7 +3023,7 @@ DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига на конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251002-legia-warszawa-samsunspor@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20251002T190000Z
 DTEND:20251002T204500Z
 SUMMARY:Legia Warszawa 0-1 Samsunspor
@@ -2272,7 +3032,7 @@ LOCATION:Polish Army Stadium\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251023-shakhtar-donetsk-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251023
 DTEND;VALUE=DATE:20251024
 SUMMARY:LEGIA | Лига на конференциите | К2 | ✈️ | S
@@ -2283,7 +3043,7 @@ DESCRIPTION:Начало: 18:45 (Europe/Madrid) · Лига на конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251023-shakhtar-donetsk-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20251023T164500Z
 DTEND:20251023T183000Z
 SUMMARY:Shakhtar Donetsk 1-2 Legia Warszawa
@@ -2292,7 +3052,7 @@ LOCATION:Henryk Reyman Municipal Stadium\, Kraków\, Poland
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251106-celje-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251106
 DTEND;VALUE=DATE:20251107
 SUMMARY:LEGIA | Лига на конференциите | К3 | ✈️ | C
@@ -2302,7 +3062,7 @@ DESCRIPTION:Начало: 18:45 (Europe/Madrid) · Лига на конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251106-celje-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20251106T174500Z
 DTEND:20251106T193000Z
 SUMMARY:Celje 2-1 Legia Warszawa
@@ -2311,7 +3071,7 @@ LOCATION:Stadion Z'dežele\, Celje
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251127-legia-warszawa-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251127
 DTEND;VALUE=DATE:20251128
 SUMMARY:LEGIA | Лига на конференциите | К4 | 🏟️ | 
@@ -2322,7 +3082,7 @@ DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига на конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251127-legia-warszawa-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20251127T200000Z
 DTEND:20251127T214500Z
 SUMMARY:Legia Warszawa 0-1 Sparta Praag
@@ -2331,7 +3091,7 @@ LOCATION:Polish Army Stadium\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251211-fc-noah-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251211
 DTEND;VALUE=DATE:20251212
 SUMMARY:LEGIA | Лига на конференциите | К5 | ✈️ | F
@@ -2342,7 +3102,7 @@ DESCRIPTION:Начало: 15:45 (Europe/Madrid) · Лига на конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251211-fc-noah-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20251211T144500Z
 DTEND:20251211T163000Z
 SUMMARY:FC Noah 2-1 Legia Warszawa
@@ -2351,7 +3111,7 @@ LOCATION:Vazgen Sargsyan Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251218-legia-warszawa-lincoln-red-imps-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251218
 DTEND;VALUE=DATE:20251219
 SUMMARY:LEGIA | Лига на конференциите | К6 | 🏟️ | 
@@ -2362,7 +3122,7 @@ DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Лига на конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251218-legia-warszawa-lincoln-red-imps@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20251218T200000Z
 DTEND:20251218T214500Z
 SUMMARY:Legia Warszawa 4-1 Lincoln Red Imps

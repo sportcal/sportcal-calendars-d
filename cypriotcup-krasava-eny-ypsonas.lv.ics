@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:cypriotcup-20261014-spartakos-kitiou-krasava-eny-ypsonas-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:KRASAVA | Kipras kauss | Pirmā kārta | ✈️ | Spartakos Kitiou 
@@ -17,7 +17,7 @@ DESCRIPTION:Kipras kauss\nStadions: Kiti Community Stadium\, Kiti
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20261014-spartakos-kitiou-krasava-eny-ypsonas@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:Spartakos Kitiou 0-2 Krasava ENY Ypsonas
@@ -26,21 +26,20 @@ LOCATION:Kiti Community Stadium\, Kiti
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20261216-krasava-eny-ypsonas-asil-lysi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:KRASAVA | Kipras kauss | Otrā kārta | 🏟️ | ASIL Lysi 🇨
  🇾
-DESCRIPTION:Laiks gaida apstiprinājumu · Kipras kauss
+DESCRIPTION:Kipras kauss\nStadions: Stelios Chari Stadium\, Ypsonas
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20261216-krasava-eny-ypsonas-asil-lysi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Krasava ENY Ypsonas - ASIL Lysi · TBD
-DESCRIPTION:Gaida apstiprinājumu: sākuma laiks vēl nav oficiāls. · Kip
- ras kauss
+SUMMARY:Krasava ENY Ypsonas 4-1 ASIL Lysi
+DESCRIPTION:Kipras kauss
 LOCATION:Stelios Chari Stadium\, Ypsonas
 END:VEVENT
 END:VCALENDAR

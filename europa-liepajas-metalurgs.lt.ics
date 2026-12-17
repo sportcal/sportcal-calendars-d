@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Liepājas Metalurgs · Europos lyga
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20040916-schalke-04-liepajas-metalurgs-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20040916
+DTEND;VALUE=DATE:20040917
+SUMMARY:LIEPĀJAS METALURGS | Europos lyga | Pirmasis etapas | ✈️ | Sch
+ alke 04
+DESCRIPTION:Rungtynių pradžia: 18:15 (Europe/Madrid) · UEFA Europos lyga
+ \nStadionas: Arena AufSchalke\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040916-schalke-04-liepajas-metalurgs@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20040916T161500Z
+DTEND:20040916T180000Z
+SUMMARY:Schalke 04 5-1 Liepājas Metalurgs
+DESCRIPTION:UEFA Europos lyga
+LOCATION:Arena AufSchalke\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-liepajas-metalurgs-schalke-04-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20040930
+DTEND;VALUE=DATE:20041001
+SUMMARY:LIEPĀJAS METALURGS | Europos lyga | Pirmasis etapas | 🏟️ | Sc
+ halke 04
+DESCRIPTION:Rungtynių pradžia: 16:00 (Europe/Madrid) · UEFA Europos lyga
+ \nStadionas: Daugava Stadium\, Liepāja
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-liepajas-metalurgs-schalke-04@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20040930T140000Z
+DTEND:20040930T154500Z
+SUMMARY:Liepājas Metalurgs 0-4 Schalke 04
+DESCRIPTION:UEFA Europos lyga
+LOCATION:Daugava Stadium\, Liepāja
+END:VEVENT
+END:VCALENDAR

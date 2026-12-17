@@ -3,231 +3,226 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Levante Women · UWCL
+X-WR-CALNAME:Levante · UWCL
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:uwcl-20011003-1-ffc-frankfurt-levante-women-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20011003
 DTEND;VALUE=DATE:20011004
-SUMMARY:LEVANTE WOMEN | UWCL | Teine kvalifikatsiooniring | ✈️ | 1. FFC
-  Frankfurt
+SUMMARY:LEVANTE | UWCL | Teine kvalifikatsiooniring | ✈️ | 1. FFC Frank
+ furt
 DESCRIPTION:UEFA naiste Meistrite liiga\nStaadion: Stadion am Brentanobad\,
   Frankfurt
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20011003-1-ffc-frankfurt-levante-women@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20011003
 DTEND;VALUE=DATE:20011004
-SUMMARY:1. FFC Frankfurt 1-0 Levante Women
+SUMMARY:1. FFC Frankfurt 1-0 Levante
 DESCRIPTION:UEFA naiste Meistrite liiga
 LOCATION:Stadion am Brentanobad\, Frankfurt
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20011005-levante-women-csc-yerevan-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20011005
 DTEND;VALUE=DATE:20011006
-SUMMARY:LEVANTE WOMEN | UWCL | Teine kvalifikatsiooniring | 🏟️ | CSC Y
- erevan
+SUMMARY:LEVANTE | UWCL | Teine kvalifikatsiooniring | 🏟️ | CSC Yerevan
 DESCRIPTION:UEFA naiste Meistrite liiga\nStaadion: Stadion am Brentanobad\,
   Frankfurt
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20011005-levante-women-csc-yerevan@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20011005
 DTEND;VALUE=DATE:20011006
-SUMMARY:Levante Women 17-0 CSC Yerevan
+SUMMARY:Levante 17-0 CSC Yerevan
 DESCRIPTION:UEFA naiste Meistrite liiga
 LOCATION:Stadion am Brentanobad\, Frankfurt
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20011007-levante-women-codru-chisinau-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20011007
 DTEND;VALUE=DATE:20011008
-SUMMARY:LEVANTE WOMEN | UWCL | Teine kvalifikatsiooniring | 🏟️ | Codru
-  Chișinău
+SUMMARY:LEVANTE | UWCL | Teine kvalifikatsiooniring | 🏟️ | Codru Chiș
+ inău
 DESCRIPTION:UEFA naiste Meistrite liiga\nStaadion: Stadion am Brentanobad\,
   Frankfurt
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20011007-levante-women-codru-chisinau@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20011007
 DTEND;VALUE=DATE:20011008
-SUMMARY:Levante Women 3-1 Codru Chișinău
+SUMMARY:Levante 3-1 Codru Chișinău
 DESCRIPTION:UEFA naiste Meistrite liiga
 LOCATION:Stadion am Brentanobad\, Frankfurt
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20020925-eendracht-aalst-levante-women-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20020925
 DTEND;VALUE=DATE:20020926
-SUMMARY:LEVANTE WOMEN | UWCL | Teine kvalifikatsiooniring | ✈️ | Eendra
- cht Aalst
+SUMMARY:LEVANTE | UWCL | Teine kvalifikatsiooniring | ✈️ | Eendracht Aa
+ lst
 DESCRIPTION:UEFA naiste Meistrite liiga\nStaadion: Clarence Park\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20020925-eendracht-aalst-levante-women@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20020925
 DTEND;VALUE=DATE:20020926
-SUMMARY:Eendracht Aalst 0-8 Levante Women
+SUMMARY:Eendracht Aalst 0-8 Levante
 DESCRIPTION:UEFA naiste Meistrite liiga
 LOCATION:Clarence Park\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20020927-arsenal-women-levante-women-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20020927
 DTEND;VALUE=DATE:20020928
-SUMMARY:LEVANTE WOMEN | UWCL | Teine kvalifikatsiooniring | ✈️ | Arsena
- l 🇬🇧
+SUMMARY:LEVANTE | UWCL | Teine kvalifikatsiooniring | ✈️ | Arsenal 🇬
+ 🇧
 DESCRIPTION:UEFA naiste Meistrite liiga\nStaadion: Woodside Park\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20020927-arsenal-women-levante-women@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20020927
 DTEND;VALUE=DATE:20020928
-SUMMARY:Arsenal 2-1 Levante Women
+SUMMARY:Arsenal 2-1 Levante
 DESCRIPTION:UEFA naiste Meistrite liiga
 LOCATION:Woodside Park\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20020929-levante-women-gomrukcu-baku-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20020929
 DTEND;VALUE=DATE:20020930
-SUMMARY:LEVANTE WOMEN | UWCL | Teine kvalifikatsiooniring | 🏟️ | Gömr
- ükçü Baku
+SUMMARY:LEVANTE | UWCL | Teine kvalifikatsiooniring | 🏟️ | Gömrükç
+ ü Baku
 DESCRIPTION:UEFA naiste Meistrite liiga\nStaadion: Wodson Park\, Ware
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20020929-levante-women-gomrukcu-baku@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20020929
 DTEND;VALUE=DATE:20020930
-SUMMARY:Levante Women 2-1 Gömrükçü Baku
+SUMMARY:Levante 2-1 Gömrükçü Baku
 DESCRIPTION:UEFA naiste Meistrite liiga
 LOCATION:Wodson Park\, Ware
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20080904-levante-women-skiponjat-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20080904
 DTEND;VALUE=DATE:20080905
-SUMMARY:LEVANTE WOMEN | UWCL | Esimene kvalifikatsiooniring | 🏟️ | Ski
- ponjat
+SUMMARY:LEVANTE | UWCL | Esimene kvalifikatsiooniring | 🏟️ | Skiponjat
 DESCRIPTION:Mängu algus: 17:30 (Europe/Madrid) · UEFA naiste Meistrite li
  iga\nStaadion: Stadion Kukuš\, Strumica
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20080904-levante-women-skiponjat@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART:20080904T153000Z
 DTEND:20080904T171500Z
-SUMMARY:Levante Women 9-0 Skiponjat
+SUMMARY:Levante 9-0 Skiponjat
 DESCRIPTION:UEFA naiste Meistrite liiga
 LOCATION:Stadion Kukuš\, Strumica
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20080906-tienen-levante-women-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20080906
 DTEND;VALUE=DATE:20080907
-SUMMARY:LEVANTE WOMEN | UWCL | Esimene kvalifikatsiooniring | ✈️ | Tien
- en
+SUMMARY:LEVANTE | UWCL | Esimene kvalifikatsiooniring | ✈️ | Tienen
 DESCRIPTION:Mängu algus: 17:30 (Europe/Madrid) · UEFA naiste Meistrite li
  iga\nStaadion: Stadion Kukuš\, Strumica
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20080906-tienen-levante-women@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART:20080906T153000Z
 DTEND:20080906T171500Z
-SUMMARY:Tienen 2-9 Levante Women
+SUMMARY:Tienen 2-9 Levante
 DESCRIPTION:UEFA naiste Meistrite liiga
 LOCATION:Stadion Kukuš\, Strumica
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20080909-levante-women-sparta-prague-women-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20080909
 DTEND;VALUE=DATE:20080910
-SUMMARY:LEVANTE WOMEN | UWCL | Esimene kvalifikatsiooniring | 🏟️ | Spa
- rta Praha
+SUMMARY:LEVANTE | UWCL | Esimene kvalifikatsiooniring | 🏟️ | Sparta Pr
+ aha
 DESCRIPTION:Mängu algus: 17:30 (Europe/Madrid) · UEFA naiste Meistrite li
  iga\nStaadion: Stadion Blagoj Istatov\, Strumica
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20080909-levante-women-sparta-prague-women@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART:20080909T153000Z
 DTEND:20080909T171500Z
-SUMMARY:Levante Women 0-0 Sparta Praha
+SUMMARY:Levante 0-0 Sparta Praha
 DESCRIPTION:UEFA naiste Meistrite liiga
 LOCATION:Stadion Blagoj Istatov\, Strumica
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20081009-br-ndby-levante-women-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20081009
 DTEND;VALUE=DATE:20081010
-SUMMARY:LEVANTE WOMEN | UWCL | Teine kvalifikatsiooniring | ✈️ | Brønd
- by
+SUMMARY:LEVANTE | UWCL | Teine kvalifikatsiooniring | ✈️ | Brøndby
 DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · UEFA naiste Meistrite li
  iga\nStaadion: MCS Rukh\, Ivano-Frankivsk
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20081009-br-ndby-levante-women@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART:20081009T130000Z
 DTEND:20081009T144500Z
-SUMMARY:Brøndby 1-0 Levante Women
+SUMMARY:Brøndby 1-0 Levante
 DESCRIPTION:UEFA naiste Meistrite liiga
 LOCATION:MCS Rukh\, Ivano-Frankivsk
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20081012-levante-women-fcr-2001-duisburg-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20081012
 DTEND;VALUE=DATE:20081013
-SUMMARY:LEVANTE WOMEN | UWCL | Teine kvalifikatsiooniring | 🏟️ | FCR 2
- 001 Duisburg
+SUMMARY:LEVANTE | UWCL | Teine kvalifikatsiooniring | 🏟️ | FCR 2001 Du
+ isburg
 DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · UEFA naiste Meistrite li
  iga\nStaadion: MCS Rukh\, Ivano-Frankivsk
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20081012-levante-women-fcr-2001-duisburg@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART:20081012T130000Z
 DTEND:20081012T144500Z
-SUMMARY:Levante Women 0-5 FCR 2001 Duisburg
+SUMMARY:Levante 0-5 FCR 2001 Duisburg
 DESCRIPTION:UEFA naiste Meistrite liiga
 LOCATION:MCS Rukh\, Ivano-Frankivsk
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20081014-naftokhimik-levante-women-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20081014
 DTEND;VALUE=DATE:20081015
-SUMMARY:LEVANTE WOMEN | UWCL | Teine kvalifikatsiooniring | ✈️ | Naftok
- himik
+SUMMARY:LEVANTE | UWCL | Teine kvalifikatsiooniring | ✈️ | Naftokhimik
 DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · UEFA naiste Meistrite li
  iga\nStaadion: Khimik Stadium\, Kalush
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20081014-naftokhimik-levante-women@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART:20081014T130000Z
 DTEND:20081014T144500Z
-SUMMARY:Naftokhimik 1-4 Levante Women
+SUMMARY:Naftokhimik 1-4 Levante
 DESCRIPTION:UEFA naiste Meistrite liiga
 LOCATION:Khimik Stadium\, Kalush
 END:VEVENT

@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Benfica · Interkontinentálny pohár
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:intercontinental-19610904-benfica-penarol-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19610904
+DTEND;VALUE=DATE:19610905
+SUMMARY:BENFICA | Interkontinentálny pohár | Finále - Prvý zápas | 
+ 🏟️ | Peñarol
+DESCRIPTION:Interkontinentálny pohár FIFA\nŠtadión: Estádio da Luz\, L
+ isbon
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-19610904-benfica-penarol@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19610904
+DTEND;VALUE=DATE:19610905
+SUMMARY:Benfica 1-0 Peñarol
+DESCRIPTION:Interkontinentálny pohár FIFA
+LOCATION:Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-19610917-penarol-benfica-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19610917
+DTEND;VALUE=DATE:19610918
+SUMMARY:BENFICA | Interkontinentálny pohár | Finále - Odveta | ✈️ | 
+ Peñarol
+DESCRIPTION:Interkontinentálny pohár FIFA\nŠtadión: Estadio Centenario\
+ , Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-19610917-penarol-benfica@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19610917
+DTEND;VALUE=DATE:19610918
+SUMMARY:Peñarol 5-0 Benfica
+DESCRIPTION:Interkontinentálny pohár FIFA
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-19610919-penarol-benfica-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19610919
+DTEND;VALUE=DATE:19610920
+SUMMARY:BENFICA | Interkontinentálny pohár | Finále - Play-off | ✈️ 
+ | Peñarol
+DESCRIPTION:Interkontinentálny pohár FIFA\nŠtadión: Estadio Centenario\
+ , Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-19610919-penarol-benfica@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19610919
+DTEND;VALUE=DATE:19610920
+SUMMARY:Peñarol 2-1 Benfica
+DESCRIPTION:Interkontinentálny pohár FIFA
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-19620919-santos-benfica-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19620919
+DTEND;VALUE=DATE:19620920
+SUMMARY:BENFICA | Interkontinentálny pohár | Finále - Prvý zápas | ✈
+ ️ | Santos
+DESCRIPTION:Interkontinentálny pohár FIFA\nŠtadión: Maracanã Stadium\,
+  Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-19620919-santos-benfica@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19620919
+DTEND;VALUE=DATE:19620920
+SUMMARY:Santos 3-2 Benfica
+DESCRIPTION:Interkontinentálny pohár FIFA
+LOCATION:Maracanã Stadium\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-19621011-benfica-santos-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19621011
+DTEND;VALUE=DATE:19621012
+SUMMARY:BENFICA | Interkontinentálny pohár | Finále - Odveta | 🏟️ |
+  Santos
+DESCRIPTION:Interkontinentálny pohár FIFA\nŠtadión: Estádio da Luz\, L
+ isbon
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-19621011-benfica-santos@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19621011
+DTEND;VALUE=DATE:19621012
+SUMMARY:Benfica 2-5 Santos
+DESCRIPTION:Interkontinentálny pohár FIFA
+LOCATION:Estádio da Luz\, Lisbon
+END:VEVENT
+END:VCALENDAR

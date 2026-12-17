@@ -1,0 +1,475 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Adanaspor · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Europa League\, Turkish Cup.
+X-SPORTCAL-COMBINED:europa,turkishcup
+BEGIN:VEVENT
+UID:europa-19760915-austria-salzburg-adanaspor-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19760915
+DTEND;VALUE=DATE:19760916
+SUMMARY:ADANASPOR | Evrópudeildin | Fyrsta umferð | ✈️ | Austria Salz
+ burg
+DESCRIPTION:Evrópudeild UEFA\nLeikvangur: Stadion Lehen\, Salzburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760915-austria-salzburg-adanaspor@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19760915
+DTEND;VALUE=DATE:19760916
+SUMMARY:Austria Salzburg 5-0 Adanaspor
+DESCRIPTION:Evrópudeild UEFA
+LOCATION:Stadion Lehen\, Salzburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760929-adanaspor-austria-salzburg-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19760929
+DTEND;VALUE=DATE:19760930
+SUMMARY:ADANASPOR | Evrópudeildin | Fyrsta umferð | 🏟️ | Austria Sal
+ zburg
+DESCRIPTION:Evrópudeild UEFA\nLeikvangur: Adana 5 Ocak Stadium\, Adana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760929-adanaspor-austria-salzburg@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19760929
+DTEND;VALUE=DATE:19760930
+SUMMARY:Adanaspor 2-0 Austria Salzburg
+DESCRIPTION:Evrópudeild UEFA
+LOCATION:Adana 5 Ocak Stadium\, Adana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780914-budapest-honved-adanaspor-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19780914
+DTEND;VALUE=DATE:19780915
+SUMMARY:ADANASPOR | Evrópudeildin | Fyrsta umferð | ✈️ | Budapest Hon
+ véd
+DESCRIPTION:Evrópudeild UEFA\nLeikvangur: Bozsik József Stadion\, Budapes
+ t
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780914-budapest-honved-adanaspor@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19780914
+DTEND;VALUE=DATE:19780915
+SUMMARY:Budapest Honvéd 6-0 Adanaspor
+DESCRIPTION:Evrópudeild UEFA
+LOCATION:Bozsik József Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780927-adanaspor-budapest-honved-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:ADANASPOR | Evrópudeildin | Fyrsta umferð | 🏟️ | Budapest Ho
+ nvéd
+DESCRIPTION:Evrópudeild UEFA\nLeikvangur: Adana 5 Ocak Stadium\, Adana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780927-adanaspor-budapest-honved@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:Adanaspor 2-2 Budapest Honvéd
+DESCRIPTION:Evrópudeild UEFA
+LOCATION:Adana 5 Ocak Stadium\, Adana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810916-adanaspor-inter-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19810916
+DTEND;VALUE=DATE:19810917
+SUMMARY:ADANASPOR | Evrópudeildin | Fyrsta umferð | 🏟️ | Inter 🇮
+ 🇹
+DESCRIPTION:Upphaf leiks: 19:30 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
+ angur: 5 Ocak Stadium\, Adana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810916-adanaspor-inter@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19810916T173000Z
+DTEND:19810916T191500Z
+SUMMARY:Adanaspor 1-3 Inter
+DESCRIPTION:Evrópudeild UEFA
+LOCATION:5 Ocak Stadium\, Adana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810930-inter-adanaspor-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19810930
+DTEND;VALUE=DATE:19811001
+SUMMARY:ADANASPOR | Evrópudeildin | Fyrsta umferð | ✈️ | Inter 🇮
+ 🇹
+DESCRIPTION:Upphaf leiks: 19:15 (Europe/Madrid) · Evrópudeild UEFA\nLeikv
+ angur: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810930-inter-adanaspor@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19810930T181500Z
+DTEND:19810930T200000Z
+SUMMARY:Inter 4-1 Adanaspor
+DESCRIPTION:Evrópudeild UEFA
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20170920-kozan-belediyespor-adanaspor-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:ADANASPOR | Tyrklandsbikarinn | Þriðja umferð | ✈️ | Kozan B
+ elediyespor 🇹🇷
+DESCRIPTION:Tyrklandsbikarinn
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20170920-kozan-belediyespor-adanaspor@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:Kozan Belediyespor 1-3 Adanaspor
+DESCRIPTION:Tyrklandsbikarinn
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171024-fethiyespor-adanaspor-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20171024
+DTEND;VALUE=DATE:20171025
+SUMMARY:ADANASPOR | Tyrklandsbikarinn | Fjórða umferð | ✈️ | Fethiye
+ spor 🇹🇷
+DESCRIPTION:Tyrklandsbikarinn
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171024-fethiyespor-adanaspor@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20171024
+DTEND;VALUE=DATE:20171025
+SUMMARY:Fethiyespor 1-2 Adanaspor
+DESCRIPTION:Tyrklandsbikarinn
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171129-adanaspor-bursaspor-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20171129
+DTEND;VALUE=DATE:20171130
+SUMMARY:ADANASPOR | Tyrklandsbikarinn | Fimmta umferð - Fyrri leikur | 
+ 🏟️ | Bursaspor 🇹🇷
+DESCRIPTION:Upphaf leiks: 16:45 (Europe/Madrid) · Tyrklandsbikarinn\nLeikv
+ angur: 5 Ocak Fatih Terim\, Adana
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171129-adanaspor-bursaspor@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20171129T154500Z
+DTEND:20171129T173000Z
+SUMMARY:Adanaspor 0-2 Bursaspor
+DESCRIPTION:Tyrklandsbikarinn
+LOCATION:5 Ocak Fatih Terim\, Adana
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171212-bursaspor-adanaspor-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20171212
+DTEND;VALUE=DATE:20171213
+SUMMARY:ADANASPOR | Tyrklandsbikarinn | Fimmta umferð - Seinni leikur | 
+ ✈️ | Bursaspor 🇹🇷
+DESCRIPTION:Upphaf leiks: 13:30 (Europe/Madrid) · Tyrklandsbikarinn\nLeikv
+ angur: Büyükşehir Belediye\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171212-bursaspor-adanaspor@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20171212T123000Z
+DTEND:20171212T141500Z
+SUMMARY:Bursaspor 2-0 Adanaspor
+DESCRIPTION:Tyrklandsbikarinn
+LOCATION:Büyükşehir Belediye\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180926-sile-y-ld-zspor-adanaspor-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:ADANASPOR | Tyrklandsbikarinn | Þriðja umferð | ✈️ | Şile Y
+ ıldızspor 🇹🇷
+DESCRIPTION:Tyrklandsbikarinn
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180926-sile-y-ld-zspor-adanaspor@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:Şile Yıldızspor 3-2 Adanaspor
+DESCRIPTION:Tyrklandsbikarinn\nEftir framlengingu.
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201103-adanaspor-68-aksaray-belediyespor-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20201103
+DTEND;VALUE=DATE:20201104
+SUMMARY:ADANASPOR | Tyrklandsbikarinn | Þriðja umferð | 🏟️ | 68 Aks
+ aray Belediyespor 🇹🇷
+DESCRIPTION:Upphaf leiks: 13:30 (Europe/Madrid) · Tyrklandsbikarinn\nLeikv
+ angur: Adana 5 Ocak Fatih Terim\, Adana
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201103-adanaspor-68-aksaray-belediyespor@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20201103T123000Z
+DTEND:20201103T141500Z
+SUMMARY:Adanaspor 2-1 68 Aksaray Belediyespor
+DESCRIPTION:Tyrklandsbikarinn
+LOCATION:Adana 5 Ocak Fatih Terim\, Adana
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201124-adanaspor-sakaryaspor-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20201124
+DTEND;VALUE=DATE:20201125
+SUMMARY:ADANASPOR | Tyrklandsbikarinn | Fjórða umferð | 🏟️ | Sakary
+ aspor 🇹🇷
+DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Tyrklandsbikarinn\nLeikv
+ angur: Adana 5 Ocak Fatih Terim\, Adana
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201124-adanaspor-sakaryaspor@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20201124T160000Z
+DTEND:20201124T174500Z
+SUMMARY:Adanaspor 2-2 Sakaryaspor
+DESCRIPTION:Tyrklandsbikarinn\nAdanaspor won 4–3 on penalties.
+LOCATION:Adana 5 Ocak Fatih Terim\, Adana
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201216-alanyaspor-adanaspor-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20201216
+DTEND;VALUE=DATE:20201217
+SUMMARY:ADANASPOR | Tyrklandsbikarinn | Fimmta umferð | ✈️ | Alanyaspo
+ r 🇹🇷
+DESCRIPTION:Upphaf leiks: 14:00 (Europe/Madrid) · Tyrklandsbikarinn\nLeikv
+ angur: Bahçeşehir Okulları\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201216-alanyaspor-adanaspor@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20201216T130000Z
+DTEND:20201216T144500Z
+SUMMARY:Alanyaspor 5-1 Adanaspor
+DESCRIPTION:Tyrklandsbikarinn
+LOCATION:Bahçeşehir Okulları\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211026-adanaspor-ad-yaman-fk-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20211026
+DTEND;VALUE=DATE:20211027
+SUMMARY:ADANASPOR | Tyrklandsbikarinn | Þriðja umferð | 🏟️ | Adıya
+ man FK 🇹🇷
+DESCRIPTION:Upphaf leiks: 19:45 (Europe/Madrid) · Tyrklandsbikarinn\nLeikv
+ angur: Yeni Adana\, Adana
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211026-adanaspor-ad-yaman-fk@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20211026T174500Z
+DTEND:20211026T193000Z
+SUMMARY:Adanaspor 2-0 Adıyaman FK
+DESCRIPTION:Tyrklandsbikarinn
+LOCATION:Yeni Adana\, Adana
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211201-adanaspor-kocaelispor-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20211201
+DTEND;VALUE=DATE:20211202
+SUMMARY:ADANASPOR | Tyrklandsbikarinn | Fjórða umferð | 🏟️ | Kocael
+ ispor 🇹🇷
+DESCRIPTION:Upphaf leiks: 13:00 (Europe/Madrid) · Tyrklandsbikarinn\nLeikv
+ angur: Yeni Adana\, Adana
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211201-adanaspor-kocaelispor@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20211201T120000Z
+DTEND:20211201T134500Z
+SUMMARY:Adanaspor 1-2 Kocaelispor
+DESCRIPTION:Tyrklandsbikarinn
+LOCATION:Yeni Adana\, Adana
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221019-adanaspor-orduspor-1967-sk-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:ADANASPOR | Tyrklandsbikarinn | Þriðja umferð | 🏟️ | Ordusp
+ or 1967 SK 🇹🇷
+DESCRIPTION:Upphaf leiks: 13:00 (Europe/Madrid) · Tyrklandsbikarinn\nLeikv
+ angur: -\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221019-adanaspor-orduspor-1967-sk@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20221019T110000Z
+DTEND:20221019T124500Z
+SUMMARY:Adanaspor 1-0 Orduspor 1967 SK
+DESCRIPTION:Tyrklandsbikarinn
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221109-samsunspor-adanaspor-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20221109
+DTEND;VALUE=DATE:20221110
+SUMMARY:ADANASPOR | Tyrklandsbikarinn | Fjórða umferð | ✈️ | Samsuns
+ por 🇹🇷
+DESCRIPTION:Upphaf leiks: 13:00 (Europe/Madrid) · Tyrklandsbikarinn\nLeikv
+ angur: -\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221109-samsunspor-adanaspor@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20221109T120000Z
+DTEND:20221109T134500Z
+SUMMARY:Samsunspor 4-0 Adanaspor
+DESCRIPTION:Tyrklandsbikarinn
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231101-adanaspor-hacettepe-1945-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:ADANASPOR | Tyrklandsbikarinn | Þriðja umferð | 🏟️ | Hacett
+ epe 1945 🇹🇷
+DESCRIPTION:Upphaf leiks: 12:00 (Europe/Madrid) · Tyrklandsbikarinn\nLeikv
+ angur: Yeni Adana\, Adana
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231101-adanaspor-hacettepe-1945@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20231101T110000Z
+DTEND:20231101T124500Z
+SUMMARY:Adanaspor 5-0 Hacettepe 1945
+DESCRIPTION:Tyrklandsbikarinn
+LOCATION:Yeni Adana\, Adana
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231206-adanaspor-esenler-erokspor-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20231206
+DTEND;VALUE=DATE:20231207
+SUMMARY:ADANASPOR | Tyrklandsbikarinn | Fjórða umferð | 🏟️ | Esenle
+ r Erokspor 🇹🇷
+DESCRIPTION:Upphaf leiks: 12:00 (Europe/Madrid) · Tyrklandsbikarinn\nLeikv
+ angur: Yeni Adana\, Adana
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231206-adanaspor-esenler-erokspor@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20231206T110000Z
+DTEND:20231206T124500Z
+SUMMARY:Adanaspor 2-0 Esenler Erokspor
+DESCRIPTION:Tyrklandsbikarinn
+LOCATION:Yeni Adana\, Adana
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20240117-fenerbahce-adanaspor-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20240117
+DTEND;VALUE=DATE:20240118
+SUMMARY:ADANASPOR | Tyrklandsbikarinn | Fimmta umferð | ✈️ | Fenerbah
+ çe 🇹🇷
+DESCRIPTION:Upphaf leiks: 19:00 (Europe/Madrid) · Tyrklandsbikarinn\nLeikv
+ angur: Ülker\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20240117-fenerbahce-adanaspor@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20240117T180000Z
+DTEND:20240117T194500Z
+SUMMARY:Fenerbahçe 6-0 Adanaspor
+DESCRIPTION:Tyrklandsbikarinn
+LOCATION:Ülker\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241029-adanaspor-corluspor-1947-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20241029
+DTEND;VALUE=DATE:20241030
+SUMMARY:ADANASPOR | Tyrklandsbikarinn | Þriðja umferð | 🏟️ | Çorlu
+ spor 1947 🇹🇷
+DESCRIPTION:Upphaf leiks: 18:30 (Europe/Madrid) · Tyrklandsbikarinn\nLeikv
+ angur: Yeni Adana\, Adana
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241029-adanaspor-corluspor-1947@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20241029T173000Z
+DTEND:20241029T191500Z
+SUMMARY:Adanaspor 1-2 Çorluspor 1947
+DESCRIPTION:Tyrklandsbikarinn
+LOCATION:Yeni Adana\, Adana
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250903-dersimspor-adanaspor-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:ADANASPOR | Tyrklandsbikarinn | Fyrsta umferð | ✈️ | Dersimspo
+ r 🇹🇷
+DESCRIPTION:Upphaf leiks: 14:00 (Europe/Madrid) · Tyrklandsbikarinn\nLeikv
+ angur: Tunceli Atatürk Stadium\, Tunceli
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250903-dersimspor-adanaspor@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20250903T120000Z
+DTEND:20250903T134500Z
+SUMMARY:Dersimspor 3-0 Adanaspor
+DESCRIPTION:Tyrklandsbikarinn
+LOCATION:Tunceli Atatürk Stadium\, Tunceli
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260916-adanaspor-yeni-malatyaspor-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:ADANASPOR | Tyrklandsbikarinn | Fyrsta umferð | 🏟️ | Yeni Mal
+ atyaspor 🇹🇷
+DESCRIPTION:Upphaf leiks: 13:00 (Europe/Madrid) · Tyrklandsbikarinn\nLeikv
+ angur: Yeni Adana\, Adana
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260916-adanaspor-yeni-malatyaspor@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20260916T110000Z
+DTEND:20260916T124500Z
+SUMMARY:Adanaspor 3-0 Yeni Malatyaspor
+DESCRIPTION:Tyrklandsbikarinn
+LOCATION:Yeni Adana\, Adana
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261007-adanaspor-adana-adaletgucu-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:ADANASPOR | Tyrklandsbikarinn | Önnur umferð | 🏟️ | Adana Ad
+ aletgücü 🇹🇷
+DESCRIPTION:Upphaf leiks: 13:00 (Europe/Madrid) · Tyrklandsbikarinn\nLeikv
+ angur: Yeni Adana\, Adana
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261007-adanaspor-adana-adaletgucu@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20261007T110000Z
+DTEND:20261007T124500Z
+SUMMARY:Adanaspor 0-2 Adana Adaletgücü
+DESCRIPTION:Tyrklandsbikarinn
+LOCATION:Yeni Adana\, Adana
+END:VEVENT
+END:VCALENDAR

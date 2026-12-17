@@ -1,0 +1,116 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Crusaders · Euroopa liiga
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-19930914-crusaders-servette-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19930914
+DTEND;VALUE=DATE:19930915
+SUMMARY:CRUSADERS | Euroopa liiga | Esimene ring | 🏟️ | Servette
+DESCRIPTION:UEFA Euroopa liiga\nStaadion: Seaview\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930914-crusaders-servette@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19930914
+DTEND;VALUE=DATE:19930915
+SUMMARY:Crusaders 0-0 Servette
+DESCRIPTION:UEFA Euroopa liiga
+LOCATION:Seaview\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930928-servette-crusaders-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19930928
+DTEND;VALUE=DATE:19930929
+SUMMARY:CRUSADERS | Euroopa liiga | Esimene ring | ✈️ | Servette
+DESCRIPTION:Mängu algus: 19:00 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
+ dion: Stade des Charmilles\, Geneva
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930928-servette-crusaders@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19930928T180000Z
+DTEND:19930928T194500Z
+SUMMARY:Servette 4-0 Crusaders
+DESCRIPTION:UEFA Euroopa liiga
+LOCATION:Stade des Charmilles\, Geneva
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-crusaders-silkeborg-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19950808
+DTEND;VALUE=DATE:19950809
+SUMMARY:CRUSADERS | Euroopa liiga | Eelring | 🏟️ | Silkeborg
+DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
+ dion: Seaview\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-crusaders-silkeborg@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19950808T190000Z
+DTEND:19950808T204500Z
+SUMMARY:Crusaders 1-2 Silkeborg
+DESCRIPTION:UEFA Euroopa liiga
+LOCATION:Seaview\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-silkeborg-crusaders-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19950822
+DTEND;VALUE=DATE:19950823
+SUMMARY:CRUSADERS | Euroopa liiga | Eelring | ✈️ | Silkeborg
+DESCRIPTION:Mängu algus: 19:00 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
+ dion: Silkeborg Stadion\, Silkeborg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-silkeborg-crusaders@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19950822T170000Z
+DTEND:19950822T184500Z
+SUMMARY:Silkeborg 4-0 Crusaders
+DESCRIPTION:UEFA Euroopa liiga
+LOCATION:Silkeborg Stadion\, Silkeborg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960717-zalgiris-vilnius-crusaders-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960717
+DTEND;VALUE=DATE:19960718
+SUMMARY:CRUSADERS | Euroopa liiga | Eelring | ✈️ | Žalgiris Vilnius
+DESCRIPTION:Mängu algus: 17:30 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
+ dion: Žalgiris Stadium\, Vilnius
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960717-zalgiris-vilnius-crusaders@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960717T153000Z
+DTEND:19960717T171500Z
+SUMMARY:Žalgiris Vilnius 2-0 Crusaders
+DESCRIPTION:UEFA Euroopa liiga
+LOCATION:Žalgiris Stadium\, Vilnius
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960724-crusaders-zalgiris-vilnius-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960724
+DTEND;VALUE=DATE:19960725
+SUMMARY:CRUSADERS | Euroopa liiga | Eelring | 🏟️ | Žalgiris Vilnius
+DESCRIPTION:Mängu algus: 20:30 (Europe/Madrid) · UEFA Euroopa liiga\nStaa
+ dion: Seaview\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960724-crusaders-zalgiris-vilnius@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960724T183000Z
+DTEND:19960724T201500Z
+SUMMARY:Crusaders 2-1 Žalgiris Vilnius
+DESCRIPTION:UEFA Euroopa liiga
+LOCATION:Seaview\, Belfast
+END:VEVENT
+END:VCALENDAR

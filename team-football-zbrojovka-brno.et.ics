@@ -4,11 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Zbrojovka Brno · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Czech First League.
-X-SPORTCAL-COMBINED:champions,czechfirst
+X-WR-CALDESC:Totes les competicions: Champions\, Czech First League\, Europ
+ a League.
+X-SPORTCAL-COMBINED:champions,czechfirst,europa
 BEGIN:VEVENT
 UID:champions-19780913-zbrojovka-brno-ujpest-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19780913
 DTEND;VALUE=DATE:19780914
 SUMMARY:ZBROJOVKA | Meistrite liiga | Esimene ring | 🏟️ | Újpest
@@ -16,7 +17,7 @@ DESCRIPTION:UEFA Meistrite liiga\nStaadion: Stadion Za Lužánkami\, Brno
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19780913-zbrojovka-brno-ujpest@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19780913
 DTEND;VALUE=DATE:19780914
 SUMMARY:Zbrojovka Brno 2-2 Újpest
@@ -25,7 +26,7 @@ LOCATION:Stadion Za Lužánkami\, Brno
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19780927-ujpest-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19780927
 DTEND;VALUE=DATE:19780928
 SUMMARY:ZBROJOVKA | Meistrite liiga | Esimene ring | ✈️ | Újpest
@@ -33,7 +34,7 @@ DESCRIPTION:UEFA Meistrite liiga\nStaadion: Megyeri út\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19780927-ujpest-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19780927
 DTEND;VALUE=DATE:19780928
 SUMMARY:Újpest 0-2 Zbrojovka Brno
@@ -42,7 +43,7 @@ LOCATION:Megyeri út\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19781018-zbrojovka-brno-wis-a-krakow-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19781018
 DTEND;VALUE=DATE:19781019
 SUMMARY:ZBROJOVKA | Meistrite liiga | Teine ring | 🏟️ | Wisła Kraków
@@ -50,7 +51,7 @@ DESCRIPTION:UEFA Meistrite liiga\nStaadion: Stadion Za Lužánkami\, Brno
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19781018-zbrojovka-brno-wis-a-krakow@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19781018
 DTEND;VALUE=DATE:19781019
 SUMMARY:Zbrojovka Brno 2-2 Wisła Kraków
@@ -59,7 +60,7 @@ LOCATION:Stadion Za Lužánkami\, Brno
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19781101-wis-a-krakow-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19781101
 DTEND;VALUE=DATE:19781102
 SUMMARY:ZBROJOVKA | Meistrite liiga | Teine ring | ✈️ | Wisła Kraków
@@ -67,7 +68,7 @@ DESCRIPTION:UEFA Meistrite liiga\nStaadion: Stadion Miejski\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19781101-wis-a-krakow-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19781101
 DTEND;VALUE=DATE:19781102
 SUMMARY:Wisła Kraków 1-1 Zbrojovka Brno
@@ -75,8 +76,220 @@ DESCRIPTION:UEFA Meistrite liiga
 LOCATION:Stadion Miejski\, Kraków
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19790919-zbrojovka-brno-esbjerg-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:ZBROJOVKA | Euroopa liiga | Esimene ring | 🏟️ | Esbjerg
+DESCRIPTION:UEFA Euroopa liiga\nStaadion: Městský fotbalový stadion Srbs
+ ká\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19790919-zbrojovka-brno-esbjerg@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:Zbrojovka Brno 6-0 Esbjerg
+DESCRIPTION:UEFA Euroopa liiga
+LOCATION:Městský fotbalový stadion Srbská\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-esbjerg-zbrojovka-brno-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:ZBROJOVKA | Euroopa liiga | Esimene ring | ✈️ | Esbjerg
+DESCRIPTION:UEFA Euroopa liiga\nStaadion: Esbjerg Stadium\, Esbjerg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-esbjerg-zbrojovka-brno@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:Esbjerg 1-1 Zbrojovka Brno
+DESCRIPTION:UEFA Euroopa liiga
+LOCATION:Esbjerg Stadium\, Esbjerg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791024-zbrojovka-brno-keflavik-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19791024
+DTEND;VALUE=DATE:19791025
+SUMMARY:ZBROJOVKA | Euroopa liiga | Teine ring | 🏟️ | Keflavík
+DESCRIPTION:UEFA Euroopa liiga\nStaadion: Městský fotbalový stadion Srbs
+ ká\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791024-zbrojovka-brno-keflavik@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19791024
+DTEND;VALUE=DATE:19791025
+SUMMARY:Zbrojovka Brno 3-1 Keflavík
+DESCRIPTION:UEFA Euroopa liiga
+LOCATION:Městský fotbalový stadion Srbská\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791108-keflavik-zbrojovka-brno-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19791108
+DTEND;VALUE=DATE:19791109
+SUMMARY:ZBROJOVKA | Euroopa liiga | Teine ring | ✈️ | Keflavík
+DESCRIPTION:UEFA Euroopa liiga\nStaadion: Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791108-keflavik-zbrojovka-brno@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19791108
+DTEND;VALUE=DATE:19791109
+SUMMARY:Keflavík 1-2 Zbrojovka Brno
+DESCRIPTION:UEFA Euroopa liiga
+LOCATION:Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791128-standard-liege-zbrojovka-brno-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19791128
+DTEND;VALUE=DATE:19791129
+SUMMARY:ZBROJOVKA | Euroopa liiga | Kolmas ring | ✈️ | Standard Liège
+DESCRIPTION:UEFA Euroopa liiga\nStaadion: Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791128-standard-liege-zbrojovka-brno@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19791128
+DTEND;VALUE=DATE:19791129
+SUMMARY:Standard Liège 1-2 Zbrojovka Brno
+DESCRIPTION:UEFA Euroopa liiga
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791212-zbrojovka-brno-standard-liege-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19791212
+DTEND;VALUE=DATE:19791213
+SUMMARY:ZBROJOVKA | Euroopa liiga | Kolmas ring | 🏟️ | Standard Liège
+DESCRIPTION:UEFA Euroopa liiga\nStaadion: Městský fotbalový stadion Srbs
+ ká\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791212-zbrojovka-brno-standard-liege@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19791212
+DTEND;VALUE=DATE:19791213
+SUMMARY:Zbrojovka Brno 3-2 Standard Liège
+DESCRIPTION:UEFA Euroopa liiga
+LOCATION:Městský fotbalový stadion Srbská\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800305-eintracht-frankfurt-zbrojovka-brno-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19800305
+DTEND;VALUE=DATE:19800306
+SUMMARY:ZBROJOVKA | Euroopa liiga | Veerandfinaalid | ✈️ | Eintracht Fr
+ ankfurt 🇩🇪
+DESCRIPTION:UEFA Euroopa liiga\nStaadion: Waldstadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800305-eintracht-frankfurt-zbrojovka-brno@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19800305
+DTEND;VALUE=DATE:19800306
+SUMMARY:Eintracht Frankfurt 4-1 Zbrojovka Brno
+DESCRIPTION:UEFA Euroopa liiga
+LOCATION:Waldstadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800319-zbrojovka-brno-eintracht-frankfurt-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19800319
+DTEND;VALUE=DATE:19800320
+SUMMARY:ZBROJOVKA | Euroopa liiga | Veerandfinaalid | 🏟️ | Eintracht F
+ rankfurt 🇩🇪
+DESCRIPTION:UEFA Euroopa liiga\nStaadion: Městský fotbalový stadion Srbs
+ ká\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800319-zbrojovka-brno-eintracht-frankfurt@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19800319
+DTEND;VALUE=DATE:19800320
+SUMMARY:Zbrojovka Brno 3-2 Eintracht Frankfurt
+DESCRIPTION:UEFA Euroopa liiga
+LOCATION:Městský fotbalový stadion Srbská\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800917-zbrojovka-brno-voest-linz-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19800917
+DTEND;VALUE=DATE:19800918
+SUMMARY:ZBROJOVKA | Euroopa liiga | Esimene ring | 🏟️ | VOEST Linz
+DESCRIPTION:UEFA Euroopa liiga\nStaadion: Za Lužánkami Stadium\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800917-zbrojovka-brno-voest-linz@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19800917
+DTEND;VALUE=DATE:19800918
+SUMMARY:Zbrojovka Brno 3-1 VOEST Linz
+DESCRIPTION:UEFA Euroopa liiga
+LOCATION:Za Lužánkami Stadium\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801001-voest-linz-zbrojovka-brno-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:ZBROJOVKA | Euroopa liiga | Esimene ring | ✈️ | VOEST Linz
+DESCRIPTION:UEFA Euroopa liiga\nStaadion: Linzer Stadion\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801001-voest-linz-zbrojovka-brno@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:VOEST Linz 0-2 Zbrojovka Brno
+DESCRIPTION:UEFA Euroopa liiga
+LOCATION:Linzer Stadion\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801022-zbrojovka-brno-real-sociedad-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19801022
+DTEND;VALUE=DATE:19801023
+SUMMARY:ZBROJOVKA | Euroopa liiga | Teine ring | 🏟️ | Real Sociedad 
+ 🇪🇸
+DESCRIPTION:UEFA Euroopa liiga\nStaadion: Za Lužánkami Stadium\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801022-zbrojovka-brno-real-sociedad@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19801022
+DTEND;VALUE=DATE:19801023
+SUMMARY:Zbrojovka Brno 1-1 Real Sociedad
+DESCRIPTION:UEFA Euroopa liiga
+LOCATION:Za Lužánkami Stadium\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801105-real-sociedad-zbrojovka-brno-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19801105
+DTEND;VALUE=DATE:19801106
+SUMMARY:ZBROJOVKA | Euroopa liiga | Teine ring | ✈️ | Real Sociedad 
+ 🇪🇸
+DESCRIPTION:UEFA Euroopa liiga\nStaadion: Atotxa Stadium\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801105-real-sociedad-zbrojovka-brno@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19801105
+DTEND;VALUE=DATE:19801106
+SUMMARY:Real Sociedad 2-1 Zbrojovka Brno
+DESCRIPTION:UEFA Euroopa liiga
+LOCATION:Atotxa Stadium\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
 UID:czechfirst-20200822-zbrojovka-brno-sparta-praha-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200822
 DTEND;VALUE=DATE:20200823
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V1 | 🏟️ | Sparta Praha 
@@ -86,7 +299,7 @@ DESCRIPTION:Mängu algus: 19:30 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20200822-zbrojovka-brno-sparta-praha@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200822T173000Z
 DTEND:20200822T191500Z
 SUMMARY:Zbrojovka Brno 1-4 Sparta Praha
@@ -95,7 +308,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20200830-zbrojovka-brno-bohemians-praha-1905-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200830
 DTEND;VALUE=DATE:20200831
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V2 | 🏟️ | Bohemians Praha 
@@ -105,7 +318,7 @@ DESCRIPTION:Mängu algus: 16:30 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20200830-zbrojovka-brno-bohemians-praha-1905@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200830T143000Z
 DTEND:20200830T161500Z
 SUMMARY:Zbrojovka Brno 0-0 Bohemians Praha 1905
@@ -114,7 +327,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20200913-fc-fastav-zlin-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200913
 DTEND;VALUE=DATE:20200914
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V3 | ✈️ | FC Fastav Zlín 
@@ -124,7 +337,7 @@ DESCRIPTION:Mängu algus: 16:30 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20200913-fc-fastav-zlin-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200913T143000Z
 DTEND:20200913T161500Z
 SUMMARY:FC Fastav Zlín 3-1 Zbrojovka Brno
@@ -133,7 +346,7 @@ LOCATION:Letná Stadion\, Zlín
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20200920-zbrojovka-brno-sigma-olomouc-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200920
 DTEND;VALUE=DATE:20200921
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V4 | 🏟️ | Sigma Olomouc 
@@ -143,7 +356,7 @@ DESCRIPTION:Mängu algus: 15:30 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20200920-zbrojovka-brno-sigma-olomouc@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200920T133000Z
 DTEND:20200920T151500Z
 SUMMARY:Zbrojovka Brno 2-4 Sigma Olomouc
@@ -152,7 +365,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20200927-viktoria-plzen-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200927
 DTEND;VALUE=DATE:20200928
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V5 | ✈️ | Viktoria Plzeň 
@@ -162,7 +375,7 @@ DESCRIPTION:Mängu algus: 15:30 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20200927-viktoria-plzen-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200927T133000Z
 DTEND:20200927T151500Z
 SUMMARY:Viktoria Plzeň 4-1 Zbrojovka Brno
@@ -171,7 +384,7 @@ LOCATION:Doosan Arena\, Plzeň
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201003-zbrojovka-brno-mfk-karvina-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201003
 DTEND;VALUE=DATE:20201004
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V6 | 🏟️ | MFK Karviná 
@@ -181,7 +394,7 @@ DESCRIPTION:Mängu algus: 16:30 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201003-zbrojovka-brno-mfk-karvina@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201003T143000Z
 DTEND:20201003T161500Z
 SUMMARY:Zbrojovka Brno 0-2 MFK Karviná
@@ -190,7 +403,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201106-fk-jablonec-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201106
 DTEND;VALUE=DATE:20201107
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V7 | ✈️ | FK Jablonec 🇨
@@ -200,7 +413,7 @@ DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201106-fk-jablonec-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201106T170000Z
 DTEND:20201106T184500Z
 SUMMARY:FK Jablonec 0-1 Zbrojovka Brno
@@ -209,7 +422,7 @@ LOCATION:Chance Arena\, Jablonec nad Nisou
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201122-zbrojovka-brno-1-fk-pribram-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201122
 DTEND;VALUE=DATE:20201123
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V8 | 🏟️ | 1. FK Příbram 
@@ -219,7 +432,7 @@ DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201122-zbrojovka-brno-1-fk-pribram@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201122T130000Z
 DTEND:20201122T144500Z
 SUMMARY:Zbrojovka Brno 1-1 1. FK Příbram
@@ -228,7 +441,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201129-slavia-praha-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201129
 DTEND;VALUE=DATE:20201130
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V9 | ✈️ | Slavia Praha 🇨
@@ -238,7 +451,7 @@ DESCRIPTION:Mängu algus: 18:30 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201129-slavia-praha-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201129T173000Z
 DTEND:20201129T191500Z
 SUMMARY:Slavia Praha 1-1 Zbrojovka Brno
@@ -247,7 +460,7 @@ LOCATION:Fortuna Arena\, Vršovice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201206-zbrojovka-brno-dynamo-ceske-budejovice-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201206
 DTEND;VALUE=DATE:20201207
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V10 | 🏟️ | Dynamo České 
@@ -257,7 +470,7 @@ DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201206-zbrojovka-brno-dynamo-ceske-budejovice@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201206T130000Z
 DTEND:20201206T144500Z
 SUMMARY:Zbrojovka Brno 1-3 Dynamo České Budějovice
@@ -266,7 +479,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201212-fk-pardubice-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201212
 DTEND;VALUE=DATE:20201213
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V11 | ✈️ | FK Pardubice 
@@ -276,7 +489,7 @@ DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201212-fk-pardubice-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201212T150000Z
 DTEND:20201212T164500Z
 SUMMARY:FK Pardubice 2-1 Zbrojovka Brno
@@ -285,7 +498,7 @@ LOCATION:Pod Vinicí\, Pardubice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201216-zbrojovka-brno-1-fc-slovacko-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201216
 DTEND;VALUE=DATE:20201217
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V12 | 🏟️ | 1.FC Slovácko 
@@ -295,7 +508,7 @@ DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201216-zbrojovka-brno-1-fc-slovacko@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201216T130000Z
 DTEND:20201216T144500Z
 SUMMARY:Zbrojovka Brno 2-1 1.FC Slovácko
@@ -304,7 +517,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201220-fk-teplice-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201220
 DTEND;VALUE=DATE:20201221
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V13 | ✈️ | FK Teplice 🇨
@@ -314,7 +527,7 @@ DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201220-fk-teplice-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201220T130000Z
 DTEND:20201220T144500Z
 SUMMARY:FK Teplice 1-0 Zbrojovka Brno
@@ -323,7 +536,7 @@ LOCATION:Na Stínadlech\, Teplice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201223-zbrojovka-brno-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201223
 DTEND;VALUE=DATE:20201224
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V14 | 🏟️ | Baník Ostrava 
@@ -333,7 +546,7 @@ DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20201223-zbrojovka-brno-banik-ostrava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201223T140000Z
 DTEND:20201223T154500Z
 SUMMARY:Zbrojovka Brno 0-1 Baník Ostrava
@@ -342,7 +555,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210116-fk-mlada-boleslav-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210116
 DTEND;VALUE=DATE:20210117
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V15 | ✈️ | FK Mladá Bolesl
@@ -352,7 +565,7 @@ DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210116-fk-mlada-boleslav-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210116T130000Z
 DTEND:20210116T144500Z
 SUMMARY:FK Mladá Boleslav 1-1 Zbrojovka Brno
@@ -361,7 +574,7 @@ LOCATION:Městský stadion\, Mladá Boleslav II
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210122-zbrojovka-brno-slovan-liberec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210122
 DTEND;VALUE=DATE:20210123
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V16 | 🏟️ | Slovan Liberec 
@@ -371,7 +584,7 @@ DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210122-zbrojovka-brno-slovan-liberec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210122T170000Z
 DTEND:20210122T184500Z
 SUMMARY:Zbrojovka Brno 0-3 Slovan Liberec
@@ -380,7 +593,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210131-sfc-opava-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210131
 DTEND;VALUE=DATE:20210201
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V17 | ✈️ | SFC Opava 🇨
@@ -389,7 +602,7 @@ DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Tšehhi esimene liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210131-sfc-opava-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210131T130000Z
 DTEND:20210131T144500Z
 SUMMARY:SFC Opava 0-2 Zbrojovka Brno
@@ -397,7 +610,7 @@ DESCRIPTION:Tšehhi esimene liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210206-bohemians-praha-1905-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210206
 DTEND;VALUE=DATE:20210207
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V18 | ✈️ | Bohemians Praha 
@@ -406,7 +619,7 @@ DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Tšehhi esimene liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210206-bohemians-praha-1905-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210206T150000Z
 DTEND:20210206T164500Z
 SUMMARY:Bohemians Praha 1905 2-1 Zbrojovka Brno
@@ -414,7 +627,7 @@ DESCRIPTION:Tšehhi esimene liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210213-zbrojovka-brno-fc-fastav-zlin-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210213
 DTEND;VALUE=DATE:20210214
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V19 | 🏟️ | FC Fastav Zlín
@@ -424,7 +637,7 @@ DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210213-zbrojovka-brno-fc-fastav-zlin@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210213T130000Z
 DTEND:20210213T144500Z
 SUMMARY:Zbrojovka Brno 0-0 FC Fastav Zlín
@@ -433,7 +646,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210220-sigma-olomouc-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210220
 DTEND;VALUE=DATE:20210221
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V20 | ✈️ | Sigma Olomouc 
@@ -443,7 +656,7 @@ DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210220-sigma-olomouc-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210220T130000Z
 DTEND:20210220T144500Z
 SUMMARY:Sigma Olomouc 1-0 Zbrojovka Brno
@@ -452,7 +665,7 @@ LOCATION:Andrův stadion\, Olomouc
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210227-zbrojovka-brno-viktoria-plzen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210227
 DTEND;VALUE=DATE:20210228
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V21 | 🏟️ | Viktoria Plzeň
@@ -462,7 +675,7 @@ DESCRIPTION:Mängu algus: 18:30 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210227-zbrojovka-brno-viktoria-plzen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210227T173000Z
 DTEND:20210227T191500Z
 SUMMARY:Zbrojovka Brno 0-1 Viktoria Plzeň
@@ -471,7 +684,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210307-mfk-karvina-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210307
 DTEND;VALUE=DATE:20210308
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V22 | ✈️ | MFK Karviná 
@@ -480,7 +693,7 @@ DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Tšehhi esimene liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210307-mfk-karvina-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210307T130000Z
 DTEND:20210307T144500Z
 SUMMARY:MFK Karviná 1-1 Zbrojovka Brno
@@ -488,7 +701,7 @@ DESCRIPTION:Tšehhi esimene liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210314-zbrojovka-brno-fk-jablonec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210314
 DTEND;VALUE=DATE:20210315
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V23 | 🏟️ | FK Jablonec 
@@ -498,7 +711,7 @@ DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210314-zbrojovka-brno-fk-jablonec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210314T150000Z
 DTEND:20210314T164500Z
 SUMMARY:Zbrojovka Brno 1-2 FK Jablonec
@@ -507,7 +720,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210320-1-fk-pribram-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210320
 DTEND;VALUE=DATE:20210321
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V24 | ✈️ | 1. FK Příbram 
@@ -516,7 +729,7 @@ DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Tšehhi esimene liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210320-1-fk-pribram-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210320T130000Z
 DTEND:20210320T144500Z
 SUMMARY:1. FK Příbram 1-1 Zbrojovka Brno
@@ -524,7 +737,7 @@ DESCRIPTION:Tšehhi esimene liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210404-zbrojovka-brno-slavia-praha-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210404
 DTEND;VALUE=DATE:20210405
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V25 | 🏟️ | Slavia Praha 
@@ -534,7 +747,7 @@ DESCRIPTION:Mängu algus: 18:30 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210404-zbrojovka-brno-slavia-praha@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210404T163000Z
 DTEND:20210404T181500Z
 SUMMARY:Zbrojovka Brno 0-0 Slavia Praha
@@ -543,7 +756,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210411-dynamo-ceske-budejovice-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210411
 DTEND;VALUE=DATE:20210412
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V26 | ✈️ | Dynamo České B
@@ -552,7 +765,7 @@ DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Tšehhi esimene liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210411-dynamo-ceske-budejovice-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210411T120000Z
 DTEND:20210411T134500Z
 SUMMARY:Dynamo České Budějovice 0-2 Zbrojovka Brno
@@ -560,7 +773,7 @@ DESCRIPTION:Tšehhi esimene liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210418-zbrojovka-brno-fk-pardubice-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210418
 DTEND;VALUE=DATE:20210419
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V27 | 🏟️ | FK Pardubice 
@@ -570,7 +783,7 @@ DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210418-zbrojovka-brno-fk-pardubice@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210418T120000Z
 DTEND:20210418T134500Z
 SUMMARY:Zbrojovka Brno 1-2 FK Pardubice
@@ -579,7 +792,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210421-1-fc-slovacko-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210421
 DTEND;VALUE=DATE:20210422
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V28 | ✈️ | 1.FC Slovácko 
@@ -590,7 +803,7 @@ DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210421-1-fc-slovacko-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210421T130000Z
 DTEND:20210421T144500Z
 SUMMARY:1.FC Slovácko 4-2 Zbrojovka Brno
@@ -600,7 +813,7 @@ LOCATION:Městský fotbalový stadion Miroslava Valenty\, Uherské Hradišt
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210425-zbrojovka-brno-fk-teplice-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210425
 DTEND;VALUE=DATE:20210426
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V29 | 🏟️ | FK Teplice 🇨
@@ -610,7 +823,7 @@ DESCRIPTION:Mängu algus: 14:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210425-zbrojovka-brno-fk-teplice@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210425T120000Z
 DTEND:20210425T134500Z
 SUMMARY:Zbrojovka Brno 0-0 FK Teplice
@@ -619,7 +832,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210501-banik-ostrava-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210501
 DTEND;VALUE=DATE:20210502
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V30 | ✈️ | Baník Ostrava 
@@ -629,7 +842,7 @@ DESCRIPTION:Mängu algus: 19:30 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210501-banik-ostrava-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210501T173000Z
 DTEND:20210501T191500Z
 SUMMARY:Baník Ostrava 1-1 Zbrojovka Brno
@@ -638,7 +851,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210508-zbrojovka-brno-fk-mlada-boleslav-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210508
 DTEND;VALUE=DATE:20210509
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V31 | 🏟️ | FK Mladá Boles
@@ -648,7 +861,7 @@ DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210508-zbrojovka-brno-fk-mlada-boleslav@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210508T150000Z
 DTEND:20210508T164500Z
 SUMMARY:Zbrojovka Brno 2-3 FK Mladá Boleslav
@@ -657,7 +870,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210514-slovan-liberec-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210514
 DTEND;VALUE=DATE:20210515
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V32 | ✈️ | Slovan Liberec 
@@ -667,7 +880,7 @@ DESCRIPTION:Mängu algus: 20:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210514-slovan-liberec-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210514T180000Z
 DTEND:20210514T194500Z
 SUMMARY:Slovan Liberec 1-1 Zbrojovka Brno
@@ -676,7 +889,7 @@ LOCATION:Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210523-zbrojovka-brno-sfc-opava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210523
 DTEND;VALUE=DATE:20210524
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V33 | 🏟️ | SFC Opava 🇨
@@ -686,7 +899,7 @@ DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210523-zbrojovka-brno-sfc-opava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210523T150000Z
 DTEND:20210523T164500Z
 SUMMARY:Zbrojovka Brno 4-1 SFC Opava
@@ -695,7 +908,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210529-sparta-praha-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210529
 DTEND;VALUE=DATE:20210530
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V34 | ✈️ | Sparta Praha 
@@ -705,7 +918,7 @@ DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20210529-sparta-praha-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210529T150000Z
 DTEND:20210529T164500Z
 SUMMARY:Sparta Praha 6-1 Zbrojovka Brno
@@ -714,7 +927,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260725-zbrojovka-brno-sparta-praha-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V1 | 🏟️ | Sparta Praha 
@@ -724,7 +937,7 @@ DESCRIPTION:Mängu algus: 20:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260725-zbrojovka-brno-sparta-praha@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260725T180000Z
 DTEND:20260725T194500Z
 SUMMARY:Zbrojovka Brno 3-1 Sparta Praha
@@ -733,7 +946,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260801-viktoria-plzen-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V2 | ✈️ | Viktoria Plzeň 
@@ -743,7 +956,7 @@ DESCRIPTION:Mängu algus: 20:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260801-viktoria-plzen-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260801T180000Z
 DTEND:20260801T194500Z
 SUMMARY:Viktoria Plzeň 1-1 Zbrojovka Brno
@@ -752,7 +965,7 @@ LOCATION:Doosan Arena\, Plzeň
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260807-zbrojovka-brno-slovan-liberec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V3 | 🏟️ | Slovan Liberec 
@@ -762,7 +975,7 @@ DESCRIPTION:Mängu algus: 19:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260807-zbrojovka-brno-slovan-liberec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260807T170000Z
 DTEND:20260807T184500Z
 SUMMARY:Zbrojovka Brno 0-1 Slovan Liberec
@@ -771,7 +984,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260823-fk-teplice-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V5 | ✈️ | FK Teplice 🇨
@@ -781,7 +994,7 @@ DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260823-fk-teplice-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260823T150000Z
 DTEND:20260823T164500Z
 SUMMARY:FK Teplice 0-2 Zbrojovka Brno
@@ -790,7 +1003,7 @@ LOCATION:Na Stínadlech\, Teplice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260829-zbrojovka-brno-fc-fastav-zlin-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V6 | 🏟️ | FC Fastav Zlín 
@@ -800,7 +1013,7 @@ DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260829-zbrojovka-brno-fc-fastav-zlin@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260829T150000Z
 DTEND:20260829T164500Z
 SUMMARY:Zbrojovka Brno 3-2 FC Fastav Zlín
@@ -809,7 +1022,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260902-zbrojovka-brno-hradec-kralove-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V4 | 🏟️ | Hradec Králové
@@ -819,7 +1032,7 @@ DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260902-zbrojovka-brno-hradec-kralove@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260902T160000Z
 DTEND:20260902T174500Z
 SUMMARY:Zbrojovka Brno 1-0 Hradec Králové
@@ -828,7 +1041,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260905-slavia-praha-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V7 | ✈️ | Slavia Praha 🇨
@@ -838,7 +1051,7 @@ DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260905-slavia-praha-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260905T130000Z
 DTEND:20260905T144500Z
 SUMMARY:Slavia Praha 4-0 Zbrojovka Brno
@@ -847,7 +1060,7 @@ LOCATION:Fortuna Arena\, Vršovice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260912-zbrojovka-brno-artis-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V8 | 🏟️ | Artis Brno 🇨
@@ -857,7 +1070,7 @@ DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260912-zbrojovka-brno-artis-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260912T130000Z
 DTEND:20260912T144500Z
 SUMMARY:Zbrojovka Brno 2-1 Artis Brno
@@ -866,7 +1079,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260919-fk-mlada-boleslav-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V9 | ✈️ | FK Mladá Bolesla
@@ -876,7 +1089,7 @@ DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260919-fk-mlada-boleslav-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260919T130000Z
 DTEND:20260919T144500Z
 SUMMARY:FK Mladá Boleslav 2-0 Zbrojovka Brno
@@ -885,7 +1098,7 @@ LOCATION:Městský stadion\, Mladá Boleslav II
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261010-zbrojovka-brno-fk-jablonec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V10 | 🏟️ | FK Jablonec 
@@ -895,7 +1108,7 @@ DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261010-zbrojovka-brno-fk-jablonec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261010T130000Z
 DTEND:20261010T144500Z
 SUMMARY:Zbrojovka Brno 0-1 FK Jablonec
@@ -904,7 +1117,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261018-1-fc-slovacko-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V11 | ✈️ | 1.FC Slovácko 
@@ -915,7 +1128,7 @@ DESCRIPTION:Mängu algus: 13:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261018-1-fc-slovacko-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261018T110000Z
 DTEND:20261018T124500Z
 SUMMARY:1.FC Slovácko 1-2 Zbrojovka Brno
@@ -925,7 +1138,7 @@ LOCATION:Městský fotbalový stadion Miroslava Valenty\, Uherské Hradišt
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261024-zbrojovka-brno-bohemians-1905-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V12 | 🏟️ | Bohemians 1905 
@@ -935,7 +1148,7 @@ DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261024-zbrojovka-brno-bohemians-1905@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261024T130000Z
 DTEND:20261024T144500Z
 SUMMARY:Zbrojovka Brno 2-2 Bohemians 1905
@@ -944,7 +1157,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261031-sigma-olomouc-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V13 | ✈️ | Sigma Olomouc 
@@ -954,7 +1167,7 @@ DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261031-sigma-olomouc-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261031T170000Z
 DTEND:20261031T184500Z
 SUMMARY:Sigma Olomouc 3-0 Zbrojovka Brno
@@ -963,7 +1176,7 @@ LOCATION:Andrův stadion\, Olomouc
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261107-zbrojovka-brno-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V14 | 🏟️ | Baník Ostrava 
@@ -973,7 +1186,7 @@ DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261107-zbrojovka-brno-banik-ostrava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261107T170000Z
 DTEND:20261107T184500Z
 SUMMARY:Zbrojovka Brno 1-3 Baník Ostrava
@@ -982,7 +1195,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261122-fk-pardubice-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V15 | ✈️ | FK Pardubice 
@@ -992,7 +1205,7 @@ DESCRIPTION:Mängu algus: 13:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261122-fk-pardubice-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261122T120000Z
 DTEND:20261122T134500Z
 SUMMARY:FK Pardubice 1-1 Zbrojovka Brno
@@ -1001,7 +1214,7 @@ LOCATION:Pod Vinicí\, Pardubice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261129-zbrojovka-brno-viktoria-plzen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V16 | 🏟️ | Viktoria Plzeň
@@ -1011,7 +1224,7 @@ DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261129-zbrojovka-brno-viktoria-plzen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261129T140000Z
 DTEND:20261129T154500Z
 SUMMARY:Zbrojovka Brno 0-0 Viktoria Plzeň
@@ -1020,7 +1233,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261205-slovan-liberec-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V17 | ✈️ | Slovan Liberec 
@@ -1030,7 +1243,7 @@ DESCRIPTION:Mängu algus: 15:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261205-slovan-liberec-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261205T140000Z
 DTEND:20261205T154500Z
 SUMMARY:Slovan Liberec 0-0 Zbrojovka Brno
@@ -1039,7 +1252,7 @@ LOCATION:Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261212-hradec-kralove-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V18 | ✈️ | Hradec Králové
@@ -1049,7 +1262,7 @@ DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · Tšehhi esimene liiga\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261212-hradec-kralove-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261212T170000Z
 DTEND:20261212T184500Z
 SUMMARY:Hradec Králové 1-2 Zbrojovka Brno
@@ -1058,7 +1271,7 @@ LOCATION:Malšovická aréna
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270130-zbrojovka-brno-fk-teplice-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V19 | 🏟️ | FK Teplice 🇨
@@ -1067,7 +1280,7 @@ DESCRIPTION:Aeg kinnitamata · Tšehhi esimene liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270130-zbrojovka-brno-fk-teplice@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Zbrojovka Brno - FK Teplice · TBD
@@ -1077,7 +1290,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270206-fc-fastav-zlin-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V20 | ✈️ | FC Fastav Zlín 
@@ -1086,7 +1299,7 @@ DESCRIPTION:Aeg kinnitamata · Tšehhi esimene liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270206-fc-fastav-zlin-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:FC Fastav Zlín - Zbrojovka Brno · TBD
@@ -1096,7 +1309,7 @@ LOCATION:Letná Stadion\, Zlín
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270213-zbrojovka-brno-slavia-praha-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V21 | 🏟️ | Slavia Praha 
@@ -1105,7 +1318,7 @@ DESCRIPTION:Aeg kinnitamata · Tšehhi esimene liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270213-zbrojovka-brno-slavia-praha@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Zbrojovka Brno - Slavia Praha · TBD
@@ -1115,7 +1328,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270220-artis-brno-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V22 | ✈️ | Artis Brno 🇨
@@ -1124,7 +1337,7 @@ DESCRIPTION:Aeg kinnitamata · Tšehhi esimene liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270220-artis-brno-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Artis Brno - Zbrojovka Brno · TBD
@@ -1134,7 +1347,7 @@ LOCATION:Městský fotbalový stadion Srbská
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270227-zbrojovka-brno-fk-mlada-boleslav-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V23 | 🏟️ | FK Mladá Boles
@@ -1143,7 +1356,7 @@ DESCRIPTION:Aeg kinnitamata · Tšehhi esimene liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270227-zbrojovka-brno-fk-mlada-boleslav@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Zbrojovka Brno - FK Mladá Boleslav · TBD
@@ -1153,7 +1366,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270306-fk-jablonec-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V24 | ✈️ | FK Jablonec 🇨
@@ -1162,7 +1375,7 @@ DESCRIPTION:Aeg kinnitamata · Tšehhi esimene liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270306-fk-jablonec-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:FK Jablonec - Zbrojovka Brno · TBD
@@ -1172,7 +1385,7 @@ LOCATION:Chance Arena\, Jablonec nad Nisou
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270313-zbrojovka-brno-1-fc-slovacko-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V25 | 🏟️ | 1.FC Slovácko 
@@ -1181,7 +1394,7 @@ DESCRIPTION:Aeg kinnitamata · Tšehhi esimene liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270313-zbrojovka-brno-1-fc-slovacko@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Zbrojovka Brno - 1.FC Slovácko · TBD
@@ -1191,7 +1404,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270320-bohemians-1905-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V26 | ✈️ | Bohemians 1905 
@@ -1200,7 +1413,7 @@ DESCRIPTION:Aeg kinnitamata · Tšehhi esimene liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270320-bohemians-1905-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Bohemians 1905 - Zbrojovka Brno · TBD
@@ -1210,7 +1423,7 @@ LOCATION:Ďolíček\, Vršovice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270403-zbrojovka-brno-sigma-olomouc-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V27 | 🏟️ | Sigma Olomouc 
@@ -1219,7 +1432,7 @@ DESCRIPTION:Aeg kinnitamata · Tšehhi esimene liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270403-zbrojovka-brno-sigma-olomouc@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Zbrojovka Brno - Sigma Olomouc · TBD
@@ -1229,7 +1442,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270410-banik-ostrava-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V28 | ✈️ | Baník Ostrava 
@@ -1238,7 +1451,7 @@ DESCRIPTION:Aeg kinnitamata · Tšehhi esimene liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270410-banik-ostrava-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Baník Ostrava - Zbrojovka Brno · TBD
@@ -1248,7 +1461,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270417-zbrojovka-brno-fk-pardubice-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V29 | 🏟️ | FK Pardubice 
@@ -1257,7 +1470,7 @@ DESCRIPTION:Aeg kinnitamata · Tšehhi esimene liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270417-zbrojovka-brno-fk-pardubice@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Zbrojovka Brno - FK Pardubice · TBD
@@ -1267,7 +1480,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270424-sparta-praha-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:ZBROJOVKA | Tšehhi esimene liiga | V30 | ✈️ | Sparta Praha 
@@ -1276,7 +1489,7 @@ DESCRIPTION:Aeg kinnitamata · Tšehhi esimene liiga
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270424-sparta-praha-zbrojovka-brno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Sparta Praha - Zbrojovka Brno · TBD

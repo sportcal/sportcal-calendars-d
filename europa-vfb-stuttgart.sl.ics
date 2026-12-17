@@ -7,8 +7,958 @@ X-WR-CALNAME:VfB Stuttgart · Evropska liga
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
+UID:europa-19730917-vfb-stuttgart-olympiakos-nicosia-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19730917
+DTEND;VALUE=DATE:19730918
+SUMMARY:STUTTGART | Evropska liga | Prvi krog | 🏟️ | Olympiakos Nicosi
+ a
+DESCRIPTION:Evropska liga UEFA\nStadion: Neckarstadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730917-vfb-stuttgart-olympiakos-nicosia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19730917
+DTEND;VALUE=DATE:19730918
+SUMMARY:VfB Stuttgart 9-0 Olympiakos Nicosia
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Neckarstadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730919-olympiakos-nicosia-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19730919
+DTEND;VALUE=DATE:19730920
+SUMMARY:STUTTGART | Evropska liga | Prvi krog | ✈️ | Olympiakos Nicosia
+DESCRIPTION:Evropska liga UEFA\nStadion: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730919-olympiakos-nicosia-vfb-stuttgart@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19730919
+DTEND;VALUE=DATE:19730920
+SUMMARY:Olympiakos Nicosia 0-4 VfB Stuttgart
+DESCRIPTION:Evropska liga UEFA
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731024-vfb-stuttgart-tatran-presov-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19731024
+DTEND;VALUE=DATE:19731025
+SUMMARY:STUTTGART | Evropska liga | Drugi krog | 🏟️ | Tatran Prešov
+DESCRIPTION:Evropska liga UEFA\nStadion: Neckarstadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731024-vfb-stuttgart-tatran-presov@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19731024
+DTEND;VALUE=DATE:19731025
+SUMMARY:VfB Stuttgart 3-1 Tatran Prešov
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Neckarstadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731107-tatran-presov-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19731107
+DTEND;VALUE=DATE:19731108
+SUMMARY:STUTTGART | Evropska liga | Drugi krog | ✈️ | Tatran Prešov
+DESCRIPTION:Evropska liga UEFA\nStadion: Štadión Tatranu\, Prešov
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731107-tatran-presov-vfb-stuttgart@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19731107
+DTEND;VALUE=DATE:19731108
+SUMMARY:Tatran Prešov 3-5 VfB Stuttgart
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Štadión Tatranu\, Prešov
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731127-dynamo-kyiv-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19731127
+DTEND;VALUE=DATE:19731128
+SUMMARY:STUTTGART | Evropska liga | Tretji krog | ✈️ | Dynamo Kyiv
+DESCRIPTION:Začetek: 19:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Central Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731127-dynamo-kyiv-vfb-stuttgart@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19731127T180000Z
+DTEND:19731127T194500Z
+SUMMARY:Dynamo Kyiv 2-0 VfB Stuttgart
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Central Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731212-vfb-stuttgart-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19731212
+DTEND;VALUE=DATE:19731213
+SUMMARY:STUTTGART | Evropska liga | Tretji krog | 🏟️ | Dynamo Kyiv
+DESCRIPTION:Začetek: 19:30 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Neckarstadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731212-vfb-stuttgart-dynamo-kyiv@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19731212T183000Z
+DTEND:19731212T201500Z
+SUMMARY:VfB Stuttgart 3-0 Dynamo Kyiv
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Neckarstadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740306-vfb-stuttgart-vitoria-setubal-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19740306
+DTEND;VALUE=DATE:19740307
+SUMMARY:STUTTGART | Evropska liga | Četrtfinala | 🏟️ | Vitória Setú
+ bal
+DESCRIPTION:Evropska liga UEFA\nStadion: Neckarstadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740306-vfb-stuttgart-vitoria-setubal@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19740306
+DTEND;VALUE=DATE:19740307
+SUMMARY:VfB Stuttgart 1-0 Vitória Setúbal
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Neckarstadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740320-vitoria-setubal-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19740320
+DTEND;VALUE=DATE:19740321
+SUMMARY:STUTTGART | Evropska liga | Četrtfinala | ✈️ | Vitória Setúb
+ al
+DESCRIPTION:Evropska liga UEFA\nStadion: Estádio do Bonfim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740320-vitoria-setubal-vfb-stuttgart@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19740320
+DTEND;VALUE=DATE:19740321
+SUMMARY:Vitória Setúbal 2-2 VfB Stuttgart
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Estádio do Bonfim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740410-feyenoord-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19740410
+DTEND;VALUE=DATE:19740411
+SUMMARY:STUTTGART | Evropska liga | Polfinala | ✈️ | Feyenoord 🇳🇱
+DESCRIPTION:Evropska liga UEFA\nStadion: De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740410-feyenoord-vfb-stuttgart@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19740410
+DTEND;VALUE=DATE:19740411
+SUMMARY:Feyenoord 2-1 VfB Stuttgart
+DESCRIPTION:Evropska liga UEFA
+LOCATION:De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740424-vfb-stuttgart-feyenoord-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19740424
+DTEND;VALUE=DATE:19740425
+SUMMARY:STUTTGART | Evropska liga | Polfinala | 🏟️ | Feyenoord 🇳
+ 🇱
+DESCRIPTION:Evropska liga UEFA\nStadion: Neckarstadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740424-vfb-stuttgart-feyenoord@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19740424
+DTEND;VALUE=DATE:19740425
+SUMMARY:VfB Stuttgart 2-2 Feyenoord
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Neckarstadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810916-hajduk-split-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19810916
+DTEND;VALUE=DATE:19810917
+SUMMARY:STUTTGART | Evropska liga | Prvi krog | ✈️ | Hajduk Split 🇭
+ 🇷
+DESCRIPTION:Začetek: 19:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Stadion Poljud\, Split
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810916-hajduk-split-vfb-stuttgart@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19810916T170000Z
+DTEND:19810916T184500Z
+SUMMARY:Hajduk Split 3-1 VfB Stuttgart
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Stadion Poljud\, Split
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810930-vfb-stuttgart-hajduk-split-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19810930
+DTEND;VALUE=DATE:19811001
+SUMMARY:STUTTGART | Evropska liga | Prvi krog | 🏟️ | Hajduk Split 🇭
+ 🇷
+DESCRIPTION:Začetek: 18:30 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Neckarstadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810930-vfb-stuttgart-hajduk-split@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19810930T173000Z
+DTEND:19810930T191500Z
+SUMMARY:VfB Stuttgart 2-2 Hajduk Split
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Neckarstadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000914-vfb-stuttgart-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20000914
+DTEND;VALUE=DATE:20000915
+SUMMARY:STUTTGART | Evropska liga | Prvi krog | 🏟️ | Heart of Midlothi
+ an 🇬🇧
+DESCRIPTION:Začetek: 20:30 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000914-vfb-stuttgart-heart-of-midlothian@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20000914T183000Z
+DTEND:20000914T201500Z
+SUMMARY:VfB Stuttgart 1-0 Heart of Midlothian
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000928-heart-of-midlothian-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20000928
+DTEND;VALUE=DATE:20000929
+SUMMARY:STUTTGART | Evropska liga | Prvi krog | ✈️ | Heart of Midlothia
+ n 🇬🇧
+DESCRIPTION:Začetek: 22:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Tynecastle Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000928-heart-of-midlothian-vfb-stuttgart@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20000928T200000Z
+DTEND:20000928T214500Z
+SUMMARY:Heart of Midlothian 3-2 VfB Stuttgart
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Tynecastle Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20001026-tirol-innsbruck-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20001026
+DTEND;VALUE=DATE:20001027
+SUMMARY:STUTTGART | Evropska liga | Drugi krog | ✈️ | Tirol Innsbruck
+DESCRIPTION:Začetek: 16:30 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Tivoli-Neu\, Innsbruck
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20001026-tirol-innsbruck-vfb-stuttgart@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20001026T143000Z
+DTEND:20001026T161500Z
+SUMMARY:Tirol Innsbruck 1-0 VfB Stuttgart
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Tivoli-Neu\, Innsbruck
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20001109-vfb-stuttgart-tirol-innsbruck-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20001109
+DTEND;VALUE=DATE:20001110
+SUMMARY:STUTTGART | Evropska liga | Drugi krog | 🏟️ | Tirol Innsbruck
+DESCRIPTION:Začetek: 18:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20001109-vfb-stuttgart-tirol-innsbruck@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20001109T170000Z
+DTEND:20001109T184500Z
+SUMMARY:VfB Stuttgart 3-1 Tirol Innsbruck
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20001123-feyenoord-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20001123
+DTEND;VALUE=DATE:20001124
+SUMMARY:STUTTGART | Evropska liga | Tretji krog | ✈️ | Feyenoord 🇳
+ 🇱
+DESCRIPTION:Začetek: 20:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20001123-feyenoord-vfb-stuttgart@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20001123T190000Z
+DTEND:20001123T204500Z
+SUMMARY:Feyenoord 2-2 VfB Stuttgart
+DESCRIPTION:Evropska liga UEFA
+LOCATION:De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20001205-vfb-stuttgart-feyenoord-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20001205
+DTEND;VALUE=DATE:20001206
+SUMMARY:STUTTGART | Evropska liga | Tretji krog | 🏟️ | Feyenoord 🇳
+ 🇱
+DESCRIPTION:Začetek: 16:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20001205-vfb-stuttgart-feyenoord@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20001205T150000Z
+DTEND:20001205T164500Z
+SUMMARY:VfB Stuttgart 2-1 Feyenoord
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010215-vfb-stuttgart-celta-de-vigo-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20010215
+DTEND;VALUE=DATE:20010216
+SUMMARY:STUTTGART | Evropska liga | Četrti krog | 🏟️ | Celta de Vigo 
+ 🇪🇸
+DESCRIPTION:Začetek: 20:30 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010215-vfb-stuttgart-celta-de-vigo@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20010215T193000Z
+DTEND:20010215T211500Z
+SUMMARY:VfB Stuttgart 0-0 Celta de Vigo
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010222-celta-de-vigo-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20010222
+DTEND;VALUE=DATE:20010223
+SUMMARY:STUTTGART | Evropska liga | Četrti krog | ✈️ | Celta de Vigo 
+ 🇪🇸
+DESCRIPTION:Začetek: 22:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Balaídos\, Vigo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010222-celta-de-vigo-vfb-stuttgart@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20010222T210000Z
+DTEND:20010222T224500Z
+SUMMARY:Celta de Vigo 2-1 VfB Stuttgart
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Balaídos\, Vigo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-vfb-stuttgart-ventspils-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20020919
+DTEND;VALUE=DATE:20020920
+SUMMARY:STUTTGART | Evropska liga | Prvi krog | 🏟️ | Ventspils
+DESCRIPTION:Začetek: 18:15 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-vfb-stuttgart-ventspils@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20020919T161500Z
+DTEND:20020919T180000Z
+SUMMARY:VfB Stuttgart 4-1 Ventspils
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-ventspils-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20021003
+DTEND;VALUE=DATE:20021004
+SUMMARY:STUTTGART | Evropska liga | Prvi krog | ✈️ | Ventspils
+DESCRIPTION:Začetek: 20:15 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Skonto Stadium\, Riga
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-ventspils-vfb-stuttgart@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20021003T181500Z
+DTEND:20021003T200000Z
+SUMMARY:Ventspils 1-4 VfB Stuttgart
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Skonto Stadium\, Riga
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021031-ferencvarosi-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20021031
+DTEND;VALUE=DATE:20021101
+SUMMARY:STUTTGART | Evropska liga | Drugi krog | ✈️ | Ferencvarosi 🇭
+ 🇺
+DESCRIPTION:Začetek: 18:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Stadion Albert Flórián\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021031-ferencvarosi-vfb-stuttgart@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20021031T170000Z
+DTEND:20021031T184500Z
+SUMMARY:Ferencvarosi 0-0 VfB Stuttgart
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Stadion Albert Flórián\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021112-vfb-stuttgart-ferencvarosi-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20021112
+DTEND;VALUE=DATE:20021113
+SUMMARY:STUTTGART | Evropska liga | Drugi krog | 🏟️ | Ferencvarosi 
+ 🇭🇺
+DESCRIPTION:Začetek: 18:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021112-vfb-stuttgart-ferencvarosi@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20021112T170000Z
+DTEND:20021112T184500Z
+SUMMARY:VfB Stuttgart 2-0 Ferencvarosi
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021128-club-brugge-kv-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20021128
+DTEND;VALUE=DATE:20021129
+SUMMARY:STUTTGART | Evropska liga | Tretji krog | ✈️ | Club Brugge KV 
+ 🇧🇪
+DESCRIPTION:Začetek: 20:30 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Jan Breydel Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021128-club-brugge-kv-vfb-stuttgart@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20021128T193000Z
+DTEND:20021128T211500Z
+SUMMARY:Club Brugge KV 1-2 VfB Stuttgart
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Jan Breydel Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021212-vfb-stuttgart-club-brugge-kv-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20021212
+DTEND;VALUE=DATE:20021213
+SUMMARY:STUTTGART | Evropska liga | Tretji krog | 🏟️ | Club Brugge KV 
+ 🇧🇪
+DESCRIPTION:Začetek: 20:30 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021212-vfb-stuttgart-club-brugge-kv@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20021212T193000Z
+DTEND:20021212T211500Z
+SUMMARY:VfB Stuttgart 1-0 Club Brugge KV
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030220-celtic-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20030220
+DTEND;VALUE=DATE:20030221
+SUMMARY:STUTTGART | Evropska liga | Četrti krog | ✈️ | Celtic 🇬🇧
+DESCRIPTION:Začetek: 21:30 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Celtic Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030220-celtic-vfb-stuttgart@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20030220T203000Z
+DTEND:20030220T221500Z
+SUMMARY:Celtic 3-1 VfB Stuttgart
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Celtic Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030227-vfb-stuttgart-celtic-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20030227
+DTEND;VALUE=DATE:20030228
+SUMMARY:STUTTGART | Evropska liga | Četrti krog | 🏟️ | Celtic 🇬
+ 🇧
+DESCRIPTION:Začetek: 19:30 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030227-vfb-stuttgart-celtic@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20030227T183000Z
+DTEND:20030227T201500Z
+SUMMARY:VfB Stuttgart 3-2 Celtic
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040916-ujpest-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20040916
+DTEND;VALUE=DATE:20040917
+SUMMARY:STUTTGART | Evropska liga | Prvi krog | ✈️ | Újpest
+DESCRIPTION:Začetek: 20:30 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Megyeri úti Stadium\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040916-ujpest-vfb-stuttgart@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20040916T183000Z
+DTEND:20040916T201500Z
+SUMMARY:Újpest 1-3 VfB Stuttgart
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Megyeri úti Stadium\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-vfb-stuttgart-ujpest-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20040930
+DTEND;VALUE=DATE:20041001
+SUMMARY:STUTTGART | Evropska liga | Prvi krog | 🏟️ | Újpest
+DESCRIPTION:Začetek: 18:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-vfb-stuttgart-ujpest@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20040930T160000Z
+DTEND:20040930T174500Z
+SUMMARY:VfB Stuttgart 4-0 Újpest
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041021-ksk-beveren-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20041021
+DTEND;VALUE=DATE:20041022
+SUMMARY:STUTTGART | Evropska liga | K1 | ✈️ | KSK Beveren
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Freethiel Stadion\, Beveren
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041021-ksk-beveren-vfb-stuttgart@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20041021T184500Z
+DTEND:20041021T203000Z
+SUMMARY:KSK Beveren 1-5 VfB Stuttgart
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Freethiel Stadion\, Beveren
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041104-vfb-stuttgart-benfica-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20041104
+DTEND;VALUE=DATE:20041105
+SUMMARY:STUTTGART | Evropska liga | K2 | 🏟️ | Benfica 🇵🇹
+DESCRIPTION:Začetek: 18:15 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041104-vfb-stuttgart-benfica@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20041104T171500Z
+DTEND:20041104T190000Z
+SUMMARY:VfB Stuttgart 3-0 Benfica
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041125-sc-heerenveen-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20041125
+DTEND;VALUE=DATE:20041126
+SUMMARY:STUTTGART | Evropska liga | K3 | ✈️ | sc Heerenveen
+DESCRIPTION:Začetek: 21:30 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Abe Lenstra Stadion\, Heerenveen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041125-sc-heerenveen-vfb-stuttgart@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20041125T203000Z
+DTEND:20041125T221500Z
+SUMMARY:sc Heerenveen 1-0 VfB Stuttgart
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Abe Lenstra Stadion\, Heerenveen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041215-vfb-stuttgart-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20041215
+DTEND;VALUE=DATE:20041216
+SUMMARY:STUTTGART | Evropska liga | K5 | 🏟️ | Dinamo Zagreb 🇭🇷
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041215-vfb-stuttgart-dinamo-zagreb@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20041215T194500Z
+DTEND:20041215T213000Z
+SUMMARY:VfB Stuttgart 2-1 Dinamo Zagreb
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050216-parma-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20050216
+DTEND;VALUE=DATE:20050217
+SUMMARY:STUTTGART | Evropska liga | Šestnajstina finala | ✈️ | Parma
+DESCRIPTION:Začetek: 20:30 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Stadio Ennio Tardini\, Parma
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050216-parma-vfb-stuttgart@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20050216T193000Z
+DTEND:20050216T211500Z
+SUMMARY:Parma 0-0 VfB Stuttgart
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Stadio Ennio Tardini\, Parma
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050224-vfb-stuttgart-parma-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20050224
+DTEND;VALUE=DATE:20050225
+SUMMARY:STUTTGART | Evropska liga | Šestnajstina finala | 🏟️ | Parma
+DESCRIPTION:Začetek: 20:30 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050224-vfb-stuttgart-parma@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20050224T193000Z
+DTEND:20050224T211500Z
+SUMMARY:VfB Stuttgart 0-2 Parma
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-vfb-stuttgart-domzale-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20050915
+DTEND;VALUE=DATE:20050916
+SUMMARY:STUTTGART | Evropska liga | Prvi krog | 🏟️ | Domžale
+DESCRIPTION:Začetek: 16:30 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-vfb-stuttgart-domzale@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20050915T143000Z
+DTEND:20050915T161500Z
+SUMMARY:VfB Stuttgart 2-0 Domžale
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-domzale-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20050929
+DTEND;VALUE=DATE:20050930
+SUMMARY:STUTTGART | Evropska liga | Prvi krog | ✈️ | Domžale
+DESCRIPTION:Začetek: 14:15 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Sports Park\, Domžale
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-domzale-vfb-stuttgart@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20050929T121500Z
+DTEND:20050929T140000Z
+SUMMARY:Domžale 1-0 VfB Stuttgart
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Sports Park\, Domžale
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051020-stade-rennais-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20051020
+DTEND;VALUE=DATE:20051021
+SUMMARY:STUTTGART | Evropska liga | K1 | ✈️ | Stade Rennais 🇫🇷
+DESCRIPTION:Začetek: 18:15 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Stade de la Route de Lorient\, Rennes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051020-stade-rennais-vfb-stuttgart@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20051020T161500Z
+DTEND:20051020T180000Z
+SUMMARY:Stade Rennais 0-2 VfB Stuttgart
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Stade de la Route de Lorient\, Rennes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051103-vfb-stuttgart-shakhtar-donetsk-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20051103
+DTEND;VALUE=DATE:20051104
+SUMMARY:STUTTGART | Evropska liga | K2 | 🏟️ | Shakhtar Donetsk 🇺
+ 🇦
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051103-vfb-stuttgart-shakhtar-donetsk@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20051103T194500Z
+DTEND:20051103T213000Z
+SUMMARY:VfB Stuttgart 0-2 Shakhtar Donetsk
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051124-paok-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20051124
+DTEND;VALUE=DATE:20051125
+SUMMARY:STUTTGART | Evropska liga | K3 | ✈️ | PAOK 🇬🇷
+DESCRIPTION:Začetek: 17:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051124-paok-vfb-stuttgart@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20051124T160000Z
+DTEND:20051124T174500Z
+SUMMARY:PAOK 1-2 VfB Stuttgart
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051214-vfb-stuttgart-rapid-bucuresti-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20051214
+DTEND;VALUE=DATE:20051215
+SUMMARY:STUTTGART | Evropska liga | K5 | 🏟️ | Rapid București
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051214-vfb-stuttgart-rapid-bucuresti@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20051214T194500Z
+DTEND:20051214T213000Z
+SUMMARY:VfB Stuttgart 2-1 Rapid București
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060216-vfb-stuttgart-middlesbrough-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20060216
+DTEND;VALUE=DATE:20060217
+SUMMARY:STUTTGART | Evropska liga | Šestnajstina finala | 🏟️ | Middle
+ sbrough
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060216-vfb-stuttgart-middlesbrough@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20060216T194500Z
+DTEND:20060216T213000Z
+SUMMARY:VfB Stuttgart 1-2 Middlesbrough
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060223-middlesbrough-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20060223
+DTEND;VALUE=DATE:20060224
+SUMMARY:STUTTGART | Evropska liga | Šestnajstina finala | ✈️ | Middles
+ brough
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Riverside Stadium\, Middlesbrough
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060223-middlesbrough-vfb-stuttgart@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20060223T194500Z
+DTEND:20060223T213000Z
+SUMMARY:Middlesbrough 0-1 VfB Stuttgart
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Riverside Stadium\, Middlesbrough
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080918-cherno-more-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20080918
+DTEND;VALUE=DATE:20080919
+SUMMARY:STUTTGART | Evropska liga | Prvi krog | ✈️ | Cherno More
+DESCRIPTION:Začetek: 17:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080918-cherno-more-vfb-stuttgart@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20080918T150000Z
+DTEND:20080918T164500Z
+SUMMARY:Cherno More 1-2 VfB Stuttgart
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081002-vfb-stuttgart-cherno-more-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20081002
+DTEND;VALUE=DATE:20081003
+SUMMARY:STUTTGART | Evropska liga | Prvi krog | 🏟️ | Cherno More
+DESCRIPTION:Začetek: 18:15 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081002-vfb-stuttgart-cherno-more@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20081002T161500Z
+DTEND:20081002T180000Z
+SUMMARY:VfB Stuttgart 2-2 Cherno More
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081023-sevilla-fc-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20081023
+DTEND;VALUE=DATE:20081024
+SUMMARY:STUTTGART | Evropska liga | K1 | ✈️ | Sevilla FC
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Ramón Sánchez Pizjuán Stadium\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081023-sevilla-fc-vfb-stuttgart@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20081023T184500Z
+DTEND:20081023T203000Z
+SUMMARY:Sevilla FC 2-0 VfB Stuttgart
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Ramón Sánchez Pizjuán Stadium\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081106-vfb-stuttgart-partizan-belgrade-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20081106
+DTEND;VALUE=DATE:20081107
+SUMMARY:STUTTGART | Evropska liga | K2 | 🏟️ | Partizan Belgrade
+DESCRIPTION:Začetek: 18:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081106-vfb-stuttgart-partizan-belgrade@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20081106T170000Z
+DTEND:20081106T184500Z
+SUMMARY:VfB Stuttgart 2-0 Partizan Belgrade
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081127-sampdoria-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20081127
+DTEND;VALUE=DATE:20081128
+SUMMARY:STUTTGART | Evropska liga | K3 | ✈️ | Sampdoria
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081127-sampdoria-vfb-stuttgart@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20081127T194500Z
+DTEND:20081127T213000Z
+SUMMARY:Sampdoria 1-1 VfB Stuttgart
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081218-vfb-stuttgart-standard-liege-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20081218
+DTEND;VALUE=DATE:20081219
+SUMMARY:STUTTGART | Evropska liga | K5 | 🏟️ | Standard Liège
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081218-vfb-stuttgart-standard-liege@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20081218T194500Z
+DTEND:20081218T213000Z
+SUMMARY:VfB Stuttgart 3-0 Standard Liège
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090218-zenit-saint-petersburg-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20090218
+DTEND;VALUE=DATE:20090219
+SUMMARY:STUTTGART | Evropska liga | Šestnajstina finala | ✈️ | Zenit S
+ aint Petersburg
+DESCRIPTION:Začetek: 18:15 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090218-zenit-saint-petersburg-vfb-stuttgart@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20090218T171500Z
+DTEND:20090218T190000Z
+SUMMARY:Zenit Saint Petersburg 2-1 VfB Stuttgart
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090226-vfb-stuttgart-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20090226
+DTEND;VALUE=DATE:20090227
+SUMMARY:STUTTGART | Evropska liga | Šestnajstina finala | 🏟️ | Zenit 
+ Saint Petersburg
+DESCRIPTION:Začetek: 20:45 (Europe/Madrid) · Evropska liga UEFA\nStadion:
+  Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090226-vfb-stuttgart-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20090226T194500Z
+DTEND:20090226T213000Z
+SUMMARY:VfB Stuttgart 1-2 Zenit Saint Petersburg
+DESCRIPTION:Evropska liga UEFA
+LOCATION:Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20100916-vfb-stuttgart-young-boys-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100916
 DTEND;VALUE=DATE:20100917
 SUMMARY:STUTTGART | Evropska liga | K1 | 🏟️ | Young Boys
@@ -17,7 +967,7 @@ DESCRIPTION:Začetek: 21:05 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100916-vfb-stuttgart-young-boys@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20100916T190500Z
 DTEND:20100916T205000Z
 SUMMARY:VfB Stuttgart 3-0 Young Boys
@@ -26,7 +976,7 @@ LOCATION:Mercedes-Benz Arena\, Stuttgart
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-odense-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100930
 DTEND;VALUE=DATE:20101001
 SUMMARY:STUTTGART | Evropska liga | K2 | ✈️ | Odense
@@ -35,7 +985,7 @@ DESCRIPTION:Začetek: 19:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-odense-vfb-stuttgart@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20100930T170000Z
 DTEND:20100930T184500Z
 SUMMARY:Odense 1-2 VfB Stuttgart
@@ -44,7 +994,7 @@ LOCATION:TRE-FOR Park\, Odense
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-vfb-stuttgart-getafe-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101021
 DTEND;VALUE=DATE:20101022
 SUMMARY:STUTTGART | Evropska liga | K3 | 🏟️ | Getafe 🇪🇸
@@ -53,7 +1003,7 @@ DESCRIPTION:Začetek: 19:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-vfb-stuttgart-getafe@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101021T170000Z
 DTEND:20101021T184500Z
 SUMMARY:VfB Stuttgart 1-0 Getafe
@@ -62,7 +1012,7 @@ LOCATION:Mercedes-Benz Arena\, Stuttgart
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-getafe-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101104
 DTEND;VALUE=DATE:20101105
 SUMMARY:STUTTGART | Evropska liga | K4 | ✈️ | Getafe 🇪🇸
@@ -71,7 +1021,7 @@ DESCRIPTION:Začetek: 21:05 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-getafe-vfb-stuttgart@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101104T200500Z
 DTEND:20101104T215000Z
 SUMMARY:Getafe 0-3 VfB Stuttgart
@@ -80,7 +1030,7 @@ LOCATION:Coliseum Alfonso Pérez\, Getafe
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101201-young-boys-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101201
 DTEND;VALUE=DATE:20101202
 SUMMARY:STUTTGART | Evropska liga | K5 | ✈️ | Young Boys
@@ -89,7 +1039,7 @@ DESCRIPTION:Začetek: 19:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101201-young-boys-vfb-stuttgart@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101201T180000Z
 DTEND:20101201T194500Z
 SUMMARY:Young Boys 4-2 VfB Stuttgart
@@ -98,7 +1048,7 @@ LOCATION:Stade de Suisse\, Bern
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101216-vfb-stuttgart-odense-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101216
 DTEND;VALUE=DATE:20101217
 SUMMARY:STUTTGART | Evropska liga | K6 | 🏟️ | Odense
@@ -107,7 +1057,7 @@ DESCRIPTION:Začetek: 21:05 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101216-vfb-stuttgart-odense@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101216T200500Z
 DTEND:20101216T215000Z
 SUMMARY:VfB Stuttgart 5-1 Odense
@@ -116,7 +1066,7 @@ LOCATION:Mercedes-Benz Arena\, Stuttgart
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110217-benfica-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110217
 DTEND;VALUE=DATE:20110218
 SUMMARY:STUTTGART | Evropska liga | Šestnajstina finala | ✈️ | Benfica
@@ -126,7 +1076,7 @@ DESCRIPTION:Začetek: 19:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110217-benfica-vfb-stuttgart@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110217T180000Z
 DTEND:20110217T194500Z
 SUMMARY:Benfica 2-1 VfB Stuttgart
@@ -135,7 +1085,7 @@ LOCATION:Estádio da Luz\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110224-vfb-stuttgart-benfica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110224
 DTEND;VALUE=DATE:20110225
 SUMMARY:STUTTGART | Evropska liga | Šestnajstina finala | 🏟️ | Benfic
@@ -145,7 +1095,7 @@ DESCRIPTION:Začetek: 21:05 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110224-vfb-stuttgart-benfica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110224T200500Z
 DTEND:20110224T215000Z
 SUMMARY:VfB Stuttgart 0-2 Benfica
@@ -154,7 +1104,7 @@ LOCATION:Mercedes-Benz Arena\, Stuttgart
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120920-vfb-stuttgart-fcsb-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120920
 DTEND;VALUE=DATE:20120921
 SUMMARY:STUTTGART | Evropska liga | K1 | 🏟️ | FCSB
@@ -163,7 +1113,7 @@ DESCRIPTION:Začetek: 19:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120920-vfb-stuttgart-fcsb@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120920T170000Z
 DTEND:20120920T184500Z
 SUMMARY:VfB Stuttgart 2-2 FCSB
@@ -172,7 +1122,7 @@ LOCATION:Mercedes-Benz Arena\, Stuttgart
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121004-molde-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121004
 DTEND;VALUE=DATE:20121005
 SUMMARY:STUTTGART | Evropska liga | K2 | ✈️ | Molde
@@ -181,7 +1131,7 @@ DESCRIPTION:Začetek: 21:05 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121004-molde-vfb-stuttgart@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20121004T190500Z
 DTEND:20121004T205000Z
 SUMMARY:Molde 2-0 VfB Stuttgart
@@ -190,7 +1140,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121025-vfb-stuttgart-fc-kopenhagen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121025
 DTEND;VALUE=DATE:20121026
 SUMMARY:STUTTGART | Evropska liga | K3 | 🏟️ | FC Kopenhagen 🇩🇰
@@ -199,7 +1149,7 @@ DESCRIPTION:Začetek: 21:05 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121025-vfb-stuttgart-fc-kopenhagen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20121025T190500Z
 DTEND:20121025T205000Z
 SUMMARY:VfB Stuttgart 0-0 FC Kopenhagen
@@ -208,7 +1158,7 @@ LOCATION:Mercedes-Benz Arena\, Stuttgart
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121108-fc-kopenhagen-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121108
 DTEND;VALUE=DATE:20121109
 SUMMARY:STUTTGART | Evropska liga | K4 | ✈️ | FC Kopenhagen 🇩🇰
@@ -217,7 +1167,7 @@ DESCRIPTION:Začetek: 19:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121108-fc-kopenhagen-vfb-stuttgart@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20121108T180000Z
 DTEND:20121108T194500Z
 SUMMARY:FC Kopenhagen 0-2 VfB Stuttgart
@@ -226,7 +1176,7 @@ LOCATION:Parken Stadium\, Copenhagen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121122-fcsb-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121122
 DTEND;VALUE=DATE:20121123
 SUMMARY:STUTTGART | Evropska liga | K5 | ✈️ | FCSB
@@ -235,7 +1185,7 @@ DESCRIPTION:Začetek: 21:05 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121122-fcsb-vfb-stuttgart@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20121122T200500Z
 DTEND:20121122T215000Z
 SUMMARY:FCSB 1-5 VfB Stuttgart
@@ -244,7 +1194,7 @@ LOCATION:Arena Națională\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121206-vfb-stuttgart-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121206
 DTEND;VALUE=DATE:20121207
 SUMMARY:STUTTGART | Evropska liga | K6 | 🏟️ | Molde
@@ -253,7 +1203,7 @@ DESCRIPTION:Začetek: 19:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121206-vfb-stuttgart-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20121206T180000Z
 DTEND:20121206T194500Z
 SUMMARY:VfB Stuttgart 0-1 Molde
@@ -262,7 +1212,7 @@ LOCATION:Mercedes-Benz Arena\, Stuttgart
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130214-vfb-stuttgart-genk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130214
 DTEND;VALUE=DATE:20130215
 SUMMARY:STUTTGART | Evropska liga | Šestnajstina finala | 🏟️ | Genk
@@ -271,7 +1221,7 @@ DESCRIPTION:Začetek: 21:05 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130214-vfb-stuttgart-genk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130214T200500Z
 DTEND:20130214T215000Z
 SUMMARY:VfB Stuttgart 1-1 Genk
@@ -280,7 +1230,7 @@ LOCATION:Mercedes-Benz Arena\, Stuttgart
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130221-genk-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130221
 DTEND;VALUE=DATE:20130222
 SUMMARY:STUTTGART | Evropska liga | Šestnajstina finala | ✈️ | Genk
@@ -289,7 +1239,7 @@ DESCRIPTION:Začetek: 19:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130221-genk-vfb-stuttgart@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130221T180000Z
 DTEND:20130221T194500Z
 SUMMARY:Genk 0-2 VfB Stuttgart
@@ -298,7 +1248,7 @@ LOCATION:Cristal Arena\, Genk
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130307-vfb-stuttgart-s-s-lazio-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130307
 DTEND;VALUE=DATE:20130308
 SUMMARY:STUTTGART | Evropska liga | Osmina finala | 🏟️ | S.S. Lazio
@@ -307,7 +1257,7 @@ DESCRIPTION:Začetek: 19:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130307-vfb-stuttgart-s-s-lazio@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130307T180000Z
 DTEND:20130307T194500Z
 SUMMARY:VfB Stuttgart 0-2 S.S. Lazio
@@ -316,7 +1266,7 @@ LOCATION:Mercedes-Benz Arena\, Stuttgart
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130314-s-s-lazio-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130314
 DTEND;VALUE=DATE:20130315
 SUMMARY:STUTTGART | Evropska liga | Osmina finala | ✈️ | S.S. Lazio
@@ -325,7 +1275,7 @@ DESCRIPTION:Začetek: 21:05 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130314-s-s-lazio-vfb-stuttgart@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130314T200500Z
 DTEND:20130314T215000Z
 SUMMARY:S.S. Lazio 3-1 VfB Stuttgart
@@ -334,7 +1284,7 @@ LOCATION:Stadio Olimpico\, Rome
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250925-vfb-stuttgart-celta-de-vigo-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250925
 DTEND;VALUE=DATE:20250926
 SUMMARY:STUTTGART | Evropska liga | K1 | 🏟️ | Celta de Vigo 🇪🇸
@@ -343,7 +1293,7 @@ DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250925-vfb-stuttgart-celta-de-vigo@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250925T190000Z
 DTEND:20250925T204500Z
 SUMMARY:VfB Stuttgart 2-1 Celta de Vigo
@@ -352,7 +1302,7 @@ LOCATION:MHPArena\, Stuttgart
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251002-fc-basel-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251002
 DTEND;VALUE=DATE:20251003
 SUMMARY:STUTTGART | Evropska liga | K2 | ✈️ | FC Basel
@@ -361,7 +1311,7 @@ DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251002-fc-basel-vfb-stuttgart@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20251002T190000Z
 DTEND:20251002T204500Z
 SUMMARY:FC Basel 2-0 VfB Stuttgart
@@ -370,7 +1320,7 @@ LOCATION:St. Jakob-Park\, Basel
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251023-fenerbahce-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251023
 DTEND;VALUE=DATE:20251024
 SUMMARY:STUTTGART | Evropska liga | K3 | ✈️ | Fenerbahçe 🇹🇷
@@ -379,7 +1329,7 @@ DESCRIPTION:Začetek: 17:45 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251023-fenerbahce-vfb-stuttgart@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20251023T154500Z
 DTEND:20251023T173000Z
 SUMMARY:Fenerbahçe 1-0 VfB Stuttgart
@@ -388,7 +1338,7 @@ LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251106-vfb-stuttgart-feyenoord-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251106
 DTEND;VALUE=DATE:20251107
 SUMMARY:STUTTGART | Evropska liga | K4 | 🏟️ | Feyenoord 🇳🇱
@@ -397,7 +1347,7 @@ DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251106-vfb-stuttgart-feyenoord@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20251106T200000Z
 DTEND:20251106T214500Z
 SUMMARY:VfB Stuttgart 2-0 Feyenoord
@@ -406,7 +1356,7 @@ LOCATION:MHPArena\, Stuttgart
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251127-go-ahead-eagles-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251127
 DTEND;VALUE=DATE:20251128
 SUMMARY:STUTTGART | Evropska liga | K5 | ✈️ | Go Ahead Eagles
@@ -415,7 +1365,7 @@ DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251127-go-ahead-eagles-vfb-stuttgart@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20251127T200000Z
 DTEND:20251127T214500Z
 SUMMARY:Go Ahead Eagles 0-4 VfB Stuttgart
@@ -424,7 +1374,7 @@ LOCATION:De Adelaarshorst\, Deventer
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251211-vfb-stuttgart-maccabi-tel-aviv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251211
 DTEND;VALUE=DATE:20251212
 SUMMARY:STUTTGART | Evropska liga | K6 | 🏟️ | Maccabi Tel Aviv 🇮
@@ -434,7 +1384,7 @@ DESCRIPTION:Začetek: 18:45 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251211-vfb-stuttgart-maccabi-tel-aviv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20251211T174500Z
 DTEND:20251211T193000Z
 SUMMARY:VfB Stuttgart 4-1 Maccabi Tel Aviv
@@ -443,7 +1393,7 @@ LOCATION:MHPArena\, Stuttgart
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260122-as-roma-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260122
 DTEND;VALUE=DATE:20260123
 SUMMARY:STUTTGART | Evropska liga | K7 | ✈️ | AS Roma 🇮🇹
@@ -452,7 +1402,7 @@ DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260122-as-roma-vfb-stuttgart@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260122T200000Z
 DTEND:20260122T214500Z
 SUMMARY:AS Roma 2-0 VfB Stuttgart
@@ -461,7 +1411,7 @@ LOCATION:Stadio Olimpico\, Rome
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260129-vfb-stuttgart-young-boys-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260129
 DTEND;VALUE=DATE:20260130
 SUMMARY:STUTTGART | Evropska liga | K8 | 🏟️ | Young Boys
@@ -470,7 +1420,7 @@ DESCRIPTION:Začetek: 21:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260129-vfb-stuttgart-young-boys@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260129T200000Z
 DTEND:20260129T214500Z
 SUMMARY:VfB Stuttgart 3-2 Young Boys
@@ -479,7 +1429,7 @@ LOCATION:MHPArena\, Stuttgart
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260219-celtic-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260219
 DTEND;VALUE=DATE:20260220
 SUMMARY:STUTTGART | Evropska liga | Končnica | ✈️ | Celtic 🇬🇧
@@ -488,7 +1438,7 @@ DESCRIPTION:Začetek: 22:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260219-celtic-vfb-stuttgart@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260219T210000Z
 DTEND:20260219T224500Z
 SUMMARY:Celtic 1-4 VfB Stuttgart
@@ -497,7 +1447,7 @@ LOCATION:Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260226-vfb-stuttgart-celtic-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260226
 DTEND;VALUE=DATE:20260227
 SUMMARY:STUTTGART | Evropska liga | Končnica | 🏟️ | Celtic 🇬🇧
@@ -506,7 +1456,7 @@ DESCRIPTION:Začetek: 18:45 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260226-vfb-stuttgart-celtic@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260226T174500Z
 DTEND:20260226T193000Z
 SUMMARY:VfB Stuttgart 0-1 Celtic
@@ -515,7 +1465,7 @@ LOCATION:MHPArena\, Stuttgart
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260312-vfb-stuttgart-fc-porto-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260312
 DTEND;VALUE=DATE:20260313
 SUMMARY:STUTTGART | Evropska liga | Osmina finala | 🏟️ | FC Porto 🇵
@@ -525,7 +1475,7 @@ DESCRIPTION:Začetek: 18:45 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260312-vfb-stuttgart-fc-porto@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260312T174500Z
 DTEND:20260312T193000Z
 SUMMARY:VfB Stuttgart 1-2 FC Porto
@@ -534,7 +1484,7 @@ LOCATION:MHPArena\, Stuttgart
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260319-fc-porto-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260319
 DTEND;VALUE=DATE:20260320
 SUMMARY:STUTTGART | Evropska liga | Osmina finala | ✈️ | FC Porto 🇵
@@ -544,7 +1494,7 @@ DESCRIPTION:Začetek: 22:00 (Europe/Madrid) · Evropska liga UEFA\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260319-fc-porto-vfb-stuttgart@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260319T210000Z
 DTEND:20260319T224500Z
 SUMMARY:FC Porto 2-0 VfB Stuttgart

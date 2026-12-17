@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Juventus · Heimsálfubikarinn
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:intercontinental-19731128-juventus-independiente-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19731128
+DTEND;VALUE=DATE:19731129
+SUMMARY:JUVENTUS | Heimsálfubikarinn | Úrslitaleikur | 🏟️ | Independ
+ iente
+DESCRIPTION:Upphaf leiks: 15:30 (Europe/Madrid) · Heimsálfubikar FIFA\nLe
+ ikvangur: Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-19731128-juventus-independiente@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19731128T143000Z
+DTEND:19731128T161500Z
+SUMMARY:Juventus 0-1 Independiente
+DESCRIPTION:Heimsálfubikar FIFA
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-19851208-juventus-argentinos-juniors-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851208
+DTEND;VALUE=DATE:19851209
+SUMMARY:JUVENTUS | Heimsálfubikarinn | Úrslitaleikur | 🏟️ | Argentin
+ os Juniors
+DESCRIPTION:Upphaf leiks: 04:00 (Europe/Madrid) · Heimsálfubikar FIFA\nLe
+ ikvangur: National Stadium\, Tokyo
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-19851208-juventus-argentinos-juniors@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19851208T030000Z
+DTEND:19851208T044500Z
+SUMMARY:Juventus 2-2 Argentinos Juniors
+DESCRIPTION:Heimsálfubikar FIFA\nJuventus won 4–2 on penalties.
+LOCATION:National Stadium\, Tokyo
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-19961126-juventus-river-plate-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19961126
+DTEND;VALUE=DATE:19961127
+SUMMARY:JUVENTUS | Heimsálfubikarinn | Úrslitaleikur | 🏟️ | River Pl
+ ate
+DESCRIPTION:Upphaf leiks: 11:10 (Europe/Madrid) · Heimsálfubikar FIFA\nLe
+ ikvangur: National Stadium\, Tokyo
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-19961126-juventus-river-plate@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19961126T101000Z
+DTEND:19961126T115500Z
+SUMMARY:Juventus 1-0 River Plate
+DESCRIPTION:Heimsálfubikar FIFA
+LOCATION:National Stadium\, Tokyo
+END:VEVENT
+END:VCALENDAR

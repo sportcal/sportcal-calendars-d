@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Valencia · Ofurbikar UEFA
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:uefasupercup-19801125-nottingham-forest-valencia-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19801125
+DTEND;VALUE=DATE:19801126
+SUMMARY:VALENCIA | Ofurbikar UEFA | Úrslitaleikur - Fyrri leikur | ✈️ 
+ | Nottingham Forest
+DESCRIPTION:Ofurbikar UEFA\nLeikvangur: City Ground\, Nottingham
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19801125-nottingham-forest-valencia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19801125
+DTEND;VALUE=DATE:19801126
+SUMMARY:Nottingham Forest 2-1 Valencia
+DESCRIPTION:Ofurbikar UEFA
+LOCATION:City Ground\, Nottingham
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19801217-valencia-nottingham-forest-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19801217
+DTEND;VALUE=DATE:19801218
+SUMMARY:VALENCIA | Ofurbikar UEFA | Úrslitaleikur - Seinni leikur | 🏟
+ ️ | Nottingham Forest
+DESCRIPTION:Ofurbikar UEFA\nLeikvangur: Estadi Luis Casanova\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19801217-valencia-nottingham-forest@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19801217
+DTEND;VALUE=DATE:19801218
+SUMMARY:Valencia 1-0 Nottingham Forest
+DESCRIPTION:Ofurbikar UEFA
+LOCATION:Estadi Luis Casanova\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20040827-fc-porto-valencia-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20040827
+DTEND;VALUE=DATE:20040828
+SUMMARY:VALENCIA | Ofurbikar UEFA | Úrslitaleikur | ✈️ | FC Porto 🇵
+ 🇹
+DESCRIPTION:Upphaf leiks: 20:45 (Europe/Madrid) · Ofurbikar UEFA\nLeikvang
+ ur: Stade Louis II\, Monaco
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20040827-fc-porto-valencia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20040827T184500Z
+DTEND:20040827T203000Z
+SUMMARY:FC Porto 1-2 Valencia
+DESCRIPTION:Ofurbikar UEFA
+LOCATION:Stade Louis II\, Monaco
+END:VEVENT
+END:VCALENDAR

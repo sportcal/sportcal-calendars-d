@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Panathinaikos · Interkontinentálny pohár
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:intercontinental-19711215-panathinaikos-nacional-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19711215
+DTEND;VALUE=DATE:19711216
+SUMMARY:PANATHINAIKOS | Interkontinentálny pohár | Finále - Prvý zápas
+  | 🏟️ | Nacional 🇺🇾
+DESCRIPTION:Interkontinentálny pohár FIFA\nŠtadión: Karaiskakis Stadium
+ \, Piraeus
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-19711215-panathinaikos-nacional@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19711215
+DTEND;VALUE=DATE:19711216
+SUMMARY:Panathinaikos 1-1 Nacional
+DESCRIPTION:Interkontinentálny pohár FIFA
+LOCATION:Karaiskakis Stadium\, Piraeus
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-19711228-nacional-panathinaikos-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19711228
+DTEND;VALUE=DATE:19711229
+SUMMARY:PANATHINAIKOS | Interkontinentálny pohár | Finále - Odveta | ✈
+ ️ | Nacional 🇺🇾
+DESCRIPTION:Interkontinentálny pohár FIFA\nŠtadión: Estadio Centenario\
+ , Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-19711228-nacional-panathinaikos@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19711228
+DTEND;VALUE=DATE:19711229
+SUMMARY:Nacional 2-1 Panathinaikos
+DESCRIPTION:Interkontinentálny pohár FIFA
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+END:VCALENDAR

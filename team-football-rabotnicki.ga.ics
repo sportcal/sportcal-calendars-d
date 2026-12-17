@@ -1,0 +1,157 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rabotnicki · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Europa League\, Macedonian Cup.
+X-SPORTCAL-COMBINED:europa,kupmk
+BEGIN:VEVENT
+UID:europa-20060914-fc-basel-rabotnicki-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20060914
+DTEND;VALUE=DATE:20060915
+SUMMARY:RABOTNICKI | Sraith Europa | Céad babhta | ✈️ | FC Basel
+DESCRIPTION:Tús an chluiche: 20:00 (Europe/Madrid) · Sraith Europa UEFA\n
+ Staid: St. Jakob-Park\, Basel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-fc-basel-rabotnicki@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20060914T180000Z
+DTEND:20060914T194500Z
+SUMMARY:FC Basel 6-2 Rabotnicki
+DESCRIPTION:Sraith Europa UEFA
+LOCATION:St. Jakob-Park\, Basel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-rabotnicki-fc-basel-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20060928
+DTEND;VALUE=DATE:20060929
+SUMMARY:RABOTNICKI | Sraith Europa | Céad babhta | 🏟️ | FC Basel
+DESCRIPTION:Tús an chluiche: 19:30 (Europe/Madrid) · Sraith Europa UEFA\n
+ Staid: Philip II Arena\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-rabotnicki-fc-basel@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20060928T173000Z
+DTEND:20060928T191500Z
+SUMMARY:Rabotnicki 0-1 FC Basel
+DESCRIPTION:Sraith Europa UEFA
+LOCATION:Philip II Arena\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070920-rabotnicki-bolton-wanderers-fc-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:RABOTNICKI | Sraith Europa | Céad babhta | 🏟️ | Bolton Wander
+ ers FC
+DESCRIPTION:Sraith Europa UEFA\nStaid: Philip II Arena\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070920-rabotnicki-bolton-wanderers-fc@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:Rabotnicki 1-1 Bolton Wanderers FC
+DESCRIPTION:Sraith Europa UEFA
+LOCATION:Philip II Arena\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071004-bolton-wanderers-fc-rabotnicki-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20071004
+DTEND;VALUE=DATE:20071005
+SUMMARY:RABOTNICKI | Sraith Europa | Céad babhta | ✈️ | Bolton Wandere
+ rs FC
+DESCRIPTION:Sraith Europa UEFA\nStaid: Reebok Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071004-bolton-wanderers-fc-rabotnicki@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20071004
+DTEND;VALUE=DATE:20071005
+SUMMARY:Bolton Wanderers FC 1-0 Rabotnicki
+DESCRIPTION:Sraith Europa UEFA
+LOCATION:Reebok Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20210915-sloga-1934-rabotnicki-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20210915
+DTEND;VALUE=DATE:20210916
+SUMMARY:RABOTNIČKI | Corn an Mhacadóin Thuaidh | Céad babhta | ✈️ | 
+ Sloga 1934 🇲🇰
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Corn an Mhacadóin T
+ huaidh\nStaid: Stadion Filip II\, Vinica
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20210915-sloga-1934-rabotnicki@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20210915T130000Z
+DTEND:20210915T144500Z
+SUMMARY:Sloga 1934 0-3 Rabotnički
+DESCRIPTION:Corn an Mhacadóin Thuaidh
+LOCATION:Stadion Filip II\, Vinica
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20230920-teteks-rabotnicki-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20230920
+DTEND;VALUE=DATE:20230921
+SUMMARY:RABOTNIČKI | Corn an Mhacadóin Thuaidh | Céad babhta | ✈️ | 
+ Teteks 🇲🇰
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Corn an Mhacadóin T
+ huaidh\nStaid: AMS Stadium\, Tetovo
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20230920-teteks-rabotnicki@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20230920T130000Z
+DTEND:20230920T144500Z
+SUMMARY:Teteks 0-3 Rabotnički
+DESCRIPTION:Corn an Mhacadóin Thuaidh
+LOCATION:AMS Stadium\, Tetovo
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20231025-rabotnicki-shkendija-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20231025
+DTEND;VALUE=DATE:20231026
+SUMMARY:RABOTNIČKI | Corn an Mhacadóin Thuaidh | Dara babhta | 🏟️ | 
+ Shkëndija 🇲🇰
+DESCRIPTION:Tús an chluiche: 14:00 (Europe/Madrid) · Corn an Mhacadóin T
+ huaidh\nStaid: Petar Miloshevski Training Centre\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20231025-rabotnicki-shkendija@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20231025T120000Z
+DTEND:20231025T134500Z
+SUMMARY:Rabotnički 3-2 Shkëndija
+DESCRIPTION:Corn an Mhacadóin Thuaidh
+LOCATION:Petar Miloshevski Training Centre\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20231109-rabotnicki-shkupi-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20231109
+DTEND;VALUE=DATE:20231110
+SUMMARY:RABOTNIČKI | Corn an Mhacadóin Thuaidh | Cluichí ceathrú ceanna
+ is | 🏟️ | Shkupi 🇲🇰
+DESCRIPTION:Tús an chluiche: 13:00 (Europe/Madrid) · Corn an Mhacadóin T
+ huaidh\nStaid: Petar Miloshevski Training Centre\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20231109-rabotnicki-shkupi@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20231109T120000Z
+DTEND:20231109T134500Z
+SUMMARY:Rabotnički 0-1 Shkupi
+DESCRIPTION:Corn an Mhacadóin Thuaidh
+LOCATION:Petar Miloshevski Training Centre\, Skopje
+END:VEVENT
+END:VCALENDAR

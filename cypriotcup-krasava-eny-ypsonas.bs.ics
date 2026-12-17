@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:cypriotcup-20261014-spartakos-kitiou-krasava-eny-ypsonas-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:KRASAVA | Kiparski kup | Prvo kolo | ✈️ | Spartakos Kitiou 🇨
@@ -17,7 +17,7 @@ DESCRIPTION:Kiparski kup\nStadion: Kiti Community Stadium\, Kiti
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20261014-spartakos-kitiou-krasava-eny-ypsonas@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:Spartakos Kitiou 0-2 Krasava ENY Ypsonas
@@ -26,20 +26,19 @@ LOCATION:Kiti Community Stadium\, Kiti
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20261216-krasava-eny-ypsonas-asil-lysi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:KRASAVA | Kiparski kup | Drugo kolo | 🏟️ | ASIL Lysi 🇨🇾
-DESCRIPTION:Vrijeme početka čeka potvrdu · Kiparski kup
+DESCRIPTION:Kiparski kup\nStadion: Stelios Chari Stadium\, Ypsonas
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20261216-krasava-eny-ypsonas-asil-lysi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Krasava ENY Ypsonas - ASIL Lysi · TBD
-DESCRIPTION:Čeka se potvrda: vrijeme početka još nije zvanično. · Kipa
- rski kup
+SUMMARY:Krasava ENY Ypsonas 4-1 ASIL Lysi
+DESCRIPTION:Kiparski kup
 LOCATION:Stelios Chari Stadium\, Ypsonas
 END:VEVENT
 END:VCALENDAR

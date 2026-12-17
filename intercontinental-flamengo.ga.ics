@@ -7,8 +7,27 @@ X-WR-CALNAME:Flamengo · Corn Idir-ilchríochach
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:intercontinental-19811213-liverpool-flamengo-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19811213
+DTEND;VALUE=DATE:19811214
+SUMMARY:FLAMENGO | Corn Idir-ilchríochach | Cluiche ceannais | ✈️ | Li
+ verpool 🇬🇧
+DESCRIPTION:Tús an chluiche: 04:00 (Europe/Madrid) · Corn Idir-ilchríoch
+ ach FIFA\nStaid: National Stadium\, Tokyo
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-19811213-liverpool-flamengo@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19811213T030000Z
+DTEND:19811213T044500Z
+SUMMARY:Liverpool 0-3 Flamengo
+DESCRIPTION:Corn Idir-ilchríochach FIFA
+LOCATION:National Stadium\, Tokyo
+END:VEVENT
+BEGIN:VEVENT
 UID:intercontinental-20251210-cruz-azul-flamengo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251210
 DTEND;VALUE=DATE:20251211
 SUMMARY:FLAMENGO | Corn Idir-ilchríochach | Dara babhta | ✈️ | Cruz Az
@@ -18,7 +37,7 @@ DESCRIPTION:Tús an chluiche: 18:00 (Europe/Madrid) · Corn Idir-ilchríoch
 END:VEVENT
 BEGIN:VEVENT
 UID:intercontinental-20251210-cruz-azul-flamengo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20251210T170000Z
 DTEND:20251210T184500Z
 SUMMARY:Cruz Azul 1-2 Flamengo
@@ -27,7 +46,7 @@ LOCATION:Ahmad bin Ali Stadium\, Al Rayyan
 END:VEVENT
 BEGIN:VEVENT
 UID:intercontinental-20251213-flamengo-pyramids-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251213
 DTEND;VALUE=DATE:20251214
 SUMMARY:FLAMENGO | Corn Idir-ilchríochach | Cluiche díbeartha | 🏟️ |
@@ -37,7 +56,7 @@ DESCRIPTION:Tús an chluiche: 18:00 (Europe/Madrid) · Corn Idir-ilchríoch
 END:VEVENT
 BEGIN:VEVENT
 UID:intercontinental-20251213-flamengo-pyramids@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20251213T170000Z
 DTEND:20251213T184500Z
 SUMMARY:Flamengo 2-0 Pyramids
@@ -46,7 +65,7 @@ LOCATION:Ahmad bin Ali Stadium\, Al Rayyan
 END:VEVENT
 BEGIN:VEVENT
 UID:intercontinental-20251217-paris-saint-germain-flamengo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251217
 DTEND;VALUE=DATE:20251218
 SUMMARY:FLAMENGO | Corn Idir-ilchríochach | Cluiche ceannais | ✈️ | Pa
@@ -56,7 +75,7 @@ DESCRIPTION:Tús an chluiche: 18:00 (Europe/Madrid) · Corn Idir-ilchríoch
 END:VEVENT
 BEGIN:VEVENT
 UID:intercontinental-20251217-paris-saint-germain-flamengo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20251217T170000Z
 DTEND:20251217T184500Z
 SUMMARY:Paris Saint-Germain 1-1 Flamengo

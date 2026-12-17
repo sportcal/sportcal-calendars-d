@@ -9,7 +9,7 @@ X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Europa
 X-SPORTCAL-COMBINED:champions,cupwinnerscup,europa,superligadk
 BEGIN:VEVENT
 UID:champions-19860917-br-ndby-budapest-honved-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19860917
 DTEND;VALUE=DATE:19860918
 SUMMARY:BRØNDBY | Liga majstrov | Prvé kolo | 🏟️ | Budapest Honvéd
@@ -18,7 +18,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19860917-br-ndby-budapest-honved@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19860917T160000Z
 DTEND:19860917T174500Z
 SUMMARY:Brøndby 4-1 Budapest Honvéd
@@ -27,7 +27,7 @@ LOCATION:Brøndby Stadium\, Brøndby
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19861001-budapest-honved-br-ndby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19861001
 DTEND;VALUE=DATE:19861002
 SUMMARY:BRØNDBY | Liga majstrov | Prvé kolo | ✈️ | Budapest Honvéd
@@ -36,7 +36,7 @@ DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19861001-budapest-honved-br-ndby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19861001T160000Z
 DTEND:19861001T174500Z
 SUMMARY:Budapest Honvéd 2-2 Brøndby
@@ -45,7 +45,7 @@ LOCATION:Bozsik József Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19861022-br-ndby-bfc-dynamo-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19861022
 DTEND;VALUE=DATE:19861023
 SUMMARY:BRØNDBY | Liga majstrov | Druhé kolo | 🏟️ | BFC Dynamo
@@ -54,7 +54,7 @@ DESCRIPTION:Začiatok: 16:30 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19861022-br-ndby-bfc-dynamo@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19861022T153000Z
 DTEND:19861022T171500Z
 SUMMARY:Brøndby 2-1 BFC Dynamo
@@ -63,7 +63,7 @@ LOCATION:Brøndby Stadium\, Brøndby
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19861105-bfc-dynamo-br-ndby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19861105
 DTEND;VALUE=DATE:19861106
 SUMMARY:BRØNDBY | Liga majstrov | Druhé kolo | ✈️ | BFC Dynamo
@@ -72,7 +72,7 @@ DESCRIPTION:Začiatok: 12:30 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19861105-bfc-dynamo-br-ndby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19861105T113000Z
 DTEND:19861105T131500Z
 SUMMARY:BFC Dynamo 1-1 Brøndby
@@ -81,7 +81,7 @@ LOCATION:Dynamo-Stadion in Sportforum\, Berlin
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19870304-fc-porto-br-ndby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19870304
 DTEND;VALUE=DATE:19870305
 SUMMARY:BRØNDBY | Liga majstrov | Štvrťfinále | ✈️ | FC Porto 🇵
@@ -91,7 +91,7 @@ DESCRIPTION:Začiatok: 20:30 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19870304-fc-porto-br-ndby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19870304T193000Z
 DTEND:19870304T211500Z
 SUMMARY:FC Porto 1-0 Brøndby
@@ -100,7 +100,7 @@ LOCATION:Estádio das Antas\, Porto
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19870318-br-ndby-fc-porto-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19870318
 DTEND;VALUE=DATE:19870319
 SUMMARY:BRØNDBY | Liga majstrov | Štvrťfinále | 🏟️ | FC Porto 🇵
@@ -110,7 +110,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19870318-br-ndby-fc-porto@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19870318T170000Z
 DTEND:19870318T184500Z
 SUMMARY:Brøndby 1-1 FC Porto
@@ -118,8 +118,80 @@ DESCRIPTION:Liga majstrov UEFA
 LOCATION:Idrætsparken\, Copenhagen
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19870916-br-ndby-ifk-goteborg-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | 🏟️ | IFK Göteborg
+DESCRIPTION:Začiatok: 20:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Københavns Idrætspark\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870916-br-ndby-ifk-goteborg@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19870916T180000Z
+DTEND:19870916T194500Z
+SUMMARY:Brøndby 2-1 IFK Göteborg
+DESCRIPTION:Európska liga UEFA
+LOCATION:Københavns Idrætspark\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870930-ifk-goteborg-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | ✈️ | IFK Göteborg
+DESCRIPTION:Európska liga UEFA\nŠtadión: Ullevi\, Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870930-ifk-goteborg-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:IFK Göteborg 0-0 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Ullevi\, Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871021-br-ndby-sportul-studentesc-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19871021
+DTEND;VALUE=DATE:19871022
+SUMMARY:BRØNDBY | Európska liga | Druhé kolo | 🏟️ | Sportul Studen
+ țesc
+DESCRIPTION:Európska liga UEFA\nŠtadión: Brøndby Stadion\, Brøndbyvest
+ er
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871021-br-ndby-sportul-studentesc@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19871021
+DTEND;VALUE=DATE:19871022
+SUMMARY:Brøndby 3-0 Sportul Studențesc
+DESCRIPTION:Európska liga UEFA
+LOCATION:Brøndby Stadion\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871104-sportul-studentesc-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19871104
+DTEND;VALUE=DATE:19871105
+SUMMARY:BRØNDBY | Európska liga | Druhé kolo | ✈️ | Sportul Studenț
+ esc
+DESCRIPTION:Európska liga UEFA\nŠtadión: Stadionul Regie\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871104-sportul-studentesc-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19871104
+DTEND;VALUE=DATE:19871105
+SUMMARY:Sportul Studențesc 3-0 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Stadionul Regie\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19880907-club-brugge-kv-br-ndby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19880907
 DTEND;VALUE=DATE:19880908
 SUMMARY:BRØNDBY | Liga majstrov | Prvé kolo | ✈️ | Club Brugge KV 
@@ -129,7 +201,7 @@ DESCRIPTION:Začiatok: 20:00 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19880907-club-brugge-kv-br-ndby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19880907T180000Z
 DTEND:19880907T194500Z
 SUMMARY:Club Brugge KV 1-0 Brøndby
@@ -138,7 +210,7 @@ LOCATION:Olympiastadion\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19881005-br-ndby-club-brugge-kv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19881005
 DTEND;VALUE=DATE:19881006
 SUMMARY:BRØNDBY | Liga majstrov | Prvé kolo | 🏟️ | Club Brugge KV 
@@ -148,7 +220,7 @@ DESCRIPTION:Liga majstrov UEFA\nŠtadión: Brøndby Stadion\, Brøndbyveste
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19881005-br-ndby-club-brugge-kv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19881005
 DTEND;VALUE=DATE:19881006
 SUMMARY:Brøndby 2-1 Club Brugge KV
@@ -157,7 +229,7 @@ LOCATION:Brøndby Stadion\, Brøndbyvester
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19890913-olympique-marseille-br-ndby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890913
 DTEND;VALUE=DATE:19890914
 SUMMARY:BRØNDBY | Liga majstrov | Prvé kolo | ✈️ | Olympique Marseill
@@ -166,7 +238,7 @@ DESCRIPTION:Liga majstrov UEFA\nŠtadión: Stade Vélodrome\, Marseille
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19890913-olympique-marseille-br-ndby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890913
 DTEND;VALUE=DATE:19890914
 SUMMARY:Olympique Marseille 3-0 Brøndby
@@ -175,7 +247,7 @@ LOCATION:Stade Vélodrome\, Marseille
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19890927-br-ndby-olympique-marseille-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890927
 DTEND;VALUE=DATE:19890928
 SUMMARY:BRØNDBY | Liga majstrov | Prvé kolo | 🏟️ | Olympique Marseil
@@ -185,7 +257,7 @@ DESCRIPTION:Liga majstrov UEFA\nŠtadión: Brøndby Stadion\, Brøndbyveste
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19890927-br-ndby-olympique-marseille@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890927
 DTEND;VALUE=DATE:19890928
 SUMMARY:Brøndby 1-1 Olympique Marseille
@@ -193,8 +265,197 @@ DESCRIPTION:Liga majstrov UEFA
 LOCATION:Brøndby Stadion\, Brøndbyvester
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19900919-br-ndby-eintracht-frankfurt-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19900919
+DTEND;VALUE=DATE:19900920
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | 🏟️ | Eintracht Frankf
+ urt 🇩🇪
+DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Københavns Idrætspark\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-br-ndby-eintracht-frankfurt@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19900919T170000Z
+DTEND:19900919T184500Z
+SUMMARY:Brøndby 5-0 Eintracht Frankfurt
+DESCRIPTION:Európska liga UEFA
+LOCATION:Københavns Idrætspark\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-eintracht-frankfurt-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19901003
+DTEND;VALUE=DATE:19901004
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | ✈️ | Eintracht Frankfu
+ rt 🇩🇪
+DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Waldstadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-eintracht-frankfurt-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19901003T180000Z
+DTEND:19901003T194500Z
+SUMMARY:Eintracht Frankfurt 4-1 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Waldstadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901024-br-ndby-ferencvarosi-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19901024
+DTEND;VALUE=DATE:19901025
+SUMMARY:BRØNDBY | Európska liga | Druhé kolo | 🏟️ | Ferencvarosi 
+ 🇭🇺
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Københavns Idrætspark\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901024-br-ndby-ferencvarosi@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19901024T170000Z
+DTEND:19901024T184500Z
+SUMMARY:Brøndby 3-0 Ferencvarosi
+DESCRIPTION:Európska liga UEFA
+LOCATION:Københavns Idrætspark\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901107-ferencvarosi-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19901107
+DTEND;VALUE=DATE:19901108
+SUMMARY:BRØNDBY | Európska liga | Druhé kolo | ✈️ | Ferencvarosi 
+ 🇭🇺
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Üllői úti Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901107-ferencvarosi-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19901107T170000Z
+DTEND:19901107T184500Z
+SUMMARY:Ferencvarosi 0-1 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Üllői úti Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901128-br-ndby-bayer-leverkusen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19901128
+DTEND;VALUE=DATE:19901129
+SUMMARY:BRØNDBY | Európska liga | Tretie kolo | 🏟️ | Bayer Leverkuse
+ n 🇩🇪
+DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Københavns Idrætspark\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901128-br-ndby-bayer-leverkusen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19901128T180000Z
+DTEND:19901128T194500Z
+SUMMARY:Brøndby 3-0 Bayer Leverkusen
+DESCRIPTION:Európska liga UEFA
+LOCATION:Københavns Idrætspark\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901211-bayer-leverkusen-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19901211
+DTEND;VALUE=DATE:19901212
+SUMMARY:BRØNDBY | Európska liga | Tretie kolo | ✈️ | Bayer Leverkusen
+  🇩🇪
+DESCRIPTION:Začiatok: 20:15 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Ulrich-Haberland-Stadion\, Leverkusen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901211-bayer-leverkusen-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19901211T191500Z
+DTEND:19901211T210000Z
+SUMMARY:Bayer Leverkusen 0-0 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Ulrich-Haberland-Stadion\, Leverkusen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19910306-br-ndby-torpedo-moscow-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19910306
+DTEND;VALUE=DATE:19910307
+SUMMARY:BRØNDBY | Európska liga | Štvrťfinále | 🏟️ | Torpedo Mosc
+ ow
+DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19910306-br-ndby-torpedo-moscow@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19910306T180000Z
+DTEND:19910306T194500Z
+SUMMARY:Brøndby 1-0 Torpedo Moscow
+DESCRIPTION:Európska liga UEFA
+LOCATION:Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19910320-torpedo-moscow-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19910320
+DTEND;VALUE=DATE:19910321
+SUMMARY:BRØNDBY | Európska liga | Štvrťfinále | ✈️ | Torpedo Mosco
+ w
+DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Torpedo Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19910320-torpedo-moscow-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19910320T160000Z
+DTEND:19910320T174500Z
+SUMMARY:Torpedo Moscow 1-0 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Torpedo Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19910410-br-ndby-as-roma-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19910410
+DTEND;VALUE=DATE:19910411
+SUMMARY:BRØNDBY | Európska liga | Semifinále | 🏟️ | AS Roma 🇮
+ 🇹
+DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Brøndby Stadion\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19910410-br-ndby-as-roma@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19910410T170000Z
+DTEND:19910410T184500Z
+SUMMARY:Brøndby 0-0 AS Roma
+DESCRIPTION:Európska liga UEFA
+LOCATION:Brøndby Stadion\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19910424-as-roma-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19910424
+DTEND;VALUE=DATE:19910425
+SUMMARY:BRØNDBY | Európska liga | Semifinále | ✈️ | AS Roma 🇮🇹
+DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19910424-as-roma-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19910424T170000Z
+DTEND:19910424T184500Z
+SUMMARY:AS Roma 2-1 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19910918-br-ndby-zag-ebie-lubin-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19910918
 DTEND;VALUE=DATE:19910919
 SUMMARY:BRØNDBY | Liga majstrov | Prvé kolo | 🏟️ | Zagłębie Lubin
@@ -203,7 +464,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19910918-br-ndby-zag-ebie-lubin@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19910918T170000Z
 DTEND:19910918T184500Z
 SUMMARY:Brøndby 3-0 Zagłębie Lubin
@@ -212,7 +473,7 @@ LOCATION:Brøndby Stadion\, Brøndbyvester
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19911002-zag-ebie-lubin-br-ndby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19911002
 DTEND;VALUE=DATE:19911003
 SUMMARY:BRØNDBY | Liga majstrov | Prvé kolo | ✈️ | Zagłębie Lubin
@@ -221,7 +482,7 @@ DESCRIPTION:Začiatok: 12:00 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19911002-zag-ebie-lubin-br-ndby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19911002T110000Z
 DTEND:19911002T124500Z
 SUMMARY:Zagłębie Lubin 2-1 Brøndby
@@ -230,7 +491,7 @@ LOCATION:Stadion Zagłębia Lubin\, Lubin
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19911023-dynamo-kyiv-br-ndby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19911023
 DTEND;VALUE=DATE:19911024
 SUMMARY:BRØNDBY | Liga majstrov | Druhé kolo | ✈️ | Dynamo Kyiv
@@ -239,7 +500,7 @@ DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19911023-dynamo-kyiv-br-ndby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19911023T160000Z
 DTEND:19911023T174500Z
 SUMMARY:Dynamo Kyiv 1-1 Brøndby
@@ -248,7 +509,7 @@ LOCATION:Republican Stadium\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19911106-br-ndby-dynamo-kyiv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19911106
 DTEND;VALUE=DATE:19911107
 SUMMARY:BRØNDBY | Liga majstrov | Druhé kolo | 🏟️ | Dynamo Kyiv
@@ -257,7 +518,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19911106-br-ndby-dynamo-kyiv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19911106T180000Z
 DTEND:19911106T194500Z
 SUMMARY:Brøndby 0-1 Dynamo Kyiv
@@ -265,8 +526,118 @@ DESCRIPTION:Liga majstrov UEFA
 LOCATION:Brøndby Stadion\, Brøndbyvester
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19930915-br-ndby-dundee-united-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19930915
+DTEND;VALUE=DATE:19930916
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | 🏟️ | Dundee United
+DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930915-br-ndby-dundee-united@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19930915T170000Z
+DTEND:19930915T184500Z
+SUMMARY:Brøndby 2-0 Dundee United
+DESCRIPTION:Európska liga UEFA
+LOCATION:Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930928-dundee-united-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19930928
+DTEND;VALUE=DATE:19930929
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | ✈️ | Dundee United
+DESCRIPTION:Začiatok: 19:30 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Tannadice Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930928-dundee-united-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19930928T183000Z
+DTEND:19930928T201500Z
+SUMMARY:Dundee United 3-1 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Tannadice Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931019-kuusysi-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19931019
+DTEND;VALUE=DATE:19931020
+SUMMARY:BRØNDBY | Európska liga | Druhé kolo | ✈️ | Kuusysi
+DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Lahden kisapuisto\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931019-kuusysi-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19931019T160000Z
+DTEND:19931019T174500Z
+SUMMARY:Kuusysi 1-4 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Lahden kisapuisto\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931103-br-ndby-kuusysi-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19931103
+DTEND;VALUE=DATE:19931104
+SUMMARY:BRØNDBY | Európska liga | Druhé kolo | 🏟️ | Kuusysi
+DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931103-br-ndby-kuusysi@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19931103T180000Z
+DTEND:19931103T194500Z
+SUMMARY:Brøndby 3-1 Kuusysi
+DESCRIPTION:Európska liga UEFA
+LOCATION:Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931124-br-ndby-borussia-dortmund-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19931124
+DTEND;VALUE=DATE:19931125
+SUMMARY:BRØNDBY | Európska liga | Tretie kolo | 🏟️ | Borussia Dortmu
+ nd 🇩🇪
+DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931124-br-ndby-borussia-dortmund@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19931124T173000Z
+DTEND:19931124T191500Z
+SUMMARY:Brøndby 1-1 Borussia Dortmund
+DESCRIPTION:Európska liga UEFA
+LOCATION:Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931208-borussia-dortmund-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19931208
+DTEND;VALUE=DATE:19931209
+SUMMARY:BRØNDBY | Európska liga | Tretie kolo | ✈️ | Borussia Dortmun
+ d 🇩🇪
+DESCRIPTION:Začiatok: 17:45 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Westfalenstadion\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931208-borussia-dortmund-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19931208T164500Z
+DTEND:19931208T183000Z
+SUMMARY:Borussia Dortmund 1-0 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Westfalenstadion\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19940915-br-ndby-sk-tirana-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19940915
 DTEND;VALUE=DATE:19940916
 SUMMARY:BRØNDBY | Cup Winners' Cup | Prvé kolo | 🏟️ | SK Tirana
@@ -275,7 +646,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · European Cup Winners' Cup\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19940915-br-ndby-sk-tirana@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19940915T170000Z
 DTEND:19940915T184500Z
 SUMMARY:Brøndby 3-0 SK Tirana
@@ -284,7 +655,7 @@ LOCATION:Brøndby Stadion\, Brøndbyvester
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19940929-sk-tirana-br-ndby-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19940929
 DTEND;VALUE=DATE:19940930
 SUMMARY:BRØNDBY | Cup Winners' Cup | Prvé kolo | ✈️ | SK Tirana
@@ -293,7 +664,7 @@ DESCRIPTION:Začiatok: 14:30 (Europe/Madrid) · European Cup Winners' Cup\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19940929-sk-tirana-br-ndby@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19940929T133000Z
 DTEND:19940929T151500Z
 SUMMARY:SK Tirana 0-1 Brøndby
@@ -302,7 +673,7 @@ LOCATION:Qemal Stafa Stadium\, Tirana
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19941020-br-ndby-arsenal-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19941020
 DTEND;VALUE=DATE:19941021
 SUMMARY:BRØNDBY | Cup Winners' Cup | Druhé kolo | 🏟️ | Arsenal 🇬
@@ -312,7 +683,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · European Cup Winners' Cup\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19941020-br-ndby-arsenal@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19941020T180000Z
 DTEND:19941020T194500Z
 SUMMARY:Brøndby 1-2 Arsenal
@@ -321,7 +692,7 @@ LOCATION:Brøndby Stadion\, Brøndbyvester
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19941103-arsenal-br-ndby-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19941103
 DTEND;VALUE=DATE:19941104
 SUMMARY:BRØNDBY | Cup Winners' Cup | Druhé kolo | ✈️ | Arsenal 🇬
@@ -331,7 +702,7 @@ DESCRIPTION:Začiatok: 20:00 (Europe/Madrid) · European Cup Winners' Cup\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19941103-arsenal-br-ndby@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19941103T190000Z
 DTEND:19941103T204500Z
 SUMMARY:Arsenal 2-2 Brøndby
@@ -339,8 +710,337 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Highbury\, London
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19950808-br-ndby-inkaras-kaunas-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19950808
+DTEND;VALUE=DATE:19950809
+SUMMARY:BRØNDBY | Európska liga | Predkolo | 🏟️ | Inkaras Kaunas
+DESCRIPTION:Začiatok: 20:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Brøndby Stadion\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-br-ndby-inkaras-kaunas@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19950808T180000Z
+DTEND:19950808T194500Z
+SUMMARY:Brøndby 3-0 Inkaras Kaunas
+DESCRIPTION:Európska liga UEFA
+LOCATION:Brøndby Stadion\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-inkaras-kaunas-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19950822
+DTEND;VALUE=DATE:19950823
+SUMMARY:BRØNDBY | Európska liga | Predkolo | ✈️ | Inkaras Kaunas
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Darius and Girėnas Stadium\, Kaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-inkaras-kaunas-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19950822T160000Z
+DTEND:19950822T174500Z
+SUMMARY:Inkaras Kaunas 0-3 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Darius and Girėnas Stadium\, Kaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950912-br-ndby-lillestr-m-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19950912
+DTEND;VALUE=DATE:19950913
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | 🏟️ | Lillestrøm
+DESCRIPTION:Začiatok: 20:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Brøndby Stadion\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950912-br-ndby-lillestr-m@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19950912T180000Z
+DTEND:19950912T194500Z
+SUMMARY:Brøndby 3-0 Lillestrøm
+DESCRIPTION:Európska liga UEFA
+LOCATION:Brøndby Stadion\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950926-lillestr-m-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19950926
+DTEND;VALUE=DATE:19950927
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | ✈️ | Lillestrøm
+DESCRIPTION:Začiatok: 14:30 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Åråsen stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950926-lillestr-m-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19950926T133000Z
+DTEND:19950926T151500Z
+SUMMARY:Lillestrøm 0-0 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Åråsen stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951017-br-ndby-liverpool-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19951017
+DTEND;VALUE=DATE:19951018
+SUMMARY:BRØNDBY | Európska liga | Druhé kolo | 🏟️ | Liverpool 🇬
+ 🇧
+DESCRIPTION:Začiatok: 19:05 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Parken Stadium\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951017-br-ndby-liverpool@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19951017T180500Z
+DTEND:19951017T195000Z
+SUMMARY:Brøndby 0-0 Liverpool
+DESCRIPTION:Európska liga UEFA
+LOCATION:Parken Stadium\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951031-liverpool-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19951031
+DTEND;VALUE=DATE:19951101
+SUMMARY:BRØNDBY | Európska liga | Druhé kolo | ✈️ | Liverpool 🇬
+ 🇧
+DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951031-liverpool-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19951031T200000Z
+DTEND:19951031T214500Z
+SUMMARY:Liverpool 0-1 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951121-br-ndby-as-roma-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19951121
+DTEND;VALUE=DATE:19951122
+SUMMARY:BRØNDBY | Európska liga | Tretie kolo | 🏟️ | AS Roma 🇮
+ 🇹
+DESCRIPTION:Začiatok: 20:30 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Brøndby Stadion\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951121-br-ndby-as-roma@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19951121T193000Z
+DTEND:19951121T211500Z
+SUMMARY:Brøndby 2-1 AS Roma
+DESCRIPTION:Európska liga UEFA
+LOCATION:Brøndby Stadion\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951205-as-roma-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19951205
+DTEND;VALUE=DATE:19951206
+SUMMARY:BRØNDBY | Európska liga | Tretie kolo | ✈️ | AS Roma 🇮🇹
+DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951205-as-roma-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19951205T194500Z
+DTEND:19951205T213000Z
+SUMMARY:AS Roma 3-1 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960910-br-ndby-aarau-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960910
+DTEND;VALUE=DATE:19960911
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | 🏟️ | Aarau
+DESCRIPTION:Začiatok: 20:05 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Brøndby Stadion\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960910-br-ndby-aarau@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960910T180500Z
+DTEND:19960910T195000Z
+SUMMARY:Brøndby 5-0 Aarau
+DESCRIPTION:Európska liga UEFA
+LOCATION:Brøndby Stadion\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960924-aarau-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960924
+DTEND;VALUE=DATE:19960925
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | ✈️ | Aarau
+DESCRIPTION:Začiatok: 20:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Stadion Brügglifeld\, Aarau
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960924-aarau-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960924T180000Z
+DTEND:19960924T194500Z
+SUMMARY:Aarau 0-2 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Stadion Brügglifeld\, Aarau
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961015-aberdeen-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19961015
+DTEND;VALUE=DATE:19961016
+SUMMARY:BRØNDBY | Európska liga | Druhé kolo | ✈️ | Aberdeen
+DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Pittodrie Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961015-aberdeen-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19961015T190000Z
+DTEND:19961015T204500Z
+SUMMARY:Aberdeen 0-2 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Pittodrie Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961029-br-ndby-aberdeen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19961029
+DTEND;VALUE=DATE:19961030
+SUMMARY:BRØNDBY | Európska liga | Druhé kolo | 🏟️ | Aberdeen
+DESCRIPTION:Začiatok: 20:10 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Brøndby Stadion\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961029-br-ndby-aberdeen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19961029T191000Z
+DTEND:19961029T205500Z
+SUMMARY:Brøndby 0-0 Aberdeen
+DESCRIPTION:Európska liga UEFA
+LOCATION:Brøndby Stadion\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961119-br-ndby-karlsruhe-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19961119
+DTEND;VALUE=DATE:19961120
+SUMMARY:BRØNDBY | Európska liga | Tretie kolo | 🏟️ | Karlsruhe
+DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Brøndby Stadion\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961119-br-ndby-karlsruhe@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19961119T200000Z
+DTEND:19961119T214500Z
+SUMMARY:Brøndby 1-3 Karlsruhe
+DESCRIPTION:Európska liga UEFA
+LOCATION:Brøndby Stadion\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961203-karlsruhe-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19961203
+DTEND;VALUE=DATE:19961204
+SUMMARY:BRØNDBY | Európska liga | Tretie kolo | ✈️ | Karlsruhe
+DESCRIPTION:Začiatok: 16:30 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Wildparkstadion\, Karlsruhe
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961203-karlsruhe-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19961203T153000Z
+DTEND:19961203T171500Z
+SUMMARY:Karlsruhe 0-5 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Wildparkstadion\, Karlsruhe
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970304-tenerife-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19970304
+DTEND;VALUE=DATE:19970305
+SUMMARY:BRØNDBY | Európska liga | Štvrťfinále | ✈️ | Tenerife
+DESCRIPTION:Začiatok: 21:30 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Estadio Heliodoro Rodríguez López\, Santa Cruz de Tenerife
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970304-tenerife-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19970304T203000Z
+DTEND:19970304T221500Z
+SUMMARY:Tenerife 0-1 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Estadio Heliodoro Rodríguez López\, Santa Cruz de Tenerife
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970318-br-ndby-tenerife-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19970318
+DTEND;VALUE=DATE:19970319
+SUMMARY:BRØNDBY | Európska liga | Štvrťfinále | 🏟️ | Tenerife
+DESCRIPTION:Začiatok: 19:30 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Parken Stadium\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970318-br-ndby-tenerife@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19970318T183000Z
+DTEND:19970318T201500Z
+SUMMARY:Brøndby 0-2 Tenerife
+DESCRIPTION:Európska liga UEFA
+LOCATION:Parken Stadium\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970916-olympique-lyonnais-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19970916
+DTEND;VALUE=DATE:19970917
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | ✈️ | Olympique Lyonnai
+ s 🇫🇷
+DESCRIPTION:Začiatok: 20:30 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Stade de Gerland\, Lyon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970916-olympique-lyonnais-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19970916T183000Z
+DTEND:19970916T201500Z
+SUMMARY:Olympique Lyonnais 4-1 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Stade de Gerland\, Lyon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970930-br-ndby-olympique-lyonnais-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19970930
+DTEND;VALUE=DATE:19971001
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | 🏟️ | Olympique Lyonna
+ is 🇫🇷
+DESCRIPTION:Začiatok: 20:05 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Brøndby Stadion\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970930-br-ndby-olympique-lyonnais@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19970930T180500Z
+DTEND:19970930T195000Z
+SUMMARY:Brøndby 2-3 Olympique Lyonnais
+DESCRIPTION:Európska liga UEFA
+LOCATION:Brøndby Stadion\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19980916-br-ndby-bayern-munchen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19980916
 DTEND;VALUE=DATE:19980917
 SUMMARY:BRØNDBY | Liga majstrov | K1 | 🏟️ | Bayern München 🇩🇪
@@ -349,7 +1049,7 @@ DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19980916-br-ndby-bayern-munchen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19980916T184500Z
 DTEND:19980916T203000Z
 SUMMARY:Brøndby 2-1 Bayern München
@@ -358,7 +1058,7 @@ LOCATION:Parken Stadium\, Copenhagen
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19980930-fc-barcelona-br-ndby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19980930
 DTEND;VALUE=DATE:19981001
 SUMMARY:BRØNDBY | Liga majstrov | K2 | ✈️ | FC Barcelona 🇪🇸
@@ -367,7 +1067,7 @@ DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19980930-fc-barcelona-br-ndby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19980930T184500Z
 DTEND:19980930T203000Z
 SUMMARY:FC Barcelona 2-0 Brøndby
@@ -376,7 +1076,7 @@ LOCATION:Camp Nou\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19981021-br-ndby-manchester-united-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19981021
 DTEND;VALUE=DATE:19981022
 SUMMARY:BRØNDBY | Liga majstrov | K3 | 🏟️ | Manchester United 🇬
@@ -386,7 +1086,7 @@ DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19981021-br-ndby-manchester-united@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19981021T184500Z
 DTEND:19981021T203000Z
 SUMMARY:Brøndby 2-6 Manchester United
@@ -395,7 +1095,7 @@ LOCATION:Parken Stadium\, Copenhagen
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19981104-manchester-united-br-ndby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19981104
 DTEND;VALUE=DATE:19981105
 SUMMARY:BRØNDBY | Liga majstrov | K4 | ✈️ | Manchester United 🇬🇧
@@ -404,7 +1104,7 @@ DESCRIPTION:Začiatok: 21:45 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19981104-manchester-united-br-ndby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19981104T204500Z
 DTEND:19981104T223000Z
 SUMMARY:Manchester United 5-0 Brøndby
@@ -413,7 +1113,7 @@ LOCATION:Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19981125-bayern-munchen-br-ndby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19981125
 DTEND;VALUE=DATE:19981126
 SUMMARY:BRØNDBY | Liga majstrov | K5 | ✈️ | Bayern München 🇩🇪
@@ -422,7 +1122,7 @@ DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19981125-bayern-munchen-br-ndby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19981125T194500Z
 DTEND:19981125T213000Z
 SUMMARY:Bayern München 2-0 Brøndby
@@ -431,7 +1131,7 @@ LOCATION:Olympiastadion\, Munich
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19981209-br-ndby-fc-barcelona-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19981209
 DTEND;VALUE=DATE:19981210
 SUMMARY:BRØNDBY | Liga majstrov | K6 | 🏟️ | FC Barcelona 🇪🇸
@@ -440,7 +1140,7 @@ DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Liga majstrov UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19981209-br-ndby-fc-barcelona@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19981209T194500Z
 DTEND:19981209T213000Z
 SUMMARY:Brøndby 0-2 FC Barcelona
@@ -448,8 +1148,521 @@ DESCRIPTION:Liga majstrov UEFA
 LOCATION:Parken Stadium\, Copenhagen
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19990916-amica-wronki-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19990916
+DTEND;VALUE=DATE:19990917
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | ✈️ | Amica Wronki
+DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Stadion Amica\, Wronki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990916-amica-wronki-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19990916T190000Z
+DTEND:19990916T204500Z
+SUMMARY:Amica Wronki 2-0 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Stadion Amica\, Wronki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-br-ndby-amica-wronki-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19990930
+DTEND;VALUE=DATE:19991001
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | 🏟️ | Amica Wronki
+DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-br-ndby-amica-wronki@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19990930T163000Z
+DTEND:19990930T181500Z
+SUMMARY:Brøndby 4-3 Amica Wronki
+DESCRIPTION:Európska liga UEFA
+LOCATION:Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000914-br-ndby-osijek-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20000914
+DTEND;VALUE=DATE:20000915
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | 🏟️ | Osijek
+DESCRIPTION:Začiatok: 20:05 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000914-br-ndby-osijek@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20000914T180500Z
+DTEND:20000914T195000Z
+SUMMARY:Brøndby 1-2 Osijek
+DESCRIPTION:Európska liga UEFA
+LOCATION:Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000928-osijek-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20000928
+DTEND;VALUE=DATE:20000929
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | ✈️ | Osijek
+DESCRIPTION:Začiatok: 20:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Gradski vrt\, Osijek
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000928-osijek-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20000928T180000Z
+DTEND:20000928T194500Z
+SUMMARY:Osijek 0-0 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Gradski vrt\, Osijek
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010920-olimpija-ljubljana-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20010920
+DTEND;VALUE=DATE:20010921
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | ✈️ | Olimpija Ljubljan
+ a
+DESCRIPTION:Začiatok: 20:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Bežigrad Stadium\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010920-olimpija-ljubljana-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20010920T180000Z
+DTEND:20010920T194500Z
+SUMMARY:Olimpija Ljubljana 2-4 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Bežigrad Stadium\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010927-br-ndby-olimpija-ljubljana-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20010927
+DTEND;VALUE=DATE:20010928
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | 🏟️ | Olimpija Ljublja
+ na
+DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010927-br-ndby-olimpija-ljubljana@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20010927T184500Z
+DTEND:20010927T203000Z
+SUMMARY:Brøndby 0-0 Olimpija Ljubljana
+DESCRIPTION:Európska liga UEFA
+LOCATION:Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011018-varteks-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20011018
+DTEND;VALUE=DATE:20011019
+SUMMARY:BRØNDBY | Európska liga | Druhé kolo | ✈️ | Varteks
+DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Stadion Varteks\, Varaždin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011018-varteks-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20011018T184500Z
+DTEND:20011018T203000Z
+SUMMARY:Varteks 3-1 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Stadion Varteks\, Varaždin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011101-br-ndby-varteks-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20011101
+DTEND;VALUE=DATE:20011102
+SUMMARY:BRØNDBY | Európska liga | Druhé kolo | 🏟️ | Varteks
+DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011101-br-ndby-varteks@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20011101T180000Z
+DTEND:20011101T194500Z
+SUMMARY:Brøndby 5-0 Varteks
+DESCRIPTION:Európska liga UEFA
+LOCATION:Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011122-parma-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20011122
+DTEND;VALUE=DATE:20011123
+SUMMARY:BRØNDBY | Európska liga | Tretie kolo | ✈️ | Parma
+DESCRIPTION:Začiatok: 18:30 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Stadio Ennio Tardini\, Parma
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011122-parma-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20011122T173000Z
+DTEND:20011122T191500Z
+SUMMARY:Parma 1-1 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Stadio Ennio Tardini\, Parma
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011206-br-ndby-parma-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20011206
+DTEND;VALUE=DATE:20011207
+SUMMARY:BRØNDBY | Európska liga | Tretie kolo | 🏟️ | Parma
+DESCRIPTION:Začiatok: 17:30 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011206-br-ndby-parma@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20011206T163000Z
+DTEND:20011206T181500Z
+SUMMARY:Brøndby 0-3 Parma
+DESCRIPTION:Európska liga UEFA
+LOCATION:Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-pfc-levski-sofia-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20020919
+DTEND;VALUE=DATE:20020920
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | ✈️ | PFC Levski Sofia 
+ 🇧🇬
+DESCRIPTION:Začiatok: 18:15 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Georgi Asparuhov Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-pfc-levski-sofia-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20020919T161500Z
+DTEND:20020919T180000Z
+SUMMARY:PFC Levski Sofia 4-1 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Georgi Asparuhov Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-br-ndby-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20021003
+DTEND;VALUE=DATE:20021004
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | 🏟️ | PFC Levski Sofia
+  🇧🇬
+DESCRIPTION:Začiatok: 20:15 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-br-ndby-pfc-levski-sofia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20021003T181500Z
+DTEND:20021003T200000Z
+SUMMARY:Brøndby 1-1 PFC Levski Sofia
+DESCRIPTION:Európska liga UEFA
+LOCATION:Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030924-br-ndby-viktoria-zizkov-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20030924
+DTEND;VALUE=DATE:20030925
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | 🏟️ | Viktoria Žižko
+ v
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030924-br-ndby-viktoria-zizkov@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20030924T160000Z
+DTEND:20030924T174500Z
+SUMMARY:Brøndby 1-0 Viktoria Žižkov
+DESCRIPTION:Európska liga UEFA
+LOCATION:Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031016-viktoria-zizkov-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20031016
+DTEND;VALUE=DATE:20031017
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | ✈️ | Viktoria Žižkov
+DESCRIPTION:Začiatok: 15:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: FK Viktoria Stadion\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031016-viktoria-zizkov-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20031016T130000Z
+DTEND:20031016T144500Z
+SUMMARY:Viktoria Žižkov 0-1 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:FK Viktoria Stadion\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031106-schalke-04-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20031106
+DTEND;VALUE=DATE:20031107
+SUMMARY:BRØNDBY | Európska liga | Druhé kolo | ✈️ | Schalke 04
+DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Arena AufSchalke\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031106-schalke-04-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20031106T170000Z
+DTEND:20031106T184500Z
+SUMMARY:Schalke 04 2-1 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Arena AufSchalke\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031127-br-ndby-schalke-04-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20031127
+DTEND;VALUE=DATE:20031128
+SUMMARY:BRØNDBY | Európska liga | Druhé kolo | 🏟️ | Schalke 04
+DESCRIPTION:Začiatok: 18:15 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031127-br-ndby-schalke-04@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20031127T171500Z
+DTEND:20031127T190000Z
+SUMMARY:Brøndby 2-1 Schalke 04
+DESCRIPTION:Európska liga UEFA
+LOCATION:Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040226-br-ndby-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20040226
+DTEND;VALUE=DATE:20040227
+SUMMARY:BRØNDBY | Európska liga | Tretie kolo | 🏟️ | FC Barcelona 
+ 🇪🇸
+DESCRIPTION:Začiatok: 20:30 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040226-br-ndby-fc-barcelona@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20040226T193000Z
+DTEND:20040226T211500Z
+SUMMARY:Brøndby 0-1 FC Barcelona
+DESCRIPTION:Európska liga UEFA
+LOCATION:Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040303-fc-barcelona-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20040303
+DTEND;VALUE=DATE:20040304
+SUMMARY:BRØNDBY | Európska liga | Tretie kolo | ✈️ | FC Barcelona 
+ 🇪🇸
+DESCRIPTION:Začiatok: 21:15 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040303-fc-barcelona-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20040303T201500Z
+DTEND:20040303T220000Z
+SUMMARY:FC Barcelona 2-1 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-br-ndby-fc-zurich-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20050915
+DTEND;VALUE=DATE:20050916
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | 🏟️ | FC Zurich
+DESCRIPTION:Začiatok: 20:15 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-br-ndby-fc-zurich@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20050915T181500Z
+DTEND:20050915T200000Z
+SUMMARY:Brøndby 2-0 FC Zurich
+DESCRIPTION:Európska liga UEFA
+LOCATION:Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-fc-zurich-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20050929
+DTEND;VALUE=DATE:20050930
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | ✈️ | FC Zurich
+DESCRIPTION:Začiatok: 20:15 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Letzigrund\, Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-fc-zurich-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20050929T181500Z
+DTEND:20050929T200000Z
+SUMMARY:FC Zurich 2-1 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Letzigrund\, Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051103-br-ndby-maccabi-petah-tikva-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20051103
+DTEND;VALUE=DATE:20051104
+SUMMARY:BRØNDBY | Európska liga | K3 | 🏟️ | Maccabi Petah Tikva
+DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051103-br-ndby-maccabi-petah-tikva@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20051103T194500Z
+DTEND:20051103T213000Z
+SUMMARY:Brøndby 2-0 Maccabi Petah Tikva
+DESCRIPTION:Európska liga UEFA
+LOCATION:Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051123-lokomotiv-moscow-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20051123
+DTEND;VALUE=DATE:20051124
+SUMMARY:BRØNDBY | Európska liga | K4 | ✈️ | Lokomotiv Moscow
+DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Lokomotiv Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051123-lokomotiv-moscow-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20051123T160000Z
+DTEND:20051123T174500Z
+SUMMARY:Lokomotiv Moscow 4-2 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Lokomotiv Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051130-br-ndby-espanyol-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20051130
+DTEND;VALUE=DATE:20051201
+SUMMARY:BRØNDBY | Európska liga | K2 | 🏟️ | Espanyol
+DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051130-br-ndby-espanyol@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20051130T194500Z
+DTEND:20051130T213000Z
+SUMMARY:Brøndby 1-1 Espanyol
+DESCRIPTION:Európska liga UEFA
+LOCATION:Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051215-palermo-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20051215
+DTEND;VALUE=DATE:20051216
+SUMMARY:BRØNDBY | Európska liga | K1 | ✈️ | Palermo
+DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Stadio Renzo Barbera\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051215-palermo-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20051215T194500Z
+DTEND:20051215T213000Z
+SUMMARY:Palermo 3-0 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Stadio Renzo Barbera\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-eintracht-frankfurt-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20060914
+DTEND;VALUE=DATE:20060915
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | ✈️ | Eintracht Frankfu
+ rt 🇩🇪
+DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Waldstadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-eintracht-frankfurt-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20060914T184500Z
+DTEND:20060914T203000Z
+SUMMARY:Eintracht Frankfurt 4-0 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Waldstadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-br-ndby-eintracht-frankfurt-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20060928
+DTEND;VALUE=DATE:20060929
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | 🏟️ | Eintracht Frankf
+ urt 🇩🇪
+DESCRIPTION:Začiatok: 18:05 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-br-ndby-eintracht-frankfurt@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20060928T160500Z
+DTEND:20060928T175000Z
+SUMMARY:Brøndby 2-2 Eintracht Frankfurt
+DESCRIPTION:Európska liga UEFA
+LOCATION:Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080918-br-ndby-rosenborg-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20080918
+DTEND;VALUE=DATE:20080919
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | 🏟️ | Rosenborg
+DESCRIPTION:Začiatok: 20:45 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080918-br-ndby-rosenborg@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20080918T184500Z
+DTEND:20080918T203000Z
+SUMMARY:Brøndby 1-2 Rosenborg
+DESCRIPTION:Európska liga UEFA
+LOCATION:Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081002-rosenborg-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20081002
+DTEND;VALUE=DATE:20081003
+SUMMARY:BRØNDBY | Európska liga | Prvé kolo | ✈️ | Rosenborg
+DESCRIPTION:Začiatok: 18:45 (Europe/Madrid) · Európska liga UEFA\nŠtadi
+ ón: Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081002-rosenborg-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20081002T164500Z
+DTEND:20081002T183000Z
+SUMMARY:Rosenborg 3-2 Brøndby
+DESCRIPTION:Európska liga UEFA
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20210916-br-ndby-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210916
 DTEND;VALUE=DATE:20210917
 SUMMARY:BRØNDBY | Európska liga | K1 | 🏟️ | Sparta Praag 🇨🇿
@@ -457,7 +1670,7 @@ DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Európska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210916-br-ndby-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210916T190000Z
 DTEND:20210916T204500Z
 SUMMARY:Brøndby 0-0 Sparta Praag
@@ -465,7 +1678,7 @@ DESCRIPTION:Európska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210930-olympique-lyonnais-br-ndby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210930
 DTEND;VALUE=DATE:20211001
 SUMMARY:BRØNDBY | Európska liga | K2 | ✈️ | Olympique Lyonnais 🇫
@@ -475,7 +1688,7 @@ DESCRIPTION:Začiatok: 18:45 (Europe/Madrid) · Európska liga UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210930-olympique-lyonnais-br-ndby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210930T164500Z
 DTEND:20210930T183000Z
 SUMMARY:Olympique Lyonnais 3-0 Brøndby
@@ -484,7 +1697,7 @@ LOCATION:Groupama Stadium\, Lyon
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211021-rangers-br-ndby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211021
 DTEND;VALUE=DATE:20211022
 SUMMARY:BRØNDBY | Európska liga | K3 | ✈️ | Rangers
@@ -492,7 +1705,7 @@ DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Európska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211021-rangers-br-ndby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211021T190000Z
 DTEND:20211021T204500Z
 SUMMARY:Rangers 2-0 Brøndby
@@ -500,7 +1713,7 @@ DESCRIPTION:Európska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211104-br-ndby-rangers-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211104
 DTEND;VALUE=DATE:20211105
 SUMMARY:BRØNDBY | Európska liga | K4 | 🏟️ | Rangers
@@ -508,7 +1721,7 @@ DESCRIPTION:Začiatok: 18:45 (Europe/Madrid) · Európska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211104-br-ndby-rangers@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211104T174500Z
 DTEND:20211104T193000Z
 SUMMARY:Brøndby 1-1 Rangers
@@ -516,7 +1729,7 @@ DESCRIPTION:Európska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211125-br-ndby-olympique-lyonnais-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211125
 DTEND;VALUE=DATE:20211126
 SUMMARY:BRØNDBY | Európska liga | K5 | 🏟️ | Olympique Lyonnais 🇫
@@ -525,7 +1738,7 @@ DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Európska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211125-br-ndby-olympique-lyonnais@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211125T200000Z
 DTEND:20211125T214500Z
 SUMMARY:Brøndby 1-3 Olympique Lyonnais
@@ -533,7 +1746,7 @@ DESCRIPTION:Európska liga UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211209-sparta-praag-br-ndby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211209
 DTEND;VALUE=DATE:20211210
 SUMMARY:BRØNDBY | Európska liga | K6 | ✈️ | Sparta Praag 🇨🇿
@@ -542,7 +1755,7 @@ DESCRIPTION:Začiatok: 18:45 (Europe/Madrid) · Európska liga UEFA\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211209-sparta-praag-br-ndby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211209T174500Z
 DTEND:20211209T193000Z
 SUMMARY:Sparta Praag 2-0 Brøndby
@@ -551,7 +1764,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20260725-agf-br-ndby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:BRØNDBY | Superliga | K1 | ✈️ | AGF 🇩🇰
@@ -560,7 +1773,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Dánska Superliga\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20260725-agf-br-ndby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260725T160000Z
 DTEND:20260725T174500Z
 SUMMARY:AGF 1-1 Brøndby
@@ -569,7 +1782,7 @@ LOCATION:Ceres Park & Arena\, Aarhus
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20260802-br-ndby-viborg-ff-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:BRØNDBY | Superliga | K2 | 🏟️ | Viborg FF 🇩🇰
@@ -578,7 +1791,7 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Dánska Superliga\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20260802-br-ndby-viborg-ff@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260802T140000Z
 DTEND:20260802T154500Z
 SUMMARY:Brøndby 1-0 Viborg FF
@@ -587,7 +1800,7 @@ LOCATION:Brøndby Stadium\, Brøndby
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20260809-ac-horsens-br-ndby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:BRØNDBY | Superliga | K3 | ✈️ | AC Horsens 🇩🇰
@@ -596,7 +1809,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Dánska Superliga\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20260809-ac-horsens-br-ndby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260809T160000Z
 DTEND:20260809T174500Z
 SUMMARY:AC Horsens 0-2 Brøndby
@@ -605,7 +1818,7 @@ LOCATION:CASA Arena Horsens\, Horsens
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20260817-br-ndby-s-nderjyske-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
 SUMMARY:BRØNDBY | Superliga | K4 | 🏟️ | Sønderjyske 🇩🇰
@@ -614,7 +1827,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Dánska Superliga\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20260817-br-ndby-s-nderjyske@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260817T170000Z
 DTEND:20260817T184500Z
 SUMMARY:Brøndby 3-2 Sønderjyske
@@ -623,7 +1836,7 @@ LOCATION:Brøndby Stadium\, Brøndby
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20260824-br-ndby-silkeborg-if-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260824
 DTEND;VALUE=DATE:20260825
 SUMMARY:BRØNDBY | Superliga | K5 | 🏟️ | Silkeborg IF 🇩🇰
@@ -632,7 +1845,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Dánska Superliga\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20260824-br-ndby-silkeborg-if@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260824T170000Z
 DTEND:20260824T184500Z
 SUMMARY:Brøndby 3-1 Silkeborg IF
@@ -641,7 +1854,7 @@ LOCATION:Brøndby Stadium\, Brøndby
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20260830-fc-nordsj-lland-br-ndby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:BRØNDBY | Superliga | K6 | ✈️ | FC Nordsjælland 🇩🇰
@@ -650,7 +1863,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Dánska Superliga\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20260830-fc-nordsj-lland-br-ndby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260830T160000Z
 DTEND:20260830T174500Z
 SUMMARY:FC Nordsjælland 3-1 Brøndby
@@ -659,7 +1872,7 @@ LOCATION:Right to Dream Park\, Farum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20260906-br-ndby-randers-fc-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:BRØNDBY | Superliga | K7 | 🏟️ | Randers FC 🇩🇰
@@ -668,7 +1881,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Dánska Superliga\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20260906-br-ndby-randers-fc@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260906T160000Z
 DTEND:20260906T174500Z
 SUMMARY:Brøndby 0-3 Randers FC
@@ -677,7 +1890,7 @@ LOCATION:Brøndby Stadium\, Brøndby
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20260914-fc-midtjylland-br-ndby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:BRØNDBY | Superliga | K8 | ✈️ | FC Midtjylland 🇩🇰
@@ -686,7 +1899,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Dánska Superliga\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20260914-fc-midtjylland-br-ndby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260914T170000Z
 DTEND:20260914T184500Z
 SUMMARY:FC Midtjylland 4-1 Brøndby
@@ -695,7 +1908,7 @@ LOCATION:MCH Arena\, Herning
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20260920-br-ndby-copenhagen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:BRØNDBY | Superliga | K9 | 🏟️ | Copenhagen 🇩🇰
@@ -704,7 +1917,7 @@ DESCRIPTION:Začiatok: 14:00 (Europe/Madrid) · Dánska Superliga\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20260920-br-ndby-copenhagen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260920T120000Z
 DTEND:20260920T134500Z
 SUMMARY:Brøndby 0-1 Copenhagen
@@ -713,7 +1926,7 @@ LOCATION:Brøndby Stadium\, Brøndby
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20261011-br-ndby-lyngby-boldklub-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:BRØNDBY | Superliga | K10 | 🏟️ | Lyngby Boldklub 🇩🇰
@@ -722,7 +1935,7 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Dánska Superliga\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20261011-br-ndby-lyngby-boldklub@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261011T140000Z
 DTEND:20261011T154500Z
 SUMMARY:Brøndby 5-2 Lyngby Boldklub
@@ -731,7 +1944,7 @@ LOCATION:Brøndby Stadium\, Brøndby
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20261018-ob-br-ndby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:BRØNDBY | Superliga | K11 | ✈️ | OB 🇩🇰
@@ -740,7 +1953,7 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Dánska Superliga\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20261018-ob-br-ndby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261018T140000Z
 DTEND:20261018T154500Z
 SUMMARY:OB 2-1 Brøndby
@@ -749,7 +1962,7 @@ LOCATION:Odense Stadium\, Odense
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20261023-randers-fc-br-ndby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:BRØNDBY | Superliga | K12 | ✈️ | Randers FC 🇩🇰
@@ -758,7 +1971,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Dánska Superliga\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20261023-randers-fc-br-ndby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261023T170000Z
 DTEND:20261023T184500Z
 SUMMARY:Randers FC 1-3 Brøndby
@@ -767,7 +1980,7 @@ LOCATION:AutoC Park Randers\, Randers
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20261101-br-ndby-agf-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:BRØNDBY | Superliga | K13 | 🏟️ | AGF 🇩🇰
@@ -776,7 +1989,7 @@ DESCRIPTION:Začiatok: 18:00 (Europe/Madrid) · Dánska Superliga\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20261101-br-ndby-agf@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261101T170000Z
 DTEND:20261101T184500Z
 SUMMARY:Brøndby 2-0 AGF
@@ -785,7 +1998,7 @@ LOCATION:Brøndby Stadium\, Brøndby
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20261108-copenhagen-br-ndby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:BRØNDBY | Superliga | K14 | ✈️ | Copenhagen 🇩🇰
@@ -794,7 +2007,7 @@ DESCRIPTION:Začiatok: 12:00 (Europe/Madrid) · Dánska Superliga\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20261108-copenhagen-br-ndby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261108T110000Z
 DTEND:20261108T124500Z
 SUMMARY:Copenhagen 1-0 Brøndby
@@ -803,7 +2016,7 @@ LOCATION:Parken Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20261123-br-ndby-fc-midtjylland-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:BRØNDBY | Superliga | K15 | 🏟️ | FC Midtjylland 🇩🇰
@@ -812,7 +2025,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Dánska Superliga\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20261123-br-ndby-fc-midtjylland@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261123T180000Z
 DTEND:20261123T194500Z
 SUMMARY:Brøndby 0-2 FC Midtjylland
@@ -821,7 +2034,7 @@ LOCATION:Brøndby Stadium\, Brøndby
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20261127-s-nderjyske-br-ndby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:BRØNDBY | Superliga | K16 | ✈️ | Sønderjyske 🇩🇰
@@ -830,7 +2043,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · Dánska Superliga\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20261127-s-nderjyske-br-ndby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261127T180000Z
 DTEND:20261127T194500Z
 SUMMARY:Sønderjyske 1-1 Brøndby
@@ -839,7 +2052,7 @@ LOCATION:Sydbank Park\, Haderslev
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20261206-br-ndby-ob-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:BRØNDBY | Superliga | K17 | 🏟️ | OB 🇩🇰
@@ -848,7 +2061,7 @@ DESCRIPTION:Začiatok: 16:00 (Europe/Madrid) · Dánska Superliga\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20261206-br-ndby-ob@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261206T150000Z
 DTEND:20261206T164500Z
 SUMMARY:Brøndby 2-2 OB
@@ -857,7 +2070,7 @@ LOCATION:Brøndby Stadium\, Brøndby
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20270221-lyngby-boldklub-br-ndby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:BRØNDBY | Superliga | K18 | ✈️ | Lyngby Boldklub 🇩🇰
@@ -865,7 +2078,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Dánska Superliga
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20270221-lyngby-boldklub-br-ndby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Lyngby Boldklub - Brøndby · TBD
@@ -875,7 +2088,7 @@ LOCATION:Lyngby Stadion\, Lyngby-Taarbæk
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20270228-br-ndby-fc-nordsj-lland-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:BRØNDBY | Superliga | K19 | 🏟️ | FC Nordsjælland 🇩🇰
@@ -883,7 +2096,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Dánska Superliga
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20270228-br-ndby-fc-nordsj-lland@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Brøndby - FC Nordsjælland · TBD
@@ -893,7 +2106,7 @@ LOCATION:Brøndby Stadium\, Brøndby
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20270307-silkeborg-if-br-ndby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:BRØNDBY | Superliga | K20 | ✈️ | Silkeborg IF 🇩🇰
@@ -901,7 +2114,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Dánska Superliga
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20270307-silkeborg-if-br-ndby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Silkeborg IF - Brøndby · TBD
@@ -911,7 +2124,7 @@ LOCATION:JYSK Park\, Silkeborg
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20270314-viborg-ff-br-ndby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:BRØNDBY | Superliga | K21 | ✈️ | Viborg FF 🇩🇰
@@ -919,7 +2132,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Dánska Superliga
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20270314-viborg-ff-br-ndby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Viborg FF - Brøndby · TBD
@@ -929,7 +2142,7 @@ LOCATION:Evergi Viborg Arena\, Viborg
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20270321-br-ndby-ac-horsens-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:BRØNDBY | Superliga | K22 | 🏟️ | AC Horsens 🇩🇰
@@ -937,7 +2150,7 @@ DESCRIPTION:Čas začiatku čaká na potvrdenie · Dánska Superliga
 END:VEVENT
 BEGIN:VEVENT
 UID:superligadk-20270321-br-ndby-ac-horsens@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Brøndby - AC Horsens · TBD
