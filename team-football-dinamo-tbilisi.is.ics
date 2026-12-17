@@ -4,12 +4,13 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:FC Dinamo Tbilisi · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Erovnuli Liga\, Georgian C
- up\, Georgian Super Cup.
-X-SPORTCAL-COMBINED:champions,erovnulilige,georgiancup,georgiansupercup
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Erovnul
+ i Liga\, Georgian Cup\, Georgian Super Cup.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,erovnulilige,georgiancup,georgi
+ ansupercup
 BEGIN:VEVENT
 UID:champions-19790919-liverpool-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19790919
 DTEND;VALUE=DATE:19790920
 SUMMARY:DINAMO TBILISI | Meistaradeildin | Fyrsta umferð | ✈️ | Liverp
@@ -18,7 +19,7 @@ DESCRIPTION:Meistaradeild UEFA\nLeikvangur: Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19790919-liverpool-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19790919
 DTEND;VALUE=DATE:19790920
 SUMMARY:Liverpool 2-1 Dinamo Tbilisi
@@ -27,7 +28,7 @@ LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19791003-dinamo-tbilisi-liverpool-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19791003
 DTEND;VALUE=DATE:19791004
 SUMMARY:DINAMO TBILISI | Meistaradeildin | Fyrsta umferð | 🏟️ | Liver
@@ -37,7 +38,7 @@ DESCRIPTION:Meistaradeild UEFA\nLeikvangur: Vladimir Lenin Stadium\, Tbilis
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19791003-dinamo-tbilisi-liverpool@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19791003
 DTEND;VALUE=DATE:19791004
 SUMMARY:Dinamo Tbilisi 3-0 Liverpool
@@ -46,7 +47,7 @@ LOCATION:Vladimir Lenin Stadium\, Tbilisi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19791024-hamburger-sv-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19791024
 DTEND;VALUE=DATE:19791025
 SUMMARY:DINAMO TBILISI | Meistaradeildin | Önnur umferð | ✈️ | Hambur
@@ -55,7 +56,7 @@ DESCRIPTION:Meistaradeild UEFA\nLeikvangur: Volksparkstadion\, Hamburg
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19791024-hamburger-sv-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19791024
 DTEND;VALUE=DATE:19791025
 SUMMARY:Hamburger SV 3-1 Dinamo Tbilisi
@@ -64,7 +65,7 @@ LOCATION:Volksparkstadion\, Hamburg
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19791107-dinamo-tbilisi-hamburger-sv-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19791107
 DTEND;VALUE=DATE:19791108
 SUMMARY:DINAMO TBILISI | Meistaradeildin | Önnur umferð | 🏟️ | Hambu
@@ -74,7 +75,7 @@ DESCRIPTION:Meistaradeild UEFA\nLeikvangur: Vladimir Lenin Stadium\, Tbilis
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19791107-dinamo-tbilisi-hamburger-sv@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19791107
 DTEND;VALUE=DATE:19791108
 SUMMARY:Dinamo Tbilisi 2-3 Hamburger SV
@@ -82,8 +83,158 @@ DESCRIPTION:Meistaradeild UEFA
 LOCATION:Vladimir Lenin Stadium\, Tbilisi
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19810916-dinamo-tbilisi-gak-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19810916
+DTEND;VALUE=DATE:19810917
+SUMMARY:DINAMO TBILISI | Cup Winners' Cup | Fyrsta umferð | 🏟️ | GAK
+DESCRIPTION:European Cup Winners' Cup\nLeikvangur: Lenin Dinamo Stadium\, T
+ bilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19810916-dinamo-tbilisi-gak@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19810916
+DTEND;VALUE=DATE:19810917
+SUMMARY:Dinamo Tbilisi 2-0 GAK
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Lenin Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19810930-gak-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19810930
+DTEND;VALUE=DATE:19811001
+SUMMARY:DINAMO TBILISI | Cup Winners' Cup | Fyrsta umferð | ✈️ | GAK
+DESCRIPTION:European Cup Winners' Cup\nLeikvangur: Bundesstadion Liebenau\,
+  Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19810930-gak-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19810930
+DTEND;VALUE=DATE:19811001
+SUMMARY:GAK 2-2 Dinamo Tbilisi
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Bundesstadion Liebenau\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19811021-bastia-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19811021
+DTEND;VALUE=DATE:19811022
+SUMMARY:DINAMO TBILISI | Cup Winners' Cup | Önnur umferð | ✈️ | Basti
+ a
+DESCRIPTION:European Cup Winners' Cup\nLeikvangur: Stade Armand-Cesari\, Ba
+ stia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19811021-bastia-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19811021
+DTEND;VALUE=DATE:19811022
+SUMMARY:Bastia 1-1 Dinamo Tbilisi
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stade Armand-Cesari\, Bastia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19811104-dinamo-tbilisi-bastia-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19811104
+DTEND;VALUE=DATE:19811105
+SUMMARY:DINAMO TBILISI | Cup Winners' Cup | Önnur umferð | 🏟️ | Bast
+ ia
+DESCRIPTION:European Cup Winners' Cup\nLeikvangur: Lenin Dinamo Stadium\, T
+ bilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19811104-dinamo-tbilisi-bastia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19811104
+DTEND;VALUE=DATE:19811105
+SUMMARY:Dinamo Tbilisi 3-1 Bastia
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Lenin Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19820303-legia-warszawa-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19820303
+DTEND;VALUE=DATE:19820304
+SUMMARY:DINAMO TBILISI | Cup Winners' Cup | Fjórðungsúrslit | ✈️ | L
+ egia Warszawa
+DESCRIPTION:European Cup Winners' Cup\nLeikvangur: Stadion Wojska Polskiego
+ \, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19820303-legia-warszawa-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19820303
+DTEND;VALUE=DATE:19820304
+SUMMARY:Legia Warszawa 0-1 Dinamo Tbilisi
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19820317-dinamo-tbilisi-legia-warszawa-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19820317
+DTEND;VALUE=DATE:19820318
+SUMMARY:DINAMO TBILISI | Cup Winners' Cup | Fjórðungsúrslit | 🏟️ | 
+ Legia Warszawa
+DESCRIPTION:European Cup Winners' Cup\nLeikvangur: Lenin Dinamo Stadium\, T
+ bilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19820317-dinamo-tbilisi-legia-warszawa@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19820317
+DTEND;VALUE=DATE:19820318
+SUMMARY:Dinamo Tbilisi 1-0 Legia Warszawa
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Lenin Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19820407-dinamo-tbilisi-standard-liege-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19820407
+DTEND;VALUE=DATE:19820408
+SUMMARY:DINAMO TBILISI | Cup Winners' Cup | Undanúrslit | 🏟️ | Standa
+ rd Liège
+DESCRIPTION:European Cup Winners' Cup\nLeikvangur: Lenin Dinamo Stadium\, T
+ bilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19820407-dinamo-tbilisi-standard-liege@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19820407
+DTEND;VALUE=DATE:19820408
+SUMMARY:Dinamo Tbilisi 0-1 Standard Liège
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Lenin Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19820421-standard-liege-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19820421
+DTEND;VALUE=DATE:19820422
+SUMMARY:DINAMO TBILISI | Cup Winners' Cup | Undanúrslit | ✈️ | Standar
+ d Liège
+DESCRIPTION:European Cup Winners' Cup\nLeikvangur: Stade de Sclessin\, Liè
+ ge
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19820421-standard-liege-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19820421
+DTEND;VALUE=DATE:19820422
+SUMMARY:Standard Liège 1-0 Dinamo Tbilisi
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stade de Sclessin\, Liège
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19930818-dinamo-tbilisi-linfield-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19930818
 DTEND;VALUE=DATE:19930819
 SUMMARY:DINAMO TBILISI | Meistaradeildin | Forkeppnisumferð | 🏟️ | Li
@@ -93,7 +244,7 @@ DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Meistaradeild UEFA\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930818-dinamo-tbilisi-linfield@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19930818T150000Z
 DTEND:19930818T164500Z
 SUMMARY:Dinamo Tbilisi 2-1 Linfield
@@ -102,7 +253,7 @@ LOCATION:Boris Paichadze National Stadium\, Tbilisi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930901-linfield-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19930901
 DTEND;VALUE=DATE:19930902
 SUMMARY:DINAMO TBILISI | Meistaradeildin | Forkeppnisumferð | ✈️ | Lin
@@ -112,7 +263,7 @@ DESCRIPTION:Upphaf leiks: 21:00 (Europe/Madrid) · Meistaradeild UEFA\nLeik
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930901-linfield-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19930901T190000Z
 DTEND:19930901T204500Z
 SUMMARY:Linfield 1-1 Dinamo Tbilisi
@@ -121,7 +272,7 @@ LOCATION:Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20110928-dinamo-tbilisi-dila-gori-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110928
 DTEND;VALUE=DATE:20110929
 SUMMARY:DINAMO TBILISI | Bikar Georgía | First Legs | 🏟️ | Dila Gori 
@@ -131,7 +282,7 @@ DESCRIPTION:Upphaf leiks: 16:00 (Europe/Madrid) · Bikar Georgía\nLeikvang
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20110928-dinamo-tbilisi-dila-gori@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110928T140000Z
 DTEND:20110928T154500Z
 SUMMARY:Dinamo Tbilisi 2-2 Dila Gori
@@ -140,7 +291,7 @@ LOCATION:National Team Technical Center\, Tbilisi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20111102-dila-gori-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111102
 DTEND;VALUE=DATE:20111103
 SUMMARY:DINAMO TBILISI | Bikar Georgía | Second Legs | ✈️ | Dila Gori 
@@ -149,7 +300,7 @@ DESCRIPTION:Bikar Georgía\nLeikvangur: Tengiz Burjanadze Stadium\, Gori
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20111102-dila-gori-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111102
 DTEND;VALUE=DATE:20111103
 SUMMARY:Dila Gori 0-0 Dinamo Tbilisi
@@ -158,7 +309,7 @@ LOCATION:Tengiz Burjanadze Stadium\, Gori
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20120829-dinamo-tbilisi-stu-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120829
 DTEND;VALUE=DATE:20120830
 SUMMARY:DINAMO TBILISI | Bikar Georgía | First Legs | 🏟️ | STU Tbilis
@@ -168,7 +319,7 @@ DESCRIPTION:Upphaf leiks: 12:00 (Europe/Madrid) · Bikar Georgía\nLeikvang
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20120829-dinamo-tbilisi-stu-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120829T100000Z
 DTEND:20120829T114500Z
 SUMMARY:Dinamo Tbilisi 8-0 STU Tbilisi
@@ -177,7 +328,7 @@ LOCATION:Dinamo Arena\, Tbilisi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20120918-stu-tbilisi-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120918
 DTEND;VALUE=DATE:20120919
 SUMMARY:DINAMO TBILISI | Bikar Georgía | Second Legs | ✈️ | STU Tbilis
@@ -187,7 +338,7 @@ DESCRIPTION:Upphaf leiks: 10:30 (Europe/Madrid) · Bikar Georgía\nLeikvang
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20120918-stu-tbilisi-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120918T083000Z
 DTEND:20120918T101500Z
 SUMMARY:STU Tbilisi 1-6 Dinamo Tbilisi
@@ -196,7 +347,7 @@ LOCATION:Dinamos Dighmis Satsvrtneli Baza\, Tbilisi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20130226-kolkheti-1913-poti-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130226
 DTEND;VALUE=DATE:20130227
 SUMMARY:DINAMO TBILISI | Bikar Georgía | First Legs | ✈️ | Kolkheti-19
@@ -205,7 +356,7 @@ DESCRIPTION:Bikar Georgía\nLeikvangur: Fazisi Stadium\, Poti
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20130226-kolkheti-1913-poti-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130226
 DTEND;VALUE=DATE:20130227
 SUMMARY:Kolkheti-1913 Poti 0-1 Dinamo Tbilisi
@@ -214,7 +365,7 @@ LOCATION:Fazisi Stadium\, Poti
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20130302-dinamo-tbilisi-kolkheti-1913-poti-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130302
 DTEND;VALUE=DATE:20130303
 SUMMARY:DINAMO TBILISI | Bikar Georgía | Second Legs | 🏟️ | Kolkheti-
@@ -223,7 +374,7 @@ DESCRIPTION:Bikar Georgía\nLeikvangur: Dinamo Arena\, Tbilisi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20130302-dinamo-tbilisi-kolkheti-1913-poti@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130302
 DTEND;VALUE=DATE:20130303
 SUMMARY:Dinamo Tbilisi 3-0 Kolkheti-1913 Poti
@@ -232,7 +383,7 @@ LOCATION:Dinamo Arena\, Tbilisi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20130313-guria-lanchkhuti-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130313
 DTEND;VALUE=DATE:20130314
 SUMMARY:DINAMO TBILISI | Bikar Georgía | First Legs | ✈️ | Guria Lanch
@@ -242,7 +393,7 @@ DESCRIPTION:Bikar Georgía\nLeikvangur: Evgrapi Shevardnadze Stadium\, Lanc
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20130313-guria-lanchkhuti-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130313
 DTEND;VALUE=DATE:20130314
 SUMMARY:Guria Lanchkhuti 0-0 Dinamo Tbilisi
@@ -251,7 +402,7 @@ LOCATION:Evgrapi Shevardnadze Stadium\, Lanchkhuti
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20130410-dinamo-tbilisi-guria-lanchkhuti-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130410
 DTEND;VALUE=DATE:20130411
 SUMMARY:DINAMO TBILISI | Bikar Georgía | Second Legs | 🏟️ | Guria Lan
@@ -260,7 +411,7 @@ DESCRIPTION:Bikar Georgía\nLeikvangur: Dinamo Arena\, Tbilisi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20130410-dinamo-tbilisi-guria-lanchkhuti@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130410
 DTEND;VALUE=DATE:20130411
 SUMMARY:Dinamo Tbilisi 3-2 Guria Lanchkhuti
@@ -269,7 +420,7 @@ LOCATION:Dinamo Arena\, Tbilisi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20130423-metalurgi-rustavi-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130423
 DTEND;VALUE=DATE:20130424
 SUMMARY:DINAMO TBILISI | Bikar Georgía | First Legs | ✈️ | Metalurgi R
@@ -279,7 +430,7 @@ DESCRIPTION:Upphaf leiks: 14:00 (Europe/Madrid) · Bikar Georgía\nLeikvang
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20130423-metalurgi-rustavi-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130423T120000Z
 DTEND:20130423T134500Z
 SUMMARY:Metalurgi Rustavi 2-1 Dinamo Tbilisi
@@ -288,7 +439,7 @@ LOCATION:Poladi Stadium\, Rustavi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20130508-dinamo-tbilisi-metalurgi-rustavi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130508
 DTEND;VALUE=DATE:20130509
 SUMMARY:DINAMO TBILISI | Bikar Georgía | Second Legs | 🏟️ | Metalurgi
@@ -297,7 +448,7 @@ DESCRIPTION:Bikar Georgía\nLeikvangur: Dinamo Arena\, Tbilisi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20130508-dinamo-tbilisi-metalurgi-rustavi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130508
 DTEND;VALUE=DATE:20130509
 SUMMARY:Dinamo Tbilisi 5-0 Metalurgi Rustavi
@@ -306,7 +457,7 @@ LOCATION:Dinamo Arena\, Tbilisi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20130522-dinamo-tbilisi-chikhura-sachkhere-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130522
 DTEND;VALUE=DATE:20130523
 SUMMARY:DINAMO TBILISI | Bikar Georgía | Úrslitaleikur | 🏟️ | Chikhu
@@ -315,7 +466,7 @@ DESCRIPTION:Bikar Georgía\nLeikvangur: Mikheil Meskhi Stadium\, Tbilisi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20130522-dinamo-tbilisi-chikhura-sachkhere@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130522
 DTEND;VALUE=DATE:20130523
 SUMMARY:Dinamo Tbilisi 3-1 Chikhura Sachkhere
@@ -325,7 +476,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:georgiansupercup-20131222-fc-chikhura-sachkhere-fc-dinamo-tbilisi-dia@s
  portcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20131222
 DTEND;VALUE=DATE:20131223
 SUMMARY:FC DINAMO TBILISI | Ofurbikar Georgía | Úrslitaleikur | ✈️ | 
@@ -335,7 +486,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:georgiansupercup-20131222-fc-chikhura-sachkhere-fc-dinamo-tbilisi@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20131222
 DTEND;VALUE=DATE:20131223
 SUMMARY:FC Chikhura Sachkhere 1-0 FC Dinamo Tbilisi
@@ -344,7 +495,7 @@ LOCATION:Mikheil Meskhi Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20140222-metalurgi-rustavi-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140222
 DTEND;VALUE=DATE:20140223
 SUMMARY:DINAMO TBILISI | Bikar Georgía | First legs | ✈️ | Metalurgi R
@@ -353,7 +504,7 @@ DESCRIPTION:Bikar Georgía\nLeikvangur: Poladi Stadium\, Rustavi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20140222-metalurgi-rustavi-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140222
 DTEND;VALUE=DATE:20140223
 SUMMARY:Metalurgi Rustavi 0-2 Dinamo Tbilisi
@@ -362,7 +513,7 @@ LOCATION:Poladi Stadium\, Rustavi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20140320-dinamo-tbilisi-metalurgi-rustavi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140320
 DTEND;VALUE=DATE:20140321
 SUMMARY:DINAMO TBILISI | Bikar Georgía | Second legs | 🏟️ | Metalurgi
@@ -371,7 +522,7 @@ DESCRIPTION:Bikar Georgía\nLeikvangur: Dinamo Arena\, Tbilisi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20140320-dinamo-tbilisi-metalurgi-rustavi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140320
 DTEND;VALUE=DATE:20140321
 SUMMARY:Dinamo Tbilisi 4-1 Metalurgi Rustavi
@@ -380,7 +531,7 @@ LOCATION:Dinamo Arena\, Tbilisi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20140408-dinamo-tbilisi-dila-gori-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140408
 DTEND;VALUE=DATE:20140409
 SUMMARY:DINAMO TBILISI | Bikar Georgía | First legs | 🏟️ | Dila Gori 
@@ -389,7 +540,7 @@ DESCRIPTION:Bikar Georgía\nLeikvangur: Dinamo Arena\, Tbilisi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20140408-dinamo-tbilisi-dila-gori@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140408
 DTEND;VALUE=DATE:20140409
 SUMMARY:Dinamo Tbilisi 1-0 Dila Gori
@@ -398,7 +549,7 @@ LOCATION:Dinamo Arena\, Tbilisi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20140423-dila-gori-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140423
 DTEND;VALUE=DATE:20140424
 SUMMARY:DINAMO TBILISI | Bikar Georgía | Second legs | ✈️ | Dila Gori 
@@ -407,7 +558,7 @@ DESCRIPTION:Bikar Georgía\nLeikvangur: Tengiz Burjanadze Stadium\, Gori
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20140423-dila-gori-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140423
 DTEND;VALUE=DATE:20140424
 SUMMARY:Dila Gori 2-4 Dinamo Tbilisi
@@ -416,7 +567,7 @@ LOCATION:Tengiz Burjanadze Stadium\, Gori
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20140521-dinamo-tbilisi-chikhura-sachkhere-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140521
 DTEND;VALUE=DATE:20140522
 SUMMARY:DINAMO TBILISI | Bikar Georgía | Úrslitaleikur | 🏟️ | Chikhu
@@ -425,7 +576,7 @@ DESCRIPTION:Bikar Georgía\nLeikvangur: Mikheil Meskhi Stadium\, Tbilisi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20140521-dinamo-tbilisi-chikhura-sachkhere@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140521
 DTEND;VALUE=DATE:20140522
 SUMMARY:Dinamo Tbilisi 2-1 Chikhura Sachkhere
@@ -435,7 +586,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:georgiansupercup-20141211-fc-dinamo-tbilisi-fc-chikhura-sachkhere-dia@s
  portcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20141211
 DTEND;VALUE=DATE:20141212
 SUMMARY:FC DINAMO TBILISI | Ofurbikar Georgía | Úrslitaleikur | 🏟️ |
@@ -445,7 +596,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:georgiansupercup-20141211-fc-dinamo-tbilisi-fc-chikhura-sachkhere@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20141211
 DTEND;VALUE=DATE:20141212
 SUMMARY:FC Dinamo Tbilisi 1-0 FC Chikhura Sachkhere
@@ -454,7 +605,7 @@ LOCATION:Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20150916-dinamo-tbilisi-kolkheti-poti-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20150916
 DTEND;VALUE=DATE:20150917
 SUMMARY:DINAMO TBILISI | Bikar Georgía | First legs | 🏟️ | Kolkheti P
@@ -464,7 +615,7 @@ DESCRIPTION:Bikar Georgía\nLeikvangur: Boris Paichadze Dinamo Arena\, Tbil
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20150916-dinamo-tbilisi-kolkheti-poti@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20150916
 DTEND;VALUE=DATE:20150917
 SUMMARY:Dinamo Tbilisi 1-0 Kolkheti Poti
@@ -473,7 +624,7 @@ LOCATION:Boris Paichadze Dinamo Arena\, Tbilisi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20151027-kolkheti-poti-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20151027
 DTEND;VALUE=DATE:20151028
 SUMMARY:DINAMO TBILISI | Bikar Georgía | Second legs | ✈️ | Kolkheti P
@@ -483,7 +634,7 @@ DESCRIPTION:Bikar Georgía\nLeikvangur: Evgrapi Shevardnadze Stadium\, Lanc
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20151027-kolkheti-poti-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20151027
 DTEND;VALUE=DATE:20151028
 SUMMARY:Kolkheti Poti 0-1 Dinamo Tbilisi
@@ -492,7 +643,7 @@ LOCATION:Evgrapi Shevardnadze Stadium\, Lanchkhuti
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20151202-torpedo-kutaisi-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20151202
 DTEND;VALUE=DATE:20151203
 SUMMARY:DINAMO TBILISI | Bikar Georgía | First legs | ✈️ | Torpedo Kut
@@ -501,7 +652,7 @@ DESCRIPTION:Bikar Georgía\nLeikvangur: Tsentraluri Stadioni\, Kutaisi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20151202-torpedo-kutaisi-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20151202
 DTEND;VALUE=DATE:20151203
 SUMMARY:Torpedo Kutaisi 0-1 Dinamo Tbilisi
@@ -510,7 +661,7 @@ LOCATION:Tsentraluri Stadioni\, Kutaisi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20151216-dinamo-tbilisi-torpedo-kutaisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20151216
 DTEND;VALUE=DATE:20151217
 SUMMARY:DINAMO TBILISI | Bikar Georgía | Second legs | 🏟️ | Torpedo K
@@ -520,7 +671,7 @@ DESCRIPTION:Bikar Georgía\nLeikvangur: Boris Paichadze Dinamo Arena\, Tbil
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20151216-dinamo-tbilisi-torpedo-kutaisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20151216
 DTEND;VALUE=DATE:20151217
 SUMMARY:Dinamo Tbilisi 2-1 Torpedo Kutaisi
@@ -529,7 +680,7 @@ LOCATION:Boris Paichadze Dinamo Arena\, Tbilisi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20160420-dinamo-tbilisi-chikhura-sachkhere-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160420
 DTEND;VALUE=DATE:20160421
 SUMMARY:DINAMO TBILISI | Bikar Georgía | First legs | 🏟️ | Chikhura S
@@ -538,7 +689,7 @@ DESCRIPTION:Bikar Georgía\nLeikvangur: Mtskheta Park\, Tbilisi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20160420-dinamo-tbilisi-chikhura-sachkhere@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160420
 DTEND;VALUE=DATE:20160421
 SUMMARY:Dinamo Tbilisi 3-0 Chikhura Sachkhere
@@ -547,7 +698,7 @@ LOCATION:Mtskheta Park\, Tbilisi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20160505-chikhura-sachkhere-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160505
 DTEND;VALUE=DATE:20160506
 SUMMARY:DINAMO TBILISI | Bikar Georgía | Second legs | ✈️ | Chikhura S
@@ -556,7 +707,7 @@ DESCRIPTION:Bikar Georgía\nLeikvangur: Tsentraluri Stadioni\, Ivantsminda
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20160505-chikhura-sachkhere-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160505
 DTEND;VALUE=DATE:20160506
 SUMMARY:Chikhura Sachkhere 1-2 Dinamo Tbilisi
@@ -565,7 +716,7 @@ LOCATION:Tsentraluri Stadioni\, Ivantsminda
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20160518-sioni-bolnisi-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160518
 DTEND;VALUE=DATE:20160519
 SUMMARY:DINAMO TBILISI | Bikar Georgía | Úrslitaleikur | ✈️ | Sioni B
@@ -575,7 +726,7 @@ DESCRIPTION:Upphaf leiks: 17:00 (Europe/Madrid) · Bikar Georgía\nLeikvang
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20160518-sioni-bolnisi-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20160518T150000Z
 DTEND:20160518T164500Z
 SUMMARY:Sioni Bolnisi 0-1 Dinamo Tbilisi
@@ -584,7 +735,7 @@ LOCATION:Ramaz Shengelia Stadium\, Kutaisi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20160921-borjomi-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160921
 DTEND;VALUE=DATE:20160922
 SUMMARY:DINAMO TBILISI | Bikar Georgía | Önnur umferð | ✈️ | Borjomi
@@ -593,7 +744,7 @@ DESCRIPTION:Bikar Georgía
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20160921-borjomi-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160921
 DTEND;VALUE=DATE:20160922
 SUMMARY:Borjomi 0-3 Dinamo Tbilisi
@@ -601,7 +752,7 @@ DESCRIPTION:Bikar Georgía
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20161019-dinamo-tbilisi-locomotive-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20161019
 DTEND;VALUE=DATE:20161020
 SUMMARY:DINAMO TBILISI | Bikar Georgía | Fjórðungsúrslit | 🏟️ | Lo
@@ -611,7 +762,7 @@ DESCRIPTION:Upphaf leiks: 15:00 (Europe/Madrid) · Bikar Georgía\nLeikvang
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20161019-dinamo-tbilisi-locomotive-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20161019T130000Z
 DTEND:20161019T144500Z
 SUMMARY:Dinamo Tbilisi 3-1 Locomotive Tbilisi
@@ -620,7 +771,7 @@ LOCATION:Boris Paichadze Dinamo Arena\, Tbilisi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20161102-dinamo-tbilisi-torpedo-kutaisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20161102
 DTEND;VALUE=DATE:20161103
 SUMMARY:DINAMO TBILISI | Bikar Georgía | Undanúrslit | 🏟️ | Torpedo 
@@ -630,7 +781,7 @@ DESCRIPTION:Upphaf leiks: 13:00 (Europe/Madrid) · Bikar Georgía\nLeikvang
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20161102-dinamo-tbilisi-torpedo-kutaisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20161102T120000Z
 DTEND:20161102T134500Z
 SUMMARY:Dinamo Tbilisi 2-3 Torpedo Kutaisi
@@ -640,7 +791,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:georgiansupercup-20200223-fc-saburtalo-tbilisi-fc-dinamo-tbilisi-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20200223
 DTEND;VALUE=DATE:20200224
 SUMMARY:FC DINAMO TBILISI | Ofurbikar Georgía | Úrslitaleikur | ✈️ | 
@@ -650,7 +801,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:georgiansupercup-20200223-fc-saburtalo-tbilisi-fc-dinamo-tbilisi@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20200223
 DTEND;VALUE=DATE:20200224
 SUMMARY:FC Saburtalo Tbilisi 1-0 FC Dinamo Tbilisi
@@ -659,7 +810,7 @@ LOCATION:Mikheil Meskhi Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260307-spaeri-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260307
 DTEND;VALUE=DATE:20260308
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U2 | ✈️ | Spaeri 🇬🇪
@@ -667,7 +818,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Spaeri Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260307-spaeri-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260307
 DTEND;VALUE=DATE:20260308
 SUMMARY:Spaeri 1-2 Dinamo Tbilisi
@@ -676,7 +827,7 @@ LOCATION:Spaeri Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260311-dinamo-tbilisi-rustavi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260311
 DTEND;VALUE=DATE:20260312
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U3 | 🏟️ | Rustavi 🇬🇪
@@ -684,7 +835,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260311-dinamo-tbilisi-rustavi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260311
 DTEND;VALUE=DATE:20260312
 SUMMARY:Dinamo Tbilisi 0-0 Rustavi
@@ -693,7 +844,7 @@ LOCATION:Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260315-iberia-1999-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260315
 DTEND;VALUE=DATE:20260316
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U4 | ✈️ | Iberia 1999 🇬🇪
@@ -701,7 +852,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Mikheil Meskhi Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260315-iberia-1999-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260315
 DTEND;VALUE=DATE:20260316
 SUMMARY:Iberia 1999 0-0 Dinamo Tbilisi
@@ -710,7 +861,7 @@ LOCATION:Mikheil Meskhi Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260403-dinamo-tbilisi-dila-gori-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U5 | 🏟️ | Dila Gori 🇬🇪
@@ -718,7 +869,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260403-dinamo-tbilisi-dila-gori@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:Dinamo Tbilisi 1-2 Dila Gori
@@ -727,7 +878,7 @@ LOCATION:Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260407-torpedo-kutaisi-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260407
 DTEND;VALUE=DATE:20260408
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U6 | ✈️ | Torpedo Kutaisi 🇬
@@ -736,7 +887,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Ramaz Shengelia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260407-torpedo-kutaisi-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260407
 DTEND;VALUE=DATE:20260408
 SUMMARY:Torpedo Kutaisi 0-0 Dinamo Tbilisi
@@ -745,7 +896,7 @@ LOCATION:Ramaz Shengelia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260411-dinamo-tbilisi-dinamo-batumi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260412
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U1 | 🏟️ | Dinamo Batumi 🇬
@@ -754,7 +905,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260411-dinamo-tbilisi-dinamo-batumi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260412
 SUMMARY:Dinamo Tbilisi 2-2 Dinamo Batumi
@@ -763,7 +914,7 @@ LOCATION:Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260417-dinamo-tbilisi-meshakhte-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U7 | 🏟️ | Meshakhte 🇬🇪
@@ -771,7 +922,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260417-dinamo-tbilisi-meshakhte@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
 SUMMARY:Dinamo Tbilisi 1-1 Meshakhte
@@ -780,7 +931,7 @@ LOCATION:Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260421-dinamo-tbilisi-gagra-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260421
 DTEND;VALUE=DATE:20260422
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U8 | 🏟️ | Gagra 🇬🇪
@@ -788,7 +939,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260421-dinamo-tbilisi-gagra@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260421
 DTEND;VALUE=DATE:20260422
 SUMMARY:Dinamo Tbilisi 0-1 Gagra
@@ -797,7 +948,7 @@ LOCATION:Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260425-samgurali-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U9 | ✈️ | Samgurali 🇬🇪
@@ -805,7 +956,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: 26 May Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260425-samgurali-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:Samgurali 1-2 Dinamo Tbilisi
@@ -814,7 +965,7 @@ LOCATION:26 May Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260502-dinamo-batumi-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260502
 DTEND;VALUE=DATE:20260503
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U10 | ✈️ | Dinamo Batumi 🇬
@@ -823,7 +974,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Chele Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260502-dinamo-batumi-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260502
 DTEND;VALUE=DATE:20260503
 SUMMARY:Dinamo Batumi 2-2 Dinamo Tbilisi
@@ -832,7 +983,7 @@ LOCATION:Chele Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260507-dinamo-tbilisi-spaeri-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260507
 DTEND;VALUE=DATE:20260508
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U11 | 🏟️ | Spaeri 🇬🇪
@@ -840,7 +991,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260507-dinamo-tbilisi-spaeri@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260507
 DTEND;VALUE=DATE:20260508
 SUMMARY:Dinamo Tbilisi 2-1 Spaeri
@@ -849,7 +1000,7 @@ LOCATION:Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260511-rustavi-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260511
 DTEND;VALUE=DATE:20260512
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U12 | ✈️ | Rustavi 🇬🇪
@@ -857,7 +1008,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Technical Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260511-rustavi-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260511
 DTEND;VALUE=DATE:20260512
 SUMMARY:Rustavi 2-3 Dinamo Tbilisi
@@ -866,7 +1017,7 @@ LOCATION:Technical Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260516-dinamo-tbilisi-iberia-1999-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260516
 DTEND;VALUE=DATE:20260517
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U13 | 🏟️ | Iberia 1999 🇬
@@ -875,7 +1026,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260516-dinamo-tbilisi-iberia-1999@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260516
 DTEND;VALUE=DATE:20260517
 SUMMARY:Dinamo Tbilisi 2-0 Iberia 1999
@@ -884,7 +1035,7 @@ LOCATION:Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260520-dila-gori-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U14 | ✈️ | Dila Gori 🇬🇪
@@ -892,7 +1043,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Tengiz Burjanadze Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260520-dila-gori-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
 SUMMARY:Dila Gori 0-0 Dinamo Tbilisi
@@ -901,7 +1052,7 @@ LOCATION:Tengiz Burjanadze Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260524-dinamo-tbilisi-torpedo-kutaisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260524
 DTEND;VALUE=DATE:20260525
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U15 | 🏟️ | Torpedo Kutaisi 
@@ -910,7 +1061,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260524-dinamo-tbilisi-torpedo-kutaisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260524
 DTEND;VALUE=DATE:20260525
 SUMMARY:Dinamo Tbilisi 0-1 Torpedo Kutaisi
@@ -919,7 +1070,7 @@ LOCATION:Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260530-meshakhte-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260530
 DTEND;VALUE=DATE:20260531
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U16 | ✈️ | Meshakhte 🇬🇪
@@ -927,7 +1078,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Vladimer Bochorishvili Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260530-meshakhte-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260530
 DTEND;VALUE=DATE:20260531
 SUMMARY:Meshakhte 1-6 Dinamo Tbilisi
@@ -936,7 +1087,7 @@ LOCATION:Vladimer Bochorishvili Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260614-gagra-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260614
 DTEND;VALUE=DATE:20260615
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U17 | ✈️ | Gagra 🇬🇪
@@ -944,7 +1095,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Mikheil Meskhi Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260614-gagra-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260614
 DTEND;VALUE=DATE:20260615
 SUMMARY:Gagra 2-1 Dinamo Tbilisi
@@ -953,7 +1104,7 @@ LOCATION:Mikheil Meskhi Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260618-dinamo-tbilisi-samgurali-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260618
 DTEND;VALUE=DATE:20260619
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U18 | 🏟️ | Samgurali 🇬🇪
@@ -961,7 +1112,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260618-dinamo-tbilisi-samgurali@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260618
 DTEND;VALUE=DATE:20260619
 SUMMARY:Dinamo Tbilisi 5-3 Samgurali
@@ -970,7 +1121,7 @@ LOCATION:Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260623-dinamo-tbilisi-dinamo-batumi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260623
 DTEND;VALUE=DATE:20260624
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U19 | 🏟️ | Dinamo Batumi 🇬
@@ -979,7 +1130,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260623-dinamo-tbilisi-dinamo-batumi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260623
 DTEND;VALUE=DATE:20260624
 SUMMARY:Dinamo Tbilisi 2-1 Dinamo Batumi
@@ -988,7 +1139,7 @@ LOCATION:Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260726-guria-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:DINAMO TBILISI | Bikar Georgía | Þriðja umferð | ✈️ | Guria
@@ -998,7 +1149,7 @@ DESCRIPTION:Bikar Georgía\nLeikvangur: Evgrapi Shevardnadze Stadium\, Lanc
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260726-guria-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:Guria 1-0 Dinamo Tbilisi
@@ -1007,7 +1158,7 @@ LOCATION:Evgrapi Shevardnadze Stadium\, Lanchkhuti
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260809-spaeri-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U20 | ✈️ | Spaeri 🇬🇪
@@ -1015,7 +1166,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Spaeri Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260809-spaeri-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:Spaeri 1-2 Dinamo Tbilisi
@@ -1024,7 +1175,7 @@ LOCATION:Spaeri Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260815-dinamo-tbilisi-rustavi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U21 | 🏟️ | Rustavi 🇬🇪
@@ -1032,7 +1183,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260815-dinamo-tbilisi-rustavi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:Dinamo Tbilisi 0-3 Rustavi
@@ -1041,7 +1192,7 @@ LOCATION:Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260831-dinamo-tbilisi-dila-gori-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U23 | 🏟️ | Dila Gori 🇬🇪
@@ -1049,7 +1200,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260831-dinamo-tbilisi-dila-gori@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:Dinamo Tbilisi 2-1 Dila Gori
@@ -1058,7 +1209,7 @@ LOCATION:Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260906-torpedo-kutaisi-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U24 | ✈️ | Torpedo Kutaisi 
@@ -1067,7 +1218,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Ramaz Shengelia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260906-torpedo-kutaisi-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Torpedo Kutaisi 1-1 Dinamo Tbilisi
@@ -1076,7 +1227,7 @@ LOCATION:Ramaz Shengelia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260910-dinamo-tbilisi-meshakhte-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20260911
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U25 | 🏟️ | Meshakhte 🇬🇪
@@ -1084,7 +1235,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260910-dinamo-tbilisi-meshakhte@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20260911
 SUMMARY:Dinamo Tbilisi 0-0 Meshakhte
@@ -1093,7 +1244,7 @@ LOCATION:Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260914-dinamo-tbilisi-gagra-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U26 | 🏟️ | Gagra 🇬🇪
@@ -1101,7 +1252,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260914-dinamo-tbilisi-gagra@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:Dinamo Tbilisi 4-0 Gagra
@@ -1110,7 +1261,7 @@ LOCATION:Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260919-samgurali-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U27 | ✈️ | Samgurali 🇬🇪
@@ -1118,7 +1269,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: 26 May Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20260919-samgurali-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Samgurali 2-3 Dinamo Tbilisi
@@ -1127,7 +1278,7 @@ LOCATION:26 May Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20261004-iberia-1999-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U22 | ✈️ | Iberia 1999 🇬
@@ -1136,7 +1287,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Mikheil Meskhi Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20261004-iberia-1999-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:Iberia 1999 1-2 Dinamo Tbilisi
@@ -1145,7 +1296,7 @@ LOCATION:Mikheil Meskhi Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20261011-dinamo-batumi-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U28 | ✈️ | Dinamo Batumi 🇬
@@ -1154,7 +1305,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Chele Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20261011-dinamo-batumi-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Dinamo Batumi 1-0 Dinamo Tbilisi
@@ -1163,7 +1314,7 @@ LOCATION:Chele Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20261018-dinamo-tbilisi-spaeri-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U29 | 🏟️ | Spaeri 🇬🇪
@@ -1171,7 +1322,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20261018-dinamo-tbilisi-spaeri@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Dinamo Tbilisi 3-1 Spaeri
@@ -1180,7 +1331,7 @@ LOCATION:Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20261023-rustavi-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U30 | ✈️ | Rustavi 🇬🇪
@@ -1188,7 +1339,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Technical Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20261023-rustavi-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:Rustavi 0-2 Dinamo Tbilisi
@@ -1197,7 +1348,7 @@ LOCATION:Technical Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20261031-dinamo-tbilisi-iberia-1999-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U31 | 🏟️ | Iberia 1999 🇬
@@ -1206,7 +1357,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20261031-dinamo-tbilisi-iberia-1999@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Dinamo Tbilisi 0-0 Iberia 1999
@@ -1215,7 +1366,7 @@ LOCATION:Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20261108-dila-gori-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U32 | ✈️ | Dila Gori 🇬🇪
@@ -1223,7 +1374,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Tengiz Burjanadze Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20261108-dila-gori-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Dila Gori 0-2 Dinamo Tbilisi
@@ -1232,7 +1383,7 @@ LOCATION:Tengiz Burjanadze Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20261120-dinamo-tbilisi-torpedo-kutaisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U33 | 🏟️ | Torpedo Kutaisi 
@@ -1241,7 +1392,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20261120-dinamo-tbilisi-torpedo-kutaisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Dinamo Tbilisi 1-1 Torpedo Kutaisi
@@ -1250,7 +1401,7 @@ LOCATION:Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20261124-gagra-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U35 | ✈️ | Gagra 🇬🇪
@@ -1258,7 +1409,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Mikheil Meskhi Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20261124-gagra-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Gagra 1-2 Dinamo Tbilisi
@@ -1267,7 +1418,7 @@ LOCATION:Mikheil Meskhi Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20261129-meshakhte-dinamo-tbilisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U34 | ✈️ | Meshakhte 🇬🇪
@@ -1275,7 +1426,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Vladimer Bochorishvili Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20261129-meshakhte-dinamo-tbilisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Meshakhte 3-0 Dinamo Tbilisi
@@ -1284,7 +1435,7 @@ LOCATION:Vladimer Bochorishvili Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20261205-dinamo-tbilisi-samgurali-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:DINAMO TBILISI | Erovnuli Liga | U36 | 🏟️ | Samgurali 🇬🇪
@@ -1292,7 +1443,7 @@ DESCRIPTION:Erovnuli Liga\nLeikvangur: Boris Paichadze Dinamo Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20261205-dinamo-tbilisi-samgurali@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Dinamo Tbilisi 2-1 Samgurali

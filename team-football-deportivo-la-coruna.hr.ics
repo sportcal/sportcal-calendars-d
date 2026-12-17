@@ -5,12 +5,167 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Deportivo La Coruña · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Antonio Puerta\, Champions\, Copa del 
- Rey\, Primera Federación\, Primera Federación\, Teresa Herrera.
-X-SPORTCAL-COMBINED:antoniopuerta,champions,copadelrey,primerafederaciong1,
- primerafederaciong2,teresaherrera
+ Rey\, Cup Winners' Cup\, Primera Federación\, Primera Federación\, Teres
+ a Herrera.
+X-SPORTCAL-COMBINED:antoniopuerta,champions,copadelrey,cupwinnerscup,primer
+ afederaciong1,primerafederaciong2,teresaherrera
+BEGIN:VEVENT
+UID:cupwinnerscup-19950914-apoel-deportivo-la-coruna-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19950914
+DTEND;VALUE=DATE:19950915
+SUMMARY:DEPORTIVO LA CORUÑA | Cup Winners' Cup | Prvo kolo | ✈️ | APOE
+ L
+DESCRIPTION:Početak: 20:15 (Europe/Madrid) · European Cup Winners' Cup\nS
+ tadion: Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19950914-apoel-deportivo-la-coruna@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19950914T181500Z
+DTEND:19950914T200000Z
+SUMMARY:APOEL 0-0 Deportivo La Coruña
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19950928-deportivo-la-coruna-apoel-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19950928
+DTEND;VALUE=DATE:19950929
+SUMMARY:DEPORTIVO LA CORUÑA | Cup Winners' Cup | Prvo kolo | 🏟️ | APO
+ EL
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · European Cup Winners' Cup\nS
+ tadion: Estadio Riazor\, A Coruña
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19950928-deportivo-la-coruna-apoel@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19950928T180000Z
+DTEND:19950928T194500Z
+SUMMARY:Deportivo La Coruña 8-0 APOEL
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Estadio Riazor\, A Coruña
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19951019-trabzonspor-deportivo-la-coruna-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19951019
+DTEND;VALUE=DATE:19951020
+SUMMARY:DEPORTIVO LA CORUÑA | Cup Winners' Cup | Drugo kolo | ✈️ | Tra
+ bzonspor 🇹🇷
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · European Cup Winners' Cup\nS
+ tadion: Hüseyin Avni Aker Stadium\, Trabzon
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19951019-trabzonspor-deportivo-la-coruna@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19951019T180000Z
+DTEND:19951019T194500Z
+SUMMARY:Trabzonspor 0-1 Deportivo La Coruña
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Hüseyin Avni Aker Stadium\, Trabzon
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19951102-deportivo-la-coruna-trabzonspor-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19951102
+DTEND;VALUE=DATE:19951103
+SUMMARY:DEPORTIVO LA CORUÑA | Cup Winners' Cup | Drugo kolo | 🏟️ | Tr
+ abzonspor 🇹🇷
+DESCRIPTION:Početak: 22:00 (Europe/Madrid) · European Cup Winners' Cup\nS
+ tadion: Estadio Riazor\, A Coruña
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19951102-deportivo-la-coruna-trabzonspor@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19951102T210000Z
+DTEND:19951102T224500Z
+SUMMARY:Deportivo La Coruña 3-0 Trabzonspor
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Estadio Riazor\, A Coruña
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19960307-deportivo-la-coruna-real-zaragoza-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19960307
+DTEND;VALUE=DATE:19960308
+SUMMARY:DEPORTIVO LA CORUÑA | Cup Winners' Cup | Četvrtfinala | 🏟️ |
+  Real Zaragoza
+DESCRIPTION:Početak: 21:30 (Europe/Madrid) · European Cup Winners' Cup\nS
+ tadion: Estadio Riazor\, A Coruña
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19960307-deportivo-la-coruna-real-zaragoza@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19960307T203000Z
+DTEND:19960307T221500Z
+SUMMARY:Deportivo La Coruña 1-0 Real Zaragoza
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Estadio Riazor\, A Coruña
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19960321-real-zaragoza-deportivo-la-coruna-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19960321
+DTEND;VALUE=DATE:19960322
+SUMMARY:DEPORTIVO LA CORUÑA | Cup Winners' Cup | Četvrtfinala | ✈️ | 
+ Real Zaragoza
+DESCRIPTION:Početak: 21:30 (Europe/Madrid) · European Cup Winners' Cup\nS
+ tadion: La Romareda\, Zaragoza
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19960321-real-zaragoza-deportivo-la-coruna@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19960321T203000Z
+DTEND:19960321T221500Z
+SUMMARY:Real Zaragoza 1-1 Deportivo La Coruña
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:La Romareda\, Zaragoza
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19960404-deportivo-la-coruna-paris-saint-germain-dia@spor
+ tcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19960404
+DTEND;VALUE=DATE:19960405
+SUMMARY:DEPORTIVO LA CORUÑA | Cup Winners' Cup | Polufinala | 🏟️ | Pa
+ ris Saint-Germain 🇫🇷
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · European Cup Winners' Cup\nS
+ tadion: Estadio Riazor\, A Coruña
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19960404-deportivo-la-coruna-paris-saint-germain@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19960404T190000Z
+DTEND:19960404T204500Z
+SUMMARY:Deportivo La Coruña 0-1 Paris Saint-Germain
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Estadio Riazor\, A Coruña
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19960418-paris-saint-germain-deportivo-la-coruna-dia@spor
+ tcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19960418
+DTEND;VALUE=DATE:19960419
+SUMMARY:DEPORTIVO LA CORUÑA | Cup Winners' Cup | Polufinala | ✈️ | Par
+ is Saint-Germain 🇫🇷
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · European Cup Winners' Cup\nS
+ tadion: Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19960418-paris-saint-germain-deportivo-la-coruna@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19960418T190000Z
+DTEND:19960418T204500Z
+SUMMARY:Paris Saint-Germain 1-0 Deportivo La Coruña
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Parc des Princes\, Paris
+END:VEVENT
 BEGIN:VEVENT
 UID:champions-20000913-panathinaikos-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20000913
 DTEND;VALUE=DATE:20000914
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K1 | ✈️ | Panathinaikos 
@@ -20,7 +175,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: O
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20000913-panathinaikos-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20000913T184500Z
 DTEND:20000913T203000Z
 SUMMARY:Panathinaikos 1-1 Deportivo La Coruña
@@ -29,7 +184,7 @@ LOCATION:Olympic Stadium\, Athens
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20000919-deportivo-la-coruna-hamburger-sv-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20000919
 DTEND;VALUE=DATE:20000920
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K2 | 🏟️ | Hamburger SV
@@ -38,7 +193,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20000919-deportivo-la-coruna-hamburger-sv@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20000919T184500Z
 DTEND:20000919T203000Z
 SUMMARY:Deportivo La Coruña 2-1 Hamburger SV
@@ -47,7 +202,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20000926-juventus-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20000926
 DTEND;VALUE=DATE:20000927
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K3 | ✈️ | Juventus 🇮
@@ -57,7 +212,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20000926-juventus-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20000926T184500Z
 DTEND:20000926T203000Z
 SUMMARY:Juventus 0-0 Deportivo La Coruña
@@ -66,7 +221,7 @@ LOCATION:Stadio delle Alpi\, Turin
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20001018-deportivo-la-coruna-juventus-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20001018
 DTEND;VALUE=DATE:20001019
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K4 | 🏟️ | Juventus 🇮
@@ -76,7 +231,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20001018-deportivo-la-coruna-juventus@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20001018T184500Z
 DTEND:20001018T203000Z
 SUMMARY:Deportivo La Coruña 1-1 Juventus
@@ -85,7 +240,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20001024-deportivo-la-coruna-panathinaikos-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20001024
 DTEND;VALUE=DATE:20001025
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K5 | 🏟️ | Panathinaikos 
@@ -95,7 +250,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20001024-deportivo-la-coruna-panathinaikos@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20001024T184500Z
 DTEND:20001024T203000Z
 SUMMARY:Deportivo La Coruña 1-0 Panathinaikos
@@ -104,7 +259,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20001108-hamburger-sv-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20001108
 DTEND;VALUE=DATE:20001109
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K6 | ✈️ | Hamburger SV
@@ -113,7 +268,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: V
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20001108-hamburger-sv-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20001108T194500Z
 DTEND:20001108T213000Z
 SUMMARY:Hamburger SV 1-1 Deportivo La Coruña
@@ -122,7 +277,7 @@ LOCATION:Volksparkstadion\, Hamburg
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20001121-paris-saint-germain-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20001121
 DTEND;VALUE=DATE:20001122
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Second group stage - K1 | ✈
@@ -132,7 +287,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: P
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20001121-paris-saint-germain-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20001121T194500Z
 DTEND:20001121T213000Z
 SUMMARY:Paris Saint-Germain 1-3 Deportivo La Coruña
@@ -141,7 +296,7 @@ LOCATION:Parc des Princes\, Paris
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20001206-deportivo-la-coruna-ac-milan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20001206
 DTEND;VALUE=DATE:20001207
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Second group stage - K2 | 🏟
@@ -151,7 +306,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20001206-deportivo-la-coruna-ac-milan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20001206T194500Z
 DTEND:20001206T213000Z
 SUMMARY:Deportivo La Coruña 0-1 AC Milan
@@ -160,7 +315,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20010214-galatasaray-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20010214
 DTEND;VALUE=DATE:20010215
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Second group stage - K3 | ✈
@@ -170,7 +325,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: A
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20010214-galatasaray-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20010214T194500Z
 DTEND:20010214T213000Z
 SUMMARY:Galatasaray 1-0 Deportivo La Coruña
@@ -179,7 +334,7 @@ LOCATION:Ali Sami Yen Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20010220-deportivo-la-coruna-galatasaray-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20010220
 DTEND;VALUE=DATE:20010221
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Second group stage - K4 | 🏟
@@ -189,7 +344,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20010220-deportivo-la-coruna-galatasaray@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20010220T194500Z
 DTEND:20010220T213000Z
 SUMMARY:Deportivo La Coruña 2-0 Galatasaray
@@ -198,7 +353,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20010307-deportivo-la-coruna-paris-saint-germain-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20010307
 DTEND;VALUE=DATE:20010308
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Second group stage - K5 | 🏟
@@ -208,7 +363,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20010307-deportivo-la-coruna-paris-saint-germain@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20010307T194500Z
 DTEND:20010307T213000Z
 SUMMARY:Deportivo La Coruña 4-3 Paris Saint-Germain
@@ -217,7 +372,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20010313-ac-milan-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20010313
 DTEND;VALUE=DATE:20010314
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Second group stage - K6 | ✈
@@ -227,7 +382,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20010313-ac-milan-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20010313T194500Z
 DTEND:20010313T213000Z
 SUMMARY:AC Milan 1-1 Deportivo La Coruña
@@ -236,7 +391,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20010404-leeds-united-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20010404
 DTEND;VALUE=DATE:20010405
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Četvrtfinala | ✈️ | Leeds
@@ -246,7 +401,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20010404-leeds-united-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20010404T184500Z
 DTEND:20010404T203000Z
 SUMMARY:Leeds United 3-0 Deportivo La Coruña
@@ -255,7 +410,7 @@ LOCATION:Elland Road\, Leeds
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20010417-deportivo-la-coruna-leeds-united-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20010417
 DTEND;VALUE=DATE:20010418
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Četvrtfinala | 🏟️ | Leed
@@ -265,7 +420,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20010417-deportivo-la-coruna-leeds-united@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20010417T184500Z
 DTEND:20010417T203000Z
 SUMMARY:Deportivo La Coruña 2-0 Leeds United
@@ -274,7 +429,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20010918-deportivo-la-coruna-olympiakos-piraeus-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20010918
 DTEND;VALUE=DATE:20010919
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K1 | 🏟️ | Olympiakos Pira
@@ -284,7 +439,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20010918-deportivo-la-coruna-olympiakos-piraeus@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20010918T184500Z
 DTEND:20010918T203000Z
 SUMMARY:Deportivo La Coruña 2-2 Olympiakos Piraeus
@@ -293,7 +448,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20010925-deportivo-la-coruna-manchester-united-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20010925
 DTEND;VALUE=DATE:20010926
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K2 | 🏟️ | Manchester Unit
@@ -303,7 +458,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20010925-deportivo-la-coruna-manchester-united@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20010925T184500Z
 DTEND:20010925T203000Z
 SUMMARY:Deportivo La Coruña 2-1 Manchester United
@@ -312,7 +467,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20011010-lille-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20011010
 DTEND;VALUE=DATE:20011011
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K3 | ✈️ | Lille 🇫🇷
@@ -321,7 +476,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20011010-lille-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20011010T184500Z
 DTEND:20011010T203000Z
 SUMMARY:Lille 1-1 Deportivo La Coruña
@@ -330,7 +485,7 @@ LOCATION:Stade Félix-Bollaert\, Lens
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20011017-manchester-united-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20011017
 DTEND;VALUE=DATE:20011018
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K4 | ✈️ | Manchester Unite
@@ -340,7 +495,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: O
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20011017-manchester-united-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20011017T184500Z
 DTEND:20011017T203000Z
 SUMMARY:Manchester United 2-3 Deportivo La Coruña
@@ -349,7 +504,7 @@ LOCATION:Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20011023-deportivo-la-coruna-lille-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20011023
 DTEND;VALUE=DATE:20011024
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K5 | 🏟️ | Lille 🇫🇷
@@ -358,7 +513,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20011023-deportivo-la-coruna-lille@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20011023T184500Z
 DTEND:20011023T203000Z
 SUMMARY:Deportivo La Coruña 1-1 Lille
@@ -367,7 +522,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20011031-olympiakos-piraeus-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20011031
 DTEND;VALUE=DATE:20011101
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K6 | ✈️ | Olympiakos Pirae
@@ -377,7 +532,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: O
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20011031-olympiakos-piraeus-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20011031T194500Z
 DTEND:20011031T213000Z
 SUMMARY:Olympiakos Piraeus 1-1 Deportivo La Coruña
@@ -386,7 +541,7 @@ LOCATION:Olympic Stadium\, Athens
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20011121-deportivo-la-coruna-arsenal-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20011121
 DTEND;VALUE=DATE:20011122
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Second group stage - K1 | 🏟
@@ -396,7 +551,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20011121-deportivo-la-coruna-arsenal@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20011121T194500Z
 DTEND:20011121T213000Z
 SUMMARY:Deportivo La Coruña 2-0 Arsenal
@@ -405,7 +560,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20011204-bayer-leverkusen-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20011204
 DTEND;VALUE=DATE:20011205
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Second group stage - K3 | ✈
@@ -415,7 +570,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: B
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20011204-bayer-leverkusen-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20011204T194500Z
 DTEND:20011204T213000Z
 SUMMARY:Bayer Leverkusen 3-0 Deportivo La Coruña
@@ -424,7 +579,7 @@ LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20020219-juventus-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20020219
 DTEND;VALUE=DATE:20020220
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Second group stage - K4 | ✈
@@ -434,7 +589,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20020219-juventus-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20020219T194500Z
 DTEND:20020219T213000Z
 SUMMARY:Juventus 0-0 Deportivo La Coruña
@@ -443,7 +598,7 @@ LOCATION:Stadio delle Alpi\, Turin
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20020227-deportivo-la-coruna-juventus-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20020227
 DTEND;VALUE=DATE:20020228
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Second group stage - K5 | 🏟
@@ -453,7 +608,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20020227-deportivo-la-coruna-juventus@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20020227T194500Z
 DTEND:20020227T213000Z
 SUMMARY:Deportivo La Coruña 2-0 Juventus
@@ -462,7 +617,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20020312-arsenal-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20020312
 DTEND;VALUE=DATE:20020313
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Second group stage - K2 | ✈
@@ -472,7 +627,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: H
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20020312-arsenal-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20020312T194500Z
 DTEND:20020312T213000Z
 SUMMARY:Arsenal 0-2 Deportivo La Coruña
@@ -481,7 +636,7 @@ LOCATION:Highbury\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20020320-deportivo-la-coruna-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20020320
 DTEND;VALUE=DATE:20020321
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Second group stage - K6 | 🏟
@@ -491,7 +646,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20020320-deportivo-la-coruna-bayer-leverkusen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20020320T194500Z
 DTEND:20020320T213000Z
 SUMMARY:Deportivo La Coruña 1-3 Bayer Leverkusen
@@ -500,7 +655,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20020402-deportivo-la-coruna-manchester-united-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20020402
 DTEND;VALUE=DATE:20020403
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Četvrtfinala | 🏟️ | Manc
@@ -510,7 +665,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20020402-deportivo-la-coruna-manchester-united@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20020402T184500Z
 DTEND:20020402T203000Z
 SUMMARY:Deportivo La Coruña 0-2 Manchester United
@@ -519,7 +674,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20020410-manchester-united-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20020410
 DTEND;VALUE=DATE:20020411
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Četvrtfinala | ✈️ | Manch
@@ -529,7 +684,7 @@ DESCRIPTION:Početak: 19:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: O
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20020410-manchester-united-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20020410T174500Z
 DTEND:20020410T193000Z
 SUMMARY:Manchester United 3-2 Deportivo La Coruña
@@ -538,7 +693,7 @@ LOCATION:Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20020918-bayern-munchen-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20020918
 DTEND;VALUE=DATE:20020919
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K1 | ✈️ | Bayern München 
@@ -548,7 +703,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: O
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20020918-bayern-munchen-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20020918T184500Z
 DTEND:20020918T203000Z
 SUMMARY:Bayern München 2-3 Deportivo La Coruña
@@ -557,7 +712,7 @@ LOCATION:Olympiastadion\, Munich
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20020924-deportivo-la-coruna-ac-milan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20020924
 DTEND;VALUE=DATE:20020925
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K2 | 🏟️ | AC Milan 🇮
@@ -567,7 +722,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20020924-deportivo-la-coruna-ac-milan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20020924T184500Z
 DTEND:20020924T203000Z
 SUMMARY:Deportivo La Coruña 0-4 AC Milan
@@ -576,7 +731,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20021001-deportivo-la-coruna-lens-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20021001
 DTEND;VALUE=DATE:20021002
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K3 | 🏟️ | Lens 🇫🇷
@@ -585,7 +740,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20021001-deportivo-la-coruna-lens@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20021001T184500Z
 DTEND:20021001T203000Z
 SUMMARY:Deportivo La Coruña 3-1 Lens
@@ -594,7 +749,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20021023-lens-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20021023
 DTEND;VALUE=DATE:20021024
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K4 | ✈️ | Lens 🇫🇷
@@ -603,7 +758,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20021023-lens-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20021023T184500Z
 DTEND:20021023T203000Z
 SUMMARY:Lens 3-1 Deportivo La Coruña
@@ -612,7 +767,7 @@ LOCATION:Stade Félix-Bollaert\, Lens
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20021029-deportivo-la-coruna-bayern-munchen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20021029
 DTEND;VALUE=DATE:20021030
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K5 | 🏟️ | Bayern München
@@ -622,7 +777,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20021029-deportivo-la-coruna-bayern-munchen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20021029T194500Z
 DTEND:20021029T213000Z
 SUMMARY:Deportivo La Coruña 2-1 Bayern München
@@ -631,7 +786,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20021113-ac-milan-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20021113
 DTEND;VALUE=DATE:20021114
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K6 | ✈️ | AC Milan 🇮
@@ -641,7 +796,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20021113-ac-milan-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20021113T194500Z
 DTEND:20021113T213000Z
 SUMMARY:AC Milan 1-2 Deportivo La Coruña
@@ -650,7 +805,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20021126-deportivo-la-coruna-juventus-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20021126
 DTEND;VALUE=DATE:20021127
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Second group stage - K1 | 🏟
@@ -660,7 +815,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20021126-deportivo-la-coruna-juventus@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20021126T194500Z
 DTEND:20021126T213000Z
 SUMMARY:Deportivo La Coruña 2-2 Juventus
@@ -669,7 +824,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20021211-manchester-united-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20021211
 DTEND;VALUE=DATE:20021212
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Second group stage - K2 | ✈
@@ -679,7 +834,7 @@ DESCRIPTION:Početak: 21:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: O
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20021211-manchester-united-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20021211T204500Z
 DTEND:20021211T223000Z
 SUMMARY:Manchester United 2-0 Deportivo La Coruña
@@ -688,7 +843,7 @@ LOCATION:Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20030219-fc-basel-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20030219
 DTEND;VALUE=DATE:20030220
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Second group stage - K3 | ✈
@@ -698,7 +853,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20030219-fc-basel-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20030219T194500Z
 DTEND:20030219T213000Z
 SUMMARY:FC Basel 1-0 Deportivo La Coruña
@@ -707,7 +862,7 @@ LOCATION:St. Jakob-Park\, Basel
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20030225-deportivo-la-coruna-fc-basel-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20030225
 DTEND;VALUE=DATE:20030226
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Second group stage - K4 | 🏟
@@ -717,7 +872,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20030225-deportivo-la-coruna-fc-basel@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20030225T194500Z
 DTEND:20030225T213000Z
 SUMMARY:Deportivo La Coruña 1-0 FC Basel
@@ -726,7 +881,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20030312-juventus-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20030312
 DTEND;VALUE=DATE:20030313
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Second group stage - K5 | ✈
@@ -736,7 +891,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20030312-juventus-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20030312T194500Z
 DTEND:20030312T213000Z
 SUMMARY:Juventus 3-2 Deportivo La Coruña
@@ -745,7 +900,7 @@ LOCATION:Stadio delle Alpi\, Turin
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20030318-deportivo-la-coruna-manchester-united-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20030318
 DTEND;VALUE=DATE:20030319
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Second group stage - K6 | 🏟
@@ -755,7 +910,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20030318-deportivo-la-coruna-manchester-united@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20030318T194500Z
 DTEND:20030318T213000Z
 SUMMARY:Deportivo La Coruña 2-0 Manchester United
@@ -764,7 +919,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20030917-aek-athene-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20030917
 DTEND;VALUE=DATE:20030918
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K1 | ✈️ | AEK Athene 🇬
@@ -774,7 +929,7 @@ DESCRIPTION:Početak: 19:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: L
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20030917-aek-athene-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20030917T174500Z
 DTEND:20030917T193000Z
 SUMMARY:AEK Athene 1-1 Deportivo La Coruña
@@ -783,7 +938,7 @@ LOCATION:Leoforos Alexandras Stadium\, Athens
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20030930-deportivo-la-coruna-psv-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20030930
 DTEND;VALUE=DATE:20031001
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K2 | 🏟️ | PSV 🇳🇱
@@ -792,7 +947,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20030930-deportivo-la-coruna-psv@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20030930T184500Z
 DTEND:20030930T203000Z
 SUMMARY:Deportivo La Coruña 2-0 PSV
@@ -801,7 +956,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20031021-deportivo-la-coruna-as-monaco-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20031021
 DTEND;VALUE=DATE:20031022
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K3 | 🏟️ | AS Monaco 🇲
@@ -811,7 +966,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20031021-deportivo-la-coruna-as-monaco@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20031021T184500Z
 DTEND:20031021T203000Z
 SUMMARY:Deportivo La Coruña 1-0 AS Monaco
@@ -820,7 +975,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20031105-as-monaco-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20031105
 DTEND;VALUE=DATE:20031106
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K4 | ✈️ | AS Monaco 🇲
@@ -830,7 +985,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20031105-as-monaco-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20031105T194500Z
 DTEND:20031105T213000Z
 SUMMARY:AS Monaco 8-3 Deportivo La Coruña
@@ -839,7 +994,7 @@ LOCATION:Stade Louis II\, Monaco
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20031125-deportivo-la-coruna-aek-athene-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20031125
 DTEND;VALUE=DATE:20031126
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K5 | 🏟️ | AEK Athene 🇬
@@ -849,7 +1004,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20031125-deportivo-la-coruna-aek-athene@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20031125T194500Z
 DTEND:20031125T213000Z
 SUMMARY:Deportivo La Coruña 3-0 AEK Athene
@@ -858,7 +1013,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20031210-psv-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20031210
 DTEND;VALUE=DATE:20031211
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K6 | ✈️ | PSV 🇳🇱
@@ -867,7 +1022,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: P
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20031210-psv-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20031210T194500Z
 DTEND:20031210T213000Z
 SUMMARY:PSV 3-2 Deportivo La Coruña
@@ -876,7 +1031,7 @@ LOCATION:Philips Stadion\, Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20040225-deportivo-la-coruna-juventus-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20040225
 DTEND;VALUE=DATE:20040226
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Osmina finala | 🏟️ | Juve
@@ -886,7 +1041,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20040225-deportivo-la-coruna-juventus@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20040225T194500Z
 DTEND:20040225T213000Z
 SUMMARY:Deportivo La Coruña 1-0 Juventus
@@ -895,7 +1050,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20040309-juventus-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20040309
 DTEND;VALUE=DATE:20040310
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Osmina finala | ✈️ | Juven
@@ -905,7 +1060,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20040309-juventus-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20040309T194500Z
 DTEND:20040309T213000Z
 SUMMARY:Juventus 0-1 Deportivo La Coruña
@@ -914,7 +1069,7 @@ LOCATION:Stadio delle Alpi\, Turin
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20040323-ac-milan-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20040323
 DTEND;VALUE=DATE:20040324
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Četvrtfinala | ✈️ | AC Mi
@@ -924,7 +1079,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20040323-ac-milan-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20040323T194500Z
 DTEND:20040323T213000Z
 SUMMARY:AC Milan 4-1 Deportivo La Coruña
@@ -933,7 +1088,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20040407-deportivo-la-coruna-ac-milan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20040407
 DTEND;VALUE=DATE:20040408
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Četvrtfinala | 🏟️ | AC M
@@ -943,7 +1098,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20040407-deportivo-la-coruna-ac-milan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20040407T184500Z
 DTEND:20040407T203000Z
 SUMMARY:Deportivo La Coruña 4-0 AC Milan
@@ -952,7 +1107,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20040421-fc-porto-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20040421
 DTEND;VALUE=DATE:20040422
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Polufinala | ✈️ | FC Porto
@@ -962,7 +1117,7 @@ DESCRIPTION:Početak: 21:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20040421-fc-porto-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20040421T194500Z
 DTEND:20040421T213000Z
 SUMMARY:FC Porto 0-0 Deportivo La Coruña
@@ -971,7 +1126,7 @@ LOCATION:Estádio do Dragão\, Porto
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20040504-deportivo-la-coruna-fc-porto-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20040504
 DTEND;VALUE=DATE:20040505
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | Polufinala | 🏟️ | FC Port
@@ -981,7 +1136,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20040504-deportivo-la-coruna-fc-porto@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20040504T184500Z
 DTEND:20040504T203000Z
 SUMMARY:Deportivo La Coruña 0-1 FC Porto
@@ -990,7 +1145,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20040915-deportivo-la-coruna-olympiakos-piraeus-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20040915
 DTEND;VALUE=DATE:20040916
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K1 | 🏟️ | Olympiakos Pira
@@ -1000,7 +1155,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20040915-deportivo-la-coruna-olympiakos-piraeus@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20040915T184500Z
 DTEND:20040915T203000Z
 SUMMARY:Deportivo La Coruña 0-0 Olympiakos Piraeus
@@ -1009,7 +1164,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20040928-as-monaco-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20040928
 DTEND;VALUE=DATE:20040929
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K2 | ✈️ | AS Monaco 🇲
@@ -1019,7 +1174,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20040928-as-monaco-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20040928T184500Z
 DTEND:20040928T203000Z
 SUMMARY:AS Monaco 2-0 Deportivo La Coruña
@@ -1028,7 +1183,7 @@ LOCATION:Stade Louis II\, Monaco
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20041019-liverpool-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20041019
 DTEND;VALUE=DATE:20041020
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K3 | ✈️ | Liverpool 🇬
@@ -1038,7 +1193,7 @@ DESCRIPTION:Početak: 21:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: A
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20041019-liverpool-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20041019T194500Z
 DTEND:20041019T213000Z
 SUMMARY:Liverpool 0-0 Deportivo La Coruña
@@ -1047,7 +1202,7 @@ LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20041103-deportivo-la-coruna-liverpool-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20041103
 DTEND;VALUE=DATE:20041104
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K4 | 🏟️ | Liverpool 🇬
@@ -1057,7 +1212,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20041103-deportivo-la-coruna-liverpool@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20041103T194500Z
 DTEND:20041103T213000Z
 SUMMARY:Deportivo La Coruña 0-1 Liverpool
@@ -1066,7 +1221,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20041123-olympiakos-piraeus-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20041123
 DTEND;VALUE=DATE:20041124
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K5 | ✈️ | Olympiakos Pirae
@@ -1076,7 +1231,7 @@ DESCRIPTION:Početak: 19:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: K
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20041123-olympiakos-piraeus-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20041123T184500Z
 DTEND:20041123T203000Z
 SUMMARY:Olympiakos Piraeus 1-0 Deportivo La Coruña
@@ -1085,7 +1240,7 @@ LOCATION:Karaiskakis Stadium\, Piraeus
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20041208-deportivo-la-coruna-as-monaco-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20041208
 DTEND;VALUE=DATE:20041209
 SUMMARY:DEPORTIVO LA CORUÑA | Liga prvaka | K6 | 🏟️ | AS Monaco 🇲
@@ -1095,7 +1250,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20041208-deportivo-la-coruna-as-monaco@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20041208T194500Z
 DTEND:20041208T213000Z
 SUMMARY:Deportivo La Coruña 0-5 AS Monaco
@@ -1104,7 +1259,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20101028-osasuna-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101028
 DTEND;VALUE=DATE:20101029
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Šesnaestina finala - Prva ut
@@ -1114,7 +1269,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Copa del Rey\nStadion: Estad
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20101028-osasuna-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101028T190000Z
 DTEND:20101028T204500Z
 SUMMARY:CA Osasuna 1-1 Deportivo La Coruña
@@ -1123,7 +1278,7 @@ LOCATION:Estadio Reyno de Navarra\, Pamplona
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20101110-deportivo-la-coruna-osasuna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101110
 DTEND;VALUE=DATE:20101111
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Šesnaestina finala - Uzvratn
@@ -1133,7 +1288,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Copa del Rey\nStadion: Estad
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20101110-deportivo-la-coruna-osasuna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101110T200000Z
 DTEND:20101110T214500Z
 SUMMARY:Deportivo La Coruña 2-1 CA Osasuna
@@ -1142,7 +1297,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20101221-cordoba-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101221
 DTEND;VALUE=DATE:20101222
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Osmina finala - Prva utakmica
@@ -1152,7 +1307,7 @@ DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Copa del Rey\nStadion: Estad
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20101221-cordoba-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101221T190000Z
 DTEND:20101221T204500Z
 SUMMARY:Córdoba CF 1-1 Deportivo La Coruña
@@ -1161,7 +1316,7 @@ LOCATION:Estadio Nuevo Arcángel\, Córdoba
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20110105-deportivo-la-coruna-cordoba-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110105
 DTEND;VALUE=DATE:20110106
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Osmina finala - Uzvratna utak
@@ -1171,7 +1326,7 @@ DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Copa del Rey\nStadion: Estad
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20110105-deportivo-la-coruna-cordoba@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110105T190000Z
 DTEND:20110105T204500Z
 SUMMARY:Deportivo La Coruña 3-1 Córdoba CF
@@ -1180,7 +1335,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20110113-almeria-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110113
 DTEND;VALUE=DATE:20110114
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Četvrtfinala - Prva utakmica
@@ -1190,7 +1345,7 @@ DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Copa del Rey\nStadion: Estad
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20110113-almeria-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110113T190000Z
 DTEND:20110113T204500Z
 SUMMARY:Almería 1-0 Deportivo La Coruña
@@ -1199,7 +1354,7 @@ LOCATION:Estadio de los Juegos Mediterráneos\, Almería
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20110119-deportivo-la-coruna-almeria-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110119
 DTEND;VALUE=DATE:20110120
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Četvrtfinala - Uzvratna utak
@@ -1209,7 +1364,7 @@ DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Copa del Rey\nStadion: Estad
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20110119-deportivo-la-coruna-almeria@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110119T190000Z
 DTEND:20110119T204500Z
 SUMMARY:Deportivo La Coruña 2-3 Almería
@@ -1218,7 +1373,7 @@ LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:teresaherrera-20110814-deportivo-la-coruna-sevilla-fc-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110814
 DTEND;VALUE=DATE:20110815
 SUMMARY:DEPORTIVO LA CORUÑA | Teresa Herrera | Finale | 🏟️ | Sevilla 
@@ -1228,7 +1383,7 @@ DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Trofeo Teresa Herrera\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:teresaherrera-20110814-deportivo-la-coruna-sevilla-fc@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110814T180000Z
 DTEND:20110814T194500Z
 SUMMARY:Deportivo La Coruña 1-1 Sevilla FC
@@ -1237,7 +1392,7 @@ LOCATION:Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20110907-deportivo-la-coruna-girona-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110907
 DTEND;VALUE=DATE:20110908
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Drugo kolo | 🏟️ | Girona
@@ -1247,7 +1402,7 @@ DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Copa del Rey\nStadion: Riazo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20110907-deportivo-la-coruna-girona@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110907T180000Z
 DTEND:20110907T194500Z
 SUMMARY:Deportivo La Coruña 5-1 Girona FC
@@ -1256,7 +1411,7 @@ LOCATION:Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20111012-deportivo-la-coruna-alcoyano-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111012
 DTEND;VALUE=DATE:20111013
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Treće kolo | 🏟️ | Alcoy
@@ -1266,7 +1421,7 @@ DESCRIPTION:Početak: 22:00 (Europe/Madrid) · Copa del Rey\nStadion: Riazo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20111012-deportivo-la-coruna-alcoyano@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20111012T200000Z
 DTEND:20111012T214500Z
 SUMMARY:Deportivo La Coruña 2-1 Alcoyano
@@ -1275,7 +1430,7 @@ LOCATION:Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20111213-deportivo-la-coruna-levante-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111213
 DTEND;VALUE=DATE:20111214
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Šesnaestina finala - Prva ut
@@ -1285,7 +1440,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Copa del Rey\nStadion: Riazo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20111213-deportivo-la-coruna-levante@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20111213T200000Z
 DTEND:20111213T214500Z
 SUMMARY:Deportivo La Coruña 3-1 Levante
@@ -1294,7 +1449,7 @@ LOCATION:Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20111221-levante-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111221
 DTEND;VALUE=DATE:20111222
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Šesnaestina finala - Uzvratn
@@ -1304,7 +1459,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Copa del Rey\nStadion: Ciuta
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20111221-levante-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20111221T200000Z
 DTEND:20111221T214500Z
 SUMMARY:Levante 4-1 Deportivo La Coruña
@@ -1313,7 +1468,7 @@ LOCATION:Ciutat de València\, Valencia
 END:VEVENT
 BEGIN:VEVENT
 UID:antoniopuerta-20120808-sevilla-fc-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120808
 DTEND;VALUE=DATE:20120809
 SUMMARY:DEPORTIVO LA CORUÑA | Antonio Puerta | Finale | ✈️ | Sevilla F
@@ -1323,7 +1478,7 @@ DESCRIPTION:Početak: 22:00 (Europe/Madrid) · Trofeo Antonio Puerta\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:antoniopuerta-20120808-sevilla-fc-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120808T200000Z
 DTEND:20120808T214500Z
 SUMMARY:Sevilla FC 2-0 Deportivo La Coruña
@@ -1332,7 +1487,7 @@ LOCATION:Ramón Sánchez Pizjuán\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:teresaherrera-20120811-deportivo-la-coruna-atletico-madrid-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120811
 DTEND;VALUE=DATE:20120812
 SUMMARY:DEPORTIVO LA CORUÑA | Teresa Herrera | Finale | 🏟️ | Atlétic
@@ -1342,7 +1497,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Trofeo Teresa Herrera\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:teresaherrera-20120811-deportivo-la-coruna-atletico-madrid@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120811T190000Z
 DTEND:20120811T204500Z
 SUMMARY:Deportivo La Coruña 2-2 Atlético de Madrid
@@ -1352,7 +1507,7 @@ LOCATION:Riazor\, A Coruña\, Spain
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20121101-deportivo-la-coruna-mallorca-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121101
 DTEND;VALUE=DATE:20121102
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Šesnaestina finala - Prva ut
@@ -1362,7 +1517,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Copa del Rey\nStadion: Riazo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20121101-deportivo-la-coruna-mallorca@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121101T200000Z
 DTEND:20121101T214500Z
 SUMMARY:Deportivo La Coruña 1-1 RCD Mallorca
@@ -1371,7 +1526,7 @@ LOCATION:Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20121129-mallorca-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121129
 DTEND;VALUE=DATE:20121130
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Šesnaestina finala - Uzvratn
@@ -1381,7 +1536,7 @@ DESCRIPTION:Početak: 21:30 (Europe/Madrid) · Copa del Rey\nStadion: Ibero
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20121129-mallorca-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121129T203000Z
 DTEND:20121129T221500Z
 SUMMARY:RCD Mallorca 0-0 Deportivo La Coruña
@@ -1390,7 +1545,7 @@ LOCATION:Iberostar Stadium\, Palma
 END:VEVENT
 BEGIN:VEVENT
 UID:teresaherrera-20130829-deportivo-la-coruna-real-madrid-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130829
 DTEND;VALUE=DATE:20130830
 SUMMARY:DEPORTIVO LA CORUÑA | Teresa Herrera | Finale | 🏟️ | Real Mad
@@ -1400,7 +1555,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · Trofeo Teresa Herrera\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:teresaherrera-20130829-deportivo-la-coruna-real-madrid@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130829T170000Z
 DTEND:20130829T184500Z
 SUMMARY:Deportivo La Coruña 0-4 Real Madrid
@@ -1409,7 +1564,7 @@ LOCATION:Estadio Riazor\, A Coruña\, Spain
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20130911-cordoba-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130911
 DTEND;VALUE=DATE:20130912
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Drugo kolo | ✈️ | Córdob
@@ -1419,7 +1574,7 @@ DESCRIPTION:Početak: 21:30 (Europe/Madrid) · Copa del Rey\nStadion: Nuevo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20130911-cordoba-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130911T193000Z
 DTEND:20130911T211500Z
 SUMMARY:Córdoba CF 2-2 Deportivo La Coruña
@@ -1428,7 +1583,7 @@ LOCATION:Nuevo Arcángel\, Córdoba
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20131016-real-jaen-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20131016
 DTEND;VALUE=DATE:20131017
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Treće kolo | ✈️ | Real J
@@ -1438,7 +1593,7 @@ DESCRIPTION:Početak: 19:30 (Europe/Madrid) · Copa del Rey\nStadion: Nuevo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20131016-real-jaen-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20131016T173000Z
 DTEND:20131016T191500Z
 SUMMARY:Real Jaén 2-0 Deportivo La Coruña
@@ -1447,7 +1602,7 @@ LOCATION:Nuevo Estadio de La Victoria\, Jaén
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20141203-deportivo-la-coruna-malaga-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20141203
 DTEND;VALUE=DATE:20141204
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Šesnaestina finala - Prva ut
@@ -1457,7 +1612,7 @@ DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Copa del Rey\nStadion: Riazo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20141203-deportivo-la-coruna-malaga@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20141203T190000Z
 DTEND:20141203T204500Z
 SUMMARY:Deportivo La Coruña 1-1 Malaga
@@ -1466,7 +1621,7 @@ LOCATION:Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20141218-malaga-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20141218
 DTEND;VALUE=DATE:20141219
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Šesnaestina finala - Uzvratn
@@ -1476,7 +1631,7 @@ DESCRIPTION:Početak: 22:00 (Europe/Madrid) · Copa del Rey\nStadion: La Ro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20141218-malaga-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20141218T210000Z
 DTEND:20141218T224500Z
 SUMMARY:Malaga 4-1 Deportivo La Coruña
@@ -1485,7 +1640,7 @@ LOCATION:La Rosaleda\, Málaga
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20151202-llagostera-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20151202
 DTEND;VALUE=DATE:20151203
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Šesnaestina finala - Prva ut
@@ -1495,7 +1650,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Copa del Rey\nStadion: Palam
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20151202-llagostera-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20151202T200000Z
 DTEND:20151202T214500Z
 SUMMARY:Llagostera 1-2 Deportivo La Coruña
@@ -1504,7 +1659,7 @@ LOCATION:Palamós Costa Brava\, Palamós
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20151215-deportivo-la-coruna-llagostera-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20151215
 DTEND;VALUE=DATE:20151216
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Šesnaestina finala - Uzvratn
@@ -1514,7 +1669,7 @@ DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Copa del Rey\nStadion: Riazo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20151215-deportivo-la-coruna-llagostera@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20151215T190000Z
 DTEND:20151215T204500Z
 SUMMARY:Deportivo La Coruña 1-1 Llagostera
@@ -1523,7 +1678,7 @@ LOCATION:Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20160106-mirandes-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160106
 DTEND;VALUE=DATE:20160107
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Osmina finala - Prva utakmica
@@ -1533,7 +1688,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · Copa del Rey\nStadion: Anduv
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20160106-mirandes-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20160106T150000Z
 DTEND:20160106T164500Z
 SUMMARY:CD Mirandés 1-1 Deportivo La Coruña
@@ -1542,7 +1697,7 @@ LOCATION:Anduva\, Miranda de Ebro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20160112-deportivo-la-coruna-mirandes-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160112
 DTEND;VALUE=DATE:20160113
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Osmina finala - Uzvratna utak
@@ -1552,7 +1707,7 @@ DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Copa del Rey\nStadion: Riazo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20160112-deportivo-la-coruna-mirandes@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20160112T193000Z
 DTEND:20160112T211500Z
 SUMMARY:Deportivo La Coruña 0-3 CD Mirandés
@@ -1561,7 +1716,7 @@ LOCATION:Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:teresaherrera-20160809-deportivo-la-coruna-villarreal-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160809
 DTEND;VALUE=DATE:20160810
 SUMMARY:DEPORTIVO LA CORUÑA | Teresa Herrera | Finale | 🏟️ | Villarre
@@ -1571,7 +1726,7 @@ DESCRIPTION:Početak: 21:30 (Europe/Madrid) · Trofeo Teresa Herrera\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:teresaherrera-20160809-deportivo-la-coruna-villarreal@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20160809T193000Z
 DTEND:20160809T211500Z
 SUMMARY:Deportivo La Coruña 2-0 Villarreal
@@ -1580,7 +1735,7 @@ LOCATION:Estadio Riazor\, A Coruña\, Spain
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20161129-real-betis-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20161129
 DTEND;VALUE=DATE:20161130
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Šesnaestina finala - Prva ut
@@ -1590,7 +1745,7 @@ DESCRIPTION:Početak: 22:00 (Europe/Madrid) · Copa del Rey\nStadion: Benit
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20161129-real-betis-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20161129T210000Z
 DTEND:20161129T224500Z
 SUMMARY:Real Betis 1-0 Deportivo La Coruña
@@ -1599,7 +1754,7 @@ LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20161221-deportivo-la-coruna-real-betis-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20161221
 DTEND;VALUE=DATE:20161222
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Šesnaestina finala - Uzvratn
@@ -1609,7 +1764,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Copa del Rey\nStadion: Riazo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20161221-deportivo-la-coruna-real-betis@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20161221T200000Z
 DTEND:20161221T214500Z
 SUMMARY:Deportivo La Coruña 3-1 Real Betis
@@ -1618,7 +1773,7 @@ LOCATION:Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20170103-deportivo-la-coruna-alaves-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20170103
 DTEND;VALUE=DATE:20170104
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Osmina finala - Prva utakmica
@@ -1628,7 +1783,7 @@ DESCRIPTION:Početak: 21:15 (Europe/Madrid) · Copa del Rey\nStadion: Riazo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20170103-deportivo-la-coruna-alaves@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20170103T201500Z
 DTEND:20170103T220000Z
 SUMMARY:Deportivo La Coruña 2-2 Deportivo Alavés
@@ -1637,7 +1792,7 @@ LOCATION:Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20170111-alaves-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20170111
 DTEND;VALUE=DATE:20170112
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Osmina finala - Uzvratna utak
@@ -1647,7 +1802,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · Copa del Rey\nStadion: Mendi
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20170111-alaves-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20170111T180000Z
 DTEND:20170111T194500Z
 SUMMARY:Deportivo Alavés 1-1 Deportivo La Coruña
@@ -1657,7 +1812,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:teresaherrera-20170805-deportivo-la-coruna-west-bromwich-albion-dia@spo
  rtcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20170805
 DTEND;VALUE=DATE:20170806
 SUMMARY:DEPORTIVO LA CORUÑA | Teresa Herrera | Finale | 🏟️ | West Bro
@@ -1668,7 +1823,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:teresaherrera-20170805-deportivo-la-coruna-west-bromwich-albion@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20170805T190000Z
 DTEND:20170805T204500Z
 SUMMARY:Deportivo La Coruña 2-0 West Bromwich Albion
@@ -1677,7 +1832,7 @@ LOCATION:Estadio Riazor\, A Coruña\, Spain
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20171026-deportivo-la-coruna-las-palmas-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20171026
 DTEND;VALUE=DATE:20171027
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Šesnaestina finala - Prva ut
@@ -1687,7 +1842,7 @@ DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Copa del Rey\nStadion: Abanc
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20171026-deportivo-la-coruna-las-palmas@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20171026T183000Z
 DTEND:20171026T201500Z
 SUMMARY:Deportivo La Coruña 1-4 Las Palmas
@@ -1696,7 +1851,7 @@ LOCATION:Abanca-Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20171129-las-palmas-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20171129
 DTEND;VALUE=DATE:20171130
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Šesnaestina finala - Uzvratn
@@ -1706,7 +1861,7 @@ DESCRIPTION:Početak: 21:30 (Europe/Madrid) · Copa del Rey\nStadion: Gran
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20171129-las-palmas-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20171129T203000Z
 DTEND:20171129T221500Z
 SUMMARY:Las Palmas 2-3 Deportivo La Coruña
@@ -1715,7 +1870,7 @@ LOCATION:Gran Canaria\, Las Palmas
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20180912-zaragoza-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20180912
 DTEND;VALUE=DATE:20180913
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Drugo kolo | ✈️ | Real Za
@@ -1725,7 +1880,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Copa del Rey\nStadion: La Ro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20180912-zaragoza-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20180912T190000Z
 DTEND:20180912T204500Z
 SUMMARY:Real Zaragoza 2-1 Deportivo La Coruña
@@ -1734,7 +1889,7 @@ LOCATION:La Romareda\, Zaragoza
 END:VEVENT
 BEGIN:VEVENT
 UID:teresaherrera-20181114-deportivo-la-coruna-athletic-bilbao-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20181114
 DTEND;VALUE=DATE:20181115
 SUMMARY:DEPORTIVO LA CORUÑA | Teresa Herrera | Finale | 🏟️ | Athletic
@@ -1744,7 +1899,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · Trofeo Teresa Herrera\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:teresaherrera-20181114-deportivo-la-coruna-athletic-bilbao@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20181114T194500Z
 DTEND:20181114T213000Z
 SUMMARY:Deportivo La Coruña 2-2 Athletic Club
@@ -1753,7 +1908,7 @@ LOCATION:Abanca-Riazor\, A Coruña\, Spain
 END:VEVENT
 BEGIN:VEVENT
 UID:teresaherrera-20190810-deportivo-la-coruna-real-betis-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190810
 DTEND;VALUE=DATE:20190811
 SUMMARY:DEPORTIVO LA CORUÑA | Teresa Herrera | Finale | 🏟️ | Real Bet
@@ -1763,7 +1918,7 @@ DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Trofeo Teresa Herrera\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:teresaherrera-20190810-deportivo-la-coruna-real-betis@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20190810T150000Z
 DTEND:20190810T164500Z
 SUMMARY:Deportivo La Coruña 1-0 Real Betis
@@ -1772,7 +1927,7 @@ LOCATION:Estadio Riazor\, A Coruña\, Spain
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20191217-illueca-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20191217
 DTEND;VALUE=DATE:20191218
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Prvo kolo | ✈️ | Illueca 
@@ -1782,7 +1937,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · Copa del Rey\nStadion: Papa
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20191217-illueca-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20191217T180000Z
 DTEND:20191217T194500Z
 SUMMARY:Illueca 0-2 Deportivo La Coruña
@@ -1791,7 +1946,7 @@ LOCATION:Papa Luna\, Illueca
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20200112-unionistas-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20200112
 DTEND;VALUE=DATE:20200113
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Drugo kolo | ✈️ | Unionis
@@ -1801,7 +1956,7 @@ DESCRIPTION:Početak: 12:00 (Europe/Madrid) · Copa del Rey\nStadion: Pista
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20200112-unionistas-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20200112T110000Z
 DTEND:20200112T124500Z
 SUMMARY:Unionistas 1-1 Deportivo La Coruña
@@ -1810,7 +1965,7 @@ LOCATION:Pistas del Helmántico\, Villares de la Reina
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20201217-deportivo-la-coruna-el-ejido-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20201217
 DTEND;VALUE=DATE:20201218
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Prvo kolo | 🏟️ | El Ejid
@@ -1820,7 +1975,7 @@ DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Copa del Rey\nStadion: Riazo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20201217-deportivo-la-coruna-el-ejido@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20201217T160000Z
 DTEND:20201217T174500Z
 SUMMARY:Deportivo La Coruña 1-0 El Ejido
@@ -1829,7 +1984,7 @@ LOCATION:Riazor\, La Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20210106-deportivo-la-coruna-alaves-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210106
 DTEND;VALUE=DATE:20210107
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Drugo kolo | 🏟️ | Deport
@@ -1839,7 +1994,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · Copa del Rey\nStadion: Riazo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20210106-deportivo-la-coruna-alaves@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20210106T180000Z
 DTEND:20210106T194500Z
 SUMMARY:Deportivo La Coruña 0-1 Deportivo Alavés
@@ -1848,7 +2003,7 @@ LOCATION:Riazor\, La Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:teresaherrera-20210808-deportivo-la-coruna-sd-ponferradina-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210808
 DTEND;VALUE=DATE:20210809
 SUMMARY:DEPORTIVO LA CORUÑA | Teresa Herrera | Finale | 🏟️ | SD Ponfe
@@ -1858,7 +2013,7 @@ DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Trofeo Teresa Herrera\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:teresaherrera-20210808-deportivo-la-coruna-sd-ponferradina@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20210808T180000Z
 DTEND:20210808T194500Z
 SUMMARY:Deportivo La Coruña 1-2 SD Ponferradina
@@ -1868,7 +2023,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20210829-deportivo-la-coruna-celta-fortuna-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210829
 DTEND;VALUE=DATE:20210830
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K1 | 🏟️
@@ -1877,7 +2032,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20210829-deportivo-la-coruna-celta-fortuna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210829
 DTEND;VALUE=DATE:20210830
 SUMMARY:Deportivo La Coruña 5-0 Celta Fortuna
@@ -1886,7 +2041,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20210905-cd-tudelano-deportivo-la-coruna-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210905
 DTEND;VALUE=DATE:20210906
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K2 | ✈️ 
@@ -1895,7 +2050,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20210905-cd-tudelano-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210905
 DTEND;VALUE=DATE:20210906
 SUMMARY:CD Tudelano 0-1 Deportivo La Coruña
@@ -1904,7 +2059,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20210911-cd-calahorra-deportivo-la-coruna-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210911
 DTEND;VALUE=DATE:20210912
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K3 | ✈️ 
@@ -1913,7 +2068,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20210911-cd-calahorra-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210911
 DTEND;VALUE=DATE:20210912
 SUMMARY:CD Calahorra 0-3 Deportivo La Coruña
@@ -1922,7 +2077,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20210918-deportivo-la-coruna-cd-badajoz-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210918
 DTEND;VALUE=DATE:20210919
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K4 | 🏟️
@@ -1931,7 +2086,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20210918-deportivo-la-coruna-cd-badajoz@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210918
 DTEND;VALUE=DATE:20210919
 SUMMARY:Deportivo La Coruña 1-0 CD Badajoz
@@ -1940,7 +2095,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20210926-unionistas-de-salamanca-deportivo-la-corun
  a-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210926
 DTEND;VALUE=DATE:20210927
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K5 | ✈️ 
@@ -1951,7 +2106,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20210926-unionistas-de-salamanca-deportivo-la-corun
  a@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210926
 DTEND;VALUE=DATE:20210927
 SUMMARY:Unionistas de Salamanca 2-1 Deportivo La Coruña
@@ -1961,7 +2116,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211001-deportivo-la-coruna-sd-logrones-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211001
 DTEND;VALUE=DATE:20211002
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K6 | 🏟️
@@ -1970,7 +2125,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211001-deportivo-la-coruna-sd-logrones@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211001
 DTEND;VALUE=DATE:20211002
 SUMMARY:Deportivo La Coruña 1-1 SD Logroñés
@@ -1979,7 +2134,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211009-real-union-deportivo-la-coruna-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211009
 DTEND;VALUE=DATE:20211010
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K7 | ✈️ 
@@ -1988,7 +2143,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStadion: Stadium Gal
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211009-real-union-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211009
 DTEND;VALUE=DATE:20211010
 SUMMARY:Real Unión 2-1 Deportivo La Coruña
@@ -1998,7 +2153,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211016-deportivo-la-coruna-ud-san-sebastian-de-lo
  s-reyes-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211016
 DTEND;VALUE=DATE:20211017
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K8 | 🏟️
@@ -2008,7 +2163,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211016-deportivo-la-coruna-ud-san-sebastian-de-lo
  s-reyes@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211016
 DTEND;VALUE=DATE:20211017
 SUMMARY:Deportivo La Coruña 1-0 UD San Sebastián de los Reyes
@@ -2017,7 +2172,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211024-racing-de-santander-deportivo-la-coruna-di
  a@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211024
 DTEND;VALUE=DATE:20211025
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K9 | ✈️ 
@@ -2027,7 +2182,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211024-racing-de-santander-deportivo-la-coruna@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211024
 DTEND;VALUE=DATE:20211025
 SUMMARY:Racing de Santander 0-0 Deportivo La Coruña
@@ -2035,7 +2190,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211030-deportivo-la-coruna-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211030
 DTEND;VALUE=DATE:20211031
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K10 | 🏟
@@ -2044,7 +2199,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211030-deportivo-la-coruna-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211030
 DTEND;VALUE=DATE:20211031
 SUMMARY:Deportivo La Coruña 1-0 Zamora CF
@@ -2053,7 +2208,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211107-ud-logrones-deportivo-la-coruna-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211107
 DTEND;VALUE=DATE:20211108
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K11 | ✈️
@@ -2062,7 +2217,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStadion: Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211107-ud-logrones-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211107
 DTEND;VALUE=DATE:20211108
 SUMMARY:UD Logroñés 0-1 Deportivo La Coruña
@@ -2072,7 +2227,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211114-deportivo-la-coruna-extremadura-ud-dia@spo
  rtcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211114
 DTEND;VALUE=DATE:20211115
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K12 | 🏟
@@ -2082,7 +2237,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211114-deportivo-la-coruna-extremadura-ud@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211114
 DTEND;VALUE=DATE:20211115
 SUMMARY:Deportivo La Coruña 3-0 Extremadura UD
@@ -2091,7 +2246,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211121-cf-rayo-majadahonda-deportivo-la-coruna-di
  a@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211121
 DTEND;VALUE=DATE:20211122
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K13 | ✈️
@@ -2101,7 +2256,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211121-cf-rayo-majadahonda-deportivo-la-coruna@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211121
 DTEND;VALUE=DATE:20211122
 SUMMARY:CF Rayo Majadahonda 1-2 Deportivo La Coruña
@@ -2110,7 +2265,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211128-deportivo-la-coruna-athletic-club-b-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211128
 DTEND;VALUE=DATE:20211129
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K14 | 🏟
@@ -2120,7 +2275,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211128-deportivo-la-coruna-athletic-club-b@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211128
 DTEND;VALUE=DATE:20211129
 SUMMARY:Deportivo La Coruña 1-1 Athletic Club B
@@ -2128,7 +2283,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20211201-ucam-murcia-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211201
 DTEND;VALUE=DATE:20211202
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Prvo kolo | ✈️ | UCAM Mur
@@ -2138,7 +2293,7 @@ DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Copa del Rey\nStadion: La Co
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20211201-ucam-murcia-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211201T190000Z
 DTEND:20211201T204500Z
 SUMMARY:UCAM Murcia 3-4 Deportivo La Coruña
@@ -2148,7 +2303,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211204-racing-de-ferrol-deportivo-la-coruna-dia@s
  portcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211204
 DTEND;VALUE=DATE:20211205
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K15 | ✈️
@@ -2159,7 +2314,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211204-racing-de-ferrol-deportivo-la-coruna@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211204
 DTEND;VALUE=DATE:20211205
 SUMMARY:Racing de Ferrol 0-0 Deportivo La Coruña
@@ -2169,7 +2324,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211212-deportivo-la-coruna-real-valladolid-promes
  as-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211212
 DTEND;VALUE=DATE:20211213
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K16 | 🏟
@@ -2179,7 +2334,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211212-deportivo-la-coruna-real-valladolid-promes
  as@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211212
 DTEND;VALUE=DATE:20211213
 SUMMARY:Deportivo La Coruña 3-0 Real Valladolid Promesas
@@ -2187,7 +2342,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20211216-deportivo-la-coruna-osasuna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211216
 DTEND;VALUE=DATE:20211217
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Drugo kolo | 🏟️ | CA Osa
@@ -2197,7 +2352,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Copa del Rey\nStadion: Riazo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20211216-deportivo-la-coruna-osasuna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211216T200000Z
 DTEND:20211216T214500Z
 SUMMARY:Deportivo La Coruña 1-2 CA Osasuna
@@ -2207,7 +2362,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211219-cultural-leonesa-deportivo-la-coruna-dia@s
  portcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211219
 DTEND;VALUE=DATE:20211220
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K17 | ✈️
@@ -2217,7 +2372,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211219-cultural-leonesa-deportivo-la-coruna@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211219
 DTEND;VALUE=DATE:20211220
 SUMMARY:Cultural Leonesa 2-3 Deportivo La Coruña
@@ -2227,7 +2382,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220109-deportivo-la-coruna-cf-talavera-de-la-rein
  a-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220109
 DTEND;VALUE=DATE:20220110
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K18 | 🏟
@@ -2237,7 +2392,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220109-deportivo-la-coruna-cf-talavera-de-la-rein
  a@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220109
 DTEND;VALUE=DATE:20220110
 SUMMARY:Deportivo La Coruña 1-0 CF Talavera de la Reina
@@ -2246,7 +2401,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220123-internacional-de-madrid-deportivo-la-corun
  a-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220123
 DTEND;VALUE=DATE:20220124
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K19 | ✈️
@@ -2256,7 +2411,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220123-internacional-de-madrid-deportivo-la-corun
  a@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220123
 DTEND;VALUE=DATE:20220124
 SUMMARY:Internacional de Madrid 2-3 Deportivo La Coruña
@@ -2264,7 +2419,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220126-zamora-cf-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220126
 DTEND;VALUE=DATE:20220127
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K20 | ✈️
@@ -2274,7 +2429,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStadion: Estadio Ruta de la Plat
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220126-zamora-cf-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220126
 DTEND;VALUE=DATE:20220127
 SUMMARY:Zamora CF 0-1 Deportivo La Coruña
@@ -2284,7 +2439,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220206-deportivo-la-coruna-real-union-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220206
 DTEND;VALUE=DATE:20220207
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K22 | 🏟
@@ -2293,7 +2448,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220206-deportivo-la-coruna-real-union@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220206
 DTEND;VALUE=DATE:20220207
 SUMMARY:Deportivo La Coruña 1-2 Real Unión
@@ -2302,7 +2457,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220213-sd-logrones-deportivo-la-coruna-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220213
 DTEND;VALUE=DATE:20220214
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K23 | ✈️
@@ -2311,7 +2466,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220213-sd-logrones-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220213
 DTEND;VALUE=DATE:20220214
 SUMMARY:SD Logroñés 1-0 Deportivo La Coruña
@@ -2320,7 +2475,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220216-deportivo-la-coruna-racing-de-santander-di
  a@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220216
 DTEND;VALUE=DATE:20220217
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K21 | 🏟
@@ -2330,7 +2485,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220216-deportivo-la-coruna-racing-de-santander@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220216
 DTEND;VALUE=DATE:20220217
 SUMMARY:Deportivo La Coruña 0-1 Racing de Santander
@@ -2339,7 +2494,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220220-deportivo-la-coruna-cd-calahorra-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220220
 DTEND;VALUE=DATE:20220221
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K24 | 🏟
@@ -2348,7 +2503,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220220-deportivo-la-coruna-cd-calahorra@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220220
 DTEND;VALUE=DATE:20220221
 SUMMARY:Deportivo La Coruña 2-1 CD Calahorra
@@ -2357,7 +2512,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220227-ud-san-sebastian-de-los-reyes-deportivo-la
  -coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220227
 DTEND;VALUE=DATE:20220228
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K25 | ✈️
@@ -2367,7 +2522,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220227-ud-san-sebastian-de-los-reyes-deportivo-la
  -coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220227
 DTEND;VALUE=DATE:20220228
 SUMMARY:UD San Sebastián de los Reyes 0-0 Deportivo La Coruña
@@ -2376,7 +2531,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220305-deportivo-la-coruna-racing-de-ferrol-dia@s
  portcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220305
 DTEND;VALUE=DATE:20220306
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K26 | 🏟
@@ -2386,7 +2541,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220305-deportivo-la-coruna-racing-de-ferrol@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220305
 DTEND;VALUE=DATE:20220306
 SUMMARY:Deportivo La Coruña 0-0 Racing de Ferrol
@@ -2395,7 +2550,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220312-cd-badajoz-deportivo-la-coruna-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220312
 DTEND;VALUE=DATE:20220313
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K27 | ✈️
@@ -2404,7 +2559,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220312-cd-badajoz-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220312
 DTEND;VALUE=DATE:20220313
 SUMMARY:CD Badajoz 3-0 Deportivo La Coruña
@@ -2413,7 +2568,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220319-deportivo-la-coruna-cultural-leonesa-dia@s
  portcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220319
 DTEND;VALUE=DATE:20220320
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K28 | 🏟
@@ -2423,7 +2578,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220319-deportivo-la-coruna-cultural-leonesa@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220319
 DTEND;VALUE=DATE:20220320
 SUMMARY:Deportivo La Coruña 2-1 Cultural Leonesa
@@ -2432,7 +2587,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220327-celta-fortuna-deportivo-la-coruna-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220327
 DTEND;VALUE=DATE:20220328
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K29 | ✈️
@@ -2441,7 +2596,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220327-celta-fortuna-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220327
 DTEND;VALUE=DATE:20220328
 SUMMARY:Celta Fortuna 2-1 Deportivo La Coruña
@@ -2450,7 +2605,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220402-deportivo-la-coruna-cf-rayo-majadahonda-di
  a@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220402
 DTEND;VALUE=DATE:20220403
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K30 | 🏟
@@ -2460,7 +2615,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220402-deportivo-la-coruna-cf-rayo-majadahonda@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220402
 DTEND;VALUE=DATE:20220403
 SUMMARY:Deportivo La Coruña 2-1 CF Rayo Majadahonda
@@ -2469,7 +2624,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220410-athletic-club-b-deportivo-la-coruna-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220410
 DTEND;VALUE=DATE:20220411
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K31 | ✈️
@@ -2480,7 +2635,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220410-athletic-club-b-deportivo-la-coruna@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220410
 DTEND;VALUE=DATE:20220411
 SUMMARY:Athletic Club B 1-1 Deportivo La Coruña
@@ -2490,7 +2645,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220417-deportivo-la-coruna-internacional-de-madri
  d-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220417
 DTEND;VALUE=DATE:20220418
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K32 | 🏟
@@ -2500,7 +2655,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220417-deportivo-la-coruna-internacional-de-madri
  d@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220417
 DTEND;VALUE=DATE:20220418
 SUMMARY:Deportivo La Coruña 3-0 Internacional de Madrid
@@ -2509,7 +2664,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220424-cf-talavera-de-la-reina-deportivo-la-corun
  a-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220424
 DTEND;VALUE=DATE:20220425
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K33 | ✈️
@@ -2519,7 +2674,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220424-cf-talavera-de-la-reina-deportivo-la-corun
  a@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220424
 DTEND;VALUE=DATE:20220425
 SUMMARY:CF Talavera de la Reina 1-1 Deportivo La Coruña
@@ -2528,7 +2683,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220430-deportivo-la-coruna-ud-logrones-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220430
 DTEND;VALUE=DATE:20220501
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K34 | 🏟
@@ -2537,7 +2692,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220430-deportivo-la-coruna-ud-logrones@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220430
 DTEND;VALUE=DATE:20220501
 SUMMARY:Deportivo La Coruña 3-0 UD Logroñés
@@ -2546,7 +2701,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220507-extremadura-ud-deportivo-la-coruna-dia@spo
  rtcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220507
 DTEND;VALUE=DATE:20220508
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K35 | ✈️
@@ -2556,7 +2711,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220507-extremadura-ud-deportivo-la-coruna@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220507
 DTEND;VALUE=DATE:20220508
 SUMMARY:Extremadura UD 0-2 Deportivo La Coruña
@@ -2565,7 +2720,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220514-deportivo-la-coruna-cd-tudelano-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220514
 DTEND;VALUE=DATE:20220515
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K36 | 🏟
@@ -2574,7 +2729,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220514-deportivo-la-coruna-cd-tudelano@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220514
 DTEND;VALUE=DATE:20220515
 SUMMARY:Deportivo La Coruña 4-3 CD Tudelano
@@ -2583,7 +2738,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220521-real-valladolid-promesas-deportivo-la-coru
  na-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220521
 DTEND;VALUE=DATE:20220522
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K37 | ✈️
@@ -2593,7 +2748,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220521-real-valladolid-promesas-deportivo-la-coru
  na@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220521
 DTEND;VALUE=DATE:20220522
 SUMMARY:Real Valladolid Promesas 0-4 Deportivo La Coruña
@@ -2602,7 +2757,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220528-deportivo-la-coruna-unionistas-de-salamanc
  a-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220528
 DTEND;VALUE=DATE:20220529
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K38 | 🏟
@@ -2612,7 +2767,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220528-deportivo-la-coruna-unionistas-de-salamanc
  a@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220528
 DTEND;VALUE=DATE:20220529
 SUMMARY:Deportivo La Coruña 0-1 Unionistas de Salamanca
@@ -2621,7 +2776,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220604-deportivo-la-coruna-cd-linares-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220604
 DTEND;VALUE=DATE:20220605
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | Doigravanje 
@@ -2631,7 +2786,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStadion: Estadio de Riazor\, La
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220604-deportivo-la-coruna-cd-linares@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220604
 DTEND;VALUE=DATE:20220605
 SUMMARY:Deportivo La Coruña 4-0 CD Linares
@@ -2641,7 +2796,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong2-20220604-deportivo-la-coruna-cd-linares-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220604
 DTEND;VALUE=DATE:20220605
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 2 | Doigravanje 
@@ -2651,7 +2806,7 @@ DESCRIPTION:Primera Federación · Grup 2\nStadion: Estadio de Riazor\, La
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong2-20220604-deportivo-la-coruna-cd-linares@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220604
 DTEND;VALUE=DATE:20220605
 SUMMARY:Deportivo La Coruña 4-0 CD Linares
@@ -2661,7 +2816,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220611-deportivo-la-coruna-albacete-balompie-dia@
  sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220611
 DTEND;VALUE=DATE:20220612
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | Doigravanje 
@@ -2672,7 +2827,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220611-deportivo-la-coruna-albacete-balompie@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220611
 DTEND;VALUE=DATE:20220612
 SUMMARY:Deportivo La Coruña 1-2 Albacete Balompié
@@ -2682,7 +2837,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong2-20220611-deportivo-la-coruna-albacete-balompie-dia@
  sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220611
 DTEND;VALUE=DATE:20220612
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 2 | Doigravanje 
@@ -2693,7 +2848,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong2-20220611-deportivo-la-coruna-albacete-balompie@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220611
 DTEND;VALUE=DATE:20220612
 SUMMARY:Deportivo La Coruña 1-2 Albacete Balompié
@@ -2703,7 +2858,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220903-deportivo-la-coruna-rb-linense-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220903
 DTEND;VALUE=DATE:20220904
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K2 | 🏟️
@@ -2712,7 +2867,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220903-deportivo-la-coruna-rb-linense@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220903
 DTEND;VALUE=DATE:20220904
 SUMMARY:Deportivo La Coruña 2-1 RB Linense
@@ -2720,7 +2875,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220911-ad-merida-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220911
 DTEND;VALUE=DATE:20220912
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K3 | ✈️ 
@@ -2729,7 +2884,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStadion: Estadio Romano
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220911-ad-merida-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220911
 DTEND;VALUE=DATE:20220912
 SUMMARY:AD Mérida 0-1 Deportivo La Coruña
@@ -2739,7 +2894,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220918-deportivo-la-coruna-pontevedra-cf-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220918
 DTEND;VALUE=DATE:20220919
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K4 | 🏟️
@@ -2748,7 +2903,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220918-deportivo-la-coruna-pontevedra-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220918
 DTEND;VALUE=DATE:20220919
 SUMMARY:Deportivo La Coruña 1-1 Pontevedra CF
@@ -2757,7 +2912,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220924-celta-fortuna-deportivo-la-coruna-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220924
 DTEND;VALUE=DATE:20220925
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K5 | ✈️ 
@@ -2766,7 +2921,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220924-celta-fortuna-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220924
 DTEND;VALUE=DATE:20220925
 SUMMARY:Celta Fortuna 1-1 Deportivo La Coruña
@@ -2775,7 +2930,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220928-deportivo-la-coruna-cf-talavera-de-la-rein
  a-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220928
 DTEND;VALUE=DATE:20220929
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K1 | 🏟️
@@ -2785,7 +2940,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220928-deportivo-la-coruna-cf-talavera-de-la-rein
  a@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220928
 DTEND;VALUE=DATE:20220929
 SUMMARY:Deportivo La Coruña 3-2 CF Talavera de la Reina
@@ -2794,7 +2949,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20221002-deportivo-la-coruna-san-fernando-cd-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221002
 DTEND;VALUE=DATE:20221003
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K6 | 🏟️
@@ -2804,7 +2959,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20221002-deportivo-la-coruna-san-fernando-cd@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221002
 DTEND;VALUE=DATE:20221003
 SUMMARY:Deportivo La Coruña 0-1 San Fernando CD
@@ -2813,7 +2968,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20221009-cf-rayo-majadahonda-deportivo-la-coruna-di
  a@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221009
 DTEND;VALUE=DATE:20221010
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K7 | ✈️ 
@@ -2823,7 +2978,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20221009-cf-rayo-majadahonda-deportivo-la-coruna@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221009
 DTEND;VALUE=DATE:20221010
 SUMMARY:CF Rayo Majadahonda 0-0 Deportivo La Coruña
@@ -2832,7 +2987,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20221016-deportivo-la-coruna-cd-linares-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221016
 DTEND;VALUE=DATE:20221017
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K8 | 🏟️
@@ -2841,7 +2996,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20221016-deportivo-la-coruna-cd-linares@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221016
 DTEND;VALUE=DATE:20221017
 SUMMARY:Deportivo La Coruña 2-1 CD Linares
@@ -2850,7 +3005,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20221023-real-madrid-castilla-deportivo-la-coruna-d
  ia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221023
 DTEND;VALUE=DATE:20221024
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K9 | ✈️ 
@@ -2860,7 +3015,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20221023-real-madrid-castilla-deportivo-la-coruna@s
  portcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221023
 DTEND;VALUE=DATE:20221024
 SUMMARY:Real Madrid Castilla 1-0 Deportivo La Coruña
@@ -2869,7 +3024,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20221029-deportivo-la-coruna-ud-san-sebastian-de-lo
  s-reyes-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221029
 DTEND;VALUE=DATE:20221030
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K10 | 🏟
@@ -2879,7 +3034,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20221029-deportivo-la-coruna-ud-san-sebastian-de-lo
  s-reyes@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221029
 DTEND;VALUE=DATE:20221030
 SUMMARY:Deportivo La Coruña 1-0 UD San Sebastián de los Reyes
@@ -2888,7 +3043,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20221105-cf-algeciras-deportivo-la-coruna-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221105
 DTEND;VALUE=DATE:20221106
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K11 | ✈️
@@ -2897,7 +3052,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20221105-cf-algeciras-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221105
 DTEND;VALUE=DATE:20221106
 SUMMARY:CF Algeciras 1-2 Deportivo La Coruña
@@ -2905,7 +3060,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20221112-guijuelo-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221112
 DTEND;VALUE=DATE:20221113
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Prvo kolo | ✈️ | Guijuelo
@@ -2915,7 +3070,7 @@ DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Copa del Rey\nStadion: Munic
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20221112-guijuelo-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20221112T160000Z
 DTEND:20221112T174500Z
 SUMMARY:Guijuelo 2-0 Deportivo La Coruña
@@ -2925,7 +3080,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20221120-deportivo-la-coruna-cultural-leonesa-dia@s
  portcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221120
 DTEND;VALUE=DATE:20221121
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K12 | 🏟
@@ -2935,7 +3090,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20221120-deportivo-la-coruna-cultural-leonesa@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221120
 DTEND;VALUE=DATE:20221121
 SUMMARY:Deportivo La Coruña 2-2 Cultural Leonesa
@@ -2944,7 +3099,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20221127-cf-fuenlabrada-deportivo-la-coruna-dia@spo
  rtcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221127
 DTEND;VALUE=DATE:20221128
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K13 | ✈️
@@ -2954,7 +3109,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20221127-cf-fuenlabrada-deportivo-la-coruna@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221127
 DTEND;VALUE=DATE:20221128
 SUMMARY:CF Fuenlabrada 0-3 Deportivo La Coruña
@@ -2963,7 +3118,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20221203-deportivo-la-coruna-cordoba-cf-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221203
 DTEND;VALUE=DATE:20221204
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K14 | 🏟
@@ -2972,7 +3127,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20221203-deportivo-la-coruna-cordoba-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221203
 DTEND;VALUE=DATE:20221204
 SUMMARY:Deportivo La Coruña 0-0 Córdoba CF
@@ -2981,7 +3136,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20221206-cd-badajoz-deportivo-la-coruna-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221206
 DTEND;VALUE=DATE:20221207
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K15 | ✈️
@@ -2990,7 +3145,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20221206-cd-badajoz-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221206
 DTEND;VALUE=DATE:20221207
 SUMMARY:CD Badajoz 1-0 Deportivo La Coruña
@@ -2999,7 +3154,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20221211-deportivo-la-coruna-racing-de-ferrol-dia@s
  portcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221211
 DTEND;VALUE=DATE:20221212
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K16 | 🏟
@@ -3009,7 +3164,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20221211-deportivo-la-coruna-racing-de-ferrol@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221211
 DTEND;VALUE=DATE:20221212
 SUMMARY:Deportivo La Coruña 2-0 Racing de Ferrol
@@ -3018,7 +3173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20221218-ad-ceuta-fc-deportivo-la-coruna-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221218
 DTEND;VALUE=DATE:20221219
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K17 | ✈️
@@ -3027,7 +3182,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20221218-ad-ceuta-fc-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221218
 DTEND;VALUE=DATE:20221219
 SUMMARY:AD Ceuta FC 1-2 Deportivo La Coruña
@@ -3036,7 +3191,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230108-deportivo-la-coruna-unionistas-de-salamanc
  a-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230108
 DTEND;VALUE=DATE:20230109
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K18 | 🏟
@@ -3046,7 +3201,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230108-deportivo-la-coruna-unionistas-de-salamanc
  a@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230108
 DTEND;VALUE=DATE:20230109
 SUMMARY:Deportivo La Coruña 3-0 Unionistas de Salamanca
@@ -3055,7 +3210,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230114-ad-alcorcon-deportivo-la-coruna-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230114
 DTEND;VALUE=DATE:20230115
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K19 | ✈️
@@ -3064,7 +3219,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230114-ad-alcorcon-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230114
 DTEND;VALUE=DATE:20230115
 SUMMARY:AD Alcorcón 3-1 Deportivo La Coruña
@@ -3073,7 +3228,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230121-deportivo-la-coruna-cf-rayo-majadahonda-di
  a@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230121
 DTEND;VALUE=DATE:20230122
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K20 | 🏟
@@ -3083,7 +3238,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230121-deportivo-la-coruna-cf-rayo-majadahonda@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230121
 DTEND;VALUE=DATE:20230122
 SUMMARY:Deportivo La Coruña 1-0 CF Rayo Majadahonda
@@ -3092,7 +3247,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230129-san-fernando-cd-deportivo-la-coruna-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230129
 DTEND;VALUE=DATE:20230130
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K21 | ✈️
@@ -3102,7 +3257,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230129-san-fernando-cd-deportivo-la-coruna@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230129
 DTEND;VALUE=DATE:20230130
 SUMMARY:San Fernando CD 2-2 Deportivo La Coruña
@@ -3110,7 +3265,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230204-deportivo-la-coruna-ad-merida-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230204
 DTEND;VALUE=DATE:20230205
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K22 | 🏟
@@ -3119,7 +3274,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230204-deportivo-la-coruna-ad-merida@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230204
 DTEND;VALUE=DATE:20230205
 SUMMARY:Deportivo La Coruña 1-0 AD Mérida
@@ -3128,7 +3283,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230212-ud-san-sebastian-de-los-reyes-deportivo-la
  -coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230212
 DTEND;VALUE=DATE:20230213
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K23 | ✈️
@@ -3138,7 +3293,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230212-ud-san-sebastian-de-los-reyes-deportivo-la
  -coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230212
 DTEND;VALUE=DATE:20230213
 SUMMARY:UD San Sebastián de los Reyes 0-0 Deportivo La Coruña
@@ -3147,7 +3302,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230219-cf-talavera-de-la-reina-deportivo-la-corun
  a-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230219
 DTEND;VALUE=DATE:20230220
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K24 | ✈️
@@ -3157,7 +3312,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230219-cf-talavera-de-la-reina-deportivo-la-corun
  a@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230219
 DTEND;VALUE=DATE:20230220
 SUMMARY:CF Talavera de la Reina 0-1 Deportivo La Coruña
@@ -3166,7 +3321,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230225-deportivo-la-coruna-cd-badajoz-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230225
 DTEND;VALUE=DATE:20230226
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K25 | 🏟
@@ -3175,7 +3330,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230225-deportivo-la-coruna-cd-badajoz@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230225
 DTEND;VALUE=DATE:20230226
 SUMMARY:Deportivo La Coruña 5-0 CD Badajoz
@@ -3184,7 +3339,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230305-rb-linense-deportivo-la-coruna-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230305
 DTEND;VALUE=DATE:20230306
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K26 | ✈️
@@ -3193,7 +3348,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230305-rb-linense-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230305
 DTEND;VALUE=DATE:20230306
 SUMMARY:RB Linense 0-0 Deportivo La Coruña
@@ -3202,7 +3357,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230312-deportivo-la-coruna-real-madrid-castilla-d
  ia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230312
 DTEND;VALUE=DATE:20230313
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K27 | 🏟
@@ -3212,7 +3367,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230312-deportivo-la-coruna-real-madrid-castilla@s
  portcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230312
 DTEND;VALUE=DATE:20230313
 SUMMARY:Deportivo La Coruña 1-1 Real Madrid Castilla
@@ -3221,7 +3376,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230319-cultural-leonesa-deportivo-la-coruna-dia@s
  portcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230319
 DTEND;VALUE=DATE:20230320
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K28 | ✈️
@@ -3231,7 +3386,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230319-cultural-leonesa-deportivo-la-coruna@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230319
 DTEND;VALUE=DATE:20230320
 SUMMARY:Cultural Leonesa 1-0 Deportivo La Coruña
@@ -3241,7 +3396,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230326-deportivo-la-coruna-celta-fortuna-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230326
 DTEND;VALUE=DATE:20230327
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K29 | 🏟
@@ -3250,7 +3405,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230326-deportivo-la-coruna-celta-fortuna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230326
 DTEND;VALUE=DATE:20230327
 SUMMARY:Deportivo La Coruña 2-0 Celta Fortuna
@@ -3259,7 +3414,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230401-unionistas-de-salamanca-deportivo-la-corun
  a-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230401
 DTEND;VALUE=DATE:20230402
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K30 | ✈️
@@ -3270,7 +3425,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230401-unionistas-de-salamanca-deportivo-la-corun
  a@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230401
 DTEND;VALUE=DATE:20230402
 SUMMARY:Unionistas de Salamanca 2-1 Deportivo La Coruña
@@ -3280,7 +3435,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230408-deportivo-la-coruna-cf-fuenlabrada-dia@spo
  rtcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230408
 DTEND;VALUE=DATE:20230409
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K31 | 🏟
@@ -3290,7 +3445,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230408-deportivo-la-coruna-cf-fuenlabrada@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230408
 DTEND;VALUE=DATE:20230409
 SUMMARY:Deportivo La Coruña 4-2 CF Fuenlabrada
@@ -3299,7 +3454,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230416-racing-de-ferrol-deportivo-la-coruna-dia@s
  portcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230416
 DTEND;VALUE=DATE:20230417
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K32 | ✈️
@@ -3310,7 +3465,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230416-racing-de-ferrol-deportivo-la-coruna@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230416
 DTEND;VALUE=DATE:20230417
 SUMMARY:Racing de Ferrol 0-0 Deportivo La Coruña
@@ -3320,7 +3475,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230423-deportivo-la-coruna-ad-ceuta-fc-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230423
 DTEND;VALUE=DATE:20230424
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K33 | 🏟
@@ -3329,7 +3484,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230423-deportivo-la-coruna-ad-ceuta-fc@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230423
 DTEND;VALUE=DATE:20230424
 SUMMARY:Deportivo La Coruña 1-0 AD Ceuta FC
@@ -3338,7 +3493,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230430-cordoba-cf-deportivo-la-coruna-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230430
 DTEND;VALUE=DATE:20230501
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K34 | ✈️
@@ -3347,7 +3502,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230430-cordoba-cf-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230430
 DTEND;VALUE=DATE:20230501
 SUMMARY:Córdoba CF 1-1 Deportivo La Coruña
@@ -3356,7 +3511,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230506-deportivo-la-coruna-ad-alcorcon-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230506
 DTEND;VALUE=DATE:20230507
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K35 | 🏟
@@ -3365,7 +3520,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230506-deportivo-la-coruna-ad-alcorcon@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230506
 DTEND;VALUE=DATE:20230507
 SUMMARY:Deportivo La Coruña 0-0 AD Alcorcón
@@ -3374,7 +3529,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230514-cd-linares-deportivo-la-coruna-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230514
 DTEND;VALUE=DATE:20230515
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K36 | ✈️
@@ -3383,7 +3538,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230514-cd-linares-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230514
 DTEND;VALUE=DATE:20230515
 SUMMARY:CD Linares 3-2 Deportivo La Coruña
@@ -3392,7 +3547,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230520-deportivo-la-coruna-cf-algeciras-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230520
 DTEND;VALUE=DATE:20230521
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K37 | 🏟
@@ -3401,7 +3556,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230520-deportivo-la-coruna-cf-algeciras@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230520
 DTEND;VALUE=DATE:20230521
 SUMMARY:Deportivo La Coruña 4-0 CF Algeciras
@@ -3410,7 +3565,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230527-pontevedra-cf-deportivo-la-coruna-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230527
 DTEND;VALUE=DATE:20230528
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K38 | ✈️
@@ -3419,7 +3574,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStadion: Pasarón Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230527-pontevedra-cf-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230527
 DTEND;VALUE=DATE:20230528
 SUMMARY:Pontevedra CF 1-1 Deportivo La Coruña
@@ -3429,7 +3584,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230604-deportivo-la-coruna-cd-castellon-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230604
 DTEND;VALUE=DATE:20230605
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | Doigravanje 
@@ -3439,7 +3594,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStadion: Estadio de Riazor\, La
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230604-deportivo-la-coruna-cd-castellon@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230604
 DTEND;VALUE=DATE:20230605
 SUMMARY:Deportivo La Coruña 1-0 CD Castellón
@@ -3449,7 +3604,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong2-20230604-deportivo-la-coruna-cd-castellon-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230604
 DTEND;VALUE=DATE:20230605
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 2 | Doigravanje 
@@ -3459,7 +3614,7 @@ DESCRIPTION:Primera Federación · Grup 2\nStadion: Estadio de Riazor\, La
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong2-20230604-deportivo-la-coruna-cd-castellon@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230604
 DTEND;VALUE=DATE:20230605
 SUMMARY:Deportivo La Coruña 1-0 CD Castellón
@@ -3469,7 +3624,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230611-cd-castellon-deportivo-la-coruna-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230611
 DTEND;VALUE=DATE:20230612
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | Doigravanje 
@@ -3479,7 +3634,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStadion: Nuevo Estadio Castalia\
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230611-cd-castellon-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230611
 DTEND;VALUE=DATE:20230612
 SUMMARY:CD Castellón 4-3 Deportivo La Coruña
@@ -3489,7 +3644,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong2-20230611-cd-castellon-deportivo-la-coruna-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230611
 DTEND;VALUE=DATE:20230612
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 2 | Doigravanje 
@@ -3499,7 +3654,7 @@ DESCRIPTION:Primera Federación · Grup 2\nStadion: Nuevo Estadio Castalia\
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong2-20230611-cd-castellon-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230611
 DTEND;VALUE=DATE:20230612
 SUMMARY:CD Castellón 4-3 Deportivo La Coruña
@@ -3509,7 +3664,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230826-deportivo-la-coruna-cf-rayo-majadahonda-di
  a@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230826
 DTEND;VALUE=DATE:20230827
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K1 | 🏟️
@@ -3519,7 +3674,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230826-deportivo-la-coruna-cf-rayo-majadahonda@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230826
 DTEND;VALUE=DATE:20230827
 SUMMARY:Deportivo La Coruña 0-0 CF Rayo Majadahonda
@@ -3527,7 +3682,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230902-cd-lugo-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230902
 DTEND;VALUE=DATE:20230903
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K2 | ✈️ 
@@ -3536,7 +3691,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStadion: Estadio Anxo Carro
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230902-cd-lugo-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230902
 DTEND;VALUE=DATE:20230903
 SUMMARY:CD Lugo 0-3 Deportivo La Coruña
@@ -3545,7 +3700,7 @@ LOCATION:Estadio Anxo Carro
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230910-deportivo-la-coruna-cd-teruel-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230910
 DTEND;VALUE=DATE:20230911
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K3 | 🏟️
@@ -3554,7 +3709,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230910-deportivo-la-coruna-cd-teruel@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230910
 DTEND;VALUE=DATE:20230911
 SUMMARY:Deportivo La Coruña 0-0 CD Teruel
@@ -3563,7 +3718,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230916-unionistas-de-salamanca-deportivo-la-corun
  a-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230916
 DTEND;VALUE=DATE:20230917
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K4 | ✈️ 
@@ -3574,7 +3729,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230916-unionistas-de-salamanca-deportivo-la-corun
  a@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230916
 DTEND;VALUE=DATE:20230917
 SUMMARY:Unionistas de Salamanca 1-1 Deportivo La Coruña
@@ -3584,7 +3739,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230923-deportivo-la-coruna-ue-cornella-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230923
 DTEND;VALUE=DATE:20230924
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K5 | 🏟️
@@ -3593,7 +3748,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20230923-deportivo-la-coruna-ue-cornella@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230923
 DTEND;VALUE=DATE:20230924
 SUMMARY:Deportivo La Coruña 1-1 UE Cornellà
@@ -3602,7 +3757,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20231001-cf-fuenlabrada-deportivo-la-coruna-dia@spo
  rtcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231001
 DTEND;VALUE=DATE:20231002
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K6 | ✈️ 
@@ -3612,7 +3767,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20231001-cf-fuenlabrada-deportivo-la-coruna@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231001
 DTEND;VALUE=DATE:20231002
 SUMMARY:CF Fuenlabrada 2-1 Deportivo La Coruña
@@ -3621,7 +3776,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20231008-deportivo-la-coruna-celta-fortuna-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231008
 DTEND;VALUE=DATE:20231009
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K7 | 🏟️
@@ -3630,7 +3785,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20231008-deportivo-la-coruna-celta-fortuna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231008
 DTEND;VALUE=DATE:20231009
 SUMMARY:Deportivo La Coruña 0-1 Celta Fortuna
@@ -3639,7 +3794,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20231015-sd-ponferradina-deportivo-la-coruna-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231015
 DTEND;VALUE=DATE:20231016
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K8 | ✈️ 
@@ -3649,7 +3804,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20231015-sd-ponferradina-deportivo-la-coruna@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231015
 DTEND;VALUE=DATE:20231016
 SUMMARY:SD Ponferradina 1-1 Deportivo La Coruña
@@ -3658,7 +3813,7 @@ LOCATION:Estadio El Toralín
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20231021-sabadell-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231021
 DTEND;VALUE=DATE:20231022
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K9 | ✈️ 
@@ -3667,7 +3822,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20231021-sabadell-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231021
 DTEND;VALUE=DATE:20231022
 SUMMARY:Sabadell 0-1 Deportivo La Coruña
@@ -3676,7 +3831,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20231029-deportivo-la-coruna-gimnastic-de-tarragona
  -dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231029
 DTEND;VALUE=DATE:20231030
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K10 | 🏟
@@ -3686,7 +3841,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20231029-deportivo-la-coruna-gimnastic-de-tarragona
  @sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231029
 DTEND;VALUE=DATE:20231030
 SUMMARY:Deportivo La Coruña 1-0 Gimnàstic de Tarragona
@@ -3694,7 +3849,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20231101-covadonga-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231101
 DTEND;VALUE=DATE:20231102
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Prvo kolo | ✈️ | Covadong
@@ -3704,7 +3859,7 @@ DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Copa del Rey\nStadion: Estad
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20231101-covadonga-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20231101T160000Z
 DTEND:20231101T174500Z
 SUMMARY:Covadonga 1-3 Deportivo La Coruña
@@ -3714,7 +3869,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20231105-real-union-deportivo-la-coruna-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231105
 DTEND;VALUE=DATE:20231106
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K11 | ✈️
@@ -3723,7 +3878,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStadion: Stadium Gal
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20231105-real-union-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231105
 DTEND;VALUE=DATE:20231106
 SUMMARY:Real Unión 3-0 Deportivo La Coruña
@@ -3733,7 +3888,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20231111-deportivo-la-coruna-sd-logrones-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231111
 DTEND;VALUE=DATE:20231112
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K12 | 🏟
@@ -3742,7 +3897,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20231111-deportivo-la-coruna-sd-logrones@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231111
 DTEND;VALUE=DATE:20231112
 SUMMARY:Deportivo La Coruña 2-0 SD Logroñés
@@ -3751,7 +3906,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20231118-sd-tarazona-deportivo-la-coruna-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231118
 DTEND;VALUE=DATE:20231119
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K13 | ✈️
@@ -3760,7 +3915,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20231118-sd-tarazona-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231118
 DTEND;VALUE=DATE:20231119
 SUMMARY:SD Tarazona 1-1 Deportivo La Coruña
@@ -3769,7 +3924,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20231126-deportivo-la-coruna-ca-osasuna-b-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231126
 DTEND;VALUE=DATE:20231127
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K14 | 🏟
@@ -3778,7 +3933,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20231126-deportivo-la-coruna-ca-osasuna-b@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231126
 DTEND;VALUE=DATE:20231127
 SUMMARY:Deportivo La Coruña 1-1 CA Osasuna B
@@ -3787,7 +3942,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20231203-fc-barcelona-atletic-deportivo-la-coruna-d
  ia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231203
 DTEND;VALUE=DATE:20231204
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K15 | ✈️
@@ -3797,7 +3952,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20231203-fc-barcelona-atletic-deportivo-la-coruna@s
  portcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231203
 DTEND;VALUE=DATE:20231204
 SUMMARY:FC Barcelona Atlètic 1-2 Deportivo La Coruña
@@ -3805,7 +3960,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20231206-deportivo-la-coruna-tenerife-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231206
 DTEND;VALUE=DATE:20231207
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Drugo kolo | 🏟️ | Teneri
@@ -3815,7 +3970,7 @@ DESCRIPTION:Početak: 12:00 (Europe/Madrid) · Copa del Rey\nStadion: Riazo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20231206-deportivo-la-coruna-tenerife@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20231206T110000Z
 DTEND:20231206T124500Z
 SUMMARY:Deportivo La Coruña 2-3 Tenerife
@@ -3825,7 +3980,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20231210-deportivo-la-coruna-sestao-river-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231210
 DTEND;VALUE=DATE:20231211
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K16 | 🏟
@@ -3834,7 +3989,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20231210-deportivo-la-coruna-sestao-river@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231210
 DTEND;VALUE=DATE:20231211
 SUMMARY:Deportivo La Coruña 1-1 Sestao River
@@ -3843,7 +3998,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20231217-cd-arenteiro-deportivo-la-coruna-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231217
 DTEND;VALUE=DATE:20231218
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K17 | ✈️
@@ -3852,7 +4007,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20231217-cd-arenteiro-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231217
 DTEND;VALUE=DATE:20231218
 SUMMARY:CD Arenteiro 1-2 Deportivo La Coruña
@@ -3861,7 +4016,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240104-deportivo-la-coruna-real-sociedad-b-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240104
 DTEND;VALUE=DATE:20240105
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K18 | 🏟
@@ -3871,7 +4026,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240104-deportivo-la-coruna-real-sociedad-b@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240104
 DTEND;VALUE=DATE:20240105
 SUMMARY:Deportivo La Coruña 2-1 Real Sociedad B
@@ -3880,7 +4035,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240114-cultural-leonesa-deportivo-la-coruna-dia@s
  portcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240114
 DTEND;VALUE=DATE:20240115
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K19 | ✈️
@@ -3890,7 +4045,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240114-cultural-leonesa-deportivo-la-coruna@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240114
 DTEND;VALUE=DATE:20240115
 SUMMARY:Cultural Leonesa 1-0 Deportivo La Coruña
@@ -3900,7 +4055,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240121-deportivo-la-coruna-sd-ponferradina-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240121
 DTEND;VALUE=DATE:20240122
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K20 | 🏟
@@ -3910,7 +4065,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240121-deportivo-la-coruna-sd-ponferradina@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240121
 DTEND;VALUE=DATE:20240122
 SUMMARY:Deportivo La Coruña 2-0 SD Ponferradina
@@ -3919,7 +4074,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240128-celta-fortuna-deportivo-la-coruna-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240128
 DTEND;VALUE=DATE:20240129
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K21 | ✈️
@@ -3928,7 +4083,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240128-celta-fortuna-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240128
 DTEND;VALUE=DATE:20240129
 SUMMARY:Celta Fortuna 1-2 Deportivo La Coruña
@@ -3937,7 +4092,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240204-deportivo-la-coruna-cf-fuenlabrada-dia@spo
  rtcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240204
 DTEND;VALUE=DATE:20240205
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K22 | 🏟
@@ -3947,7 +4102,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240204-deportivo-la-coruna-cf-fuenlabrada@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240204
 DTEND;VALUE=DATE:20240205
 SUMMARY:Deportivo La Coruña 4-1 CF Fuenlabrada
@@ -3956,7 +4111,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240210-sd-logrones-deportivo-la-coruna-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240210
 DTEND;VALUE=DATE:20240211
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K23 | ✈️
@@ -3965,7 +4120,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240210-sd-logrones-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240210
 DTEND;VALUE=DATE:20240211
 SUMMARY:SD Logroñés 0-5 Deportivo La Coruña
@@ -3974,7 +4129,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240218-deportivo-la-coruna-sd-tarazona-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240218
 DTEND;VALUE=DATE:20240219
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K24 | 🏟
@@ -3983,7 +4138,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240218-deportivo-la-coruna-sd-tarazona@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240218
 DTEND;VALUE=DATE:20240219
 SUMMARY:Deportivo La Coruña 4-1 SD Tarazona
@@ -3992,7 +4147,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240225-ca-osasuna-b-deportivo-la-coruna-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240225
 DTEND;VALUE=DATE:20240226
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K25 | ✈️
@@ -4001,7 +4156,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240225-ca-osasuna-b-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240225
 DTEND;VALUE=DATE:20240226
 SUMMARY:CA Osasuna B 0-4 Deportivo La Coruña
@@ -4009,7 +4164,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240303-deportivo-la-coruna-cd-lugo-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240303
 DTEND;VALUE=DATE:20240304
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K26 | 🏟
@@ -4018,7 +4173,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240303-deportivo-la-coruna-cd-lugo@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240303
 DTEND;VALUE=DATE:20240304
 SUMMARY:Deportivo La Coruña 4-1 CD Lugo
@@ -4027,7 +4182,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240310-gimnastic-de-tarragona-deportivo-la-coruna
  -dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240310
 DTEND;VALUE=DATE:20240311
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K27 | ✈️
@@ -4037,7 +4192,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240310-gimnastic-de-tarragona-deportivo-la-coruna
  @sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240310
 DTEND;VALUE=DATE:20240311
 SUMMARY:Gimnàstic de Tarragona 1-1 Deportivo La Coruña
@@ -4045,7 +4200,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240316-deportivo-la-coruna-sabadell-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240316
 DTEND;VALUE=DATE:20240317
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K28 | 🏟
@@ -4054,7 +4209,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240316-deportivo-la-coruna-sabadell@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240316
 DTEND;VALUE=DATE:20240317
 SUMMARY:Deportivo La Coruña 1-1 Sabadell
@@ -4063,7 +4218,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240323-cf-rayo-majadahonda-deportivo-la-coruna-di
  a@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240323
 DTEND;VALUE=DATE:20240324
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K29 | ✈️
@@ -4073,7 +4228,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240323-cf-rayo-majadahonda-deportivo-la-coruna@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240323
 DTEND;VALUE=DATE:20240324
 SUMMARY:CF Rayo Majadahonda 0-2 Deportivo La Coruña
@@ -4082,7 +4237,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240330-ue-cornella-deportivo-la-coruna-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240330
 DTEND;VALUE=DATE:20240331
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K30 | ✈️
@@ -4091,7 +4246,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240330-ue-cornella-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240330
 DTEND;VALUE=DATE:20240331
 SUMMARY:UE Cornellà 0-1 Deportivo La Coruña
@@ -4100,7 +4255,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240407-deportivo-la-coruna-unionistas-de-salamanc
  a-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240407
 DTEND;VALUE=DATE:20240408
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K31 | 🏟
@@ -4110,7 +4265,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240407-deportivo-la-coruna-unionistas-de-salamanc
  a@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240407
 DTEND;VALUE=DATE:20240408
 SUMMARY:Deportivo La Coruña 1-0 Unionistas de Salamanca
@@ -4118,7 +4273,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240413-cd-teruel-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240413
 DTEND;VALUE=DATE:20240414
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K32 | ✈️
@@ -4127,7 +4282,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240413-cd-teruel-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240413
 DTEND;VALUE=DATE:20240414
 SUMMARY:CD Teruel 1-3 Deportivo La Coruña
@@ -4136,7 +4291,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240420-deportivo-la-coruna-cultural-leonesa-dia@s
  portcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240420
 DTEND;VALUE=DATE:20240421
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K33 | 🏟
@@ -4146,7 +4301,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240420-deportivo-la-coruna-cultural-leonesa@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240420
 DTEND;VALUE=DATE:20240421
 SUMMARY:Deportivo La Coruña 2-0 Cultural Leonesa
@@ -4155,7 +4310,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240428-deportivo-la-coruna-cd-arenteiro-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240428
 DTEND;VALUE=DATE:20240429
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K34 | 🏟
@@ -4164,7 +4319,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240428-deportivo-la-coruna-cd-arenteiro@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240428
 DTEND;VALUE=DATE:20240429
 SUMMARY:Deportivo La Coruña 2-2 CD Arenteiro
@@ -4173,7 +4328,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240504-sestao-river-deportivo-la-coruna-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240504
 DTEND;VALUE=DATE:20240505
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K35 | ✈️
@@ -4182,7 +4337,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240504-sestao-river-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240504
 DTEND;VALUE=DATE:20240505
 SUMMARY:Sestao River 0-1 Deportivo La Coruña
@@ -4191,7 +4346,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240512-deportivo-la-coruna-fc-barcelona-atletic-d
  ia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240512
 DTEND;VALUE=DATE:20240513
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K36 | 🏟
@@ -4201,7 +4356,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240512-deportivo-la-coruna-fc-barcelona-atletic@s
  portcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240512
 DTEND;VALUE=DATE:20240513
 SUMMARY:Deportivo La Coruña 1-0 FC Barcelona Atlètic
@@ -4210,7 +4365,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240518-real-sociedad-b-deportivo-la-coruna-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240518
 DTEND;VALUE=DATE:20240519
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K37 | ✈️
@@ -4220,7 +4375,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240518-real-sociedad-b-deportivo-la-coruna@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240518
 DTEND;VALUE=DATE:20240519
 SUMMARY:Real Sociedad B 1-1 Deportivo La Coruña
@@ -4229,7 +4384,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240525-deportivo-la-coruna-real-union-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240525
 DTEND;VALUE=DATE:20240526
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | K38 | 🏟
@@ -4238,7 +4393,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240525-deportivo-la-coruna-real-union@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240525
 DTEND;VALUE=DATE:20240526
 SUMMARY:Deportivo La Coruña 3-1 Real Unión
@@ -4247,7 +4402,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240529-deportivo-la-coruna-cd-castellon-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240529
 DTEND;VALUE=DATE:20240530
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | Champion fin
@@ -4256,7 +4411,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStadion: Riazor\, La Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240529-deportivo-la-coruna-cd-castellon@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240529
 DTEND;VALUE=DATE:20240530
 SUMMARY:Deportivo La Coruña 2-1 CD Castellón
@@ -4266,7 +4421,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong2-20240529-deportivo-la-coruna-cd-castellon-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240529
 DTEND;VALUE=DATE:20240530
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 2 | Champion fin
@@ -4275,7 +4430,7 @@ DESCRIPTION:Primera Federación · Grup 2\nStadion: Riazor\, La Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong2-20240529-deportivo-la-coruna-cd-castellon@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240529
 DTEND;VALUE=DATE:20240530
 SUMMARY:Deportivo La Coruña 2-1 CD Castellón
@@ -4285,7 +4440,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240602-cd-castellon-deportivo-la-coruna-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240602
 DTEND;VALUE=DATE:20240603
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 1 | Champion fin
@@ -4295,7 +4450,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStadion: Nou Castalia\, Castell
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240602-cd-castellon-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240602
 DTEND;VALUE=DATE:20240603
 SUMMARY:CD Castellón 2-4 Deportivo La Coruña
@@ -4305,7 +4460,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong2-20240602-cd-castellon-deportivo-la-coruna-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240602
 DTEND;VALUE=DATE:20240603
 SUMMARY:DEPORTIVO LA CORUÑA | Primera Federación · Grup 2 | Champion fin
@@ -4315,7 +4470,7 @@ DESCRIPTION:Primera Federación · Grup 2\nStadion: Nou Castalia\, Castell
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong2-20240602-cd-castellon-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240602
 DTEND;VALUE=DATE:20240603
 SUMMARY:CD Castellón 2-4 Deportivo La Coruña
@@ -4324,7 +4479,7 @@ LOCATION:Nou Castalia\, Castellón
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20241204-ourense-cf-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241204
 DTEND;VALUE=DATE:20241205
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Drugo kolo | ✈️ | Ourense
@@ -4334,7 +4489,7 @@ DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Copa del Rey\nStadion: O Cou
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20241204-ourense-cf-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20241204T190000Z
 DTEND:20241204T204500Z
 SUMMARY:Ourense CF 1-0 Deportivo La Coruña
@@ -4343,7 +4498,7 @@ LOCATION:O Couto\, Ourense
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20251030-samano-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20251030
 DTEND;VALUE=DATE:20251031
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Prvo kolo - Grup 1 | ✈️ |
@@ -4353,7 +4508,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Copa del Rey\nStadion: Estad
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20251030-samano-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20251030T200000Z
 DTEND:20251030T214500Z
 SUMMARY:Sámano 1-5 Deportivo La Coruña
@@ -4362,7 +4517,7 @@ LOCATION:Estadio Riomar\, Castro Urdiales
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20251204-sabadell-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20251204
 DTEND;VALUE=DATE:20251205
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Drugo kolo - Grup 1 | ✈️ 
@@ -4372,7 +4527,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · Copa del Rey\nStadion: Nova
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20251204-sabadell-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20251204T180000Z
 DTEND:20251204T194500Z
 SUMMARY:Sabadell 0-2 Deportivo La Coruña
@@ -4381,7 +4536,7 @@ LOCATION:Nova Creu Alta\, Sabadell
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20251216-deportivo-la-coruna-mallorca-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20251216
 DTEND;VALUE=DATE:20251217
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Šesnaestina finala | 🏟️
@@ -4391,7 +4546,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · Copa del Rey\nStadion: Riazo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20251216-deportivo-la-coruna-mallorca@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20251216T180000Z
 DTEND:20251216T194500Z
 SUMMARY:Deportivo La Coruña 1-0 RCD Mallorca
@@ -4400,7 +4555,7 @@ LOCATION:Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20260113-deportivo-la-coruna-atletico-madrid-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260113
 DTEND;VALUE=DATE:20260114
 SUMMARY:DEPORTIVO LA CORUÑA | Copa del Rey | Osmina finala | 🏟️ | Atl
@@ -4410,7 +4565,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Copa del Rey\nStadion: Riazo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20260113-deportivo-la-coruna-atletico-madrid@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260113T200000Z
 DTEND:20260113T214500Z
 SUMMARY:Deportivo La Coruña 0-1 Atlético de Madrid

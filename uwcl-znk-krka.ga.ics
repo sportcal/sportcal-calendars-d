@@ -1,0 +1,373 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ŽNK Krka · UWCL
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20030701-maccabi-holon-znk-krka-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030701
+DTEND;VALUE=DATE:20030702
+SUMMARY:ŽNK KRKA | UWCL | Céad babhta cáilithe | ✈️ | Maccabi Holon
+DESCRIPTION:Sraith Seaimpíní Ban UEFA\nStaid: Matija Gubec Stadium. Kršk
+ o
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030701-maccabi-holon-znk-krka@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030701
+DTEND;VALUE=DATE:20030702
+SUMMARY:Maccabi Holon 4-2 ŽNK Krka
+DESCRIPTION:Sraith Seaimpíní Ban UEFA
+LOCATION:Matija Gubec Stadium. Krško
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030705-znk-krka-visa-tallinn-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030705
+DTEND;VALUE=DATE:20030706
+SUMMARY:ŽNK KRKA | UWCL | Céad babhta cáilithe | 🏟️ | Visa Tallinn
+DESCRIPTION:Sraith Seaimpíní Ban UEFA\nStaid: Matija Gubec Stadium. Kršk
+ o
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030705-znk-krka-visa-tallinn@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030705
+DTEND;VALUE=DATE:20030706
+SUMMARY:ŽNK Krka 1-0 Visa Tallinn
+DESCRIPTION:Sraith Seaimpíní Ban UEFA
+LOCATION:Matija Gubec Stadium. Krško
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040720-mps-znk-krka-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040720
+DTEND;VALUE=DATE:20040721
+SUMMARY:ŽNK KRKA | UWCL | Céad babhta cáilithe | ✈️ | MPS
+DESCRIPTION:Sraith Seaimpíní Ban UEFA\nStaid: Matija Gubec Stadium\, Krš
+ ko
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040720-mps-znk-krka@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040720
+DTEND;VALUE=DATE:20040721
+SUMMARY:MPS 1-2 ŽNK Krka
+DESCRIPTION:Sraith Seaimpíní Ban UEFA
+LOCATION:Matija Gubec Stadium\, Krško
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040722-ter-leede-znk-krka-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040722
+DTEND;VALUE=DATE:20040723
+SUMMARY:ŽNK KRKA | UWCL | Céad babhta cáilithe | ✈️ | Ter Leede
+DESCRIPTION:Sraith Seaimpíní Ban UEFA\nStaid: Matija Gubec Stadium\, Krš
+ ko
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040722-ter-leede-znk-krka@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040722
+DTEND;VALUE=DATE:20040723
+SUMMARY:Ter Leede 2-0 ŽNK Krka
+DESCRIPTION:Sraith Seaimpíní Ban UEFA
+LOCATION:Matija Gubec Stadium\, Krško
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040724-znk-krka-kr-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040724
+DTEND;VALUE=DATE:20040725
+SUMMARY:ŽNK KRKA | UWCL | Céad babhta cáilithe | 🏟️ | KR
+DESCRIPTION:Sraith Seaimpíní Ban UEFA\nStaid: Matija Gubec Stadium\, Krš
+ ko
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040724-znk-krka-kr@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040724
+DTEND;VALUE=DATE:20040725
+SUMMARY:ŽNK Krka 2-1 KR
+DESCRIPTION:Sraith Seaimpíní Ban UEFA
+LOCATION:Matija Gubec Stadium\, Krško
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040914-umea-znk-krka-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040914
+DTEND;VALUE=DATE:20040915
+SUMMARY:ŽNK KRKA | UWCL | Dara babhta cáilithe | ✈️ | Umeå
+DESCRIPTION:Sraith Seaimpíní Ban UEFA\nStaid: Čair Stadium\, Niš
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040914-umea-znk-krka@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040914
+DTEND;VALUE=DATE:20040915
+SUMMARY:Umeå 7-1 ŽNK Krka
+DESCRIPTION:Sraith Seaimpíní Ban UEFA
+LOCATION:Čair Stadium\, Niš
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040916-znk-krka-masinac-nis-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040916
+DTEND;VALUE=DATE:20040917
+SUMMARY:ŽNK KRKA | UWCL | Dara babhta cáilithe | 🏟️ | Mašinac Niš
+DESCRIPTION:Sraith Seaimpíní Ban UEFA\nStaid: Čair Stadium\, Niš
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040916-znk-krka-masinac-nis@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040916
+DTEND;VALUE=DATE:20040917
+SUMMARY:ŽNK Krka 0-2 Mašinac Niš
+DESCRIPTION:Sraith Seaimpíní Ban UEFA
+LOCATION:Čair Stadium\, Niš
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040918-bobruichanka-bobruisk-znk-krka-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040918
+DTEND;VALUE=DATE:20040919
+SUMMARY:ŽNK KRKA | UWCL | Dara babhta cáilithe | ✈️ | Bobruichanka Bo
+ bruisk
+DESCRIPTION:Sraith Seaimpíní Ban UEFA\nStaid: FK Rudar Stadium\, Aleksina
+ čki Rudnik
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040918-bobruichanka-bobruisk-znk-krka@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040918
+DTEND;VALUE=DATE:20040919
+SUMMARY:Bobruichanka Bobruisk 4-0 ŽNK Krka
+DESCRIPTION:Sraith Seaimpíní Ban UEFA
+LOCATION:FK Rudar Stadium\, Aleksinački Rudnik
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050809-znk-krka-pvfa-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050809
+DTEND;VALUE=DATE:20050810
+SUMMARY:ŽNK KRKA | UWCL | Céad babhta cáilithe | 🏟️ | PVFA
+DESCRIPTION:Sraith Seaimpíní Ban UEFA\nStaid: Stadion Hakija Mrso\, Vogo
+ šća
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050809-znk-krka-pvfa@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050809
+DTEND;VALUE=DATE:20050810
+SUMMARY:ŽNK Krka 1-4 PVFA
+DESCRIPTION:Sraith Seaimpíní Ban UEFA
+LOCATION:Stadion Hakija Mrso\, Vogošća
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050811-sfk-2000-sarajevo-znk-krka-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050811
+DTEND;VALUE=DATE:20050812
+SUMMARY:ŽNK KRKA | UWCL | Céad babhta cáilithe | ✈️ | SFK 2000 Saraj
+ evo
+DESCRIPTION:Sraith Seaimpíní Ban UEFA\nStaid: Stadion Hakija Mrso\, Vogo
+ šća
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050811-sfk-2000-sarajevo-znk-krka@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050811
+DTEND;VALUE=DATE:20050812
+SUMMARY:SFK 2000 Sarajevo 1-0 ŽNK Krka
+DESCRIPTION:Sraith Seaimpíní Ban UEFA
+LOCATION:Stadion Hakija Mrso\, Vogošća
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050813-znk-krka-lada-togliatti-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050813
+DTEND;VALUE=DATE:20050814
+SUMMARY:ŽNK KRKA | UWCL | Céad babhta cáilithe | 🏟️ | Lada Togliatt
+ i
+DESCRIPTION:Sraith Seaimpíní Ban UEFA\nStaid: Stadion Hakija Mrso\, Vogo
+ šća
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050813-znk-krka-lada-togliatti@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050813
+DTEND;VALUE=DATE:20050814
+SUMMARY:ŽNK Krka 0-5 Lada Togliatti
+DESCRIPTION:Sraith Seaimpíní Ban UEFA
+LOCATION:Stadion Hakija Mrso\, Vogošća
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070809-athletic-club-neskak-znk-krka-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070809
+DTEND;VALUE=DATE:20070810
+SUMMARY:ŽNK KRKA | UWCL | Céad babhta cáilithe | ✈️ | Athletic Club 
+ Neskak
+DESCRIPTION:Sraith Seaimpíní Ban UEFA\nStaid: Šiška Sports Park\, Ljubl
+ jana
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070809-athletic-club-neskak-znk-krka@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070809
+DTEND;VALUE=DATE:20070810
+SUMMARY:Athletic Club Neskak 4-0 ŽNK Krka
+DESCRIPTION:Sraith Seaimpíní Ban UEFA
+LOCATION:Šiška Sports Park\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070811-znk-krka-bardolino-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070811
+DTEND;VALUE=DATE:20070812
+SUMMARY:ŽNK KRKA | UWCL | Céad babhta cáilithe | 🏟️ | Bardolino
+DESCRIPTION:Sraith Seaimpíní Ban UEFA\nStaid: Domžale Sports Park\, Dom
+ žale
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070811-znk-krka-bardolino@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070811
+DTEND;VALUE=DATE:20070812
+SUMMARY:ŽNK Krka 0-5 Bardolino
+DESCRIPTION:Sraith Seaimpíní Ban UEFA
+LOCATION:Domžale Sports Park\, Domžale
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070814-birkirkara-znk-krka-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070814
+DTEND;VALUE=DATE:20070815
+SUMMARY:ŽNK KRKA | UWCL | Céad babhta cáilithe | ✈️ | Birkirkara
+DESCRIPTION:Sraith Seaimpíní Ban UEFA\nStaid: Domžale Sports Park\, Dom
+ žale
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070814-birkirkara-znk-krka@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070814
+DTEND;VALUE=DATE:20070815
+SUMMARY:Birkirkara 1-5 ŽNK Krka
+DESCRIPTION:Sraith Seaimpíní Ban UEFA
+LOCATION:Domžale Sports Park\, Domžale
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20080904-neulengbach-znk-krka-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20080904
+DTEND;VALUE=DATE:20080905
+SUMMARY:ŽNK KRKA | UWCL | Céad babhta cáilithe | ✈️ | Neulengbach
+DESCRIPTION:Tús an chluiche: 18:30 (Europe/Madrid) · Sraith Seaimpíní B
+ an UEFA\nStaid: Wienerwaldstadion\, Neulengbach
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20080904-neulengbach-znk-krka@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20080904T163000Z
+DTEND:20080904T181500Z
+SUMMARY:Neulengbach 6-0 ŽNK Krka
+DESCRIPTION:Sraith Seaimpíní Ban UEFA
+LOCATION:Wienerwaldstadion\, Neulengbach
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20080906-znk-krka-1-de-dezembro-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20080906
+DTEND;VALUE=DATE:20080907
+SUMMARY:ŽNK KRKA | UWCL | Céad babhta cáilithe | 🏟️ | 1.º de Dezem
+ bro
+DESCRIPTION:Tús an chluiche: 14:00 (Europe/Madrid) · Sraith Seaimpíní B
+ an UEFA\nStaid: Wienerwaldstadion\, Neulengbach
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20080906-znk-krka-1-de-dezembro@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20080906T120000Z
+DTEND:20080906T134500Z
+SUMMARY:ŽNK Krka 1-1 1.º de Dezembro
+DESCRIPTION:Sraith Seaimpíní Ban UEFA
+LOCATION:Wienerwaldstadion\, Neulengbach
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20080909-vamos-idaliou-znk-krka-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20080909
+DTEND;VALUE=DATE:20080910
+SUMMARY:ŽNK KRKA | UWCL | Céad babhta cáilithe | ✈️ | Vamos Idaliou
+DESCRIPTION:Tús an chluiche: 15:00 (Europe/Madrid) · Sraith Seaimpíní B
+ an UEFA\nStaid: Wienerwaldstadion\, Neulengbach
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20080909-vamos-idaliou-znk-krka@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20080909T130000Z
+DTEND:20080909T144500Z
+SUMMARY:Vamos Idaliou 0-9 ŽNK Krka
+DESCRIPTION:Sraith Seaimpíní Ban UEFA
+LOCATION:Wienerwaldstadion\, Neulengbach
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090730-znk-krka-trabzonspor-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20090730
+DTEND;VALUE=DATE:20090731
+SUMMARY:ŽNK KRKA | UWCL | Babhta cáilithe | 🏟️ | Trabzonspor 🇹
+ 🇷
+DESCRIPTION:Tús an chluiche: 21:45 (Europe/Madrid) · Sraith Seaimpíní B
+ an UEFA\nStaid: Matija Gubec Stadium\, Krško
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090730-znk-krka-trabzonspor@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20090730T194500Z
+DTEND:20090730T213000Z
+SUMMARY:ŽNK Krka 0-2 Trabzonspor
+DESCRIPTION:Sraith Seaimpíní Ban UEFA
+LOCATION:Matija Gubec Stadium\, Krško
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090801-slovan-duslo-sala-znk-krka-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20090801
+DTEND;VALUE=DATE:20090802
+SUMMARY:ŽNK KRKA | UWCL | Babhta cáilithe | ✈️ | Slovan Duslo Šaľa
+DESCRIPTION:Tús an chluiche: 21:45 (Europe/Madrid) · Sraith Seaimpíní B
+ an UEFA\nStaid: Matija Gubec Stadium\, Krško
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090801-slovan-duslo-sala-znk-krka@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20090801T194500Z
+DTEND:20090801T213000Z
+SUMMARY:Slovan Duslo Šaľa 2-2 ŽNK Krka
+DESCRIPTION:Sraith Seaimpíní Ban UEFA
+LOCATION:Matija Gubec Stadium\, Krško
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090804-znk-krka-torres-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20090804
+DTEND;VALUE=DATE:20090805
+SUMMARY:ŽNK KRKA | UWCL | Babhta cáilithe | 🏟️ | Torres
+DESCRIPTION:Tús an chluiche: 18:30 (Europe/Madrid) · Sraith Seaimpíní B
+ an UEFA\nStaid: Matija Gubec Stadium\, Krško
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090804-znk-krka-torres@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20090804T163000Z
+DTEND:20090804T181500Z
+SUMMARY:ŽNK Krka 0-3 Torres
+DESCRIPTION:Sraith Seaimpíní Ban UEFA
+LOCATION:Matija Gubec Stadium\, Krško
+END:VEVENT
+END:VCALENDAR

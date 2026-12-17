@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Škale-Mila-Krško · UWCL
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20020829-lefkothea-skale-mila-krsko-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20020829
+DTEND;VALUE=DATE:20020830
+SUMMARY:ŠKALE-MILA-KRŠKO | UWCL | Fyrsta undankeppnisumferð | ✈️ | L
+ efkothea
+DESCRIPTION:Meistaradeild kvenna UEFA\nLeikvangur: Ob Jezeru City Stadium\,
+  Velenje
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20020829-lefkothea-skale-mila-krsko@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20020829
+DTEND;VALUE=DATE:20020830
+SUMMARY:Lefkothea 0-9 Škale-Mila-Krško
+DESCRIPTION:Meistaradeild kvenna UEFA
+LOCATION:Ob Jezeru City Stadium\, Velenje
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20020831-distillery-predators-skale-mila-krsko-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20020831
+DTEND;VALUE=DATE:20020901
+SUMMARY:ŠKALE-MILA-KRŠKO | UWCL | Fyrsta undankeppnisumferð | ✈️ | D
+ istillery Predators
+DESCRIPTION:Meistaradeild kvenna UEFA\nLeikvangur: Ob Jezeru City Stadium\,
+  Velenje
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20020831-distillery-predators-skale-mila-krsko@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20020831
+DTEND;VALUE=DATE:20020901
+SUMMARY:Distillery Predators 1-0 Škale-Mila-Krško
+DESCRIPTION:Meistaradeild kvenna UEFA
+LOCATION:Ob Jezeru City Stadium\, Velenje
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20020902-skale-mila-krsko-gomrukcu-baku-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20020902
+DTEND;VALUE=DATE:20020903
+SUMMARY:ŠKALE-MILA-KRŠKO | UWCL | Fyrsta undankeppnisumferð | 🏟️ | 
+ Gömrükçü Baku
+DESCRIPTION:Meistaradeild kvenna UEFA\nLeikvangur: Slovenska Bistrica Sport
+ s Park\, Slovenska Bistrica
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20020902-skale-mila-krsko-gomrukcu-baku@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20020902
+DTEND;VALUE=DATE:20020903
+SUMMARY:Škale-Mila-Krško 0-4 Gömrükçü Baku
+DESCRIPTION:Meistaradeild kvenna UEFA
+LOCATION:Slovenska Bistrica Sports Park\, Slovenska Bistrica
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,228 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Toulouse · UWCL
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20011102-toulouse-lehenda-cheksil-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20011102
+DTEND;VALUE=DATE:20011103
+SUMMARY:TOULOUSE | UWCL | Antrasis kvalifikacinis etapas | 🏟️ | Lehend
+ a-Cheksil
+DESCRIPTION:Rungtynių pradžia: 13:00 (Europe/Madrid) · UEFA moterų Čem
+ pionų lyga\nStadionas: Dam Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20011102-toulouse-lehenda-cheksil@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20011102T120000Z
+DTEND:20011102T134500Z
+SUMMARY:Toulouse 1-0 Lehenda-Cheksil
+DESCRIPTION:UEFA moterų Čempionų lyga
+LOCATION:Dam Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20011104-toulouse-osijek-women-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20011104
+DTEND;VALUE=DATE:20011105
+SUMMARY:TOULOUSE | UWCL | Antrasis kvalifikacinis etapas | 🏟️ | Osijek
+DESCRIPTION:Rungtynių pradžia: 13:00 (Europe/Madrid) · UEFA moterų Čem
+ pionų lyga\nStadionas: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20011104-toulouse-osijek-women@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20011104T120000Z
+DTEND:20011104T134500Z
+SUMMARY:Toulouse 6-0 Osijek
+DESCRIPTION:UEFA moterų Čempionų lyga
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20011106-ayr-united-toulouse-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20011106
+DTEND;VALUE=DATE:20011107
+SUMMARY:TOULOUSE | UWCL | Antrasis kvalifikacinis etapas | ✈️ | Ayr Uni
+ ted
+DESCRIPTION:Rungtynių pradžia: 20:00 (Europe/Madrid) · UEFA moterų Čem
+ pionų lyga\nStadionas: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20011106-ayr-united-toulouse@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20011106T190000Z
+DTEND:20011106T204500Z
+SUMMARY:Ayr United 2-2 Toulouse
+DESCRIPTION:UEFA moterų Čempionų lyga
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20020316-arsenal-women-toulouse-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20020316
+DTEND;VALUE=DATE:20020317
+SUMMARY:TOULOUSE | UWCL | Ketvirtfinaliai | ✈️ | Arsenal 🇬🇧
+DESCRIPTION:UEFA moterų Čempionų lyga\nStadionas: Meadow Park\, Borehamw
+ ood
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20020316-arsenal-women-toulouse@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20020316
+DTEND;VALUE=DATE:20020317
+SUMMARY:Arsenal 1-1 Toulouse
+DESCRIPTION:UEFA moterų Čempionų lyga
+LOCATION:Meadow Park\, Borehamwood
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20020330-toulouse-arsenal-women-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20020330
+DTEND;VALUE=DATE:20020331
+SUMMARY:TOULOUSE | UWCL | Ketvirtfinaliai | 🏟️ | Arsenal 🇬🇧
+DESCRIPTION:UEFA moterų Čempionų lyga\nStadionas: Stade des Sept-Deniers
+ \, Toulouse
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20020330-toulouse-arsenal-women@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20020330
+DTEND;VALUE=DATE:20020331
+SUMMARY:Toulouse 2-1 Arsenal
+DESCRIPTION:UEFA moterų Čempionų lyga
+LOCATION:Stade des Sept-Deniers\, Toulouse
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20020414-toulouse-1-ffc-frankfurt-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20020414
+DTEND;VALUE=DATE:20020415
+SUMMARY:TOULOUSE | UWCL | Pusfinaliai | 🏟️ | 1. FFC Frankfurt
+DESCRIPTION:UEFA moterų Čempionų lyga\nStadionas: Stade des Sept-Deniers
+ \, Toulouse
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20020414-toulouse-1-ffc-frankfurt@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20020414
+DTEND;VALUE=DATE:20020415
+SUMMARY:Toulouse 1-2 1. FFC Frankfurt
+DESCRIPTION:UEFA moterų Čempionų lyga
+LOCATION:Stade des Sept-Deniers\, Toulouse
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20020428-1-ffc-frankfurt-toulouse-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20020428
+DTEND;VALUE=DATE:20020429
+SUMMARY:TOULOUSE | UWCL | Pusfinaliai | ✈️ | 1. FFC Frankfurt
+DESCRIPTION:UEFA moterų Čempionų lyga\nStadionas: Stadion am Brentanobad
+ \, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20020428-1-ffc-frankfurt-toulouse@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20020428
+DTEND;VALUE=DATE:20020429
+SUMMARY:1. FFC Frankfurt 0-0 Toulouse
+DESCRIPTION:UEFA moterų Čempionų lyga
+LOCATION:Stadion am Brentanobad\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20020925-toulouse-femina-budapest-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20020925
+DTEND;VALUE=DATE:20020926
+SUMMARY:TOULOUSE | UWCL | Antrasis kvalifikacinis etapas | 🏟️ | Femina
+  Budapest
+DESCRIPTION:UEFA moterų Čempionų lyga\nStadionas: Stadio Casal del Marmo
+ \, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20020925-toulouse-femina-budapest@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20020925
+DTEND;VALUE=DATE:20020926
+SUMMARY:Toulouse 1-0 Femina Budapest
+DESCRIPTION:UEFA moterų Čempionų lyga
+LOCATION:Stadio Casal del Marmo\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20020927-ss-lazio-toulouse-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20020927
+DTEND;VALUE=DATE:20020928
+SUMMARY:TOULOUSE | UWCL | Antrasis kvalifikacinis etapas | ✈️ | SS Lazi
+ o
+DESCRIPTION:UEFA moterų Čempionų lyga\nStadionas: Stadio Flaminio\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20020927-ss-lazio-toulouse@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20020927
+DTEND;VALUE=DATE:20020928
+SUMMARY:SS Lazio 1-1 Toulouse
+DESCRIPTION:UEFA moterų Čempionų lyga
+LOCATION:Stadio Flaminio\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20020929-toulouse-maccabi-haifa-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20020929
+DTEND;VALUE=DATE:20020930
+SUMMARY:TOULOUSE | UWCL | Antrasis kvalifikacinis etapas | 🏟️ | Maccab
+ i Haifa
+DESCRIPTION:UEFA moterų Čempionų lyga\nStadionas: Stadio Tre Fontane\, R
+ ome
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20020929-toulouse-maccabi-haifa@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20020929
+DTEND;VALUE=DATE:20020930
+SUMMARY:Toulouse 9-0 Maccabi Haifa
+DESCRIPTION:UEFA moterų Čempionų lyga
+LOCATION:Stadio Tre Fontane\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20021103-umea-toulouse-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20021103
+DTEND;VALUE=DATE:20021104
+SUMMARY:TOULOUSE | UWCL | Ketvirtfinaliai | ✈️ | Umeå
+DESCRIPTION:UEFA moterų Čempionų lyga\nStadionas: Gammliavallen\, Umeå
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20021103-umea-toulouse@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20021103
+DTEND;VALUE=DATE:20021104
+SUMMARY:Umeå 2-0 Toulouse
+DESCRIPTION:UEFA moterų Čempionų lyga
+LOCATION:Gammliavallen\, Umeå
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20021129-toulouse-umea-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20021129
+DTEND;VALUE=DATE:20021130
+SUMMARY:TOULOUSE | UWCL | Ketvirtfinaliai | 🏟️ | Umeå
+DESCRIPTION:UEFA moterų Čempionų lyga\nStadionas: Stadium Municipal\, To
+ ulouse
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20021129-toulouse-umea@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20021129
+DTEND;VALUE=DATE:20021130
+SUMMARY:Toulouse 0-0 Umeå
+DESCRIPTION:UEFA moterų Čempionų lyga
+LOCATION:Stadium Municipal\, Toulouse
+END:VEVENT
+END:VCALENDAR

@@ -8,7 +8,7 @@ X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:uwcl-20151008-chelsea-women-glasgow-city-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20151008
 DTEND;VALUE=DATE:20151009
 SUMMARY:CHELSEA | Ženska Liga šampiona | Šesnaestina finala | 🏟️ | 
@@ -18,7 +18,7 @@ DESCRIPTION:Početak: 20:30 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20151008-chelsea-women-glasgow-city@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20151008T183000Z
 DTEND:20151008T201500Z
 SUMMARY:Chelsea 1-0 Glasgow City
@@ -27,7 +27,7 @@ LOCATION:Wheatsheaf Park\, Staines-upon-Thames
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20151014-glasgow-city-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20151014
 DTEND;VALUE=DATE:20151015
 SUMMARY:CHELSEA | Ženska Liga šampiona | Šesnaestina finala | ✈️ | G
@@ -37,7 +37,7 @@ DESCRIPTION:Početak: 20:30 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20151014-glasgow-city-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20151014T183000Z
 DTEND:20151014T201500Z
 SUMMARY:Glasgow City 0-3 Chelsea
@@ -46,83 +46,83 @@ LOCATION:Excelsior Stadium\, Airdrie
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20151111-chelsea-women-vfl-wolfsburg-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20151111
 DTEND;VALUE=DATE:20151112
 SUMMARY:CHELSEA | Ženska Liga šampiona | Osmina finala | 🏟️ | VfL Wo
- lfsburg Women
+ lfsburg 🇩🇪
 DESCRIPTION:Početak: 20:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
  nStadion: Wheatsheaf Park\, Staines-upon-Thames
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20151111-chelsea-women-vfl-wolfsburg-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20151111T190000Z
 DTEND:20151111T204500Z
-SUMMARY:Chelsea 1-2 VfL Wolfsburg Women
+SUMMARY:Chelsea 1-2 VfL Wolfsburg
 DESCRIPTION:UEFA Ženska Liga šampiona
 LOCATION:Wheatsheaf Park\, Staines-upon-Thames
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20151118-vfl-wolfsburg-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20151118
 DTEND;VALUE=DATE:20151119
 SUMMARY:CHELSEA | Ženska Liga šampiona | Osmina finala | ✈️ | VfL Wol
- fsburg Women
+ fsburg 🇩🇪
 DESCRIPTION:Početak: 16:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
  nStadion: AOK Stadion\, Wolfsburg
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20151118-vfl-wolfsburg-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20151118T150000Z
 DTEND:20151118T164500Z
-SUMMARY:VfL Wolfsburg Women 2-0 Chelsea
+SUMMARY:VfL Wolfsburg 2-0 Chelsea
 DESCRIPTION:UEFA Ženska Liga šampiona
 LOCATION:AOK Stadion\, Wolfsburg
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20161005-chelsea-women-vfl-wolfsburg-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20161005
 DTEND;VALUE=DATE:20161006
 SUMMARY:CHELSEA | Ženska Liga šampiona | Šesnaestina finala | 🏟️ | 
- VfL Wolfsburg Women
+ VfL Wolfsburg 🇩🇪
 DESCRIPTION:Početak: 20:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
  nStadion: Stamford Bridge\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20161005-chelsea-women-vfl-wolfsburg-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20161005T180000Z
 DTEND:20161005T194500Z
-SUMMARY:Chelsea 0-3 VfL Wolfsburg Women
+SUMMARY:Chelsea 0-3 VfL Wolfsburg
 DESCRIPTION:UEFA Ženska Liga šampiona
 LOCATION:Stamford Bridge\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20161012-vfl-wolfsburg-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20161012
 DTEND;VALUE=DATE:20161013
 SUMMARY:CHELSEA | Ženska Liga šampiona | Šesnaestina finala | ✈️ | V
- fL Wolfsburg Women
+ fL Wolfsburg 🇩🇪
 DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
  nStadion: AOK Stadion\, Wolfsburg
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20161012-vfl-wolfsburg-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20161012T160000Z
 DTEND:20161012T174500Z
-SUMMARY:VfL Wolfsburg Women 1-1 Chelsea
+SUMMARY:VfL Wolfsburg 1-1 Chelsea
 DESCRIPTION:UEFA Ženska Liga šampiona
 LOCATION:AOK Stadion\, Wolfsburg
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20171004-chelsea-women-bayern-munchen-frauen-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20171004
 DTEND;VALUE=DATE:20171005
 SUMMARY:CHELSEA | Ženska Liga šampiona | Šesnaestina finala | 🏟️ | 
@@ -132,7 +132,7 @@ DESCRIPTION:Početak: 20:05 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20171004-chelsea-women-bayern-munchen-frauen@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20171004T180500Z
 DTEND:20171004T195000Z
 SUMMARY:Chelsea 1-0 Bayern München
@@ -141,7 +141,7 @@ LOCATION:Kingsmeadow\, Kingston upon Thames
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20171011-bayern-munchen-frauen-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20171011
 DTEND;VALUE=DATE:20171012
 SUMMARY:CHELSEA | Ženska Liga šampiona | Šesnaestina finala | ✈️ | B
@@ -151,7 +151,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20171011-bayern-munchen-frauen-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20171011T170000Z
 DTEND:20171011T184500Z
 SUMMARY:Bayern München 2-1 Chelsea
@@ -160,7 +160,7 @@ LOCATION:Grünwalder Stadion\, Munich
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20171108-chelsea-women-rosengard-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20171108
 DTEND;VALUE=DATE:20171109
 SUMMARY:CHELSEA | Ženska Liga šampiona | Osmina finala | 🏟️ | Roseng
@@ -170,7 +170,7 @@ DESCRIPTION:Početak: 20:05 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20171108-chelsea-women-rosengard@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20171108T190500Z
 DTEND:20171108T205000Z
 SUMMARY:Chelsea 3-0 Rosengård
@@ -179,7 +179,7 @@ LOCATION:Kingsmeadow\, Kingston upon Thames
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20171115-rosengard-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20171115
 DTEND;VALUE=DATE:20171116
 SUMMARY:CHELSEA | Ženska Liga šampiona | Osmina finala | ✈️ | Roseng
@@ -189,7 +189,7 @@ DESCRIPTION:Početak: 18:30 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20171115-rosengard-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20171115T173000Z
 DTEND:20171115T191500Z
 SUMMARY:Rosengård 0-1 Chelsea
@@ -198,7 +198,7 @@ LOCATION:Malmö IP\, Malmö
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20180321-montpellier-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20180321
 DTEND;VALUE=DATE:20180322
 SUMMARY:CHELSEA | Ženska Liga šampiona | Četvrtfinala | ✈️ | Montpel
@@ -208,7 +208,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20180321-montpellier-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20180321T194500Z
 DTEND:20180321T213000Z
 SUMMARY:Montpellier HSC 0-2 Chelsea
@@ -217,7 +217,7 @@ LOCATION:Stade de la Mosson\, Montpellier
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20180328-chelsea-women-montpellier-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20180328
 DTEND;VALUE=DATE:20180329
 SUMMARY:CHELSEA | Ženska Liga šampiona | Četvrtfinala | 🏟️ | Montpe
@@ -227,7 +227,7 @@ DESCRIPTION:Početak: 20:05 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20180328-chelsea-women-montpellier-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20180328T180500Z
 DTEND:20180328T195000Z
 SUMMARY:Chelsea 3-1 Montpellier HSC
@@ -236,45 +236,45 @@ LOCATION:Kingsmeadow\, Kingston upon Thames
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20180422-chelsea-women-vfl-wolfsburg-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20180422
 DTEND;VALUE=DATE:20180423
 SUMMARY:CHELSEA | Ženska Liga šampiona | Polufinala | 🏟️ | VfL Wolfs
- burg Women
+ burg 🇩🇪
 DESCRIPTION:Početak: 19:05 (Europe/Madrid) · UEFA Ženska Liga šampiona\
  nStadion: Kingsmeadow\, Kingston upon Thames
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20180422-chelsea-women-vfl-wolfsburg-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20180422T170500Z
 DTEND:20180422T185000Z
-SUMMARY:Chelsea 1-3 VfL Wolfsburg Women
+SUMMARY:Chelsea 1-3 VfL Wolfsburg
 DESCRIPTION:UEFA Ženska Liga šampiona
 LOCATION:Kingsmeadow\, Kingston upon Thames
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20180429-vfl-wolfsburg-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20180429
 DTEND;VALUE=DATE:20180430
 SUMMARY:CHELSEA | Ženska Liga šampiona | Polufinala | ✈️ | VfL Wolfsb
- urg Women
+ urg 🇩🇪
 DESCRIPTION:Početak: 17:30 (Europe/Madrid) · UEFA Ženska Liga šampiona\
  nStadion: AOK Stadion\, Wolfsburg
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20180429-vfl-wolfsburg-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20180429T153000Z
 DTEND:20180429T171500Z
-SUMMARY:VfL Wolfsburg Women 2-0 Chelsea
+SUMMARY:VfL Wolfsburg 2-0 Chelsea
 DESCRIPTION:UEFA Ženska Liga šampiona
 LOCATION:AOK Stadion\, Wolfsburg
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20180912-sfk-2000-sarajevo-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20180912
 DTEND;VALUE=DATE:20180913
 SUMMARY:CHELSEA | Ženska Liga šampiona | Šesnaestina finala | ✈️ | S
@@ -284,7 +284,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20180912-sfk-2000-sarajevo-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20180912T140000Z
 DTEND:20180912T154500Z
 SUMMARY:SFK 2000 Sarajevo 0-5 Chelsea
@@ -293,7 +293,7 @@ LOCATION:Asim Ferhatović Hase Stadium\, Sarajevo
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20180926-chelsea-women-sfk-2000-sarajevo-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20180926
 DTEND;VALUE=DATE:20180927
 SUMMARY:CHELSEA | Ženska Liga šampiona | Šesnaestina finala | 🏟️ | 
@@ -303,7 +303,7 @@ DESCRIPTION:Početak: 21:30 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20180926-chelsea-women-sfk-2000-sarajevo@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20180926T193000Z
 DTEND:20180926T211500Z
 SUMMARY:Chelsea 6-0 SFK 2000 Sarajevo
@@ -312,7 +312,7 @@ LOCATION:Kingsmeadow\, Kingston upon Thames
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20181017-chelsea-women-fiorentina-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20181017
 DTEND;VALUE=DATE:20181018
 SUMMARY:CHELSEA | Ženska Liga šampiona | Osmina finala | 🏟️ | Fioren
@@ -322,7 +322,7 @@ DESCRIPTION:Početak: 21:35 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20181017-chelsea-women-fiorentina-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20181017T193500Z
 DTEND:20181017T212000Z
 SUMMARY:Chelsea 1-0 Fiorentina
@@ -331,7 +331,7 @@ LOCATION:Kingsmeadow\, Kingston upon Thames
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20181031-fiorentina-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20181031
 DTEND;VALUE=DATE:20181101
 SUMMARY:CHELSEA | Ženska Liga šampiona | Osmina finala | ✈️ | Fiorent
@@ -341,7 +341,7 @@ DESCRIPTION:Početak: 19:30 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20181031-fiorentina-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20181031T183000Z
 DTEND:20181031T201500Z
 SUMMARY:Fiorentina 0-6 Chelsea
@@ -350,7 +350,7 @@ LOCATION:Stadio Artemio Franchi\, Florence
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20190321-chelsea-women-paris-saint-germain-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20190321
 DTEND;VALUE=DATE:20190322
 SUMMARY:CHELSEA | Ženska Liga šampiona | Četvrtfinala | 🏟️ | Paris 
@@ -360,7 +360,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20190321-chelsea-women-paris-saint-germain-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20190321T200500Z
 DTEND:20190321T215000Z
 SUMMARY:Chelsea 2-0 Paris Saint-Germain
@@ -369,7 +369,7 @@ LOCATION:Kingsmeadow\, Kingston upon Thames
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20190327-paris-saint-germain-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20190327
 DTEND;VALUE=DATE:20190328
 SUMMARY:CHELSEA | Ženska Liga šampiona | Četvrtfinala | ✈️ | Paris S
@@ -379,7 +379,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20190327-paris-saint-germain-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20190327T180000Z
 DTEND:20190327T194500Z
 SUMMARY:Paris Saint-Germain 2-1 Chelsea
@@ -388,7 +388,7 @@ LOCATION:Stade Jean-Bouin\, Paris
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20190421-olympique-lyon-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20190421
 DTEND;VALUE=DATE:20190422
 SUMMARY:CHELSEA | Ženska Liga šampiona | Polufinala | ✈️ | OL Lyonnes
@@ -397,7 +397,7 @@ DESCRIPTION:Početak: 17:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20190421-olympique-lyon-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20190421T150000Z
 DTEND:20190421T164500Z
 SUMMARY:OL Lyonnes 2-1 Chelsea
@@ -406,7 +406,7 @@ LOCATION:Parc Olympique Lyonnais\, Décines-Charpieu
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20190428-chelsea-women-olympique-lyon-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20190428
 DTEND;VALUE=DATE:20190429
 SUMMARY:CHELSEA | Ženska Liga šampiona | Polufinala | 🏟️ | OL Lyonne
@@ -416,7 +416,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20190428-chelsea-women-olympique-lyon-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20190428T140000Z
 DTEND:20190428T154500Z
 SUMMARY:Chelsea 1-1 OL Lyonnes
@@ -425,7 +425,7 @@ LOCATION:Kingsmeadow\, Kingston upon Thames
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20201209-benfica-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20201209
 DTEND;VALUE=DATE:20201210
 SUMMARY:CHELSEA | Ženska Liga šampiona | Šesnaestina finala | ✈️ | B
@@ -435,7 +435,7 @@ DESCRIPTION:Početak: 17:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20201209-benfica-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20201209T160000Z
 DTEND:20201209T174500Z
 SUMMARY:Benfica 0-5 Chelsea
@@ -444,7 +444,7 @@ LOCATION:Benfica Campus\, Seixal
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20201216-chelsea-women-benfica-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20201216
 DTEND;VALUE=DATE:20201217
 SUMMARY:CHELSEA | Ženska Liga šampiona | Šesnaestina finala | 🏟️ | 
@@ -454,7 +454,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20201216-chelsea-women-benfica-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20201216T200000Z
 DTEND:20201216T214500Z
 SUMMARY:Chelsea 3-0 Benfica
@@ -463,7 +463,7 @@ LOCATION:Kingsmeadow\, Kingston upon Thames
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20210303-chelsea-women-atletico-de-madrid-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20210303
 DTEND;VALUE=DATE:20210304
 SUMMARY:CHELSEA | Ženska Liga šampiona | Osmina finala | 🏟️ | Atlét
@@ -473,7 +473,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20210303-chelsea-women-atletico-de-madrid-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20210303T200000Z
 DTEND:20210303T214500Z
 SUMMARY:Chelsea 2-0 Atlético de Madrid
@@ -482,7 +482,7 @@ LOCATION:Kingsmeadow\, Kingston upon Thames
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20210310-atletico-de-madrid-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20210310
 DTEND;VALUE=DATE:20210311
 SUMMARY:CHELSEA | Ženska Liga šampiona | Osmina finala | ✈️ | Atléti
@@ -492,7 +492,7 @@ DESCRIPTION:Početak: 13:30 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20210310-atletico-de-madrid-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20210310T123000Z
 DTEND:20210310T141500Z
 SUMMARY:Atlético de Madrid 1-1 Chelsea
@@ -501,45 +501,45 @@ LOCATION:Stadio Brianteo\, Monza (Italy)
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20210324-chelsea-women-vfl-wolfsburg-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20210324
 DTEND;VALUE=DATE:20210325
 SUMMARY:CHELSEA | Ženska Liga šampiona | Četvrtfinala | 🏟️ | VfL Wo
- lfsburg Women
+ lfsburg 🇩🇪
 DESCRIPTION:Početak: 17:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
  nStadion: Szusza Ferenc Stadion\, Budapest (Hungary)
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20210324-chelsea-women-vfl-wolfsburg-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20210324T160000Z
 DTEND:20210324T174500Z
-SUMMARY:Chelsea 2-1 VfL Wolfsburg Women
+SUMMARY:Chelsea 2-1 VfL Wolfsburg
 DESCRIPTION:UEFA Ženska Liga šampiona
 LOCATION:Szusza Ferenc Stadion\, Budapest (Hungary)
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20210331-vfl-wolfsburg-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20210331
 DTEND;VALUE=DATE:20210401
 SUMMARY:CHELSEA | Ženska Liga šampiona | Četvrtfinala | ✈️ | VfL Wol
- fsburg Women
+ fsburg 🇩🇪
 DESCRIPTION:Početak: 14:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
  nStadion: Szusza Ferenc Stadion\, Budapest (Hungary)
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20210331-vfl-wolfsburg-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20210331T120000Z
 DTEND:20210331T134500Z
-SUMMARY:VfL Wolfsburg Women 0-3 Chelsea
+SUMMARY:VfL Wolfsburg 0-3 Chelsea
 DESCRIPTION:UEFA Ženska Liga šampiona
 LOCATION:Szusza Ferenc Stadion\, Budapest (Hungary)
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20210425-bayern-munchen-frauen-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20210425
 DTEND;VALUE=DATE:20210426
 SUMMARY:CHELSEA | Ženska Liga šampiona | Polufinala | ✈️ | Bayern Mü
@@ -549,7 +549,7 @@ DESCRIPTION:Početak: 17:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20210425-bayern-munchen-frauen-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20210425T150000Z
 DTEND:20210425T164500Z
 SUMMARY:Bayern München 2-1 Chelsea
@@ -558,7 +558,7 @@ LOCATION:FC Bayern Campus\, Munich
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20210502-chelsea-women-bayern-munchen-frauen-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20210502
 DTEND;VALUE=DATE:20210503
 SUMMARY:CHELSEA | Ženska Liga šampiona | Polufinala | 🏟️ | Bayern M
@@ -568,7 +568,7 @@ DESCRIPTION:Početak: 14:30 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20210502-chelsea-women-bayern-munchen-frauen@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20210502T123000Z
 DTEND:20210502T141500Z
 SUMMARY:Chelsea 4-1 Bayern München
@@ -577,7 +577,7 @@ LOCATION:Kingsmeadow\, Kingston upon Thames
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20210516-chelsea-women-fc-barcelona-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20210516
 DTEND;VALUE=DATE:20210517
 SUMMARY:CHELSEA | Ženska Liga šampiona | Finale | 🏟️ | FC Barcelona 
@@ -587,7 +587,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20210516-chelsea-women-fc-barcelona-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20210516T190000Z
 DTEND:20210516T204500Z
 SUMMARY:Chelsea 0-4 FC Barcelona
@@ -596,26 +596,26 @@ LOCATION:Gamla Ullevi\, Gothenburg
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20211006-chelsea-women-vfl-wolfsburg-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20211006
 DTEND;VALUE=DATE:20211007
-SUMMARY:CHELSEA | Ženska Liga šampiona | K1 | 🏟️ | VfL Wolfsburg Wom
- en
+SUMMARY:CHELSEA | Ženska Liga šampiona | K1 | 🏟️ | VfL Wolfsburg 
+ 🇩🇪
 DESCRIPTION:Početak: 22:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
  nStadion: Kingsmeadow\, Kingston upon Thames
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20211006-chelsea-women-vfl-wolfsburg-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20211006T200000Z
 DTEND:20211006T214500Z
-SUMMARY:Chelsea 3-3 VfL Wolfsburg Women
+SUMMARY:Chelsea 3-3 VfL Wolfsburg
 DESCRIPTION:UEFA Ženska Liga šampiona
 LOCATION:Kingsmeadow\, Kingston upon Thames
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20211013-juventus-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20211013
 DTEND;VALUE=DATE:20211014
 SUMMARY:CHELSEA | Ženska Liga šampiona | K2 | ✈️ | Juventus 🇮🇹
@@ -624,7 +624,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20211013-juventus-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20211013T190000Z
 DTEND:20211013T204500Z
 SUMMARY:Juventus 1-2 Chelsea
@@ -633,7 +633,7 @@ LOCATION:Juventus Stadium\, Turin
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20211109-servette-chenois-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20211109
 DTEND;VALUE=DATE:20211110
 SUMMARY:CHELSEA | Ženska Liga šampiona | K3 | ✈️ | Servette Chênois
@@ -642,7 +642,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20211109-servette-chenois-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20211109T174500Z
 DTEND:20211109T193000Z
 SUMMARY:Servette Chênois 0-7 Chelsea
@@ -651,7 +651,7 @@ LOCATION:Stade de Genève\, Geneva
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20211118-chelsea-women-servette-chenois-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20211118
 DTEND;VALUE=DATE:20211119
 SUMMARY:CHELSEA | Ženska Liga šampiona | K4 | 🏟️ | Servette Chênois
@@ -660,7 +660,7 @@ DESCRIPTION:Početak: 22:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20211118-chelsea-women-servette-chenois-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20211118T210000Z
 DTEND:20211118T224500Z
 SUMMARY:Chelsea 1-0 Servette Chênois
@@ -669,7 +669,7 @@ LOCATION:Kingsmeadow\, Kingston upon Thames
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20211208-chelsea-women-juventus-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20211208
 DTEND;VALUE=DATE:20211209
 SUMMARY:CHELSEA | Ženska Liga šampiona | K5 | 🏟️ | Juventus 🇮🇹
@@ -678,7 +678,7 @@ DESCRIPTION:Početak: 22:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20211208-chelsea-women-juventus-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20211208T210000Z
 DTEND:20211208T224500Z
 SUMMARY:Chelsea 0-0 Juventus
@@ -687,26 +687,26 @@ LOCATION:Kingsmeadow\, Kingston upon Thames
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20211216-vfl-wolfsburg-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20211216
 DTEND;VALUE=DATE:20211217
-SUMMARY:CHELSEA | Ženska Liga šampiona | K6 | ✈️ | VfL Wolfsburg Wome
- n
+SUMMARY:CHELSEA | Ženska Liga šampiona | K6 | ✈️ | VfL Wolfsburg 🇩
+ 🇪
 DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
  nStadion: AOK Stadion\, Wolfsburg
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20211216-vfl-wolfsburg-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20211216T200000Z
 DTEND:20211216T214500Z
-SUMMARY:VfL Wolfsburg Women 4-0 Chelsea
+SUMMARY:VfL Wolfsburg 4-0 Chelsea
 DESCRIPTION:UEFA Ženska Liga šampiona
 LOCATION:AOK Stadion\, Wolfsburg
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20221020-paris-saint-germain-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20221020
 DTEND;VALUE=DATE:20221021
 SUMMARY:CHELSEA | Ženska Liga šampiona | K1 | ✈️ | Paris Saint-Germai
@@ -716,7 +716,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20221020-paris-saint-germain-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20221020T190000Z
 DTEND:20221020T204500Z
 SUMMARY:Paris Saint-Germain 0-1 Chelsea
@@ -725,7 +725,7 @@ LOCATION:Stade Jean-Bouin\, Paris
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20221026-chelsea-women-vllaznia-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20221026
 DTEND;VALUE=DATE:20221027
 SUMMARY:CHELSEA | Ženska Liga šampiona | K2 | 🏟️ | Vllaznia
@@ -734,7 +734,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20221026-chelsea-women-vllaznia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20221026T190000Z
 DTEND:20221026T204500Z
 SUMMARY:Chelsea 8-0 Vllaznia
@@ -743,7 +743,7 @@ LOCATION:Kingsmeadow\, Norbiton
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20221123-chelsea-women-real-madrid-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20221123
 DTEND;VALUE=DATE:20221124
 SUMMARY:CHELSEA | Ženska Liga šampiona | K3 | 🏟️ | Real Madrid 🇪
@@ -753,7 +753,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20221123-chelsea-women-real-madrid-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20221123T200000Z
 DTEND:20221123T214500Z
 SUMMARY:Chelsea 2-0 Real Madrid
@@ -762,7 +762,7 @@ LOCATION:Kingsmeadow\, Norbiton
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20221208-real-madrid-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20221208
 DTEND;VALUE=DATE:20221209
 SUMMARY:CHELSEA | Ženska Liga šampiona | K4 | ✈️ | Real Madrid 🇪
@@ -772,7 +772,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20221208-real-madrid-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20221208T200000Z
 DTEND:20221208T214500Z
 SUMMARY:Real Madrid 1-1 Chelsea
@@ -781,7 +781,7 @@ LOCATION:Alfredo Di Stéfano\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20221216-vllaznia-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20221216
 DTEND;VALUE=DATE:20221217
 SUMMARY:CHELSEA | Ženska Liga šampiona | K5 | ✈️ | Vllaznia
@@ -790,7 +790,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20221216-vllaznia-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20221216T174500Z
 DTEND:20221216T193000Z
 SUMMARY:Vllaznia 0-4 Chelsea
@@ -799,7 +799,7 @@ LOCATION:Loro Boriçi Stadium\, Shkodër
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20221222-chelsea-women-paris-saint-germain-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20221222
 DTEND;VALUE=DATE:20221223
 SUMMARY:CHELSEA | Ženska Liga šampiona | K6 | 🏟️ | Paris Saint-Germa
@@ -809,7 +809,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20221222-chelsea-women-paris-saint-germain-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20221222T200000Z
 DTEND:20221222T214500Z
 SUMMARY:Chelsea 3-0 Paris Saint-Germain
@@ -818,7 +818,7 @@ LOCATION:Stamford Bridge\, Fulham
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20230322-olympique-lyon-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20230322
 DTEND;VALUE=DATE:20230323
 SUMMARY:CHELSEA | Ženska Liga šampiona | Četvrtfinala | ✈️ | OL Lyon
@@ -828,7 +828,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20230322-olympique-lyon-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20230322T174500Z
 DTEND:20230322T193000Z
 SUMMARY:OL Lyonnes 0-1 Chelsea
@@ -837,7 +837,7 @@ LOCATION:Parc Olympique Lyonnais\, Décines-Charpieu
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20230330-chelsea-women-olympique-lyon-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20230330
 DTEND;VALUE=DATE:20230331
 SUMMARY:CHELSEA | Ženska Liga šampiona | Četvrtfinala | 🏟️ | OL Lyo
@@ -847,7 +847,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20230330-chelsea-women-olympique-lyon-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20230330T190000Z
 DTEND:20230330T204500Z
 SUMMARY:Chelsea 1-2 OL Lyonnes
@@ -856,7 +856,7 @@ LOCATION:Stamford Bridge\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20230422-chelsea-women-fc-barcelona-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20230422
 DTEND;VALUE=DATE:20230423
 SUMMARY:CHELSEA | Ženska Liga šampiona | Polufinala | 🏟️ | FC Barcel
@@ -866,7 +866,7 @@ DESCRIPTION:Početak: 13:30 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20230422-chelsea-women-fc-barcelona-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20230422T113000Z
 DTEND:20230422T131500Z
 SUMMARY:Chelsea 0-1 FC Barcelona
@@ -875,7 +875,7 @@ LOCATION:Stamford Bridge\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20230427-fc-barcelona-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20230427
 DTEND;VALUE=DATE:20230428
 SUMMARY:CHELSEA | Ženska Liga šampiona | Polufinala | ✈️ | FC Barcelo
@@ -885,7 +885,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20230427-fc-barcelona-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20230427T164500Z
 DTEND:20230427T183000Z
 SUMMARY:FC Barcelona 1-1 Chelsea
@@ -894,7 +894,7 @@ LOCATION:Camp Nou\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20231115-real-madrid-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20231115
 DTEND;VALUE=DATE:20231116
 SUMMARY:CHELSEA | Ženska Liga šampiona | K1 | ✈️ | Real Madrid 🇪
@@ -904,7 +904,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20231115-real-madrid-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20231115T200000Z
 DTEND:20231115T214500Z
 SUMMARY:Real Madrid 2-2 Chelsea
@@ -913,7 +913,7 @@ LOCATION:Alfredo Di Stéfano\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20231123-chelsea-women-paris-fc-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20231123
 DTEND;VALUE=DATE:20231124
 SUMMARY:CHELSEA | Ženska Liga šampiona | K2 | 🏟️ | Paris FC
@@ -922,7 +922,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20231123-chelsea-women-paris-fc-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20231123T200000Z
 DTEND:20231123T214500Z
 SUMMARY:Chelsea 4-1 Paris FC
@@ -931,7 +931,7 @@ LOCATION:Stamford Bridge\, Fulham
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20231214-chelsea-women-hacken-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20231214
 DTEND;VALUE=DATE:20231215
 SUMMARY:CHELSEA | Ženska Liga šampiona | K3 | 🏟️ | BK Häcken
@@ -940,7 +940,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20231214-chelsea-women-hacken-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20231214T200000Z
 DTEND:20231214T214500Z
 SUMMARY:Chelsea 0-0 BK Häcken
@@ -949,7 +949,7 @@ LOCATION:Stamford Bridge\, Fulham
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20231220-hacken-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20231220
 DTEND;VALUE=DATE:20231221
 SUMMARY:CHELSEA | Ženska Liga šampiona | K4 | ✈️ | BK Häcken
@@ -958,7 +958,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20231220-hacken-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20231220T200000Z
 DTEND:20231220T214500Z
 SUMMARY:BK Häcken 1-3 Chelsea
@@ -967,7 +967,7 @@ LOCATION:Bravida Arena\, Gothenburg
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20240124-chelsea-women-real-madrid-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20240124
 DTEND;VALUE=DATE:20240125
 SUMMARY:CHELSEA | Ženska Liga šampiona | K5 | 🏟️ | Real Madrid 🇪
@@ -977,7 +977,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20240124-chelsea-women-real-madrid-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20240124T200000Z
 DTEND:20240124T214500Z
 SUMMARY:Chelsea 2-1 Real Madrid
@@ -986,7 +986,7 @@ LOCATION:Stamford Bridge\, Fulham
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20240130-paris-fc-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20240130
 DTEND;VALUE=DATE:20240131
 SUMMARY:CHELSEA | Ženska Liga šampiona | K6 | ✈️ | Paris FC
@@ -995,7 +995,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20240130-paris-fc-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20240130T174500Z
 DTEND:20240130T193000Z
 SUMMARY:Paris FC 0-4 Chelsea
@@ -1004,7 +1004,7 @@ LOCATION:Stade Sébastien Charléty\, Paris
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20240319-ajax-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20240319
 DTEND;VALUE=DATE:20240320
 SUMMARY:CHELSEA | Ženska Liga šampiona | Četvrtfinala | ✈️ | Ajax 
@@ -1014,7 +1014,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20240319-ajax-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20240319T174500Z
 DTEND:20240319T193000Z
 SUMMARY:Ajax 0-3 Chelsea
@@ -1023,7 +1023,7 @@ LOCATION:Johan Cruyff Arena\, Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20240327-chelsea-women-ajax-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20240327
 DTEND;VALUE=DATE:20240328
 SUMMARY:CHELSEA | Ženska Liga šampiona | Četvrtfinala | 🏟️ | Ajax 
@@ -1033,7 +1033,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20240327-chelsea-women-ajax-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20240327T200000Z
 DTEND:20240327T214500Z
 SUMMARY:Chelsea 1-1 Ajax
@@ -1042,7 +1042,7 @@ LOCATION:Stamford Bridge\, Fulham
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20240420-fc-barcelona-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20240420
 DTEND;VALUE=DATE:20240421
 SUMMARY:CHELSEA | Ženska Liga šampiona | Polufinala | ✈️ | FC Barcelo
@@ -1052,7 +1052,7 @@ DESCRIPTION:Početak: 13:30 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20240420-fc-barcelona-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20240420T113000Z
 DTEND:20240420T131500Z
 SUMMARY:FC Barcelona 0-1 Chelsea
@@ -1061,7 +1061,7 @@ LOCATION:Estadi Olímpic Lluís Companys\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20240427-chelsea-women-fc-barcelona-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20240427
 DTEND;VALUE=DATE:20240428
 SUMMARY:CHELSEA | Ženska Liga šampiona | Polufinala | 🏟️ | FC Barcel
@@ -1071,7 +1071,7 @@ DESCRIPTION:Početak: 18:30 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20240427-chelsea-women-fc-barcelona-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20240427T163000Z
 DTEND:20240427T181500Z
 SUMMARY:Chelsea 0-2 FC Barcelona
@@ -1080,7 +1080,7 @@ LOCATION:Stamford Bridge\, Fulham
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20241008-chelsea-women-real-madrid-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20241008
 DTEND;VALUE=DATE:20241009
 SUMMARY:CHELSEA | Ženska Liga šampiona | K1 | 🏟️ | Real Madrid 🇪
@@ -1090,7 +1090,7 @@ DESCRIPTION:Početak: 22:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20241008-chelsea-women-real-madrid-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20241008T200000Z
 DTEND:20241008T214500Z
 SUMMARY:Chelsea 3-2 Real Madrid
@@ -1099,7 +1099,7 @@ LOCATION:Stamford Bridge\, Fulham
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20241017-fc-twente-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20241017
 DTEND;VALUE=DATE:20241018
 SUMMARY:CHELSEA | Ženska Liga šampiona | K2 | ✈️ | FC Twente 🇳🇱
@@ -1108,7 +1108,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20241017-fc-twente-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20241017T190000Z
 DTEND:20241017T204500Z
 SUMMARY:FC Twente 1-3 Chelsea
@@ -1117,7 +1117,7 @@ LOCATION:De Grolsch Veste\, Enschede
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20241113-celtic-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20241113
 DTEND;VALUE=DATE:20241114
 SUMMARY:CHELSEA | Ženska Liga šampiona | K3 | ✈️ | Celtic 🇬🇧
@@ -1126,7 +1126,7 @@ DESCRIPTION:Početak: 22:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20241113-celtic-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20241113T210000Z
 DTEND:20241113T224500Z
 SUMMARY:Celtic 1-2 Chelsea
@@ -1135,7 +1135,7 @@ LOCATION:Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20241120-chelsea-women-celtic-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20241120
 DTEND;VALUE=DATE:20241121
 SUMMARY:CHELSEA | Ženska Liga šampiona | K4 | 🏟️ | Celtic 🇬🇧
@@ -1144,7 +1144,7 @@ DESCRIPTION:Početak: 22:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20241120-chelsea-women-celtic-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20241120T210000Z
 DTEND:20241120T224500Z
 SUMMARY:Chelsea 3-0 Celtic
@@ -1153,7 +1153,7 @@ LOCATION:Stamford Bridge\, Fulham
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20241211-chelsea-women-fc-twente-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20241211
 DTEND;VALUE=DATE:20241212
 SUMMARY:CHELSEA | Ženska Liga šampiona | K5 | 🏟️ | FC Twente 🇳
@@ -1163,7 +1163,7 @@ DESCRIPTION:Početak: 22:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20241211-chelsea-women-fc-twente-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20241211T210000Z
 DTEND:20241211T224500Z
 SUMMARY:Chelsea 6-1 FC Twente
@@ -1172,7 +1172,7 @@ LOCATION:Stamford Bridge\, Fulham
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20241217-real-madrid-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20241217
 DTEND;VALUE=DATE:20241218
 SUMMARY:CHELSEA | Ženska Liga šampiona | K6 | ✈️ | Real Madrid 🇪
@@ -1182,7 +1182,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20241217-real-madrid-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20241217T174500Z
 DTEND:20241217T193000Z
 SUMMARY:Real Madrid 1-2 Chelsea
@@ -1191,7 +1191,7 @@ LOCATION:Estadio Alfredo Di Stéfano\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20250319-manchester-city-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20250319
 DTEND;VALUE=DATE:20250320
 SUMMARY:CHELSEA | Ženska Liga šampiona | Četvrtfinala | ✈️ | Manches
@@ -1201,7 +1201,7 @@ DESCRIPTION:Početak: 22:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20250319-manchester-city-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20250319T210000Z
 DTEND:20250319T224500Z
 SUMMARY:Manchester City 2-0 Chelsea
@@ -1210,7 +1210,7 @@ LOCATION:Academy Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20250327-chelsea-women-manchester-city-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20250327
 DTEND;VALUE=DATE:20250328
 SUMMARY:CHELSEA | Ženska Liga šampiona | Četvrtfinala | 🏟️ | Manche
@@ -1220,7 +1220,7 @@ DESCRIPTION:Početak: 22:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20250327-chelsea-women-manchester-city-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20250327T210000Z
 DTEND:20250327T224500Z
 SUMMARY:Chelsea 3-0 Manchester City
@@ -1229,7 +1229,7 @@ LOCATION:Stamford Bridge\, Fulham
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20250420-fc-barcelona-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20250420
 DTEND;VALUE=DATE:20250421
 SUMMARY:CHELSEA | Ženska Liga šampiona | Polufinala | ✈️ | FC Barcelo
@@ -1239,7 +1239,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20250420-fc-barcelona-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20250420T160000Z
 DTEND:20250420T174500Z
 SUMMARY:FC Barcelona 4-1 Chelsea
@@ -1248,7 +1248,7 @@ LOCATION:Johan Cruyff Stadium\, Sant Joan Despí
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20250427-chelsea-women-fc-barcelona-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20250427
 DTEND;VALUE=DATE:20250428
 SUMMARY:CHELSEA | Ženska Liga šampiona | Polufinala | 🏟️ | FC Barcel
@@ -1258,7 +1258,7 @@ DESCRIPTION:Početak: 16:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20250427-chelsea-women-fc-barcelona-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20250427T140000Z
 DTEND:20250427T154500Z
 SUMMARY:Chelsea 1-4 FC Barcelona
@@ -1267,7 +1267,7 @@ LOCATION:Stamford Bridge\, Fulham
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20251008-fc-twente-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20251008
 DTEND;VALUE=DATE:20251009
 SUMMARY:CHELSEA | Ženska Liga šampiona | K1 | ✈️ | FC Twente 🇳🇱
@@ -1276,7 +1276,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20251008-fc-twente-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20251008T164500Z
 DTEND:20251008T183000Z
 SUMMARY:FC Twente 1-1 Chelsea
@@ -1285,7 +1285,7 @@ LOCATION:De Grolsch Veste\, Enschede
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20251015-chelsea-women-paris-fc-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20251015
 DTEND;VALUE=DATE:20251016
 SUMMARY:CHELSEA | Ženska Liga šampiona | K2 | 🏟️ | Paris FC
@@ -1294,7 +1294,7 @@ DESCRIPTION:Početak: 22:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20251015-chelsea-women-paris-fc-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20251015T200000Z
 DTEND:20251015T214500Z
 SUMMARY:Chelsea 4-0 Paris FC
@@ -1303,7 +1303,7 @@ LOCATION:Stamford Bridge\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20251111-st-polten-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20251111
 DTEND;VALUE=DATE:20251112
 SUMMARY:CHELSEA | Ženska Liga šampiona | K3 | ✈️ | SKN St. Pölten
@@ -1312,7 +1312,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20251111-st-polten-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20251111T200000Z
 DTEND:20251111T214500Z
 SUMMARY:SKN St. Pölten 0-6 Chelsea
@@ -1321,7 +1321,7 @@ LOCATION:NV Arena\, Sankt Pölten
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20251120-chelsea-women-fc-barcelona-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20251120
 DTEND;VALUE=DATE:20251121
 SUMMARY:CHELSEA | Ženska Liga šampiona | K4 | 🏟️ | FC Barcelona 🇪
@@ -1331,7 +1331,7 @@ DESCRIPTION:Početak: 22:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20251120-chelsea-women-fc-barcelona-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20251120T210000Z
 DTEND:20251120T224500Z
 SUMMARY:Chelsea 1-1 FC Barcelona
@@ -1340,7 +1340,7 @@ LOCATION:Stamford Bridge\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20251210-chelsea-women-roma-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20251210
 DTEND;VALUE=DATE:20251211
 SUMMARY:CHELSEA | Ženska Liga šampiona | K5 | 🏟️ | AS Roma 🇮🇹
@@ -1349,7 +1349,7 @@ DESCRIPTION:Početak: 22:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20251210-chelsea-women-roma-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20251210T210000Z
 DTEND:20251210T224500Z
 SUMMARY:Chelsea 6-0 AS Roma
@@ -1358,26 +1358,26 @@ LOCATION:Stamford Bridge\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20251217-vfl-wolfsburg-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20251217
 DTEND;VALUE=DATE:20251218
-SUMMARY:CHELSEA | Ženska Liga šampiona | K6 | ✈️ | VfL Wolfsburg Wome
- n
+SUMMARY:CHELSEA | Ženska Liga šampiona | K6 | ✈️ | VfL Wolfsburg 🇩
+ 🇪
 DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
  nStadion: AOK Stadion\, Wolfsburg
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20251217-vfl-wolfsburg-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20251217T200000Z
 DTEND:20251217T214500Z
-SUMMARY:VfL Wolfsburg Women 1-2 Chelsea
+SUMMARY:VfL Wolfsburg 1-2 Chelsea
 DESCRIPTION:UEFA Ženska Liga šampiona
 LOCATION:AOK Stadion\, Wolfsburg
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20260324-arsenal-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20260324
 DTEND;VALUE=DATE:20260325
 SUMMARY:CHELSEA | Ženska Liga šampiona | Četvrtfinala | ✈️ | Arsenal
@@ -1387,7 +1387,7 @@ DESCRIPTION:Početak: 22:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20260324-arsenal-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20260324T210000Z
 DTEND:20260324T224500Z
 SUMMARY:Arsenal 3-1 Chelsea
@@ -1396,7 +1396,7 @@ LOCATION:Emirates Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20260401-chelsea-women-arsenal-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
 SUMMARY:CHELSEA | Ženska Liga šampiona | Četvrtfinala | 🏟️ | Arsena
@@ -1406,7 +1406,7 @@ DESCRIPTION:Početak: 22:00 (Europe/Madrid) · UEFA Ženska Liga šampiona\
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20260401-chelsea-women-arsenal-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20260401T200000Z
 DTEND:20260401T214500Z
 SUMMARY:Chelsea 1-0 Arsenal
@@ -1415,7 +1415,7 @@ LOCATION:Stamford Bridge\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20260923-chelsea-women-austria-wien-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20260924
 SUMMARY:CHELSEA | Ženska Liga šampiona | K1 | 🏟️ | Austria Wien
@@ -1423,7 +1423,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Ženska Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20260923-chelsea-women-austria-wien-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20260923T190000Z
 DTEND:20260923T204500Z
 SUMMARY:Chelsea 1-0 Austria Wien
@@ -1431,7 +1431,7 @@ DESCRIPTION:UEFA Ženska Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20260930-olympique-lyon-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:CHELSEA | Ženska Liga šampiona | K2 | ✈️ | OL Lyonnes
@@ -1439,7 +1439,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Ženska Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20260930-olympique-lyon-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20260930T190000Z
 DTEND:20260930T204500Z
 SUMMARY:OL Lyonnes 0-0 Chelsea
@@ -1447,7 +1447,7 @@ DESCRIPTION:UEFA Ženska Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20261028-chelsea-women-roma-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:CHELSEA | Ženska Liga šampiona | K3 | 🏟️ | AS Roma 🇮🇹
@@ -1455,7 +1455,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Ženska Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20261028-chelsea-women-roma-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20261028T174500Z
 DTEND:20261028T193000Z
 SUMMARY:Chelsea 2-0 AS Roma
@@ -1463,7 +1463,7 @@ DESCRIPTION:UEFA Ženska Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20261110-hacken-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:CHELSEA | Ženska Liga šampiona | K4 | ✈️ | BK Häcken
@@ -1471,7 +1471,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Ženska Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20261110-hacken-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20261110T174500Z
 DTEND:20261110T193000Z
 SUMMARY:BK Häcken 0-0 Chelsea
@@ -1479,7 +1479,7 @@ DESCRIPTION:UEFA Ženska Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20261118-chelsea-women-paris-saint-germain-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:CHELSEA | Ženska Liga šampiona | K5 | 🏟️ | Paris Saint-Germa
@@ -1488,26 +1488,10 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Ženska Liga šampiona
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20261118-chelsea-women-paris-saint-germain-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T060645Z
 DTSTART:20261118T200000Z
 DTEND:20261118T214500Z
 SUMMARY:Chelsea 1-0 Paris Saint-Germain
-DESCRIPTION:UEFA Ženska Liga šampiona
-END:VEVENT
-BEGIN:VEVENT
-UID:uwcl-20261216-oh-leuven-women-chelsea-women-dia@sportcal
-DTSTAMP:20261216T183529Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:CHELSEA | Ženska Liga šampiona | K6 | ✈️ | OH Leuven
-DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Ženska Liga šampiona
-END:VEVENT
-BEGIN:VEVENT
-UID:uwcl-20261216-oh-leuven-women-chelsea-women@sportcal
-DTSTAMP:20261216T183529Z
-DTSTART:20261216T200000Z
-DTEND:20261216T214500Z
-SUMMARY:OH Leuven - Chelsea
 DESCRIPTION:UEFA Ženska Liga šampiona
 END:VEVENT
 END:VCALENDAR

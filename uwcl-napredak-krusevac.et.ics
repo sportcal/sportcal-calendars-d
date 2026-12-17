@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Napredak Kruševac · UWCL
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20070809-rossiyanka-napredak-krusevac-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070809
+DTEND;VALUE=DATE:20070810
+SUMMARY:NAPREDAK | UWCL | Esimene kvalifikatsiooniring | ✈️ | Rossiyank
+ a
+DESCRIPTION:UEFA naiste Meistrite liiga\nStaadion: Stadion Rossiyanka\, Kra
+ snoarmeysk
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070809-rossiyanka-napredak-krusevac@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070809
+DTEND;VALUE=DATE:20070810
+SUMMARY:Rossiyanka 7-0 Napredak Kruševac
+DESCRIPTION:UEFA naiste Meistrite liiga
+LOCATION:Stadion Rossiyanka\, Krasnoarmeysk
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070811-zhytlobud-1-kharkiv-napredak-krusevac-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070811
+DTEND;VALUE=DATE:20070812
+SUMMARY:NAPREDAK | UWCL | Esimene kvalifikatsiooniring | ✈️ | Zhytlobud
+ -1 Kharkiv
+DESCRIPTION:UEFA naiste Meistrite liiga\nStaadion: Stadion Rossiyanka\, Kra
+ snoarmeysk
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070811-zhytlobud-1-kharkiv-napredak-krusevac@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070811
+DTEND;VALUE=DATE:20070812
+SUMMARY:Zhytlobud-1 Kharkiv 2-4 Napredak Kruševac
+DESCRIPTION:UEFA naiste Meistrite liiga
+LOCATION:Stadion Rossiyanka\, Krasnoarmeysk
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070814-dinamo-tbilisi-napredak-krusevac-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070814
+DTEND;VALUE=DATE:20070815
+SUMMARY:NAPREDAK | UWCL | Esimene kvalifikatsiooniring | ✈️ | Dinamo Tb
+ ilisi
+DESCRIPTION:UEFA naiste Meistrite liiga\nStaadion: Podmoskovie Stadium\, Sh
+ chyolkovo
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070814-dinamo-tbilisi-napredak-krusevac@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070814
+DTEND;VALUE=DATE:20070815
+SUMMARY:Dinamo Tbilisi 2-6 Napredak Kruševac
+DESCRIPTION:UEFA naiste Meistrite liiga
+LOCATION:Podmoskovie Stadium\, Shchyolkovo
+END:VEVENT
+END:VCALENDAR

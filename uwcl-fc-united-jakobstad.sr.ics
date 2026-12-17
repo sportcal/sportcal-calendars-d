@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC United Jakobstad · Ženska Liga šampiona
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20030821-malmo-fc-united-jakobstad-dia@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART;VALUE=DATE:20030821
+DTEND;VALUE=DATE:20030822
+SUMMARY:FC UNITED JAKOBSTAD | Ženska Liga šampiona | Drugo kvalifikaciono
+  kolo | ✈️ | Malmö
+DESCRIPTION:UEFA Ženska Liga šampiona\nStadion: Chernihiv Stadium\, Chern
+ ihiv
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030821-malmo-fc-united-jakobstad@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART;VALUE=DATE:20030821
+DTEND;VALUE=DATE:20030822
+SUMMARY:Malmö 3-0 FC United Jakobstad
+DESCRIPTION:UEFA Ženska Liga šampiona
+LOCATION:Chernihiv Stadium\, Chernihiv
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030823-fc-united-jakobstad-lehenda-cheksil-dia@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART;VALUE=DATE:20030823
+DTEND;VALUE=DATE:20030824
+SUMMARY:FC UNITED JAKOBSTAD | Ženska Liga šampiona | Drugo kvalifikaciono
+  kolo | 🏟️ | Lehenda-Cheksil
+DESCRIPTION:UEFA Ženska Liga šampiona\nStadion: Tekstylnyk stadium\, Cher
+ nihiv
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030823-fc-united-jakobstad-lehenda-cheksil@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART;VALUE=DATE:20030823
+DTEND;VALUE=DATE:20030824
+SUMMARY:FC United Jakobstad 0-2 Lehenda-Cheksil
+DESCRIPTION:UEFA Ženska Liga šampiona
+LOCATION:Tekstylnyk stadium\, Chernihiv
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030825-fc-united-jakobstad-maccabi-holon-dia@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART;VALUE=DATE:20030825
+DTEND;VALUE=DATE:20030826
+SUMMARY:FC UNITED JAKOBSTAD | Ženska Liga šampiona | Drugo kvalifikaciono
+  kolo | 🏟️ | Maccabi Holon
+DESCRIPTION:UEFA Ženska Liga šampiona\nStadion: Spartak Stadium\, Nizhyn
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030825-fc-united-jakobstad-maccabi-holon@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART;VALUE=DATE:20030825
+DTEND;VALUE=DATE:20030826
+SUMMARY:FC United Jakobstad 3-1 Maccabi Holon
+DESCRIPTION:UEFA Ženska Liga šampiona
+LOCATION:Spartak Stadium\, Nizhyn
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050809-fc-united-jakobstad-parnu-jk-dia@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART;VALUE=DATE:20050809
+DTEND;VALUE=DATE:20050810
+SUMMARY:FC UNITED JAKOBSTAD | Ženska Liga šampiona | Prvo kvalifikaciono 
+ kolo | 🏟️ | Pärnu JK
+DESCRIPTION:UEFA Ženska Liga šampiona\nStadion: Jakobstads Centralplan\, 
+ Jakobstad
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050809-fc-united-jakobstad-parnu-jk@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART;VALUE=DATE:20050809
+DTEND;VALUE=DATE:20050810
+SUMMARY:FC United Jakobstad 2-0 Pärnu JK
+DESCRIPTION:UEFA Ženska Liga šampiona
+LOCATION:Jakobstads Centralplan\, Jakobstad
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050811-valur-women-fc-united-jakobstad-dia@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART;VALUE=DATE:20050811
+DTEND;VALUE=DATE:20050812
+SUMMARY:FC UNITED JAKOBSTAD | Ženska Liga šampiona | Prvo kvalifikaciono 
+ kolo | ✈️ | Valur
+DESCRIPTION:UEFA Ženska Liga šampiona\nStadion: Jakobstads Centralplan\, 
+ Jakobstad
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050811-valur-women-fc-united-jakobstad@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART;VALUE=DATE:20050811
+DTEND;VALUE=DATE:20050812
+SUMMARY:Valur 2-1 FC United Jakobstad
+DESCRIPTION:UEFA Ženska Liga šampiona
+LOCATION:Jakobstads Centralplan\, Jakobstad
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050813-fc-united-jakobstad-r-a-dia@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART;VALUE=DATE:20050813
+DTEND;VALUE=DATE:20050814
+SUMMARY:FC UNITED JAKOBSTAD | Ženska Liga šampiona | Prvo kvalifikaciono 
+ kolo | 🏟️ | Røa
+DESCRIPTION:UEFA Ženska Liga šampiona\nStadion: Jakobstads Centralplan\, 
+ Jakobstad
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050813-fc-united-jakobstad-r-a@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART;VALUE=DATE:20050813
+DTEND;VALUE=DATE:20050814
+SUMMARY:FC United Jakobstad 2-3 Røa
+DESCRIPTION:UEFA Ženska Liga šampiona
+LOCATION:Jakobstads Centralplan\, Jakobstad
+END:VEVENT
+END:VCALENDAR

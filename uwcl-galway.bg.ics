@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Galway · Женска Шампионска лига
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20080904-sfk-2000-sarajevo-galway-dia@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART;VALUE=DATE:20080904
+DTEND;VALUE=DATE:20080905
+SUMMARY:GALWAY | Женска Шампионска лига | Първи к
+ валификационен кръг | ✈️ | SFK 2000 Sarajevo
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Женска Шампи
+ онска лига на УЕФА\nСтадион: Stadion Grbavica\, Sara
+ jevo
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20080904-sfk-2000-sarajevo-galway@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART:20080904T140000Z
+DTEND:20080904T154500Z
+SUMMARY:SFK 2000 Sarajevo 0-0 Galway
+DESCRIPTION:Женска Шампионска лига на УЕФА
+LOCATION:Stadion Grbavica\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20080906-universitet-vitebsk-galway-dia@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART;VALUE=DATE:20080906
+DTEND;VALUE=DATE:20080907
+SUMMARY:GALWAY | Женска Шампионска лига | Първи к
+ валификационен кръг | ✈️ | Universitet Vitebsk
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Женска Шампи
+ онска лига на УЕФА\nСтадион: Stadion Grbavica\, Sara
+ jevo
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20080906-universitet-vitebsk-galway@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART:20080906T140000Z
+DTEND:20080906T154500Z
+SUMMARY:Universitet Vitebsk 0-2 Galway
+DESCRIPTION:Женска Шампионска лига на УЕФА
+LOCATION:Stadion Grbavica\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20080909-galway-fc-zurich-women-dia@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART;VALUE=DATE:20080909
+DTEND;VALUE=DATE:20080910
+SUMMARY:GALWAY | Женска Шампионска лига | Първи к
+ валификационен кръг | 🏟️ | Zürich
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Женска Шампи
+ онска лига на УЕФА\nСтадион: City Stadium SRC Slavij
+ a\, Istočno Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20080909-galway-fc-zurich-women@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART:20080909T140000Z
+DTEND:20080909T154500Z
+SUMMARY:Galway 0-2 Zürich
+DESCRIPTION:Женска Шампионска лига на УЕФА
+LOCATION:City Stadium SRC Slavija\, Istočno Sarajevo
+END:VEVENT
+END:VCALENDAR

@@ -4,11 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Ekranas · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Lithuanian Cup.
-X-SPORTCAL-COMBINED:champions,lithuaniancup
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Lithuan
+ ian Cup.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,lithuaniancup
 BEGIN:VEVENT
 UID:champions-19930818-ekranas-floriana-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19930818
 DTEND;VALUE=DATE:19930819
 SUMMARY:EKRANAS | Meistrite liiga | Eelring | 🏟️ | Floriana
@@ -17,7 +18,7 @@ DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · UEFA Meistrite liiga\nSt
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930818-ekranas-floriana@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19930818T150000Z
 DTEND:19930818T164500Z
 SUMMARY:Ekranas 0-1 Floriana
@@ -26,7 +27,7 @@ LOCATION:Aukštaitijos stadionas\, Panevėžys
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930901-floriana-ekranas-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19930901
 DTEND;VALUE=DATE:19930902
 SUMMARY:EKRANAS | Meistrite liiga | Eelring | ✈️ | Floriana
@@ -35,7 +36,7 @@ DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · UEFA Meistrite liiga\nSt
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930901-floriana-ekranas@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19930901T150000Z
 DTEND:19930901T164500Z
 SUMMARY:Floriana 1-0 Ekranas
@@ -43,8 +44,46 @@ DESCRIPTION:UEFA Meistrite liiga
 LOCATION:National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19980813-ekranas-apollon-limassol-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19980813
+DTEND;VALUE=DATE:19980814
+SUMMARY:EKRANAS | Cup Winners' Cup | Kvalifikatsiooniring | 🏟️ | Apoll
+ on Limassol
+DESCRIPTION:Mängu algus: 17:00 (Europe/Madrid) · European Cup Winners' Cu
+ p\nStaadion: Aukštaitija\, Panevėžys
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19980813-ekranas-apollon-limassol@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19980813T150000Z
+DTEND:19980813T164500Z
+SUMMARY:Ekranas 1-2 Apollon Limassol
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Aukštaitija\, Panevėžys
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19980827-apollon-limassol-ekranas-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19980827
+DTEND;VALUE=DATE:19980828
+SUMMARY:EKRANAS | Cup Winners' Cup | Kvalifikatsiooniring | ✈️ | Apollo
+ n Limassol
+DESCRIPTION:Mängu algus: 20:00 (Europe/Madrid) · European Cup Winners' Cu
+ p\nStaadion: Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19980827-apollon-limassol-ekranas@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19980827T180000Z
+DTEND:19980827T194500Z
+SUMMARY:Apollon Limassol 3-3 Ekranas
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
 UID:lithuaniancup-20131002-siauliai-ekranas-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20131002
 DTEND;VALUE=DATE:20131003
 SUMMARY:EKRANAS | Leedu karikas | Neljas ring | ✈️ | Šiauliai 🇱🇹
@@ -52,7 +91,7 @@ DESCRIPTION:Leedu karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:lithuaniancup-20131002-siauliai-ekranas@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20131002
 DTEND;VALUE=DATE:20131003
 SUMMARY:Šiauliai 1-0 Ekranas
@@ -60,7 +99,7 @@ DESCRIPTION:Leedu karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:lithuaniancup-20230425-baltijos-futbolo-akademija-ekranas-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230425
 DTEND;VALUE=DATE:20230426
 SUMMARY:EKRANAS | Leedu karikas | Round I | ✈️ | Baltijos Futbolo Akade
@@ -69,7 +108,7 @@ DESCRIPTION:Leedu karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:lithuaniancup-20230425-baltijos-futbolo-akademija-ekranas@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230425
 DTEND;VALUE=DATE:20230426
 SUMMARY:Baltijos Futbolo Akademija 2-0 Ekranas
@@ -77,7 +116,7 @@ DESCRIPTION:Leedu karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:lithuaniancup-20240421-nadruvis-ekranas-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240421
 DTEND;VALUE=DATE:20240422
 SUMMARY:EKRANAS | Leedu karikas | Round I | ✈️ | Nadruvis 🇱🇹
@@ -85,7 +124,7 @@ DESCRIPTION:Leedu karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:lithuaniancup-20240421-nadruvis-ekranas@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240421
 DTEND;VALUE=DATE:20240422
 SUMMARY:Nadruvis 0-13 Ekranas
@@ -93,7 +132,7 @@ DESCRIPTION:Leedu karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:lithuaniancup-20240507-be1-nfa-ekranas-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240507
 DTEND;VALUE=DATE:20240508
 SUMMARY:EKRANAS | Leedu karikas | Kuueteistkümnendikfinaal | ✈️ | Be1 
@@ -102,7 +141,7 @@ DESCRIPTION:Leedu karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:lithuaniancup-20240507-be1-nfa-ekranas@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240507
 DTEND;VALUE=DATE:20240508
 SUMMARY:Be1 NFA 0-1 Ekranas
@@ -110,7 +149,7 @@ DESCRIPTION:Leedu karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:lithuaniancup-20240528-nevezis-ekranas-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240528
 DTEND;VALUE=DATE:20240529
 SUMMARY:EKRANAS | Leedu karikas | Kaheksandikfinaal | ✈️ | Nevėžis 
@@ -119,7 +158,7 @@ DESCRIPTION:Leedu karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:lithuaniancup-20240528-nevezis-ekranas@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240528
 DTEND;VALUE=DATE:20240529
 SUMMARY:Nevėžis 2-1 Ekranas

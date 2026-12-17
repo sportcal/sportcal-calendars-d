@@ -4,12 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Partizan Belgrade · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, Europa
-  League.
-X-SPORTCAL-COMBINED:champions,conference,europa
+X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, Cup Wi
+ nners' Cup\, Europa League.
+X-SPORTCAL-COMBINED:champions,conference,cupwinnerscup,europa
 BEGIN:VEVENT
 UID:champions-19550904-sporting-portugal-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19550904
 DTEND;VALUE=DATE:19550905
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Prvo kolo | ✈️ | Sporting Por
@@ -19,7 +19,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19550904-sporting-portugal-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19550904T170000Z
 DTEND:19550904T184500Z
 SUMMARY:Sporting Portugal 3-3 Partizan Belgrade
@@ -28,7 +28,7 @@ LOCATION:Estádio Nacional\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19551012-partizan-belgrade-sporting-portugal-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19551012
 DTEND;VALUE=DATE:19551013
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Prvo kolo | 🏟️ | Sporting Po
@@ -38,7 +38,7 @@ DESCRIPTION:Početak: 15:00 (Europe/Madrid) · UEFA Liga prvaka\nStadion: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19551012-partizan-belgrade-sporting-portugal@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19551012T140000Z
 DTEND:19551012T154500Z
 SUMMARY:Partizan Belgrade 5-2 Sporting Portugal
@@ -47,7 +47,7 @@ LOCATION:Stadion JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19551225-real-madrid-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19551225
 DTEND;VALUE=DATE:19551226
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Četvrtfinala | ✈️ | Real Mad
@@ -57,7 +57,7 @@ DESCRIPTION:Početak: 15:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19551225-real-madrid-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19551225T144500Z
 DTEND:19551225T163000Z
 SUMMARY:Real Madrid 4-0 Partizan Belgrade
@@ -66,7 +66,7 @@ LOCATION:Santiago Bernabéu\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19560129-partizan-belgrade-real-madrid-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19560129
 DTEND;VALUE=DATE:19560130
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Četvrtfinala | 🏟️ | Real Ma
@@ -76,7 +76,7 @@ DESCRIPTION:Početak: 15:00 (Europe/Madrid) · UEFA Liga prvaka\nStadion: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19560129-partizan-belgrade-real-madrid@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19560129T140000Z
 DTEND:19560129T154500Z
 SUMMARY:Partizan Belgrade 3-0 Real Madrid
@@ -85,7 +85,7 @@ LOCATION:Stadion JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19610913-sporting-portugal-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19610913
 DTEND;VALUE=DATE:19610914
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Preliminarno kolo | ✈️ | Spor
@@ -95,7 +95,7 @@ DESCRIPTION:Početak: 23:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19610913-sporting-portugal-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19610913T224500Z
 DTEND:19610914T003000Z
 SUMMARY:Sporting Portugal 1-1 Partizan Belgrade
@@ -104,7 +104,7 @@ LOCATION:Estádio José Alvalade\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19610920-partizan-belgrade-sporting-portugal-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19610920
 DTEND;VALUE=DATE:19610921
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Preliminarno kolo | 🏟️ | Spo
@@ -114,7 +114,7 @@ DESCRIPTION:Početak: 16:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19610920-partizan-belgrade-sporting-portugal@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19610920T154500Z
 DTEND:19610920T173000Z
 SUMMARY:Partizan Belgrade 2-0 Sporting Portugal
@@ -123,7 +123,7 @@ LOCATION:Stadion JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19611108-partizan-belgrade-juventus-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19611108
 DTEND;VALUE=DATE:19611109
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Prvo kolo | 🏟️ | Juventus 
@@ -133,7 +133,7 @@ DESCRIPTION:Početak: 14:15 (Europe/Madrid) · UEFA Liga prvaka\nStadion: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19611108-partizan-belgrade-juventus@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19611108T131500Z
 DTEND:19611108T150000Z
 SUMMARY:Partizan Belgrade 1-2 Juventus
@@ -142,7 +142,7 @@ LOCATION:Stadion JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19611115-juventus-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19611115
 DTEND;VALUE=DATE:19611116
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Prvo kolo | ✈️ | Juventus 
@@ -152,7 +152,7 @@ DESCRIPTION:Početak: 15:00 (Europe/Madrid) · UEFA Liga prvaka\nStadion: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19611115-juventus-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19611115T140000Z
 DTEND:19611115T154500Z
 SUMMARY:Juventus 5-0 Partizan Belgrade
@@ -161,7 +161,7 @@ LOCATION:Stadio Comunale\, Turin
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19620919-cska-sofia-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19620919
 DTEND;VALUE=DATE:19620920
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Preliminarno kolo | ✈️ | CSKA
@@ -171,7 +171,7 @@ DESCRIPTION:UEFA Liga prvaka\nStadion: Vasil Levski National Stadium\, Sofi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19620919-cska-sofia-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19620919
 DTEND;VALUE=DATE:19620920
 SUMMARY:CSKA Sofia 2-1 Partizan Belgrade
@@ -180,7 +180,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19621003-partizan-belgrade-cska-sofia-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19621003
 DTEND;VALUE=DATE:19621004
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Preliminarno kolo | 🏟️ | CSK
@@ -189,7 +189,7 @@ DESCRIPTION:UEFA Liga prvaka\nStadion: Stadion JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19621003-partizan-belgrade-cska-sofia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19621003
 DTEND;VALUE=DATE:19621004
 SUMMARY:Partizan Belgrade 1-4 CSKA Sofia
@@ -198,7 +198,7 @@ LOCATION:Stadion JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19630911-partizan-belgrade-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19630911
 DTEND;VALUE=DATE:19630912
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Preliminarno kolo | 🏟️ | Ano
@@ -207,7 +207,7 @@ DESCRIPTION:UEFA Liga prvaka\nStadion: Stadion JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19630911-partizan-belgrade-anorthosis-famagusta@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19630911
 DTEND;VALUE=DATE:19630912
 SUMMARY:Partizan Belgrade 3-0 Anorthosis Famagusta
@@ -216,7 +216,7 @@ LOCATION:Stadion JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19631001-anorthosis-famagusta-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19631001
 DTEND;VALUE=DATE:19631002
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Preliminarno kolo | ✈️ | Anor
@@ -225,7 +225,7 @@ DESCRIPTION:UEFA Liga prvaka\nStadion: GSE Stadium\, Famagusta
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19631001-anorthosis-famagusta-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19631001
 DTEND;VALUE=DATE:19631002
 SUMMARY:Anorthosis Famagusta 1-3 Partizan Belgrade
@@ -234,7 +234,7 @@ LOCATION:GSE Stadium\, Famagusta
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19631120-jeunesse-esch-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19631120
 DTEND;VALUE=DATE:19631121
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Prvo kolo | ✈️ | Jeunesse Esc
@@ -244,7 +244,7 @@ DESCRIPTION:UEFA Liga prvaka\nStadion: Stade de la Frontière\, Esch-sur-Al
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19631120-jeunesse-esch-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19631120
 DTEND;VALUE=DATE:19631121
 SUMMARY:Jeunesse Esch 2-1 Partizan Belgrade
@@ -253,7 +253,7 @@ LOCATION:Stade de la Frontière\, Esch-sur-Alzette
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19631127-partizan-belgrade-jeunesse-esch-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19631127
 DTEND;VALUE=DATE:19631128
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Prvo kolo | 🏟️ | Jeunesse Es
@@ -262,7 +262,7 @@ DESCRIPTION:UEFA Liga prvaka\nStadion: Stadion JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19631127-partizan-belgrade-jeunesse-esch@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19631127
 DTEND;VALUE=DATE:19631128
 SUMMARY:Partizan Belgrade 6-2 Jeunesse Esch
@@ -271,7 +271,7 @@ LOCATION:Stadion JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19640226-partizan-belgrade-inter-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19640226
 DTEND;VALUE=DATE:19640227
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Četvrtfinala | 🏟️ | Inter 
@@ -281,7 +281,7 @@ DESCRIPTION:Početak: 15:00 (Europe/Madrid) · UEFA Liga prvaka\nStadion: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19640226-partizan-belgrade-inter@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19640226T140000Z
 DTEND:19640226T154500Z
 SUMMARY:Partizan Belgrade 0-2 Inter
@@ -290,7 +290,7 @@ LOCATION:Stadion JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19640304-inter-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19640304
 DTEND;VALUE=DATE:19640305
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Četvrtfinala | ✈️ | Inter 
@@ -300,7 +300,7 @@ DESCRIPTION:Početak: 15:30 (Europe/Madrid) · UEFA Liga prvaka\nStadion: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19640304-inter-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19640304T143000Z
 DTEND:19640304T161500Z
 SUMMARY:Inter 2-1 Partizan Belgrade
@@ -309,7 +309,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19650922-partizan-belgrade-nantes-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19650922
 DTEND;VALUE=DATE:19650923
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Preliminarno kolo | 🏟️ | Nan
@@ -318,7 +318,7 @@ DESCRIPTION:UEFA Liga prvaka\nStadion: Stadion JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19650922-partizan-belgrade-nantes@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19650922
 DTEND;VALUE=DATE:19650923
 SUMMARY:Partizan Belgrade 2-0 Nantes
@@ -327,7 +327,7 @@ LOCATION:Stadion JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19651013-nantes-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19651013
 DTEND;VALUE=DATE:19651014
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Preliminarno kolo | ✈️ | Nant
@@ -336,7 +336,7 @@ DESCRIPTION:UEFA Liga prvaka\nStadion: Stade Marcel-Saupin\, Nantes
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19651013-nantes-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19651013
 DTEND;VALUE=DATE:19651014
 SUMMARY:Nantes 2-2 Partizan Belgrade
@@ -345,7 +345,7 @@ LOCATION:Stade Marcel-Saupin\, Nantes
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19651109-partizan-belgrade-werder-bremen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19651109
 DTEND;VALUE=DATE:19651110
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Prvo kolo | 🏟️ | Werder Brem
@@ -354,7 +354,7 @@ DESCRIPTION:UEFA Liga prvaka\nStadion: Stadion JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19651109-partizan-belgrade-werder-bremen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19651109
 DTEND;VALUE=DATE:19651110
 SUMMARY:Partizan Belgrade 3-0 Werder Bremen
@@ -363,7 +363,7 @@ LOCATION:Stadion JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19651117-werder-bremen-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19651117
 DTEND;VALUE=DATE:19651118
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Prvo kolo | ✈️ | Werder Breme
@@ -372,7 +372,7 @@ DESCRIPTION:UEFA Liga prvaka\nStadion: Weserstadion\, Bremen
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19651117-werder-bremen-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19651117
 DTEND;VALUE=DATE:19651118
 SUMMARY:Werder Bremen 1-0 Partizan Belgrade
@@ -381,7 +381,7 @@ LOCATION:Weserstadion\, Bremen
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19660302-sparta-praag-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19660302
 DTEND;VALUE=DATE:19660303
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Četvrtfinala | ✈️ | Sparta P
@@ -390,7 +390,7 @@ DESCRIPTION:UEFA Liga prvaka\nStadion: Stadion Letná\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19660302-sparta-praag-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19660302
 DTEND;VALUE=DATE:19660303
 SUMMARY:Sparta Praag 4-1 Partizan Belgrade
@@ -399,7 +399,7 @@ LOCATION:Stadion Letná\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19660309-partizan-belgrade-sparta-praag-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19660309
 DTEND;VALUE=DATE:19660310
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Četvrtfinala | 🏟️ | Sparta 
@@ -408,7 +408,7 @@ DESCRIPTION:UEFA Liga prvaka\nStadion: Stadion JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19660309-partizan-belgrade-sparta-praag@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19660309
 DTEND;VALUE=DATE:19660310
 SUMMARY:Partizan Belgrade 5-0 Sparta Praag
@@ -417,7 +417,7 @@ LOCATION:Stadion JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19660413-partizan-belgrade-manchester-united-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19660413
 DTEND;VALUE=DATE:19660414
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Polufinala | 🏟️ | Manchester
@@ -426,7 +426,7 @@ DESCRIPTION:UEFA Liga prvaka\nStadion: Stadin JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19660413-partizan-belgrade-manchester-united@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19660413
 DTEND;VALUE=DATE:19660414
 SUMMARY:Partizan Belgrade 2-0 Manchester United
@@ -435,7 +435,7 @@ LOCATION:Stadin JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19660420-manchester-united-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19660420
 DTEND;VALUE=DATE:19660421
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Polufinala | ✈️ | Manchester 
@@ -444,7 +444,7 @@ DESCRIPTION:UEFA Liga prvaka\nStadion: Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19660420-manchester-united-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19660420
 DTEND;VALUE=DATE:19660421
 SUMMARY:Manchester United 1-0 Partizan Belgrade
@@ -453,7 +453,7 @@ LOCATION:Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19660511-real-madrid-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19660511
 DTEND;VALUE=DATE:19660512
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Finale | ✈️ | Real Madrid 
@@ -463,7 +463,7 @@ DESCRIPTION:Početak: 19:30 (Europe/Madrid) · UEFA Liga prvaka\nStadion: H
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19660511-real-madrid-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19660511T183000Z
 DTEND:19660511T201500Z
 SUMMARY:Real Madrid 2-1 Partizan Belgrade
@@ -472,7 +472,7 @@ LOCATION:Heysel Stadium\, Brussels
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19760915-dynamo-kyiv-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19760915
 DTEND;VALUE=DATE:19760916
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Prvo kolo | ✈️ | Dynamo Kyiv
@@ -481,7 +481,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Liga prvaka\nStadion: C
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19760915-dynamo-kyiv-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19760915T170000Z
 DTEND:19760915T184500Z
 SUMMARY:Dynamo Kyiv 3-0 Partizan Belgrade
@@ -490,7 +490,7 @@ LOCATION:Central Stadium\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19760929-partizan-belgrade-dynamo-kyiv-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19760929
 DTEND;VALUE=DATE:19760930
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Prvo kolo | 🏟️ | Dynamo Kyiv
@@ -499,7 +499,7 @@ DESCRIPTION:Početak: 17:00 (Europe/Madrid) · UEFA Liga prvaka\nStadion: R
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19760929-partizan-belgrade-dynamo-kyiv@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19760929T160000Z
 DTEND:19760929T174500Z
 SUMMARY:Partizan Belgrade 0-2 Dynamo Kyiv
@@ -508,7 +508,7 @@ LOCATION:Red Star Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19780913-partizan-belgrade-dynamo-dresden-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19780913
 DTEND;VALUE=DATE:19780914
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Prvo kolo | 🏟️ | Dynamo Dres
@@ -518,7 +518,7 @@ DESCRIPTION:UEFA Liga prvaka\nStadion: Jugoslavenska Narodna Armija\, Belgr
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19780913-partizan-belgrade-dynamo-dresden@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19780913
 DTEND;VALUE=DATE:19780914
 SUMMARY:Partizan Belgrade 2-0 Dynamo Dresden
@@ -527,7 +527,7 @@ LOCATION:Jugoslavenska Narodna Armija\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19780927-dynamo-dresden-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19780927
 DTEND;VALUE=DATE:19780928
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Prvo kolo | ✈️ | Dynamo Dresd
@@ -536,7 +536,7 @@ DESCRIPTION:UEFA Liga prvaka\nStadion: Dynamostadion\, Dresden
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19780927-dynamo-dresden-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19780927
 DTEND;VALUE=DATE:19780928
 SUMMARY:Dynamo Dresden 2-0 Partizan Belgrade
@@ -545,7 +545,7 @@ LOCATION:Dynamostadion\, Dresden
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19830914-partizan-belgrade-viking-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19830914
 DTEND;VALUE=DATE:19830915
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Prvo kolo | 🏟️ | Viking
@@ -553,7 +553,7 @@ DESCRIPTION:UEFA Liga prvaka\nStadion: Stadion JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19830914-partizan-belgrade-viking@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19830914
 DTEND;VALUE=DATE:19830915
 SUMMARY:Partizan Belgrade 5-1 Viking
@@ -562,7 +562,7 @@ LOCATION:Stadion JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19830928-viking-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19830928
 DTEND;VALUE=DATE:19830929
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Prvo kolo | ✈️ | Viking
@@ -570,7 +570,7 @@ DESCRIPTION:UEFA Liga prvaka\nStadion: Stavanger Stadion\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19830928-viking-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19830928
 DTEND;VALUE=DATE:19830929
 SUMMARY:Viking 0-0 Partizan Belgrade
@@ -579,7 +579,7 @@ LOCATION:Stavanger Stadion\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19831019-bfc-dynamo-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19831019
 DTEND;VALUE=DATE:19831020
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Drugo kolo | ✈️ | BFC Dynamo
@@ -588,7 +588,7 @@ DESCRIPTION:UEFA Liga prvaka\nStadion: Friedrich-Ludwig-Jahn-Stadion\, East
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19831019-bfc-dynamo-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19831019
 DTEND;VALUE=DATE:19831020
 SUMMARY:BFC Dynamo 2-0 Partizan Belgrade
@@ -597,7 +597,7 @@ LOCATION:Friedrich-Ludwig-Jahn-Stadion\, East Berlin
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19831102-partizan-belgrade-bfc-dynamo-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19831102
 DTEND;VALUE=DATE:19831103
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | Drugo kolo | 🏟️ | BFC Dynamo
@@ -605,7 +605,7 @@ DESCRIPTION:UEFA Liga prvaka\nStadion: Stadion JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19831102-partizan-belgrade-bfc-dynamo@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19831102
 DTEND;VALUE=DATE:19831103
 SUMMARY:Partizan Belgrade 1-0 BFC Dynamo
@@ -613,8 +613,234 @@ DESCRIPTION:UEFA Liga prvaka
 LOCATION:Stadion JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19890912-partizan-belgrade-celtic-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19890912
+DTEND;VALUE=DATE:19890913
+SUMMARY:PARTIZAN BELGRADE | Cup Winners' Cup | Prvo kolo | 🏟️ | Celtic
+  🇬🇧
+DESCRIPTION:European Cup Winners' Cup\nStadion: Stadion pod Bijelim Brijego
+ m\, Mostar
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19890912-partizan-belgrade-celtic@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19890912
+DTEND;VALUE=DATE:19890913
+SUMMARY:Partizan Belgrade 2-1 Celtic
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion pod Bijelim Brijegom\, Mostar
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19890927-celtic-partizan-belgrade-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19890927
+DTEND;VALUE=DATE:19890928
+SUMMARY:PARTIZAN BELGRADE | Cup Winners' Cup | Prvo kolo | ✈️ | Celtic 
+ 🇬🇧
+DESCRIPTION:European Cup Winners' Cup\nStadion: Celtic Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19890927-celtic-partizan-belgrade@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19890927
+DTEND;VALUE=DATE:19890928
+SUMMARY:Celtic 5-4 Partizan Belgrade
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Celtic Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19891018-fc-groningen-partizan-belgrade-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19891018
+DTEND;VALUE=DATE:19891019
+SUMMARY:PARTIZAN BELGRADE | Cup Winners' Cup | Drugo kolo | ✈️ | FC Gro
+ ningen
+DESCRIPTION:European Cup Winners' Cup\nStadion: Stadion Oosterpark\, Gronin
+ gen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19891018-fc-groningen-partizan-belgrade@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19891018
+DTEND;VALUE=DATE:19891019
+SUMMARY:FC Groningen 4-3 Partizan Belgrade
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Oosterpark\, Groningen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19891101-partizan-belgrade-fc-groningen-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19891101
+DTEND;VALUE=DATE:19891102
+SUMMARY:PARTIZAN BELGRADE | Cup Winners' Cup | Drugo kolo | 🏟️ | FC Gr
+ oningen
+DESCRIPTION:European Cup Winners' Cup\nStadion: Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19891101-partizan-belgrade-fc-groningen@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19891101
+DTEND;VALUE=DATE:19891102
+SUMMARY:Partizan Belgrade 3-1 FC Groningen
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19900307-dinamo-bucuresti-partizan-belgrade-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19900307
+DTEND;VALUE=DATE:19900308
+SUMMARY:PARTIZAN BELGRADE | Cup Winners' Cup | Četvrtfinala | ✈️ | Din
+ amo București
+DESCRIPTION:European Cup Winners' Cup\nStadion: Stadionul Dinamo\, Buchares
+ t
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19900307-dinamo-bucuresti-partizan-belgrade@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19900307
+DTEND;VALUE=DATE:19900308
+SUMMARY:Dinamo București 2-1 Partizan Belgrade
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadionul Dinamo\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19900321-partizan-belgrade-dinamo-bucuresti-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19900321
+DTEND;VALUE=DATE:19900322
+SUMMARY:PARTIZAN BELGRADE | Cup Winners' Cup | Četvrtfinala | 🏟️ | Di
+ namo București
+DESCRIPTION:European Cup Winners' Cup\nStadion: Stadion pod Goricom\, Titog
+ rad
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19900321-partizan-belgrade-dinamo-bucuresti@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19900321
+DTEND;VALUE=DATE:19900322
+SUMMARY:Partizan Belgrade 0-2 Dinamo București
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion pod Goricom\, Titograd
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19980813-partizan-belgrade-dinamo-batumi-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19980813
+DTEND;VALUE=DATE:19980814
+SUMMARY:PARTIZAN BELGRADE | Cup Winners' Cup | Kvalifikacijsko kolo | 🏟
+ ️ | Dinamo Batumi
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · European Cup Winners' Cup\nS
+ tadion: Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19980813-partizan-belgrade-dinamo-batumi@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19980813T183000Z
+DTEND:19980813T201500Z
+SUMMARY:Partizan Belgrade 2-0 Dinamo Batumi
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19980827-dinamo-batumi-partizan-belgrade-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19980827
+DTEND;VALUE=DATE:19980828
+SUMMARY:PARTIZAN BELGRADE | Cup Winners' Cup | Kvalifikacijsko kolo | ✈
+ ️ | Dinamo Batumi
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · European Cup Winners' Cup\nS
+ tadion: Tsentral Stadium\, Batumi
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19980827-dinamo-batumi-partizan-belgrade@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19980827T160000Z
+DTEND:19980827T174500Z
+SUMMARY:Dinamo Batumi 1-0 Partizan Belgrade
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Tsentral Stadium\, Batumi
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19980917-newcastle-united-partizan-belgrade-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19980917
+DTEND;VALUE=DATE:19980918
+SUMMARY:PARTIZAN BELGRADE | Cup Winners' Cup | Prvo kolo | ✈️ | Newcast
+ le United
+DESCRIPTION:Početak: 19:45 (Europe/Madrid) · European Cup Winners' Cup\nS
+ tadion: St James' Park\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19980917-newcastle-united-partizan-belgrade@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19980917T174500Z
+DTEND:19980917T193000Z
+SUMMARY:Newcastle United 2-1 Partizan Belgrade
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:St James' Park\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19981001-partizan-belgrade-newcastle-united-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19981001
+DTEND;VALUE=DATE:19981002
+SUMMARY:PARTIZAN BELGRADE | Cup Winners' Cup | Prvo kolo | 🏟️ | Newcas
+ tle United
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · European Cup Winners' Cup\nS
+ tadion: Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19981001-partizan-belgrade-newcastle-united@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19981001T184500Z
+DTEND:19981001T203000Z
+SUMMARY:Partizan Belgrade 1-0 Newcastle United
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19981022-s-s-lazio-partizan-belgrade-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19981022
+DTEND;VALUE=DATE:19981023
+SUMMARY:PARTIZAN BELGRADE | Cup Winners' Cup | Drugo kolo | ✈️ | S.S. L
+ azio
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · European Cup Winners' Cup\nS
+ tadion: Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19981022-s-s-lazio-partizan-belgrade@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19981022T184500Z
+DTEND:19981022T203000Z
+SUMMARY:S.S. Lazio 0-0 Partizan Belgrade
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19981105-partizan-belgrade-s-s-lazio-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19981105
+DTEND;VALUE=DATE:19981106
+SUMMARY:PARTIZAN BELGRADE | Cup Winners' Cup | Drugo kolo | 🏟️ | S.S. 
+ Lazio
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · European Cup Winners' Cup\nS
+ tadion: Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19981105-partizan-belgrade-s-s-lazio@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19981105T194500Z
+DTEND:19981105T213000Z
+SUMMARY:Partizan Belgrade 2-3 S.S. Lazio
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20030916-partizan-belgrade-fc-porto-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20030916
 DTEND;VALUE=DATE:20030917
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | K1 | 🏟️ | FC Porto 🇵🇹
@@ -623,7 +849,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: P
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20030916-partizan-belgrade-fc-porto@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20030916T184500Z
 DTEND:20030916T203000Z
 SUMMARY:Partizan Belgrade 1-1 FC Porto
@@ -632,7 +858,7 @@ LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20031001-olympique-marseille-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20031001
 DTEND;VALUE=DATE:20031002
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | K2 | ✈️ | Olympique Marseille
@@ -642,7 +868,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20031001-olympique-marseille-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20031001T184500Z
 DTEND:20031001T203000Z
 SUMMARY:Olympique Marseille 3-0 Partizan Belgrade
@@ -651,7 +877,7 @@ LOCATION:Stade Vélodrome\, Marseille
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20031022-real-madrid-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20031022
 DTEND;VALUE=DATE:20031023
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | K3 | ✈️ | Real Madrid 🇪
@@ -661,7 +887,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20031022-real-madrid-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20031022T184500Z
 DTEND:20031022T203000Z
 SUMMARY:Real Madrid 1-0 Partizan Belgrade
@@ -670,7 +896,7 @@ LOCATION:Santiago Bernabéu\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20031104-partizan-belgrade-real-madrid-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20031104
 DTEND;VALUE=DATE:20031105
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | K4 | 🏟️ | Real Madrid 🇪
@@ -680,7 +906,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: P
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20031104-partizan-belgrade-real-madrid@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20031104T194500Z
 DTEND:20031104T213000Z
 SUMMARY:Partizan Belgrade 0-0 Real Madrid
@@ -689,7 +915,7 @@ LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20031126-fc-porto-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20031126
 DTEND;VALUE=DATE:20031127
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | K5 | ✈️ | FC Porto 🇵🇹
@@ -698,7 +924,7 @@ DESCRIPTION:Početak: 21:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20031126-fc-porto-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20031126T204500Z
 DTEND:20031126T223000Z
 SUMMARY:FC Porto 2-1 Partizan Belgrade
@@ -707,7 +933,7 @@ LOCATION:Estádio das Antas\, Porto
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20031209-partizan-belgrade-olympique-marseille-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20031209
 DTEND;VALUE=DATE:20031210
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | K6 | 🏟️ | Olympique Marseill
@@ -717,7 +943,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: P
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20031209-partizan-belgrade-olympique-marseille@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20031209T194500Z
 DTEND:20031209T213000Z
 SUMMARY:Partizan Belgrade 1-1 Olympique Marseille
@@ -726,7 +952,7 @@ LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20100915-shakhtar-donetsk-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20100915
 DTEND;VALUE=DATE:20100916
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | K1 | ✈️ | Shakhtar Donetsk 
@@ -736,7 +962,7 @@ DESCRIPTION:Početak: 19:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: D
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20100915-shakhtar-donetsk-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20100915T174500Z
 DTEND:20100915T193000Z
 SUMMARY:Shakhtar Donetsk 1-0 Partizan Belgrade
@@ -745,7 +971,7 @@ LOCATION:Donbas Arena\, Donetsk
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20100928-partizan-belgrade-arsenal-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20100928
 DTEND;VALUE=DATE:20100929
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | K2 | 🏟️ | Arsenal 🇬🇧
@@ -754,7 +980,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: P
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20100928-partizan-belgrade-arsenal@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20100928T184500Z
 DTEND:20100928T203000Z
 SUMMARY:Partizan Belgrade 1-3 Arsenal
@@ -763,7 +989,7 @@ LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101019-sporting-braga-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101019
 DTEND;VALUE=DATE:20101020
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | K3 | ✈️ | Sporting Braga 🇵
@@ -773,7 +999,7 @@ DESCRIPTION:Početak: 21:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101019-sporting-braga-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101019T194500Z
 DTEND:20101019T213000Z
 SUMMARY:Sporting Braga 2-0 Partizan Belgrade
@@ -782,7 +1008,7 @@ LOCATION:Estádio Municipal\, Braga
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101103-partizan-belgrade-sporting-braga-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101103
 DTEND;VALUE=DATE:20101104
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | K4 | 🏟️ | Sporting Braga 
@@ -792,7 +1018,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: P
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101103-partizan-belgrade-sporting-braga@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101103T194500Z
 DTEND:20101103T213000Z
 SUMMARY:Partizan Belgrade 0-1 Sporting Braga
@@ -801,7 +1027,7 @@ LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101123-partizan-belgrade-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101123
 DTEND;VALUE=DATE:20101124
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | K5 | 🏟️ | Shakhtar Donetsk 
@@ -811,7 +1037,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: P
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101123-partizan-belgrade-shakhtar-donetsk@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101123T194500Z
 DTEND:20101123T213000Z
 SUMMARY:Partizan Belgrade 0-3 Shakhtar Donetsk
@@ -820,7 +1046,7 @@ LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101208-arsenal-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101208
 DTEND;VALUE=DATE:20101209
 SUMMARY:PARTIZAN BELGRADE | Liga prvaka | K6 | ✈️ | Arsenal 🇬🇧
@@ -829,7 +1055,7 @@ DESCRIPTION:Početak: 21:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101208-arsenal-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101208T204500Z
 DTEND:20101208T223000Z
 SUMMARY:Arsenal 3-1 Partizan Belgrade
@@ -838,7 +1064,7 @@ LOCATION:Emirates Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120920-partizan-belgrade-neftci-baku-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120920
 DTEND;VALUE=DATE:20120921
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K1 | 🏟️ | Neftçi Baku
@@ -847,7 +1073,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120920-partizan-belgrade-neftci-baku@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120920T190500Z
 DTEND:20120920T205000Z
 SUMMARY:Partizan Belgrade 0-0 Neftçi Baku
@@ -856,7 +1082,7 @@ LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121004-rubin-kazan-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121004
 DTEND;VALUE=DATE:20121005
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K2 | ✈️ | Rubin Kazan
@@ -865,7 +1091,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121004-rubin-kazan-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121004T160000Z
 DTEND:20121004T174500Z
 SUMMARY:Rubin Kazan 2-0 Partizan Belgrade
@@ -874,7 +1100,7 @@ LOCATION:Central Stadium\, Kazan
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121025-inter-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121025
 DTEND;VALUE=DATE:20121026
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K3 | ✈️ | Inter 🇮🇹
@@ -883,7 +1109,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121025-inter-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121025T170000Z
 DTEND:20121025T184500Z
 SUMMARY:Inter 1-0 Partizan Belgrade
@@ -892,7 +1118,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121108-partizan-belgrade-inter-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121108
 DTEND;VALUE=DATE:20121109
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K4 | 🏟️ | Inter 🇮🇹
@@ -901,7 +1127,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121108-partizan-belgrade-inter@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121108T200500Z
 DTEND:20121108T215000Z
 SUMMARY:Partizan Belgrade 1-3 Inter
@@ -910,7 +1136,7 @@ LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121122-neftci-baku-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121122
 DTEND;VALUE=DATE:20121123
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K5 | ✈️ | Neftçi Baku
@@ -919,7 +1145,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121122-neftci-baku-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121122T170000Z
 DTEND:20121122T184500Z
 SUMMARY:Neftçi Baku 1-1 Partizan Belgrade
@@ -928,7 +1154,7 @@ LOCATION:Tofiq Bahramov Stadium\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121206-partizan-belgrade-rubin-kazan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121206
 DTEND;VALUE=DATE:20121207
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K6 | 🏟️ | Rubin Kazan
@@ -937,7 +1163,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121206-partizan-belgrade-rubin-kazan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121206T200500Z
 DTEND:20121206T215000Z
 SUMMARY:Partizan Belgrade 1-1 Rubin Kazan
@@ -946,7 +1172,7 @@ LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140918-partizan-belgrade-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140918
 DTEND;VALUE=DATE:20140919
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K1 | 🏟️ | Tottenham Hotspu
@@ -956,7 +1182,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140918-partizan-belgrade-tottenham-hotspur@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140918T170000Z
 DTEND:20140918T184500Z
 SUMMARY:Partizan Belgrade 0-0 Tottenham Hotspur
@@ -965,7 +1191,7 @@ LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141002-asteras-tripolis-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20141002
 DTEND;VALUE=DATE:20141003
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K2 | ✈️ | Asteras Tripolis
@@ -974,7 +1200,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141002-asteras-tripolis-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20141002T190500Z
 DTEND:20141002T205000Z
 SUMMARY:Asteras Tripolis 2-0 Partizan Belgrade
@@ -983,7 +1209,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141023-partizan-belgrade-besiktas-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20141023
 DTEND;VALUE=DATE:20141024
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K3 | 🏟️ | Beşiktaş 🇹
@@ -993,7 +1219,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141023-partizan-belgrade-besiktas@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20141023T190500Z
 DTEND:20141023T205000Z
 SUMMARY:Partizan Belgrade 0-4 Beşiktaş
@@ -1002,7 +1228,7 @@ LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141106-besiktas-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20141106
 DTEND;VALUE=DATE:20141107
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K4 | ✈️ | Beşiktaş 🇹
@@ -1012,7 +1238,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141106-besiktas-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20141106T180000Z
 DTEND:20141106T194500Z
 SUMMARY:Beşiktaş 2-1 Partizan Belgrade
@@ -1021,7 +1247,7 @@ LOCATION:Atatürk Olympic Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141127-tottenham-hotspur-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20141127
 DTEND;VALUE=DATE:20141128
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K5 | ✈️ | Tottenham Hotspur
@@ -1030,7 +1256,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141127-tottenham-hotspur-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20141127T200500Z
 DTEND:20141127T215000Z
 SUMMARY:Tottenham Hotspur 1-0 Partizan Belgrade
@@ -1039,7 +1265,7 @@ LOCATION:White Hart Lane\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141211-partizan-belgrade-asteras-tripolis-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20141211
 DTEND;VALUE=DATE:20141212
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K6 | 🏟️ | Asteras Tripolis
@@ -1048,7 +1274,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141211-partizan-belgrade-asteras-tripolis@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20141211T180000Z
 DTEND:20141211T194500Z
 SUMMARY:Partizan Belgrade 0-0 Asteras Tripolis
@@ -1057,7 +1283,7 @@ LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150917-partizan-belgrade-az-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20150917
 DTEND;VALUE=DATE:20150918
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K1 | 🏟️ | AZ 🇳🇱
@@ -1066,7 +1292,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150917-partizan-belgrade-az@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20150917T190500Z
 DTEND:20150917T205000Z
 SUMMARY:Partizan Belgrade 3-2 AZ
@@ -1075,7 +1301,7 @@ LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151001-fc-augsburg-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20151001
 DTEND;VALUE=DATE:20151002
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K2 | ✈️ | FC Augsburg
@@ -1084,7 +1310,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151001-fc-augsburg-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20151001T170000Z
 DTEND:20151001T184500Z
 SUMMARY:FC Augsburg 1-3 Partizan Belgrade
@@ -1093,7 +1319,7 @@ LOCATION:WWK ARENA\, Augsburg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151022-partizan-belgrade-athletic-bilbao-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20151022
 DTEND;VALUE=DATE:20151023
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K3 | 🏟️ | Athletic Club 
@@ -1103,7 +1329,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151022-partizan-belgrade-athletic-bilbao@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20151022T170000Z
 DTEND:20151022T184500Z
 SUMMARY:Partizan Belgrade 0-2 Athletic Club
@@ -1112,7 +1338,7 @@ LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151105-athletic-bilbao-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20151105
 DTEND;VALUE=DATE:20151106
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K4 | ✈️ | Athletic Club 
@@ -1122,7 +1348,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151105-athletic-bilbao-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20151105T200500Z
 DTEND:20151105T215000Z
 SUMMARY:Athletic Club 5-1 Partizan Belgrade
@@ -1131,7 +1357,7 @@ LOCATION:San Mamés\, Bilbao
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151126-az-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20151126
 DTEND;VALUE=DATE:20151127
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K5 | ✈️ | AZ 🇳🇱
@@ -1140,7 +1366,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151126-az-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20151126T180000Z
 DTEND:20151126T194500Z
 SUMMARY:AZ 1-2 Partizan Belgrade
@@ -1149,7 +1375,7 @@ LOCATION:AFAS Stadion\, Alkmaar
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151210-partizan-belgrade-fc-augsburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20151210
 DTEND;VALUE=DATE:20151211
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K6 | 🏟️ | FC Augsburg
@@ -1158,7 +1384,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151210-partizan-belgrade-fc-augsburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20151210T200500Z
 DTEND:20151210T215000Z
 SUMMARY:Partizan Belgrade 1-3 FC Augsburg
@@ -1167,7 +1393,7 @@ LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170914-young-boys-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20170914
 DTEND;VALUE=DATE:20170915
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K1 | ✈️ | Young Boys
@@ -1176,7 +1402,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170914-young-boys-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20170914T170000Z
 DTEND:20170914T184500Z
 SUMMARY:Young Boys 1-1 Partizan Belgrade
@@ -1185,7 +1411,7 @@ LOCATION:Stade de Suisse\, Bern
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170928-partizan-belgrade-dynamo-kyiv-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20170928
 DTEND;VALUE=DATE:20170929
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K2 | 🏟️ | Dynamo Kyiv
@@ -1194,7 +1420,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170928-partizan-belgrade-dynamo-kyiv@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20170928T190500Z
 DTEND:20170928T205000Z
 SUMMARY:Partizan Belgrade 2-3 Dynamo Kyiv
@@ -1203,7 +1429,7 @@ LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171019-skenderbeu-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20171019
 DTEND;VALUE=DATE:20171020
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K3 | ✈️ | Skënderbeu
@@ -1212,7 +1438,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171019-skenderbeu-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20171019T190500Z
 DTEND:20171019T205000Z
 SUMMARY:Skënderbeu 0-0 Partizan Belgrade
@@ -1221,7 +1447,7 @@ LOCATION:Elbasan Arena\, Elbasan
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171102-partizan-belgrade-skenderbeu-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20171102
 DTEND;VALUE=DATE:20171103
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K4 | 🏟️ | Skënderbeu
@@ -1230,7 +1456,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171102-partizan-belgrade-skenderbeu@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20171102T180000Z
 DTEND:20171102T194500Z
 SUMMARY:Partizan Belgrade 2-0 Skënderbeu
@@ -1239,7 +1465,7 @@ LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171123-partizan-belgrade-young-boys-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20171123
 DTEND;VALUE=DATE:20171124
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K5 | 🏟️ | Young Boys
@@ -1248,7 +1474,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171123-partizan-belgrade-young-boys@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20171123T200500Z
 DTEND:20171123T215000Z
 SUMMARY:Partizan Belgrade 2-1 Young Boys
@@ -1257,7 +1483,7 @@ LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171207-dynamo-kyiv-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20171207
 DTEND;VALUE=DATE:20171208
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K6 | ✈️ | Dynamo Kyiv
@@ -1266,7 +1492,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171207-dynamo-kyiv-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20171207T180000Z
 DTEND:20171207T194500Z
 SUMMARY:Dynamo Kyiv 4-1 Partizan Belgrade
@@ -1275,7 +1501,7 @@ LOCATION:NSC Olimpiyskiy Stadium\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180215-partizan-belgrade-fc-viktoria-plzen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20180215
 DTEND;VALUE=DATE:20180216
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | Šesnaestina finala | 🏟️ |
@@ -1285,7 +1511,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180215-partizan-belgrade-fc-viktoria-plzen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20180215T200500Z
 DTEND:20180215T215000Z
 SUMMARY:Partizan Belgrade 1-1 FC Viktoria Plzen
@@ -1294,7 +1520,7 @@ LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180222-fc-viktoria-plzen-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20180222
 DTEND;VALUE=DATE:20180223
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | Šesnaestina finala | ✈️ | 
@@ -1304,7 +1530,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180222-fc-viktoria-plzen-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20180222T180000Z
 DTEND:20180222T194500Z
 SUMMARY:FC Viktoria Plzen 2-0 Partizan Belgrade
@@ -1313,7 +1539,7 @@ LOCATION:Doosan Arena\, Plzeň
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190919-partizan-belgrade-az-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190919
 DTEND;VALUE=DATE:20190920
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K1 | 🏟️ | AZ 🇳🇱
@@ -1322,7 +1548,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190919-partizan-belgrade-az@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20190919T190000Z
 DTEND:20190919T204500Z
 SUMMARY:Partizan Belgrade 2-2 AZ
@@ -1331,7 +1557,7 @@ LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191003-astana-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20191003
 DTEND;VALUE=DATE:20191004
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K2 | ✈️ | Astana
@@ -1340,7 +1566,7 @@ DESCRIPTION:Početak: 12:50 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191003-astana-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20191003T105000Z
 DTEND:20191003T123500Z
 SUMMARY:Astana 1-2 Partizan Belgrade
@@ -1349,7 +1575,7 @@ LOCATION:Astana Arena\, Nur-Sultan
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191024-partizan-belgrade-manchester-united-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20191024
 DTEND;VALUE=DATE:20191025
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K3 | 🏟️ | Manchester Unite
@@ -1359,7 +1585,7 @@ DESCRIPTION:Početak: 18:55 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191024-partizan-belgrade-manchester-united@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20191024T165500Z
 DTEND:20191024T184000Z
 SUMMARY:Partizan Belgrade 0-1 Manchester United
@@ -1368,7 +1594,7 @@ LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191107-manchester-united-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20191107
 DTEND;VALUE=DATE:20191108
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K4 | ✈️ | Manchester United
@@ -1378,7 +1604,7 @@ DESCRIPTION:Početak: 22:00 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191107-manchester-united-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20191107T210000Z
 DTEND:20191107T224500Z
 SUMMARY:Manchester United 3-0 Partizan Belgrade
@@ -1387,7 +1613,7 @@ LOCATION:Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191128-az-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20191128
 DTEND;VALUE=DATE:20191129
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K5 | ✈️ | AZ 🇳🇱
@@ -1396,7 +1622,7 @@ DESCRIPTION:Početak: 18:55 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191128-az-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20191128T175500Z
 DTEND:20191128T194000Z
 SUMMARY:AZ 2-2 Partizan Belgrade
@@ -1405,7 +1631,7 @@ LOCATION:Cars Jeans Stadion\, The Hague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191212-partizan-belgrade-astana-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20191212
 DTEND;VALUE=DATE:20191213
 SUMMARY:PARTIZAN BELGRADE | Evropska liga | K6 | 🏟️ | Astana
@@ -1414,7 +1640,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Evropska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191212-partizan-belgrade-astana@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20191212T200000Z
 DTEND:20191212T214500Z
 SUMMARY:Partizan Belgrade 4-1 Astana
@@ -1423,7 +1649,7 @@ LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210916-anorthosis-famagusta-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210916
 DTEND;VALUE=DATE:20210917
 SUMMARY:PARTIZAN BELGRADE | Konferencijska liga | K1 | ✈️ | Anorthosis 
@@ -1432,7 +1658,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210916-anorthosis-famagusta-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20210916T190000Z
 DTEND:20210916T204500Z
 SUMMARY:Anorthosis Famagusta 0-2 Partizan Belgrade
@@ -1440,7 +1666,7 @@ DESCRIPTION:UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210930-partizan-belgrade-fc-flora-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210930
 DTEND;VALUE=DATE:20211001
 SUMMARY:PARTIZAN BELGRADE | Konferencijska liga | K2 | 🏟️ | FC Flora
@@ -1448,7 +1674,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210930-partizan-belgrade-fc-flora@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20210930T164500Z
 DTEND:20210930T183000Z
 SUMMARY:Partizan Belgrade 2-0 FC Flora
@@ -1456,7 +1682,7 @@ DESCRIPTION:UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211021-partizan-belgrade-kaa-gent-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211021
 DTEND;VALUE=DATE:20211022
 SUMMARY:PARTIZAN BELGRADE | Konferencijska liga | K3 | 🏟️ | KAA Gent 
@@ -1465,7 +1691,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211021-partizan-belgrade-kaa-gent@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211021T190000Z
 DTEND:20211021T204500Z
 SUMMARY:Partizan Belgrade 0-1 KAA Gent
@@ -1473,7 +1699,7 @@ DESCRIPTION:UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211104-kaa-gent-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211104
 DTEND;VALUE=DATE:20211105
 SUMMARY:PARTIZAN BELGRADE | Konferencijska liga | K4 | ✈️ | KAA Gent 
@@ -1483,7 +1709,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Konferencijska liga\nSt
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211104-kaa-gent-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211104T174500Z
 DTEND:20211104T193000Z
 SUMMARY:KAA Gent 1-1 Partizan Belgrade
@@ -1492,7 +1718,7 @@ LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211125-fc-flora-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211125
 DTEND;VALUE=DATE:20211126
 SUMMARY:PARTIZAN BELGRADE | Konferencijska liga | K5 | ✈️ | FC Flora
@@ -1500,7 +1726,7 @@ DESCRIPTION:Početak: 16:30 (Europe/Madrid) · UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211125-fc-flora-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211125T153000Z
 DTEND:20211125T171500Z
 SUMMARY:FC Flora 1-0 Partizan Belgrade
@@ -1508,7 +1734,7 @@ DESCRIPTION:UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211209-partizan-belgrade-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211209
 DTEND;VALUE=DATE:20211210
 SUMMARY:PARTIZAN BELGRADE | Konferencijska liga | K6 | 🏟️ | Anorthosis
@@ -1517,7 +1743,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211209-partizan-belgrade-anorthosis-famagusta@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211209T174500Z
 DTEND:20211209T193000Z
 SUMMARY:Partizan Belgrade 1-1 Anorthosis Famagusta
@@ -1525,7 +1751,7 @@ DESCRIPTION:UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220217-sparta-praag-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220217
 DTEND;VALUE=DATE:20220218
 SUMMARY:PARTIZAN BELGRADE | Konferencijska liga | Doigravanje | ✈️ | Sp
@@ -1534,7 +1760,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220217-sparta-praag-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20220217T200000Z
 DTEND:20220217T214500Z
 SUMMARY:Sparta Praag 0-1 Partizan Belgrade
@@ -1542,7 +1768,7 @@ DESCRIPTION:UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220224-partizan-belgrade-sparta-praag-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220224
 DTEND;VALUE=DATE:20220225
 SUMMARY:PARTIZAN BELGRADE | Konferencijska liga | Doigravanje | 🏟️ | S
@@ -1551,7 +1777,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220224-partizan-belgrade-sparta-praag@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20220224T174500Z
 DTEND:20220224T193000Z
 SUMMARY:Partizan Belgrade 2-1 Sparta Praag
@@ -1559,7 +1785,7 @@ DESCRIPTION:UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220310-partizan-belgrade-feyenoord-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220310
 DTEND;VALUE=DATE:20220311
 SUMMARY:PARTIZAN BELGRADE | Konferencijska liga | Osmina finala | 🏟️ |
@@ -1568,7 +1794,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220310-partizan-belgrade-feyenoord@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20220310T174500Z
 DTEND:20220310T193000Z
 SUMMARY:Partizan Belgrade 2-5 Feyenoord
@@ -1576,7 +1802,7 @@ DESCRIPTION:UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220317-feyenoord-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220317
 DTEND;VALUE=DATE:20220318
 SUMMARY:PARTIZAN BELGRADE | Konferencijska liga | Osmina finala | ✈️ | 
@@ -1585,7 +1811,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220317-feyenoord-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20220317T200000Z
 DTEND:20220317T214500Z
 SUMMARY:Feyenoord 3-1 Partizan Belgrade
@@ -1593,7 +1819,7 @@ DESCRIPTION:UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220908-1-fc-slovacko-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220908
 DTEND;VALUE=DATE:20220909
 SUMMARY:PARTIZAN BELGRADE | Konferencijska liga | K1 | ✈️ | 1. FC Slov
@@ -1602,7 +1828,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220908-1-fc-slovacko-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20220908T164500Z
 DTEND:20220908T183000Z
 SUMMARY:1. FC Slovácko 3-3 Partizan Belgrade
@@ -1610,7 +1836,7 @@ DESCRIPTION:UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220915-partizan-belgrade-ogc-nice-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220915
 DTEND;VALUE=DATE:20220916
 SUMMARY:PARTIZAN BELGRADE | Konferencijska liga | K2 | 🏟️ | OGC Nice
@@ -1618,7 +1844,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220915-partizan-belgrade-ogc-nice@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20220915T190000Z
 DTEND:20220915T204500Z
 SUMMARY:Partizan Belgrade 1-1 OGC Nice
@@ -1626,7 +1852,7 @@ DESCRIPTION:UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221006-1-fc-koln-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221006
 DTEND;VALUE=DATE:20221007
 SUMMARY:PARTIZAN BELGRADE | Konferencijska liga | K3 | ✈️ | 1. FC Köln
@@ -1634,7 +1860,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221006-1-fc-koln-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20221006T190000Z
 DTEND:20221006T204500Z
 SUMMARY:1. FC Köln 0-1 Partizan Belgrade
@@ -1642,7 +1868,7 @@ DESCRIPTION:UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221013-partizan-belgrade-1-fc-koln-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221013
 DTEND;VALUE=DATE:20221014
 SUMMARY:PARTIZAN BELGRADE | Konferencijska liga | K4 | 🏟️ | 1. FC Köl
@@ -1651,7 +1877,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221013-partizan-belgrade-1-fc-koln@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20221013T164500Z
 DTEND:20221013T183000Z
 SUMMARY:Partizan Belgrade 2-0 1. FC Köln
@@ -1659,7 +1885,7 @@ DESCRIPTION:UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221027-ogc-nice-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221027
 DTEND;VALUE=DATE:20221028
 SUMMARY:PARTIZAN BELGRADE | Konferencijska liga | K5 | ✈️ | OGC Nice
@@ -1667,7 +1893,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221027-ogc-nice-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20221027T164500Z
 DTEND:20221027T183000Z
 SUMMARY:OGC Nice 2-1 Partizan Belgrade
@@ -1675,7 +1901,7 @@ DESCRIPTION:UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221103-partizan-belgrade-1-fc-slovacko-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221103
 DTEND;VALUE=DATE:20221104
 SUMMARY:PARTIZAN BELGRADE | Konferencijska liga | K6 | 🏟️ | 1. FC Slov
@@ -1684,7 +1910,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221103-partizan-belgrade-1-fc-slovacko@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20221103T200000Z
 DTEND:20221103T214500Z
 SUMMARY:Partizan Belgrade 1-1 1. FC Slovácko
@@ -1692,7 +1918,7 @@ DESCRIPTION:UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230216-sheriff-tiraspol-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230216
 DTEND;VALUE=DATE:20230217
 SUMMARY:PARTIZAN BELGRADE | Konferencijska liga | Doigravanje | ✈️ | Sh
@@ -1701,7 +1927,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230216-sheriff-tiraspol-partizan-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20230216T200000Z
 DTEND:20230216T214500Z
 SUMMARY:Sheriff Tiraspol 0-1 Partizan Belgrade
@@ -1709,7 +1935,7 @@ DESCRIPTION:UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230223-partizan-belgrade-sheriff-tiraspol-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230223
 DTEND;VALUE=DATE:20230224
 SUMMARY:PARTIZAN BELGRADE | Konferencijska liga | Doigravanje | 🏟️ | S
@@ -1718,7 +1944,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Konferencijska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230223-partizan-belgrade-sheriff-tiraspol@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20230223T174500Z
 DTEND:20230223T193000Z
 SUMMARY:Partizan Belgrade 1-3 Sheriff Tiraspol

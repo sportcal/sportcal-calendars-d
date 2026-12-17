@@ -4,11 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Glenavon · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Irish Cup\, NI League Cup.
-X-SPORTCAL-COMBINED:champions,irishcup,nileaguecup
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Irish C
+ up\, NI League Cup.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,irishcup,nileaguecup
 BEGIN:VEVENT
 UID:champions-19570911-agf-aarhus-glenavon-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19570911
 DTEND;VALUE=DATE:19570912
 SUMMARY:GLENAVON | Meistrite liiga | Eelring | ✈️ | AGF Aarhus 🇩🇰
@@ -17,7 +18,7 @@ DESCRIPTION:Mängu algus: 21:00 (Europe/Madrid) · UEFA Meistrite liiga\nSt
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19570911-agf-aarhus-glenavon@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19570911T200000Z
 DTEND:19570911T214500Z
 SUMMARY:AGF Aarhus 0-0 Glenavon
@@ -26,7 +27,7 @@ LOCATION:Århus Stadion\, Aarhus
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19570925-glenavon-agf-aarhus-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19570925
 DTEND;VALUE=DATE:19570926
 SUMMARY:GLENAVON | Meistrite liiga | Eelring | 🏟️ | AGF Aarhus 🇩
@@ -36,7 +37,7 @@ DESCRIPTION:Mängu algus: 22:00 (Europe/Madrid) · UEFA Meistrite liiga\nSt
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19570925-glenavon-agf-aarhus@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19570925T210000Z
 DTEND:19570925T224500Z
 SUMMARY:Glenavon 0-3 AGF Aarhus
@@ -44,8 +45,187 @@ DESCRIPTION:UEFA Meistrite liiga
 LOCATION:Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19610913-glenavon-leicester-city-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19610913
+DTEND;VALUE=DATE:19610914
+SUMMARY:GLENAVON | Cup Winners' Cup | Eelring | 🏟️ | Leicester City
+DESCRIPTION:European Cup Winners' Cup\nStaadion: Mourneview Park\, Lurgan
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19610913-glenavon-leicester-city@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19610913
+DTEND;VALUE=DATE:19610914
+SUMMARY:Glenavon 1-4 Leicester City
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Mourneview Park\, Lurgan
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19610927-leicester-city-glenavon-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19610927
+DTEND;VALUE=DATE:19610928
+SUMMARY:GLENAVON | Cup Winners' Cup | Eelring | ✈️ | Leicester City
+DESCRIPTION:European Cup Winners' Cup\nStaadion: Filbert Street\, Leicester
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19610927-leicester-city-glenavon@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19610927
+DTEND;VALUE=DATE:19610928
+SUMMARY:Leicester City 3-1 Glenavon
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Filbert Street\, Leicester
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19880907-glenavon-agf-aarhus-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:GLENAVON | Cup Winners' Cup | Esimene ring | 🏟️ | AGF Aarhus 
+ 🇩🇰
+DESCRIPTION:European Cup Winners' Cup\nStaadion: Mourneview Park\, Lurgan
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19880907-glenavon-agf-aarhus@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:Glenavon 1-4 AGF Aarhus
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Mourneview Park\, Lurgan
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19881005-agf-aarhus-glenavon-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:GLENAVON | Cup Winners' Cup | Esimene ring | ✈️ | AGF Aarhus 
+ 🇩🇰
+DESCRIPTION:European Cup Winners' Cup\nStaadion: Århus Idrætspark\, Århu
+ s
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19881005-agf-aarhus-glenavon@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:AGF Aarhus 3-1 Glenavon
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Århus Idrætspark\, Århus
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19910917-glenavon-ilves-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19910917
+DTEND;VALUE=DATE:19910918
+SUMMARY:GLENAVON | Cup Winners' Cup | Esimene ring | 🏟️ | Ilves
+DESCRIPTION:European Cup Winners' Cup\nStaadion: Mourneview Park\, Lurgan
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19910917-glenavon-ilves@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19910917
+DTEND;VALUE=DATE:19910918
+SUMMARY:Glenavon 3-2 Ilves
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Mourneview Park\, Lurgan
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19911002-ilves-glenavon-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19911002
+DTEND;VALUE=DATE:19911003
+SUMMARY:GLENAVON | Cup Winners' Cup | Esimene ring | ✈️ | Ilves
+DESCRIPTION:European Cup Winners' Cup\nStaadion: Tampere Stadium\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19911002-ilves-glenavon@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19911002
+DTEND;VALUE=DATE:19911003
+SUMMARY:Ilves 2-1 Glenavon
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Tampere Stadium\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19920915-glenavon-antwerp-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19920915
+DTEND;VALUE=DATE:19920916
+SUMMARY:GLENAVON | Cup Winners' Cup | Esimene ring | 🏟️ | Antwerp
+DESCRIPTION:Mängu algus: 19:30 (Europe/Madrid) · European Cup Winners' Cu
+ p\nStaadion: Mourneview Park\, Lurgan
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19920915-glenavon-antwerp@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19920915T173000Z
+DTEND:19920915T191500Z
+SUMMARY:Glenavon 1-1 Antwerp
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Mourneview Park\, Lurgan
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19920930-antwerp-glenavon-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19920930
+DTEND;VALUE=DATE:19921001
+SUMMARY:GLENAVON | Cup Winners' Cup | Esimene ring | ✈️ | Antwerp
+DESCRIPTION:Mängu algus: 19:15 (Europe/Madrid) · European Cup Winners' Cu
+ p\nStaadion: Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19920930-antwerp-glenavon@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19920930T181500Z
+DTEND:19920930T200000Z
+SUMMARY:Antwerp 1-1 Glenavon
+DESCRIPTION:European Cup Winners' Cup\nAntwerp won 3–1 on penalties.
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19970814-glenavon-legia-warszawa-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19970814
+DTEND;VALUE=DATE:19970815
+SUMMARY:GLENAVON | Cup Winners' Cup | Kvalifikatsiooniring | 🏟️ | Legi
+ a Warszawa
+DESCRIPTION:Mängu algus: 18:00 (Europe/Madrid) · European Cup Winners' Cu
+ p\nStaadion: Mourneview Park\, Lurgan
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19970814-glenavon-legia-warszawa@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19970814T160000Z
+DTEND:19970814T174500Z
+SUMMARY:Glenavon 1-1 Legia Warszawa
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Mourneview Park\, Lurgan
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19970828-legia-warszawa-glenavon-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19970828
+DTEND;VALUE=DATE:19970829
+SUMMARY:GLENAVON | Cup Winners' Cup | Kvalifikatsiooniring | ✈️ | Legia
+  Warszawa
+DESCRIPTION:Mängu algus: 19:00 (Europe/Madrid) · European Cup Winners' Cu
+ p\nStaadion: Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19970828-legia-warszawa-glenavon@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19970828T170000Z
+DTEND:19970828T184500Z
+SUMMARY:Legia Warszawa 4-0 Glenavon
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
 UID:irishcup-20130112-glenavon-harland-wolff-welders-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130112
 DTEND;VALUE=DATE:20130113
 SUMMARY:GLENAVON | Northern Ireland karikas | Viies ring | 🏟️ | Harlan
@@ -54,7 +234,7 @@ DESCRIPTION:Northern Ireland karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20130112-glenavon-harland-wolff-welders@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130112
 DTEND;VALUE=DATE:20130113
 SUMMARY:Glenavon 5-1 Harland & Wolff Welders
@@ -62,7 +242,7 @@ DESCRIPTION:Northern Ireland karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20130209-crusaders-glenavon-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130209
 DTEND;VALUE=DATE:20130210
 SUMMARY:GLENAVON | Northern Ireland karikas | Kuues ring | ✈️ | Crusade
@@ -72,7 +252,7 @@ DESCRIPTION:Northern Ireland karikas\nStaadion: Rugby League Park\, Canterb
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20130209-crusaders-glenavon@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130209
 DTEND;VALUE=DATE:20130210
 SUMMARY:Crusaders 4-1 Glenavon
@@ -81,7 +261,7 @@ LOCATION:Rugby League Park\, Canterbury Region
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20130826-glenavon-psni-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130826
 DTEND;VALUE=DATE:20130827
 SUMMARY:GLENAVON | Northern Ireland karikas | Teine ring | 🏟️ | PSNI 
@@ -90,7 +270,7 @@ DESCRIPTION:Northern Ireland karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20130826-glenavon-psni@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130826
 DTEND;VALUE=DATE:20130827
 SUMMARY:Glenavon 6-0 PSNI
@@ -98,7 +278,7 @@ DESCRIPTION:Northern Ireland karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20131008-glenavon-institute-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20131008
 DTEND;VALUE=DATE:20131009
 SUMMARY:GLENAVON | Northern Ireland karikas | Kolmas ring | 🏟️ | Insti
@@ -107,7 +287,7 @@ DESCRIPTION:Northern Ireland karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20131008-glenavon-institute@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20131008
 DTEND;VALUE=DATE:20131009
 SUMMARY:Glenavon 4-1 Institute
@@ -115,7 +295,7 @@ DESCRIPTION:Northern Ireland karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20131112-glenavon-ards-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20131112
 DTEND;VALUE=DATE:20131113
 SUMMARY:GLENAVON | Northern Ireland karikas | Veerandfinaalid | 🏟️ | A
@@ -125,7 +305,7 @@ DESCRIPTION:Mängu algus: 20:45 (Europe/Madrid) · Northern Ireland karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20131112-glenavon-ards@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20131112T194500Z
 DTEND:20131112T213000Z
 SUMMARY:Glenavon 3-3 Ards
@@ -134,7 +314,7 @@ LOCATION:Mourneview Park\, Glenavon
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20140111-glenavon-sport-leisure-swifts-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140111
 DTEND;VALUE=DATE:20140112
 SUMMARY:GLENAVON | Northern Ireland karikas | Viies ring | 🏟️ | Sport 
@@ -144,7 +324,7 @@ DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Northern Ireland karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20140111-glenavon-sport-leisure-swifts@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140111T150000Z
 DTEND:20140111T164500Z
 SUMMARY:Glenavon 7-0 Sport & Leisure Swifts
@@ -153,7 +333,7 @@ LOCATION:Mourneview Park\, Lurgan
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20140301-ballinamallard-united-glenavon-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140301
 DTEND;VALUE=DATE:20140302
 SUMMARY:GLENAVON | Northern Ireland karikas | Kuues ring | ✈️ | Ballina
@@ -163,7 +343,7 @@ DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Northern Ireland karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20140301-ballinamallard-united-glenavon@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140301T150000Z
 DTEND:20140301T164500Z
 SUMMARY:Ballinamallard United 0-3 Glenavon
@@ -172,7 +352,7 @@ LOCATION:Ferney Park\, Ballinamallard
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20140310-glentoran-glenavon-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140310
 DTEND;VALUE=DATE:20140311
 SUMMARY:GLENAVON | Northern Ireland karikas | Veerandfinaalid | ✈️ | Gl
@@ -182,7 +362,7 @@ DESCRIPTION:Mängu algus: 20:50 (Europe/Madrid) · Northern Ireland karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20140310-glentoran-glenavon@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140310T195000Z
 DTEND:20140310T213500Z
 SUMMARY:Glentoran 1-2 Glenavon
@@ -191,7 +371,7 @@ LOCATION:The Oval\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20140405-glenavon-crusaders-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140405
 DTEND;VALUE=DATE:20140406
 SUMMARY:GLENAVON | Northern Ireland karikas | Poolfinaalid | 🏟️ | Crus
@@ -201,7 +381,7 @@ DESCRIPTION:Mängu algus: 16:00 (Europe/Madrid) · Northern Ireland karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20140405-glenavon-crusaders@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140405T140000Z
 DTEND:20140405T154500Z
 SUMMARY:Glenavon 3-1 Crusaders
@@ -210,7 +390,7 @@ LOCATION:Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20140503-ballymena-united-glenavon-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140503
 DTEND;VALUE=DATE:20140504
 SUMMARY:GLENAVON | Northern Ireland karikas | Finaal | ✈️ | Ballymena U
@@ -220,7 +400,7 @@ DESCRIPTION:Mängu algus: 15:30 (Europe/Madrid) · Northern Ireland karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20140503-ballymena-united-glenavon@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140503T133000Z
 DTEND:20140503T151500Z
 SUMMARY:Ballymena United 1-2 Glenavon
@@ -229,7 +409,7 @@ LOCATION:Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20140825-glenavon-lisburn-distillery-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140825
 DTEND;VALUE=DATE:20140826
 SUMMARY:GLENAVON | Northern Ireland karikas | Teine ring | 🏟️ | Lisbur
@@ -238,7 +418,7 @@ DESCRIPTION:Northern Ireland karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20140825-glenavon-lisburn-distillery@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140825
 DTEND;VALUE=DATE:20140826
 SUMMARY:Glenavon 3-1 Lisburn Distillery
@@ -246,7 +426,7 @@ DESCRIPTION:Northern Ireland karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20141007-glenavon-glentoran-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20141007
 DTEND;VALUE=DATE:20141008
 SUMMARY:GLENAVON | Northern Ireland karikas | Kolmas ring | 🏟️ | Glent
@@ -256,7 +436,7 @@ DESCRIPTION:Mängu algus: 21:45 (Europe/Madrid) · Northern Ireland karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20141007-glenavon-glentoran@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20141007T194500Z
 DTEND:20141007T213000Z
 SUMMARY:Glenavon 1-5 Glentoran
@@ -265,7 +445,7 @@ LOCATION:Mourneview Park\, Lurgan
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20240106-knockbreda-glenavon-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240106
 DTEND;VALUE=DATE:20240107
 SUMMARY:GLENAVON | Northern Ireland karikas | Viies ring | ✈️ | Knockbr
@@ -274,7 +454,7 @@ DESCRIPTION:Northern Ireland karikas\nStaadion: Breda Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20240106-knockbreda-glenavon@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240106
 DTEND;VALUE=DATE:20240107
 SUMMARY:Knockbreda 0-4 Glenavon
@@ -283,7 +463,7 @@ LOCATION:Breda Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20240203-larne-glenavon-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240203
 DTEND;VALUE=DATE:20240204
 SUMMARY:GLENAVON | Northern Ireland karikas | Kuues ring | ✈️ | Larne 
@@ -292,7 +472,7 @@ DESCRIPTION:Northern Ireland karikas\nStaadion: Inver Park\, Larne
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20240203-larne-glenavon@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240203
 DTEND;VALUE=DATE:20240204
 SUMMARY:Larne 5-0 Glenavon
@@ -301,7 +481,7 @@ LOCATION:Inver Park\, Larne
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20250114-glenavon-dundela-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250114
 DTEND;VALUE=DATE:20250115
 SUMMARY:GLENAVON | Northern Ireland karikas | Viies ring | 🏟️ | Dundel
@@ -310,7 +490,7 @@ DESCRIPTION:Northern Ireland karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20250114-glenavon-dundela@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250114
 DTEND;VALUE=DATE:20250115
 SUMMARY:Glenavon 2-0 Dundela
@@ -318,7 +498,7 @@ DESCRIPTION:Northern Ireland karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20250201-cliftonville-glenavon-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250201
 DTEND;VALUE=DATE:20250202
 SUMMARY:GLENAVON | Northern Ireland karikas | Kuues ring | ✈️ | Clifton
@@ -327,7 +507,7 @@ DESCRIPTION:Northern Ireland karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20250201-cliftonville-glenavon@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250201
 DTEND;VALUE=DATE:20250202
 SUMMARY:Cliftonville 3-2 Glenavon
@@ -335,7 +515,7 @@ DESCRIPTION:Northern Ireland karikas\nPärast lisaaega.
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260113-glenavon-newington-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260113
 DTEND;VALUE=DATE:20260114
 SUMMARY:GLENAVON | Northern Ireland karikas | Viies ring | 🏟️ | Newing
@@ -344,7 +524,7 @@ DESCRIPTION:Northern Ireland karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260113-glenavon-newington@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260113
 DTEND;VALUE=DATE:20260114
 SUMMARY:Glenavon 4-2 Newington
@@ -352,7 +532,7 @@ DESCRIPTION:Northern Ireland karikas\nPärast lisaaega.
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260207-cliftonville-glenavon-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260207
 DTEND;VALUE=DATE:20260208
 SUMMARY:GLENAVON | Northern Ireland karikas | Kuues ring | ✈️ | Clifton
@@ -361,7 +541,7 @@ DESCRIPTION:Northern Ireland karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260207-cliftonville-glenavon@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260207
 DTEND;VALUE=DATE:20260208
 SUMMARY:Cliftonville 2-1 Glenavon
@@ -369,7 +549,7 @@ DESCRIPTION:Northern Ireland karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261020-strabane-athletic-glenavon-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:GLENAVON | Northern Ireland karikas | Esimene ring | ✈️ | Strab
@@ -379,7 +559,7 @@ DESCRIPTION:Mängu algus: 20:45 (Europe/Madrid) · Northern Ireland karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261020-strabane-athletic-glenavon@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261020T184500Z
 DTEND:20261020T203000Z
 SUMMARY:Strabane Athletic 0-5 Glenavon
@@ -388,7 +568,7 @@ LOCATION:Melvin Sports Complex\, Strabane
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-carrick-rangers-glenavon-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:GLENAVON | Northern Ireland karikas | Kaheksandikfinaal | ✈️ | 
@@ -398,7 +578,7 @@ DESCRIPTION:Mängu algus: 20:45 (Europe/Madrid) · Northern Ireland karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-carrick-rangers-glenavon@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261124T194500Z
 DTEND:20261124T213000Z
 SUMMARY:Carrick Rangers 2-2 Glenavon
@@ -408,7 +588,7 @@ LOCATION:Taylors Avenue\, Carrickfergus
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20270109-portadown-glenavon-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:GLENAVON | Northern Ireland karikas | Kuues ring | ✈️ | Portado
@@ -417,7 +597,7 @@ DESCRIPTION:Aeg kinnitamata · Northern Ireland karikas
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20270109-portadown-glenavon@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Portadown - Glenavon · TBD

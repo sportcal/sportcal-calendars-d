@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gatões · Ženska Liga šampiona
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20010920-odense-gatoes-dia@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART;VALUE=DATE:20010920
+DTEND;VALUE=DATE:20010921
+SUMMARY:GATÕES | Ženska Liga šampiona | Drugo kvalifikaciono kolo | ✈
+ ️ | Odense
+DESCRIPTION:UEFA Ženska Liga šampiona\nStadion: Odense Stadion\, Odense
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20010920-odense-gatoes@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART;VALUE=DATE:20010920
+DTEND;VALUE=DATE:20010921
+SUMMARY:Odense 3-0 Gatões
+DESCRIPTION:UEFA Ženska Liga šampiona
+LOCATION:Odense Stadion\, Odense
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20010922-gatoes-masinac-nis-dia@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART;VALUE=DATE:20010922
+DTEND;VALUE=DATE:20010923
+SUMMARY:GATÕES | Ženska Liga šampiona | Drugo kvalifikaciono kolo | 🏟
+ ️ | Mašinac Niš
+DESCRIPTION:UEFA Ženska Liga šampiona\nStadion: Odense Idrætspark\, Oden
+ se
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20010922-gatoes-masinac-nis@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART;VALUE=DATE:20010922
+DTEND;VALUE=DATE:20010923
+SUMMARY:Gatões 1-7 Mašinac Niš
+DESCRIPTION:UEFA Ženska Liga šampiona
+LOCATION:Odense Idrætspark\, Odense
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20010924-gatoes-progres-niedercorn-dia@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART;VALUE=DATE:20010924
+DTEND;VALUE=DATE:20010925
+SUMMARY:GATÕES | Ženska Liga šampiona | Drugo kvalifikaciono kolo | 🏟
+ ️ | Progrès Niedercorn
+DESCRIPTION:UEFA Ženska Liga šampiona\nStadion: Odense Atletik Stadion\, 
+ Odense
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20010924-gatoes-progres-niedercorn@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART;VALUE=DATE:20010924
+DTEND;VALUE=DATE:20010925
+SUMMARY:Gatões 8-0 Progrès Niedercorn
+DESCRIPTION:UEFA Ženska Liga šampiona
+LOCATION:Odense Atletik Stadion\, Odense
+END:VEVENT
+END:VCALENDAR

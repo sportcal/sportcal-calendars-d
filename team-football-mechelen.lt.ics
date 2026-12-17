@@ -5,11 +5,160 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Mechelen · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Belgian Cup\, Belgian Super Cup\, Cham
- pions.
-X-SPORTCAL-COMBINED:bekervanbelgie,belgiansupercup,champions
+ pions\, Cup Winners' Cup.
+X-SPORTCAL-COMBINED:bekervanbelgie,belgiansupercup,champions,cupwinnerscup
+BEGIN:VEVENT
+UID:cupwinnerscup-19880907-mechelen-avenir-beggen-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:MECHELEN | Cup Winners' Cup | Pirmasis etapas | 🏟️ | Avenir Be
+ ggen
+DESCRIPTION:European Cup Winners' Cup\nStadionas: Achter de Kazerne\, Meche
+ len
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19880907-mechelen-avenir-beggen@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:Mechelen 5-0 Avenir Beggen
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19880928-avenir-beggen-mechelen-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19880928
+DTEND;VALUE=DATE:19880929
+SUMMARY:MECHELEN | Cup Winners' Cup | Pirmasis etapas | ✈️ | Avenir Beg
+ gen
+DESCRIPTION:European Cup Winners' Cup\nStadionas: Stade rue Henri Dunant\, 
+ Luxembourg City
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19880928-avenir-beggen-mechelen@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19880928
+DTEND;VALUE=DATE:19880929
+SUMMARY:Avenir Beggen 1-3 Mechelen
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stade rue Henri Dunant\, Luxembourg City
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19881026-mechelen-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19881026
+DTEND;VALUE=DATE:19881027
+SUMMARY:MECHELEN | Cup Winners' Cup | Antrasis etapas | 🏟️ | RSC Ander
+ lecht 🇧🇪
+DESCRIPTION:European Cup Winners' Cup\nStadionas: Achter de Kazerne\, Meche
+ len
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19881026-mechelen-rsc-anderlecht@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19881026
+DTEND;VALUE=DATE:19881027
+SUMMARY:Mechelen 1-0 RSC Anderlecht
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19881109-rsc-anderlecht-mechelen-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19881109
+DTEND;VALUE=DATE:19881110
+SUMMARY:MECHELEN | Cup Winners' Cup | Antrasis etapas | ✈️ | RSC Anderl
+ echt 🇧🇪
+DESCRIPTION:European Cup Winners' Cup\nStadionas: Constant Vanden Stock Sta
+ dium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19881109-rsc-anderlecht-mechelen@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19881109
+DTEND;VALUE=DATE:19881110
+SUMMARY:RSC Anderlecht 0-2 Mechelen
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19890301-eintracht-frankfurt-mechelen-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19890301
+DTEND;VALUE=DATE:19890302
+SUMMARY:MECHELEN | Cup Winners' Cup | Ketvirtfinaliai | ✈️ | Eintracht 
+ Frankfurt 🇩🇪
+DESCRIPTION:European Cup Winners' Cup\nStadionas: Waldstadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19890301-eintracht-frankfurt-mechelen@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19890301
+DTEND;VALUE=DATE:19890302
+SUMMARY:Eintracht Frankfurt 0-0 Mechelen
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Waldstadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19890315-mechelen-eintracht-frankfurt-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19890315
+DTEND;VALUE=DATE:19890316
+SUMMARY:MECHELEN | Cup Winners' Cup | Ketvirtfinaliai | 🏟️ | Eintracht
+  Frankfurt 🇩🇪
+DESCRIPTION:European Cup Winners' Cup\nStadionas: Achter de Kazerne\, Meche
+ len
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19890315-mechelen-eintracht-frankfurt@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19890315
+DTEND;VALUE=DATE:19890316
+SUMMARY:Mechelen 1-0 Eintracht Frankfurt
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19890405-mechelen-sampdoria-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19890405
+DTEND;VALUE=DATE:19890406
+SUMMARY:MECHELEN | Cup Winners' Cup | Pusfinaliai | 🏟️ | Sampdoria
+DESCRIPTION:European Cup Winners' Cup\nStadionas: Achter de Kazerne\, Meche
+ len
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19890405-mechelen-sampdoria@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19890405
+DTEND;VALUE=DATE:19890406
+SUMMARY:Mechelen 2-1 Sampdoria
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19890419-sampdoria-mechelen-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19890419
+DTEND;VALUE=DATE:19890420
+SUMMARY:MECHELEN | Cup Winners' Cup | Pusfinaliai | ✈️ | Sampdoria
+DESCRIPTION:European Cup Winners' Cup\nStadionas: Stadio Luigi Ferraris\, G
+ enoa
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19890419-sampdoria-mechelen@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19890419
+DTEND;VALUE=DATE:19890420
+SUMMARY:Sampdoria 3-0 Mechelen
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
 BEGIN:VEVENT
 UID:champions-19890913-rosenborg-mechelen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19890913
 DTEND;VALUE=DATE:19890914
 SUMMARY:MECHELEN | Čempionų lyga | Pirmasis etapas | ✈️ | Rosenborg
@@ -17,7 +166,7 @@ DESCRIPTION:UEFA Čempionų lyga\nStadionas: Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19890913-rosenborg-mechelen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19890913
 DTEND;VALUE=DATE:19890914
 SUMMARY:Rosenborg 0-0 Mechelen
@@ -26,7 +175,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19890927-mechelen-rosenborg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19890927
 DTEND;VALUE=DATE:19890928
 SUMMARY:MECHELEN | Čempionų lyga | Pirmasis etapas | 🏟️ | Rosenborg
@@ -34,7 +183,7 @@ DESCRIPTION:UEFA Čempionų lyga\nStadionas: Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19890927-mechelen-rosenborg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19890927
 DTEND;VALUE=DATE:19890928
 SUMMARY:Mechelen 5-0 Rosenborg
@@ -43,7 +192,7 @@ LOCATION:Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19891018-malmo-ff-mechelen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19891018
 DTEND;VALUE=DATE:19891019
 SUMMARY:MECHELEN | Čempionų lyga | Antrasis etapas | ✈️ | Malmö FF 
@@ -52,7 +201,7 @@ DESCRIPTION:UEFA Čempionų lyga\nStadionas: Malmö Stadion\, Malmö
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19891018-malmo-ff-mechelen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19891018
 DTEND;VALUE=DATE:19891019
 SUMMARY:Malmö FF 0-0 Mechelen
@@ -61,7 +210,7 @@ LOCATION:Malmö Stadion\, Malmö
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19891101-mechelen-malmo-ff-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19891101
 DTEND;VALUE=DATE:19891102
 SUMMARY:MECHELEN | Čempionų lyga | Antrasis etapas | 🏟️ | Malmö FF 
@@ -70,7 +219,7 @@ DESCRIPTION:UEFA Čempionų lyga\nStadionas: Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19891101-mechelen-malmo-ff@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19891101
 DTEND;VALUE=DATE:19891102
 SUMMARY:Mechelen 4-1 Malmö FF
@@ -79,7 +228,7 @@ LOCATION:Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19900307-mechelen-ac-milan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19900307
 DTEND;VALUE=DATE:19900308
 SUMMARY:MECHELEN | Čempionų lyga | Ketvirtfinaliai | 🏟️ | AC Milan 
@@ -88,7 +237,7 @@ DESCRIPTION:UEFA Čempionų lyga\nStadionas: Stade du Heysel\, Brussels
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19900307-mechelen-ac-milan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19900307
 DTEND;VALUE=DATE:19900308
 SUMMARY:Mechelen 0-0 AC Milan
@@ -97,7 +246,7 @@ LOCATION:Stade du Heysel\, Brussels
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19900321-ac-milan-mechelen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19900321
 DTEND;VALUE=DATE:19900322
 SUMMARY:MECHELEN | Čempionų lyga | Ketvirtfinaliai | ✈️ | AC Milan 
@@ -106,7 +255,7 @@ DESCRIPTION:UEFA Čempionų lyga\nStadionas: San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19900321-ac-milan-mechelen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19900321
 DTEND;VALUE=DATE:19900322
 SUMMARY:AC Milan 2-0 Mechelen
@@ -115,7 +264,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20101027-mechelen-racing-waregem-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101027
 DTEND;VALUE=DATE:20101028
 SUMMARY:MECHELEN | Belgijos taurė | Etapas 6 | 🏟️ | Racing Waregem 
@@ -125,7 +274,7 @@ DESCRIPTION:Rungtynių pradžia: 21:30 (Europe/Madrid) · Belgijos taurė\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20101027-mechelen-racing-waregem@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101027T193000Z
 DTEND:20101027T211500Z
 SUMMARY:Mechelen 7-0 Racing Waregem
@@ -134,7 +283,7 @@ LOCATION:Argosstadion Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20101110-kortrijk-mechelen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101110
 DTEND;VALUE=DATE:20101111
 SUMMARY:MECHELEN | Belgijos taurė | Etapas 7 | ✈️ | Kortrijk 🇧🇪
@@ -143,7 +292,7 @@ DESCRIPTION:Rungtynių pradžia: 20:30 (Europe/Madrid) · Belgijos taurė\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20101110-kortrijk-mechelen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101110T193000Z
 DTEND:20101110T211500Z
 SUMMARY:Kortrijk 1-2 Mechelen
@@ -152,7 +301,7 @@ LOCATION:Guldensporen Stadion\, Kortrijk
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20110126-standard-liege-mechelen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110126
 DTEND;VALUE=DATE:20110127
 SUMMARY:MECHELEN | Belgijos taurė | First legs | ✈️ | Standard Liège 
@@ -162,7 +311,7 @@ DESCRIPTION:Rungtynių pradžia: 20:35 (Europe/Madrid) · Belgijos taurė\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20110126-standard-liege-mechelen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110126T193500Z
 DTEND:20110126T212000Z
 SUMMARY:Standard Liège 2-0 Mechelen
@@ -171,7 +320,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20110302-mechelen-standard-liege-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110302
 DTEND;VALUE=DATE:20110303
 SUMMARY:MECHELEN | Belgijos taurė | Second legs | 🏟️ | Standard Lièg
@@ -181,7 +330,7 @@ DESCRIPTION:Rungtynių pradžia: 20:30 (Europe/Madrid) · Belgijos taurė\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20110302-mechelen-standard-liege@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110302T193000Z
 DTEND:20110302T211500Z
 SUMMARY:Mechelen 1-4 Standard Liège
@@ -190,7 +339,7 @@ LOCATION:Argosstadion Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20110921-oostende-mechelen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110921
 DTEND;VALUE=DATE:20110922
 SUMMARY:MECHELEN | Belgijos taurė | Etapas 6 | ✈️ | Oostende 🇧🇪
@@ -199,7 +348,7 @@ DESCRIPTION:Rungtynių pradžia: 20:30 (Europe/Madrid) · Belgijos taurė\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20110921-oostende-mechelen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110921T183000Z
 DTEND:20110921T201500Z
 SUMMARY:Oostende 0-3 Mechelen
@@ -208,7 +357,7 @@ LOCATION:Albertpark\, Ostend
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20111026-mons-mechelen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111026
 DTEND;VALUE=DATE:20111027
 SUMMARY:MECHELEN | Belgijos taurė | Etapas 7 | ✈️ | Mons 🇧🇪
@@ -217,7 +366,7 @@ DESCRIPTION:Rungtynių pradžia: 20:30 (Europe/Madrid) · Belgijos taurė\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20111026-mons-mechelen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20111026T183000Z
 DTEND:20111026T201500Z
 SUMMARY:Mons 1-0 Mechelen
@@ -226,7 +375,7 @@ LOCATION:Stade Charles Tondreau\, Mons
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20120926-mechelen-r-entente-bertrigeoise-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120926
 DTEND;VALUE=DATE:20120927
 SUMMARY:MECHELEN | Belgijos taurė | Etapas 6 | 🏟️ | R. Entente Bertri
@@ -236,7 +385,7 @@ DESCRIPTION:Rungtynių pradžia: 20:00 (Europe/Madrid) · Belgijos taurė\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20120926-mechelen-r-entente-bertrigeoise@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120926T180000Z
 DTEND:20120926T194500Z
 SUMMARY:Mechelen 6-0 R. Entente Bertrigeoise
@@ -245,7 +394,7 @@ LOCATION:Argosstadion Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20121127-anderlecht-mechelen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121127
 DTEND;VALUE=DATE:20121128
 SUMMARY:MECHELEN | Belgijos taurė | Etapas 7 | ✈️ | Anderlecht 🇧
@@ -255,7 +404,7 @@ DESCRIPTION:Rungtynių pradžia: 20:00 (Europe/Madrid) · Belgijos taurė\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20121127-anderlecht-mechelen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121127T190000Z
 DTEND:20121127T204500Z
 SUMMARY:Anderlecht 2-0 Mechelen
@@ -264,7 +413,7 @@ LOCATION:Constant Vanden Stock Stadium\, Brussels
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20130925-mechelen-boussu-dour-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130925
 DTEND;VALUE=DATE:20130926
 SUMMARY:MECHELEN | Belgijos taurė | Etapas 6 | 🏟️ | Boussu Dour 🇧
@@ -274,7 +423,7 @@ DESCRIPTION:Rungtynių pradžia: 20:00 (Europe/Madrid) · Belgijos taurė\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20130925-mechelen-boussu-dour@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130925T180000Z
 DTEND:20130925T194500Z
 SUMMARY:Mechelen 3-0 Boussu Dour
@@ -283,7 +432,7 @@ LOCATION:Argosstadion Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20131204-mechelen-genk-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20131204
 DTEND;VALUE=DATE:20131205
 SUMMARY:MECHELEN | Belgijos taurė | Etapas 7 | 🏟️ | Genk 🇧🇪
@@ -292,7 +441,7 @@ DESCRIPTION:Rungtynių pradžia: 20:00 (Europe/Madrid) · Belgijos taurė\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20131204-mechelen-genk@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20131204T190000Z
 DTEND:20131204T204500Z
 SUMMARY:Mechelen 1-2 Genk
@@ -301,7 +450,7 @@ LOCATION:Argosstadion Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20141217-mechelen-club-brugge-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20141217
 DTEND;VALUE=DATE:20141218
 SUMMARY:MECHELEN | Belgijos taurė | First legs | 🏟️ | Club Brugge 
@@ -311,7 +460,7 @@ DESCRIPTION:Rungtynių pradžia: 20:30 (Europe/Madrid) · Belgijos taurė\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20141217-mechelen-club-brugge@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20141217T193000Z
 DTEND:20141217T211500Z
 SUMMARY:Mechelen 0-0 Club Brugge
@@ -320,7 +469,7 @@ LOCATION:Argosstadion\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20150120-club-brugge-mechelen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20150120
 DTEND;VALUE=DATE:20150121
 SUMMARY:MECHELEN | Belgijos taurė | Second legs | ✈️ | Club Brugge 
@@ -330,7 +479,7 @@ DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · Belgijos taurė\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20150120-club-brugge-mechelen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20150120T194500Z
 DTEND:20150120T213000Z
 SUMMARY:Club Brugge 3-2 Mechelen
@@ -339,7 +488,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20151216-gent-mechelen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20151216
 DTEND;VALUE=DATE:20151217
 SUMMARY:MECHELEN | Belgijos taurė | Ketvirtfinaliai | ✈️ | Gent 🇧
@@ -349,7 +498,7 @@ DESCRIPTION:Rungtynių pradžia: 20:45 (Europe/Madrid) · Belgijos taurė\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20151216-gent-mechelen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20151216T194500Z
 DTEND:20151216T213000Z
 SUMMARY:Gent 1-0 Mechelen
@@ -358,7 +507,7 @@ LOCATION:Ghelamco Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20171129-mechelen-genk-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20171129
 DTEND;VALUE=DATE:20171130
 SUMMARY:MECHELEN | Belgijos taurė | Septintasis etapas | 🏟️ | Genk 
@@ -368,7 +517,7 @@ DESCRIPTION:Rungtynių pradžia: 20:00 (Europe/Madrid) · Belgijos taurė\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20171129-mechelen-genk@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20171129T190000Z
 DTEND:20171129T204500Z
 SUMMARY:Mechelen 1-1 Genk
@@ -377,7 +526,7 @@ LOCATION:AFAS-stadion Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:belgiansupercup-20190720-genk-mechelen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190720
 DTEND;VALUE=DATE:20190721
 SUMMARY:MECHELEN | Belgijos supertaurė | Finalas | ✈️ | Genk 🇧🇪
@@ -386,7 +535,7 @@ DESCRIPTION:Rungtynių pradžia: 20:30 (Europe/Madrid) · Belgijos supertau
 END:VEVENT
 BEGIN:VEVENT
 UID:belgiansupercup-20190720-genk-mechelen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20190720T183000Z
 DTEND:20190720T201500Z
 SUMMARY:Genk 3-0 Mechelen
@@ -395,7 +544,7 @@ LOCATION:Luminus Arena\, Genk
 END:VEVENT
 BEGIN:VEVENT
 UID:belgiansupercup-20230723-antwerp-mechelen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230723
 DTEND;VALUE=DATE:20230724
 SUMMARY:MECHELEN | Belgijos supertaurė | Finalas | ✈️ | Antwerp 🇧
@@ -405,7 +554,7 @@ DESCRIPTION:Rungtynių pradžia: 18:00 (Europe/Madrid) · Belgijos supertau
 END:VEVENT
 BEGIN:VEVENT
 UID:belgiansupercup-20230723-antwerp-mechelen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20230723T160000Z
 DTEND:20230723T174500Z
 SUMMARY:Antwerp 1-1 Mechelen
@@ -414,7 +563,7 @@ LOCATION:Bosuilstadion\, Antwerp
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20231031-knokke-mechelen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231031
 DTEND;VALUE=DATE:20231101
 SUMMARY:MECHELEN | Belgijos taurė | Septintasis etapas | ✈️ | Knokke 
@@ -424,7 +573,7 @@ DESCRIPTION:Rungtynių pradžia: 20:00 (Europe/Madrid) · Belgijos taurė\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20231031-knokke-mechelen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20231031T190000Z
 DTEND:20231031T204500Z
 SUMMARY:Knokke 1-1 Mechelen
@@ -433,7 +582,7 @@ LOCATION:Burgemeester Graaf Leopold Lippens Park\, Knokke
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20241030-mechelen-la-louviere-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241030
 DTEND;VALUE=DATE:20241031
 SUMMARY:MECHELEN | Belgijos taurė | Septintasis etapas | 🏟️ | La Louv
@@ -443,7 +592,7 @@ DESCRIPTION:Rungtynių pradžia: 20:00 (Europe/Madrid) · Belgijos taurė\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20241030-mechelen-la-louviere@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20241030T190000Z
 DTEND:20241030T204500Z
 SUMMARY:Mechelen 3-1 La Louvière
@@ -452,7 +601,7 @@ LOCATION:Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20241204-beerschot-mechelen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241204
 DTEND;VALUE=DATE:20241205
 SUMMARY:MECHELEN | Belgijos taurė | Aštuntasis etapas | ✈️ | Beerscho
@@ -462,7 +611,7 @@ DESCRIPTION:Rungtynių pradžia: 20:30 (Europe/Madrid) · Belgijos taurė\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20241204-beerschot-mechelen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20241204T193000Z
 DTEND:20241204T211500Z
 SUMMARY:Beerschot 2-2 Mechelen
@@ -471,7 +620,7 @@ LOCATION:Olympisch Stadion\, Antwerp
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20251028-mechelen-lierse-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20251028
 DTEND;VALUE=DATE:20251029
 SUMMARY:MECHELEN | Belgijos taurė | Septintasis etapas | 🏟️ | Lierse 
@@ -481,7 +630,7 @@ DESCRIPTION:Rungtynių pradžia: 20:30 (Europe/Madrid) · Belgijos taurė\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20251028-mechelen-lierse@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20251028T193000Z
 DTEND:20251028T211500Z
 SUMMARY:Mechelen 2-1 Lierse
@@ -490,7 +639,7 @@ LOCATION:Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20251204-charleroi-mechelen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20251204
 DTEND;VALUE=DATE:20251205
 SUMMARY:MECHELEN | Belgijos taurė | Aštuntasis etapas | ✈️ | Charlero
@@ -500,7 +649,7 @@ DESCRIPTION:Rungtynių pradžia: 20:30 (Europe/Madrid) · Belgijos taurė\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20251204-charleroi-mechelen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20251204T193000Z
 DTEND:20251204T211500Z
 SUMMARY:Charleroi 2-0 Mechelen

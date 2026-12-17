@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Trabzonspor · Ženska Liga prvakov
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20090730-znk-krka-trabzonspor-dia@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART;VALUE=DATE:20090730
+DTEND;VALUE=DATE:20090731
+SUMMARY:TRABZONSPOR | Ženska Liga prvakov | Kvalifikacijski krog | ✈️ 
+ | ŽNK Krka
+DESCRIPTION:Začetek: 21:45 (Europe/Madrid) · Ženska Liga prvakov UEFA\nS
+ tadion: Matija Gubec Stadium\, Krško
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090730-znk-krka-trabzonspor@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART:20090730T194500Z
+DTEND:20090730T213000Z
+SUMMARY:ŽNK Krka 0-2 Trabzonspor
+DESCRIPTION:Ženska Liga prvakov UEFA
+LOCATION:Matija Gubec Stadium\, Krško
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090801-torres-trabzonspor-dia@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART;VALUE=DATE:20090801
+DTEND;VALUE=DATE:20090802
+SUMMARY:TRABZONSPOR | Ženska Liga prvakov | Kvalifikacijski krog | ✈️ 
+ | Torres
+DESCRIPTION:Začetek: 16:45 (Europe/Madrid) · Ženska Liga prvakov UEFA\nS
+ tadion: Matija Gubec Stadium\, Krško
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090801-torres-trabzonspor@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART:20090801T144500Z
+DTEND:20090801T163000Z
+SUMMARY:Torres 9-0 Trabzonspor
+DESCRIPTION:Ženska Liga prvakov UEFA
+LOCATION:Matija Gubec Stadium\, Krško
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090804-trabzonspor-slovan-duslo-sala-dia@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART;VALUE=DATE:20090804
+DTEND;VALUE=DATE:20090805
+SUMMARY:TRABZONSPOR | Ženska Liga prvakov | Kvalifikacijski krog | 🏟️
+  | Slovan Duslo Šaľa
+DESCRIPTION:Začetek: 18:30 (Europe/Madrid) · Ženska Liga prvakov UEFA\nS
+ tadion: Ivančna Gorica Stadium\, Ivančna Gorica
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090804-trabzonspor-slovan-duslo-sala@sportcal
+DTSTAMP:20261217T060645Z
+DTSTART:20090804T163000Z
+DTEND:20090804T181500Z
+SUMMARY:Trabzonspor 1-2 Slovan Duslo Šaľa
+DESCRIPTION:Ženska Liga prvakov UEFA
+LOCATION:Ivančna Gorica Stadium\, Ivančna Gorica
+END:VEVENT
+END:VCALENDAR
