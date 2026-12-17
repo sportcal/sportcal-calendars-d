@@ -10,7 +10,7 @@ X-SPORTCAL-COMBINED:champions,cupwinnerscup,europa,fairscup,maltesecup,malt
  esepremier
 BEGIN:VEVENT
 UID:cupwinnerscup-19630915-sliema-wanderers-borough-united-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19630915
 DTEND;VALUE=DATE:19630916
 SUMMARY:SLIEMA | Cup Winners' Cup | Prvé kolo | 🏟️ | Borough United
@@ -19,7 +19,7 @@ DESCRIPTION:European Cup Winners' Cup\nŠtadión: The Empire Stadium\, La V
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19630915-sliema-wanderers-borough-united@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19630915
 DTEND;VALUE=DATE:19630916
 SUMMARY:Sliema Wanderers 0-0 Borough United
@@ -28,7 +28,7 @@ LOCATION:The Empire Stadium\, La Valletta
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19631003-borough-united-sliema-wanderers-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19631003
 DTEND;VALUE=DATE:19631004
 SUMMARY:SLIEMA | Cup Winners' Cup | Prvé kolo | ✈️ | Borough United
@@ -37,7 +37,7 @@ DESCRIPTION:European Cup Winners' Cup\nŠtadión: Racecourse Ground\, Wrexh
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19631003-borough-united-sliema-wanderers@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19631003
 DTEND;VALUE=DATE:19631004
 SUMMARY:Borough United 2-0 Sliema Wanderers
@@ -151,7 +151,7 @@ LOCATION:Stadion Narodna Armia\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19680918-us-rumelange-sliema-wanderers-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19680918
 DTEND;VALUE=DATE:19680919
 SUMMARY:SLIEMA | Cup Winners' Cup | Prvé kolo | ✈️ | US Rumelange
@@ -160,7 +160,7 @@ DESCRIPTION:European Cup Winners' Cup\nŠtadión: Stade de la Frontière\,
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19680918-us-rumelange-sliema-wanderers@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19680918
 DTEND;VALUE=DATE:19680919
 SUMMARY:US Rumelange 2-1 Sliema Wanderers
@@ -169,7 +169,7 @@ LOCATION:Stade de la Frontière\, Esch-sur-Alzette
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19680929-sliema-wanderers-us-rumelange-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19680929
 DTEND;VALUE=DATE:19680930
 SUMMARY:SLIEMA | Cup Winners' Cup | Prvé kolo | 🏟️ | US Rumelange
@@ -177,7 +177,7 @@ DESCRIPTION:European Cup Winners' Cup\nŠtadión: Empire Stadium\, Gżira
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19680929-sliema-wanderers-us-rumelange@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19680929
 DTEND;VALUE=DATE:19680930
 SUMMARY:Sliema Wanderers 1-0 US Rumelange
@@ -186,7 +186,7 @@ LOCATION:Empire Stadium\, Gżira
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19681113-randers-sliema-wanderers-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19681113
 DTEND;VALUE=DATE:19681114
 SUMMARY:SLIEMA | Cup Winners' Cup | Druhé kolo | ✈️ | Randers
@@ -194,7 +194,7 @@ DESCRIPTION:European Cup Winners' Cup\nŠtadión: Randers Stadium\, Randers
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19681113-randers-sliema-wanderers@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19681113
 DTEND;VALUE=DATE:19681114
 SUMMARY:Randers 6-0 Sliema Wanderers
@@ -203,7 +203,7 @@ LOCATION:Randers Stadium\, Randers
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19681127-sliema-wanderers-randers-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19681127
 DTEND;VALUE=DATE:19681128
 SUMMARY:SLIEMA | Cup Winners' Cup | Druhé kolo | 🏟️ | Randers
@@ -211,10 +211,45 @@ DESCRIPTION:European Cup Winners' Cup\nŠtadión: Empire Stadium\, Gżira
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19681127-sliema-wanderers-randers@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19681127
 DTEND;VALUE=DATE:19681128
 SUMMARY:Sliema Wanderers 0-2 Randers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Empire Stadium\, Gżira
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690917-ifk-norrkoping-sliema-wanderers-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19690917
+DTEND;VALUE=DATE:19690918
+SUMMARY:SLIEMA | Cup Winners' Cup | Prvé kolo | ✈️ | IFK Norrköping
+DESCRIPTION:European Cup Winners' Cup\nŠtadión: Idrottsparken\, Norrköpi
+ ng
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690917-ifk-norrkoping-sliema-wanderers@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19690917
+DTEND;VALUE=DATE:19690918
+SUMMARY:IFK Norrköping 5-1 Sliema Wanderers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Idrottsparken\, Norrköping
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690930-sliema-wanderers-ifk-norrkoping-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19690930
+DTEND;VALUE=DATE:19691001
+SUMMARY:SLIEMA | Cup Winners' Cup | Prvé kolo | 🏟️ | IFK Norrköping
+DESCRIPTION:European Cup Winners' Cup\nŠtadión: Empire Stadium\, Gżira
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690930-sliema-wanderers-ifk-norrkoping@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19690930
+DTEND;VALUE=DATE:19691001
+SUMMARY:Sliema Wanderers 1-0 IFK Norrköping
 DESCRIPTION:European Cup Winners' Cup
 LOCATION:Empire Stadium\, Gżira
 END:VEVENT
@@ -570,7 +605,7 @@ LOCATION:Ta' Qali National Stadium\, Attard
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19820915-swansea-city-sliema-wanderers-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19820915
 DTEND;VALUE=DATE:19820916
 SUMMARY:SLIEMA | Cup Winners' Cup | Prvé kolo | ✈️ | Swansea City
@@ -578,7 +613,7 @@ DESCRIPTION:European Cup Winners' Cup\nŠtadión: Vetch Field\, Swansea
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19820915-swansea-city-sliema-wanderers@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19820915
 DTEND;VALUE=DATE:19820916
 SUMMARY:Swansea City 12-0 Sliema Wanderers
@@ -587,7 +622,7 @@ LOCATION:Vetch Field\, Swansea
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19820929-sliema-wanderers-swansea-city-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19820929
 DTEND;VALUE=DATE:19820930
 SUMMARY:SLIEMA | Cup Winners' Cup | Prvé kolo | 🏟️ | Swansea City
@@ -596,7 +631,7 @@ DESCRIPTION:European Cup Winners' Cup\nŠtadión: National Stadium\, Ta' Qa
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19820929-sliema-wanderers-swansea-city@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19820929
 DTEND;VALUE=DATE:19820930
 SUMMARY:Sliema Wanderers 0-5 Swansea City
@@ -605,7 +640,7 @@ LOCATION:National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19870913-vllaznia-sliema-wanderers-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19870913
 DTEND;VALUE=DATE:19870914
 SUMMARY:SLIEMA | Cup Winners' Cup | Prvé kolo | ✈️ | Vllaznia
@@ -614,7 +649,7 @@ DESCRIPTION:European Cup Winners' Cup\nŠtadión: Stadiumi Vojo Kushi\, Shk
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19870913-vllaznia-sliema-wanderers@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19870913
 DTEND;VALUE=DATE:19870914
 SUMMARY:Vllaznia 2-0 Sliema Wanderers
@@ -623,7 +658,7 @@ LOCATION:Stadiumi Vojo Kushi\, Shkodër
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19870929-sliema-wanderers-vllaznia-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19870929
 DTEND;VALUE=DATE:19870930
 SUMMARY:SLIEMA | Cup Winners' Cup | Prvé kolo | 🏟️ | Vllaznia
@@ -631,7 +666,7 @@ DESCRIPTION:European Cup Winners' Cup\nŠtadión: Ta' Qali\, Attard
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19870929-sliema-wanderers-vllaznia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19870929
 DTEND;VALUE=DATE:19870930
 SUMMARY:Sliema Wanderers 0-4 Vllaznia
@@ -710,7 +745,7 @@ LOCATION:Qemal Stafa Stadium\, Tirana
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19900918-sliema-wanderers-dukla-prague-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19900918
 DTEND;VALUE=DATE:19900919
 SUMMARY:SLIEMA | Cup Winners' Cup | Prvé kolo | 🏟️ | Dukla Prague
@@ -718,7 +753,7 @@ DESCRIPTION:European Cup Winners' Cup\nŠtadión: National Stadium\, Attard
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19900918-sliema-wanderers-dukla-prague@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19900918
 DTEND;VALUE=DATE:19900919
 SUMMARY:Sliema Wanderers 1-2 Dukla Prague
@@ -727,7 +762,7 @@ LOCATION:National Stadium\, Attard
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901003-dukla-prague-sliema-wanderers-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19901003
 DTEND;VALUE=DATE:19901004
 SUMMARY:SLIEMA | Cup Winners' Cup | Prvé kolo | ✈️ | Dukla Prague
@@ -735,7 +770,7 @@ DESCRIPTION:European Cup Winners' Cup\nŠtadión: Stadion Juliska\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901003-dukla-prague-sliema-wanderers@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19901003
 DTEND;VALUE=DATE:19901004
 SUMMARY:Dukla Prague 2-0 Sliema Wanderers
@@ -744,7 +779,7 @@ LOCATION:Stadion Juliska\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19930818-sliema-wanderers-degerfors-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19930818
 DTEND;VALUE=DATE:19930819
 SUMMARY:SLIEMA | Cup Winners' Cup | Kvalifikačné kolo | 🏟️ | Degerfo
@@ -754,7 +789,7 @@ DESCRIPTION:Začiatok: 17:00 (Europe/Madrid) · European Cup Winners' Cup\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19930818-sliema-wanderers-degerfors@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART:19930818T150000Z
 DTEND:19930818T164500Z
 SUMMARY:Sliema Wanderers 1-3 Degerfors
@@ -763,7 +798,7 @@ LOCATION:National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19930902-degerfors-sliema-wanderers-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19930902
 DTEND;VALUE=DATE:19930903
 SUMMARY:SLIEMA | Cup Winners' Cup | Kvalifikačné kolo | ✈️ | Degerfor
@@ -773,7 +808,7 @@ DESCRIPTION:Začiatok: 19:00 (Europe/Madrid) · European Cup Winners' Cup\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19930902-degerfors-sliema-wanderers@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART:19930902T170000Z
 DTEND:19930902T184500Z
 SUMMARY:Degerfors 3-0 Sliema Wanderers

@@ -9,7 +9,7 @@ X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, Cup Wi
 X-SPORTCAL-COMBINED:champions,conference,cupwinnerscup,europa,nbihu
 BEGIN:VEVENT
 UID:cupwinnerscup-19600928-rangers-ferencvarosi-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19600928
 DTEND;VALUE=DATE:19600929
 SUMMARY:FERENCVAROS | Cup Winners' Cup | Priekšsacīkšu kārta | ✈️ |
@@ -18,7 +18,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadions: Ibrox Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19600928-rangers-ferencvarosi@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19600928
 DTEND;VALUE=DATE:19600929
 SUMMARY:Rangers 4-2 Ferencvarosi
@@ -27,7 +27,7 @@ LOCATION:Ibrox Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19601012-ferencvarosi-rangers-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19601012
 DTEND;VALUE=DATE:19601013
 SUMMARY:FERENCVAROS | Cup Winners' Cup | Priekšsacīkšu kārta | 🏟️ 
@@ -37,7 +37,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadions: Üllői úti stadion\, Bud
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19601012-ferencvarosi-rangers@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19601012
 DTEND;VALUE=DATE:19601013
 SUMMARY:Ferencvarosi 2-1 Rangers
@@ -574,6 +574,80 @@ DESCRIPTION:UEFA Eiropas līga
 LOCATION:Stadion Albert Flórián\, Budapest
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19780913-ferencvarosi-kalmar-ff-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19780913
+DTEND;VALUE=DATE:19780914
+SUMMARY:FERENCVAROS | Cup Winners' Cup | Pirmā kārta | 🏟️ | Kalmar F
+ F
+DESCRIPTION:European Cup Winners' Cup\nStadions: Üllői úti Stadion\, Bud
+ apest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19780913-ferencvarosi-kalmar-ff@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19780913
+DTEND;VALUE=DATE:19780914
+SUMMARY:Ferencvarosi 2-0 Kalmar FF
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Üllői úti Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19780927-kalmar-ff-ferencvarosi-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:FERENCVAROS | Cup Winners' Cup | Pirmā kārta | ✈️ | Kalmar FF
+DESCRIPTION:European Cup Winners' Cup\nStadions: Fredriksskans\, Kalmar
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19780927-kalmar-ff-ferencvarosi@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:Kalmar FF 2-2 Ferencvarosi
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Fredriksskans\, Kalmar
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19781018-1-fc-magdeburg-ferencvarosi-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19781018
+DTEND;VALUE=DATE:19781019
+SUMMARY:FERENCVAROS | Cup Winners' Cup | Otrā kārta | ✈️ | 1. FC Magd
+ eburg
+DESCRIPTION:European Cup Winners' Cup\nStadions: Ernst Grube Stadium\, Magd
+ eburg
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19781018-1-fc-magdeburg-ferencvarosi@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19781018
+DTEND;VALUE=DATE:19781019
+SUMMARY:1. FC Magdeburg 1-0 Ferencvarosi
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Ernst Grube Stadium\, Magdeburg
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19781101-ferencvarosi-1-fc-magdeburg-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19781101
+DTEND;VALUE=DATE:19781102
+SUMMARY:FERENCVAROS | Cup Winners' Cup | Otrā kārta | 🏟️ | 1. FC Mag
+ deburg
+DESCRIPTION:European Cup Winners' Cup\nStadions: Üllői úti Stadion\, Bud
+ apest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19781101-ferencvarosi-1-fc-magdeburg@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19781101
+DTEND;VALUE=DATE:19781102
+SUMMARY:Ferencvarosi 2-1 1. FC Magdeburg
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Üllői úti Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-19790918-lokomotiv-sofia-ferencvarosi-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19790918
@@ -759,7 +833,7 @@ LOCATION:Üllői úti Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890912-ferencvarosi-valkeakosken-haka-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19890912
 DTEND;VALUE=DATE:19890913
 SUMMARY:FERENCVAROS | Cup Winners' Cup | Pirmā kārta | 🏟️ | Valkeako
@@ -769,7 +843,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadions: Üllői úti Stadion\, Bud
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890912-ferencvarosi-valkeakosken-haka@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19890912
 DTEND;VALUE=DATE:19890913
 SUMMARY:Ferencvarosi 5-1 Valkeakosken Haka
@@ -778,7 +852,7 @@ LOCATION:Üllői úti Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890927-valkeakosken-haka-ferencvarosi-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19890927
 DTEND;VALUE=DATE:19890928
 SUMMARY:FERENCVAROS | Cup Winners' Cup | Pirmā kārta | ✈️ | Valkeakos
@@ -788,7 +862,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadions: Tehtaan kenttä\, Valkeako
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890927-valkeakosken-haka-ferencvarosi@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19890927
 DTEND;VALUE=DATE:19890928
 SUMMARY:Valkeakosken Haka 1-1 Ferencvarosi
@@ -797,7 +871,7 @@ LOCATION:Tehtaan kenttä\, Valkeakoski
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19891018-admira-wacker-ferencvarosi-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19891018
 DTEND;VALUE=DATE:19891019
 SUMMARY:FERENCVAROS | Cup Winners' Cup | Otrā kārta | ✈️ | Admira Wac
@@ -807,7 +881,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadions: Bundesstadion Südstadt\,
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19891018-admira-wacker-ferencvarosi@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19891018
 DTEND;VALUE=DATE:19891019
 SUMMARY:Admira Wacker 1-0 Ferencvarosi
@@ -816,7 +890,7 @@ LOCATION:Bundesstadion Südstadt\, Maria Enzersdorf
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19891101-ferencvarosi-admira-wacker-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19891101
 DTEND;VALUE=DATE:19891102
 SUMMARY:FERENCVAROS | Cup Winners' Cup | Otrā kārta | 🏟️ | Admira Wa
@@ -826,7 +900,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadions: Felső Tisza-parti Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19891101-ferencvarosi-admira-wacker@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19891101
 DTEND;VALUE=DATE:19891102
 SUMMARY:Ferencvarosi 0-1 Admira Wacker
@@ -907,7 +981,7 @@ LOCATION:Üllői úti Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910918-pfc-levski-sofia-ferencvarosi-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19910918
 DTEND;VALUE=DATE:19910919
 SUMMARY:FERENCVAROS | Cup Winners' Cup | Pirmā kārta | ✈️ | PFC Levsk
@@ -917,7 +991,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadions: Stadion Georgi Asparuhov\,
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910918-pfc-levski-sofia-ferencvarosi@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19910918
 DTEND;VALUE=DATE:19910919
 SUMMARY:PFC Levski Sofia 2-3 Ferencvarosi
@@ -926,7 +1000,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911002-ferencvarosi-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19911002
 DTEND;VALUE=DATE:19911003
 SUMMARY:FERENCVAROS | Cup Winners' Cup | Pirmā kārta | 🏟️ | PFC Levs
@@ -936,7 +1010,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadions: Üllői úti Stadion\, Bud
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911002-ferencvarosi-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19911002
 DTEND;VALUE=DATE:19911003
 SUMMARY:Ferencvarosi 4-1 PFC Levski Sofia
@@ -945,7 +1019,7 @@ LOCATION:Üllői úti Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911023-werder-bremen-ferencvarosi-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19911023
 DTEND;VALUE=DATE:19911024
 SUMMARY:FERENCVAROS | Cup Winners' Cup | Otrā kārta | ✈️ | Werder Bre
@@ -954,7 +1028,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadions: Weserstadion\, Bremen
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911023-werder-bremen-ferencvarosi@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19911023
 DTEND;VALUE=DATE:19911024
 SUMMARY:Werder Bremen 3-2 Ferencvarosi
@@ -963,7 +1037,7 @@ LOCATION:Weserstadion\, Bremen
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911106-ferencvarosi-werder-bremen-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19911106
 DTEND;VALUE=DATE:19911107
 SUMMARY:FERENCVAROS | Cup Winners' Cup | Otrā kārta | 🏟️ | Werder Br
@@ -973,7 +1047,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadions: Üllői úti Stadion\, Bud
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911106-ferencvarosi-werder-bremen@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19911106
 DTEND;VALUE=DATE:19911107
 SUMMARY:Ferencvarosi 0-1 Werder Bremen
@@ -1020,7 +1094,7 @@ LOCATION:Üllői úti Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19930915-tirol-innsbruck-ferencvarosi-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19930915
 DTEND;VALUE=DATE:19930916
 SUMMARY:FERENCVAROS | Cup Winners' Cup | Pirmā kārta | ✈️ | Tirol Inn
@@ -1030,7 +1104,7 @@ DESCRIPTION:Spēles sākums: 19:35 (Europe/Madrid) · European Cup Winners'
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19930915-tirol-innsbruck-ferencvarosi@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART:19930915T173500Z
 DTEND:19930915T192000Z
 SUMMARY:Tirol Innsbruck 3-0 Ferencvarosi
@@ -1039,7 +1113,7 @@ LOCATION:Tivoli\, Innsbruck
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19930929-ferencvarosi-tirol-innsbruck-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19930929
 DTEND;VALUE=DATE:19930930
 SUMMARY:FERENCVAROS | Cup Winners' Cup | Pirmā kārta | 🏟️ | Tirol In
@@ -1049,7 +1123,7 @@ DESCRIPTION:Spēles sākums: 19:15 (Europe/Madrid) · European Cup Winners'
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19930929-ferencvarosi-tirol-innsbruck@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART:19930929T181500Z
 DTEND:19930929T200000Z
 SUMMARY:Ferencvarosi 1-2 Tirol Innsbruck
@@ -1058,7 +1132,7 @@ LOCATION:Üllői úti Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19940811-ferencvarosi-f91-dudelange-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19940811
 DTEND;VALUE=DATE:19940812
 SUMMARY:FERENCVAROS | Cup Winners' Cup | Kvalifikācijas kārta | 🏟️ |
@@ -1068,7 +1142,7 @@ DESCRIPTION:Spēles sākums: 19:30 (Europe/Madrid) · European Cup Winners'
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19940811-ferencvarosi-f91-dudelange@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART:19940811T173000Z
 DTEND:19940811T191500Z
 SUMMARY:Ferencvarosi 6-1 F91 Dudelange
@@ -1077,7 +1151,7 @@ LOCATION:Üllői úti stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19940825-f91-dudelange-ferencvarosi-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19940825
 DTEND;VALUE=DATE:19940826
 SUMMARY:FERENCVAROS | Cup Winners' Cup | Kvalifikācijas kārta | ✈️ | 
@@ -1087,7 +1161,7 @@ DESCRIPTION:Spēles sākums: 18:30 (Europe/Madrid) · European Cup Winners'
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19940825-f91-dudelange-ferencvarosi@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART:19940825T163000Z
 DTEND:19940825T181500Z
 SUMMARY:F91 Dudelange 1-6 Ferencvarosi
@@ -1096,7 +1170,7 @@ LOCATION:Stade Jos Nosbaum\, Dudelange
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19940915-cska-moscow-ferencvarosi-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19940915
 DTEND;VALUE=DATE:19940916
 SUMMARY:FERENCVAROS | Cup Winners' Cup | Pirmā kārta | ✈️ | CSKA Mosc
@@ -1106,7 +1180,7 @@ DESCRIPTION:Spēles sākums: 19:00 (Europe/Madrid) · European Cup Winners'
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19940915-cska-moscow-ferencvarosi@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART:19940915T170000Z
 DTEND:19940915T184500Z
 SUMMARY:CSKA Moscow 2-1 Ferencvarosi
@@ -1115,7 +1189,7 @@ LOCATION:Central Dynamo Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19940929-ferencvarosi-cska-moscow-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19940929
 DTEND;VALUE=DATE:19940930
 SUMMARY:FERENCVAROS | Cup Winners' Cup | Pirmā kārta | 🏟️ | CSKA Mos
@@ -1125,7 +1199,7 @@ DESCRIPTION:Spēles sākums: 18:00 (Europe/Madrid) · European Cup Winners'
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19940929-ferencvarosi-cska-moscow@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART:19940929T170000Z
 DTEND:19940929T184500Z
 SUMMARY:Ferencvarosi 2-1 CSKA Moscow
@@ -1134,7 +1208,7 @@ LOCATION:Üllői úti stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19941020-porto-ferencvarosi-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19941020
 DTEND;VALUE=DATE:19941021
 SUMMARY:FERENCVAROS | Cup Winners' Cup | Otrā kārta | ✈️ | Porto
@@ -1143,7 +1217,7 @@ DESCRIPTION:Spēles sākums: 20:30 (Europe/Madrid) · European Cup Winners'
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19941020-porto-ferencvarosi@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART:19941020T193000Z
 DTEND:19941020T211500Z
 SUMMARY:Porto 6-0 Ferencvarosi
@@ -1152,7 +1226,7 @@ LOCATION:Estádio das Antas\, Porto
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19941103-ferencvarosi-porto-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19941103
 DTEND;VALUE=DATE:19941104
 SUMMARY:FERENCVAROS | Cup Winners' Cup | Otrā kārta | 🏟️ | Porto
@@ -1161,7 +1235,7 @@ DESCRIPTION:Spēles sākums: 19:00 (Europe/Madrid) · European Cup Winners'
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19941103-ferencvarosi-porto@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART:19941103T180000Z
 DTEND:19941103T194500Z
 SUMMARY:Ferencvarosi 2-0 Porto

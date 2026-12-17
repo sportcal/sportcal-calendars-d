@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:cupwinnerscup-19670920-hajduk-split-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19670920
 DTEND;VALUE=DATE:19670921
 SUMMARY:HAJDUK SPLIT | Cup Winners' Cup | Céad babhta | 🏟️ | Tottenha
@@ -17,7 +17,7 @@ DESCRIPTION:European Cup Winners' Cup\nStaid: Plinara Stadion\, Split
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19670920-hajduk-split-tottenham-hotspur@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19670920
 DTEND;VALUE=DATE:19670921
 SUMMARY:Hajduk Split 0-2 Tottenham Hotspur
@@ -26,7 +26,7 @@ LOCATION:Plinara Stadion\, Split
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19670927-tottenham-hotspur-hajduk-split-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19670927
 DTEND;VALUE=DATE:19670928
 SUMMARY:HAJDUK SPLIT | Cup Winners' Cup | Céad babhta | ✈️ | Tottenham
@@ -35,7 +35,7 @@ DESCRIPTION:European Cup Winners' Cup\nStaid: White Hart Lane\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19670927-tottenham-hotspur-hajduk-split@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19670927
 DTEND;VALUE=DATE:19670928
 SUMMARY:Tottenham Hotspur 4-3 Hajduk Split
@@ -43,8 +43,44 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:White Hart Lane\, London
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19840919-dynamo-moscow-hajduk-split-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19840919
+DTEND;VALUE=DATE:19840920
+SUMMARY:HAJDUK SPLIT | Cup Winners' Cup | Céad babhta | ✈️ | Dynamo Mo
+ scow
+DESCRIPTION:European Cup Winners' Cup\nStaid: Stadion Dinamo\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19840919-dynamo-moscow-hajduk-split@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19840919
+DTEND;VALUE=DATE:19840920
+SUMMARY:Dynamo Moscow 1-0 Hajduk Split
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Dinamo\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19841003-hajduk-split-dynamo-moscow-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19841003
+DTEND;VALUE=DATE:19841004
+SUMMARY:HAJDUK SPLIT | Cup Winners' Cup | Céad babhta | 🏟️ | Dynamo M
+ oscow
+DESCRIPTION:European Cup Winners' Cup\nStaid: Stadion Gradski vrt\, Osijek
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19841003-hajduk-split-dynamo-moscow@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19841003
+DTEND;VALUE=DATE:19841004
+SUMMARY:Hajduk Split 2-5 Dynamo Moscow
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Gradski vrt\, Osijek
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19870916-aab-hajduk-split-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19870916
 DTEND;VALUE=DATE:19870917
 SUMMARY:HAJDUK SPLIT | Cup Winners' Cup | Céad babhta | ✈️ | AaB
@@ -52,7 +88,7 @@ DESCRIPTION:European Cup Winners' Cup\nStaid: Aalborg Stadion\, Aalborg
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19870916-aab-hajduk-split@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19870916
 DTEND;VALUE=DATE:19870917
 SUMMARY:AaB 1-0 Hajduk Split
@@ -61,7 +97,7 @@ LOCATION:Aalborg Stadion\, Aalborg
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19870930-hajduk-split-aab-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19870930
 DTEND;VALUE=DATE:19871001
 SUMMARY:HAJDUK SPLIT | Cup Winners' Cup | Céad babhta | 🏟️ | AaB
@@ -69,7 +105,7 @@ DESCRIPTION:European Cup Winners' Cup\nStaid: Stadion Poljud\, Split
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19870930-hajduk-split-aab@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19870930
 DTEND;VALUE=DATE:19871001
 SUMMARY:Hajduk Split 1-0 AaB
@@ -78,7 +114,7 @@ LOCATION:Stadion Poljud\, Split
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19871022-olympique-marseille-hajduk-split-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19871022
 DTEND;VALUE=DATE:19871023
 SUMMARY:HAJDUK SPLIT | Cup Winners' Cup | Dara babhta | ✈️ | Olympique 
@@ -87,7 +123,7 @@ DESCRIPTION:European Cup Winners' Cup\nStaid: Stade Vélodrome\, Marseille
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19871022-olympique-marseille-hajduk-split@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19871022
 DTEND;VALUE=DATE:19871023
 SUMMARY:Olympique Marseille 4-0 Hajduk Split
@@ -96,7 +132,7 @@ LOCATION:Stade Vélodrome\, Marseille
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19871105-hajduk-split-olympique-marseille-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19871105
 DTEND;VALUE=DATE:19871106
 SUMMARY:HAJDUK SPLIT | Cup Winners' Cup | Dara babhta | 🏟️ | Olympique
@@ -105,7 +141,7 @@ DESCRIPTION:European Cup Winners' Cup\nStaid: Stadion Poljud\, Split
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19871105-hajduk-split-olympique-marseille@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19871105
 DTEND;VALUE=DATE:19871106
 SUMMARY:Hajduk Split 0-3 Olympique Marseille
@@ -114,7 +150,7 @@ LOCATION:Stadion Poljud\, Split
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910917-hajduk-split-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19910917
 DTEND;VALUE=DATE:19910918
 SUMMARY:HAJDUK SPLIT | Cup Winners' Cup | Céad babhta | 🏟️ | Tottenha
@@ -123,7 +159,7 @@ DESCRIPTION:European Cup Winners' Cup\nStaid: Linzer Stadion\, Linz
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910917-hajduk-split-tottenham-hotspur@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19910917
 DTEND;VALUE=DATE:19910918
 SUMMARY:Hajduk Split 1-0 Tottenham Hotspur
@@ -132,7 +168,7 @@ LOCATION:Linzer Stadion\, Linz
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911002-tottenham-hotspur-hajduk-split-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19911002
 DTEND;VALUE=DATE:19911003
 SUMMARY:HAJDUK SPLIT | Cup Winners' Cup | Céad babhta | ✈️ | Tottenham
@@ -141,7 +177,7 @@ DESCRIPTION:European Cup Winners' Cup\nStaid: White Hart Lane\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911002-tottenham-hotspur-hajduk-split@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19911002
 DTEND;VALUE=DATE:19911003
 SUMMARY:Tottenham Hotspur 2-0 Hajduk Split
@@ -150,7 +186,7 @@ LOCATION:White Hart Lane\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19930917-hajduk-split-ajax-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19930917
 DTEND;VALUE=DATE:19930918
 SUMMARY:HAJDUK SPLIT | Cup Winners' Cup | Céad babhta | 🏟️ | Ajax 
@@ -160,7 +196,7 @@ DESCRIPTION:Tús an chluiche: 20:15 (Europe/Madrid) · European Cup Winners
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19930917-hajduk-split-ajax@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART:19930917T181500Z
 DTEND:19930917T200000Z
 SUMMARY:Hajduk Split 1-0 Ajax
@@ -169,7 +205,7 @@ LOCATION:Bežigrad Stadium\, Ljubljana
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19930929-ajax-hajduk-split-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19930929
 DTEND;VALUE=DATE:19930930
 SUMMARY:HAJDUK SPLIT | Cup Winners' Cup | Céad babhta | ✈️ | Ajax 🇳
@@ -179,7 +215,7 @@ DESCRIPTION:Tús an chluiche: 19:00 (Europe/Madrid) · European Cup Winners
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19930929-ajax-hajduk-split@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART:19930929T180000Z
 DTEND:19930929T194500Z
 SUMMARY:Ajax 6-0 Hajduk Split

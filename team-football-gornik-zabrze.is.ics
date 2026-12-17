@@ -470,8 +470,196 @@ DESCRIPTION:Meistaradeild UEFA
 LOCATION:Silesian Stadium\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19690917-olympiacos-gornik-zabrze-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19690917
+DTEND;VALUE=DATE:19690918
+SUMMARY:GÓRNIK ZABRZE | Cup Winners' Cup | Fyrsta umferð | ✈️ | Olymp
+ iacos 🇬🇷
+DESCRIPTION:European Cup Winners' Cup\nLeikvangur: Leoforos Alexandras Stad
+ ium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690917-olympiacos-gornik-zabrze@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19690917
+DTEND;VALUE=DATE:19690918
+SUMMARY:Olympiacos 2-2 Górnik Zabrze
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Leoforos Alexandras Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19691001-gornik-zabrze-olympiacos-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19691001
+DTEND;VALUE=DATE:19691002
+SUMMARY:GÓRNIK ZABRZE | Cup Winners' Cup | Fyrsta umferð | 🏟️ | Olym
+ piacos 🇬🇷
+DESCRIPTION:European Cup Winners' Cup\nLeikvangur: Silesian Stadium\, Chorz
+ ów
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19691001-gornik-zabrze-olympiacos@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19691001
+DTEND;VALUE=DATE:19691002
+SUMMARY:Górnik Zabrze 5-0 Olympiacos
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Silesian Stadium\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19691112-gornik-zabrze-rangers-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19691112
+DTEND;VALUE=DATE:19691113
+SUMMARY:GÓRNIK ZABRZE | Cup Winners' Cup | Önnur umferð | 🏟️ | Rang
+ ers
+DESCRIPTION:European Cup Winners' Cup\nLeikvangur: Silesian Stadium\, Chorz
+ ów
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19691112-gornik-zabrze-rangers@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19691112
+DTEND;VALUE=DATE:19691113
+SUMMARY:Górnik Zabrze 3-1 Rangers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Silesian Stadium\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19691126-rangers-gornik-zabrze-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19691126
+DTEND;VALUE=DATE:19691127
+SUMMARY:GÓRNIK ZABRZE | Cup Winners' Cup | Önnur umferð | ✈️ | Range
+ rs
+DESCRIPTION:European Cup Winners' Cup\nLeikvangur: Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19691126-rangers-gornik-zabrze@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19691126
+DTEND;VALUE=DATE:19691127
+SUMMARY:Rangers 1-3 Górnik Zabrze
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700304-pfc-levski-sofia-gornik-zabrze-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19700304
+DTEND;VALUE=DATE:19700305
+SUMMARY:GÓRNIK ZABRZE | Cup Winners' Cup | Fjórðungsúrslit | ✈️ | P
+ FC Levski Sofia 🇧🇬
+DESCRIPTION:European Cup Winners' Cup\nLeikvangur: Vasil Levski National St
+ adium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700304-pfc-levski-sofia-gornik-zabrze@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19700304
+DTEND;VALUE=DATE:19700305
+SUMMARY:PFC Levski Sofia 3-2 Górnik Zabrze
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700318-gornik-zabrze-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19700318
+DTEND;VALUE=DATE:19700319
+SUMMARY:GÓRNIK ZABRZE | Cup Winners' Cup | Fjórðungsúrslit | 🏟️ | 
+ PFC Levski Sofia 🇧🇬
+DESCRIPTION:European Cup Winners' Cup\nLeikvangur: Silesian Stadium\, Chorz
+ ów
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700318-gornik-zabrze-pfc-levski-sofia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19700318
+DTEND;VALUE=DATE:19700319
+SUMMARY:Górnik Zabrze 2-1 PFC Levski Sofia
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Silesian Stadium\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700401-as-roma-gornik-zabrze-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19700401
+DTEND;VALUE=DATE:19700402
+SUMMARY:GÓRNIK ZABRZE | Cup Winners' Cup | Undanúrslit | ✈️ | AS Roma
+  🇮🇹
+DESCRIPTION:European Cup Winners' Cup\nLeikvangur: Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700401-as-roma-gornik-zabrze@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19700401
+DTEND;VALUE=DATE:19700402
+SUMMARY:AS Roma 1-1 Górnik Zabrze
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700415-gornik-zabrze-as-roma-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19700415
+DTEND;VALUE=DATE:19700416
+SUMMARY:GÓRNIK ZABRZE | Cup Winners' Cup | Undanúrslit | 🏟️ | AS Rom
+ a 🇮🇹
+DESCRIPTION:European Cup Winners' Cup\nLeikvangur: Silesian Stadium\, Chorz
+ ów
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700415-gornik-zabrze-as-roma@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19700415
+DTEND;VALUE=DATE:19700416
+SUMMARY:Górnik Zabrze 2-2 AS Roma
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Silesian Stadium\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700422-gornik-zabrze-as-roma-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19700422
+DTEND;VALUE=DATE:19700423
+SUMMARY:GÓRNIK ZABRZE | Cup Winners' Cup | Undanúrslit | 🏟️ | AS Rom
+ a 🇮🇹
+DESCRIPTION:European Cup Winners' Cup\nLeikvangur: Stade de la Meinau\, Str
+ asbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700422-gornik-zabrze-as-roma@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19700422
+DTEND;VALUE=DATE:19700423
+SUMMARY:Górnik Zabrze 1-1 AS Roma
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700429-manchester-city-gornik-zabrze-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19700429
+DTEND;VALUE=DATE:19700430
+SUMMARY:GÓRNIK ZABRZE | Cup Winners' Cup | Úrslitaleikur | ✈️ | Manch
+ ester City 🇬🇧
+DESCRIPTION:Upphaf leiks: 18:30 (Europe/Madrid) · European Cup Winners' Cu
+ p\nLeikvangur: Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700429-manchester-city-gornik-zabrze@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART:19700429T173000Z
+DTEND:19700429T191500Z
+SUMMARY:Manchester City 2-1 Górnik Zabrze
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19700916-aab-gornik-zabrze-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19700916
 DTEND;VALUE=DATE:19700917
 SUMMARY:GÓRNIK ZABRZE | Cup Winners' Cup | Fyrsta umferð | ✈️ | AaB
@@ -480,7 +668,7 @@ DESCRIPTION:European Cup Winners' Cup\nLeikvangur: Aalborg Stadium\, Aalbor
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19700916-aab-gornik-zabrze@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19700916
 DTEND;VALUE=DATE:19700917
 SUMMARY:AaB 0-1 Górnik Zabrze
@@ -489,7 +677,7 @@ LOCATION:Aalborg Stadium\, Aalborg
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19700930-gornik-zabrze-aab-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19700930
 DTEND;VALUE=DATE:19701001
 SUMMARY:GÓRNIK ZABRZE | Cup Winners' Cup | Fyrsta umferð | 🏟️ | AaB
@@ -498,7 +686,7 @@ DESCRIPTION:European Cup Winners' Cup\nLeikvangur: Ernest Pohl Stadium\, Za
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19700930-gornik-zabrze-aab@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19700930
 DTEND;VALUE=DATE:19701001
 SUMMARY:Górnik Zabrze 8-1 AaB
@@ -507,7 +695,7 @@ LOCATION:Ernest Pohl Stadium\, Zabrze
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19701021-goztepe-gornik-zabrze-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19701021
 DTEND;VALUE=DATE:19701022
 SUMMARY:GÓRNIK ZABRZE | Cup Winners' Cup | Önnur umferð | ✈️ | Gözt
@@ -517,7 +705,7 @@ DESCRIPTION:European Cup Winners' Cup\nLeikvangur: Alsancak Mustafa Denizli
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19701021-goztepe-gornik-zabrze@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19701021
 DTEND;VALUE=DATE:19701022
 SUMMARY:Göztepe 0-1 Górnik Zabrze
@@ -526,7 +714,7 @@ LOCATION:Alsancak Mustafa Denizli Stadium\, İzmir
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19701104-gornik-zabrze-goztepe-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19701104
 DTEND;VALUE=DATE:19701105
 SUMMARY:GÓRNIK ZABRZE | Cup Winners' Cup | Önnur umferð | 🏟️ | Göz
@@ -536,7 +724,7 @@ DESCRIPTION:European Cup Winners' Cup\nLeikvangur: Ernest Pohl Stadium\, Za
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19701104-gornik-zabrze-goztepe@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19701104
 DTEND;VALUE=DATE:19701105
 SUMMARY:Górnik Zabrze 3-0 Göztepe
@@ -545,7 +733,7 @@ LOCATION:Ernest Pohl Stadium\, Zabrze
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19710310-gornik-zabrze-manchester-city-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19710310
 DTEND;VALUE=DATE:19710311
 SUMMARY:GÓRNIK ZABRZE | Cup Winners' Cup | Fjórðungsúrslit | 🏟️ | 
@@ -555,7 +743,7 @@ DESCRIPTION:European Cup Winners' Cup\nLeikvangur: Silesian Stadium\, Chorz
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19710310-gornik-zabrze-manchester-city@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19710310
 DTEND;VALUE=DATE:19710311
 SUMMARY:Górnik Zabrze 2-0 Manchester City
@@ -564,7 +752,7 @@ LOCATION:Silesian Stadium\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19710324-manchester-city-gornik-zabrze-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19710324
 DTEND;VALUE=DATE:19710325
 SUMMARY:GÓRNIK ZABRZE | Cup Winners' Cup | Fjórðungsúrslit | ✈️ | M
@@ -573,7 +761,7 @@ DESCRIPTION:European Cup Winners' Cup\nLeikvangur: Maine Road\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19710324-manchester-city-gornik-zabrze@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19710324
 DTEND;VALUE=DATE:19710325
 SUMMARY:Manchester City 2-0 Górnik Zabrze
@@ -582,7 +770,7 @@ LOCATION:Maine Road\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19710331-manchester-city-gornik-zabrze-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19710331
 DTEND;VALUE=DATE:19710401
 SUMMARY:GÓRNIK ZABRZE | Cup Winners' Cup | Fjórðungsúrslit | ✈️ | M
@@ -592,7 +780,7 @@ DESCRIPTION:European Cup Winners' Cup\nLeikvangur: Idrætsparken\, Copenhag
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19710331-manchester-city-gornik-zabrze@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19710331
 DTEND;VALUE=DATE:19710401
 SUMMARY:Manchester City 3-1 Górnik Zabrze

@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:cupwinnerscup-19630925-willem-ii-manchester-united-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19630925
 DTEND;VALUE=DATE:19630926
 SUMMARY:UNITED | Cup Winners' Cup | Prvi krog | ✈️ | Willem II
@@ -16,7 +16,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: De Kuip\, Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19630925-willem-ii-manchester-united@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19630925
 DTEND;VALUE=DATE:19630926
 SUMMARY:Willem II 1-1 Manchester United
@@ -25,7 +25,7 @@ LOCATION:De Kuip\, Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19631015-manchester-united-willem-ii-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19631015
 DTEND;VALUE=DATE:19631016
 SUMMARY:UNITED | Cup Winners' Cup | Prvi krog | 🏟️ | Willem II
@@ -33,7 +33,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19631015-manchester-united-willem-ii@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19631015
 DTEND;VALUE=DATE:19631016
 SUMMARY:Manchester United 6-1 Willem II
@@ -42,7 +42,7 @@ LOCATION:Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19631203-tottenham-hotspur-manchester-united-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19631203
 DTEND;VALUE=DATE:19631204
 SUMMARY:UNITED | Cup Winners' Cup | Drugi krog | ✈️ | Tottenham Hotspur
@@ -50,7 +50,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: White Hart Lane\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19631203-tottenham-hotspur-manchester-united@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19631203
 DTEND;VALUE=DATE:19631204
 SUMMARY:Tottenham Hotspur 2-0 Manchester United
@@ -59,7 +59,7 @@ LOCATION:White Hart Lane\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19631210-manchester-united-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19631210
 DTEND;VALUE=DATE:19631211
 SUMMARY:UNITED | Cup Winners' Cup | Drugi krog | 🏟️ | Tottenham Hotspu
@@ -68,7 +68,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19631210-manchester-united-tottenham-hotspur@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19631210
 DTEND;VALUE=DATE:19631211
 SUMMARY:Manchester United 4-1 Tottenham Hotspur
@@ -77,7 +77,7 @@ LOCATION:Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19640226-manchester-united-sporting-portugal-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19640226
 DTEND;VALUE=DATE:19640227
 SUMMARY:UNITED | Cup Winners' Cup | Četrtfinala | 🏟️ | Sporting Portu
@@ -86,7 +86,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19640226-manchester-united-sporting-portugal@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19640226
 DTEND;VALUE=DATE:19640227
 SUMMARY:Manchester United 4-1 Sporting Portugal
@@ -95,7 +95,7 @@ LOCATION:Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19640318-sporting-portugal-manchester-united-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19640318
 DTEND;VALUE=DATE:19640319
 SUMMARY:UNITED | Cup Winners' Cup | Četrtfinala | ✈️ | Sporting Portug
@@ -105,7 +105,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: Estádio José Alvalade\, L
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19640318-sporting-portugal-manchester-united@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19640318
 DTEND;VALUE=DATE:19640319
 SUMMARY:Sporting Portugal 5-0 Manchester United
@@ -113,8 +113,149 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Estádio José Alvalade\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19830914-manchester-united-dukla-prague-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19830914
+DTEND;VALUE=DATE:19830915
+SUMMARY:UNITED | Cup Winners' Cup | Prvi krog | 🏟️ | Dukla Prague
+DESCRIPTION:European Cup Winners' Cup\nStadion: Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19830914-manchester-united-dukla-prague@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19830914
+DTEND;VALUE=DATE:19830915
+SUMMARY:Manchester United 1-1 Dukla Prague
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19830927-dukla-prague-manchester-united-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19830927
+DTEND;VALUE=DATE:19830928
+SUMMARY:UNITED | Cup Winners' Cup | Prvi krog | ✈️ | Dukla Prague
+DESCRIPTION:European Cup Winners' Cup\nStadion: Stadion Juliska\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19830927-dukla-prague-manchester-united@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19830927
+DTEND;VALUE=DATE:19830928
+SUMMARY:Dukla Prague 2-2 Manchester United
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Juliska\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19831019-spartak-varna-manchester-united-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19831019
+DTEND;VALUE=DATE:19831020
+SUMMARY:UNITED | Cup Winners' Cup | Drugi krog | ✈️ | Spartak Varna
+DESCRIPTION:European Cup Winners' Cup\nStadion: Yuri Gagarin Stadium\, Varn
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19831019-spartak-varna-manchester-united@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19831019
+DTEND;VALUE=DATE:19831020
+SUMMARY:Spartak Varna 1-2 Manchester United
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Yuri Gagarin Stadium\, Varna
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19831102-manchester-united-spartak-varna-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19831102
+DTEND;VALUE=DATE:19831103
+SUMMARY:UNITED | Cup Winners' Cup | Drugi krog | 🏟️ | Spartak Varna
+DESCRIPTION:European Cup Winners' Cup\nStadion: Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19831102-manchester-united-spartak-varna@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19831102
+DTEND;VALUE=DATE:19831103
+SUMMARY:Manchester United 2-0 Spartak Varna
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19840307-fc-barcelona-manchester-united-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19840307
+DTEND;VALUE=DATE:19840308
+SUMMARY:UNITED | Cup Winners' Cup | Četrtfinala | ✈️ | FC Barcelona 
+ 🇪🇸
+DESCRIPTION:European Cup Winners' Cup\nStadion: Estadio del FC Barcelona\, 
+ Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19840307-fc-barcelona-manchester-united@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19840307
+DTEND;VALUE=DATE:19840308
+SUMMARY:FC Barcelona 2-0 Manchester United
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Estadio del FC Barcelona\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19840321-manchester-united-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19840321
+DTEND;VALUE=DATE:19840322
+SUMMARY:UNITED | Cup Winners' Cup | Četrtfinala | 🏟️ | FC Barcelona 
+ 🇪🇸
+DESCRIPTION:European Cup Winners' Cup\nStadion: Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19840321-manchester-united-fc-barcelona@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19840321
+DTEND;VALUE=DATE:19840322
+SUMMARY:Manchester United 3-0 FC Barcelona
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19840411-manchester-united-juventus-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19840411
+DTEND;VALUE=DATE:19840412
+SUMMARY:UNITED | Cup Winners' Cup | Polfinala | 🏟️ | Juventus 🇮🇹
+DESCRIPTION:European Cup Winners' Cup\nStadion: Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19840411-manchester-united-juventus@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19840411
+DTEND;VALUE=DATE:19840412
+SUMMARY:Manchester United 1-1 Juventus
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19840425-juventus-manchester-united-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19840425
+DTEND;VALUE=DATE:19840426
+SUMMARY:UNITED | Cup Winners' Cup | Polfinala | ✈️ | Juventus 🇮🇹
+DESCRIPTION:European Cup Winners' Cup\nStadion: Stadio Comunale Vittorio Po
+ zzo\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19840425-juventus-manchester-united@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19840425
+DTEND;VALUE=DATE:19840426
+SUMMARY:Juventus 2-1 Manchester United
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadio Comunale Vittorio Pozzo\, Turin
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19900919-manchester-united-pecsi-munkas-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19900919
 DTEND;VALUE=DATE:19900920
 SUMMARY:UNITED | Cup Winners' Cup | Prvi krog | 🏟️ | Pécsi Munkás
@@ -122,7 +263,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19900919-manchester-united-pecsi-munkas@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19900919
 DTEND;VALUE=DATE:19900920
 SUMMARY:Manchester United 2-0 Pécsi Munkás
@@ -131,7 +272,7 @@ LOCATION:Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901003-pecsi-munkas-manchester-united-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19901003
 DTEND;VALUE=DATE:19901004
 SUMMARY:UNITED | Cup Winners' Cup | Prvi krog | ✈️ | Pécsi Munkás
@@ -139,7 +280,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: Stadion PMFC\, Pécs
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901003-pecsi-munkas-manchester-united@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19901003
 DTEND;VALUE=DATE:19901004
 SUMMARY:Pécsi Munkás 0-1 Manchester United
@@ -148,7 +289,7 @@ LOCATION:Stadion PMFC\, Pécs
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901023-manchester-united-wrexham-afc-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19901023
 DTEND;VALUE=DATE:19901024
 SUMMARY:UNITED | Cup Winners' Cup | Drugi krog | 🏟️ | Wrexham AFC
@@ -156,7 +297,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901023-manchester-united-wrexham-afc@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19901023
 DTEND;VALUE=DATE:19901024
 SUMMARY:Manchester United 3-0 Wrexham AFC
@@ -165,7 +306,7 @@ LOCATION:Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901107-wrexham-afc-manchester-united-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19901107
 DTEND;VALUE=DATE:19901108
 SUMMARY:UNITED | Cup Winners' Cup | Drugi krog | ✈️ | Wrexham AFC
@@ -173,7 +314,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: Racecourse Ground\, Wrexham
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901107-wrexham-afc-manchester-united@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19901107
 DTEND;VALUE=DATE:19901108
 SUMMARY:Wrexham AFC 0-2 Manchester United
@@ -182,7 +323,7 @@ LOCATION:Racecourse Ground\, Wrexham
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910306-manchester-united-montpellier-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19910306
 DTEND;VALUE=DATE:19910307
 SUMMARY:UNITED | Cup Winners' Cup | Četrtfinala | 🏟️ | Montpellier
@@ -190,7 +331,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910306-manchester-united-montpellier@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19910306
 DTEND;VALUE=DATE:19910307
 SUMMARY:Manchester United 1-1 Montpellier
@@ -199,7 +340,7 @@ LOCATION:Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910319-montpellier-manchester-united-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19910319
 DTEND;VALUE=DATE:19910320
 SUMMARY:UNITED | Cup Winners' Cup | Četrtfinala | ✈️ | Montpellier
@@ -208,7 +349,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: Stade de la Mosson\, Montpe
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910319-montpellier-manchester-united@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19910319
 DTEND;VALUE=DATE:19910320
 SUMMARY:Montpellier 0-2 Manchester United
@@ -217,7 +358,7 @@ LOCATION:Stade de la Mosson\, Montpellier
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910410-legia-warszawa-manchester-united-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19910410
 DTEND;VALUE=DATE:19910411
 SUMMARY:UNITED | Cup Winners' Cup | Polfinala | ✈️ | Legia Warszawa
@@ -226,7 +367,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: Stadion Wojska Polskiego\,
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910410-legia-warszawa-manchester-united@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19910410
 DTEND;VALUE=DATE:19910411
 SUMMARY:Legia Warszawa 1-3 Manchester United
@@ -235,7 +376,7 @@ LOCATION:Stadion Wojska Polskiego\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910424-manchester-united-legia-warszawa-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19910424
 DTEND;VALUE=DATE:19910425
 SUMMARY:UNITED | Cup Winners' Cup | Polfinala | 🏟️ | Legia Warszawa
@@ -243,7 +384,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910424-manchester-united-legia-warszawa@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19910424
 DTEND;VALUE=DATE:19910425
 SUMMARY:Manchester United 1-1 Legia Warszawa
@@ -252,7 +393,7 @@ LOCATION:Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910515-manchester-united-fc-barcelona-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19910515
 DTEND;VALUE=DATE:19910516
 SUMMARY:UNITED | Cup Winners' Cup | Finale | 🏟️ | FC Barcelona 🇪
@@ -262,7 +403,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: Stadion Feijenoord\, Rotter
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910515-manchester-united-fc-barcelona@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19910515
 DTEND;VALUE=DATE:19910516
 SUMMARY:Manchester United 2-1 FC Barcelona
@@ -271,7 +412,7 @@ LOCATION:Stadion Feijenoord\, Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910918-athinaikos-manchester-united-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19910918
 DTEND;VALUE=DATE:19910919
 SUMMARY:UNITED | Cup Winners' Cup | Prvi krog | ✈️ | Athinaikos
@@ -280,7 +421,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: Leoforos Alexandras Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910918-athinaikos-manchester-united@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19910918
 DTEND;VALUE=DATE:19910919
 SUMMARY:Athinaikos 0-0 Manchester United
@@ -289,7 +430,7 @@ LOCATION:Leoforos Alexandras Stadium\, Athens
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911002-manchester-united-athinaikos-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19911002
 DTEND;VALUE=DATE:19911003
 SUMMARY:UNITED | Cup Winners' Cup | Prvi krog | 🏟️ | Athinaikos
@@ -297,7 +438,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911002-manchester-united-athinaikos@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19911002
 DTEND;VALUE=DATE:19911003
 SUMMARY:Manchester United 2-0 Athinaikos
@@ -306,7 +447,7 @@ LOCATION:Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911023-atletico-madrid-manchester-united-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19911023
 DTEND;VALUE=DATE:19911024
 SUMMARY:UNITED | Cup Winners' Cup | Drugi krog | ✈️ | Atlético de Madr
@@ -316,7 +457,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: Estadio Vicente Calderón\,
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911023-atletico-madrid-manchester-united@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19911023
 DTEND;VALUE=DATE:19911024
 SUMMARY:Atlético de Madrid 3-0 Manchester United
@@ -325,7 +466,7 @@ LOCATION:Estadio Vicente Calderón\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911106-manchester-united-atletico-madrid-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19911106
 DTEND;VALUE=DATE:19911107
 SUMMARY:UNITED | Cup Winners' Cup | Drugi krog | 🏟️ | Atlético de Mad
@@ -334,7 +475,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911106-manchester-united-atletico-madrid@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19911106
 DTEND;VALUE=DATE:19911107
 SUMMARY:Manchester United 1-1 Atlético de Madrid

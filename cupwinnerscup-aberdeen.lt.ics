@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:cupwinnerscup-19670906-aberdeen-kr-reykjavik-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19670906
 DTEND;VALUE=DATE:19670907
 SUMMARY:ABERDEEN | Cup Winners' Cup | Pirmasis etapas | 🏟️ | KR Reykja
@@ -18,7 +18,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadionas: Pittodrie Stadium\, Aberd
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19670906-aberdeen-kr-reykjavik@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19670906
 DTEND;VALUE=DATE:19670907
 SUMMARY:Aberdeen 10-0 KR Reykjavik
@@ -27,7 +27,7 @@ LOCATION:Pittodrie Stadium\, Aberdeen
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19670913-kr-reykjavik-aberdeen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19670913
 DTEND;VALUE=DATE:19670914
 SUMMARY:ABERDEEN | Cup Winners' Cup | Pirmasis etapas | ✈️ | KR Reykjav
@@ -37,7 +37,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadionas: Laugardalsvöllur\, Reykj
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19670913-kr-reykjavik-aberdeen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19670913
 DTEND;VALUE=DATE:19670914
 SUMMARY:KR Reykjavik 1-4 Aberdeen
@@ -46,7 +46,7 @@ LOCATION:Laugardalsvöllur\, Reykjavík
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19671129-standard-liege-aberdeen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19671129
 DTEND;VALUE=DATE:19671130
 SUMMARY:ABERDEEN | Cup Winners' Cup | Antrasis etapas | ✈️ | Standard L
@@ -56,7 +56,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadionas: Stade Maurice Dufrasne\,
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19671129-standard-liege-aberdeen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19671129
 DTEND;VALUE=DATE:19671130
 SUMMARY:Standard Liège 3-0 Aberdeen
@@ -65,7 +65,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19671206-aberdeen-standard-liege-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19671206
 DTEND;VALUE=DATE:19671207
 SUMMARY:ABERDEEN | Cup Winners' Cup | Antrasis etapas | 🏟️ | Standard 
@@ -75,7 +75,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadionas: Pittodrie Stadium\, Aberd
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19671206-aberdeen-standard-liege@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19671206
 DTEND;VALUE=DATE:19671207
 SUMMARY:Aberdeen 2-0 Standard Liège
@@ -84,7 +84,7 @@ LOCATION:Pittodrie Stadium\, Aberdeen
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19700916-aberdeen-budapest-honved-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19700916
 DTEND;VALUE=DATE:19700917
 SUMMARY:ABERDEEN | Cup Winners' Cup | Pirmasis etapas | 🏟️ | Budapest 
@@ -94,7 +94,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadionas: Pittodrie Stadium\, Aberd
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19700916-aberdeen-budapest-honved@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19700916
 DTEND;VALUE=DATE:19700917
 SUMMARY:Aberdeen 3-1 Budapest Honvéd
@@ -103,7 +103,7 @@ LOCATION:Pittodrie Stadium\, Aberdeen
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19700930-budapest-honved-aberdeen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19700930
 DTEND;VALUE=DATE:19701001
 SUMMARY:ABERDEEN | Cup Winners' Cup | Pirmasis etapas | ✈️ | Budapest H
@@ -113,7 +113,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadionas: Bozsik József Stadion\,
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19700930-budapest-honved-aberdeen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19700930
 DTEND;VALUE=DATE:19701001
 SUMMARY:Budapest Honvéd 3-1 Aberdeen
@@ -121,8 +121,84 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Bozsik József Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19780913-marek-stanke-dimitrov-aberdeen-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19780913
+DTEND;VALUE=DATE:19780914
+SUMMARY:ABERDEEN | Cup Winners' Cup | Pirmasis etapas | ✈️ | Marek Stan
+ ke Dimitrov
+DESCRIPTION:European Cup Winners' Cup\nStadionas: Stadion Bonchuk\, Dupnits
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19780913-marek-stanke-dimitrov-aberdeen@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19780913
+DTEND;VALUE=DATE:19780914
+SUMMARY:Marek Stanke Dimitrov 3-2 Aberdeen
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Bonchuk\, Dupnitsa
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19780927-aberdeen-marek-stanke-dimitrov-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:ABERDEEN | Cup Winners' Cup | Pirmasis etapas | 🏟️ | Marek Sta
+ nke Dimitrov
+DESCRIPTION:European Cup Winners' Cup\nStadionas: Pittodrie Stadium\, Aberd
+ een
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19780927-aberdeen-marek-stanke-dimitrov@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:Aberdeen 3-0 Marek Stanke Dimitrov
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Pittodrie Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19781018-fortuna-dusseldorf-aberdeen-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19781018
+DTEND;VALUE=DATE:19781019
+SUMMARY:ABERDEEN | Cup Winners' Cup | Antrasis etapas | ✈️ | Fortuna D
+ üsseldorf
+DESCRIPTION:European Cup Winners' Cup\nStadionas: Rheinstadion\, Düsseldor
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19781018-fortuna-dusseldorf-aberdeen@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19781018
+DTEND;VALUE=DATE:19781019
+SUMMARY:Fortuna Düsseldorf 3-0 Aberdeen
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Rheinstadion\, Düsseldorf
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19781101-aberdeen-fortuna-dusseldorf-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19781101
+DTEND;VALUE=DATE:19781102
+SUMMARY:ABERDEEN | Cup Winners' Cup | Antrasis etapas | 🏟️ | Fortuna D
+ üsseldorf
+DESCRIPTION:European Cup Winners' Cup\nStadionas: Pittodrie Stadium\, Aberd
+ een
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19781101-aberdeen-fortuna-dusseldorf@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19781101
+DTEND;VALUE=DATE:19781102
+SUMMARY:Aberdeen 2-0 Fortuna Düsseldorf
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Pittodrie Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19820818-aberdeen-sion-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19820818
 DTEND;VALUE=DATE:19820819
 SUMMARY:ABERDEEN | Cup Winners' Cup | Preliminarus etapas | 🏟️ | Sion
@@ -131,7 +207,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadionas: Pittodrie Stadium\, Aberd
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19820818-aberdeen-sion@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19820818
 DTEND;VALUE=DATE:19820819
 SUMMARY:Aberdeen 7-0 Sion
@@ -140,7 +216,7 @@ LOCATION:Pittodrie Stadium\, Aberdeen
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19820901-sion-aberdeen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19820901
 DTEND;VALUE=DATE:19820902
 SUMMARY:ABERDEEN | Cup Winners' Cup | Preliminarus etapas | ✈️ | Sion
@@ -148,7 +224,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadionas: Stade Tourbillon\, Sion
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19820901-sion-aberdeen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19820901
 DTEND;VALUE=DATE:19820902
 SUMMARY:Sion 1-4 Aberdeen
@@ -157,7 +233,7 @@ LOCATION:Stade Tourbillon\, Sion
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19820915-aberdeen-dinamo-tirana-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19820915
 DTEND;VALUE=DATE:19820916
 SUMMARY:ABERDEEN | Cup Winners' Cup | Pirmasis etapas | 🏟️ | Dinamo Ti
@@ -167,7 +243,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadionas: Pittodrie Stadium\, Aberd
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19820915-aberdeen-dinamo-tirana@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19820915
 DTEND;VALUE=DATE:19820916
 SUMMARY:Aberdeen 1-0 Dinamo Tirana
@@ -176,7 +252,7 @@ LOCATION:Pittodrie Stadium\, Aberdeen
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19820929-dinamo-tirana-aberdeen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19820929
 DTEND;VALUE=DATE:19820930
 SUMMARY:ABERDEEN | Cup Winners' Cup | Pirmasis etapas | ✈️ | Dinamo Tir
@@ -186,7 +262,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadionas: Qemal Stafa Stadium\, Tir
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19820929-dinamo-tirana-aberdeen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19820929
 DTEND;VALUE=DATE:19820930
 SUMMARY:Dinamo Tirana 0-0 Aberdeen
@@ -195,7 +271,7 @@ LOCATION:Qemal Stafa Stadium\, Tirana
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19821020-aberdeen-lech-poznan-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19821020
 DTEND;VALUE=DATE:19821021
 SUMMARY:ABERDEEN | Cup Winners' Cup | Antrasis etapas | 🏟️ | Lech Pozn
@@ -205,7 +281,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadionas: Pittodrie Stadium\, Aberd
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19821020-aberdeen-lech-poznan@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19821020
 DTEND;VALUE=DATE:19821021
 SUMMARY:Aberdeen 2-0 Lech Poznań
@@ -214,7 +290,7 @@ LOCATION:Pittodrie Stadium\, Aberdeen
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19821103-lech-poznan-aberdeen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19821103
 DTEND;VALUE=DATE:19821104
 SUMMARY:ABERDEEN | Cup Winners' Cup | Antrasis etapas | ✈️ | Lech Pozna
@@ -223,7 +299,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadionas: Stadion Miejski\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19821103-lech-poznan-aberdeen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19821103
 DTEND;VALUE=DATE:19821104
 SUMMARY:Lech Poznań 0-1 Aberdeen
@@ -232,7 +308,7 @@ LOCATION:Stadion Miejski\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19830302-bayern-munchen-aberdeen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19830302
 DTEND;VALUE=DATE:19830303
 SUMMARY:ABERDEEN | Cup Winners' Cup | Ketvirtfinaliai | ✈️ | Bayern Mü
@@ -241,7 +317,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadionas: Olympiastadion\, Munich
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19830302-bayern-munchen-aberdeen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19830302
 DTEND;VALUE=DATE:19830303
 SUMMARY:Bayern München 0-0 Aberdeen
@@ -250,7 +326,7 @@ LOCATION:Olympiastadion\, Munich
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19830316-aberdeen-bayern-munchen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19830316
 DTEND;VALUE=DATE:19830317
 SUMMARY:ABERDEEN | Cup Winners' Cup | Ketvirtfinaliai | 🏟️ | Bayern M
@@ -260,7 +336,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadionas: Pittodrie Stadium\, Aberd
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19830316-aberdeen-bayern-munchen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19830316
 DTEND;VALUE=DATE:19830317
 SUMMARY:Aberdeen 3-2 Bayern München
@@ -269,7 +345,7 @@ LOCATION:Pittodrie Stadium\, Aberdeen
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19830406-aberdeen-krc-genk-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19830406
 DTEND;VALUE=DATE:19830407
 SUMMARY:ABERDEEN | Cup Winners' Cup | Pusfinaliai | 🏟️ | KRC Genk
@@ -278,7 +354,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadionas: Pittodrie Stadium\, Aberd
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19830406-aberdeen-krc-genk@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19830406
 DTEND;VALUE=DATE:19830407
 SUMMARY:Aberdeen 5-1 KRC Genk
@@ -287,7 +363,7 @@ LOCATION:Pittodrie Stadium\, Aberdeen
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19830419-krc-genk-aberdeen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19830419
 DTEND;VALUE=DATE:19830420
 SUMMARY:ABERDEEN | Cup Winners' Cup | Pusfinaliai | ✈️ | KRC Genk
@@ -296,7 +372,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadionas: Andre Dumontstadion\, Gen
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19830419-krc-genk-aberdeen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19830419
 DTEND;VALUE=DATE:19830420
 SUMMARY:KRC Genk 1-0 Aberdeen
@@ -305,7 +381,7 @@ LOCATION:Andre Dumontstadion\, Genk
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19830511-aberdeen-real-madrid-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19830511
 DTEND;VALUE=DATE:19830512
 SUMMARY:ABERDEEN | Cup Winners' Cup | Finalas | 🏟️ | Real Madrid 🇪
@@ -315,7 +391,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadionas: Nya Ullevi\, Gothenburg\,
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19830511-aberdeen-real-madrid@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19830511
 DTEND;VALUE=DATE:19830512
 SUMMARY:Aberdeen 2-1 Real Madrid
@@ -323,8 +399,188 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Nya Ullevi\, Gothenburg\, Sweden
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19830914-ia-akranes-aberdeen-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19830914
+DTEND;VALUE=DATE:19830915
+SUMMARY:ABERDEEN | Cup Winners' Cup | Pirmasis etapas | ✈️ | ÍA Akrane
+ s
+DESCRIPTION:European Cup Winners' Cup\nStadionas: Laugardalsvöllur\, Reykj
+ avík
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19830914-ia-akranes-aberdeen@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19830914
+DTEND;VALUE=DATE:19830915
+SUMMARY:ÍA Akranes 1-2 Aberdeen
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19830928-aberdeen-ia-akranes-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19830928
+DTEND;VALUE=DATE:19830929
+SUMMARY:ABERDEEN | Cup Winners' Cup | Pirmasis etapas | 🏟️ | ÍA Akran
+ es
+DESCRIPTION:European Cup Winners' Cup\nStadionas: Pittodrie Stadium\, Aberd
+ een
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19830928-aberdeen-ia-akranes@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19830928
+DTEND;VALUE=DATE:19830929
+SUMMARY:Aberdeen 1-1 ÍA Akranes
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Pittodrie Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19831019-beveren-aberdeen-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19831019
+DTEND;VALUE=DATE:19831020
+SUMMARY:ABERDEEN | Cup Winners' Cup | Antrasis etapas | ✈️ | Beveren
+DESCRIPTION:European Cup Winners' Cup\nStadionas: Freethiel\, Beveren
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19831019-beveren-aberdeen@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19831019
+DTEND;VALUE=DATE:19831020
+SUMMARY:Beveren 0-0 Aberdeen
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Freethiel\, Beveren
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19831102-aberdeen-beveren-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19831102
+DTEND;VALUE=DATE:19831103
+SUMMARY:ABERDEEN | Cup Winners' Cup | Antrasis etapas | 🏟️ | Beveren
+DESCRIPTION:European Cup Winners' Cup\nStadionas: Pittodrie Stadium\, Aberd
+ een
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19831102-aberdeen-beveren@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19831102
+DTEND;VALUE=DATE:19831103
+SUMMARY:Aberdeen 4-1 Beveren
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Pittodrie Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19840307-ujpest-aberdeen-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19840307
+DTEND;VALUE=DATE:19840308
+SUMMARY:ABERDEEN | Cup Winners' Cup | Ketvirtfinaliai | ✈️ | Újpest
+DESCRIPTION:European Cup Winners' Cup\nStadionas: Megyeri úti Stadion\, Bu
+ dapest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19840307-ujpest-aberdeen@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19840307
+DTEND;VALUE=DATE:19840308
+SUMMARY:Újpest 2-0 Aberdeen
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Megyeri úti Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19840321-aberdeen-ujpest-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19840321
+DTEND;VALUE=DATE:19840322
+SUMMARY:ABERDEEN | Cup Winners' Cup | Ketvirtfinaliai | 🏟️ | Újpest
+DESCRIPTION:European Cup Winners' Cup\nStadionas: Pittodrie Stadium\, Aberd
+ een
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19840321-aberdeen-ujpest@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19840321
+DTEND;VALUE=DATE:19840322
+SUMMARY:Aberdeen 3-0 Újpest
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Pittodrie Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19840411-porto-aberdeen-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19840411
+DTEND;VALUE=DATE:19840412
+SUMMARY:ABERDEEN | Cup Winners' Cup | Pusfinaliai | ✈️ | Porto
+DESCRIPTION:European Cup Winners' Cup\nStadionas: Estádio das Antas\, Port
+ o
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19840411-porto-aberdeen@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19840411
+DTEND;VALUE=DATE:19840412
+SUMMARY:Porto 1-0 Aberdeen
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Estádio das Antas\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19840425-aberdeen-porto-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19840425
+DTEND;VALUE=DATE:19840426
+SUMMARY:ABERDEEN | Cup Winners' Cup | Pusfinaliai | 🏟️ | Porto
+DESCRIPTION:European Cup Winners' Cup\nStadionas: Pittodrie Stadium\, Aberd
+ een
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19840425-aberdeen-porto@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19840425
+DTEND;VALUE=DATE:19840426
+SUMMARY:Aberdeen 0-1 Porto
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Pittodrie Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19860917-aberdeen-sion-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19860917
+DTEND;VALUE=DATE:19860918
+SUMMARY:ABERDEEN | Cup Winners' Cup | Pirmasis etapas | 🏟️ | Sion
+DESCRIPTION:European Cup Winners' Cup\nStadionas: Pittodrie Stadium\, Aberd
+ een
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19860917-aberdeen-sion@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19860917
+DTEND;VALUE=DATE:19860918
+SUMMARY:Aberdeen 2-1 Sion
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Pittodrie Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19861001-sion-aberdeen-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19861001
+DTEND;VALUE=DATE:19861002
+SUMMARY:ABERDEEN | Cup Winners' Cup | Pirmasis etapas | ✈️ | Sion
+DESCRIPTION:European Cup Winners' Cup\nStadionas: Stade Tourbillon\, Sion
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19861001-sion-aberdeen@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19861001
+DTEND;VALUE=DATE:19861002
+SUMMARY:Sion 3-0 Aberdeen
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stade Tourbillon\, Sion
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19900919-nea-salamis-aberdeen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19900919
 DTEND;VALUE=DATE:19900920
 SUMMARY:ABERDEEN | Cup Winners' Cup | Pirmasis etapas | ✈️ | Nea Salami
@@ -334,7 +590,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadionas: Tsirion Stadium\, Limasso
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19900919-nea-salamis-aberdeen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19900919
 DTEND;VALUE=DATE:19900920
 SUMMARY:Nea Salamis 0-2 Aberdeen
@@ -343,7 +599,7 @@ LOCATION:Tsirion Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901003-aberdeen-nea-salamis-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19901003
 DTEND;VALUE=DATE:19901004
 SUMMARY:ABERDEEN | Cup Winners' Cup | Pirmasis etapas | 🏟️ | Nea Salam
@@ -353,7 +609,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadionas: Pittodrie Stadium\, Aberd
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901003-aberdeen-nea-salamis@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19901003
 DTEND;VALUE=DATE:19901004
 SUMMARY:Aberdeen 3-0 Nea Salamis
@@ -362,7 +618,7 @@ LOCATION:Pittodrie Stadium\, Aberdeen
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901024-aberdeen-legia-warszawa-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19901024
 DTEND;VALUE=DATE:19901025
 SUMMARY:ABERDEEN | Cup Winners' Cup | Antrasis etapas | 🏟️ | Legia War
@@ -372,7 +628,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadionas: Pittodrie Stadium\, Aberd
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901024-aberdeen-legia-warszawa@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19901024
 DTEND;VALUE=DATE:19901025
 SUMMARY:Aberdeen 0-0 Legia Warszawa
@@ -381,7 +637,7 @@ LOCATION:Pittodrie Stadium\, Aberdeen
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901107-legia-warszawa-aberdeen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19901107
 DTEND;VALUE=DATE:19901108
 SUMMARY:ABERDEEN | Cup Winners' Cup | Antrasis etapas | ✈️ | Legia Wars
@@ -391,7 +647,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadionas: Stadion Wojska Polskiego\
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901107-legia-warszawa-aberdeen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19901107
 DTEND;VALUE=DATE:19901108
 SUMMARY:Legia Warszawa 1-0 Aberdeen
@@ -400,7 +656,7 @@ LOCATION:Stadion Wojska Polskiego\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19930914-valur-aberdeen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19930914
 DTEND;VALUE=DATE:19930915
 SUMMARY:ABERDEEN | Cup Winners' Cup | Pirmasis etapas | ✈️ | Valur
@@ -409,7 +665,7 @@ DESCRIPTION:Rungtynių pradžia: 20:00 (Europe/Madrid) · European Cup Winn
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19930914-valur-aberdeen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART:19930914T180000Z
 DTEND:19930914T194500Z
 SUMMARY:Valur 0-3 Aberdeen
@@ -418,7 +674,7 @@ LOCATION:Laugardalsvöllur\, Reykjavík
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19930929-aberdeen-valur-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19930929
 DTEND;VALUE=DATE:19930930
 SUMMARY:ABERDEEN | Cup Winners' Cup | Pirmasis etapas | 🏟️ | Valur
@@ -427,7 +683,7 @@ DESCRIPTION:Rungtynių pradžia: 18:30 (Europe/Madrid) · European Cup Winn
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19930929-aberdeen-valur@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART:19930929T173000Z
 DTEND:19930929T191500Z
 SUMMARY:Aberdeen 4-0 Valur
@@ -436,7 +692,7 @@ LOCATION:Pittodrie Stadium\, Aberdeen
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19931020-torino-aberdeen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19931020
 DTEND;VALUE=DATE:19931021
 SUMMARY:ABERDEEN | Cup Winners' Cup | Antrasis etapas | ✈️ | Torino
@@ -445,7 +701,7 @@ DESCRIPTION:Rungtynių pradžia: 19:30 (Europe/Madrid) · European Cup Winn
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19931020-torino-aberdeen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART:19931020T183000Z
 DTEND:19931020T201500Z
 SUMMARY:Torino 3-2 Aberdeen
@@ -454,7 +710,7 @@ LOCATION:Stadio Delle Alpi\, Turin
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19931103-aberdeen-torino-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19931103
 DTEND;VALUE=DATE:19931104
 SUMMARY:ABERDEEN | Cup Winners' Cup | Antrasis etapas | 🏟️ | Torino
@@ -463,7 +719,7 @@ DESCRIPTION:Rungtynių pradžia: 19:30 (Europe/Madrid) · European Cup Winn
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19931103-aberdeen-torino@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART:19931103T183000Z
 DTEND:19931103T201500Z
 SUMMARY:Aberdeen 1-2 Torino
