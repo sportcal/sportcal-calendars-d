@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Lyn · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, 1. divi
- sjon\, Fairs Cup\, Norwegian Cup.
-X-SPORTCAL-COMBINED:champions,cupwinnerscup,divisjon1no,fairscup,norwegianc
- up
+ sjon\, Europa League\, Fairs Cup\, Norwegian Cup.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,divisjon1no,europa,fairscup,nor
+ wegiancup
 BEGIN:VEVENT
 UID:champions-19630910-lyn-borussia-dortmund-dia@sportcal
 DTSTAMP:20261216T160113Z
@@ -318,6 +318,76 @@ DTSTART;VALUE=DATE:19691001
 DTEND;VALUE=DATE:19691002
 SUMMARY:Lyn 0-6 Leeds United
 DESCRIPTION:UEFA Liga prvaka
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720913-lyn-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:LYN | Europska liga | Prvo kolo | 🏟️ | Tottenham Hotspur
+DESCRIPTION:UEFA Europska liga\nStadion: Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720913-lyn-tottenham-hotspur@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:Lyn 3-6 Tottenham Hotspur
+DESCRIPTION:UEFA Europska liga
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720927-tottenham-hotspur-lyn-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:LYN | Europska liga | Prvo kolo | ✈️ | Tottenham Hotspur
+DESCRIPTION:UEFA Europska liga\nStadion: White Hart Lane\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720927-tottenham-hotspur-lyn@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:Tottenham Hotspur 6-0 Lyn
+DESCRIPTION:UEFA Europska liga
+LOCATION:White Hart Lane\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030924-paok-lyn-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20030924
+DTEND;VALUE=DATE:20030925
+SUMMARY:LYN | Europska liga | Prvo kolo | ✈️ | PAOK 🇬🇷
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030924-paok-lyn@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20030924T183000Z
+DTEND:20030924T201500Z
+SUMMARY:PAOK 0-1 Lyn
+DESCRIPTION:UEFA Europska liga
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031015-lyn-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20031015
+DTEND;VALUE=DATE:20031016
+SUMMARY:LYN | Europska liga | Prvo kolo | 🏟️ | PAOK 🇬🇷
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031015-lyn-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20031015T170000Z
+DTEND:20031015T184500Z
+SUMMARY:Lyn 0-3 PAOK
+DESCRIPTION:UEFA Europska liga
 LOCATION:Ullevaal Stadion\, Oslo
 END:VEVENT
 BEGIN:VEVENT

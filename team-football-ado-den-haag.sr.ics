@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:ADO Den Haag · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Cup Winners' Cup\, Eerste Divisie\, Er
- edivisie.
-X-SPORTCAL-COMBINED:cupwinnerscup,eerstedivisie,eredivisie
+ edivisie\, Europa League.
+X-SPORTCAL-COMBINED:cupwinnerscup,eerstedivisie,eredivisie,europa
 BEGIN:VEVENT
 UID:cupwinnerscup-19680919-ado-den-haag-gak-dia@sportcal
 DTSTAMP:20261217T013910Z
@@ -78,6 +78,78 @@ DTEND;VALUE=DATE:19681128
 SUMMARY:1. FC Köln 3-0 ADO Den Haag
 DESCRIPTION:European Cup Winners' Cup
 LOCATION:Müngersdorfer Stadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710914-ado-den-haag-aris-bonnevoie-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710914
+DTEND;VALUE=DATE:19710915
+SUMMARY:ADO DEN HAAG | Liga Evrope | Prvo kolo | 🏟️ | Aris Bonnevoie
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Liga Evrope\nStadion: Z
+ uiderpark Stadion\, The Hague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710914-ado-den-haag-aris-bonnevoie@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19710914T180000Z
+DTEND:19710914T194500Z
+SUMMARY:ADO Den Haag 5-0 Aris Bonnevoie
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Zuiderpark Stadion\, The Hague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710928-aris-bonnevoie-ado-den-haag-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710928
+DTEND;VALUE=DATE:19710929
+SUMMARY:ADO DEN HAAG | Liga Evrope | Prvo kolo | ✈️ | Aris Bonnevoie
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Liga Evrope\nStadion: S
+ tade Camille Polfer\, Luxembourg City
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710928-aris-bonnevoie-ado-den-haag@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19710928T180000Z
+DTEND:19710928T194500Z
+SUMMARY:Aris Bonnevoie 2-2 ADO Den Haag
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Stade Camille Polfer\, Luxembourg City
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711020-ado-den-haag-wolverhampton-wanderers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711020
+DTEND;VALUE=DATE:19711021
+SUMMARY:ADO DEN HAAG | Liga Evrope | Drugo kolo | 🏟️ | Wolverhampton W
+ anderers
+DESCRIPTION:UEFA Liga Evrope\nStadion: Zuiderpark Stadion\, The Hague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711020-ado-den-haag-wolverhampton-wanderers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711020
+DTEND;VALUE=DATE:19711021
+SUMMARY:ADO Den Haag 1-3 Wolverhampton Wanderers
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Zuiderpark Stadion\, The Hague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711103-wolverhampton-wanderers-ado-den-haag-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711103
+DTEND;VALUE=DATE:19711104
+SUMMARY:ADO DEN HAAG | Liga Evrope | Drugo kolo | ✈️ | Wolverhampton Wa
+ nderers
+DESCRIPTION:UEFA Liga Evrope\nStadion: Molineux Stadium\, Wolverhampton
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711103-wolverhampton-wanderers-ado-den-haag@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711103
+DTEND;VALUE=DATE:19711104
+SUMMARY:Wolverhampton Wanderers 4-0 ADO Den Haag
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Molineux Stadium\, Wolverhampton
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20180812-ado-den-haag-fc-emmen-dia@sportcal

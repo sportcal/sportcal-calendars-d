@@ -4,10 +4,10 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Sliema Wanderers · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Fairs C
- up\, FA Trophy\, Malta Premier.
-X-SPORTCAL-COMBINED:champions,cupwinnerscup,fairscup,maltesecup,malteseprem
- ier
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Europa 
+ League\, Fairs Cup\, FA Trophy\, Malta Premier.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,europa,fairscup,maltesecup,malt
+ esepremier
 BEGIN:VEVENT
 UID:cupwinnerscup-19630915-sliema-wanderers-borough-united-dia@sportcal
 DTSTAMP:20261217T013910Z
@@ -358,6 +358,76 @@ DESCRIPTION:UEFA Liga prvaka
 LOCATION:Stadion Ernesta Pohla\, Zabrze
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19730922-sliema-wanderers-lokomotiv-plovdiv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730922
+DTEND;VALUE=DATE:19730923
+SUMMARY:SLIEMA | Europska liga | Prvo kolo | 🏟️ | Lokomotiv Plovdiv
+DESCRIPTION:UEFA Europska liga\nStadion: Empire Stadium\, Gżira
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730922-sliema-wanderers-lokomotiv-plovdiv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730922
+DTEND;VALUE=DATE:19730923
+SUMMARY:Sliema Wanderers 0-2 Lokomotiv Plovdiv
+DESCRIPTION:UEFA Europska liga
+LOCATION:Empire Stadium\, Gżira
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731002-lokomotiv-plovdiv-sliema-wanderers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731002
+DTEND;VALUE=DATE:19731003
+SUMMARY:SLIEMA | Europska liga | Prvo kolo | ✈️ | Lokomotiv Plovdiv
+DESCRIPTION:UEFA Europska liga\nStadion: Stadion Lokomotiv\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731002-lokomotiv-plovdiv-sliema-wanderers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731002
+DTEND;VALUE=DATE:19731003
+SUMMARY:Lokomotiv Plovdiv 1-0 Sliema Wanderers
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadion Lokomotiv\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750924-sliema-wanderers-sporting-portugal-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19750924
+DTEND;VALUE=DATE:19750925
+SUMMARY:SLIEMA | Europska liga | Prvo kolo | 🏟️ | Sporting Portugal 
+ 🇵🇹
+DESCRIPTION:UEFA Europska liga\nStadion: Empire Stadium\, Gżira
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750924-sliema-wanderers-sporting-portugal@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19750924
+DTEND;VALUE=DATE:19750925
+SUMMARY:Sliema Wanderers 1-2 Sporting Portugal
+DESCRIPTION:UEFA Europska liga
+LOCATION:Empire Stadium\, Gżira
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751001-sporting-portugal-sliema-wanderers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751001
+DTEND;VALUE=DATE:19751002
+SUMMARY:SLIEMA | Europska liga | Prvo kolo | ✈️ | Sporting Portugal 
+ 🇵🇹
+DESCRIPTION:UEFA Europska liga\nStadion: Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751001-sporting-portugal-sliema-wanderers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751001
+DTEND;VALUE=DATE:19751002
+SUMMARY:Sporting Portugal 3-1 Sliema Wanderers
+DESCRIPTION:UEFA Europska liga
+LOCATION:Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19760914-sliema-wanderers-tps-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19760914
@@ -390,6 +460,114 @@ DTEND;VALUE=DATE:19760929
 SUMMARY:TPS 1-0 Sliema Wanderers
 DESCRIPTION:UEFA Liga prvaka
 LOCATION:Kupittaa\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770913-eintracht-frankfurt-sliema-wanderers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770913
+DTEND;VALUE=DATE:19770914
+SUMMARY:SLIEMA | Europska liga | Prvo kolo | ✈️ | Eintracht Frankfurt 
+ 🇩🇪
+DESCRIPTION:UEFA Europska liga\nStadion: Waldstadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770913-eintracht-frankfurt-sliema-wanderers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770913
+DTEND;VALUE=DATE:19770914
+SUMMARY:Eintracht Frankfurt 5-0 Sliema Wanderers
+DESCRIPTION:UEFA Europska liga
+LOCATION:Waldstadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770928-sliema-wanderers-eintracht-frankfurt-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770928
+DTEND;VALUE=DATE:19770929
+SUMMARY:SLIEMA | Europska liga | Prvo kolo | 🏟️ | Eintracht Frankfurt 
+ 🇩🇪
+DESCRIPTION:UEFA Europska liga\nStadion: Empire Stadium\, Gżira
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770928-sliema-wanderers-eintracht-frankfurt@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770928
+DTEND;VALUE=DATE:19770929
+SUMMARY:Sliema Wanderers 0-0 Eintracht Frankfurt
+DESCRIPTION:UEFA Europska liga
+LOCATION:Empire Stadium\, Gżira
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800916-sliema-wanderers-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800916
+DTEND;VALUE=DATE:19800917
+SUMMARY:SLIEMA | Europska liga | Prvo kolo | 🏟️ | FC Barcelona 🇪
+ 🇸
+DESCRIPTION:UEFA Europska liga\nStadion: Ta' Qali National Stadium\, Ta' Qa
+ li
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800916-sliema-wanderers-fc-barcelona@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800916
+DTEND;VALUE=DATE:19800917
+SUMMARY:Sliema Wanderers 0-2 FC Barcelona
+DESCRIPTION:UEFA Europska liga
+LOCATION:Ta' Qali National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801001-fc-barcelona-sliema-wanderers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:SLIEMA | Europska liga | Prvo kolo | ✈️ | FC Barcelona 🇪🇸
+DESCRIPTION:UEFA Europska liga\nStadion: Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801001-fc-barcelona-sliema-wanderers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:FC Barcelona 1-0 Sliema Wanderers
+DESCRIPTION:UEFA Europska liga
+LOCATION:Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810916-aris-thessaloniki-sliema-wanderers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19810916
+DTEND;VALUE=DATE:19810917
+SUMMARY:SLIEMA | Europska liga | Prvo kolo | ✈️ | Aris Thessaloniki
+DESCRIPTION:Početak: 15:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Kleanthis Vikelidis Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810916-aris-thessaloniki-sliema-wanderers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19810916T134500Z
+DTEND:19810916T153000Z
+SUMMARY:Aris Thessaloniki 4-0 Sliema Wanderers
+DESCRIPTION:UEFA Europska liga
+LOCATION:Kleanthis Vikelidis Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810930-sliema-wanderers-aris-thessaloniki-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19810930
+DTEND;VALUE=DATE:19811001
+SUMMARY:SLIEMA | Europska liga | Prvo kolo | 🏟️ | Aris Thessaloniki
+DESCRIPTION:Početak: 14:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Ta' Qali National Stadium\, Attard
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810930-sliema-wanderers-aris-thessaloniki@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19810930T134500Z
+DTEND:19810930T153000Z
+SUMMARY:Sliema Wanderers 2-4 Aris Thessaloniki
+DESCRIPTION:UEFA Europska liga
+LOCATION:Ta' Qali National Stadium\, Attard
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19820915-swansea-city-sliema-wanderers-dia@sportcal
@@ -459,6 +637,41 @@ DTEND;VALUE=DATE:19870930
 SUMMARY:Sliema Wanderers 0-4 Vllaznia
 DESCRIPTION:European Cup Winners' Cup
 LOCATION:Ta' Qali\, Attard
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-sliema-wanderers-victoria-bucuresti-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:SLIEMA | Europska liga | Prvo kolo | 🏟️ | Victoria București
+DESCRIPTION:UEFA Europska liga\nStadion: National Stadium\, Ta' Qali\, Atta
+ rd
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-sliema-wanderers-victoria-bucuresti@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:Sliema Wanderers 0-2 Victoria București
+DESCRIPTION:UEFA Europska liga
+LOCATION:National Stadium\, Ta' Qali\, Attard
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-victoria-bucuresti-sliema-wanderers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:SLIEMA | Europska liga | Prvo kolo | ✈️ | Victoria București
+DESCRIPTION:UEFA Europska liga\nStadion: Stadionul Victoria\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-victoria-bucuresti-sliema-wanderers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:Victoria București 6-1 Sliema Wanderers
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Victoria\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19890913-sliema-wanderers-kf-tirana-dia@sportcal
@@ -565,6 +778,82 @@ DTEND:19930902T184500Z
 SUMMARY:Degerfors 3-0 Sliema Wanderers
 DESCRIPTION:European Cup Winners' Cup
 LOCATION:Stora Valla\, Degerfors
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-omonia-nicosia-sliema-wanderers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950808
+DTEND;VALUE=DATE:19950809
+SUMMARY:SLIEMA | Europska liga | Preliminarno kolo | ✈️ | Omonia Nicosi
+ a 🇨🇾
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-omonia-nicosia-sliema-wanderers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950808T170000Z
+DTEND:19950808T184500Z
+SUMMARY:Omonia Nicosia 3-0 Sliema Wanderers
+DESCRIPTION:UEFA Europska liga
+LOCATION:Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-sliema-wanderers-omonia-nicosia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950822
+DTEND;VALUE=DATE:19950823
+SUMMARY:SLIEMA | Europska liga | Preliminarno kolo | 🏟️ | Omonia Nicos
+ ia 🇨🇾
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-sliema-wanderers-omonia-nicosia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950822T180000Z
+DTEND:19950822T194500Z
+SUMMARY:Sliema Wanderers 1-2 Omonia Nicosia
+DESCRIPTION:UEFA Europska liga
+LOCATION:National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960717-sliema-wanderers-margveti-zestaponi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19960717
+DTEND;VALUE=DATE:19960718
+SUMMARY:SLIEMA | Europska liga | Preliminarno kolo | 🏟️ | Margveti Zes
+ taponi
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960717-sliema-wanderers-margveti-zestaponi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19960717T180000Z
+DTEND:19960717T194500Z
+SUMMARY:Sliema Wanderers 1-3 Margveti Zestaponi
+DESCRIPTION:UEFA Europska liga
+LOCATION:National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960724-margveti-zestaponi-sliema-wanderers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19960724
+DTEND;VALUE=DATE:19960725
+SUMMARY:SLIEMA | Europska liga | Preliminarno kolo | ✈️ | Margveti Zest
+ aponi
+DESCRIPTION:Početak: 15:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Central Stadium\, Zestaponi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960724-margveti-zestaponi-sliema-wanderers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19960724T134500Z
+DTEND:19960724T153000Z
+SUMMARY:Margveti Zestaponi 0-3 Sliema Wanderers
+DESCRIPTION:UEFA Europska liga
+LOCATION:Central Stadium\, Zestaponi
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20110319-sliema-wanderers-birkirkara-dia@sportcal

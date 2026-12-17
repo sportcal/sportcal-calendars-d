@@ -4,10 +4,11 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Kilmarnock · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Fairs C
- up\, Championship\, League Cup\, Premiership\, Scottish Cup.
-X-SPORTCAL-COMBINED:champions,cupwinnerscup,fairscup,scotchamp,scotleaguecu
- p,scotprem,scottishcup
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Europa 
+ League\, Fairs Cup\, Championship\, League Cup\, Premiership\, Scottish Cu
+ p.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,europa,fairscup,scotchamp,scotl
+ eaguecup,scotprem,scottishcup
 BEGIN:VEVENT
 UID:fairscup-19640902-eintracht-frankfurt-kilmarnock-dia@sportcal
 DTSTAMP:20261217T060843Z
@@ -485,6 +486,80 @@ DTEND:19971002T191500Z
 SUMMARY:Kilmarnock 1-1 OGC Nice
 DESCRIPTION:European Cup Winners' Cup
 LOCATION:Rugby Park\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990916-1-fc-kaiserslautern-kilmarnock-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19990916
+DTEND;VALUE=DATE:19990917
+SUMMARY:KILMARNOCK | Liga Evrope | Prvo kolo | ✈️ | 1. FC Kaiserslauter
+ n
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · UEFA Liga Evrope\nStadion: F
+ ritz-Walter-Stadion\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990916-1-fc-kaiserslautern-kilmarnock@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19990916T183000Z
+DTEND:19990916T201500Z
+SUMMARY:1. FC Kaiserslautern 3-0 Kilmarnock
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Fritz-Walter-Stadion\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-kilmarnock-1-fc-kaiserslautern-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19990930
+DTEND;VALUE=DATE:19991001
+SUMMARY:KILMARNOCK | Liga Evrope | Prvo kolo | 🏟️ | 1. FC Kaiserslaute
+ rn
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Liga Evrope\nStadion: R
+ ugby Park\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-kilmarnock-1-fc-kaiserslautern@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19990930T160000Z
+DTEND:19990930T174500Z
+SUMMARY:Kilmarnock 0-2 1. FC Kaiserslautern
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Rugby Park\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010920-kilmarnock-viking-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20010920
+DTEND;VALUE=DATE:20010921
+SUMMARY:KILMARNOCK | Liga Evrope | Prvo kolo | 🏟️ | Viking
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga Evrope\nStadion: R
+ ugby Park\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010920-kilmarnock-viking@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20010920T184500Z
+DTEND:20010920T203000Z
+SUMMARY:Kilmarnock 1-1 Viking
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Rugby Park\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010927-viking-kilmarnock-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20010927
+DTEND;VALUE=DATE:20010928
+SUMMARY:KILMARNOCK | Liga Evrope | Prvo kolo | ✈️ | Viking
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Liga Evrope\nStadion: S
+ tavanger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010927-viking-kilmarnock@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20010927T170000Z
+DTEND:20010927T184500Z
+SUMMARY:Viking 2-0 Kilmarnock
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Stavanger Stadion\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20101027-kilmarnock-rangers-dia@sportcal

@@ -4,9 +4,45 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Galway United · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Cup Winners' Cup\, FAI Cup\, LOI Premi
- er.
-X-SPORTCAL-COMBINED:cupwinnerscup,faicup,irelandprem
+X-WR-CALDESC:Totes les competicions: Cup Winners' Cup\, Europa League\, FAI
+  Cup\, LOI Premier.
+X-SPORTCAL-COMBINED:cupwinnerscup,europa,faicup,irelandprem
+BEGIN:VEVENT
+UID:europa-19860916-fc-groningen-galway-united-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19860916
+DTEND;VALUE=DATE:19860917
+SUMMARY:GALWAY | Europska liga | Prvo kolo | ✈️ | FC Groningen
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadion Oosterpark\, Groningen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19860916-fc-groningen-galway-united@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19860916T180000Z
+DTEND:19860916T194500Z
+SUMMARY:FC Groningen 5-1 Galway United
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadion Oosterpark\, Groningen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861001-galway-united-fc-groningen-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19861001
+DTEND;VALUE=DATE:19861002
+SUMMARY:GALWAY | Europska liga | Prvo kolo | 🏟️ | FC Groningen
+DESCRIPTION:Početak: 15:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Páirc an Chathánaigh\, Carraroe
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861001-galway-united-fc-groningen@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19861001T143000Z
+DTEND:19861001T161500Z
+SUMMARY:Galway United 1-3 FC Groningen
+DESCRIPTION:UEFA Europska liga
+LOCATION:Páirc an Chathánaigh\, Carraroe
+END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910821-galway-united-odense-dia@sportcal
 DTSTAMP:20261217T013910Z

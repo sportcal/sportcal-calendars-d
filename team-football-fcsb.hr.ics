@@ -460,6 +460,40 @@ DESCRIPTION:UEFA Liga prvaka
 LOCATION:Steaua Stadium\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19770914-fc-barcelona-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770914
+DTEND;VALUE=DATE:19770915
+SUMMARY:FCSB | Europska liga | Prvo kolo | ✈️ | FC Barcelona 🇪🇸
+DESCRIPTION:UEFA Europska liga\nStadion: Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770914-fc-barcelona-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770914
+DTEND;VALUE=DATE:19770915
+SUMMARY:FC Barcelona 5-1 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770928-fcsb-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770928
+DTEND;VALUE=DATE:19770929
+SUMMARY:FCSB | Europska liga | Prvo kolo | 🏟️ | FC Barcelona 🇪🇸
+DESCRIPTION:UEFA Europska liga\nStadion: Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770928-fcsb-fc-barcelona@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770928
+DTEND;VALUE=DATE:19770929
+SUMMARY:FCSB 1-3 FC Barcelona
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19780815-as-monaco-fcsb-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19780815
@@ -493,6 +527,40 @@ DTSTART;VALUE=DATE:19780830
 DTEND;VALUE=DATE:19780831
 SUMMARY:FCSB 2-0 AS Monaco
 DESCRIPTION:UEFA Liga prvaka
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800917-standard-liege-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800917
+DTEND;VALUE=DATE:19800918
+SUMMARY:FCSB | Europska liga | Prvo kolo | ✈️ | Standard Liège
+DESCRIPTION:UEFA Europska liga\nStadion: Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800917-standard-liege-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800917
+DTEND;VALUE=DATE:19800918
+SUMMARY:Standard Liège 1-1 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801001-fcsb-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:FCSB | Europska liga | Prvo kolo | 🏟️ | Standard Liège
+DESCRIPTION:UEFA Europska liga\nStadion: Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801001-fcsb-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:FCSB 1-2 Standard Liège
+DESCRIPTION:UEFA Europska liga
 LOCATION:Stadionul Steaua\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
@@ -1126,6 +1194,114 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Stadionul Steaua\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19910917-anorthosis-famagusta-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19910917
+DTEND;VALUE=DATE:19910918
+SUMMARY:FCSB | Europska liga | Prvo kolo | ✈️ | Anorthosis Famagusta
+DESCRIPTION:Početak: 19:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Antonis Papadopoulos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19910917-anorthosis-famagusta-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19910917T173000Z
+DTEND:19910917T191500Z
+SUMMARY:Anorthosis Famagusta 1-2 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:Antonis Papadopoulos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911001-fcsb-anorthosis-famagusta-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19911001
+DTEND;VALUE=DATE:19911002
+SUMMARY:FCSB | Europska liga | Prvo kolo | 🏟️ | Anorthosis Famagusta
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911001-fcsb-anorthosis-famagusta@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19911001T160000Z
+DTEND:19911001T174500Z
+SUMMARY:FCSB 2-2 Anorthosis Famagusta
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911024-sporting-de-gijon-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19911024
+DTEND;VALUE=DATE:19911025
+SUMMARY:FCSB | Europska liga | Drugo kolo | ✈️ | Sporting de Gijón
+DESCRIPTION:Početak: 19:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  El Molinón\, Gijón
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911024-sporting-de-gijon-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19911024T183000Z
+DTEND:19911024T201500Z
+SUMMARY:Sporting de Gijón 2-2 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:El Molinón\, Gijón
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911107-fcsb-sporting-de-gijon-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19911107
+DTEND;VALUE=DATE:19911108
+SUMMARY:FCSB | Europska liga | Drugo kolo | 🏟️ | Sporting de Gijón
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911107-fcsb-sporting-de-gijon@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19911107T180000Z
+DTEND:19911107T194500Z
+SUMMARY:FCSB 1-0 Sporting de Gijón
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911127-fcsb-fc-genoa-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19911127
+DTEND;VALUE=DATE:19911128
+SUMMARY:FCSB | Europska liga | Treće kolo | 🏟️ | FC Genoa
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911127-fcsb-fc-genoa@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19911127T170000Z
+DTEND:19911127T184500Z
+SUMMARY:FCSB 0-1 FC Genoa
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911211-fc-genoa-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19911211
+DTEND;VALUE=DATE:19911212
+SUMMARY:FCSB | Europska liga | Treće kolo | ✈️ | FC Genoa
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911211-fc-genoa-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19911211T170000Z
+DTEND:19911211T184500Z
+SUMMARY:FC Genoa 1-0 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19920916-bohemians-fcsb-dia@sportcal
 DTSTAMP:20261217T013910Z
 DTSTART;VALUE=DATE:19920916
@@ -1631,6 +1807,767 @@ DESCRIPTION:UEFA Liga prvaka
 LOCATION:Westfalenstadion\, Dortmund
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19970916-fcsb-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19970916
+DTEND;VALUE=DATE:19970917
+SUMMARY:FCSB | Europska liga | Prvo kolo | 🏟️ | Fenerbahçe 🇹🇷
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970916-fcsb-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19970916T184500Z
+DTEND:19970916T203000Z
+SUMMARY:FCSB 0-0 Fenerbahçe
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970930-fenerbahce-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19970930
+DTEND;VALUE=DATE:19971001
+SUMMARY:FCSB | Europska liga | Prvo kolo | ✈️ | Fenerbahçe 🇹🇷
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970930-fenerbahce-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19970930T170000Z
+DTEND:19970930T184500Z
+SUMMARY:Fenerbahçe 1-2 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19971021-fcsb-bastia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19971021
+DTEND;VALUE=DATE:19971022
+SUMMARY:FCSB | Europska liga | Drugo kolo | 🏟️ | Bastia
+DESCRIPTION:Početak: 19:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19971021-fcsb-bastia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19971021T173000Z
+DTEND:19971021T191500Z
+SUMMARY:FCSB 1-0 Bastia
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19971104-bastia-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19971104
+DTEND;VALUE=DATE:19971105
+SUMMARY:FCSB | Europska liga | Drugo kolo | ✈️ | Bastia
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stade Armand-Cesari\, Furiani
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19971104-bastia-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19971104T193000Z
+DTEND:19971104T211500Z
+SUMMARY:Bastia 3-2 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stade Armand-Cesari\, Furiani
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19971125-fcsb-aston-villa-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19971125
+DTEND;VALUE=DATE:19971126
+SUMMARY:FCSB | Europska liga | Treće kolo | 🏟️ | Aston Villa 🇬🇧
+DESCRIPTION:Početak: 19:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19971125-fcsb-aston-villa@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19971125T184500Z
+DTEND:19971125T203000Z
+SUMMARY:FCSB 2-1 Aston Villa
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19971209-aston-villa-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19971209
+DTEND;VALUE=DATE:19971210
+SUMMARY:FCSB | Europska liga | Treće kolo | ✈️ | Aston Villa 🇬🇧
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19971209-aston-villa-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19971209T194500Z
+DTEND:19971209T213000Z
+SUMMARY:Aston Villa 2-0 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990914-fcsb-lask-linz-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19990914
+DTEND;VALUE=DATE:19990915
+SUMMARY:FCSB | Europska liga | Prvo kolo | 🏟️ | LASK Linz 🇦🇹
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990914-fcsb-lask-linz@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19990914T160000Z
+DTEND:19990914T174500Z
+SUMMARY:FCSB 2-0 LASK Linz
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990928-lask-linz-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19990928
+DTEND;VALUE=DATE:19990929
+SUMMARY:FCSB | Europska liga | Prvo kolo | ✈️ | LASK Linz 🇦🇹
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Linzer Stadion\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990928-lask-linz-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19990928T160000Z
+DTEND:19990928T174500Z
+SUMMARY:LASK Linz 2-3 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:Linzer Stadion\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991021-fcsb-west-ham-united-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19991021
+DTEND;VALUE=DATE:19991022
+SUMMARY:FCSB | Europska liga | Drugo kolo | 🏟️ | West Ham United
+DESCRIPTION:Početak: 19:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991021-fcsb-west-ham-united@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19991021T174500Z
+DTEND:19991021T193000Z
+SUMMARY:FCSB 2-0 West Ham United
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991104-west-ham-united-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19991104
+DTEND;VALUE=DATE:19991105
+SUMMARY:FCSB | Europska liga | Drugo kolo | ✈️ | West Ham United
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Boleyn Ground\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991104-west-ham-united-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19991104T200000Z
+DTEND:19991104T214500Z
+SUMMARY:West Ham United 0-0 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:Boleyn Ground\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991125-sk-slavia-praha-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19991125
+DTEND;VALUE=DATE:19991126
+SUMMARY:FCSB | Europska liga | Treće kolo | ✈️ | SK Slavia Praha 🇨
+ 🇿
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadion Evžena Rošického\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991125-sk-slavia-praha-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19991125T160000Z
+DTEND:19991125T174500Z
+SUMMARY:SK Slavia Praha 4-1 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadion Evžena Rošického\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991209-fcsb-sk-slavia-praha-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19991209
+DTEND;VALUE=DATE:19991210
+SUMMARY:FCSB | Europska liga | Treće kolo | 🏟️ | SK Slavia Praha 🇨
+ 🇿
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991209-fcsb-sk-slavia-praha@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19991209T180000Z
+DTEND:19991209T194500Z
+SUMMARY:FCSB 1-1 SK Slavia Praha
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010920-st-gallen-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20010920
+DTEND;VALUE=DATE:20010921
+SUMMARY:FCSB | Europska liga | Prvo kolo | ✈️ | St. Gallen
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Hardturm Stadium\, Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010920-st-gallen-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20010920T180000Z
+DTEND:20010920T194500Z
+SUMMARY:St. Gallen 2-1 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:Hardturm Stadium\, Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010927-fcsb-st-gallen-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20010927
+DTEND;VALUE=DATE:20010928
+SUMMARY:FCSB | Europska liga | Prvo kolo | 🏟️ | St. Gallen
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010927-fcsb-st-gallen@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20010927T180000Z
+DTEND:20010927T194500Z
+SUMMARY:FCSB 1-1 St. Gallen
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030924-southampton-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20030924
+DTEND;VALUE=DATE:20030925
+SUMMARY:FCSB | Europska liga | Prvo kolo | ✈️ | Southampton
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  St Mary's Stadium\, Southampton
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030924-southampton-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20030924T184500Z
+DTEND:20030924T203000Z
+SUMMARY:Southampton 1-1 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:St Mary's Stadium\, Southampton
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031015-fcsb-southampton-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20031015
+DTEND;VALUE=DATE:20031016
+SUMMARY:FCSB | Europska liga | Prvo kolo | 🏟️ | Southampton
+DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031015-fcsb-southampton@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20031015T164500Z
+DTEND:20031015T183000Z
+SUMMARY:FCSB 1-0 Southampton
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031106-fcsb-liverpool-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20031106
+DTEND;VALUE=DATE:20031107
+SUMMARY:FCSB | Europska liga | Drugo kolo | 🏟️ | Liverpool 🇬🇧
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031106-fcsb-liverpool@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20031106T190000Z
+DTEND:20031106T204500Z
+SUMMARY:FCSB 1-1 Liverpool
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031127-liverpool-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20031127
+DTEND;VALUE=DATE:20031128
+SUMMARY:FCSB | Europska liga | Drugo kolo | ✈️ | Liverpool 🇬🇧
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031127-liverpool-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20031127T200000Z
+DTEND:20031127T214500Z
+SUMMARY:Liverpool 1-0 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040916-fcsb-cska-sofia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20040916
+DTEND;VALUE=DATE:20040917
+SUMMARY:FCSB | Europska liga | Prvo kolo | 🏟️ | CSKA Sofia 🇧🇬
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040916-fcsb-cska-sofia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20040916T170000Z
+DTEND:20040916T184500Z
+SUMMARY:FCSB 2-1 CSKA Sofia
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-cska-sofia-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20040930
+DTEND;VALUE=DATE:20041001
+SUMMARY:FCSB | Europska liga | Prvo kolo | ✈️ | CSKA Sofia 🇧🇬
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Balgarska Armia Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-cska-sofia-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20040930T140000Z
+DTEND:20040930T154500Z
+SUMMARY:CSKA Sofia 2-2 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:Balgarska Armia Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041021-fcsb-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20041021
+DTEND;VALUE=DATE:20041022
+SUMMARY:FCSB | Europska liga | K1 | 🏟️ | Standard Liège
+DESCRIPTION:Početak: 19:15 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041021-fcsb-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20041021T171500Z
+DTEND:20041021T190000Z
+SUMMARY:FCSB 2-0 Standard Liège
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041104-parma-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20041104
+DTEND;VALUE=DATE:20041105
+SUMMARY:FCSB | Europska liga | K2 | ✈️ | Parma
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadio Ennio Tardini\, Parma
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041104-parma-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20041104T180000Z
+DTEND:20041104T194500Z
+SUMMARY:Parma 1-0 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadio Ennio Tardini\, Parma
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041125-fcsb-besiktas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20041125
+DTEND;VALUE=DATE:20041126
+SUMMARY:FCSB | Europska liga | K3 | 🏟️ | Beşiktaş 🇹🇷
+DESCRIPTION:Početak: 19:15 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041125-fcsb-besiktas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20041125T181500Z
+DTEND:20041125T200000Z
+SUMMARY:FCSB 2-1 Beşiktaş
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041201-athletic-bilbao-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20041201
+DTEND;VALUE=DATE:20041202
+SUMMARY:FCSB | Europska liga | K4 | ✈️ | Athletic Club 🇪🇸
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  San Mamés Stadium\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041201-athletic-bilbao-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20041201T194500Z
+DTEND:20041201T213000Z
+SUMMARY:Athletic Club 1-0 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:San Mamés Stadium\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050216-valencia-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050216
+DTEND;VALUE=DATE:20050217
+SUMMARY:FCSB | Europska liga | Šesnaestina finala | ✈️ | Valencia
+DESCRIPTION:Početak: 21:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Mestalla Stadium\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050216-valencia-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050216T203000Z
+DTEND:20050216T221500Z
+SUMMARY:Valencia 2-0 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:Mestalla Stadium\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050224-fcsb-valencia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050224
+DTEND;VALUE=DATE:20050225
+SUMMARY:FCSB | Europska liga | Šesnaestina finala | 🏟️ | Valencia
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050224-fcsb-valencia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050224T180000Z
+DTEND:20050224T194500Z
+SUMMARY:FCSB 2-0 Valencia
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050316-fcsb-villarreal-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050316
+DTEND;VALUE=DATE:20050317
+SUMMARY:FCSB | Europska liga | Osmina finala | 🏟️ | Villarreal 🇪
+ 🇸
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050316-fcsb-villarreal@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050316T180000Z
+DTEND:20050316T194500Z
+SUMMARY:FCSB 0-0 Villarreal
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050320-villarreal-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050320
+DTEND;VALUE=DATE:20050321
+SUMMARY:FCSB | Europska liga | Osmina finala | ✈️ | Villarreal 🇪🇸
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Estadio El Madrigal\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050320-villarreal-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050320T190000Z
+DTEND:20050320T204500Z
+SUMMARY:Villarreal 2-0 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:Estadio El Madrigal\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-valerenga-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050915
+DTEND;VALUE=DATE:20050916
+SUMMARY:FCSB | Europska liga | Prvo kolo | ✈️ | Vålerenga
+DESCRIPTION:Početak: 19:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-valerenga-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050915T173000Z
+DTEND:20050915T191500Z
+SUMMARY:Vålerenga 0-3 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-fcsb-valerenga-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050929
+DTEND;VALUE=DATE:20050930
+SUMMARY:FCSB | Europska liga | Prvo kolo | 🏟️ | Vålerenga
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Farul\, Constanța
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-fcsb-valerenga@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050929T170000Z
+DTEND:20050929T184500Z
+SUMMARY:FCSB 3-1 Vålerenga
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Farul\, Constanța
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051020-fcsb-lens-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051020
+DTEND;VALUE=DATE:20051021
+SUMMARY:FCSB | Europska liga | K1 | 🏟️ | Lens 🇫🇷
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051020-fcsb-lens@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051020T170000Z
+DTEND:20051020T184500Z
+SUMMARY:FCSB 4-0 Lens
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051103-sampdoria-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051103
+DTEND;VALUE=DATE:20051104
+SUMMARY:FCSB | Europska liga | K2 | ✈️ | Sampdoria
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051103-sampdoria-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051103T194500Z
+DTEND:20051103T213000Z
+SUMMARY:Sampdoria 0-0 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051130-fcsb-halmstads-bk-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051130
+DTEND;VALUE=DATE:20051201
+SUMMARY:FCSB | Europska liga | K4 | 🏟️ | Halmstads BK
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051130-fcsb-halmstads-bk@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051130T194500Z
+DTEND:20051130T213000Z
+SUMMARY:FCSB 3-0 Halmstads BK
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051215-hertha-berlin-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051215
+DTEND;VALUE=DATE:20051216
+SUMMARY:FCSB | Europska liga | K5 | ✈️ | Hertha Berlin
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Olympiastadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051215-hertha-berlin-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051215T194500Z
+DTEND:20051215T213000Z
+SUMMARY:Hertha Berlin 0-0 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:Olympiastadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060215-sc-heerenveen-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060215
+DTEND;VALUE=DATE:20060216
+SUMMARY:FCSB | Europska liga | Šesnaestina finala | ✈️ | sc Heerenveen
+DESCRIPTION:Početak: 19:15 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Abe Lenstra Stadion\, Heerenveen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060215-sc-heerenveen-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060215T181500Z
+DTEND:20060215T200000Z
+SUMMARY:sc Heerenveen 1-3 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:Abe Lenstra Stadion\, Heerenveen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060223-fcsb-sc-heerenveen-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060223
+DTEND;VALUE=DATE:20060224
+SUMMARY:FCSB | Europska liga | Šesnaestina finala | 🏟️ | sc Heerenvee
+ n
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Național\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060223-fcsb-sc-heerenveen@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060223T170000Z
+DTEND:20060223T184500Z
+SUMMARY:FCSB 0-1 sc Heerenveen
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Național\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060309-fcsb-real-betis-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060309
+DTEND;VALUE=DATE:20060310
+SUMMARY:FCSB | Europska liga | Osmina finala | 🏟️ | Real Betis 🇪
+ 🇸
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Național\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060309-fcsb-real-betis@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060309T170000Z
+DTEND:20060309T184500Z
+SUMMARY:FCSB 0-0 Real Betis
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Național\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060316-real-betis-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060316
+DTEND;VALUE=DATE:20060317
+SUMMARY:FCSB | Europska liga | Osmina finala | ✈️ | Real Betis 🇪🇸
+DESCRIPTION:Početak: 21:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Estadio Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060316-real-betis-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060316T203000Z
+DTEND:20060316T221500Z
+SUMMARY:Real Betis 0-3 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:Estadio Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060330-rapid-bucuresti-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060330
+DTEND;VALUE=DATE:20060331
+SUMMARY:FCSB | Europska liga | Četvrtfinala | ✈️ | Rapid București
+DESCRIPTION:Početak: 19:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Giulești-Valentin Stănescu\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060330-rapid-bucuresti-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060330T174500Z
+DTEND:20060330T193000Z
+SUMMARY:Rapid București 1-1 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Giulești-Valentin Stănescu\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060406-fcsb-rapid-bucuresti-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060406
+DTEND;VALUE=DATE:20060407
+SUMMARY:FCSB | Europska liga | Četvrtfinala | 🏟️ | Rapid București
+DESCRIPTION:Početak: 19:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Național\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060406-fcsb-rapid-bucuresti@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060406T173000Z
+DTEND:20060406T191500Z
+SUMMARY:FCSB 0-0 Rapid București
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Național\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060420-fcsb-middlesbrough-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060420
+DTEND;VALUE=DATE:20060421
+SUMMARY:FCSB | Europska liga | Polufinala | 🏟️ | Middlesbrough
+DESCRIPTION:Početak: 19:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Național\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060420-fcsb-middlesbrough@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060420T174500Z
+DTEND:20060420T193000Z
+SUMMARY:FCSB 1-0 Middlesbrough
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Național\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060427-middlesbrough-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060427
+DTEND;VALUE=DATE:20060428
+SUMMARY:FCSB | Europska liga | Polufinala | ✈️ | Middlesbrough
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Riverside Stadium\, Middlesbrough
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060427-middlesbrough-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060427T190000Z
+DTEND:20060427T204500Z
+SUMMARY:Middlesbrough 4-2 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:Riverside Stadium\, Middlesbrough
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20060913-dynamo-kyiv-fcsb-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20060913
@@ -1737,6 +2674,42 @@ DTEND:20061206T213000Z
 SUMMARY:Olympique Lyonnais 1-1 FCSB
 DESCRIPTION:UEFA Liga prvaka
 LOCATION:Stade de Gerland\, Lyon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070215-fcsb-sevilla-fc-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20070215
+DTEND;VALUE=DATE:20070216
+SUMMARY:FCSB | Europska liga | Šesnaestina finala | 🏟️ | Sevilla FC
+DESCRIPTION:Početak: 19:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Steaua Stadium\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070215-fcsb-sevilla-fc@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20070215T183000Z
+DTEND:20070215T201500Z
+SUMMARY:FCSB 0-2 Sevilla FC
+DESCRIPTION:UEFA Europska liga
+LOCATION:Steaua Stadium\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070222-sevilla-fc-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20070222
+DTEND;VALUE=DATE:20070223
+SUMMARY:FCSB | Europska liga | Šesnaestina finala | ✈️ | Sevilla FC
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Ramón Sánchez Pizjuán Stadium\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070222-sevilla-fc-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20070222T194500Z
+DTEND:20070222T213000Z
+SUMMARY:Sevilla FC 1-0 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:Ramón Sánchez Pizjuán Stadium\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20070919-sk-slavia-praha-fcsb-dia@sportcal
@@ -1955,8 +2928,116 @@ DESCRIPTION:UEFA Liga prvaka
 LOCATION:Stadionul Steaua\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-20090917-fcsb-sheriff-tiraspol-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20090917
+DTEND;VALUE=DATE:20090918
+SUMMARY:FCSB | Europska liga | K1 | 🏟️ | Sheriff Tiraspol
+DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090917-fcsb-sheriff-tiraspol@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20090917T190500Z
+DTEND:20090917T205000Z
+SUMMARY:FCSB 0-0 Sheriff Tiraspol
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091001-fc-twente-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20091001
+DTEND;VALUE=DATE:20091002
+SUMMARY:FCSB | Europska liga | K2 | ✈️ | FC Twente 🇳🇱
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  De Grolsch Veste\, Enschede
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091001-fc-twente-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20091001T170000Z
+DTEND:20091001T184500Z
+SUMMARY:FC Twente 0-0 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:De Grolsch Veste\, Enschede
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091022-fcsb-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20091022
+DTEND;VALUE=DATE:20091023
+SUMMARY:FCSB | Europska liga | K3 | 🏟️ | Fenerbahçe 🇹🇷
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091022-fcsb-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20091022T170000Z
+DTEND:20091022T184500Z
+SUMMARY:FCSB 0-1 Fenerbahçe
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091105-fenerbahce-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20091105
+DTEND;VALUE=DATE:20091106
+SUMMARY:FCSB | Europska liga | K4 | ✈️ | Fenerbahçe 🇹🇷
+DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091105-fenerbahce-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20091105T200500Z
+DTEND:20091105T215000Z
+SUMMARY:Fenerbahçe 3-1 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091202-sheriff-tiraspol-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20091202
+DTEND;VALUE=DATE:20091203
+SUMMARY:FCSB | Europska liga | K5 | ✈️ | Sheriff Tiraspol
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Sheriff Stadium\, Tiraspol
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091202-sheriff-tiraspol-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20091202T180000Z
+DTEND:20091202T194500Z
+SUMMARY:Sheriff Tiraspol 1-1 FCSB
+DESCRIPTION:UEFA Europska liga
+LOCATION:Sheriff Stadium\, Tiraspol
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091217-fcsb-fc-twente-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20091217
+DTEND;VALUE=DATE:20091218
+SUMMARY:FCSB | Europska liga | K6 | 🏟️ | FC Twente 🇳🇱
+DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091217-fcsb-fc-twente@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20091217T200500Z
+DTEND:20091217T215000Z
+SUMMARY:FCSB 1-1 FC Twente
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20100916-liverpool-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20100916
 DTEND;VALUE=DATE:20100917
 SUMMARY:FCSB | Europska liga | K1 | ✈️ | Liverpool 🇬🇧
@@ -1965,7 +3046,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100916-liverpool-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20100916T190500Z
 DTEND:20100916T205000Z
 SUMMARY:Liverpool 4-1 FCSB
@@ -1974,7 +3055,7 @@ LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-fcsb-napoli-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20100930
 DTEND;VALUE=DATE:20101001
 SUMMARY:FCSB | Europska liga | K2 | 🏟️ | Napoli 🇮🇹
@@ -1983,7 +3064,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-fcsb-napoli@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20100930T170000Z
 DTEND:20100930T184500Z
 SUMMARY:FCSB 3-3 Napoli
@@ -1992,7 +3073,7 @@ LOCATION:Stadionul Steaua\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-fc-utrecht-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101021
 DTEND;VALUE=DATE:20101022
 SUMMARY:FCSB | Europska liga | K3 | ✈️ | FC Utrecht
@@ -2001,7 +3082,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-fc-utrecht-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101021T170000Z
 DTEND:20101021T184500Z
 SUMMARY:FC Utrecht 1-1 FCSB
@@ -2010,7 +3091,7 @@ LOCATION:Stadion Galgenwaard\, Utrecht
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-fcsb-fc-utrecht-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101104
 DTEND;VALUE=DATE:20101105
 SUMMARY:FCSB | Europska liga | K4 | 🏟️ | FC Utrecht
@@ -2019,7 +3100,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-fcsb-fc-utrecht@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101104T200500Z
 DTEND:20101104T215000Z
 SUMMARY:FCSB 3-1 FC Utrecht
@@ -2028,7 +3109,7 @@ LOCATION:Stadionul Steaua\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101202-fcsb-liverpool-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101202
 DTEND;VALUE=DATE:20101203
 SUMMARY:FCSB | Europska liga | K5 | 🏟️ | Liverpool 🇬🇧
@@ -2037,7 +3118,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101202-fcsb-liverpool@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101202T180000Z
 DTEND:20101202T194500Z
 SUMMARY:FCSB 1-1 Liverpool
@@ -2046,7 +3127,7 @@ LOCATION:Stadionul Steaua\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101215-napoli-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101215
 DTEND;VALUE=DATE:20101216
 SUMMARY:FCSB | Europska liga | K6 | ✈️ | Napoli 🇮🇹
@@ -2055,7 +3136,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101215-napoli-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101215T200500Z
 DTEND:20101215T215000Z
 SUMMARY:Napoli 1-0 FCSB
@@ -2064,7 +3145,7 @@ LOCATION:Stadio San Paolo\, Naples
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110915-fcsb-schalke-04-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20110915
 DTEND;VALUE=DATE:20110916
 SUMMARY:FCSB | Europska liga | K1 | 🏟️ | Schalke 04
@@ -2073,7 +3154,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110915-fcsb-schalke-04@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20110915T190500Z
 DTEND:20110915T205000Z
 SUMMARY:FCSB 0-0 Schalke 04
@@ -2082,7 +3163,7 @@ LOCATION:Stadionul Dr. Constantin Rădulescu\, Cluj-Napoca
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110929-aek-larnaca-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20110929
 DTEND;VALUE=DATE:20110930
 SUMMARY:FCSB | Europska liga | K2 | ✈️ | AEK Larnaca
@@ -2091,7 +3172,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110929-aek-larnaca-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20110929T170000Z
 DTEND:20110929T184500Z
 SUMMARY:AEK Larnaca 1-1 FCSB
@@ -2100,7 +3181,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111020-maccabi-haifa-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20111020
 DTEND;VALUE=DATE:20111021
 SUMMARY:FCSB | Europska liga | K3 | ✈️ | Maccabi Haifa
@@ -2109,7 +3190,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111020-maccabi-haifa-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20111020T170000Z
 DTEND:20111020T184500Z
 SUMMARY:Maccabi Haifa 5-0 FCSB
@@ -2118,7 +3199,7 @@ LOCATION:Kiryat Eliezer Stadium\, Haifa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111103-fcsb-maccabi-haifa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20111103
 DTEND;VALUE=DATE:20111104
 SUMMARY:FCSB | Europska liga | K4 | 🏟️ | Maccabi Haifa
@@ -2127,7 +3208,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111103-fcsb-maccabi-haifa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20111103T200500Z
 DTEND:20111103T215000Z
 SUMMARY:FCSB 4-2 Maccabi Haifa
@@ -2136,7 +3217,7 @@ LOCATION:Arena Națională\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111201-schalke-04-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20111201
 DTEND;VALUE=DATE:20111202
 SUMMARY:FCSB | Europska liga | K5 | ✈️ | Schalke 04
@@ -2145,7 +3226,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111201-schalke-04-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20111201T180000Z
 DTEND:20111201T194500Z
 SUMMARY:Schalke 04 2-1 FCSB
@@ -2154,7 +3235,7 @@ LOCATION:Veltins-Arena\, Gelsenkirchen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111214-fcsb-aek-larnaca-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20111214
 DTEND;VALUE=DATE:20111215
 SUMMARY:FCSB | Europska liga | K6 | 🏟️ | AEK Larnaca
@@ -2163,7 +3244,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111214-fcsb-aek-larnaca@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20111214T200500Z
 DTEND:20111214T215000Z
 SUMMARY:FCSB 3-1 AEK Larnaca
@@ -2172,7 +3253,7 @@ LOCATION:Arena Națională\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120216-fcsb-fc-twente-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20120216
 DTEND;VALUE=DATE:20120217
 SUMMARY:FCSB | Europska liga | Šesnaestina finala | 🏟️ | FC Twente 
@@ -2182,7 +3263,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120216-fcsb-fc-twente@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20120216T200500Z
 DTEND:20120216T215000Z
 SUMMARY:FCSB 0-1 FC Twente
@@ -2191,7 +3272,7 @@ LOCATION:Arena Națională\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120223-fc-twente-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20120223
 DTEND;VALUE=DATE:20120224
 SUMMARY:FCSB | Europska liga | Šesnaestina finala | ✈️ | FC Twente 
@@ -2201,7 +3282,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120223-fc-twente-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20120223T180000Z
 DTEND:20120223T194500Z
 SUMMARY:FC Twente 1-0 FCSB
@@ -2210,7 +3291,7 @@ LOCATION:De Grolsch Veste\, Enschede
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120920-vfb-stuttgart-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20120920
 DTEND;VALUE=DATE:20120921
 SUMMARY:FCSB | Europska liga | K1 | ✈️ | VfB Stuttgart 🇩🇪
@@ -2219,7 +3300,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120920-vfb-stuttgart-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20120920T170000Z
 DTEND:20120920T184500Z
 SUMMARY:VfB Stuttgart 2-2 FCSB
@@ -2228,7 +3309,7 @@ LOCATION:Mercedes-Benz Arena\, Stuttgart
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121004-fcsb-fc-kopenhagen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20121004
 DTEND;VALUE=DATE:20121005
 SUMMARY:FCSB | Europska liga | K2 | 🏟️ | FC Kopenhagen 🇩🇰
@@ -2237,7 +3318,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121004-fcsb-fc-kopenhagen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20121004T190500Z
 DTEND:20121004T205000Z
 SUMMARY:FCSB 1-0 FC Kopenhagen
@@ -2246,7 +3327,7 @@ LOCATION:Arena Națională\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121025-fcsb-molde-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20121025
 DTEND;VALUE=DATE:20121026
 SUMMARY:FCSB | Europska liga | K3 | 🏟️ | Molde
@@ -2255,7 +3336,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121025-fcsb-molde@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20121025T190500Z
 DTEND:20121025T205000Z
 SUMMARY:FCSB 2-0 Molde
@@ -2264,7 +3345,7 @@ LOCATION:Arena Națională\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121108-molde-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20121108
 DTEND;VALUE=DATE:20121109
 SUMMARY:FCSB | Europska liga | K4 | ✈️ | Molde
@@ -2273,7 +3354,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121108-molde-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20121108T180000Z
 DTEND:20121108T194500Z
 SUMMARY:Molde 1-2 FCSB
@@ -2282,7 +3363,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121122-fcsb-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20121122
 DTEND;VALUE=DATE:20121123
 SUMMARY:FCSB | Europska liga | K5 | 🏟️ | VfB Stuttgart 🇩🇪
@@ -2291,7 +3372,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121122-fcsb-vfb-stuttgart@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20121122T200500Z
 DTEND:20121122T215000Z
 SUMMARY:FCSB 1-5 VfB Stuttgart
@@ -2300,7 +3381,7 @@ LOCATION:Arena Națională\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121206-fc-kopenhagen-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20121206
 DTEND;VALUE=DATE:20121207
 SUMMARY:FCSB | Europska liga | K6 | ✈️ | FC Kopenhagen 🇩🇰
@@ -2309,7 +3390,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121206-fc-kopenhagen-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20121206T180000Z
 DTEND:20121206T194500Z
 SUMMARY:FC Kopenhagen 1-1 FCSB
@@ -2318,7 +3399,7 @@ LOCATION:Parken Stadium\, Copenhagen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130214-ajax-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20130214
 DTEND;VALUE=DATE:20130215
 SUMMARY:FCSB | Europska liga | Šesnaestina finala | ✈️ | Ajax 🇳🇱
@@ -2327,7 +3408,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130214-ajax-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20130214T180000Z
 DTEND:20130214T194500Z
 SUMMARY:Ajax 2-0 FCSB
@@ -2336,7 +3417,7 @@ LOCATION:Amsterdam Arena\, Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130221-fcsb-ajax-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20130221
 DTEND;VALUE=DATE:20130222
 SUMMARY:FCSB | Europska liga | Šesnaestina finala | 🏟️ | Ajax 🇳
@@ -2346,7 +3427,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130221-fcsb-ajax@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20130221T200500Z
 DTEND:20130221T215000Z
 SUMMARY:FCSB 2-0 Ajax
@@ -2355,7 +3436,7 @@ LOCATION:Arena Națională\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130307-fcsb-chelsea-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20130307
 DTEND;VALUE=DATE:20130308
 SUMMARY:FCSB | Europska liga | Osmina finala | 🏟️ | Chelsea
@@ -2364,7 +3445,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130307-fcsb-chelsea@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20130307T180000Z
 DTEND:20130307T194500Z
 SUMMARY:FCSB 1-0 Chelsea
@@ -2373,7 +3454,7 @@ LOCATION:Arena Națională\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130314-chelsea-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20130314
 DTEND;VALUE=DATE:20130315
 SUMMARY:FCSB | Europska liga | Osmina finala | ✈️ | Chelsea
@@ -2382,7 +3463,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130314-chelsea-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20130314T200500Z
 DTEND:20130314T215000Z
 SUMMARY:Chelsea 3-1 FCSB
@@ -2487,7 +3568,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140918-fcsb-aab-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20140918
 DTEND;VALUE=DATE:20140919
 SUMMARY:FCSB | Europska liga | K1 | 🏟️ | AaB
@@ -2496,7 +3577,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140918-fcsb-aab@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20140918T190500Z
 DTEND:20140918T205000Z
 SUMMARY:FCSB 6-0 AaB
@@ -2505,7 +3586,7 @@ LOCATION:Arena Națională\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141002-dynamo-kyiv-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20141002
 DTEND;VALUE=DATE:20141003
 SUMMARY:FCSB | Europska liga | K2 | ✈️ | Dynamo Kyiv
@@ -2514,7 +3595,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141002-dynamo-kyiv-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20141002T170000Z
 DTEND:20141002T184500Z
 SUMMARY:Dynamo Kyiv 3-1 FCSB
@@ -2523,7 +3604,7 @@ LOCATION:Olympic Stadium\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141023-fcsb-rio-ave-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20141023
 DTEND;VALUE=DATE:20141024
 SUMMARY:FCSB | Europska liga | K3 | 🏟️ | Rio Ave
@@ -2532,7 +3613,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141023-fcsb-rio-ave@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20141023T170000Z
 DTEND:20141023T184500Z
 SUMMARY:FCSB 2-1 Rio Ave
@@ -2541,7 +3622,7 @@ LOCATION:Arena Națională\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141106-rio-ave-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20141106
 DTEND;VALUE=DATE:20141107
 SUMMARY:FCSB | Europska liga | K4 | ✈️ | Rio Ave
@@ -2550,7 +3631,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141106-rio-ave-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20141106T200500Z
 DTEND:20141106T215000Z
 SUMMARY:Rio Ave 2-2 FCSB
@@ -2559,7 +3640,7 @@ LOCATION:Estádio dos Arcos\, Vila do Conde
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141127-aab-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20141127
 DTEND;VALUE=DATE:20141128
 SUMMARY:FCSB | Europska liga | K5 | ✈️ | AaB
@@ -2568,7 +3649,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141127-aab-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20141127T180000Z
 DTEND:20141127T194500Z
 SUMMARY:AaB 1-0 FCSB
@@ -2577,7 +3658,7 @@ LOCATION:Nordjyske Arena\, Aalborg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141211-fcsb-dynamo-kyiv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20141211
 DTEND;VALUE=DATE:20141212
 SUMMARY:FCSB | Europska liga | K6 | 🏟️ | Dynamo Kyiv
@@ -2586,7 +3667,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141211-fcsb-dynamo-kyiv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20141211T200500Z
 DTEND:20141211T215000Z
 SUMMARY:FCSB 0-2 Dynamo Kyiv
@@ -2595,7 +3676,7 @@ LOCATION:Arena Națională\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160915-osmanl-spor-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20160915
 DTEND;VALUE=DATE:20160916
 SUMMARY:FCSB | Europska liga | K1 | ✈️ | Osmanlıspor
@@ -2604,7 +3685,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160915-osmanl-spor-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20160915T190500Z
 DTEND:20160915T205000Z
 SUMMARY:Osmanlıspor 2-0 FCSB
@@ -2613,7 +3694,7 @@ LOCATION:Osmanlı Stadyumu\, Ankara
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160929-fcsb-villarreal-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20160929
 DTEND;VALUE=DATE:20160930
 SUMMARY:FCSB | Europska liga | K2 | 🏟️ | Villarreal 🇪🇸
@@ -2622,7 +3703,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160929-fcsb-villarreal@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20160929T170000Z
 DTEND:20160929T184500Z
 SUMMARY:FCSB 1-1 Villarreal
@@ -2631,7 +3712,7 @@ LOCATION:Arena Națională\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161020-fcsb-fc-zurich-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20161020
 DTEND;VALUE=DATE:20161021
 SUMMARY:FCSB | Europska liga | K3 | 🏟️ | FC Zurich
@@ -2640,7 +3721,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161020-fcsb-fc-zurich@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20161020T170000Z
 DTEND:20161020T184500Z
 SUMMARY:FCSB 1-1 FC Zurich
@@ -2649,7 +3730,7 @@ LOCATION:Arena Națională\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161103-fc-zurich-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20161103
 DTEND;VALUE=DATE:20161104
 SUMMARY:FCSB | Europska liga | K4 | ✈️ | FC Zurich
@@ -2658,7 +3739,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161103-fc-zurich-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20161103T200500Z
 DTEND:20161103T215000Z
 SUMMARY:FC Zurich 0-0 FCSB
@@ -2667,7 +3748,7 @@ LOCATION:Letzigrund\, Zürich
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161124-fcsb-osmanl-spor-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20161124
 DTEND;VALUE=DATE:20161125
 SUMMARY:FCSB | Europska liga | K5 | 🏟️ | Osmanlıspor
@@ -2676,7 +3757,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161124-fcsb-osmanl-spor@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20161124T180000Z
 DTEND:20161124T194500Z
 SUMMARY:FCSB 2-1 Osmanlıspor
@@ -2685,7 +3766,7 @@ LOCATION:Arena Națională\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161208-villarreal-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20161208
 DTEND;VALUE=DATE:20161209
 SUMMARY:FCSB | Europska liga | K6 | ✈️ | Villarreal 🇪🇸
@@ -2694,7 +3775,7 @@ DESCRIPTION:Početak: 17:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161208-villarreal-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20161208T160000Z
 DTEND:20161208T174500Z
 SUMMARY:Villarreal 2-1 FCSB
@@ -2703,7 +3784,7 @@ LOCATION:El Madrigal\, Villarreal
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170914-fcsb-fc-viktoria-plzen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20170914
 DTEND;VALUE=DATE:20170915
 SUMMARY:FCSB | Europska liga | K1 | 🏟️ | FC Viktoria Plzen 🇨🇿
@@ -2712,7 +3793,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170914-fcsb-fc-viktoria-plzen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20170914T190500Z
 DTEND:20170914T205000Z
 SUMMARY:FCSB 3-0 FC Viktoria Plzen
@@ -2721,7 +3802,7 @@ LOCATION:Arena Națională\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170928-fc-lugano-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20170928
 DTEND;VALUE=DATE:20170929
 SUMMARY:FCSB | Europska liga | K2 | ✈️ | FC Lugano 🇨🇭
@@ -2730,7 +3811,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170928-fc-lugano-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20170928T170000Z
 DTEND:20170928T184500Z
 SUMMARY:FC Lugano 1-2 FCSB
@@ -2739,7 +3820,7 @@ LOCATION:Swissporarena\, Lucerne
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171019-hapoel-be-er-sheva-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20171019
 DTEND;VALUE=DATE:20171020
 SUMMARY:FCSB | Europska liga | K3 | ✈️ | Hapoel Be'er Sheva
@@ -2748,7 +3829,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171019-hapoel-be-er-sheva-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20171019T170000Z
 DTEND:20171019T184500Z
 SUMMARY:Hapoel Be'er Sheva 1-2 FCSB
@@ -2757,7 +3838,7 @@ LOCATION:Turner Stadium\, Be'er Sheva
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171102-fcsb-hapoel-be-er-sheva-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20171102
 DTEND;VALUE=DATE:20171103
 SUMMARY:FCSB | Europska liga | K4 | 🏟️ | Hapoel Be'er Sheva
@@ -2766,7 +3847,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171102-fcsb-hapoel-be-er-sheva@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20171102T200500Z
 DTEND:20171102T215000Z
 SUMMARY:FCSB 1-1 Hapoel Be'er Sheva
@@ -2775,7 +3856,7 @@ LOCATION:Arena Națională\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171123-fc-viktoria-plzen-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20171123
 DTEND;VALUE=DATE:20171124
 SUMMARY:FCSB | Europska liga | K5 | ✈️ | FC Viktoria Plzen 🇨🇿
@@ -2784,7 +3865,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171123-fc-viktoria-plzen-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20171123T180000Z
 DTEND:20171123T194500Z
 SUMMARY:FC Viktoria Plzen 2-0 FCSB
@@ -2793,7 +3874,7 @@ LOCATION:Doosan Arena\, Plzeň
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171207-fcsb-fc-lugano-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20171207
 DTEND;VALUE=DATE:20171208
 SUMMARY:FCSB | Europska liga | K6 | 🏟️ | FC Lugano 🇨🇭
@@ -2802,7 +3883,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171207-fcsb-fc-lugano@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20171207T200500Z
 DTEND:20171207T215000Z
 SUMMARY:FCSB 1-2 FC Lugano
@@ -2811,7 +3892,7 @@ LOCATION:Arena Națională\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180215-fcsb-s-s-lazio-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20180215
 DTEND;VALUE=DATE:20180216
 SUMMARY:FCSB | Europska liga | Šesnaestina finala | 🏟️ | S.S. Lazio
@@ -2820,7 +3901,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180215-fcsb-s-s-lazio@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20180215T200500Z
 DTEND:20180215T215000Z
 SUMMARY:FCSB 1-0 S.S. Lazio
@@ -2829,7 +3910,7 @@ LOCATION:Arena Națională\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180222-s-s-lazio-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20180222
 DTEND;VALUE=DATE:20180223
 SUMMARY:FCSB | Europska liga | Šesnaestina finala | ✈️ | S.S. Lazio
@@ -2838,7 +3919,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180222-s-s-lazio-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20180222T180000Z
 DTEND:20180222T194500Z
 SUMMARY:S.S. Lazio 5-1 FCSB
@@ -2980,7 +4061,7 @@ LOCATION:Steaua\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20240926-fcsb-fk-rfs-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20240926
 DTEND;VALUE=DATE:20240927
 SUMMARY:FCSB | Europska liga | K1 | 🏟️ | FK RFS
@@ -2988,7 +4069,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Europska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20240926-fcsb-fk-rfs@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20240926T190000Z
 DTEND:20240926T204500Z
 SUMMARY:FCSB 4-1 FK RFS
@@ -2996,7 +4077,7 @@ DESCRIPTION:UEFA Europska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241003-paok-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20241003
 DTEND;VALUE=DATE:20241004
 SUMMARY:FCSB | Europska liga | K2 | ✈️ | PAOK 🇬🇷
@@ -3004,7 +4085,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Europska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241003-paok-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20241003T190000Z
 DTEND:20241003T204500Z
 SUMMARY:PAOK 0-1 FCSB
@@ -3012,7 +4093,7 @@ DESCRIPTION:UEFA Europska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241024-rangers-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20241024
 DTEND;VALUE=DATE:20241025
 SUMMARY:FCSB | Europska liga | K3 | ✈️ | Rangers
@@ -3020,7 +4101,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Europska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241024-rangers-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20241024T190000Z
 DTEND:20241024T204500Z
 SUMMARY:Rangers 4-0 FCSB
@@ -3028,7 +4109,7 @@ DESCRIPTION:UEFA Europska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241107-fcsb-fc-midtjylland-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20241107
 DTEND;VALUE=DATE:20241108
 SUMMARY:FCSB | Europska liga | K4 | 🏟️ | FC Midtjylland 🇩🇰
@@ -3036,7 +4117,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Europska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241107-fcsb-fc-midtjylland@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20241107T174500Z
 DTEND:20241107T193000Z
 SUMMARY:FCSB 2-0 FC Midtjylland
@@ -3044,7 +4125,7 @@ DESCRIPTION:UEFA Europska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241128-fcsb-olympiakos-piraeus-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20241128
 DTEND;VALUE=DATE:20241129
 SUMMARY:FCSB | Europska liga | K5 | 🏟️ | Olympiakos Piraeus 🇬🇷
@@ -3052,7 +4133,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Europska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241128-fcsb-olympiakos-piraeus@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20241128T200000Z
 DTEND:20241128T214500Z
 SUMMARY:FCSB 0-0 Olympiakos Piraeus
@@ -3060,7 +4141,7 @@ DESCRIPTION:UEFA Europska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241212-1899-hoffenheim-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20241212
 DTEND;VALUE=DATE:20241213
 SUMMARY:FCSB | Europska liga | K6 | ✈️ | 1899 Hoffenheim 🇩🇪
@@ -3069,7 +4150,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241212-1899-hoffenheim-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20241212T174500Z
 DTEND:20241212T193000Z
 SUMMARY:1899 Hoffenheim 0-0 FCSB
@@ -3078,7 +4159,7 @@ LOCATION:PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250123-qarabag-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250123
 DTEND;VALUE=DATE:20250124
 SUMMARY:FCSB | Europska liga | K7 | ✈️ | Qarabağ
@@ -3086,7 +4167,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Europska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250123-qarabag-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250123T174500Z
 DTEND:20250123T193000Z
 SUMMARY:Qarabağ 2-3 FCSB
@@ -3094,7 +4175,7 @@ DESCRIPTION:UEFA Europska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250130-fcsb-manchester-united-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250130
 DTEND;VALUE=DATE:20250131
 SUMMARY:FCSB | Europska liga | K8 | 🏟️ | Manchester United 🇬🇧
@@ -3102,7 +4183,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Europska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250130-fcsb-manchester-united@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250130T200000Z
 DTEND:20250130T214500Z
 SUMMARY:FCSB 0-2 Manchester United
@@ -3110,7 +4191,7 @@ DESCRIPTION:UEFA Europska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250213-paok-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250213
 DTEND;VALUE=DATE:20250214
 SUMMARY:FCSB | Europska liga | Doigravanje | ✈️ | PAOK 🇬🇷
@@ -3118,7 +4199,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Europska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250213-paok-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250213T200000Z
 DTEND:20250213T214500Z
 SUMMARY:PAOK 1-2 FCSB
@@ -3126,7 +4207,7 @@ DESCRIPTION:UEFA Europska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250220-fcsb-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250220
 DTEND;VALUE=DATE:20250221
 SUMMARY:FCSB | Europska liga | Doigravanje | 🏟️ | PAOK 🇬🇷
@@ -3134,7 +4215,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Europska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250220-fcsb-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250220T174500Z
 DTEND:20250220T193000Z
 SUMMARY:FCSB 2-0 PAOK
@@ -3142,7 +4223,7 @@ DESCRIPTION:UEFA Europska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250306-fcsb-olympique-lyonnais-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250306
 DTEND;VALUE=DATE:20250307
 SUMMARY:FCSB | Europska liga | Osmina finala | 🏟️ | Olympique Lyonnais
@@ -3151,7 +4232,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Europska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250306-fcsb-olympique-lyonnais@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250306T174500Z
 DTEND:20250306T193000Z
 SUMMARY:FCSB 1-3 Olympique Lyonnais
@@ -3159,7 +4240,7 @@ DESCRIPTION:UEFA Europska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250313-olympique-lyonnais-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250313
 DTEND;VALUE=DATE:20250314
 SUMMARY:FCSB | Europska liga | Osmina finala | ✈️ | Olympique Lyonnais 
@@ -3169,7 +4250,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250313-olympique-lyonnais-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250313T200000Z
 DTEND:20250313T214500Z
 SUMMARY:Olympique Lyonnais 4-0 FCSB
@@ -3196,7 +4277,7 @@ LOCATION:Steaua\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250925-go-ahead-eagles-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250925
 DTEND;VALUE=DATE:20250926
 SUMMARY:FCSB | Europska liga | K1 | ✈️ | Go Ahead Eagles
@@ -3205,7 +4286,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250925-go-ahead-eagles-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250925T164500Z
 DTEND:20250925T183000Z
 SUMMARY:Go Ahead Eagles 0-1 FCSB
@@ -3214,7 +4295,7 @@ LOCATION:De Adelaarshorst\, Deventer
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251002-fcsb-young-boys-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251002
 DTEND;VALUE=DATE:20251003
 SUMMARY:FCSB | Europska liga | K2 | 🏟️ | Young Boys
@@ -3223,7 +4304,7 @@ DESCRIPTION:Početak: 17:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251002-fcsb-young-boys@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251002T154500Z
 DTEND:20251002T173000Z
 SUMMARY:FCSB 0-2 Young Boys
@@ -3232,7 +4313,7 @@ LOCATION:Arena Națională\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251023-fcsb-bologna-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251023
 DTEND;VALUE=DATE:20251024
 SUMMARY:FCSB | Europska liga | K3 | 🏟️ | Bologna
@@ -3241,7 +4322,7 @@ DESCRIPTION:Početak: 17:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251023-fcsb-bologna@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251023T154500Z
 DTEND:20251023T173000Z
 SUMMARY:FCSB 1-2 Bologna
@@ -3250,7 +4331,7 @@ LOCATION:Arena Națională\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251106-fc-basel-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251106
 DTEND;VALUE=DATE:20251107
 SUMMARY:FCSB | Europska liga | K4 | ✈️ | FC Basel
@@ -3259,7 +4340,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251106-fc-basel-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251106T174500Z
 DTEND:20251106T193000Z
 SUMMARY:FC Basel 3-1 FCSB
@@ -3268,7 +4349,7 @@ LOCATION:St. Jakob-Park\, Basel
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251127-red-star-belgrade-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251127
 DTEND;VALUE=DATE:20251128
 SUMMARY:FCSB | Europska liga | K5 | ✈️ | Red Star Belgrade 🇷🇸
@@ -3277,7 +4358,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251127-red-star-belgrade-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251127T200000Z
 DTEND:20251127T214500Z
 SUMMARY:Red Star Belgrade 1-0 FCSB
@@ -3286,7 +4367,7 @@ LOCATION:Red Star Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251211-fcsb-feyenoord-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251211
 DTEND;VALUE=DATE:20251212
 SUMMARY:FCSB | Europska liga | K6 | 🏟️ | Feyenoord 🇳🇱
@@ -3295,7 +4376,7 @@ DESCRIPTION:Početak: 20:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251211-fcsb-feyenoord@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251211T190000Z
 DTEND:20251211T204500Z
 SUMMARY:FCSB 4-3 Feyenoord
@@ -3304,7 +4385,7 @@ LOCATION:Arena Națională\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260122-dinamo-zagreb-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260122
 DTEND;VALUE=DATE:20260123
 SUMMARY:FCSB | Europska liga | K7 | ✈️ | Dinamo Zagreb 🇭🇷
@@ -3313,7 +4394,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260122-dinamo-zagreb-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260122T200000Z
 DTEND:20260122T214500Z
 SUMMARY:Dinamo Zagreb 4-1 FCSB
@@ -3322,7 +4403,7 @@ LOCATION:Stadion Maksimir\, Zagreb
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260129-fcsb-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260129
 DTEND;VALUE=DATE:20260130
 SUMMARY:FCSB | Europska liga | K8 | 🏟️ | Fenerbahçe 🇹🇷
@@ -3331,7 +4412,7 @@ DESCRIPTION:Početak: 20:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260129-fcsb-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260129T190000Z
 DTEND:20260129T204500Z
 SUMMARY:FCSB 1-1 Fenerbahçe

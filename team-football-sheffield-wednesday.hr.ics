@@ -4,10 +4,10 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Sheffield Wednesday · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Championship\, EFL Trophy\, FA Cup\, F
- airs Cup\, League Cup\, League One.
-X-SPORTCAL-COMBINED:championship,efltrophy,facup,fairscup,leaguecup,leagueo
- ne
+X-WR-CALDESC:Totes les competicions: Championship\, EFL Trophy\, Europa Lea
+ gue\, FA Cup\, Fairs Cup\, League Cup\, League One.
+X-SPORTCAL-COMBINED:championship,efltrophy,europa,facup,fairscup,leaguecup,
+ leagueone
 BEGIN:VEVENT
 UID:fairscup-19610912-olympique-lyonnais-sheffield-wednesday-dia@sportcal
 DTSTAMP:20261217T060843Z
@@ -180,6 +180,82 @@ DTSTART;VALUE=DATE:19631127
 DTEND;VALUE=DATE:19631128
 SUMMARY:Sheffield Wednesday 1-2 1. FC Köln
 DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920916-sheffield-wednesday-spora-luxembourg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19920916
+DTEND;VALUE=DATE:19920917
+SUMMARY:SHEFFIELD WED | Europska liga | Prvo kolo | 🏟️ | Spora Luxembo
+ urg
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Hillsborough Stadium\, Sheffield
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920916-sheffield-wednesday-spora-luxembourg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19920916T184500Z
+DTEND:19920916T203000Z
+SUMMARY:Sheffield Wednesday 8-1 Spora Luxembourg
+DESCRIPTION:UEFA Europska liga
+LOCATION:Hillsborough Stadium\, Sheffield
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921001-spora-luxembourg-sheffield-wednesday-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19921001
+DTEND;VALUE=DATE:19921002
+SUMMARY:SHEFFIELD WED | Europska liga | Prvo kolo | ✈️ | Spora Luxembou
+ rg
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stade Municipal\, Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921001-spora-luxembourg-sheffield-wednesday@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19921001T180000Z
+DTEND:19921001T194500Z
+SUMMARY:Spora Luxembourg 1-2 Sheffield Wednesday
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stade Municipal\, Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921020-kaiserslautern-sheffield-wednesday-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19921020
+DTEND;VALUE=DATE:19921021
+SUMMARY:SHEFFIELD WED | Europska liga | Drugo kolo | ✈️ | Kaiserslauter
+ n
+DESCRIPTION:Početak: 17:15 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Fritz-Walter-Stadion\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921020-kaiserslautern-sheffield-wednesday@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19921020T161500Z
+DTEND:19921020T180000Z
+SUMMARY:Kaiserslautern 3-1 Sheffield Wednesday
+DESCRIPTION:UEFA Europska liga
+LOCATION:Fritz-Walter-Stadion\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921104-sheffield-wednesday-kaiserslautern-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19921104
+DTEND;VALUE=DATE:19921105
+SUMMARY:SHEFFIELD WED | Europska liga | Drugo kolo | 🏟️ | Kaiserslaute
+ rn
+DESCRIPTION:Početak: 20:15 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Hillsborough Stadium\, Sheffield
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921104-sheffield-wednesday-kaiserslautern@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19921104T191500Z
+DTEND:19921104T210000Z
+SUMMARY:Sheffield Wednesday 2-2 Kaiserslautern
+DESCRIPTION:UEFA Europska liga
+LOCATION:Hillsborough Stadium\, Sheffield
 END:VEVENT
 BEGIN:VEVENT
 UID:leagueone-20100807-sheffield-wednesday-dagenham-redbridge-dia@sportcal

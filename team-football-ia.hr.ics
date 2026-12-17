@@ -4,8 +4,9 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:ÍA · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Fairs Cup\, Icelandic Cup.
-X-SPORTCAL-COMBINED:champions,fairscup,icelandiccup
+X-WR-CALDESC:Totes les competicions: Champions\, Europa League\, Fairs Cup\
+ , Icelandic Cup.
+X-SPORTCAL-COMBINED:champions,europa,fairscup,icelandiccup
 BEGIN:VEVENT
 UID:fairscup-19700923-sparta-rotterdam-ia-dia@sportcal
 DTSTAMP:20261217T060843Z
@@ -213,6 +214,40 @@ DESCRIPTION:UEFA Liga prvaka
 LOCATION:Laugardalsvöllur\, Reykjavík
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19800916-ia-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800916
+DTEND;VALUE=DATE:19800917
+SUMMARY:ÍA | Europska liga | Prvo kolo | 🏟️ | 1. FC Köln
+DESCRIPTION:UEFA Europska liga\nStadion: Akranesvöllur\, Akranes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800916-ia-1-fc-koln@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800916
+DTEND;VALUE=DATE:19800917
+SUMMARY:ÍA 0-4 1. FC Köln
+DESCRIPTION:UEFA Europska liga
+LOCATION:Akranesvöllur\, Akranes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801001-1-fc-koln-ia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:ÍA | Europska liga | Prvo kolo | ✈️ | 1. FC Köln
+DESCRIPTION:UEFA Europska liga\nStadion: Müngersdorfer Stadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801001-1-fc-koln-ia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:1. FC Köln 6-0 ÍA
+DESCRIPTION:UEFA Europska liga
+LOCATION:Müngersdorfer Stadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19840919-ia-beveren-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19840919
@@ -280,6 +315,113 @@ DTEND;VALUE=DATE:19851003
 SUMMARY:Aberdeen 4-1 ÍA
 DESCRIPTION:UEFA Liga prvaka
 LOCATION:Pittodrie Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19860917-ia-sporting-portugal-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19860917
+DTEND;VALUE=DATE:19860918
+SUMMARY:ÍA | Europska liga | Prvo kolo | 🏟️ | Sporting Portugal 🇵
+ 🇹
+DESCRIPTION:Početak: 19:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19860917-ia-sporting-portugal@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19860917T174500Z
+DTEND:19860917T193000Z
+SUMMARY:ÍA 0-9 Sporting Portugal
+DESCRIPTION:UEFA Europska liga
+LOCATION:Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861001-sporting-portugal-ia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19861001
+DTEND;VALUE=DATE:19861002
+SUMMARY:ÍA | Europska liga | Prvo kolo | ✈️ | Sporting Portugal 🇵
+ 🇹
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861001-sporting-portugal-ia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19861001T200000Z
+DTEND:19861001T214500Z
+SUMMARY:Sporting Portugal 6-0 ÍA
+DESCRIPTION:UEFA Europska liga
+LOCATION:Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-ia-ujpest-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:ÍA | Europska liga | Prvo kolo | 🏟️ | Újpest
+DESCRIPTION:UEFA Europska liga\nStadion: Akranesvöllur\, Akranes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-ia-ujpest@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:ÍA 0-0 Újpest
+DESCRIPTION:UEFA Europska liga
+LOCATION:Akranesvöllur\, Akranes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-ujpest-ia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:ÍA | Europska liga | Prvo kolo | ✈️ | Újpest
+DESCRIPTION:UEFA Europska liga\nStadion: Megyeri úti Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-ujpest-ia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:Újpest 2-1 ÍA
+DESCRIPTION:UEFA Europska liga
+LOCATION:Megyeri úti Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890912-ia-rfc-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890912
+DTEND;VALUE=DATE:19890913
+SUMMARY:ÍA | Europska liga | Prvo kolo | 🏟️ | RFC Liège
+DESCRIPTION:UEFA Europska liga\nStadion: Akranesvöllur\, Akranes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890912-ia-rfc-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890912
+DTEND;VALUE=DATE:19890913
+SUMMARY:ÍA 0-2 RFC Liège
+DESCRIPTION:UEFA Europska liga
+LOCATION:Akranesvöllur\, Akranes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890926-rfc-liege-ia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890926
+DTEND;VALUE=DATE:19890927
+SUMMARY:ÍA | Europska liga | Prvo kolo | ✈️ | RFC Liège
+DESCRIPTION:UEFA Europska liga\nStadion: Stade Vélodrome de Rocourt\, Liè
+ ge
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890926-rfc-liege-ia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890926
+DTEND;VALUE=DATE:19890927
+SUMMARY:RFC Liège 4-1 ÍA
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stade Vélodrome de Rocourt\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930822-partizani-ia-dia@sportcal
@@ -352,6 +494,186 @@ DTEND:19930929T194500Z
 SUMMARY:Feyenoord 3-0 ÍA
 DESCRIPTION:UEFA Liga prvaka
 LOCATION:De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940809-bangor-city-ia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19940809
+DTEND;VALUE=DATE:19940810
+SUMMARY:ÍA | Europska liga | Preliminarno kolo | ✈️ | Bangor City
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Farrar Road\, Bangor
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940809-bangor-city-ia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19940809T180000Z
+DTEND:19940809T194500Z
+SUMMARY:Bangor City 1-2 ÍA
+DESCRIPTION:UEFA Europska liga
+LOCATION:Farrar Road\, Bangor
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940824-ia-bangor-city-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19940824
+DTEND;VALUE=DATE:19940825
+SUMMARY:ÍA | Europska liga | Preliminarno kolo | 🏟️ | Bangor City
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Akranesvöllur\, Akranes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940824-ia-bangor-city@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19940824T180000Z
+DTEND:19940824T194500Z
+SUMMARY:ÍA 2-0 Bangor City
+DESCRIPTION:UEFA Europska liga
+LOCATION:Akranesvöllur\, Akranes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940913-ia-kaiserslautern-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19940913
+DTEND;VALUE=DATE:19940914
+SUMMARY:ÍA | Europska liga | Prvo kolo | 🏟️ | Kaiserslautern
+DESCRIPTION:Početak: 22:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940913-ia-kaiserslautern@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19940913T200000Z
+DTEND:19940913T214500Z
+SUMMARY:ÍA 0-4 Kaiserslautern
+DESCRIPTION:UEFA Europska liga
+LOCATION:Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940927-kaiserslautern-ia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19940927
+DTEND;VALUE=DATE:19940928
+SUMMARY:ÍA | Europska liga | Prvo kolo | ✈️ | Kaiserslautern
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Fritz-Walter-Stadion\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940927-kaiserslautern-ia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19940927T170000Z
+DTEND:19940927T184500Z
+SUMMARY:Kaiserslautern 4-1 ÍA
+DESCRIPTION:UEFA Europska liga
+LOCATION:Fritz-Walter-Stadion\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-shelbourne-ia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950808
+DTEND;VALUE=DATE:19950809
+SUMMARY:ÍA | Europska liga | Preliminarno kolo | ✈️ | Shelbourne
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Tolka Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-shelbourne-ia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950808T184500Z
+DTEND:19950808T203000Z
+SUMMARY:Shelbourne 0-3 ÍA
+DESCRIPTION:UEFA Europska liga
+LOCATION:Tolka Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950823-ia-shelbourne-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950823
+DTEND;VALUE=DATE:19950824
+SUMMARY:ÍA | Europska liga | Preliminarno kolo | 🏟️ | Shelbourne
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Akranesvöllur\, Akranes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950823-ia-shelbourne@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950823T180000Z
+DTEND:19950823T194500Z
+SUMMARY:ÍA 3-0 Shelbourne
+DESCRIPTION:UEFA Europska liga
+LOCATION:Akranesvöllur\, Akranes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950912-raith-rovers-ia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950912
+DTEND;VALUE=DATE:19950913
+SUMMARY:ÍA | Europska liga | Prvo kolo | ✈️ | Raith Rovers
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stark's Park\, Kirkcaldy
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950912-raith-rovers-ia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950912T183000Z
+DTEND:19950912T201500Z
+SUMMARY:Raith Rovers 3-1 ÍA
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stark's Park\, Kirkcaldy
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950926-ia-raith-rovers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950926
+DTEND;VALUE=DATE:19950927
+SUMMARY:ÍA | Europska liga | Prvo kolo | 🏟️ | Raith Rovers
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Akranesvöllur\, Akranes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950926-ia-raith-rovers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950926T160000Z
+DTEND:19950926T174500Z
+SUMMARY:ÍA 1-0 Raith Rovers
+DESCRIPTION:UEFA Europska liga
+LOCATION:Akranesvöllur\, Akranes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960717-ia-sileks-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19960717
+DTEND;VALUE=DATE:19960718
+SUMMARY:ÍA | Europska liga | Preliminarno kolo | 🏟️ | Sileks
+DESCRIPTION:Početak: 22:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Akranesvöllur\, Akranes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960717-ia-sileks@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19960717T200000Z
+DTEND:19960717T214500Z
+SUMMARY:ÍA 2-0 Sileks
+DESCRIPTION:UEFA Europska liga
+LOCATION:Akranesvöllur\, Akranes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960724-sileks-ia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19960724
+DTEND;VALUE=DATE:19960725
+SUMMARY:ÍA | Europska liga | Preliminarno kolo | ✈️ | Sileks
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Gradski Stadion Kratovo\, Kratovo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960724-sileks-ia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19960724T150000Z
+DTEND:19960724T164500Z
+SUMMARY:Sileks 1-0 ÍA
+DESCRIPTION:UEFA Europska liga
+LOCATION:Gradski Stadion Kratovo\, Kratovo
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20120608-ia-kr-dia@sportcal

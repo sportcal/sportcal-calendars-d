@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Baník Ostrava · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Czech F
- irst League\, Fairs Cup.
-X-SPORTCAL-COMBINED:champions,cupwinnerscup,czechfirst,fairscup
+ irst League\, Europa League\, Fairs Cup.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,czechfirst,europa,fairscup
 BEGIN:VEVENT
 UID:fairscup-19690910-vitoria-de-guimaraes-banik-ostrava-dia@sportcal
 DTSTAMP:20261217T060843Z
@@ -43,6 +43,148 @@ DTEND;VALUE=DATE:19691003
 SUMMARY:Baník Ostrava 1-1 Vitória de Guimarães
 DESCRIPTION:Inter-Cities Fairs Cup
 LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740918-real-sociedad-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19740918
+DTEND;VALUE=DATE:19740919
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Prvo kolo | ✈️ | Real Sociedad 
+ 🇪🇸
+DESCRIPTION:UEFA Liga Evrope\nStadion: Atotxa Stadium\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740918-real-sociedad-banik-ostrava@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19740918
+DTEND;VALUE=DATE:19740919
+SUMMARY:Real Sociedad 0-1 Baník Ostrava
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Atotxa Stadium\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741002-banik-ostrava-real-sociedad-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741002
+DTEND;VALUE=DATE:19741003
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Prvo kolo | 🏟️ | Real Sociedad 
+ 🇪🇸
+DESCRIPTION:UEFA Liga Evrope\nStadion: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741002-banik-ostrava-real-sociedad@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741002
+DTEND;VALUE=DATE:19741003
+SUMMARY:Baník Ostrava 4-0 Real Sociedad
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741023-nantes-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741023
+DTEND;VALUE=DATE:19741024
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Drugo kolo | ✈️ | Nantes
+DESCRIPTION:UEFA Liga Evrope\nStadion: Stade Marcel Saupin\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741023-nantes-banik-ostrava@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741023
+DTEND;VALUE=DATE:19741024
+SUMMARY:Nantes 1-0 Baník Ostrava
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Stade Marcel Saupin\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741106-banik-ostrava-nantes-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741106
+DTEND;VALUE=DATE:19741107
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Drugo kolo | 🏟️ | Nantes
+DESCRIPTION:UEFA Liga Evrope\nStadion: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741106-banik-ostrava-nantes@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741106
+DTEND;VALUE=DATE:19741107
+SUMMARY:Baník Ostrava 2-0 Nantes
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741127-napoli-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741127
+DTEND;VALUE=DATE:19741128
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Treće kolo | ✈️ | Napoli 🇮
+ 🇹
+DESCRIPTION:UEFA Liga Evrope\nStadion: Stadio San Paolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741127-napoli-banik-ostrava@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741127
+DTEND;VALUE=DATE:19741128
+SUMMARY:Napoli 0-2 Baník Ostrava
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Stadio San Paolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741211-banik-ostrava-napoli-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741211
+DTEND;VALUE=DATE:19741212
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Treće kolo | 🏟️ | Napoli 🇮
+ 🇹
+DESCRIPTION:UEFA Liga Evrope\nStadion: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741211-banik-ostrava-napoli@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741211
+DTEND;VALUE=DATE:19741212
+SUMMARY:Baník Ostrava 1-1 Napoli
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750305-banik-ostrava-borussia-monchengladbach-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19750305
+DTEND;VALUE=DATE:19750306
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Četvrtfinala | 🏟️ | Borussia M
+ önchengladbach
+DESCRIPTION:UEFA Liga Evrope\nStadion: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750305-banik-ostrava-borussia-monchengladbach@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19750305
+DTEND;VALUE=DATE:19750306
+SUMMARY:Baník Ostrava 0-1 Borussia Mönchengladbach
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750319-borussia-monchengladbach-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19750319
+DTEND;VALUE=DATE:19750320
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Četvrtfinala | ✈️ | Borussia M
+ önchengladbach
+DESCRIPTION:UEFA Liga Evrope\nStadion: Bökelbergstadion\, Mönchengladbach
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750319-borussia-monchengladbach-banik-ostrava@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19750319
+DTEND;VALUE=DATE:19750320
+SUMMARY:Borussia Mönchengladbach 3-1 Baník Ostrava
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Bökelbergstadion\, Mönchengladbach
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19760915-viking-banik-ostrava-dia@sportcal
@@ -113,6 +255,76 @@ DTEND;VALUE=DATE:19761104
 SUMMARY:Bayern München 5-0 Baník Ostrava
 DESCRIPTION:UEFA Liga šampiona
 LOCATION:Olympiastadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19790919-orduspor-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Prvo kolo | ✈️ | Orduspor
+DESCRIPTION:UEFA Liga Evrope\nStadion: 19 Eylül Stadium\, Ordu
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19790919-orduspor-banik-ostrava@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:Orduspor 2-0 Baník Ostrava
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:19 Eylül Stadium\, Ordu
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-banik-ostrava-orduspor-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Prvo kolo | 🏟️ | Orduspor
+DESCRIPTION:UEFA Liga Evrope\nStadion: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-banik-ostrava-orduspor@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:Baník Ostrava 6-0 Orduspor
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791024-banik-ostrava-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791024
+DTEND;VALUE=DATE:19791025
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Drugo kolo | 🏟️ | Dynamo Kyiv
+DESCRIPTION:Početak: 13:45 (Europe/Madrid) · UEFA Liga Evrope\nStadion: B
+ azaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791024-banik-ostrava-dynamo-kyiv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19791024T124500Z
+DTEND:19791024T143000Z
+SUMMARY:Baník Ostrava 1-0 Dynamo Kyiv
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791107-dynamo-kyiv-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791107
+DTEND;VALUE=DATE:19791108
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Drugo kolo | ✈️ | Dynamo Kyiv
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · UEFA Liga Evrope\nStadion: D
+ ynamo Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791107-dynamo-kyiv-banik-ostrava@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19791107T160000Z
+DTEND:19791107T174500Z
+SUMMARY:Dynamo Kyiv 2-0 Baník Ostrava
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Dynamo Stadium\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19800917-ibv-banik-ostrava-dia@sportcal
@@ -292,6 +504,294 @@ DESCRIPTION:UEFA Liga šampiona
 LOCATION:Marakana\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19820915-glentoran-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19820915
+DTEND;VALUE=DATE:19820916
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Prvo kolo | ✈️ | Glentoran
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · UEFA Liga Evrope\nStadion: T
+ he Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820915-glentoran-banik-ostrava@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19820915T183000Z
+DTEND:19820915T201500Z
+SUMMARY:Glentoran 1-3 Baník Ostrava
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820929-banik-ostrava-glentoran-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Prvo kolo | 🏟️ | Glentoran
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · UEFA Liga Evrope\nStadion: B
+ azaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820929-banik-ostrava-glentoran@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19820929T150000Z
+DTEND:19820929T164500Z
+SUMMARY:Baník Ostrava 1-0 Glentoran
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821020-valencia-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19821020
+DTEND;VALUE=DATE:19821021
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Drugo kolo | ✈️ | Valencia
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · UEFA Liga Evrope\nStadion: E
+ stadio Luis Casanova\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821020-valencia-banik-ostrava@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19821020T190000Z
+DTEND:19821020T204500Z
+SUMMARY:Valencia 1-0 Baník Ostrava
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Estadio Luis Casanova\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821103-banik-ostrava-valencia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19821103
+DTEND;VALUE=DATE:19821104
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Drugo kolo | 🏟️ | Valencia
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · UEFA Liga Evrope\nStadion: B
+ azaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821103-banik-ostrava-valencia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19821103T150000Z
+DTEND:19821103T164500Z
+SUMMARY:Baník Ostrava 0-0 Valencia
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830914-banik-ostrava-b-1903-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19830914
+DTEND;VALUE=DATE:19830915
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Prvo kolo | 🏟️ | B 1903
+DESCRIPTION:Početak: 15:15 (Europe/Madrid) · UEFA Liga Evrope\nStadion: B
+ azaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830914-banik-ostrava-b-1903@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19830914T131500Z
+DTEND:19830914T150000Z
+SUMMARY:Baník Ostrava 5-0 B 1903
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830928-b-1903-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19830928
+DTEND;VALUE=DATE:19830929
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Prvo kolo | ✈️ | B 1903
+DESCRIPTION:Početak: 17:30 (Europe/Madrid) · UEFA Liga Evrope\nStadion: G
+ entofte Stadion\, Gentofte
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830928-b-1903-banik-ostrava@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19830928T163000Z
+DTEND:19830928T181500Z
+SUMMARY:B 1903 1-1 Baník Ostrava
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Gentofte Stadion\, Gentofte
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831019-rsc-anderlecht-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19831019
+DTEND;VALUE=DATE:19831020
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Drugo kolo | ✈️ | RSC Anderlecht
+  🇧🇪
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Liga Evrope\nStadion: C
+ onstant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831019-rsc-anderlecht-banik-ostrava@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19831019T180000Z
+DTEND:19831019T194500Z
+SUMMARY:RSC Anderlecht 2-0 Baník Ostrava
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831102-banik-ostrava-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19831102
+DTEND;VALUE=DATE:19831103
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Drugo kolo | 🏟️ | RSC Anderlech
+ t 🇧🇪
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · UEFA Liga Evrope\nStadion: B
+ azaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831102-banik-ostrava-rsc-anderlecht@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19831102T160000Z
+DTEND:19831102T174500Z
+SUMMARY:Baník Ostrava 2-2 RSC Anderlecht
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19850918-lask-linz-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Prvo kolo | ✈️ | LASK Linz 🇦
+ 🇹
+DESCRIPTION:UEFA Liga Evrope\nStadion: Linzer Stadion\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19850918-lask-linz-banik-ostrava@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:LASK Linz 2-0 Baník Ostrava
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Linzer Stadion\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851001-banik-ostrava-lask-linz-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19851001
+DTEND;VALUE=DATE:19851002
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Prvo kolo | 🏟️ | LASK Linz 🇦
+ 🇹
+DESCRIPTION:UEFA Liga Evrope\nStadion: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851001-banik-ostrava-lask-linz@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19851001
+DTEND;VALUE=DATE:19851002
+SUMMARY:Baník Ostrava 0-1 LASK Linz
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890912-hansa-rostock-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890912
+DTEND;VALUE=DATE:19890913
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Prvo kolo | ✈️ | Hansa Rostock
+DESCRIPTION:UEFA Liga Evrope\nStadion: Ostseestadion\, Rostock
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890912-hansa-rostock-banik-ostrava@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890912
+DTEND;VALUE=DATE:19890913
+SUMMARY:Hansa Rostock 2-3 Baník Ostrava
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Ostseestadion\, Rostock
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890926-banik-ostrava-hansa-rostock-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890926
+DTEND;VALUE=DATE:19890927
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Prvo kolo | 🏟️ | Hansa Rostock
+DESCRIPTION:UEFA Liga Evrope\nStadion: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890926-banik-ostrava-hansa-rostock@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890926
+DTEND;VALUE=DATE:19890927
+SUMMARY:Baník Ostrava 4-0 Hansa Rostock
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19891017-dynamo-kyiv-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19891017
+DTEND;VALUE=DATE:19891018
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Drugo kolo | ✈️ | Dynamo Kyiv
+DESCRIPTION:UEFA Liga Evrope\nStadion: Republican Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19891017-dynamo-kyiv-banik-ostrava@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19891017
+DTEND;VALUE=DATE:19891018
+SUMMARY:Dynamo Kyiv 3-0 Baník Ostrava
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Republican Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19891031-banik-ostrava-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19891031
+DTEND;VALUE=DATE:19891101
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Drugo kolo | 🏟️ | Dynamo Kyiv
+DESCRIPTION:UEFA Liga Evrope\nStadion: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19891031-banik-ostrava-dynamo-kyiv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19891031
+DTEND;VALUE=DATE:19891101
+SUMMARY:Baník Ostrava 1-1 Dynamo Kyiv
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-aston-villa-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19900919
+DTEND;VALUE=DATE:19900920
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Prvo kolo | ✈️ | Aston Villa 
+ 🇬🇧
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · UEFA Liga Evrope\nStadion: V
+ illa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-aston-villa-banik-ostrava@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19900919T183000Z
+DTEND:19900919T201500Z
+SUMMARY:Aston Villa 3-1 Baník Ostrava
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-banik-ostrava-aston-villa-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19901003
+DTEND;VALUE=DATE:19901004
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Prvo kolo | 🏟️ | Aston Villa 
+ 🇬🇧
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Liga Evrope\nStadion: B
+ azaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-banik-ostrava-aston-villa@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19901003T170000Z
+DTEND:19901003T184500Z
+SUMMARY:Baník Ostrava 1-2 Aston Villa
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19910918-odense-banik-ostrava-dia@sportcal
 DTSTAMP:20261217T013910Z
 DTSTART;VALUE=DATE:19910918
@@ -361,6 +861,114 @@ DTEND;VALUE=DATE:19911107
 SUMMARY:Baník Ostrava 1-2 Galatasaray
 DESCRIPTION:European Cup Winners' Cup
 LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040916-middlesbrough-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20040916
+DTEND;VALUE=DATE:20040917
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Prvo kolo | ✈️ | Middlesbrough
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga Evrope\nStadion: R
+ iverside Stadium\, Middlesbrough
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040916-middlesbrough-banik-ostrava@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20040916T190000Z
+DTEND:20040916T204500Z
+SUMMARY:Middlesbrough 3-0 Baník Ostrava
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Riverside Stadium\, Middlesbrough
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-banik-ostrava-middlesbrough-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20040930
+DTEND;VALUE=DATE:20041001
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Prvo kolo | 🏟️ | Middlesbrough
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga Evrope\nStadion: B
+ azaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-banik-ostrava-middlesbrough@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20040930T184500Z
+DTEND:20040930T203000Z
+SUMMARY:Baník Ostrava 1-1 Middlesbrough
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-banik-ostrava-sc-heerenveen-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050915
+DTEND;VALUE=DATE:20050916
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Prvo kolo | 🏟️ | sc Heerenveen
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga Evrope\nStadion: B
+ azaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-banik-ostrava-sc-heerenveen@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050915T190000Z
+DTEND:20050915T204500Z
+SUMMARY:Baník Ostrava 2-0 sc Heerenveen
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-sc-heerenveen-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050929
+DTEND;VALUE=DATE:20050930
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Prvo kolo | ✈️ | sc Heerenveen
+DESCRIPTION:Početak: 21:15 (Europe/Madrid) · UEFA Liga Evrope\nStadion: A
+ be Lenstra Stadion\, Heerenveen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-sc-heerenveen-banik-ostrava@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050929T191500Z
+DTEND:20050929T210000Z
+SUMMARY:sc Heerenveen 5-0 Baník Ostrava
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Abe Lenstra Stadion\, Heerenveen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080918-banik-ostrava-spartak-moscow-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080918
+DTEND;VALUE=DATE:20080919
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Prvo kolo | 🏟️ | Spartak Moscow
+DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Liga Evrope\nStadion: B
+ azaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080918-banik-ostrava-spartak-moscow@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080918T164500Z
+DTEND:20080918T183000Z
+SUMMARY:Baník Ostrava 0-1 Spartak Moscow
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081002-spartak-moscow-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20081002
+DTEND;VALUE=DATE:20081003
+SUMMARY:BANÍK OSTRAVA | Liga Evrope | Prvo kolo | ✈️ | Spartak Moscow
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Liga Evrope\nStadion: L
+ uzhniki Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081002-spartak-moscow-banik-ostrava@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20081002T160000Z
+DTEND:20081002T174500Z
+SUMMARY:Spartak Moscow 1-1 Baník Ostrava
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Luzhniki Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20180723-banik-ostrava-fk-jablonec-dia@sportcal

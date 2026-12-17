@@ -8,6 +8,189 @@ X-WR-CALDESC:Totes les competicions: Cup Winners' Cup\, Europa League\, Ukr
  ainian Cup\, UPL.
 X-SPORTCAL-COMBINED:cupwinnerscup,europa,ukrainiancup,uplua
 BEGIN:VEVENT
+UID:europa-19750917-chornomorets-odesa-s-s-lazio-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19750917
+DTEND;VALUE=DATE:19750918
+SUMMARY:CHORNOMORETS | Europska liga | Prvo kolo | 🏟️ | S.S. Lazio
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Central CMP Stadium\, Odessa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750917-chornomorets-odesa-s-s-lazio@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19750917T170000Z
+DTEND:19750917T184500Z
+SUMMARY:Chornomorets Odesa 1-0 S.S. Lazio
+DESCRIPTION:UEFA Europska liga
+LOCATION:Central CMP Stadium\, Odessa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751001-s-s-lazio-chornomorets-odesa-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751001
+DTEND;VALUE=DATE:19751002
+SUMMARY:CHORNOMORETS | Europska liga | Prvo kolo | ✈️ | S.S. Lazio
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751001-s-s-lazio-chornomorets-odesa@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19751001T183000Z
+DTEND:19751001T201500Z
+SUMMARY:S.S. Lazio 3-0 Chornomorets Odesa
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19850918-chornomorets-odesa-werder-bremen-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:CHORNOMORETS | Europska liga | Prvo kolo | 🏟️ | Werder Bremen
+DESCRIPTION:UEFA Europska liga\nStadion: ChMP Central Stadium\, Odessa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19850918-chornomorets-odesa-werder-bremen@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:Chornomorets Odesa 2-1 Werder Bremen
+DESCRIPTION:UEFA Europska liga
+LOCATION:ChMP Central Stadium\, Odessa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851002-werder-bremen-chornomorets-odesa-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:CHORNOMORETS | Europska liga | Prvo kolo | ✈️ | Werder Bremen
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Weserstadion\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851002-werder-bremen-chornomorets-odesa@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19851002T180000Z
+DTEND:19851002T194500Z
+SUMMARY:Werder Bremen 3-2 Chornomorets Odesa
+DESCRIPTION:UEFA Europska liga
+LOCATION:Weserstadion\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851023-real-madrid-chornomorets-odesa-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19851023
+DTEND;VALUE=DATE:19851024
+SUMMARY:CHORNOMORETS | Europska liga | Drugo kolo | ✈️ | Real Madrid 
+ 🇪🇸
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851023-real-madrid-chornomorets-odesa@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19851023T190000Z
+DTEND:19851023T204500Z
+SUMMARY:Real Madrid 2-1 Chornomorets Odesa
+DESCRIPTION:UEFA Europska liga
+LOCATION:Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851106-chornomorets-odesa-real-madrid-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19851106
+DTEND;VALUE=DATE:19851107
+SUMMARY:CHORNOMORETS | Europska liga | Drugo kolo | 🏟️ | Real Madrid 
+ 🇪🇸
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  ChMP Central Stadium\, Odessa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851106-chornomorets-odesa-real-madrid@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19851106T140000Z
+DTEND:19851106T154500Z
+SUMMARY:Chornomorets Odesa 0-0 Real Madrid
+DESCRIPTION:UEFA Europska liga
+LOCATION:ChMP Central Stadium\, Odessa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-chornomorets-odesa-rosenborg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19900919
+DTEND;VALUE=DATE:19900920
+SUMMARY:CHORNOMORETS | Europska liga | Prvo kolo | 🏟️ | Rosenborg
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Central Stadium Chornomorets\, Odesa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-chornomorets-odesa-rosenborg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19900919T160000Z
+DTEND:19900919T174500Z
+SUMMARY:Chornomorets Odesa 3-1 Rosenborg
+DESCRIPTION:UEFA Europska liga
+LOCATION:Central Stadium Chornomorets\, Odesa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-rosenborg-chornomorets-odesa-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19901003
+DTEND;VALUE=DATE:19901004
+SUMMARY:CHORNOMORETS | Europska liga | Prvo kolo | ✈️ | Rosenborg
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-rosenborg-chornomorets-odesa@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19901003T170000Z
+DTEND:19901003T184500Z
+SUMMARY:Rosenborg 2-1 Chornomorets Odesa
+DESCRIPTION:UEFA Europska liga
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901024-chornomorets-odesa-as-monaco-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19901024
+DTEND;VALUE=DATE:19901025
+SUMMARY:CHORNOMORETS | Europska liga | Drugo kolo | 🏟️ | AS Monaco 
+ 🇲🇨
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Central Stadium Chornomorets\, Odesa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901024-chornomorets-odesa-as-monaco@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19901024T140000Z
+DTEND:19901024T154500Z
+SUMMARY:Chornomorets Odesa 0-0 AS Monaco
+DESCRIPTION:UEFA Europska liga
+LOCATION:Central Stadium Chornomorets\, Odesa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901107-as-monaco-chornomorets-odesa-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19901107
+DTEND;VALUE=DATE:19901108
+SUMMARY:CHORNOMORETS | Europska liga | Drugo kolo | ✈️ | AS Monaco 🇲
+ 🇨
+DESCRIPTION:Početak: 19:15 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stade Louis II\, Monaco
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901107-as-monaco-chornomorets-odesa@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19901107T181500Z
+DTEND:19901107T200000Z
+SUMMARY:AS Monaco 1-0 Chornomorets Odesa
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stade Louis II\, Monaco
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19920819-fc-vaduz-chornomorets-odesa-dia@sportcal
 DTSTAMP:20261217T013910Z
 DTSTART;VALUE=DATE:19920819
@@ -118,6 +301,192 @@ DTEND:19940929T184500Z
 SUMMARY:Chornomorets Odesa 1-0 Grasshopper
 DESCRIPTION:European Cup Winners' Cup
 LOCATION:Central Stadium Chornomorets\, Odesa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-hibernians-chornomorets-odesa-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950808
+DTEND;VALUE=DATE:19950809
+SUMMARY:CHORNOMORETS | Europska liga | Preliminarno kolo | ✈️ | Hiberni
+ ans
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-hibernians-chornomorets-odesa@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950808T180000Z
+DTEND:19950808T194500Z
+SUMMARY:Hibernians 2-5 Chornomorets Odesa
+DESCRIPTION:UEFA Europska liga
+LOCATION:National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-chornomorets-odesa-hibernians-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950822
+DTEND;VALUE=DATE:19950823
+SUMMARY:CHORNOMORETS | Europska liga | Preliminarno kolo | 🏟️ | Hibern
+ ians
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Central Stadium Chornomorets\, Odesa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-chornomorets-odesa-hibernians@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950822T160000Z
+DTEND:19950822T174500Z
+SUMMARY:Chornomorets Odesa 2-0 Hibernians
+DESCRIPTION:UEFA Europska liga
+LOCATION:Central Stadium Chornomorets\, Odesa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950912-chornomorets-odesa-widzew-odz-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950912
+DTEND;VALUE=DATE:19950913
+SUMMARY:CHORNOMORETS | Europska liga | Prvo kolo | 🏟️ | Widzew Łódź
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Central Stadium Chornomorets\, Odesa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950912-chornomorets-odesa-widzew-odz@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950912T150000Z
+DTEND:19950912T164500Z
+SUMMARY:Chornomorets Odesa 1-0 Widzew Łódź
+DESCRIPTION:UEFA Europska liga
+LOCATION:Central Stadium Chornomorets\, Odesa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950926-widzew-odz-chornomorets-odesa-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950926
+DTEND;VALUE=DATE:19950927
+SUMMARY:CHORNOMORETS | Europska liga | Prvo kolo | ✈️ | Widzew Łódź
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadion Widzewa Łódź\, Łódź
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950926-widzew-odz-chornomorets-odesa@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950926T180000Z
+DTEND:19950926T194500Z
+SUMMARY:Widzew Łódź 1-0 Chornomorets Odesa
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadion Widzewa Łódź\, Łódź
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951017-chornomorets-odesa-lens-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19951017
+DTEND;VALUE=DATE:19951018
+SUMMARY:CHORNOMORETS | Europska liga | Drugo kolo | 🏟️ | Lens 🇫🇷
+DESCRIPTION:Početak: 15:15 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Central Stadium Chornomorets\, Odesa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951017-chornomorets-odesa-lens@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19951017T141500Z
+DTEND:19951017T160000Z
+SUMMARY:Chornomorets Odesa 0-0 Lens
+DESCRIPTION:UEFA Europska liga
+LOCATION:Central Stadium Chornomorets\, Odesa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951101-lens-chornomorets-odesa-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19951101
+DTEND;VALUE=DATE:19951102
+SUMMARY:CHORNOMORETS | Europska liga | Drugo kolo | ✈️ | Lens 🇫🇷
+DESCRIPTION:Početak: 17:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stade Félix-Bollaert\, Lens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951101-lens-chornomorets-odesa@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19951101T163000Z
+DTEND:19951101T181500Z
+SUMMARY:Lens 4-0 Chornomorets Odesa
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stade Félix-Bollaert\, Lens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960910-chornomorets-odesa-national-bucuresti-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19960910
+DTEND;VALUE=DATE:19960911
+SUMMARY:CHORNOMORETS | Europska liga | Prvo kolo | 🏟️ | Național Bucu
+ rești
+DESCRIPTION:Početak: 16:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Central Stadium Chornomorets\, Odesa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960910-chornomorets-odesa-national-bucuresti@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19960910T140000Z
+DTEND:19960910T154500Z
+SUMMARY:Chornomorets Odesa 0-0 Național București
+DESCRIPTION:UEFA Europska liga
+LOCATION:Central Stadium Chornomorets\, Odesa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960924-national-bucuresti-chornomorets-odesa-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19960924
+DTEND;VALUE=DATE:19960925
+SUMMARY:CHORNOMORETS | Europska liga | Prvo kolo | ✈️ | Național Bucur
+ ești
+DESCRIPTION:Početak: 14:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadionul Cotroceni\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960924-national-bucuresti-chornomorets-odesa@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19960924T123000Z
+DTEND:19960924T141500Z
+SUMMARY:Național București 2-0 Chornomorets Odesa
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadionul Cotroceni\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-chornomorets-odesa-hapoel-tel-aviv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060914
+DTEND;VALUE=DATE:20060915
+SUMMARY:CHORNOMORETS | Europska liga | Prvo kolo | 🏟️ | Hapoel Tel Avi
+ v 🇮🇱
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  ChMP Central Stadium\, Odesa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-chornomorets-odesa-hapoel-tel-aviv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060914T160000Z
+DTEND:20060914T174500Z
+SUMMARY:Chornomorets Odesa 0-1 Hapoel Tel Aviv
+DESCRIPTION:UEFA Europska liga
+LOCATION:ChMP Central Stadium\, Odesa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-hapoel-tel-aviv-chornomorets-odesa-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060928
+DTEND;VALUE=DATE:20060929
+SUMMARY:CHORNOMORETS | Europska liga | Prvo kolo | ✈️ | Hapoel Tel Aviv
+  🇮🇱
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Bloomfield Stadium\, Tel Aviv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-hapoel-tel-aviv-chornomorets-odesa@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060928T163000Z
+DTEND:20060928T181500Z
+SUMMARY:Hapoel Tel Aviv 3-1 Chornomorets Odesa
+DESCRIPTION:UEFA Europska liga
+LOCATION:Bloomfield Stadium\, Tel Aviv
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20100922-chornomorets-odesa-vorskla-poltava-dia@sportcal
@@ -292,7 +661,7 @@ LOCATION:Metalist Stadium\, Kharkiv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130919-dinamo-zagreb-chornomorets-odesa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20130919
 DTEND;VALUE=DATE:20130920
 SUMMARY:CHORNOMORETS | Europska liga | K1 | ✈️ | Dinamo Zagreb 🇭🇷
@@ -301,7 +670,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130919-dinamo-zagreb-chornomorets-odesa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20130919T170000Z
 DTEND:20130919T184500Z
 SUMMARY:Dinamo Zagreb 1-2 Chornomorets Odesa
@@ -329,7 +698,7 @@ LOCATION:Tsentralnyi\, Pervomaisk\, Mykolaiv Oblast
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131003-chornomorets-odesa-psv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20131003
 DTEND;VALUE=DATE:20131004
 SUMMARY:CHORNOMORETS | Europska liga | K2 | 🏟️ | PSV 🇳🇱
@@ -338,7 +707,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131003-chornomorets-odesa-psv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20131003T190500Z
 DTEND:20131003T205000Z
 SUMMARY:Chornomorets Odesa 0-2 PSV
@@ -347,7 +716,7 @@ LOCATION:Chornomorets Stadium\, Odesa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131024-chornomorets-odesa-ludogorets-razgrad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20131024
 DTEND;VALUE=DATE:20131025
 SUMMARY:CHORNOMORETS | Europska liga | K3 | 🏟️ | Ludogorets Razgrad
@@ -356,7 +725,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131024-chornomorets-odesa-ludogorets-razgrad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20131024T190500Z
 DTEND:20131024T205000Z
 SUMMARY:Chornomorets Odesa 0-1 Ludogorets Razgrad
@@ -365,7 +734,7 @@ LOCATION:Chornomorets Stadium\, Odesa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131107-ludogorets-razgrad-chornomorets-odesa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20131107
 DTEND;VALUE=DATE:20131108
 SUMMARY:CHORNOMORETS | Europska liga | K4 | ✈️ | Ludogorets Razgrad
@@ -374,7 +743,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131107-ludogorets-razgrad-chornomorets-odesa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20131107T180000Z
 DTEND:20131107T194500Z
 SUMMARY:Ludogorets Razgrad 1-1 Chornomorets Odesa
@@ -383,7 +752,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131128-chornomorets-odesa-dinamo-zagreb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20131128
 DTEND;VALUE=DATE:20131129
 SUMMARY:CHORNOMORETS | Europska liga | K5 | 🏟️ | Dinamo Zagreb 🇭
@@ -393,7 +762,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131128-chornomorets-odesa-dinamo-zagreb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20131128T200500Z
 DTEND:20131128T215000Z
 SUMMARY:Chornomorets Odesa 2-1 Dinamo Zagreb
@@ -402,7 +771,7 @@ LOCATION:Chornomorets Stadium\, Odesa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131212-psv-chornomorets-odesa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20131212
 DTEND;VALUE=DATE:20131213
 SUMMARY:CHORNOMORETS | Europska liga | K6 | ✈️ | PSV 🇳🇱
@@ -411,7 +780,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131212-psv-chornomorets-odesa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20131212T180000Z
 DTEND:20131212T194500Z
 SUMMARY:PSV 0-1 Chornomorets Odesa
@@ -420,7 +789,7 @@ LOCATION:Philips Stadion\, Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140220-chornomorets-odesa-olympique-lyonnais-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20140220
 DTEND;VALUE=DATE:20140221
 SUMMARY:CHORNOMORETS | Europska liga | Šesnaestina finala | 🏟️ | Olym
@@ -430,7 +799,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140220-chornomorets-odesa-olympique-lyonnais@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20140220T180000Z
 DTEND:20140220T194500Z
 SUMMARY:Chornomorets Odesa 0-0 Olympique Lyonnais
@@ -439,7 +808,7 @@ LOCATION:Chornomorets Stadium\, Odesa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140227-olympique-lyonnais-chornomorets-odesa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20140227
 DTEND;VALUE=DATE:20140228
 SUMMARY:CHORNOMORETS | Europska liga | Šesnaestina finala | ✈️ | Olymp
@@ -449,7 +818,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140227-olympique-lyonnais-chornomorets-odesa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20140227T200500Z
 DTEND:20140227T215000Z
 SUMMARY:Olympique Lyonnais 1-0 Chornomorets Odesa

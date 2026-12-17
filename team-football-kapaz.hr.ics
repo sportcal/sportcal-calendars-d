@@ -4,9 +4,45 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Kapaz · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Azerbaijan Cup\, Cup Winners' Cup\, Pr
- emier League.
-X-SPORTCAL-COMBINED:azerbaijancup,cupwinnerscup,premierleagueaz
+X-WR-CALDESC:Totes les competicions: Azerbaijan Cup\, Cup Winners' Cup\, Eu
+ ropa League\, Premier League.
+X-SPORTCAL-COMBINED:azerbaijancup,cupwinnerscup,europa,premierleagueaz
+BEGIN:VEVENT
+UID:europa-19950808-kapaz-austria-wien-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950808
+DTEND;VALUE=DATE:19950809
+SUMMARY:KAPAZ | Europska liga | Preliminarno kolo | 🏟️ | Austria Wien
+DESCRIPTION:Početak: 14:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Mehdi Huseynzade Stadium\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-kapaz-austria-wien@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950808T120000Z
+DTEND:19950808T134500Z
+SUMMARY:Kapaz 0-4 Austria Wien
+DESCRIPTION:UEFA Europska liga
+LOCATION:Mehdi Huseynzade Stadium\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-austria-wien-kapaz-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950822
+DTEND;VALUE=DATE:19950823
+SUMMARY:KAPAZ | Europska liga | Preliminarno kolo | ✈️ | Austria Wien
+DESCRIPTION:Početak: 20:20 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Franz-Horr-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-austria-wien-kapaz@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950822T182000Z
+DTEND:19950822T200500Z
+SUMMARY:Austria Wien 5-1 Kapaz
+DESCRIPTION:UEFA Europska liga
+LOCATION:Franz-Horr-Stadion\, Vienna
+END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19970814-dinaburg-kapaz-dia@sportcal
 DTSTAMP:20261217T013910Z

@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Skeid · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, 1. divi
- sjon\, Fairs Cup\, Norwegian Cup.
-X-SPORTCAL-COMBINED:champions,cupwinnerscup,divisjon1no,fairscup,norwegianc
- up
+ sjon\, Europa League\, Fairs Cup\, Norwegian Cup.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,divisjon1no,europa,fairscup,nor
+ wegiancup
 BEGIN:VEVENT
 UID:cupwinnerscup-19640915-skeid-valkeakosken-haka-dia@sportcal
 DTSTAMP:20261217T013910Z
@@ -208,6 +208,40 @@ DTEND;VALUE=DATE:19691030
 SUMMARY:Dinamo Bacău 2-0 Skeid
 DESCRIPTION:Inter-Cities Fairs Cup
 LOCATION:Stadionul 23 August\, Bacău
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19790919-skeid-ipswich-town-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:SKEID | Europska liga | Prvo kolo | 🏟️ | Ipswich Town
+DESCRIPTION:UEFA Europska liga\nStadion: Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19790919-skeid-ipswich-town@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:Skeid 1-3 Ipswich Town
+DESCRIPTION:UEFA Europska liga
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-ipswich-town-skeid-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:SKEID | Europska liga | Prvo kolo | ✈️ | Ipswich Town
+DESCRIPTION:UEFA Europska liga\nStadion: Portman Road\, Ipswich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-ipswich-town-skeid@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:Ipswich Town 7-0 Skeid
+DESCRIPTION:UEFA Europska liga
+LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20120502-stsiden-skeid-dia@sportcal

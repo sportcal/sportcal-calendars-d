@@ -4,10 +4,10 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Partick Thistle · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Fairs Cup\, Championship\, League One\
- , League Cup\, Scottish Cup.
-X-SPORTCAL-COMBINED:fairscup,scotchamp,scotleague1,scotleaguecup,scottishcu
- p
+X-WR-CALDESC:Totes les competicions: Europa League\, Fairs Cup\, Championsh
+ ip\, League One\, League Cup\, Scottish Cup.
+X-SPORTCAL-COMBINED:europa,fairscup,scotchamp,scotleague1,scotleaguecup,sco
+ ttishcup
 BEGIN:VEVENT
 UID:fairscup-19630916-glentoran-partick-thistle-dia@sportcal
 DTSTAMP:20261217T060843Z
@@ -71,6 +71,40 @@ DTSTART;VALUE=DATE:19631127
 DTEND;VALUE=DATE:19631128
 SUMMARY:Spartak ZJŠ Brno 4-0 Partick Thistle
 DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720913-budapest-honved-partick-thistle-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:PARTICK | Liga Evrope | Prvo kolo | ✈️ | Budapest Honvéd
+DESCRIPTION:UEFA Liga Evrope\nStadion: Bozsik József Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720913-budapest-honved-partick-thistle@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:Budapest Honvéd 1-0 Partick Thistle
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Bozsik József Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720927-partick-thistle-budapest-honved-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:PARTICK | Liga Evrope | Prvo kolo | 🏟️ | Budapest Honvéd
+DESCRIPTION:UEFA Liga Evrope\nStadion: Firhill Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720927-partick-thistle-budapest-honved@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:Partick Thistle 0-3 Budapest Honvéd
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Firhill Stadium\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20100807-raith-rovers-partick-thistle-dia@sportcal

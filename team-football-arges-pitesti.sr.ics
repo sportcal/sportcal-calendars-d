@@ -4,9 +4,9 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Argeș Pitești · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Cupa României\, Fairs Cup
- \, Liga I.
-X-SPORTCAL-COMBINED:champions,cuparomaniei,fairscup,liga1ro
+X-WR-CALDESC:Totes les competicions: Champions\, Cupa României\, Europa Le
+ ague\, Fairs Cup\, Liga I.
+X-SPORTCAL-COMBINED:champions,cuparomaniei,europa,fairscup,liga1ro
 BEGIN:VEVENT
 UID:fairscup-19670920-arges-pitesti-ferencvaros-dia@sportcal
 DTSTAMP:20261217T060843Z
@@ -181,6 +181,108 @@ DESCRIPTION:UEFA Liga šampiona
 LOCATION:Santiago Bernabéu Stadium\, Madrid
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19730919-fenerbahce-arges-pitesti-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730919
+DTEND;VALUE=DATE:19730920
+SUMMARY:ARGEȘ | Liga Evrope | Prvo kolo | ✈️ | Fenerbahçe 🇹🇷
+DESCRIPTION:UEFA Liga Evrope\nStadion: İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730919-fenerbahce-arges-pitesti@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730919
+DTEND;VALUE=DATE:19730920
+SUMMARY:Fenerbahçe 5-1 Argeș Pitești
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731003-arges-pitesti-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731003
+DTEND;VALUE=DATE:19731004
+SUMMARY:ARGEȘ | Liga Evrope | Prvo kolo | 🏟️ | Fenerbahçe 🇹🇷
+DESCRIPTION:UEFA Liga Evrope\nStadion: Stadionul 1 Mai\, Pitești
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731003-arges-pitesti-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731003
+DTEND;VALUE=DATE:19731004
+SUMMARY:Argeș Pitești 1-1 Fenerbahçe
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Stadionul 1 Mai\, Pitești
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780913-arges-pitesti-panathinaikos-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780913
+DTEND;VALUE=DATE:19780914
+SUMMARY:ARGEȘ | Liga Evrope | Prvo kolo | 🏟️ | Panathinaikos 🇬🇷
+DESCRIPTION:UEFA Liga Evrope\nStadion: Stadionul 1 Mai\, Pitești
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780913-arges-pitesti-panathinaikos@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780913
+DTEND;VALUE=DATE:19780914
+SUMMARY:Argeș Pitești 3-0 Panathinaikos
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Stadionul 1 Mai\, Pitești
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780927-panathinaikos-arges-pitesti-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:ARGEȘ | Liga Evrope | Prvo kolo | ✈️ | Panathinaikos 🇬🇷
+DESCRIPTION:UEFA Liga Evrope\nStadion: Leoforos Alexandras Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780927-panathinaikos-arges-pitesti@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:Panathinaikos 1-2 Argeș Pitești
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Leoforos Alexandras Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19781018-arges-pitesti-valencia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19781018
+DTEND;VALUE=DATE:19781019
+SUMMARY:ARGEȘ | Liga Evrope | Drugo kolo | 🏟️ | Valencia
+DESCRIPTION:UEFA Liga Evrope\nStadion: Stadionul 1 Mai\, Pitești
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19781018-arges-pitesti-valencia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19781018
+DTEND;VALUE=DATE:19781019
+SUMMARY:Argeș Pitești 2-1 Valencia
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Stadionul 1 Mai\, Pitești
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19781101-valencia-arges-pitesti-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19781101
+DTEND;VALUE=DATE:19781102
+SUMMARY:ARGEȘ | Liga Evrope | Drugo kolo | ✈️ | Valencia
+DESCRIPTION:UEFA Liga Evrope\nStadion: Estadio Luis Casanova\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19781101-valencia-arges-pitesti@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19781101
+DTEND;VALUE=DATE:19781102
+SUMMARY:Valencia 5-2 Argeș Pitești
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Estadio Luis Casanova\, Valencia
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19790919-arges-pitesti-aek-athene-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19790919
@@ -247,6 +349,148 @@ DTEND;VALUE=DATE:19791108
 SUMMARY:Argeș Pitești 1-2 Nottingham Forest
 DESCRIPTION:UEFA Liga šampiona
 LOCATION:Stadionul 1 Mai\, Pitești
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800917-arges-pitesti-fc-utrecht-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800917
+DTEND;VALUE=DATE:19800918
+SUMMARY:ARGEȘ | Liga Evrope | Prvo kolo | 🏟️ | FC Utrecht
+DESCRIPTION:UEFA Liga Evrope\nStadion: Stadionul 1 Mai\, Pitești
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800917-arges-pitesti-fc-utrecht@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800917
+DTEND;VALUE=DATE:19800918
+SUMMARY:Argeș Pitești 0-0 FC Utrecht
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Stadionul 1 Mai\, Pitești
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801001-fc-utrecht-arges-pitesti-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:ARGEȘ | Liga Evrope | Prvo kolo | ✈️ | FC Utrecht
+DESCRIPTION:UEFA Liga Evrope\nStadion: Stadion Galgenwaard\, Utrecht
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801001-fc-utrecht-arges-pitesti@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:FC Utrecht 2-0 Argeș Pitești
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Stadion Galgenwaard\, Utrecht
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810916-apoel-arges-pitesti-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19810916
+DTEND;VALUE=DATE:19810917
+SUMMARY:ARGEȘ | Liga Evrope | Prvo kolo | ✈️ | APOEL
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · UEFA Liga Evrope\nStadion: M
+ akario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810916-apoel-arges-pitesti@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19810916T180000Z
+DTEND:19810916T194500Z
+SUMMARY:APOEL 1-1 Argeș Pitești
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810930-arges-pitesti-apoel-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19810930
+DTEND;VALUE=DATE:19811001
+SUMMARY:ARGEȘ | Liga Evrope | Prvo kolo | 🏟️ | APOEL
+DESCRIPTION:Početak: 13:30 (Europe/Madrid) · UEFA Liga Evrope\nStadion: S
+ tadionul 1 Mai\, Pitești
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810930-arges-pitesti-apoel@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19810930T123000Z
+DTEND:19810930T141500Z
+SUMMARY:Argeș Pitești 4-0 APOEL
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Stadionul 1 Mai\, Pitești
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19811021-aberdeen-arges-pitesti-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19811021
+DTEND;VALUE=DATE:19811022
+SUMMARY:ARGEȘ | Liga Evrope | Drugo kolo | ✈️ | Aberdeen
+DESCRIPTION:Početak: 11:30 (Europe/Madrid) · UEFA Liga Evrope\nStadion: P
+ ittodrie Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19811021-aberdeen-arges-pitesti@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19811021T103000Z
+DTEND:19811021T121500Z
+SUMMARY:Aberdeen 3-0 Argeș Pitești
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Pittodrie Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19811104-arges-pitesti-aberdeen-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19811104
+DTEND;VALUE=DATE:19811105
+SUMMARY:ARGEȘ | Liga Evrope | Drugo kolo | 🏟️ | Aberdeen
+DESCRIPTION:Početak: 12:30 (Europe/Madrid) · UEFA Liga Evrope\nStadion: S
+ tadionul 1 Mai\, Pitești
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19811104-arges-pitesti-aberdeen@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19811104T113000Z
+DTEND:19811104T131500Z
+SUMMARY:Argeș Pitești 2-2 Aberdeen
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Stadionul 1 Mai\, Pitești
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980915-arges-pitesti-celta-de-vigo-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19980915
+DTEND;VALUE=DATE:19980916
+SUMMARY:ARGEȘ | Liga Evrope | Prvo kolo | 🏟️ | Celta de Vigo 🇪🇸
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · UEFA Liga Evrope\nStadion: S
+ tadionul Nicolae Dobrin\, Pitești
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980915-arges-pitesti-celta-de-vigo@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19980915T150000Z
+DTEND:19980915T164500Z
+SUMMARY:Argeș Pitești 0-1 Celta de Vigo
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Stadionul Nicolae Dobrin\, Pitești
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980929-celta-de-vigo-arges-pitesti-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19980929
+DTEND;VALUE=DATE:19980930
+SUMMARY:ARGEȘ | Liga Evrope | Prvo kolo | ✈️ | Celta de Vigo 🇪🇸
+DESCRIPTION:Početak: 22:15 (Europe/Madrid) · UEFA Liga Evrope\nStadion: B
+ alaídos\, Vigo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980929-celta-de-vigo-arges-pitesti@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19980929T201500Z
+DTEND:19980929T220000Z
+SUMMARY:Celta de Vigo 7-0 Argeș Pitești
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Balaídos\, Vigo
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260717-fcsb-arges-pitesti-dia@sportcal

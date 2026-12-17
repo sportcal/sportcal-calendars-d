@@ -4,9 +4,9 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Primorje · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Cup Winners' Cup\, Slovenian Cup\, 2. 
- SNL.
-X-SPORTCAL-COMBINED:cupwinnerscup,sloveniancup,snl2si
+X-WR-CALDESC:Totes les competicions: Cup Winners' Cup\, Europa League\, Slo
+ venian Cup\, 2. SNL.
+X-SPORTCAL-COMBINED:cupwinnerscup,europa,sloveniancup,snl2si
 BEGIN:VEVENT
 UID:cupwinnerscup-19970814-primorje-union-luxembourg-dia@sportcal
 DTSTAMP:20261217T013910Z
@@ -116,6 +116,42 @@ DTEND:19971106T211500Z
 SUMMARY:Roda 4-0 Primorje
 DESCRIPTION:European Cup Winners' Cup
 LOCATION:Gemeentelijk Sportpark Kaalheide\, Kerkrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-primorje-wis-a-krakow-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20020919
+DTEND;VALUE=DATE:20020920
+SUMMARY:PRIMORJE | Europska liga | Prvo kolo | 🏟️ | Wisła Kraków
+DESCRIPTION:Početak: 15:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  City Stadium\, Ajdovščina
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-primorje-wis-a-krakow@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20020919T130000Z
+DTEND:20020919T144500Z
+SUMMARY:Primorje 0-2 Wisła Kraków
+DESCRIPTION:UEFA Europska liga
+LOCATION:City Stadium\, Ajdovščina
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-wis-a-krakow-primorje-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021003
+DTEND;VALUE=DATE:20021004
+SUMMARY:PRIMORJE | Europska liga | Prvo kolo | ✈️ | Wisła Kraków
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadion Miejski\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-wis-a-krakow-primorje@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021003T170000Z
+DTEND:20021003T184500Z
+SUMMARY:Wisła Kraków 6-1 Primorje
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadion Miejski\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20100825-dogose-primorje-dia@sportcal

@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Valur · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Besta deild\, Champions\, Cup Winners'
-  Cup\, Fairs Cup\, Icelandic Cup\, Icelandic Super Cup.
-X-SPORTCAL-COMBINED:bestadeild,champions,cupwinnerscup,fairscup,icelandiccu
- p,icelandicsupercup
+  Cup\, Europa League\, Fairs Cup\, Icelandic Cup\, Icelandic Super Cup.
+X-SPORTCAL-COMBINED:bestadeild,champions,cupwinnerscup,europa,fairscup,icel
+ andiccup,icelandicsupercup
 BEGIN:VEVENT
 UID:cupwinnerscup-19660822-valur-standard-liege-dia@sportcal
 DTSTAMP:20261217T013910Z
@@ -182,6 +182,40 @@ SUMMARY:Valur 0-2 RSC Anderlecht
 DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19740917-valur-portadown-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19740917
+DTEND;VALUE=DATE:19740918
+SUMMARY:VALUR | Europska liga | Prvo kolo | 🏟️ | Portadown
+DESCRIPTION:UEFA Europska liga\nStadion: Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740917-valur-portadown@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19740917
+DTEND;VALUE=DATE:19740918
+SUMMARY:Valur 0-0 Portadown
+DESCRIPTION:UEFA Europska liga
+LOCATION:Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741001-portadown-valur-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741001
+DTEND;VALUE=DATE:19741002
+SUMMARY:VALUR | Europska liga | Prvo kolo | ✈️ | Portadown
+DESCRIPTION:UEFA Europska liga\nStadion: Shamrock Park\, Portadown
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741001-portadown-valur@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741001
+DTEND;VALUE=DATE:19741002
+SUMMARY:Portadown 2-1 Valur
+DESCRIPTION:UEFA Europska liga
+LOCATION:Shamrock Park\, Portadown
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19770915-valur-glentoran-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19770915
@@ -284,6 +318,40 @@ DESCRIPTION:UEFA Liga prvaka
 LOCATION:Laugardalsvöllur\, Reykjavík
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19850917-valur-nantes-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19850917
+DTEND;VALUE=DATE:19850918
+SUMMARY:VALUR | Europska liga | Prvo kolo | 🏟️ | Nantes
+DESCRIPTION:UEFA Europska liga\nStadion: Hlíðarendi\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19850917-valur-nantes@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19850917
+DTEND;VALUE=DATE:19850918
+SUMMARY:Valur 2-1 Nantes
+DESCRIPTION:UEFA Europska liga
+LOCATION:Hlíðarendi\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851002-nantes-valur-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:VALUR | Europska liga | Prvo kolo | ✈️ | Nantes
+DESCRIPTION:UEFA Europska liga\nStadion: La Beaujoire\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851002-nantes-valur@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:Nantes 3-0 Valur
+DESCRIPTION:UEFA Europska liga
+LOCATION:La Beaujoire\, Nantes
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19860917-juventus-valur-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19860917
@@ -316,6 +384,40 @@ DTSTART:19861001T140500Z
 DTEND:19861001T155000Z
 SUMMARY:Valur 0-4 Juventus
 DESCRIPTION:UEFA Liga prvaka
+LOCATION:Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870916-wismut-aue-valur-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:VALUR | Europska liga | Prvo kolo | ✈️ | Wismut Aue
+DESCRIPTION:UEFA Europska liga\nStadion: Otto-Grotewohl-Stadion\, Aue
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870916-wismut-aue-valur@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:Wismut Aue 0-0 Valur
+DESCRIPTION:UEFA Europska liga
+LOCATION:Otto-Grotewohl-Stadion\, Aue
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870930-valur-wismut-aue-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:VALUR | Europska liga | Prvo kolo | 🏟️ | Wismut Aue
+DESCRIPTION:UEFA Europska liga\nStadion: Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870930-valur-wismut-aue@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:Valur 1-1 Wismut Aue
+DESCRIPTION:UEFA Europska liga
 LOCATION:Laugardalsvöllur\, Reykjavík
 END:VEVENT
 BEGIN:VEVENT

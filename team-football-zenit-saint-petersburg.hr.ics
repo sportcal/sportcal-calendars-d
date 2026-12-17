@@ -7,8 +7,46 @@ X-WR-CALNAME:Zenit Saint Petersburg · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Champions\, Europa League.
 X-SPORTCAL-COMBINED:champions,europa
 BEGIN:VEVENT
+UID:europa-19810916-zenit-saint-petersburg-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19810916
+DTEND;VALUE=DATE:19810917
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Prvo kolo | 🏟️ | Dyna
+ mo Dresden
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Leningrad
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810916-zenit-saint-petersburg-dynamo-dresden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19810916T150000Z
+DTEND:19810916T164500Z
+SUMMARY:Zenit Saint Petersburg 1-2 Dynamo Dresden
+DESCRIPTION:UEFA Europska liga
+LOCATION:Leningrad
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810930-dynamo-dresden-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19810930
+DTEND;VALUE=DATE:19811001
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Prvo kolo | ✈️ | Dynam
+ o Dresden
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Rudolf-Harbig-Stadium\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810930-dynamo-dresden-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19810930T180000Z
+DTEND:19810930T194500Z
+SUMMARY:Dynamo Dresden 4-1 Zenit Saint Petersburg
+DESCRIPTION:UEFA Europska liga
+LOCATION:Rudolf-Harbig-Stadium\, Dresden
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19850918-zenit-saint-petersburg-valerenga-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19850918
 DTEND;VALUE=DATE:19850919
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | Prvo kolo | 🏟️ | Våler
@@ -17,7 +55,7 @@ DESCRIPTION:UEFA Liga prvaka\nStadion: Kirov Stadium\, Leningrad
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19850918-zenit-saint-petersburg-valerenga@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19850918
 DTEND;VALUE=DATE:19850919
 SUMMARY:Zenit Saint Petersburg 2-0 Vålerenga
@@ -26,7 +64,7 @@ LOCATION:Kirov Stadium\, Leningrad
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19851002-valerenga-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19851002
 DTEND;VALUE=DATE:19851003
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | Prvo kolo | ✈️ | Vålere
@@ -35,7 +73,7 @@ DESCRIPTION:UEFA Liga prvaka\nStadion: Bislett Stadion\, Oslo
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19851002-valerenga-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19851002
 DTEND;VALUE=DATE:19851003
 SUMMARY:Vålerenga 0-2 Zenit Saint Petersburg
@@ -44,7 +82,7 @@ LOCATION:Bislett Stadion\, Oslo
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19851023-zenit-saint-petersburg-kuusysi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19851023
 DTEND;VALUE=DATE:19851024
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | Drugo kolo | 🏟️ | Kuusy
@@ -53,7 +91,7 @@ DESCRIPTION:UEFA Liga prvaka\nStadion: Kirov Stadium\, Leningrad
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19851023-zenit-saint-petersburg-kuusysi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19851023
 DTEND;VALUE=DATE:19851024
 SUMMARY:Zenit Saint Petersburg 2-1 Kuusysi
@@ -62,7 +100,7 @@ LOCATION:Kirov Stadium\, Leningrad
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19851106-kuusysi-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19851106
 DTEND;VALUE=DATE:19851107
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | Drugo kolo | ✈️ | Kuusys
@@ -71,7 +109,7 @@ DESCRIPTION:UEFA Liga prvaka\nStadion: Lahden Kisapuisto\, Lahti
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19851106-kuusysi-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19851106
 DTEND;VALUE=DATE:19851107
 SUMMARY:Kuusysi 3-1 Zenit Saint Petersburg
@@ -79,8 +117,776 @@ DESCRIPTION:UEFA Liga prvaka
 LOCATION:Lahden Kisapuisto\, Lahti
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19890912-zenit-saint-petersburg-n-stved-bk-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890912
+DTEND;VALUE=DATE:19890913
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Prvo kolo | 🏟️ | Næs
+ tved BK
+DESCRIPTION:UEFA Europska liga\nStadion: Kirov Stadium\, Leningrad
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890912-zenit-saint-petersburg-n-stved-bk@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890912
+DTEND;VALUE=DATE:19890913
+SUMMARY:Zenit Saint Petersburg 3-1 Næstved BK
+DESCRIPTION:UEFA Europska liga
+LOCATION:Kirov Stadium\, Leningrad
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890926-n-stved-bk-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890926
+DTEND;VALUE=DATE:19890927
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Prvo kolo | ✈️ | Næst
+ ved BK
+DESCRIPTION:UEFA Europska liga\nStadion: Næstved Stadion\, Næstved
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890926-n-stved-bk-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890926
+DTEND;VALUE=DATE:19890927
+SUMMARY:Næstved BK 0-0 Zenit Saint Petersburg
+DESCRIPTION:UEFA Europska liga
+LOCATION:Næstved Stadion\, Næstved
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19891017-zenit-saint-petersburg-stuttgart-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19891017
+DTEND;VALUE=DATE:19891018
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Drugo kolo | 🏟️ | Stu
+ ttgart
+DESCRIPTION:UEFA Europska liga\nStadion: Kirov Stadium\, Leningrad
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19891017-zenit-saint-petersburg-stuttgart@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19891017
+DTEND;VALUE=DATE:19891018
+SUMMARY:Zenit Saint Petersburg 0-1 Stuttgart
+DESCRIPTION:UEFA Europska liga
+LOCATION:Kirov Stadium\, Leningrad
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19891031-stuttgart-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19891031
+DTEND;VALUE=DATE:19891101
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Drugo kolo | ✈️ | Stut
+ tgart
+DESCRIPTION:UEFA Europska liga\nStadion: Neckarstadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19891031-stuttgart-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19891031
+DTEND;VALUE=DATE:19891101
+SUMMARY:Stuttgart 5-0 Zenit Saint Petersburg
+DESCRIPTION:UEFA Europska liga
+LOCATION:Neckarstadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990916-zenit-saint-petersburg-bologna-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19990916
+DTEND;VALUE=DATE:19990917
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Prvo kolo | 🏟️ | Bolo
+ gna
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990916-zenit-saint-petersburg-bologna@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19990916T160000Z
+DTEND:19990916T174500Z
+SUMMARY:Zenit Saint Petersburg 0-3 Bologna
+DESCRIPTION:UEFA Europska liga
+LOCATION:Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-bologna-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19990930
+DTEND;VALUE=DATE:19991001
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Prvo kolo | ✈️ | Bolog
+ na
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-bologna-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19990930T150000Z
+DTEND:19990930T164500Z
+SUMMARY:Bologna 2-2 Zenit Saint Petersburg
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-grasshoppers-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20020919
+DTEND;VALUE=DATE:20020920
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Prvo kolo | ✈️ | Grass
+ hoppers
+DESCRIPTION:Početak: 19:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Hardturm\, Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-grasshoppers-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20020919T173000Z
+DTEND:20020919T191500Z
+SUMMARY:Grasshoppers 3-1 Zenit Saint Petersburg
+DESCRIPTION:UEFA Europska liga
+LOCATION:Hardturm\, Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-zenit-saint-petersburg-grasshoppers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021003
+DTEND;VALUE=DATE:20021004
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Prvo kolo | 🏟️ | Gras
+ shoppers
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-zenit-saint-petersburg-grasshoppers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021003T150000Z
+DTEND:20021003T164500Z
+SUMMARY:Zenit Saint Petersburg 2-1 Grasshoppers
+DESCRIPTION:UEFA Europska liga
+LOCATION:Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040916-zenit-saint-petersburg-red-star-belgrade-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20040916
+DTEND;VALUE=DATE:20040917
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Prvo kolo | 🏟️ | Red 
+ Star Belgrade 🇷🇸
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040916-zenit-saint-petersburg-red-star-belgrade@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20040916T183000Z
+DTEND:20040916T201500Z
+SUMMARY:Zenit Saint Petersburg 4-0 Red Star Belgrade
+DESCRIPTION:UEFA Europska liga
+LOCATION:Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-red-star-belgrade-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20040930
+DTEND;VALUE=DATE:20041001
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Prvo kolo | ✈️ | Red S
+ tar Belgrade 🇷🇸
+DESCRIPTION:Početak: 19:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Rajko Mitić Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-red-star-belgrade-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20040930T173000Z
+DTEND:20040930T191500Z
+SUMMARY:Red Star Belgrade 1-2 Zenit Saint Petersburg
+DESCRIPTION:UEFA Europska liga
+LOCATION:Rajko Mitić Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041021-zenit-saint-petersburg-aek-athene-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20041021
+DTEND;VALUE=DATE:20041022
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K1 | 🏟️ | AEK Athene 
+ 🇬🇷
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041021-zenit-saint-petersburg-aek-athene@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20041021T160000Z
+DTEND:20041021T174500Z
+SUMMARY:Zenit Saint Petersburg 5-1 AEK Athene
+DESCRIPTION:UEFA Europska liga
+LOCATION:Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041104-lille-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20041104
+DTEND;VALUE=DATE:20041105
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K2 | ✈️ | Lille 🇫
+ 🇷
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadium Lille Métropole\, Villeneuve-d'Ascq
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041104-lille-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20041104T194500Z
+DTEND:20041104T213000Z
+SUMMARY:Lille 2-1 Zenit Saint Petersburg
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadium Lille Métropole\, Villeneuve-d'Ascq
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041125-zenit-saint-petersburg-sevilla-fc-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20041125
+DTEND;VALUE=DATE:20041126
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K3 | 🏟️ | Sevilla FC
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041125-zenit-saint-petersburg-sevilla-fc@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20041125T170000Z
+DTEND:20041125T184500Z
+SUMMARY:Zenit Saint Petersburg 1-1 Sevilla FC
+DESCRIPTION:UEFA Europska liga
+LOCATION:Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041202-alemannia-aachen-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20041202
+DTEND;VALUE=DATE:20041203
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K4 | ✈️ | Alemannia Aa
+ chen
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  RheinEnergieStadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041202-alemannia-aachen-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20041202T194500Z
+DTEND:20041202T213000Z
+SUMMARY:Alemannia Aachen 2-2 Zenit Saint Petersburg
+DESCRIPTION:UEFA Europska liga
+LOCATION:RheinEnergieStadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-zenit-saint-petersburg-aek-athene-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050915
+DTEND;VALUE=DATE:20050916
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Prvo kolo | 🏟️ | AEK 
+ Athene 🇬🇷
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-zenit-saint-petersburg-aek-athene@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050915T150000Z
+DTEND:20050915T164500Z
+SUMMARY:Zenit Saint Petersburg 0-0 AEK Athene
+DESCRIPTION:UEFA Europska liga
+LOCATION:Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-aek-athene-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050929
+DTEND;VALUE=DATE:20050930
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Prvo kolo | ✈️ | AEK A
+ thene 🇬🇷
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Olympic Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-aek-athene-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050929T184500Z
+DTEND:20050929T203000Z
+SUMMARY:AEK Athene 0-1 Zenit Saint Petersburg
+DESCRIPTION:UEFA Europska liga
+LOCATION:Olympic Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051020-zenit-saint-petersburg-vitoria-guimaraes-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051020
+DTEND;VALUE=DATE:20051021
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K1 | 🏟️ | Vitória Gu
+ imarães
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051020-zenit-saint-petersburg-vitoria-guimaraes@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051020T160000Z
+DTEND:20051020T174500Z
+SUMMARY:Zenit Saint Petersburg 2-1 Vitória Guimarães
+DESCRIPTION:UEFA Europska liga
+LOCATION:Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051103-bolton-wanderers-fc-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051103
+DTEND;VALUE=DATE:20051104
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K2 | ✈️ | Bolton Wande
+ rers FC
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Reebok Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051103-bolton-wanderers-fc-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051103T200000Z
+DTEND:20051103T214500Z
+SUMMARY:Bolton Wanderers FC 1-0 Zenit Saint Petersburg
+DESCRIPTION:UEFA Europska liga
+LOCATION:Reebok Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051124-zenit-saint-petersburg-sevilla-fc-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051124
+DTEND;VALUE=DATE:20051125
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K3 | 🏟️ | Sevilla FC
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051124-zenit-saint-petersburg-sevilla-fc@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051124T173000Z
+DTEND:20051124T191500Z
+SUMMARY:Zenit Saint Petersburg 2-1 Sevilla FC
+DESCRIPTION:UEFA Europska liga
+LOCATION:Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051201-besiktas-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051201
+DTEND;VALUE=DATE:20051202
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K4 | ✈️ | Beşiktaş 
+ 🇹🇷
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051201-besiktas-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051201T194500Z
+DTEND:20051201T213000Z
+SUMMARY:Beşiktaş 1-1 Zenit Saint Petersburg
+DESCRIPTION:UEFA Europska liga
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060215-rosenborg-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060215
+DTEND;VALUE=DATE:20060216
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Šesnaestina finala | ✈
+ ️ | Rosenborg
+DESCRIPTION:Početak: 19:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060215-rosenborg-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060215T183000Z
+DTEND:20060215T201500Z
+SUMMARY:Rosenborg 0-2 Zenit Saint Petersburg
+DESCRIPTION:UEFA Europska liga
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060223-zenit-saint-petersburg-rosenborg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060223
+DTEND;VALUE=DATE:20060224
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Šesnaestina finala | 🏟
+ ️ | Rosenborg
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060223-zenit-saint-petersburg-rosenborg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060223T170000Z
+DTEND:20060223T184500Z
+SUMMARY:Zenit Saint Petersburg 2-1 Rosenborg
+DESCRIPTION:UEFA Europska liga
+LOCATION:Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060309-olympique-marseille-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060309
+DTEND;VALUE=DATE:20060310
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Osmina finala | ✈️ | O
+ lympique Marseille 🇫🇷
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060309-olympique-marseille-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060309T194500Z
+DTEND:20060309T213000Z
+SUMMARY:Olympique Marseille 0-1 Zenit Saint Petersburg
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060316-zenit-saint-petersburg-olympique-marseille-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060316
+DTEND;VALUE=DATE:20060317
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Osmina finala | 🏟️ | 
+ Olympique Marseille 🇫🇷
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060316-zenit-saint-petersburg-olympique-marseille@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060316T160000Z
+DTEND:20060316T174500Z
+SUMMARY:Zenit Saint Petersburg 1-1 Olympique Marseille
+DESCRIPTION:UEFA Europska liga
+LOCATION:Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060330-sevilla-fc-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060330
+DTEND;VALUE=DATE:20060331
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Četvrtfinala | ✈️ | S
+ evilla FC
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Ramón Sánchez Pizjuán Stadium\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060330-sevilla-fc-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060330T190000Z
+DTEND:20060330T204500Z
+SUMMARY:Sevilla FC 4-1 Zenit Saint Petersburg
+DESCRIPTION:UEFA Europska liga
+LOCATION:Ramón Sánchez Pizjuán Stadium\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060406-zenit-saint-petersburg-sevilla-fc-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060406
+DTEND;VALUE=DATE:20060407
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Četvrtfinala | 🏟️ | 
+ Sevilla FC
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060406-zenit-saint-petersburg-sevilla-fc@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060406T160000Z
+DTEND:20060406T174500Z
+SUMMARY:Zenit Saint Petersburg 1-1 Sevilla FC
+DESCRIPTION:UEFA Europska liga
+LOCATION:Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070920-zenit-saint-petersburg-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Prvo kolo | 🏟️ | Stan
+ dard Liège
+DESCRIPTION:UEFA Europska liga\nStadion: Petrovsky Stadium\, Saint Petersbu
+ rg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070920-zenit-saint-petersburg-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:Zenit Saint Petersburg 3-0 Standard Liège
+DESCRIPTION:UEFA Europska liga
+LOCATION:Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071004-standard-liege-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071004
+DTEND;VALUE=DATE:20071005
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Prvo kolo | ✈️ | Stand
+ ard Liège
+DESCRIPTION:UEFA Europska liga\nStadion: Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071004-standard-liege-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071004
+DTEND;VALUE=DATE:20071005
+SUMMARY:Standard Liège 1-1 Zenit Saint Petersburg
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071025-zenit-saint-petersburg-az-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071025
+DTEND;VALUE=DATE:20071026
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K1 | 🏟️ | AZ 🇳🇱
+DESCRIPTION:Početak: 17:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Petrovsky Stadium\, St. Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071025-zenit-saint-petersburg-az@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20071025T153000Z
+DTEND:20071025T171500Z
+SUMMARY:Zenit Saint Petersburg 1-1 AZ
+DESCRIPTION:UEFA Europska liga
+LOCATION:Petrovsky Stadium\, St. Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071108-ael-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071108
+DTEND;VALUE=DATE:20071109
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K2 | ✈️ | AEL
+DESCRIPTION:Početak: 16:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Panthessaliko Stadium\, Volos
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071108-ael-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20071108T153000Z
+DTEND:20071108T171500Z
+SUMMARY:AEL 2-3 Zenit Saint Petersburg
+DESCRIPTION:UEFA Europska liga
+LOCATION:Panthessaliko Stadium\, Volos
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071129-zenit-saint-petersburg-1-fc-nurnberg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071129
+DTEND;VALUE=DATE:20071130
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K3 | 🏟️ | 1. FC Nürn
+ berg
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Petrovsky Stadium\, St. Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071129-zenit-saint-petersburg-1-fc-nurnberg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20071129T160000Z
+DTEND:20071129T174500Z
+SUMMARY:Zenit Saint Petersburg 2-2 1. FC Nürnberg
+DESCRIPTION:UEFA Europska liga
+LOCATION:Petrovsky Stadium\, St. Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071205-everton-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071205
+DTEND;VALUE=DATE:20071206
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K4 | ✈️ | Everton
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071205-everton-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20071205T194500Z
+DTEND:20071205T213000Z
+SUMMARY:Everton 1-0 Zenit Saint Petersburg
+DESCRIPTION:UEFA Europska liga
+LOCATION:Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080213-zenit-saint-petersburg-villarreal-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080213
+DTEND;VALUE=DATE:20080214
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Šesnaestina finala | 🏟
+ ️ | Villarreal 🇪🇸
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080213-zenit-saint-petersburg-villarreal@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080213T170000Z
+DTEND:20080213T184500Z
+SUMMARY:Zenit Saint Petersburg 1-0 Villarreal
+DESCRIPTION:UEFA Europska liga
+LOCATION:Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080221-villarreal-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080221
+DTEND;VALUE=DATE:20080222
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Šesnaestina finala | ✈
+ ️ | Villarreal 🇪🇸
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  El Madrigal\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080221-villarreal-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080221T194500Z
+DTEND:20080221T213000Z
+SUMMARY:Villarreal 2-1 Zenit Saint Petersburg
+DESCRIPTION:UEFA Europska liga
+LOCATION:El Madrigal\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080306-olympique-marseille-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080306
+DTEND;VALUE=DATE:20080307
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Osmina finala | ✈️ | O
+ lympique Marseille 🇫🇷
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080306-olympique-marseille-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080306T194500Z
+DTEND:20080306T213000Z
+SUMMARY:Olympique Marseille 3-1 Zenit Saint Petersburg
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080312-zenit-saint-petersburg-olympique-marseille-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080312
+DTEND;VALUE=DATE:20080313
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Osmina finala | 🏟️ | 
+ Olympique Marseille 🇫🇷
+DESCRIPTION:Početak: 17:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080312-zenit-saint-petersburg-olympique-marseille@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080312T163000Z
+DTEND:20080312T181500Z
+SUMMARY:Zenit Saint Petersburg 2-0 Olympique Marseille
+DESCRIPTION:UEFA Europska liga
+LOCATION:Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080403-bayer-leverkusen-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080403
+DTEND;VALUE=DATE:20080404
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Četvrtfinala | ✈️ | B
+ ayer Leverkusen 🇩🇪
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  BayArena\, Leverkusen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080403-bayer-leverkusen-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080403T163000Z
+DTEND:20080403T181500Z
+SUMMARY:Bayer Leverkusen 1-4 Zenit Saint Petersburg
+DESCRIPTION:UEFA Europska liga
+LOCATION:BayArena\, Leverkusen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080410-zenit-saint-petersburg-bayer-leverkusen-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080410
+DTEND;VALUE=DATE:20080411
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Četvrtfinala | 🏟️ | 
+ Bayer Leverkusen 🇩🇪
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080410-zenit-saint-petersburg-bayer-leverkusen@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080410T163000Z
+DTEND:20080410T181500Z
+SUMMARY:Zenit Saint Petersburg 0-1 Bayer Leverkusen
+DESCRIPTION:UEFA Europska liga
+LOCATION:Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080424-bayern-munchen-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080424
+DTEND;VALUE=DATE:20080425
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Polufinala | ✈️ | Baye
+ rn München 🇩🇪
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Allianz Arena\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080424-bayern-munchen-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080424T184500Z
+DTEND:20080424T203000Z
+SUMMARY:Bayern München 1-1 Zenit Saint Petersburg
+DESCRIPTION:UEFA Europska liga
+LOCATION:Allianz Arena\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080501-zenit-saint-petersburg-bayern-munchen-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080501
+DTEND;VALUE=DATE:20080502
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Polufinala | 🏟️ | Bay
+ ern München 🇩🇪
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080501-zenit-saint-petersburg-bayern-munchen@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080501T163000Z
+DTEND:20080501T181500Z
+SUMMARY:Zenit Saint Petersburg 4-0 Bayern München
+DESCRIPTION:UEFA Europska liga
+LOCATION:Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080514-zenit-saint-petersburg-rangers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080514
+DTEND;VALUE=DATE:20080515
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Finale | 🏟️ | Rangers
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  City of Manchester Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080514-zenit-saint-petersburg-rangers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080514T184500Z
+DTEND:20080514T203000Z
+SUMMARY:Zenit Saint Petersburg 2-0 Rangers
+DESCRIPTION:UEFA Europska liga
+LOCATION:City of Manchester Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20080917-juventus-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20080917
 DTEND;VALUE=DATE:20080918
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K1 | ✈️ | Juventus 🇮
@@ -90,7 +896,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20080917-juventus-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20080917T184500Z
 DTEND:20080917T203000Z
 SUMMARY:Juventus 1-0 Zenit Saint Petersburg
@@ -99,7 +905,7 @@ LOCATION:Stadio Olimpico\, Turin
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20080930-zenit-saint-petersburg-real-madrid-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20080930
 DTEND;VALUE=DATE:20081001
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K2 | 🏟️ | Real Madrid 
@@ -109,7 +915,7 @@ DESCRIPTION:Početak: 16:30 (Europe/Madrid) · UEFA Liga prvaka\nStadion: P
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20080930-zenit-saint-petersburg-real-madrid@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20080930T143000Z
 DTEND:20080930T161500Z
 SUMMARY:Zenit Saint Petersburg 1-2 Real Madrid
@@ -118,7 +924,7 @@ LOCATION:Petrovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20081021-zenit-saint-petersburg-bate-borisov-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20081021
 DTEND;VALUE=DATE:20081022
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K3 | 🏟️ | BATE Borisov
@@ -127,7 +933,7 @@ DESCRIPTION:Početak: 16:30 (Europe/Madrid) · UEFA Liga prvaka\nStadion: P
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20081021-zenit-saint-petersburg-bate-borisov@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20081021T143000Z
 DTEND:20081021T161500Z
 SUMMARY:Zenit Saint Petersburg 1-1 BATE Borisov
@@ -136,7 +942,7 @@ LOCATION:Petrovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20081105-bate-borisov-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20081105
 DTEND;VALUE=DATE:20081106
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K4 | ✈️ | BATE Borisov
@@ -145,7 +951,7 @@ DESCRIPTION:Početak: 19:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: D
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20081105-bate-borisov-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20081105T184500Z
 DTEND:20081105T203000Z
 SUMMARY:BATE Borisov 0-2 Zenit Saint Petersburg
@@ -154,7 +960,7 @@ LOCATION:Dinamo Stadium\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20081125-zenit-saint-petersburg-juventus-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20081125
 DTEND;VALUE=DATE:20081126
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K5 | 🏟️ | Juventus 🇮
@@ -164,7 +970,7 @@ DESCRIPTION:Početak: 16:30 (Europe/Madrid) · UEFA Liga prvaka\nStadion: P
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20081125-zenit-saint-petersburg-juventus@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20081125T153000Z
 DTEND:20081125T171500Z
 SUMMARY:Zenit Saint Petersburg 0-0 Juventus
@@ -173,7 +979,7 @@ LOCATION:Petrovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20081210-real-madrid-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20081210
 DTEND;VALUE=DATE:20081211
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K6 | ✈️ | Real Madrid 
@@ -183,7 +989,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20081210-real-madrid-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20081210T194500Z
 DTEND:20081210T213000Z
 SUMMARY:Real Madrid 3-0 Zenit Saint Petersburg
@@ -191,8 +997,84 @@ DESCRIPTION:UEFA Liga prvaka
 LOCATION:Santiago Bernabéu Stadium\, Madrid
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-20090218-zenit-saint-petersburg-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20090218
+DTEND;VALUE=DATE:20090219
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Šesnaestina finala | 🏟
+ ️ | VfB Stuttgart 🇩🇪
+DESCRIPTION:Početak: 18:15 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090218-zenit-saint-petersburg-vfb-stuttgart@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20090218T171500Z
+DTEND:20090218T190000Z
+SUMMARY:Zenit Saint Petersburg 2-1 VfB Stuttgart
+DESCRIPTION:UEFA Europska liga
+LOCATION:Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090226-vfb-stuttgart-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20090226
+DTEND;VALUE=DATE:20090227
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Šesnaestina finala | ✈
+ ️ | VfB Stuttgart 🇩🇪
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090226-vfb-stuttgart-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20090226T194500Z
+DTEND:20090226T213000Z
+SUMMARY:VfB Stuttgart 1-2 Zenit Saint Petersburg
+DESCRIPTION:UEFA Europska liga
+LOCATION:Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090312-udinese-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20090312
+DTEND;VALUE=DATE:20090313
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Osmina finala | ✈️ | U
+ dinese
+DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stadio Friuli\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090312-udinese-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20090312T194500Z
+DTEND:20090312T213000Z
+SUMMARY:Udinese 2-0 Zenit Saint Petersburg
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadio Friuli\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090319-zenit-saint-petersburg-udinese-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20090319
+DTEND;VALUE=DATE:20090320
+SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Osmina finala | 🏟️ | 
+ Udinese
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090319-zenit-saint-petersburg-udinese@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20090319T173000Z
+DTEND:20090319T191500Z
+SUMMARY:Zenit Saint Petersburg 1-0 Udinese
+DESCRIPTION:UEFA Europska liga
+LOCATION:Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20100916-rsc-anderlecht-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20100916
 DTEND;VALUE=DATE:20100917
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K1 | ✈️ | RSC Anderlec
@@ -202,7 +1084,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100916-rsc-anderlecht-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20100916T190500Z
 DTEND:20100916T205000Z
 SUMMARY:RSC Anderlecht 1-3 Zenit Saint Petersburg
@@ -211,7 +1093,7 @@ LOCATION:Constant Vanden Stock Stadium\, Brussels
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-zenit-saint-petersburg-aek-athene-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20100930
 DTEND;VALUE=DATE:20101001
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K2 | 🏟️ | AEK Athene 
@@ -221,7 +1103,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-zenit-saint-petersburg-aek-athene@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20100930T170000Z
 DTEND:20100930T184500Z
 SUMMARY:Zenit Saint Petersburg 4-2 AEK Athene
@@ -230,7 +1112,7 @@ LOCATION:Petrovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-zenit-saint-petersburg-hajduk-split-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101021
 DTEND;VALUE=DATE:20101022
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K3 | 🏟️ | Hajduk Spli
@@ -240,7 +1122,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-zenit-saint-petersburg-hajduk-split@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101021T170000Z
 DTEND:20101021T184500Z
 SUMMARY:Zenit Saint Petersburg 2-0 Hajduk Split
@@ -249,7 +1131,7 @@ LOCATION:Petrovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-hajduk-split-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101104
 DTEND;VALUE=DATE:20101105
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K4 | ✈️ | Hajduk Split
@@ -259,7 +1141,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-hajduk-split-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101104T200500Z
 DTEND:20101104T215000Z
 SUMMARY:Hajduk Split 2-3 Zenit Saint Petersburg
@@ -268,7 +1150,7 @@ LOCATION:Stadion Poljud\, Split
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101201-zenit-saint-petersburg-rsc-anderlecht-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101201
 DTEND;VALUE=DATE:20101202
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K5 | 🏟️ | RSC Anderle
@@ -278,7 +1160,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101201-zenit-saint-petersburg-rsc-anderlecht@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101201T180000Z
 DTEND:20101201T194500Z
 SUMMARY:Zenit Saint Petersburg 3-1 RSC Anderlecht
@@ -287,7 +1169,7 @@ LOCATION:Petrovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101216-aek-athene-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101216
 DTEND;VALUE=DATE:20101217
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K6 | ✈️ | AEK Athene 
@@ -297,7 +1179,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101216-aek-athene-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101216T200500Z
 DTEND:20101216T215000Z
 SUMMARY:AEK Athene 0-3 Zenit Saint Petersburg
@@ -306,7 +1188,7 @@ LOCATION:Olympic Stadium\, Athens
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110217-young-boys-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20110217
 DTEND;VALUE=DATE:20110218
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Šesnaestina finala | ✈
@@ -316,7 +1198,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110217-young-boys-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20110217T200500Z
 DTEND:20110217T215000Z
 SUMMARY:Young Boys 2-1 Zenit Saint Petersburg
@@ -325,7 +1207,7 @@ LOCATION:Stade de Suisse\, Bern
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110224-zenit-saint-petersburg-young-boys-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20110224
 DTEND;VALUE=DATE:20110225
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Šesnaestina finala | 🏟
@@ -335,7 +1217,7 @@ DESCRIPTION:Početak: 17:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110224-zenit-saint-petersburg-young-boys@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20110224T160000Z
 DTEND:20110224T174500Z
 SUMMARY:Zenit Saint Petersburg 3-1 Young Boys
@@ -344,7 +1226,7 @@ LOCATION:Petrovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110310-fc-twente-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20110310
 DTEND;VALUE=DATE:20110311
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Osmina finala | ✈️ | F
@@ -354,7 +1236,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110310-fc-twente-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20110310T200500Z
 DTEND:20110310T215000Z
 SUMMARY:FC Twente 3-0 Zenit Saint Petersburg
@@ -363,7 +1245,7 @@ LOCATION:De Grolsch Veste\, Enschede
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110317-zenit-saint-petersburg-fc-twente-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20110317
 DTEND;VALUE=DATE:20110318
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Osmina finala | 🏟️ | 
@@ -373,7 +1255,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110317-zenit-saint-petersburg-fc-twente@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20110317T180000Z
 DTEND:20110317T194500Z
 SUMMARY:Zenit Saint Petersburg 2-0 FC Twente
@@ -382,7 +1264,7 @@ LOCATION:Petrovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20110913-apoel-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110913
 DTEND;VALUE=DATE:20110914
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K1 | ✈️ | APOEL
@@ -390,7 +1272,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20110913-apoel-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110913T184500Z
 DTEND:20110913T203000Z
 SUMMARY:APOEL 2-1 Zenit Saint Petersburg
@@ -398,7 +1280,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20110928-zenit-saint-petersburg-fc-porto-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110928
 DTEND;VALUE=DATE:20110929
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K2 | 🏟️ | FC Porto 🇵
@@ -407,7 +1289,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20110928-zenit-saint-petersburg-fc-porto@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110928T160000Z
 DTEND:20110928T174500Z
 SUMMARY:Zenit Saint Petersburg 3-1 FC Porto
@@ -415,7 +1297,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111019-shakhtar-donetsk-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111019
 DTEND;VALUE=DATE:20111020
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K3 | ✈️ | Shakhtar Donet
@@ -425,7 +1307,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111019-shakhtar-donetsk-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20111019T184500Z
 DTEND:20111019T203000Z
 SUMMARY:Shakhtar Donetsk 2-2 Zenit Saint Petersburg
@@ -434,7 +1316,7 @@ LOCATION:Stadion Miejski im. Henryka Reymana\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111101-zenit-saint-petersburg-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111101
 DTEND;VALUE=DATE:20111102
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K4 | 🏟️ | Shakhtar Done
@@ -443,7 +1325,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111101-zenit-saint-petersburg-shakhtar-donetsk@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20111101T170000Z
 DTEND:20111101T184500Z
 SUMMARY:Zenit Saint Petersburg 1-0 Shakhtar Donetsk
@@ -451,7 +1333,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111123-zenit-saint-petersburg-apoel-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111123
 DTEND;VALUE=DATE:20111124
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K5 | 🏟️ | APOEL
@@ -459,7 +1341,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111123-zenit-saint-petersburg-apoel@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20111123T170000Z
 DTEND:20111123T184500Z
 SUMMARY:Zenit Saint Petersburg 0-0 APOEL
@@ -467,7 +1349,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111206-fc-porto-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111206
 DTEND;VALUE=DATE:20111207
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K6 | ✈️ | FC Porto 🇵
@@ -477,7 +1359,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111206-fc-porto-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20111206T194500Z
 DTEND:20111206T213000Z
 SUMMARY:FC Porto 0-0 Zenit Saint Petersburg
@@ -486,7 +1368,7 @@ LOCATION:Estádio do Dragão\, Porto
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20120215-zenit-saint-petersburg-benfica-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120215
 DTEND;VALUE=DATE:20120216
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | Osmina finala | 🏟️ | Be
@@ -495,7 +1377,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20120215-zenit-saint-petersburg-benfica@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120215T170000Z
 DTEND:20120215T184500Z
 SUMMARY:Zenit Saint Petersburg 3-2 Benfica
@@ -503,7 +1385,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20120306-benfica-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120306
 DTEND;VALUE=DATE:20120307
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | Osmina finala | ✈️ | Ben
@@ -512,7 +1394,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20120306-benfica-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120306T194500Z
 DTEND:20120306T213000Z
 SUMMARY:Benfica 2-0 Zenit Saint Petersburg
@@ -520,7 +1402,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20120918-malaga-cf-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120918
 DTEND;VALUE=DATE:20120919
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K1 | ✈️ | Málaga CF
@@ -528,7 +1410,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20120918-malaga-cf-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120918T184500Z
 DTEND:20120918T203000Z
 SUMMARY:Málaga CF 3-0 Zenit Saint Petersburg
@@ -536,7 +1418,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121003-zenit-saint-petersburg-ac-milan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121003
 DTEND;VALUE=DATE:20121004
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K2 | 🏟️ | AC Milan 🇮
@@ -545,7 +1427,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121003-zenit-saint-petersburg-ac-milan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121003T160000Z
 DTEND:20121003T174500Z
 SUMMARY:Zenit Saint Petersburg 2-3 AC Milan
@@ -553,7 +1435,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121024-zenit-saint-petersburg-rsc-anderlecht-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121024
 DTEND;VALUE=DATE:20121025
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K3 | 🏟️ | RSC Anderlech
@@ -562,7 +1444,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121024-zenit-saint-petersburg-rsc-anderlecht@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121024T160000Z
 DTEND:20121024T174500Z
 SUMMARY:Zenit Saint Petersburg 1-0 RSC Anderlecht
@@ -570,7 +1452,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121106-rsc-anderlecht-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121106
 DTEND;VALUE=DATE:20121107
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K4 | ✈️ | RSC Anderlecht
@@ -579,7 +1461,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121106-rsc-anderlecht-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121106T194500Z
 DTEND:20121106T213000Z
 SUMMARY:RSC Anderlecht 1-0 Zenit Saint Petersburg
@@ -587,7 +1469,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121121-zenit-saint-petersburg-malaga-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121121
 DTEND;VALUE=DATE:20121122
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K5 | 🏟️ | Málaga CF
@@ -595,7 +1477,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121121-zenit-saint-petersburg-malaga-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121121T170000Z
 DTEND:20121121T184500Z
 SUMMARY:Zenit Saint Petersburg 2-2 Málaga CF
@@ -603,7 +1485,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121204-ac-milan-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121204
 DTEND;VALUE=DATE:20121205
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K6 | ✈️ | AC Milan 🇮
@@ -612,7 +1494,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121204-ac-milan-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121204T194500Z
 DTEND:20121204T213000Z
 SUMMARY:AC Milan 0-1 Zenit Saint Petersburg
@@ -620,7 +1502,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130214-zenit-saint-petersburg-liverpool-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20130214
 DTEND;VALUE=DATE:20130215
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Šesnaestina finala | 🏟
@@ -630,7 +1512,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130214-zenit-saint-petersburg-liverpool@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20130214T170000Z
 DTEND:20130214T184500Z
 SUMMARY:Zenit Saint Petersburg 2-0 Liverpool
@@ -639,7 +1521,7 @@ LOCATION:Petrovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130221-liverpool-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20130221
 DTEND;VALUE=DATE:20130222
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Šesnaestina finala | ✈
@@ -649,7 +1531,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130221-liverpool-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20130221T200500Z
 DTEND:20130221T215000Z
 SUMMARY:Liverpool 3-1 Zenit Saint Petersburg
@@ -658,7 +1540,7 @@ LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130307-fc-basel-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20130307
 DTEND;VALUE=DATE:20130308
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Osmina finala | ✈️ | F
@@ -668,7 +1550,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130307-fc-basel-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20130307T200500Z
 DTEND:20130307T215000Z
 SUMMARY:FC Basel 2-0 Zenit Saint Petersburg
@@ -677,7 +1559,7 @@ LOCATION:St. Jakob-Park\, Basel
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130314-zenit-saint-petersburg-fc-basel-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20130314
 DTEND;VALUE=DATE:20130315
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Osmina finala | 🏟️ | 
@@ -687,7 +1569,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130314-zenit-saint-petersburg-fc-basel@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20130314T170000Z
 DTEND:20130314T184500Z
 SUMMARY:Zenit Saint Petersburg 1-0 FC Basel
@@ -696,7 +1578,7 @@ LOCATION:Petrovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20130918-atletico-madrid-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130918
 DTEND;VALUE=DATE:20130919
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K1 | ✈️ | Atlético de M
@@ -706,7 +1588,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: R
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20130918-atletico-madrid-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130918T184500Z
 DTEND:20130918T203000Z
 SUMMARY:Atlético de Madrid 3-1 Zenit Saint Petersburg
@@ -715,7 +1597,7 @@ LOCATION:Riyadh Air Metropolitano\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20131001-zenit-saint-petersburg-austria-wien-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20131001
 DTEND;VALUE=DATE:20131002
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K2 | 🏟️ | Austria Wien
@@ -723,7 +1605,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20131001-zenit-saint-petersburg-austria-wien@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20131001T160000Z
 DTEND:20131001T174500Z
 SUMMARY:Zenit Saint Petersburg 0-0 Austria Wien
@@ -731,7 +1613,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20131022-fc-porto-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20131022
 DTEND;VALUE=DATE:20131023
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K3 | ✈️ | FC Porto 🇵
@@ -741,7 +1623,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: E
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20131022-fc-porto-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20131022T184500Z
 DTEND:20131022T203000Z
 SUMMARY:FC Porto 0-1 Zenit Saint Petersburg
@@ -750,7 +1632,7 @@ LOCATION:Estádio do Dragão\, Porto
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20131106-zenit-saint-petersburg-fc-porto-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20131106
 DTEND;VALUE=DATE:20131107
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K4 | 🏟️ | FC Porto 🇵
@@ -759,7 +1641,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20131106-zenit-saint-petersburg-fc-porto@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20131106T170000Z
 DTEND:20131106T184500Z
 SUMMARY:Zenit Saint Petersburg 1-1 FC Porto
@@ -767,7 +1649,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20131126-zenit-saint-petersburg-atletico-madrid-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20131126
 DTEND;VALUE=DATE:20131127
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K5 | 🏟️ | Atlético de 
@@ -776,7 +1658,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20131126-zenit-saint-petersburg-atletico-madrid@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20131126T170000Z
 DTEND:20131126T184500Z
 SUMMARY:Zenit Saint Petersburg 1-1 Atlético de Madrid
@@ -784,7 +1666,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20131211-austria-wien-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20131211
 DTEND;VALUE=DATE:20131212
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K6 | ✈️ | Austria Wien
@@ -792,7 +1674,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20131211-austria-wien-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20131211T194500Z
 DTEND:20131211T213000Z
 SUMMARY:Austria Wien 4-1 Zenit Saint Petersburg
@@ -801,7 +1683,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:champions-20140225-zenit-saint-petersburg-borussia-dortmund-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140225
 DTEND;VALUE=DATE:20140226
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | Osmina finala | 🏟️ | Bo
@@ -810,7 +1692,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20140225-zenit-saint-petersburg-borussia-dortmund@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140225T170000Z
 DTEND:20140225T184500Z
 SUMMARY:Zenit Saint Petersburg 2-4 Borussia Dortmund
@@ -819,7 +1701,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:champions-20140319-borussia-dortmund-zenit-saint-petersburg-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140319
 DTEND;VALUE=DATE:20140320
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | Osmina finala | ✈️ | Bor
@@ -829,7 +1711,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka\nStadion: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20140319-borussia-dortmund-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140319T194500Z
 DTEND:20140319T213000Z
 SUMMARY:Borussia Dortmund 1-2 Zenit Saint Petersburg
@@ -838,7 +1720,7 @@ LOCATION:Signal Iduna Park\, Dortmund
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20140916-benfica-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140916
 DTEND;VALUE=DATE:20140917
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K1 | ✈️ | Benfica 🇵
@@ -847,7 +1729,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20140916-benfica-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140916T184500Z
 DTEND:20140916T203000Z
 SUMMARY:Benfica 0-2 Zenit Saint Petersburg
@@ -855,7 +1737,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141001-zenit-saint-petersburg-as-monaco-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20141001
 DTEND;VALUE=DATE:20141002
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K2 | 🏟️ | AS Monaco 
@@ -864,7 +1746,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141001-zenit-saint-petersburg-as-monaco@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20141001T160000Z
 DTEND:20141001T174500Z
 SUMMARY:Zenit Saint Petersburg 0-0 AS Monaco
@@ -872,7 +1754,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141022-bayer-leverkusen-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20141022
 DTEND;VALUE=DATE:20141023
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K3 | ✈️ | Bayer Leverkus
@@ -881,7 +1763,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141022-bayer-leverkusen-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20141022T184500Z
 DTEND:20141022T203000Z
 SUMMARY:Bayer Leverkusen 2-0 Zenit Saint Petersburg
@@ -889,7 +1771,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141104-zenit-saint-petersburg-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20141104
 DTEND;VALUE=DATE:20141105
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K4 | 🏟️ | Bayer Leverku
@@ -898,7 +1780,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141104-zenit-saint-petersburg-bayer-leverkusen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20141104T170000Z
 DTEND:20141104T184500Z
 SUMMARY:Zenit Saint Petersburg 1-2 Bayer Leverkusen
@@ -906,7 +1788,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141126-zenit-saint-petersburg-benfica-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20141126
 DTEND;VALUE=DATE:20141127
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K5 | 🏟️ | Benfica 🇵
@@ -915,7 +1797,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141126-zenit-saint-petersburg-benfica@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20141126T170000Z
 DTEND:20141126T184500Z
 SUMMARY:Zenit Saint Petersburg 1-0 Benfica
@@ -923,7 +1805,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141209-as-monaco-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20141209
 DTEND;VALUE=DATE:20141210
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K6 | ✈️ | AS Monaco 🇲
@@ -932,7 +1814,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141209-as-monaco-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20141209T194500Z
 DTEND:20141209T213000Z
 SUMMARY:AS Monaco 2-0 Zenit Saint Petersburg
@@ -940,7 +1822,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150219-psv-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20150219
 DTEND;VALUE=DATE:20150220
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Šesnaestina finala | ✈
@@ -950,7 +1832,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150219-psv-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20150219T180000Z
 DTEND:20150219T194500Z
 SUMMARY:PSV 0-1 Zenit Saint Petersburg
@@ -959,7 +1841,7 @@ LOCATION:Philips Stadion\, Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150226-zenit-saint-petersburg-psv-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20150226
 DTEND;VALUE=DATE:20150227
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Šesnaestina finala | 🏟
@@ -969,7 +1851,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150226-zenit-saint-petersburg-psv@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20150226T170000Z
 DTEND:20150226T184500Z
 SUMMARY:Zenit Saint Petersburg 3-0 PSV
@@ -978,7 +1860,7 @@ LOCATION:Petrovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150312-zenit-saint-petersburg-torino-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20150312
 DTEND;VALUE=DATE:20150313
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Osmina finala | 🏟️ | 
@@ -988,7 +1870,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150312-zenit-saint-petersburg-torino@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20150312T170000Z
 DTEND:20150312T184500Z
 SUMMARY:Zenit Saint Petersburg 2-0 Torino
@@ -997,7 +1879,7 @@ LOCATION:Petrovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150319-torino-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20150319
 DTEND;VALUE=DATE:20150320
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Osmina finala | ✈️ | T
@@ -1007,7 +1889,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150319-torino-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20150319T200500Z
 DTEND:20150319T215000Z
 SUMMARY:Torino 1-0 Zenit Saint Petersburg
@@ -1016,7 +1898,7 @@ LOCATION:Stadio Olimpico\, Turin
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150416-sevilla-fc-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20150416
 DTEND;VALUE=DATE:20150417
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Četvrtfinala | ✈️ | S
@@ -1026,7 +1908,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150416-sevilla-fc-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20150416T190500Z
 DTEND:20150416T205000Z
 SUMMARY:Sevilla FC 2-1 Zenit Saint Petersburg
@@ -1035,7 +1917,7 @@ LOCATION:Ramón Sánchez Pizjuán\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150423-zenit-saint-petersburg-sevilla-fc-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20150423
 DTEND;VALUE=DATE:20150424
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Četvrtfinala | 🏟️ | 
@@ -1045,7 +1927,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150423-zenit-saint-petersburg-sevilla-fc@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20150423T190500Z
 DTEND:20150423T205000Z
 SUMMARY:Zenit Saint Petersburg 2-2 Sevilla FC
@@ -1054,7 +1936,7 @@ LOCATION:Petrovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20150916-valencia-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20150916
 DTEND;VALUE=DATE:20150917
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K1 | ✈️ | Valencia
@@ -1062,7 +1944,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20150916-valencia-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20150916T184500Z
 DTEND:20150916T203000Z
 SUMMARY:Valencia 2-3 Zenit Saint Petersburg
@@ -1070,7 +1952,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20150929-zenit-saint-petersburg-kaa-gent-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20150929
 DTEND;VALUE=DATE:20150930
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K2 | 🏟️ | KAA Gent 🇧
@@ -1079,7 +1961,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20150929-zenit-saint-petersburg-kaa-gent@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20150929T184500Z
 DTEND:20150929T203000Z
 SUMMARY:Zenit Saint Petersburg 2-1 KAA Gent
@@ -1088,7 +1970,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151020-zenit-saint-petersburg-olympique-lyonnais-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20151020
 DTEND;VALUE=DATE:20151021
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K3 | 🏟️ | Olympique Lyo
@@ -1097,7 +1979,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151020-zenit-saint-petersburg-olympique-lyonnais@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20151020T184500Z
 DTEND:20151020T203000Z
 SUMMARY:Zenit Saint Petersburg 3-1 Olympique Lyonnais
@@ -1106,7 +1988,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151104-olympique-lyonnais-zenit-saint-petersburg-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20151104
 DTEND;VALUE=DATE:20151105
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K4 | ✈️ | Olympique Lyon
@@ -1115,7 +1997,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151104-olympique-lyonnais-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20151104T194500Z
 DTEND:20151104T213000Z
 SUMMARY:Olympique Lyonnais 0-2 Zenit Saint Petersburg
@@ -1123,7 +2005,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151124-zenit-saint-petersburg-valencia-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20151124
 DTEND;VALUE=DATE:20151125
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K5 | 🏟️ | Valencia
@@ -1131,7 +2013,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151124-zenit-saint-petersburg-valencia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20151124T170000Z
 DTEND:20151124T184500Z
 SUMMARY:Zenit Saint Petersburg 2-0 Valencia
@@ -1139,7 +2021,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151209-kaa-gent-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20151209
 DTEND;VALUE=DATE:20151210
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K6 | ✈️ | KAA Gent 🇧
@@ -1148,7 +2030,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151209-kaa-gent-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20151209T194500Z
 DTEND:20151209T213000Z
 SUMMARY:KAA Gent 2-1 Zenit Saint Petersburg
@@ -1156,7 +2038,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20160216-benfica-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160216
 DTEND;VALUE=DATE:20160217
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | Osmina finala | ✈️ | Ben
@@ -1165,7 +2047,7 @@ DESCRIPTION:Početak: 20:45 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20160216-benfica-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20160216T194500Z
 DTEND:20160216T213000Z
 SUMMARY:Benfica 1-0 Zenit Saint Petersburg
@@ -1173,7 +2055,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20160309-zenit-saint-petersburg-benfica-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160309
 DTEND;VALUE=DATE:20160310
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | Osmina finala | 🏟️ | Be
@@ -1182,7 +2064,7 @@ DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20160309-zenit-saint-petersburg-benfica@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20160309T170000Z
 DTEND:20160309T184500Z
 SUMMARY:Zenit Saint Petersburg 1-2 Benfica
@@ -1190,7 +2072,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160915-maccabi-tel-aviv-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20160915
 DTEND;VALUE=DATE:20160916
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K1 | ✈️ | Maccabi Tel 
@@ -1200,7 +2082,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160915-maccabi-tel-aviv-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20160915T170000Z
 DTEND:20160915T184500Z
 SUMMARY:Maccabi Tel Aviv 3-4 Zenit Saint Petersburg
@@ -1209,7 +2091,7 @@ LOCATION:Netanya Stadium\, Netanya
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160929-zenit-saint-petersburg-az-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20160929
 DTEND;VALUE=DATE:20160930
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K2 | 🏟️ | AZ 🇳🇱
@@ -1218,7 +2100,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160929-zenit-saint-petersburg-az@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20160929T190500Z
 DTEND:20160929T205000Z
 SUMMARY:Zenit Saint Petersburg 5-0 AZ
@@ -1227,7 +2109,7 @@ LOCATION:Petrovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161020-dundalk-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20161020
 DTEND;VALUE=DATE:20161021
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K3 | ✈️ | Dundalk
@@ -1236,7 +2118,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161020-dundalk-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20161020T190500Z
 DTEND:20161020T205000Z
 SUMMARY:Dundalk 1-2 Zenit Saint Petersburg
@@ -1245,7 +2127,7 @@ LOCATION:Tallaght Stadium\, Tallaght
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161103-zenit-saint-petersburg-dundalk-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20161103
 DTEND;VALUE=DATE:20161104
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K4 | 🏟️ | Dundalk
@@ -1254,7 +2136,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161103-zenit-saint-petersburg-dundalk@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20161103T180000Z
 DTEND:20161103T194500Z
 SUMMARY:Zenit Saint Petersburg 2-1 Dundalk
@@ -1263,7 +2145,7 @@ LOCATION:Petrovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161124-zenit-saint-petersburg-maccabi-tel-aviv-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20161124
 DTEND;VALUE=DATE:20161125
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K5 | 🏟️ | Maccabi Tel
@@ -1273,7 +2155,7 @@ DESCRIPTION:Početak: 17:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161124-zenit-saint-petersburg-maccabi-tel-aviv@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20161124T160000Z
 DTEND:20161124T174500Z
 SUMMARY:Zenit Saint Petersburg 2-0 Maccabi Tel Aviv
@@ -1282,7 +2164,7 @@ LOCATION:Petrovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161208-az-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20161208
 DTEND;VALUE=DATE:20161209
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K6 | ✈️ | AZ 🇳🇱
@@ -1291,7 +2173,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161208-az-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20161208T180000Z
 DTEND:20161208T194500Z
 SUMMARY:AZ 3-2 Zenit Saint Petersburg
@@ -1300,7 +2182,7 @@ LOCATION:AFAS Stadion\, Alkmaar
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170216-rsc-anderlecht-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20170216
 DTEND;VALUE=DATE:20170217
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Šesnaestina finala | ✈
@@ -1310,7 +2192,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170216-rsc-anderlecht-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20170216T200500Z
 DTEND:20170216T215000Z
 SUMMARY:RSC Anderlecht 2-0 Zenit Saint Petersburg
@@ -1319,7 +2201,7 @@ LOCATION:Constant Vanden Stock Stadium\, Brussels
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170223-zenit-saint-petersburg-rsc-anderlecht-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20170223
 DTEND;VALUE=DATE:20170224
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Šesnaestina finala | 🏟
@@ -1329,7 +2211,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170223-zenit-saint-petersburg-rsc-anderlecht@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20170223T180000Z
 DTEND:20170223T194500Z
 SUMMARY:Zenit Saint Petersburg 3-1 RSC Anderlecht
@@ -1338,7 +2220,7 @@ LOCATION:Petrovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170914-vardar-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20170914
 DTEND;VALUE=DATE:20170915
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K1 | ✈️ | Vardar
@@ -1347,7 +2229,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170914-vardar-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20170914T190500Z
 DTEND:20170914T205000Z
 SUMMARY:Vardar 0-5 Zenit Saint Petersburg
@@ -1356,7 +2238,7 @@ LOCATION:Philip II Arena\, Skopje
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170928-zenit-saint-petersburg-real-sociedad-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20170928
 DTEND;VALUE=DATE:20170929
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K2 | 🏟️ | Real Socied
@@ -1366,7 +2248,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170928-zenit-saint-petersburg-real-sociedad@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20170928T170000Z
 DTEND:20170928T184500Z
 SUMMARY:Zenit Saint Petersburg 3-1 Real Sociedad
@@ -1375,7 +2257,7 @@ LOCATION:Krestovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171019-zenit-saint-petersburg-rosenborg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20171019
 DTEND;VALUE=DATE:20171020
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K3 | 🏟️ | Rosenborg
@@ -1384,7 +2266,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171019-zenit-saint-petersburg-rosenborg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20171019T170000Z
 DTEND:20171019T184500Z
 SUMMARY:Zenit Saint Petersburg 3-1 Rosenborg
@@ -1393,7 +2275,7 @@ LOCATION:Krestovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171102-rosenborg-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20171102
 DTEND;VALUE=DATE:20171103
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K4 | ✈️ | Rosenborg
@@ -1402,7 +2284,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171102-rosenborg-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20171102T200500Z
 DTEND:20171102T215000Z
 SUMMARY:Rosenborg 1-1 Zenit Saint Petersburg
@@ -1411,7 +2293,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171123-zenit-saint-petersburg-vardar-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20171123
 DTEND;VALUE=DATE:20171124
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K5 | 🏟️ | Vardar
@@ -1420,7 +2302,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171123-zenit-saint-petersburg-vardar@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20171123T180000Z
 DTEND:20171123T194500Z
 SUMMARY:Zenit Saint Petersburg 2-1 Vardar
@@ -1429,7 +2311,7 @@ LOCATION:Krestovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171207-real-sociedad-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20171207
 DTEND;VALUE=DATE:20171208
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K6 | ✈️ | Real Socieda
@@ -1439,7 +2321,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171207-real-sociedad-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20171207T200500Z
 DTEND:20171207T215000Z
 SUMMARY:Real Sociedad 1-3 Zenit Saint Petersburg
@@ -1448,7 +2330,7 @@ LOCATION:Anoeta\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180215-celtic-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20180215
 DTEND;VALUE=DATE:20180216
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Šesnaestina finala | ✈
@@ -1458,7 +2340,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180215-celtic-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20180215T200500Z
 DTEND:20180215T215000Z
 SUMMARY:Celtic 1-0 Zenit Saint Petersburg
@@ -1467,7 +2349,7 @@ LOCATION:Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180222-zenit-saint-petersburg-celtic-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20180222
 DTEND;VALUE=DATE:20180223
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Šesnaestina finala | 🏟
@@ -1477,7 +2359,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180222-zenit-saint-petersburg-celtic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20180222T180000Z
 DTEND:20180222T194500Z
 SUMMARY:Zenit Saint Petersburg 3-0 Celtic
@@ -1486,7 +2368,7 @@ LOCATION:Krestovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180308-rb-leipzig-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20180308
 DTEND;VALUE=DATE:20180309
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Osmina finala | ✈️ | R
@@ -1496,7 +2378,7 @@ DESCRIPTION:Početak: 21:05 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180308-rb-leipzig-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20180308T200500Z
 DTEND:20180308T215000Z
 SUMMARY:RB Leipzig 2-1 Zenit Saint Petersburg
@@ -1505,7 +2387,7 @@ LOCATION:Red Bull Arena\, Leipzig
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180315-zenit-saint-petersburg-rb-leipzig-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20180315
 DTEND;VALUE=DATE:20180316
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Osmina finala | 🏟️ | 
@@ -1515,7 +2397,7 @@ DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180315-zenit-saint-petersburg-rb-leipzig@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20180315T180000Z
 DTEND:20180315T194500Z
 SUMMARY:Zenit Saint Petersburg 1-1 RB Leipzig
@@ -1524,7 +2406,7 @@ LOCATION:Krestovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180920-fc-kopenhagen-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20180920
 DTEND;VALUE=DATE:20180921
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K1 | ✈️ | FC Kopenhage
@@ -1534,7 +2416,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180920-fc-kopenhagen-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20180920T190000Z
 DTEND:20180920T204500Z
 SUMMARY:FC Kopenhagen 1-1 Zenit Saint Petersburg
@@ -1543,7 +2425,7 @@ LOCATION:Parken Stadium\, Copenhagen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181004-zenit-saint-petersburg-sk-slavia-praha-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181004
 DTEND;VALUE=DATE:20181005
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K2 | 🏟️ | SK Slavia P
@@ -1553,7 +2435,7 @@ DESCRIPTION:Početak: 17:55 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181004-zenit-saint-petersburg-sk-slavia-praha@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181004T155500Z
 DTEND:20181004T174000Z
 SUMMARY:Zenit Saint Petersburg 1-0 SK Slavia Praha
@@ -1562,7 +2444,7 @@ LOCATION:Krestovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181025-zenit-saint-petersburg-bordeaux-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181025
 DTEND;VALUE=DATE:20181026
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K3 | 🏟️ | Bordeaux
@@ -1571,7 +2453,7 @@ DESCRIPTION:Početak: 17:55 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181025-zenit-saint-petersburg-bordeaux@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181025T155500Z
 DTEND:20181025T174000Z
 SUMMARY:Zenit Saint Petersburg 2-1 Bordeaux
@@ -1580,7 +2462,7 @@ LOCATION:Krestovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181108-bordeaux-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181108
 DTEND;VALUE=DATE:20181109
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K4 | ✈️ | Bordeaux
@@ -1589,7 +2471,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181108-bordeaux-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181108T200000Z
 DTEND:20181108T214500Z
 SUMMARY:Bordeaux 1-1 Zenit Saint Petersburg
@@ -1598,7 +2480,7 @@ LOCATION:Nouveau Stade de Bordeaux\, Bordeaux
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181129-zenit-saint-petersburg-fc-kopenhagen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181129
 DTEND;VALUE=DATE:20181130
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K5 | 🏟️ | FC Kopenhag
@@ -1608,7 +2490,7 @@ DESCRIPTION:Početak: 16:55 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181129-zenit-saint-petersburg-fc-kopenhagen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181129T155500Z
 DTEND:20181129T174000Z
 SUMMARY:Zenit Saint Petersburg 1-0 FC Kopenhagen
@@ -1617,7 +2499,7 @@ LOCATION:Krestovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181213-sk-slavia-praha-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181213
 DTEND;VALUE=DATE:20181214
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | K6 | ✈️ | SK Slavia Pr
@@ -1627,7 +2509,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181213-sk-slavia-praha-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181213T200000Z
 DTEND:20181213T214500Z
 SUMMARY:SK Slavia Praha 2-0 Zenit Saint Petersburg
@@ -1636,7 +2518,7 @@ LOCATION:Eden Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190212-fenerbahce-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20190212
 DTEND;VALUE=DATE:20190213
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Šesnaestina finala | ✈
@@ -1646,7 +2528,7 @@ DESCRIPTION:Početak: 16:55 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190212-fenerbahce-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20190212T155500Z
 DTEND:20190212T174000Z
 SUMMARY:Fenerbahçe 1-0 Zenit Saint Petersburg
@@ -1655,7 +2537,7 @@ LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190221-zenit-saint-petersburg-fenerbahce-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20190221
 DTEND;VALUE=DATE:20190222
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Šesnaestina finala | 🏟
@@ -1665,7 +2547,7 @@ DESCRIPTION:Početak: 16:55 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190221-zenit-saint-petersburg-fenerbahce@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20190221T155500Z
 DTEND:20190221T174000Z
 SUMMARY:Zenit Saint Petersburg 3-1 Fenerbahçe
@@ -1674,7 +2556,7 @@ LOCATION:Krestovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190307-zenit-saint-petersburg-villarreal-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20190307
 DTEND;VALUE=DATE:20190308
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Osmina finala | 🏟️ | 
@@ -1684,7 +2566,7 @@ DESCRIPTION:Početak: 16:55 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190307-zenit-saint-petersburg-villarreal@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20190307T155500Z
 DTEND:20190307T174000Z
 SUMMARY:Zenit Saint Petersburg 1-3 Villarreal
@@ -1693,7 +2575,7 @@ LOCATION:Krestovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190314-villarreal-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20190314
 DTEND;VALUE=DATE:20190315
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Osmina finala | ✈️ | V
@@ -1703,7 +2585,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190314-villarreal-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20190314T200000Z
 DTEND:20190314T214500Z
 SUMMARY:Villarreal 2-1 Zenit Saint Petersburg
@@ -1713,7 +2595,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:champions-20190917-olympique-lyonnais-zenit-saint-petersburg-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190917
 DTEND;VALUE=DATE:20190918
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K1 | ✈️ | Olympique Lyon
@@ -1722,7 +2604,7 @@ DESCRIPTION:Početak: 18:55 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20190917-olympique-lyonnais-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20190917T165500Z
 DTEND:20190917T184000Z
 SUMMARY:Olympique Lyonnais 1-1 Zenit Saint Petersburg
@@ -1730,7 +2612,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20191002-zenit-saint-petersburg-benfica-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20191002
 DTEND;VALUE=DATE:20191003
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K2 | 🏟️ | Benfica 🇵
@@ -1739,7 +2621,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20191002-zenit-saint-petersburg-benfica@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20191002T190000Z
 DTEND:20191002T204500Z
 SUMMARY:Zenit Saint Petersburg 3-1 Benfica
@@ -1747,7 +2629,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20191023-rb-leipzig-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20191023
 DTEND;VALUE=DATE:20191024
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K3 | ✈️ | RB Leipzig 
@@ -1757,7 +2639,7 @@ DESCRIPTION:Početak: 18:55 (Europe/Madrid) · UEFA Liga prvaka\nStadion: R
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20191023-rb-leipzig-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20191023T165500Z
 DTEND:20191023T184000Z
 SUMMARY:RB Leipzig 2-1 Zenit Saint Petersburg
@@ -1766,7 +2648,7 @@ LOCATION:Red Bull Arena\, Leipzig
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20191105-zenit-saint-petersburg-rb-leipzig-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20191105
 DTEND;VALUE=DATE:20191106
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K4 | 🏟️ | RB Leipzig 
@@ -1775,7 +2657,7 @@ DESCRIPTION:Početak: 18:55 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20191105-zenit-saint-petersburg-rb-leipzig@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20191105T175500Z
 DTEND:20191105T194000Z
 SUMMARY:Zenit Saint Petersburg 0-2 RB Leipzig
@@ -1784,7 +2666,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:champions-20191127-zenit-saint-petersburg-olympique-lyonnais-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20191127
 DTEND;VALUE=DATE:20191128
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K5 | 🏟️ | Olympique Lyo
@@ -1793,7 +2675,7 @@ DESCRIPTION:Početak: 18:55 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20191127-zenit-saint-petersburg-olympique-lyonnais@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20191127T175500Z
 DTEND:20191127T194000Z
 SUMMARY:Zenit Saint Petersburg 2-0 Olympique Lyonnais
@@ -1801,7 +2683,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20191210-benfica-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20191210
 DTEND;VALUE=DATE:20191211
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K6 | ✈️ | Benfica 🇵
@@ -1810,7 +2692,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20191210-benfica-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20191210T200000Z
 DTEND:20191210T214500Z
 SUMMARY:Benfica 3-0 Zenit Saint Petersburg
@@ -1818,7 +2700,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201020-zenit-saint-petersburg-club-brugge-kv-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20201020
 DTEND;VALUE=DATE:20201021
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K1 | 🏟️ | Club Brugge K
@@ -1827,7 +2709,7 @@ DESCRIPTION:Početak: 18:55 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201020-zenit-saint-petersburg-club-brugge-kv@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20201020T165500Z
 DTEND:20201020T184000Z
 SUMMARY:Zenit Saint Petersburg 1-2 Club Brugge KV
@@ -1836,7 +2718,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201028-borussia-dortmund-zenit-saint-petersburg-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20201028
 DTEND;VALUE=DATE:20201029
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K2 | ✈️ | Borussia Dortm
@@ -1846,7 +2728,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga prvaka\nStadion: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201028-borussia-dortmund-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20201028T200000Z
 DTEND:20201028T214500Z
 SUMMARY:Borussia Dortmund 2-0 Zenit Saint Petersburg
@@ -1855,7 +2737,7 @@ LOCATION:Signal Iduna Park\, Dortmund
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201104-zenit-saint-petersburg-s-s-lazio-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20201104
 DTEND;VALUE=DATE:20201105
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K3 | 🏟️ | S.S. Lazio
@@ -1863,7 +2745,7 @@ DESCRIPTION:Početak: 18:55 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201104-zenit-saint-petersburg-s-s-lazio@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20201104T175500Z
 DTEND:20201104T194000Z
 SUMMARY:Zenit Saint Petersburg 1-1 S.S. Lazio
@@ -1871,7 +2753,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201124-s-s-lazio-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20201124
 DTEND;VALUE=DATE:20201125
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K4 | ✈️ | S.S. Lazio
@@ -1879,7 +2761,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201124-s-s-lazio-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20201124T200000Z
 DTEND:20201124T214500Z
 SUMMARY:S.S. Lazio 3-1 Zenit Saint Petersburg
@@ -1887,7 +2769,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201202-club-brugge-kv-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20201202
 DTEND;VALUE=DATE:20201203
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K5 | ✈️ | Club Brugge KV
@@ -1897,7 +2779,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga prvaka\nStadion: J
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201202-club-brugge-kv-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20201202T200000Z
 DTEND:20201202T214500Z
 SUMMARY:Club Brugge KV 3-0 Zenit Saint Petersburg
@@ -1907,7 +2789,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201208-zenit-saint-petersburg-borussia-dortmund-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20201208
 DTEND;VALUE=DATE:20201209
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K6 | 🏟️ | Borussia Dort
@@ -1916,7 +2798,7 @@ DESCRIPTION:Početak: 18:55 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201208-zenit-saint-petersburg-borussia-dortmund@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20201208T175500Z
 DTEND:20201208T194000Z
 SUMMARY:Zenit Saint Petersburg 1-2 Borussia Dortmund
@@ -1924,7 +2806,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20210914-chelsea-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210914
 DTEND;VALUE=DATE:20210915
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K1 | ✈️ | Chelsea
@@ -1932,7 +2814,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20210914-chelsea-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20210914T190000Z
 DTEND:20210914T204500Z
 SUMMARY:Chelsea 1-0 Zenit Saint Petersburg
@@ -1940,7 +2822,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20210929-zenit-saint-petersburg-malmo-ff-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210929
 DTEND;VALUE=DATE:20210930
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K2 | 🏟️ | Malmö FF 
@@ -1949,7 +2831,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20210929-zenit-saint-petersburg-malmo-ff@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20210929T164500Z
 DTEND:20210929T183000Z
 SUMMARY:Zenit Saint Petersburg 4-0 Malmö FF
@@ -1957,7 +2839,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20211020-zenit-saint-petersburg-juventus-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211020
 DTEND;VALUE=DATE:20211021
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K3 | 🏟️ | Juventus 🇮
@@ -1966,7 +2848,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20211020-zenit-saint-petersburg-juventus@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211020T190000Z
 DTEND:20211020T204500Z
 SUMMARY:Zenit Saint Petersburg 0-1 Juventus
@@ -1974,7 +2856,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20211102-juventus-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211102
 DTEND;VALUE=DATE:20211103
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K4 | ✈️ | Juventus 🇮
@@ -1983,7 +2865,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20211102-juventus-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211102T200000Z
 DTEND:20211102T214500Z
 SUMMARY:Juventus 4-2 Zenit Saint Petersburg
@@ -1991,7 +2873,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20211123-malmo-ff-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211123
 DTEND;VALUE=DATE:20211124
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K5 | ✈️ | Malmö FF 🇸
@@ -2000,7 +2882,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20211123-malmo-ff-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211123T200000Z
 DTEND:20211123T214500Z
 SUMMARY:Malmö FF 1-1 Zenit Saint Petersburg
@@ -2008,7 +2890,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20211208-zenit-saint-petersburg-chelsea-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211208
 DTEND;VALUE=DATE:20211209
 SUMMARY:ZENIT SAINT PETERSBURG | Liga prvaka | K6 | 🏟️ | Chelsea
@@ -2016,7 +2898,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20211208-zenit-saint-petersburg-chelsea@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211208T174500Z
 DTEND:20211208T193000Z
 SUMMARY:Zenit Saint Petersburg 3-3 Chelsea
@@ -2024,7 +2906,7 @@ DESCRIPTION:UEFA Liga prvaka
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220217-zenit-saint-petersburg-real-betis-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20220217
 DTEND;VALUE=DATE:20220218
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Doigravanje | 🏟️ | Re
@@ -2033,7 +2915,7 @@ DESCRIPTION:Početak: 18:45 (Europe/Madrid) · UEFA Europska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220217-zenit-saint-petersburg-real-betis@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20220217T174500Z
 DTEND:20220217T193000Z
 SUMMARY:Zenit Saint Petersburg 2-3 Real Betis
@@ -2041,7 +2923,7 @@ DESCRIPTION:UEFA Europska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220224-real-betis-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20220224
 DTEND;VALUE=DATE:20220225
 SUMMARY:ZENIT SAINT PETERSBURG | Europska liga | Doigravanje | ✈️ | Rea
@@ -2050,7 +2932,7 @@ DESCRIPTION:Početak: 21:00 (Europe/Madrid) · UEFA Europska liga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220224-real-betis-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T074327Z
 DTSTART:20220224T200000Z
 DTEND:20220224T214500Z
 SUMMARY:Real Betis 0-0 Zenit Saint Petersburg

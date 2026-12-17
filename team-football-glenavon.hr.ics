@@ -4,9 +4,9 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Glenavon · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Irish C
- up\, NI League Cup.
-X-SPORTCAL-COMBINED:champions,cupwinnerscup,irishcup,nileaguecup
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Europa 
+ League\, Irish Cup\, NI League Cup.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,europa,irishcup,nileaguecup
 BEGIN:VEVENT
 UID:champions-19570911-agf-aarhus-glenavon-dia@sportcal
 DTSTAMP:20261216T160113Z
@@ -82,6 +82,74 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Filbert Street\, Leicester
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19770914-glenavon-psv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770914
+DTEND;VALUE=DATE:19770915
+SUMMARY:GLENAVON | Europska liga | Prvo kolo | 🏟️ | PSV 🇳🇱
+DESCRIPTION:UEFA Europska liga\nStadion: Mourneview Park\, Lurgan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770914-glenavon-psv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770914
+DTEND;VALUE=DATE:19770915
+SUMMARY:Glenavon 2-6 PSV
+DESCRIPTION:UEFA Europska liga
+LOCATION:Mourneview Park\, Lurgan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770928-psv-glenavon-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770928
+DTEND;VALUE=DATE:19770929
+SUMMARY:GLENAVON | Europska liga | Prvo kolo | ✈️ | PSV 🇳🇱
+DESCRIPTION:UEFA Europska liga\nStadion: Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770928-psv-glenavon@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770928
+DTEND;VALUE=DATE:19770929
+SUMMARY:PSV 5-0 Glenavon
+DESCRIPTION:UEFA Europska liga
+LOCATION:Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19790918-glenavon-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19790918
+DTEND;VALUE=DATE:19790919
+SUMMARY:GLENAVON | Europska liga | Prvo kolo | 🏟️ | Standard Liège
+DESCRIPTION:UEFA Europska liga\nStadion: Mourneview Park\, Lurgan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19790918-glenavon-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19790918
+DTEND;VALUE=DATE:19790919
+SUMMARY:Glenavon 0-1 Standard Liège
+DESCRIPTION:UEFA Europska liga
+LOCATION:Mourneview Park\, Lurgan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-standard-liege-glenavon-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:GLENAVON | Europska liga | Prvo kolo | ✈️ | Standard Liège
+DESCRIPTION:UEFA Europska liga\nStadion: Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-standard-liege-glenavon@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:Standard Liège 1-0 Glenavon
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19880907-glenavon-agf-aarhus-dia@sportcal
 DTSTAMP:20261217T013910Z
 DTSTART;VALUE=DATE:19880907
@@ -116,6 +184,42 @@ DTEND;VALUE=DATE:19881006
 SUMMARY:AGF Aarhus 3-1 Glenavon
 DESCRIPTION:European Cup Winners' Cup
 LOCATION:Århus Idrætspark\, Århus
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900918-glenavon-bordeaux-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19900918
+DTEND;VALUE=DATE:19900919
+SUMMARY:GLENAVON | Europska liga | Prvo kolo | 🏟️ | Bordeaux
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Mourneview Park\, Lurgan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900918-glenavon-bordeaux@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19900918T170000Z
+DTEND:19900918T184500Z
+SUMMARY:Glenavon 0-0 Bordeaux
+DESCRIPTION:UEFA Europska liga
+LOCATION:Mourneview Park\, Lurgan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901002-bordeaux-glenavon-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19901002
+DTEND;VALUE=DATE:19901003
+SUMMARY:GLENAVON | Europska liga | Prvo kolo | ✈️ | Bordeaux
+DESCRIPTION:Početak: 19:45 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Stade du Parc Lescure\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901002-bordeaux-glenavon@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19901002T184500Z
+DTEND:19901002T203000Z
+SUMMARY:Bordeaux 2-0 Glenavon
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stade du Parc Lescure\, Bordeaux
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910917-glenavon-ilves-dia@sportcal
@@ -186,6 +290,78 @@ DTEND:19920930T200000Z
 SUMMARY:Antwerp 1-1 Glenavon
 DESCRIPTION:European Cup Winners' Cup\nAntwerp won 3–1 on penalties.
 LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-glenavon-fh-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950808
+DTEND;VALUE=DATE:19950809
+SUMMARY:GLENAVON | Europska liga | Preliminarno kolo | 🏟️ | FH
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Mourneview Park\, Lurgan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-glenavon-fh@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950808T183000Z
+DTEND:19950808T201500Z
+SUMMARY:Glenavon 0-0 FH
+DESCRIPTION:UEFA Europska liga
+LOCATION:Mourneview Park\, Lurgan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950823-fh-glenavon-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950823
+DTEND;VALUE=DATE:19950824
+SUMMARY:GLENAVON | Europska liga | Preliminarno kolo | ✈️ | FH
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Kaplakriki\, Hafnarfjörður
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950823-fh-glenavon@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950823T180000Z
+DTEND:19950823T194500Z
+SUMMARY:FH 0-1 Glenavon
+DESCRIPTION:UEFA Europska liga
+LOCATION:Kaplakriki\, Hafnarfjörður
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950913-glenavon-werder-bremen-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950913
+DTEND;VALUE=DATE:19950914
+SUMMARY:GLENAVON | Europska liga | Prvo kolo | 🏟️ | Werder Bremen
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Mourneview Park\, Lurgan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950913-glenavon-werder-bremen@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950913T160000Z
+DTEND:19950913T174500Z
+SUMMARY:Glenavon 0-2 Werder Bremen
+DESCRIPTION:UEFA Europska liga
+LOCATION:Mourneview Park\, Lurgan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950927-werder-bremen-glenavon-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950927
+DTEND;VALUE=DATE:19950928
+SUMMARY:GLENAVON | Europska liga | Prvo kolo | ✈️ | Werder Bremen
+DESCRIPTION:Početak: 16:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Weserstadion\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950927-werder-bremen-glenavon@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950927T153000Z
+DTEND:19950927T171500Z
+SUMMARY:Werder Bremen 5-0 Glenavon
+DESCRIPTION:UEFA Europska liga
+LOCATION:Weserstadion\, Bremen
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19970814-glenavon-legia-warszawa-dia@sportcal

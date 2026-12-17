@@ -4,8 +4,9 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:RoPS · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Cup Winners' Cup\, Finnish Cup.
-X-SPORTCAL-COMBINED:cupwinnerscup,finnishcup
+X-WR-CALDESC:Totes les competicions: Cup Winners' Cup\, Europa League\, Fin
+ nish Cup.
+X-SPORTCAL-COMBINED:cupwinnerscup,europa,finnishcup
 BEGIN:VEVENT
 UID:cupwinnerscup-19870916-rops-glentoran-dia@sportcal
 DTSTAMP:20261217T013910Z
@@ -111,6 +112,110 @@ DTEND;VALUE=DATE:19880316
 SUMMARY:Olympique Marseille 3-0 RoPS
 DESCRIPTION:European Cup Winners' Cup
 LOCATION:Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890912-rops-gks-katowice-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890912
+DTEND;VALUE=DATE:19890913
+SUMMARY:ROPS | Liga Evrope | Prvo kolo | 🏟️ | GKS Katowice
+DESCRIPTION:UEFA Liga Evrope\nStadion: Rovaniemen keskuskenttä\, Rovaniemi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890912-rops-gks-katowice@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890912
+DTEND;VALUE=DATE:19890913
+SUMMARY:RoPS 1-1 GKS Katowice
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Rovaniemen keskuskenttä\, Rovaniemi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890926-gks-katowice-rops-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890926
+DTEND;VALUE=DATE:19890927
+SUMMARY:ROPS | Liga Evrope | Prvo kolo | ✈️ | GKS Katowice
+DESCRIPTION:UEFA Liga Evrope\nStadion: Stadion GKS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890926-gks-katowice-rops@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890926
+DTEND;VALUE=DATE:19890927
+SUMMARY:GKS Katowice 0-1 RoPS
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Stadion GKS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19891017-rops-auxerre-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19891017
+DTEND;VALUE=DATE:19891018
+SUMMARY:ROPS | Liga Evrope | Drugo kolo | 🏟️ | Auxerre
+DESCRIPTION:UEFA Liga Evrope\nStadion: Rovaniemen keskuskenttä\, Rovaniemi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19891017-rops-auxerre@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19891017
+DTEND;VALUE=DATE:19891018
+SUMMARY:RoPS 0-5 Auxerre
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Rovaniemen keskuskenttä\, Rovaniemi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19891031-auxerre-rops-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19891031
+DTEND;VALUE=DATE:19891101
+SUMMARY:ROPS | Liga Evrope | Drugo kolo | ✈️ | Auxerre
+DESCRIPTION:UEFA Liga Evrope\nStadion: Stade de l'Abbé-Deschamps\, Auxerre
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19891031-auxerre-rops@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19891031
+DTEND;VALUE=DATE:19891101
+SUMMARY:Auxerre 3-0 RoPS
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Stade de l'Abbé-Deschamps\, Auxerre
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-1-fc-magdeburg-rops-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19900919
+DTEND;VALUE=DATE:19900920
+SUMMARY:ROPS | Liga Evrope | Prvo kolo | ✈️ | 1. FC Magdeburg
+DESCRIPTION:Početak: 18:00 (Europe/Madrid) · UEFA Liga Evrope\nStadion: E
+ rnst-Grube-Stadion\, Magdeburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-1-fc-magdeburg-rops@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19900919T160000Z
+DTEND:19900919T174500Z
+SUMMARY:1. FC Magdeburg 0-0 RoPS
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Ernst-Grube-Stadion\, Magdeburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-rops-1-fc-magdeburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19901003
+DTEND;VALUE=DATE:19901004
+SUMMARY:ROPS | Liga Evrope | Prvo kolo | 🏟️ | 1. FC Magdeburg
+DESCRIPTION:Početak: 13:00 (Europe/Madrid) · UEFA Liga Evrope\nStadion: R
+ ovaniemen keskuskenttä\, Rovaniemi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-rops-1-fc-magdeburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19901003T120000Z
+DTEND:19901003T134500Z
+SUMMARY:RoPS 0-1 1. FC Magdeburg
+DESCRIPTION:UEFA Liga Evrope
+LOCATION:Rovaniemen keskuskenttä\, Rovaniemi
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20110327-rops-vps-dia@sportcal

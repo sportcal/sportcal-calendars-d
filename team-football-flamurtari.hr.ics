@@ -4,9 +4,153 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flamurtari · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Albania
- n Cup.
-X-SPORTCAL-COMBINED:champions,cupwinnerscup,kupashqiperise
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Europa 
+ League\, Albanian Cup.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,europa,kupashqiperise
+BEGIN:VEVENT
+UID:europa-19860917-flamurtari-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19860917
+DTEND;VALUE=DATE:19860918
+SUMMARY:FLAMURTARI | Europska liga | Prvo kolo | 🏟️ | FC Barcelona 
+ 🇪🇸
+DESCRIPTION:Početak: 16:30 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Flamurtari Stadium\, Vlorë
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19860917-flamurtari-fc-barcelona@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19860917T143000Z
+DTEND:19860917T161500Z
+SUMMARY:Flamurtari 1-1 FC Barcelona
+DESCRIPTION:UEFA Europska liga
+LOCATION:Flamurtari Stadium\, Vlorë
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861001-fc-barcelona-flamurtari-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19861001
+DTEND;VALUE=DATE:19861002
+SUMMARY:FLAMURTARI | Europska liga | Prvo kolo | ✈️ | FC Barcelona 🇪
+ 🇸
+DESCRIPTION:Početak: 20:15 (Europe/Madrid) · UEFA Europska liga\nStadion:
+  Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861001-fc-barcelona-flamurtari@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19861001T191500Z
+DTEND:19861001T210000Z
+SUMMARY:FC Barcelona 0-0 Flamurtari
+DESCRIPTION:UEFA Europska liga
+LOCATION:Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870916-flamurtari-partizan-belgrade-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:FLAMURTARI | Europska liga | Prvo kolo | 🏟️ | Partizan Belgrad
+ e
+DESCRIPTION:UEFA Europska liga\nStadion: Flamurtari Stadium\, Vlorë
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870916-flamurtari-partizan-belgrade@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:Flamurtari 2-0 Partizan Belgrade
+DESCRIPTION:UEFA Europska liga
+LOCATION:Flamurtari Stadium\, Vlorë
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870930-partizan-belgrade-flamurtari-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:FLAMURTARI | Europska liga | Prvo kolo | ✈️ | Partizan Belgrade
+DESCRIPTION:UEFA Europska liga\nStadion: Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870930-partizan-belgrade-flamurtari@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:Partizan Belgrade 2-1 Flamurtari
+DESCRIPTION:UEFA Europska liga
+LOCATION:Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871021-wismut-aue-flamurtari-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871021
+DTEND;VALUE=DATE:19871022
+SUMMARY:FLAMURTARI | Europska liga | Drugo kolo | ✈️ | Wismut Aue
+DESCRIPTION:UEFA Europska liga\nStadion: Otto-Grotewohl-Stadion\, Aue
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871021-wismut-aue-flamurtari@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871021
+DTEND;VALUE=DATE:19871022
+SUMMARY:Wismut Aue 1-0 Flamurtari
+DESCRIPTION:UEFA Europska liga
+LOCATION:Otto-Grotewohl-Stadion\, Aue
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871104-flamurtari-wismut-aue-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871104
+DTEND;VALUE=DATE:19871105
+SUMMARY:FLAMURTARI | Europska liga | Drugo kolo | 🏟️ | Wismut Aue
+DESCRIPTION:UEFA Europska liga\nStadion: Flamurtari Stadium\, Vlorë
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871104-flamurtari-wismut-aue@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871104
+DTEND;VALUE=DATE:19871105
+SUMMARY:Flamurtari 2-0 Wismut Aue
+DESCRIPTION:UEFA Europska liga
+LOCATION:Flamurtari Stadium\, Vlorë
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871125-fc-barcelona-flamurtari-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871125
+DTEND;VALUE=DATE:19871126
+SUMMARY:FLAMURTARI | Europska liga | Treće kolo | ✈️ | FC Barcelona 
+ 🇪🇸
+DESCRIPTION:UEFA Europska liga\nStadion: Estadi del Futbol Club Barcelona\,
+  Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871125-fc-barcelona-flamurtari@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871125
+DTEND;VALUE=DATE:19871126
+SUMMARY:FC Barcelona 4-1 Flamurtari
+DESCRIPTION:UEFA Europska liga
+LOCATION:Estadi del Futbol Club Barcelona\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871209-flamurtari-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871209
+DTEND;VALUE=DATE:19871210
+SUMMARY:FLAMURTARI | Europska liga | Treće kolo | 🏟️ | FC Barcelona 
+ 🇪🇸
+DESCRIPTION:UEFA Europska liga\nStadion: Flamurtari Stadium\, Vlorë
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871209-flamurtari-fc-barcelona@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871209
+DTEND;VALUE=DATE:19871210
+SUMMARY:Flamurtari 1-0 FC Barcelona
+DESCRIPTION:UEFA Europska liga
+LOCATION:Flamurtari Stadium\, Vlorë
+END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19900919-olympiacos-flamurtari-dia@sportcal
 DTSTAMP:20261217T013910Z
