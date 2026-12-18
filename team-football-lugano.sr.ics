@@ -4,10 +4,9 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:AC Lugano · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Conference League\, Copa Argentina\, C
- up Winners' Cup\, Europa League\, Swiss Cup\, Swiss Super League.
-X-SPORTCAL-COMBINED:conference,copaargentina,cupwinnerscup,europa,swisscup,
- swisssl
+X-WR-CALDESC:Totes les competicions: Conference League\, Cup Winners' Cup\,
+  Europa League\, Swiss Cup\, Swiss Super League.
+X-SPORTCAL-COMBINED:conference,cupwinnerscup,europa,swisscup,swisssl
 BEGIN:VEVENT
 UID:cupwinnerscup-19680918-fc-lugano-fc-barcelona-dia@sportcal
 DTSTAMP:20261218T081318Z
@@ -314,77 +313,309 @@ SUMMARY:AC Lugano 2-3 FC Sion
 DESCRIPTION:Švajcarski kup\nPosle produžetaka.
 END:VEVENT
 BEGIN:VEVENT
-UID:copaargentina-20110831-lugano-san-martin-b-dia@sportcal
+UID:swisscup-20110917-fc-united-zurich-fc-lugano-dia@sportcal
 DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20110831
-DTEND;VALUE=DATE:20110901
-SUMMARY:LUGANO | Copa Argentina | Prvo kolo | 🏟️ | San Martín (B) 
- 🇦🇷
-DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Copa Argentina\nStadion: Est
- adio del Club Atlético Lugano\, Tapiales\, Buenos Aires
+DTSTART;VALUE=DATE:20110917
+DTEND;VALUE=DATE:20110918
+SUMMARY:LUGANO | Švajcarski kup | 1. kolo | ✈️ | FC United Zürich 
+ 🇨🇭
+DESCRIPTION:Švajcarski kup
 END:VEVENT
 BEGIN:VEVENT
-UID:copaargentina-20110831-lugano-san-martin-b@sportcal
+UID:swisscup-20110917-fc-united-zurich-fc-lugano@sportcal
 DTSTAMP:20261218T081318Z
-DTSTART:20110831T180000Z
-DTEND:20110831T194500Z
-SUMMARY:Lugano 0-0 San Martín (B)
-DESCRIPTION:Copa Argentina\nSan Martín (B) won 5–4 on penalties.
-LOCATION:Estadio del Club Atlético Lugano\, Tapiales\, Buenos Aires
+DTSTART;VALUE=DATE:20110917
+DTEND;VALUE=DATE:20110918
+SUMMARY:FC United Zürich 1-5 FC Lugano
+DESCRIPTION:Švajcarski kup\nPosle produžetaka.
 END:VEVENT
 BEGIN:VEVENT
-UID:copaargentina-20121024-sacachispas-lugano-dia@sportcal
+UID:swisscup-20111016-fc-lugano-fc-biel-bienne-dia@sportcal
 DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20121024
-DTEND;VALUE=DATE:20121025
-SUMMARY:LUGANO | Copa Argentina | Prvo kolo | ✈️ | Sacachispas 🇦🇷
-DESCRIPTION:Copa Argentina
+DTSTART;VALUE=DATE:20111016
+DTEND;VALUE=DATE:20111017
+SUMMARY:LUGANO | Švajcarski kup | 2. kolo | 🏟️ | FC Biel/Bienne 🇨
+ 🇭
+DESCRIPTION:Švajcarski kup
 END:VEVENT
 BEGIN:VEVENT
-UID:copaargentina-20121024-sacachispas-lugano@sportcal
+UID:swisscup-20111016-fc-lugano-fc-biel-bienne@sportcal
 DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20121024
-DTEND;VALUE=DATE:20121025
-SUMMARY:Sacachispas 6-0 Lugano
-DESCRIPTION:Copa Argentina
+DTSTART;VALUE=DATE:20111016
+DTEND;VALUE=DATE:20111017
+SUMMARY:FC Lugano 0-1 FC Biel/Bienne
+DESCRIPTION:Švajcarski kup\nPosle produžetaka.
 END:VEVENT
 BEGIN:VEVENT
-UID:copaargentina-20131106-lugano-excursionistas-dia@sportcal
+UID:swisscup-20120915-fc-olten-fc-lugano-dia@sportcal
 DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20131106
-DTEND;VALUE=DATE:20131107
-SUMMARY:LUGANO | Copa Argentina | Metropolitan Initial Round I | 🏟️ | 
- Excursionistas 🇦🇷
-DESCRIPTION:Copa Argentina\nStadion: José Moraños\, Tapiales\, Pcia. de B
- uenos Aires
+DTSTART;VALUE=DATE:20120915
+DTEND;VALUE=DATE:20120916
+SUMMARY:LUGANO | Švajcarski kup | 1. kolo | ✈️ | FC Olten 🇨🇭
+DESCRIPTION:Švajcarski kup
 END:VEVENT
 BEGIN:VEVENT
-UID:copaargentina-20131106-lugano-excursionistas@sportcal
+UID:swisscup-20120915-fc-olten-fc-lugano@sportcal
 DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20131106
-DTEND;VALUE=DATE:20131107
-SUMMARY:Lugano 0-1 Excursionistas
-DESCRIPTION:Copa Argentina
-LOCATION:José Moraños\, Tapiales\, Pcia. de Buenos Aires
+DTSTART;VALUE=DATE:20120915
+DTEND;VALUE=DATE:20120916
+SUMMARY:FC Olten 0-4 FC Lugano
+DESCRIPTION:Švajcarski kup
 END:VEVENT
 BEGIN:VEVENT
-UID:copaargentina-20150207-leandro-n-alem-lugano-dia@sportcal
+UID:swisscup-20121110-fc-lugano-fc-thun-dia@sportcal
 DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20150207
-DTEND;VALUE=DATE:20150208
-SUMMARY:LUGANO | Copa Argentina | Round I | ✈️ | Leandro N. Alem 🇦
- 🇷
-DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Copa Argentina\nStadion: Mun
- icipal de Pilar\, General Rodríguez\, Pcia. de Buenos Aires
+DTSTART;VALUE=DATE:20121110
+DTEND;VALUE=DATE:20121111
+SUMMARY:LUGANO | Švajcarski kup | 2. kolo | 🏟️ | FC Thun 🇨🇭
+DESCRIPTION:Švajcarski kup
 END:VEVENT
 BEGIN:VEVENT
-UID:copaargentina-20150207-leandro-n-alem-lugano@sportcal
+UID:swisscup-20121110-fc-lugano-fc-thun@sportcal
 DTSTAMP:20261218T081318Z
-DTSTART:20150207T200000Z
-DTEND:20150207T214500Z
-SUMMARY:Leandro N. Alem 1-0 Lugano
-DESCRIPTION:Copa Argentina
-LOCATION:Municipal de Pilar\, General Rodríguez\, Pcia. de Buenos Aires
+DTSTART;VALUE=DATE:20121110
+DTEND;VALUE=DATE:20121111
+SUMMARY:FC Lugano 0-2 FC Thun
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20130817-etoile-carouge-fc-fc-lugano-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20130817
+DTEND;VALUE=DATE:20130818
+SUMMARY:LUGANO | Švajcarski kup | 1. kolo | ✈️ | Étoile Carouge FC 
+ 🇨🇭
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20130817-etoile-carouge-fc-fc-lugano@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20130817
+DTEND;VALUE=DATE:20130818
+SUMMARY:Étoile Carouge FC 1-4 FC Lugano
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20130915-fc-lugano-fc-st-gallen-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20130915
+DTEND;VALUE=DATE:20130916
+SUMMARY:LUGANO | Švajcarski kup | 2. kolo | 🏟️ | FC St. Gallen 🇨
+ 🇭
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20130915-fc-lugano-fc-st-gallen@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20130915
+DTEND;VALUE=DATE:20130916
+SUMMARY:FC Lugano 1-3 FC St. Gallen
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20140823-bsc-old-boys-fc-lugano-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20140823
+DTEND;VALUE=DATE:20140824
+SUMMARY:LUGANO | Švajcarski kup | 1. kolo | ✈️ | BSC Old Boys 🇨🇭
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20140823-bsc-old-boys-fc-lugano@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20140823
+DTEND;VALUE=DATE:20140824
+SUMMARY:BSC Old Boys 1-2 FC Lugano
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20140920-fc-tagerwilen-fc-lugano-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20140920
+DTEND;VALUE=DATE:20140921
+SUMMARY:LUGANO | Švajcarski kup | 2. kolo | ✈️ | FC Tägerwilen 🇨
+ 🇭
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20140920-fc-tagerwilen-fc-lugano@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20140920
+DTEND;VALUE=DATE:20140921
+SUMMARY:FC Tägerwilen 3-9 FC Lugano
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20141029-fc-lugano-grasshopper-zurich-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20141029
+DTEND;VALUE=DATE:20141030
+SUMMARY:LUGANO | Švajcarski kup | 3. kolo | 🏟️ | Grasshopper Zürich 
+ 🇨🇭
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20141029-fc-lugano-grasshopper-zurich@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20141029
+DTEND;VALUE=DATE:20141030
+SUMMARY:FC Lugano 0-1 Grasshopper Zürich
+DESCRIPTION:Švajcarski kup\nPosle produžetaka.
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20150815-as-castello-fc-lugano-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20150815
+DTEND;VALUE=DATE:20150816
+SUMMARY:LUGANO | Švajcarski kup | 1. kolo | ✈️ | AS Castello 🇨🇭
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Švajcarski kup\nStadion: Ca
+ mpo comunale\, Mendrisio
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20150815-as-castello-fc-lugano@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20150815T150000Z
+DTEND:20150815T164500Z
+SUMMARY:AS Castello 0-2 FC Lugano
+DESCRIPTION:Švajcarski kup
+LOCATION:Campo comunale\, Mendrisio
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20150919-ac-bellinzona-fc-lugano-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20150919
+DTEND;VALUE=DATE:20150920
+SUMMARY:LUGANO | Švajcarski kup | 2. kolo | ✈️ | AC Bellinzona 🇨
+ 🇭
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20150919-ac-bellinzona-fc-lugano@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20150919
+DTEND;VALUE=DATE:20150920
+SUMMARY:AC Bellinzona 2-3 FC Lugano
+DESCRIPTION:Švajcarski kup\nPosle produžetaka.
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20151029-fc-winterthur-fc-lugano-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20151029
+DTEND;VALUE=DATE:20151030
+SUMMARY:LUGANO | Švajcarski kup | 3. kolo | ✈️ | FC Winterthur 🇨
+ 🇭
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20151029-fc-winterthur-fc-lugano@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20151029
+DTEND;VALUE=DATE:20151030
+SUMMARY:FC Winterthur 0-2 FC Lugano
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20151213-fc-lugano-fc-koniz-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20151213
+DTEND;VALUE=DATE:20151214
+SUMMARY:LUGANO | Švajcarski kup | Četvrtfinala | 🏟️ | FC Köniz 🇨
+ 🇭
+DESCRIPTION:Početak: 14:30 (Europe/Madrid) · Švajcarski kup\nStadion: St
+ adio Cornaredo\, Lugano
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20151213-fc-lugano-fc-koniz@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20151213T133000Z
+DTEND:20151213T151500Z
+SUMMARY:FC Lugano 2-0 FC Köniz
+DESCRIPTION:Švajcarski kup
+LOCATION:Stadio Cornaredo\, Lugano
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20160302-fc-luzern-fc-lugano-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20160302
+DTEND;VALUE=DATE:20160303
+SUMMARY:LUGANO | Švajcarski kup | Polufinala | ✈️ | FC Luzern 🇨🇭
+DESCRIPTION:Početak: 19:00 (Europe/Madrid) · Švajcarski kup\nStadion: Sw
+ issporarena\, Lucerne
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20160302-fc-luzern-fc-lugano@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20160302T180000Z
+DTEND:20160302T194500Z
+SUMMARY:FC Luzern 1-2 FC Lugano
+DESCRIPTION:Švajcarski kup
+LOCATION:Swissporarena\, Lucerne
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20160529-fc-lugano-fc-zurich-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20160529
+DTEND;VALUE=DATE:20160530
+SUMMARY:LUGANO | Švajcarski kup | Finale | 🏟️ | FC Zürich 🇨🇭
+DESCRIPTION:Početak: 16:15 (Europe/Madrid) · Švajcarski kup\nStadion: Le
+ tzigrund\, Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20160529-fc-lugano-fc-zurich@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20160529T141500Z
+DTEND:20160529T160000Z
+SUMMARY:FC Lugano 0-1 FC Zürich
+DESCRIPTION:Švajcarski kup
+LOCATION:Letzigrund\, Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20160810-fc-moutier-fc-lugano-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20160810
+DTEND;VALUE=DATE:20160811
+SUMMARY:LUGANO | Švajcarski kup | 1. kolo | ✈️ | FC Moutier 🇨🇭
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20160810-fc-moutier-fc-lugano@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20160810
+DTEND;VALUE=DATE:20160811
+SUMMARY:FC Moutier 0-3 FC Lugano
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20160917-fc-gunzwil-fc-lugano-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20160917
+DTEND;VALUE=DATE:20160918
+SUMMARY:LUGANO | Švajcarski kup | 2. kolo | ✈️ | FC Gunzwil 🇨🇭
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20160917-fc-gunzwil-fc-lugano@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20160917
+DTEND;VALUE=DATE:20160918
+SUMMARY:FC Gunzwil 1-4 FC Lugano
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20161026-fc-aarau-fc-lugano-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20161026
+DTEND;VALUE=DATE:20161027
+SUMMARY:LUGANO | Švajcarski kup | 3. kolo | ✈️ | FC Aarau 🇨🇭
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20161026-fc-aarau-fc-lugano@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20161026
+DTEND;VALUE=DATE:20161027
+SUMMARY:FC Aarau 2-0 FC Lugano
+DESCRIPTION:Švajcarski kup
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170914-hapoel-be-er-sheva-fc-lugano-dia@sportcal
@@ -569,6 +800,22 @@ DESCRIPTION:Švajcarska Super League
 LOCATION:Cornaredo Stadium
 END:VEVENT
 BEGIN:VEVENT
+UID:swisscup-20180819-fc-dietikon-fc-lugano-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20180819
+DTEND;VALUE=DATE:20180820
+SUMMARY:LUGANO | Švajcarski kup | 1. kolo | ✈️ | FC Dietikon 🇨🇭
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20180819-fc-dietikon-fc-lugano@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20180819
+DTEND;VALUE=DATE:20180820
+SUMMARY:FC Dietikon 0-4 FC Lugano
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
 UID:swisssl-20180826-thun-lugano-dia@sportcal
 DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20180826
@@ -603,6 +850,23 @@ DTEND:20180901T184500Z
 SUMMARY:Lugano 1-0 Zürich
 DESCRIPTION:Švajcarska Super League
 LOCATION:Cornaredo Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20180915-fc-azzurri-90-ls-fc-lugano-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20180915
+DTEND;VALUE=DATE:20180916
+SUMMARY:LUGANO | Švajcarski kup | 2. kolo | ✈️ | FC Azzurri 90 LS 🇨
+ 🇭
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20180915-fc-azzurri-90-ls-fc-lugano@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20180915
+DTEND;VALUE=DATE:20180916
+SUMMARY:FC Azzurri 90 LS 0-1 FC Lugano
+DESCRIPTION:Švajcarski kup
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20180923-st-gallen-lugano-dia@sportcal
@@ -712,6 +976,23 @@ DTEND:20181028T164500Z
 SUMMARY:Lugano 2-1 Thun
 DESCRIPTION:Švajcarska Super League
 LOCATION:Cornaredo Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20181031-fc-lugano-neuchatel-xamax-fcs-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20181031
+DTEND;VALUE=DATE:20181101
+SUMMARY:LUGANO | Švajcarski kup | 3. kolo | 🏟️ | Neuchâtel Xamax FCS
+  🇨🇭
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20181031-fc-lugano-neuchatel-xamax-fcs@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20181031
+DTEND;VALUE=DATE:20181101
+SUMMARY:FC Lugano 3-1 Neuchâtel Xamax FCS
+DESCRIPTION:Švajcarski kup\nPosle produžetaka.
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20181104-fc-basel-1893-lugano-dia@sportcal
@@ -892,6 +1173,25 @@ DTEND:20190224T164500Z
 SUMMARY:Lugano 0-1 BSC Young Boys
 DESCRIPTION:Švajcarska Super League
 LOCATION:Cornaredo Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20190228-fc-thun-fc-lugano-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20190228
+DTEND;VALUE=DATE:20190301
+SUMMARY:LUGANO | Švajcarski kup | Četvrtfinala | ✈️ | FC Thun 🇨
+ 🇭
+DESCRIPTION:Početak: 19:30 (Europe/Madrid) · Švajcarski kup\nStadion: St
+ ockhorn Arena\, Thun
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20190228-fc-thun-fc-lugano@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20190228T183000Z
+DTEND:20190228T201500Z
+SUMMARY:FC Thun 3-2 FC Lugano
+DESCRIPTION:Švajcarski kup
+LOCATION:Stockhorn Arena\, Thun
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20190303-zurich-lugano-dia@sportcal
@@ -1400,6 +1700,23 @@ DESCRIPTION:Švajcarska Super League
 LOCATION:Cornaredo Stadium
 END:VEVENT
 BEGIN:VEVENT
+UID:swisscup-20190816-fc-concordia-basel-fc-lugano-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20190816
+DTEND;VALUE=DATE:20190817
+SUMMARY:LUGANO | Švajcarski kup | 1. kolo | ✈️ | FC Concordia Basel 
+ 🇨🇭
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20190816-fc-concordia-basel-fc-lugano@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20190816
+DTEND;VALUE=DATE:20190817
+SUMMARY:FC Concordia Basel 0-5 FC Lugano
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
 UID:swisssl-20190825-st-gallen-lugano-dia@sportcal
 DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190825
@@ -1434,6 +1751,23 @@ DTSTART:20190901T140000Z
 DTEND:20190901T154500Z
 SUMMARY:FC Basel 1893 2-1 Lugano
 DESCRIPTION:Švajcarska Super League
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20190914-fc-lausanne-sport-fc-lugano-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20190914
+DTEND;VALUE=DATE:20190915
+SUMMARY:LUGANO | Švajcarski kup | 2. kolo | ✈️ | FC Lausanne-Sport 
+ 🇨🇭
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20190914-fc-lausanne-sport-fc-lugano@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20190914
+DTEND;VALUE=DATE:20190915
+SUMMARY:FC Lausanne-Sport 3-0 FC Lugano
+DESCRIPTION:Švajcarski kup
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190919-fc-kopenhagen-fc-lugano-dia@sportcal
@@ -1911,6 +2245,23 @@ DTEND:20200628T154500Z
 SUMMARY:Zürich 1-0 Lugano
 DESCRIPTION:Švajcarska Super League
 LOCATION:Letzigrund
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20200911-fc-schaffhausen-fc-lugano-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20200911
+DTEND;VALUE=DATE:20200912
+SUMMARY:LUGANO | Švajcarski kup | 2. kolo | ✈️ | FC Schaffhausen 🇨
+ 🇭
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20200911-fc-schaffhausen-fc-lugano@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20200911
+DTEND;VALUE=DATE:20200912
+SUMMARY:FC Schaffhausen 1-2 FC Lugano
+DESCRIPTION:Švajcarski kup\nPosle produžetaka.
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20200919-lugano-luzern-dia@sportcal
@@ -2411,6 +2762,22 @@ DESCRIPTION:Švajcarska Super League
 LOCATION:Stade de Genève
 END:VEVENT
 BEGIN:VEVENT
+UID:swisscup-20210407-fc-monthey-fc-lugano-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20210407
+DTEND;VALUE=DATE:20210408
+SUMMARY:LUGANO | Švajcarski kup | 3. kolo | ✈️ | FC Monthey 🇨🇭
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20210407-fc-monthey-fc-lugano@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20210407
+DTEND;VALUE=DATE:20210408
+SUMMARY:FC Monthey 0-3 FC Lugano
+DESCRIPTION:Švajcarski kup
+END:VEVENT
+BEGIN:VEVENT
 UID:swisssl-20210410-lugano-lausanne-sport-dia@sportcal
 DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210410
@@ -2428,6 +2795,25 @@ DTEND:20210410T180000Z
 SUMMARY:Lugano 1-0 Lausanne-Sport
 DESCRIPTION:Švajcarska Super League
 LOCATION:Cornaredo Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20210413-fc-lugano-fc-luzern-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20210413
+DTEND;VALUE=DATE:20210414
+SUMMARY:LUGANO | Švajcarski kup | Četvrtfinala | 🏟️ | FC Luzern 🇨
+ 🇭
+DESCRIPTION:Početak: 17:00 (Europe/Madrid) · Švajcarski kup\nStadion: Co
+ rnaredo Stadium\, Lugano
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20210413-fc-lugano-fc-luzern@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20210413T150000Z
+DTEND:20210413T164500Z
+SUMMARY:FC Lugano 1-2 FC Luzern
+DESCRIPTION:Švajcarski kup
+LOCATION:Cornaredo Stadium\, Lugano
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20210418-bsc-young-boys-lugano-dia@sportcal
@@ -2572,6 +2958,119 @@ DTEND:20210521T201500Z
 SUMMARY:Luzern 1-2 Lugano
 DESCRIPTION:Švajcarska Super League
 LOCATION:Thermoplan Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20210813-fc-la-chaux-de-fonds-fc-lugano-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20210813
+DTEND;VALUE=DATE:20210814
+SUMMARY:LUGANO | Švajcarski kup | 1. kolo | ✈️ | FC La Chaux-de-Fonds 
+ 🇨🇭
+DESCRIPTION:Početak: 20:30 (Europe/Madrid) · Švajcarski kup\nStadion: Ce
+ ntre Sportif de la Charrière\, La Chaux-de-Fonds
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20210813-fc-la-chaux-de-fonds-fc-lugano@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20210813T183000Z
+DTEND:20210813T201500Z
+SUMMARY:FC La Chaux-de-Fonds 1-7 FC Lugano
+DESCRIPTION:Švajcarski kup
+LOCATION:Centre Sportif de la Charrière\, La Chaux-de-Fonds
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20210917-neuchatel-xamax-fcs-fc-lugano-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20210917
+DTEND;VALUE=DATE:20210918
+SUMMARY:LUGANO | Švajcarski kup | 2. kolo | ✈️ | Neuchâtel Xamax FCS 
+ 🇨🇭
+DESCRIPTION:Početak: 21:00 (Europe/Madrid) · Švajcarski kup\nStadion: St
+ ade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20210917-neuchatel-xamax-fcs-fc-lugano@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20210917T190000Z
+DTEND:20210917T204500Z
+SUMMARY:Neuchâtel Xamax FCS 0-1 FC Lugano
+DESCRIPTION:Švajcarski kup
+LOCATION:Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20211027-fc-lugano-bsc-young-boys-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20211027
+DTEND;VALUE=DATE:20211028
+SUMMARY:LUGANO | Švajcarski kup | 3. kolo | 🏟️ | BSC Young Boys 🇨
+ 🇭
+DESCRIPTION:Početak: 20:00 (Europe/Madrid) · Švajcarski kup\nStadion: Co
+ rnaredo Stadium\, Lugano
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20211027-fc-lugano-bsc-young-boys@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20211027T180000Z
+DTEND:20211027T194500Z
+SUMMARY:FC Lugano 2-1 BSC Young Boys
+DESCRIPTION:Švajcarski kup
+LOCATION:Cornaredo Stadium\, Lugano
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20220210-fc-thun-fc-lugano-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20220210
+DTEND;VALUE=DATE:20220211
+SUMMARY:LUGANO | Švajcarski kup | Četvrtfinala | ✈️ | FC Thun 🇨
+ 🇭
+DESCRIPTION:Početak: 18:30 (Europe/Madrid) · Švajcarski kup\nStadion: St
+ ockhorn Arena\, Thun
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20220210-fc-thun-fc-lugano@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20220210T173000Z
+DTEND:20220210T191500Z
+SUMMARY:FC Thun 3-4 FC Lugano
+DESCRIPTION:Švajcarski kup
+LOCATION:Stockhorn Arena\, Thun
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20220421-fc-lugano-fc-luzern-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20220421
+DTEND;VALUE=DATE:20220422
+SUMMARY:LUGANO | Švajcarski kup | Polufinala | 🏟️ | FC Luzern 🇨
+ 🇭
+DESCRIPTION:Švajcarski kup\nStadion: Cornaredo Stadium\, Lugano
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20220421-fc-lugano-fc-luzern@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20220421
+DTEND;VALUE=DATE:20220422
+SUMMARY:FC Lugano 2-2 FC Luzern
+DESCRIPTION:Švajcarski kup\nFC Lugano won 4–3 on penalties.
+LOCATION:Cornaredo Stadium\, Lugano
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20220515-fc-lugano-fc-st-gallen-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20220515
+DTEND;VALUE=DATE:20220516
+SUMMARY:LUGANO | Švajcarski kup | Finale | 🏟️ | FC St. Gallen 🇨
+ 🇭
+DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Švajcarski kup\nStadion: St
+ adion Wankdorf\, Bern
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20220515-fc-lugano-fc-st-gallen@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20220515T120000Z
+DTEND:20220515T134500Z
+SUMMARY:FC Lugano 4-1 FC St. Gallen
+DESCRIPTION:Švajcarski kup
+LOCATION:Stadion Wankdorf\, Bern
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20230726-stade-lausanne-ouchy-lugano-dia@sportcal
@@ -4413,6 +4912,25 @@ DESCRIPTION:UEFA Liga konferencije
 LOCATION:Cornaredo Stadium\, Lugano
 END:VEVENT
 BEGIN:VEVENT
+UID:swisscup-20261018-pully-2i-lugano-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:LUGANO | Švajcarski kup | Drugo kolo | ✈️ | Pully (2I) 🇨
+ 🇭
+DESCRIPTION:Početak: 14:00 (Europe/Madrid) · Švajcarski kup\nStadion: Pu
+ lly\, Pully
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20261018-pully-2i-lugano@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20261018T120000Z
+DTEND:20261018T134500Z
+SUMMARY:Pully (2I) 0-4 Lugano
+DESCRIPTION:Švajcarski kup
+LOCATION:Pully\, Pully
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20261022-getafe-fc-lugano-dia@sportcal
 DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261022
@@ -4558,6 +5076,25 @@ DTEND:20261129T144500Z
 SUMMARY:Luzern 2-2 Lugano
 DESCRIPTION:Švajcarska Super League
 LOCATION:Thermoplan Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20261202-st-gallen-lugano-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:LUGANO | Švajcarski kup | Treće kolo | ✈️ | St. Gallen 🇨
+ 🇭
+DESCRIPTION:Početak: 19:30 (Europe/Madrid) · Švajcarski kup\nStadion: Ky
+ bunpark\, St. Gallen
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20261202-st-gallen-lugano@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20261202T183000Z
+DTEND:20261202T201500Z
+SUMMARY:St. Gallen 1-2 Lugano
+DESCRIPTION:Švajcarski kup
+LOCATION:Kybunpark\, St. Gallen
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20261205-zurich-lugano-dia@sportcal
