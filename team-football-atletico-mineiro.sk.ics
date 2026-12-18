@@ -10,17 +10,17 @@ X-SPORTCAL-COMBINED:clubworldcup,copadobrasil,libertadores,recopasud,sudame
  ricana
 BEGIN:VEVENT
 UID:copadobrasil-20110223-iape-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20110223
 DTEND;VALUE=DATE:20110224
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | First phase - Grup 5 | ✈️ 
- | IAPE 🇧🇷
+SUMMARY:GALO | Copa do Brasil | First phase - Grup 5 | ✈️ | IAPE 🇧
+ 🇷
 DESCRIPTION:Copa do Brasil\nŠtadión: Estádio Nhozinho Santos\, São Luí
  s
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110223-iape-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20110223
 DTEND;VALUE=DATE:20110224
 SUMMARY:IAPE 2-3 Atlético Mineiro
@@ -29,17 +29,17 @@ LOCATION:Estádio Nhozinho Santos\, São Luís
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110302-atletico-mineiro-iape-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20110302
 DTEND;VALUE=DATE:20110303
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | First phase - Grup 5 | 🏟️
-  | IAPE 🇧🇷
+SUMMARY:GALO | Copa do Brasil | First phase - Grup 5 | 🏟️ | IAPE 🇧
+ 🇷
 DESCRIPTION:Copa do Brasil\nŠtadión: Estádio Joaquim Henrique Nogueira (
  Arena do Jacaré)\, Sete Lagoas
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110302-atletico-mineiro-iape@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20110302
 DTEND;VALUE=DATE:20110303
 SUMMARY:Atlético Mineiro 8-1 IAPE
@@ -49,17 +49,17 @@ LOCATION:Estádio Joaquim Henrique Nogueira (Arena do Jacaré)\, Sete Lagoa
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110331-gremio-prudente-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20110331
 DTEND;VALUE=DATE:20110401
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Second phase - Grup 35 | ✈
- ️ | Grêmio Prudente 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Second phase - Grup 35 | ✈️ | Grêmio P
+ rudente 🇧🇷
 DESCRIPTION:Copa do Brasil\nŠtadión: Estádio Eduardo José Farah (Pruden
  tão)\, Presidente Prudente
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110331-gremio-prudente-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20110331
 DTEND;VALUE=DATE:20110401
 SUMMARY:Grêmio Prudente 2-1 Atlético Mineiro
@@ -68,17 +68,17 @@ LOCATION:Estádio Eduardo José Farah (Prudentão)\, Presidente Prudente
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110406-atletico-mineiro-gremio-prudente-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20110406
 DTEND;VALUE=DATE:20110407
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Second phase - Grup 35 | 🏟
- ️ | Grêmio Prudente 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Second phase - Grup 35 | 🏟️ | Grêmio 
+ Prudente 🇧🇷
 DESCRIPTION:Copa do Brasil\nŠtadión: Estádio Joaquim Henrique Nogueira (
  Arena do Jacaré)\, Sete Lagoas
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110406-atletico-mineiro-gremio-prudente@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20110406
 DTEND;VALUE=DATE:20110407
 SUMMARY:Atlético Mineiro 0-0 Grêmio Prudente
@@ -88,7 +88,7 @@ LOCATION:Estádio Joaquim Henrique Nogueira (Arena do Jacaré)\, Sete Lagoa
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20110811-atletico-mineiro-botafogo-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20110811
 DTEND;VALUE=DATE:20110812
 SUMMARY:GALO | Sudamericana | Second stage | 🏟️ | Botafogo
@@ -97,7 +97,7 @@ DESCRIPTION:Začiatok: 02:50 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20110811-atletico-mineiro-botafogo@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20110811T005000Z
 DTEND:20110811T023500Z
 SUMMARY:Atlético Mineiro 1-2 Botafogo
@@ -106,7 +106,7 @@ LOCATION:Ipatingão\, Ipatinga
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20110824-botafogo-atletico-mineiro@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20110823T231500Z
 DTEND:20110824T010000Z
 SUMMARY:Botafogo 1-0 Atlético Mineiro
@@ -115,7 +115,7 @@ LOCATION:Estádio Olímpico João Havelange (Engenhão)\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20110824-botafogo-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20110824
 DTEND;VALUE=DATE:20110825
 SUMMARY:GALO | Sudamericana | Second stage | ✈️ | Botafogo
@@ -124,7 +124,7 @@ DESCRIPTION:Začiatok: 01:15 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130214-atletico-mineiro-sao-paulo-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130214
 DTEND;VALUE=DATE:20130215
 SUMMARY:GALO | Libertadores | Grup 3 | 🏟️ | São Paulo
@@ -133,7 +133,7 @@ DESCRIPTION:Začiatok: 01:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130214-atletico-mineiro-sao-paulo@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20130214T000000Z
 DTEND:20130214T014500Z
 SUMMARY:Atlético Mineiro 2-1 São Paulo
@@ -142,7 +142,7 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130227-arsenal-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130227
 DTEND;VALUE=DATE:20130228
 SUMMARY:GALO | Libertadores | Grup 3 | ✈️ | Arsenal 🇬🇧
@@ -151,7 +151,7 @@ DESCRIPTION:Začiatok: 01:45 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130227-arsenal-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20130227T004500Z
 DTEND:20130227T023000Z
 SUMMARY:Arsenal 2-5 Atlético Mineiro
@@ -160,7 +160,7 @@ LOCATION:Estadio Julio Humberto Grondona\, Sarandí
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130308-atletico-mineiro-the-strongest-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130308
 DTEND;VALUE=DATE:20130309
 SUMMARY:GALO | Libertadores | Grup 3 | 🏟️ | The Strongest
@@ -169,7 +169,7 @@ DESCRIPTION:Začiatok: 01:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130308-atletico-mineiro-the-strongest@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20130308T003000Z
 DTEND:20130308T021500Z
 SUMMARY:Atlético Mineiro 2-1 The Strongest
@@ -178,7 +178,7 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130314-the-strongest-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130314
 DTEND;VALUE=DATE:20130315
 SUMMARY:GALO | Libertadores | Grup 3 | ✈️ | The Strongest
@@ -187,7 +187,7 @@ DESCRIPTION:Začiatok: 02:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130314-the-strongest-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20130314T010000Z
 DTEND:20130314T024500Z
 SUMMARY:The Strongest 1-2 Atlético Mineiro
@@ -196,7 +196,7 @@ LOCATION:Estadio Hernando Siles\, La Paz
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130404-atletico-mineiro-arsenal-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130404
 DTEND;VALUE=DATE:20130405
 SUMMARY:GALO | Libertadores | Grup 3 | 🏟️ | Arsenal 🇬🇧
@@ -205,7 +205,7 @@ DESCRIPTION:Začiatok: 03:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130404-atletico-mineiro-arsenal@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20130404T010000Z
 DTEND:20130404T024500Z
 SUMMARY:Atlético Mineiro 5-2 Arsenal
@@ -214,7 +214,7 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130418-sao-paulo-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130418
 DTEND;VALUE=DATE:20130419
 SUMMARY:GALO | Libertadores | Grup 3 | ✈️ | São Paulo
@@ -223,7 +223,7 @@ DESCRIPTION:Začiatok: 03:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130418-sao-paulo-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20130418T010000Z
 DTEND:20130418T024500Z
 SUMMARY:São Paulo 2-0 Atlético Mineiro
@@ -232,7 +232,7 @@ LOCATION:Estádio do Morumbi\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130503-sao-paulo-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20130502T231500Z
 DTEND:20130503T010000Z
 SUMMARY:São Paulo 1-2 Atlético Mineiro
@@ -241,7 +241,7 @@ LOCATION:Estádio Cícero Pompeu de Toledo (Morumbi)\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130503-sao-paulo-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130503
 DTEND;VALUE=DATE:20130504
 SUMMARY:GALO | Libertadores | Osemfinále | ✈️ | São Paulo
@@ -250,7 +250,7 @@ DESCRIPTION:Začiatok: 01:15 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130509-atletico-mineiro-sao-paulo-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130509
 DTEND;VALUE=DATE:20130510
 SUMMARY:GALO | Libertadores | Osemfinále | 🏟️ | São Paulo
@@ -259,7 +259,7 @@ DESCRIPTION:Začiatok: 03:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130509-atletico-mineiro-sao-paulo@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20130509T010000Z
 DTEND:20130509T024500Z
 SUMMARY:Atlético Mineiro 4-1 São Paulo
@@ -268,7 +268,7 @@ LOCATION:Estádio Raimundo Sampaio (Independência)\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130524-tijuana-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130524
 DTEND;VALUE=DATE:20130525
 SUMMARY:GALO | Libertadores | Štvrťfinále | ✈️ | Tijuana
@@ -277,7 +277,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130524-tijuana-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20130524T003000Z
 DTEND:20130524T021500Z
 SUMMARY:Tijuana 2-2 Atlético Mineiro
@@ -286,7 +286,7 @@ LOCATION:Estadio Caliente\, Tijuana
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130531-atletico-mineiro-tijuana-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130531
 DTEND;VALUE=DATE:20130601
 SUMMARY:GALO | Libertadores | Štvrťfinále | 🏟️ | Tijuana
@@ -295,7 +295,7 @@ DESCRIPTION:Začiatok: 03:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130531-atletico-mineiro-tijuana@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20130531T010000Z
 DTEND:20130531T024500Z
 SUMMARY:Atlético Mineiro 1-1 Tijuana
@@ -304,7 +304,7 @@ LOCATION:Estádio Raimundo Sampaio (Independência)\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130704-newell-s-old-boys-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130704
 DTEND;VALUE=DATE:20130705
 SUMMARY:GALO | Libertadores | Semifinále | ✈️ | Newell's Old Boys
@@ -313,7 +313,7 @@ DESCRIPTION:Začiatok: 02:50 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130704-newell-s-old-boys-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20130704T005000Z
 DTEND:20130704T023500Z
 SUMMARY:Newell's Old Boys 2-0 Atlético Mineiro
@@ -322,7 +322,7 @@ LOCATION:Estadio Marcelo Bielsa\, Rosario
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130711-atletico-mineiro-newell-s-old-boys-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130711
 DTEND;VALUE=DATE:20130712
 SUMMARY:GALO | Libertadores | Semifinále | 🏟️ | Newell's Old Boys
@@ -331,7 +331,7 @@ DESCRIPTION:Začiatok: 02:50 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130711-atletico-mineiro-newell-s-old-boys@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20130711T005000Z
 DTEND:20130711T023500Z
 SUMMARY:Atlético Mineiro 2-0 Newell's Old Boys
@@ -340,7 +340,7 @@ LOCATION:Estádio Raimundo Sampaio (Independência)\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130718-olimpia-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130718
 DTEND;VALUE=DATE:20130719
 SUMMARY:GALO | Libertadores | Finále | ✈️ | Olimpia 🇵🇾
@@ -349,7 +349,7 @@ DESCRIPTION:Začiatok: 02:50 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130718-olimpia-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20130718T005000Z
 DTEND:20130718T023500Z
 SUMMARY:Olimpia 2-0 Atlético Mineiro
@@ -358,7 +358,7 @@ LOCATION:Estadio Defensores del Chaco\, Asunción
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130725-atletico-mineiro-olimpia-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130725
 DTEND;VALUE=DATE:20130726
 SUMMARY:GALO | Libertadores | Finále | 🏟️ | Olimpia 🇵🇾
@@ -367,7 +367,7 @@ DESCRIPTION:Začiatok: 02:50 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130725-atletico-mineiro-olimpia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20130725T005000Z
 DTEND:20130725T023500Z
 SUMMARY:Atlético Mineiro 2-0 Olimpia
@@ -376,17 +376,17 @@ LOCATION:Estádio Governador Magalhães Pinto (Mineirão)\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20130823-botafogo-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130823
 DTEND;VALUE=DATE:20130824
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Osemfinále - Prvý zápas | 
- ✈️ | Botafogo 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Osemfinále - Prvý zápas | ✈️ | Botaf
+ ogo 🇧🇷
 DESCRIPTION:Začiatok: 02:50 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Estádio do Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20130823-botafogo-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20130823T005000Z
 DTEND:20130823T023500Z
 SUMMARY:Botafogo 4-2 Atlético Mineiro
@@ -395,7 +395,7 @@ LOCATION:Estádio do Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20130829-atletico-mineiro-botafogo@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20130828T223000Z
 DTEND:20130829T001500Z
 SUMMARY:Atlético Mineiro 2-2 Botafogo
@@ -404,27 +404,27 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20130829-atletico-mineiro-botafogo-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130829
 DTEND;VALUE=DATE:20130830
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Osemfinále - Odveta | 🏟️
-  | Botafogo 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Osemfinále - Odveta | 🏟️ | Botafogo 
+ 🇧🇷
 DESCRIPTION:Začiatok: 00:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20131218-raja-casablanca-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20131218
 DTEND;VALUE=DATE:20131219
-SUMMARY:ATLÉTICO MINEIRO | Majstrovstvá sveta klubov | Semifinále | ✈
- ️ | Raja Casablanca
+SUMMARY:GALO | Majstrovstvá sveta klubov | Semifinále | ✈️ | Raja Cas
+ ablanca
 DESCRIPTION:Začiatok: 19:30 (Europe/Madrid) · Majstrovstvá sveta klubov 
  FIFA\nŠtadión: Stade de Marrakech\, Marrakesh
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20131218-raja-casablanca-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20131218T183000Z
 DTEND:20131218T201500Z
 SUMMARY:Raja Casablanca 3-1 Atlético Mineiro
@@ -434,17 +434,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20131221-guangzhou-evergrande-atletico-mineiro-dia@sportca
  l
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20131221
 DTEND;VALUE=DATE:20131222
-SUMMARY:ATLÉTICO MINEIRO | Majstrovstvá sveta klubov | Match for third pl
- ace | ✈️ | Guangzhou Evergrande
+SUMMARY:GALO | Majstrovstvá sveta klubov | Match for third place | ✈️ 
+ | Guangzhou Evergrande
 DESCRIPTION:Začiatok: 16:30 (Europe/Madrid) · Majstrovstvá sveta klubov 
  FIFA\nŠtadión: Stade de Marrakech\, Marrakesh
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20131221-guangzhou-evergrande-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20131221T153000Z
 DTEND:20131221T171500Z
 SUMMARY:Guangzhou Evergrande 2-3 Atlético Mineiro
@@ -453,7 +453,7 @@ LOCATION:Stade de Marrakech\, Marrakesh
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140212-zamora-cf-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20140212
 DTEND;VALUE=DATE:20140213
 SUMMARY:GALO | Libertadores | Grup 4 | ✈️ | Zamora CF
@@ -462,7 +462,7 @@ DESCRIPTION:Začiatok: 01:15 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140212-zamora-cf-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20140212T001500Z
 DTEND:20140212T020000Z
 SUMMARY:Zamora CF 0-1 Atlético Mineiro
@@ -471,7 +471,7 @@ LOCATION:Estadio Agustín Tovar\, Barinas
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140227-atletico-mineiro-santa-fe-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20140227
 DTEND;VALUE=DATE:20140228
 SUMMARY:GALO | Libertadores | Grup 4 | 🏟️ | Santa Fe 🇨🇴
@@ -480,7 +480,7 @@ DESCRIPTION:Začiatok: 02:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140227-atletico-mineiro-santa-fe@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20140227T010000Z
 DTEND:20140227T024500Z
 SUMMARY:Atlético Mineiro 2-1 Santa Fe
@@ -489,7 +489,7 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140313-nacional-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20140313
 DTEND;VALUE=DATE:20140314
 SUMMARY:GALO | Libertadores | Grup 4 | ✈️ | Nacional 🇺🇾
@@ -498,7 +498,7 @@ DESCRIPTION:Začiatok: 02:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140313-nacional-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20140313T010000Z
 DTEND:20140313T024500Z
 SUMMARY:Nacional 2-2 Atlético Mineiro
@@ -507,7 +507,7 @@ LOCATION:Estadio Antonio Oddone Sarubbi\, Ciudad del Este
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140319-atletico-mineiro-nacional-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20140319
 DTEND;VALUE=DATE:20140320
 SUMMARY:GALO | Libertadores | Grup 4 | 🏟️ | Nacional 🇺🇾
@@ -516,7 +516,7 @@ DESCRIPTION:Začiatok: 23:45 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140319-atletico-mineiro-nacional@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20140319T224500Z
 DTEND:20140320T003000Z
 SUMMARY:Atlético Mineiro 1-1 Nacional
@@ -525,7 +525,7 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140404-santa-fe-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20140404
 DTEND;VALUE=DATE:20140405
 SUMMARY:GALO | Libertadores | Grup 4 | ✈️ | Santa Fe 🇨🇴
@@ -534,7 +534,7 @@ DESCRIPTION:Začiatok: 04:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140404-santa-fe-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20140404T020000Z
 DTEND:20140404T034500Z
 SUMMARY:Santa Fe 1-1 Atlético Mineiro
@@ -543,7 +543,7 @@ LOCATION:Estadio El Campín\, Bogotá
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140410-atletico-mineiro-zamora-cf-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20140410
 DTEND;VALUE=DATE:20140411
 SUMMARY:GALO | Libertadores | Grup 4 | 🏟️ | Zamora CF
@@ -552,7 +552,7 @@ DESCRIPTION:Začiatok: 22:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140410-atletico-mineiro-zamora-cf@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20140410T203000Z
 DTEND:20140410T221500Z
 SUMMARY:Atlético Mineiro 1-0 Zamora CF
@@ -561,7 +561,7 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140424-atletico-nacional-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20140424
 DTEND;VALUE=DATE:20140425
 SUMMARY:GALO | Libertadores | Osemfinále | ✈️ | Atlético Nacional
@@ -570,7 +570,7 @@ DESCRIPTION:Začiatok: 03:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140424-atletico-nacional-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20140424T010000Z
 DTEND:20140424T024500Z
 SUMMARY:Atlético Nacional 1-0 Atlético Mineiro
@@ -579,7 +579,7 @@ LOCATION:Estadio Atanasio Girardot\, Medellín
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140502-atletico-mineiro-atletico-nacional@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20140501T221500Z
 DTEND:20140502T000000Z
 SUMMARY:Atlético Mineiro 1-1 Atlético Nacional
@@ -588,7 +588,7 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140502-atletico-mineiro-atletico-nacional-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20140502
 DTEND;VALUE=DATE:20140503
 SUMMARY:GALO | Libertadores | Osemfinále | 🏟️ | Atlético Nacional
@@ -597,7 +597,7 @@ DESCRIPTION:Začiatok: 00:15 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:recopasud-20140717-lanus-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031816Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20140717
 DTEND;VALUE=DATE:20140718
 SUMMARY:GALO | Recopa | Prvý zápas | ✈️ | Lanús
@@ -606,7 +606,7 @@ DESCRIPTION:Začiatok: 03:00 (Europe/Madrid) · Recopa Sudamericana\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:recopasud-20140717-lanus-atletico-mineiro@sportcal
-DTSTAMP:20261218T031816Z
+DTSTAMP:20261218T081318Z
 DTSTART:20140717T010000Z
 DTEND:20140717T024500Z
 SUMMARY:Lanús 0-1 Atlético Mineiro
@@ -615,7 +615,7 @@ LOCATION:Estadio Ciudad de Lanús\, Lanús
 END:VEVENT
 BEGIN:VEVENT
 UID:recopasud-20140724-atletico-mineiro-lanus-dia@sportcal
-DTSTAMP:20261218T031816Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20140724
 DTEND;VALUE=DATE:20140725
 SUMMARY:GALO | Recopa | Odveta | 🏟️ | Lanús
@@ -624,7 +624,7 @@ DESCRIPTION:Začiatok: 03:00 (Europe/Madrid) · Recopa Sudamericana\nŠtadi
 END:VEVENT
 BEGIN:VEVENT
 UID:recopasud-20140724-atletico-mineiro-lanus@sportcal
-DTSTAMP:20261218T031816Z
+DTSTAMP:20261218T081318Z
 DTSTART:20140724T010000Z
 DTEND:20140724T024500Z
 SUMMARY:Atlético Mineiro 4-3 Lanús
@@ -633,17 +633,16 @@ LOCATION:Estádio Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140828-palmeiras-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20140828
 DTEND;VALUE=DATE:20140829
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Osemfinále | ✈️ | Palmeir
- as 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Osemfinále | ✈️ | Palmeiras 🇧🇷
 DESCRIPTION:Začiatok: 03:00 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Estádio Municipal Paulo Machado de Carvalho (Pacaembu)\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140828-palmeiras-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20140828T010000Z
 DTEND:20140828T024500Z
 SUMMARY:Palmeiras 0-1 Atlético Mineiro
@@ -653,7 +652,7 @@ LOCATION:Estádio Municipal Paulo Machado de Carvalho (Pacaembu)\, São Pau
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140905-atletico-mineiro-palmeiras@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20140904T230000Z
 DTEND:20140905T004500Z
 SUMMARY:Atlético Mineiro 2-0 Palmeiras
@@ -662,27 +661,26 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140905-atletico-mineiro-palmeiras-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20140905
 DTEND;VALUE=DATE:20140906
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Osemfinále | 🏟️ | Palmei
- ras 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Osemfinále | 🏟️ | Palmeiras 🇧🇷
 DESCRIPTION:Začiatok: 01:00 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20141002-corinthians-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20141002
 DTEND;VALUE=DATE:20141003
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Štvrťfinále | ✈️ | Cori
- nthians 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Štvrťfinále | ✈️ | Corinthians 🇧
+ 🇷
 DESCRIPTION:Začiatok: 03:00 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Arena Corinthians\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20141002-corinthians-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20141002T010000Z
 DTEND:20141002T024500Z
 SUMMARY:Corinthians 2-0 Atlético Mineiro
@@ -691,17 +689,17 @@ LOCATION:Arena Corinthians\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20141016-atletico-mineiro-corinthians-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20141016
 DTEND;VALUE=DATE:20141017
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Štvrťfinále | 🏟️ | Cor
- inthians 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Štvrťfinále | 🏟️ | Corinthians 🇧
+ 🇷
 DESCRIPTION:Začiatok: 03:00 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Estádio Governador Magalhães Pinto (Mineirão)\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20141016-atletico-mineiro-corinthians@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20141016T010000Z
 DTEND:20141016T024500Z
 SUMMARY:Atlético Mineiro 4-1 Corinthians
@@ -710,17 +708,16 @@ LOCATION:Estádio Governador Magalhães Pinto (Mineirão)\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20141030-flamengo-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20141030
 DTEND;VALUE=DATE:20141031
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Semifinále | ✈️ | Flameng
- o 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Semifinále | ✈️ | Flamengo 🇧🇷
 DESCRIPTION:Začiatok: 01:00 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Estádio Jornalista Mário Filho (Maracanã)\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20141030-flamengo-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20141030T000000Z
 DTEND:20141030T014500Z
 SUMMARY:Flamengo 2-0 Atlético Mineiro
@@ -729,17 +726,16 @@ LOCATION:Estádio Jornalista Mário Filho (Maracanã)\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20141106-atletico-mineiro-flamengo-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20141106
 DTEND;VALUE=DATE:20141107
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Semifinále | 🏟️ | Flamen
- go 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Semifinále | 🏟️ | Flamengo 🇧🇷
 DESCRIPTION:Začiatok: 01:00 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Estádio Governador Magalhães Pinto (Mineirão)\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20141106-atletico-mineiro-flamengo@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20141106T000000Z
 DTEND:20141106T014500Z
 SUMMARY:Atlético Mineiro 4-1 Flamengo
@@ -748,17 +744,16 @@ LOCATION:Estádio Governador Magalhães Pinto (Mineirão)\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20141112-atletico-mineiro-cruzeiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20141112
 DTEND;VALUE=DATE:20141113
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Finále | 🏟️ | Cruzeiro 
- 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Finále | 🏟️ | Cruzeiro 🇧🇷
 DESCRIPTION:Copa do Brasil\nŠtadión: Estádio Independência\, Belo Horiz
  onte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20141112-atletico-mineiro-cruzeiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20141112
 DTEND;VALUE=DATE:20141113
 SUMMARY:Atlético Mineiro 2-0 Cruzeiro
@@ -767,17 +762,16 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20141126-cruzeiro-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20141126
 DTEND;VALUE=DATE:20141127
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Finále | ✈️ | Cruzeiro 
- 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Finále | ✈️ | Cruzeiro 🇧🇷
 DESCRIPTION:Copa do Brasil\nŠtadión: Estádio Governador Magalhães Pinto
   (Mineirão)\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20141126-cruzeiro-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20141126
 DTEND;VALUE=DATE:20141127
 SUMMARY:Cruzeiro 0-1 Atlético Mineiro
@@ -786,7 +780,7 @@ LOCATION:Estádio Governador Magalhães Pinto (Mineirão)\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20150219-colo-colo-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20150219
 DTEND;VALUE=DATE:20150220
 SUMMARY:GALO | Libertadores | Grup 1 | ✈️ | Colo-Colo 🇨🇱
@@ -795,7 +789,7 @@ DESCRIPTION:Začiatok: 01:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20150219-colo-colo-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20150219T000000Z
 DTEND:20150219T014500Z
 SUMMARY:Colo-Colo 2-0 Atlético Mineiro
@@ -804,7 +798,7 @@ LOCATION:Estadio Monumental David Arellano\, Santiago
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20150225-atletico-mineiro-atlas-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20150225
 DTEND;VALUE=DATE:20150226
 SUMMARY:GALO | Libertadores | Grup 1 | 🏟️ | Atlas
@@ -813,7 +807,7 @@ DESCRIPTION:Začiatok: 23:45 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20150225-atletico-mineiro-atlas@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20150225T224500Z
 DTEND:20150226T003000Z
 SUMMARY:Atlético Mineiro 0-1 Atlas
@@ -822,7 +816,7 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20150319-santa-fe-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20150319
 DTEND;VALUE=DATE:20150320
 SUMMARY:GALO | Libertadores | Grup 1 | ✈️ | Santa Fe 🇨🇴
@@ -831,7 +825,7 @@ DESCRIPTION:Začiatok: 02:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20150319-santa-fe-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20150319T010000Z
 DTEND:20150319T024500Z
 SUMMARY:Santa Fe 0-1 Atlético Mineiro
@@ -840,7 +834,7 @@ LOCATION:Estadio El Campín\, Bogotá
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20150410-atletico-mineiro-santa-fe-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20150410
 DTEND;VALUE=DATE:20150411
 SUMMARY:GALO | Libertadores | Grup 1 | 🏟️ | Santa Fe 🇨🇴
@@ -849,7 +843,7 @@ DESCRIPTION:Začiatok: 02:45 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20150410-atletico-mineiro-santa-fe@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20150410T004500Z
 DTEND:20150410T023000Z
 SUMMARY:Atlético Mineiro 2-0 Santa Fe
@@ -858,7 +852,7 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20150416-atlas-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20150416
 DTEND;VALUE=DATE:20150417
 SUMMARY:GALO | Libertadores | Grup 1 | ✈️ | Atlas
@@ -867,7 +861,7 @@ DESCRIPTION:Začiatok: 03:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20150416-atlas-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20150416T010000Z
 DTEND:20150416T024500Z
 SUMMARY:Atlas 1-0 Atlético Mineiro
@@ -876,7 +870,7 @@ LOCATION:Estadio Jalisco\, Guadalajara
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20150423-atletico-mineiro-colo-colo@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20150422T224500Z
 DTEND:20150423T003000Z
 SUMMARY:Atlético Mineiro 2-0 Colo-Colo
@@ -885,7 +879,7 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20150423-atletico-mineiro-colo-colo-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20150423
 DTEND;VALUE=DATE:20150424
 SUMMARY:GALO | Libertadores | Grup 1 | 🏟️ | Colo-Colo 🇨🇱
@@ -894,7 +888,7 @@ DESCRIPTION:Začiatok: 00:45 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20150507-atletico-mineiro-internacional-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20150507
 DTEND;VALUE=DATE:20150508
 SUMMARY:GALO | Libertadores | Osemfinále | 🏟️ | Internacional
@@ -903,7 +897,7 @@ DESCRIPTION:Začiatok: 03:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20150507-atletico-mineiro-internacional@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20150507T010000Z
 DTEND:20150507T024500Z
 SUMMARY:Atlético Mineiro 2-2 Internacional
@@ -912,7 +906,7 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20150514-internacional-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20150514
 DTEND;VALUE=DATE:20150515
 SUMMARY:GALO | Libertadores | Osemfinále | ✈️ | Internacional
@@ -921,7 +915,7 @@ DESCRIPTION:Začiatok: 03:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20150514-internacional-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20150514T010000Z
 DTEND:20150514T024500Z
 SUMMARY:Internacional 3-1 Atlético Mineiro
@@ -930,7 +924,7 @@ LOCATION:Estádio Beira-Rio\, Porto Alegre
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150820-atletico-mineiro-figueirense@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20150819T223000Z
 DTEND:20150820T001500Z
 SUMMARY:Atlético Mineiro 1-1 Figueirense
@@ -939,17 +933,16 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150820-atletico-mineiro-figueirense-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20150820
 DTEND;VALUE=DATE:20150821
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Match 77 | 🏟️ | Figueiren
- se 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Match 77 | 🏟️ | Figueirense 🇧🇷
 DESCRIPTION:Začiatok: 00:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150827-figueirense-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20150826T223000Z
 DTEND:20150827T001500Z
 SUMMARY:Figueirense 2-1 Atlético Mineiro
@@ -958,17 +951,16 @@ LOCATION:Estádio Orlando Scarpelli\, Florianópolis
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150827-figueirense-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20150827
 DTEND;VALUE=DATE:20150828
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Match 77 | ✈️ | Figueirens
- e 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Match 77 | ✈️ | Figueirense 🇧🇷
 DESCRIPTION:Začiatok: 00:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Estádio Orlando Scarpelli\, Florianópolis
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20160218-melgar-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20160217T234500Z
 DTEND:20160218T013000Z
 SUMMARY:Melgar 1-2 Atlético Mineiro
@@ -977,7 +969,7 @@ LOCATION:Estadio Monumental de la UNSA\, Arequipa
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20160218-melgar-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20160218
 DTEND;VALUE=DATE:20160219
 SUMMARY:GALO | Libertadores | Grup 5 | ✈️ | Melgar
@@ -987,7 +979,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20160225-atletico-mineiro-independiente-del-valle-dia@spor
  tcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20160225
 DTEND;VALUE=DATE:20160226
 SUMMARY:GALO | Libertadores | Grup 5 | 🏟️ | Independiente del Valle 
@@ -997,7 +989,7 @@ DESCRIPTION:Začiatok: 01:45 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20160225-atletico-mineiro-independiente-del-valle@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20160225T004500Z
 DTEND:20160225T023000Z
 SUMMARY:Atlético Mineiro 1-0 Independiente del Valle
@@ -1006,7 +998,7 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20160311-colo-colo-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20160311
 DTEND;VALUE=DATE:20160312
 SUMMARY:GALO | Libertadores | Grup 5 | ✈️ | Colo-Colo 🇨🇱
@@ -1015,7 +1007,7 @@ DESCRIPTION:Začiatok: 01:45 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20160311-colo-colo-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20160311T004500Z
 DTEND:20160311T023000Z
 SUMMARY:Colo-Colo 0-0 Atlético Mineiro
@@ -1024,7 +1016,7 @@ LOCATION:Estadio Monumental David Arellano\, Santiago
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20160317-atletico-mineiro-colo-colo-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20160317
 DTEND;VALUE=DATE:20160318
 SUMMARY:GALO | Libertadores | Grup 5 | 🏟️ | Colo-Colo 🇨🇱
@@ -1033,7 +1025,7 @@ DESCRIPTION:Začiatok: 01:45 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20160317-atletico-mineiro-colo-colo@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20160317T004500Z
 DTEND:20160317T023000Z
 SUMMARY:Atlético Mineiro 3-0 Colo-Colo
@@ -1043,7 +1035,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20160407-independiente-del-valle-atletico-mineiro-dia@spor
  tcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20160407
 DTEND;VALUE=DATE:20160408
 SUMMARY:GALO | Libertadores | Grup 5 | ✈️ | Independiente del Valle 
@@ -1053,7 +1045,7 @@ DESCRIPTION:Začiatok: 02:45 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20160407-independiente-del-valle-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20160407T004500Z
 DTEND:20160407T023000Z
 SUMMARY:Independiente del Valle 3-2 Atlético Mineiro
@@ -1062,7 +1054,7 @@ LOCATION:Estadio Rumiñahui\, Sangolquí
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20160415-atletico-mineiro-melgar@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20160414T223000Z
 DTEND:20160415T001500Z
 SUMMARY:Atlético Mineiro 4-0 Melgar
@@ -1071,7 +1063,7 @@ LOCATION:Estádio Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20160415-atletico-mineiro-melgar-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20160415
 DTEND;VALUE=DATE:20160416
 SUMMARY:GALO | Libertadores | Grup 5 | 🏟️ | Melgar
@@ -1080,7 +1072,7 @@ DESCRIPTION:Začiatok: 00:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20160428-racing-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20160427T223000Z
 DTEND:20160428T001500Z
 SUMMARY:Racing 0-0 Atlético Mineiro
@@ -1089,7 +1081,7 @@ LOCATION:Estadio Presidente Juan Domingo Perón\, Avellaneda
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20160428-racing-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20160428
 DTEND;VALUE=DATE:20160429
 SUMMARY:GALO | Libertadores | Osemfinále | ✈️ | Racing
@@ -1098,7 +1090,7 @@ DESCRIPTION:Začiatok: 00:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20160505-atletico-mineiro-racing-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20160505
 DTEND;VALUE=DATE:20160506
 SUMMARY:GALO | Libertadores | Osemfinále | 🏟️ | Racing
@@ -1107,7 +1099,7 @@ DESCRIPTION:Začiatok: 02:45 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20160505-atletico-mineiro-racing@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20160505T004500Z
 DTEND:20160505T023000Z
 SUMMARY:Atlético Mineiro 2-1 Racing
@@ -1116,7 +1108,7 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20160512-sao-paulo-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20160512
 DTEND;VALUE=DATE:20160513
 SUMMARY:GALO | Libertadores | Štvrťfinále | ✈️ | São Paulo
@@ -1125,7 +1117,7 @@ DESCRIPTION:Začiatok: 02:45 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20160512-sao-paulo-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20160512T004500Z
 DTEND:20160512T023000Z
 SUMMARY:São Paulo 1-0 Atlético Mineiro
@@ -1134,7 +1126,7 @@ LOCATION:Estádio do Morumbi\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20160519-atletico-mineiro-sao-paulo-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20160519
 DTEND;VALUE=DATE:20160520
 SUMMARY:GALO | Libertadores | Štvrťfinále | 🏟️ | São Paulo
@@ -1143,7 +1135,7 @@ DESCRIPTION:Začiatok: 02:45 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20160519-atletico-mineiro-sao-paulo@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20160519T004500Z
 DTEND:20160519T023000Z
 SUMMARY:Atlético Mineiro 2-1 São Paulo
@@ -1152,16 +1144,16 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160824-atletico-mineiro-ponte-preta-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20160824
 DTEND;VALUE=DATE:20160825
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Osemfinále | 🏟️ | Ponte 
- Preta 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Osemfinále | 🏟️ | Ponte Preta 🇧
+ 🇷
 DESCRIPTION:Copa do Brasil\nŠtadión: Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160824-atletico-mineiro-ponte-preta@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20160824
 DTEND;VALUE=DATE:20160825
 SUMMARY:Atlético Mineiro 1-1 Ponte Preta
@@ -1170,17 +1162,16 @@ LOCATION:Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160921-ponte-preta-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20160921
 DTEND;VALUE=DATE:20160922
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Osemfinále | ✈️ | Ponte P
- reta 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Osemfinále | ✈️ | Ponte Preta 🇧🇷
 DESCRIPTION:Copa do Brasil\nŠtadión: Estádio Moisés Lucarelli\, Campina
  s
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160921-ponte-preta-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20160921
 DTEND;VALUE=DATE:20160922
 SUMMARY:Ponte Preta 2-2 Atlético Mineiro
@@ -1189,16 +1180,16 @@ LOCATION:Estádio Moisés Lucarelli\, Campinas
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160928-atletico-mineiro-juventude-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20160928
 DTEND;VALUE=DATE:20160929
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Štvrťfinále | 🏟️ | Juv
- entude 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Štvrťfinále | 🏟️ | Juventude 🇧
+ 🇷
 DESCRIPTION:Copa do Brasil\nŠtadión: Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160928-atletico-mineiro-juventude@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20160928
 DTEND;VALUE=DATE:20160929
 SUMMARY:Atlético Mineiro 1-0 Juventude
@@ -1207,17 +1198,17 @@ LOCATION:Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20161019-juventude-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20161019
 DTEND;VALUE=DATE:20161020
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Štvrťfinále | ✈️ | Juve
- ntude 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Štvrťfinále | ✈️ | Juventude 🇧
+ 🇷
 DESCRIPTION:Copa do Brasil\nŠtadión: Estádio Alfredo Jaconi\, Caxias do 
  Sul
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20161019-juventude-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20161019
 DTEND;VALUE=DATE:20161020
 SUMMARY:Juventude 1-0 Atlético Mineiro
@@ -1226,16 +1217,16 @@ LOCATION:Estádio Alfredo Jaconi\, Caxias do Sul
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20161026-internacional-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20161026
 DTEND;VALUE=DATE:20161027
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Semifinále | ✈️ | Interna
- cional 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Semifinále | ✈️ | Internacional 🇧
+ 🇷
 DESCRIPTION:Copa do Brasil\nŠtadión: Beira-Rio\, Porto Alegre
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20161026-internacional-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20161026
 DTEND;VALUE=DATE:20161027
 SUMMARY:Internacional 1-2 Atlético Mineiro
@@ -1244,17 +1235,17 @@ LOCATION:Beira-Rio\, Porto Alegre
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20161102-atletico-mineiro-internacional-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20161102
 DTEND;VALUE=DATE:20161103
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Semifinále | 🏟️ | Intern
- acional 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Semifinále | 🏟️ | Internacional 🇧
+ 🇷
 DESCRIPTION:Copa do Brasil\nŠtadión: Estádio Raimundo Sampaio\, Belo Hor
  izonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20161102-atletico-mineiro-internacional@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20161102
 DTEND;VALUE=DATE:20161103
 SUMMARY:Atlético Mineiro 2-2 Internacional
@@ -1263,16 +1254,15 @@ LOCATION:Estádio Raimundo Sampaio\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20161123-atletico-mineiro-gremio-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20161123
 DTEND;VALUE=DATE:20161124
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Finále | 🏟️ | Grêmio 
- 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Finále | 🏟️ | Grêmio 🇧🇷
 DESCRIPTION:Copa do Brasil\nŠtadión: Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20161123-atletico-mineiro-gremio@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20161123
 DTEND;VALUE=DATE:20161124
 SUMMARY:Atlético Mineiro 1-3 Grêmio
@@ -1281,16 +1271,15 @@ LOCATION:Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20161207-gremio-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20161207
 DTEND;VALUE=DATE:20161208
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Finále | ✈️ | Grêmio 
- 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Finále | ✈️ | Grêmio 🇧🇷
 DESCRIPTION:Copa do Brasil\nŠtadión: Arena do Grêmio\, Porto Alegre
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20161207-gremio-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20161207
 DTEND;VALUE=DATE:20161208
 SUMMARY:Grêmio 1-1 Atlético Mineiro
@@ -1299,7 +1288,7 @@ LOCATION:Arena do Grêmio\, Porto Alegre
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20170308-godoy-cruz-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20170308
 DTEND;VALUE=DATE:20170309
 SUMMARY:GALO | Libertadores | Grup 6 | ✈️ | Godoy Cruz
@@ -1308,7 +1297,7 @@ DESCRIPTION:Začiatok: 23:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20170308-godoy-cruz-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20170308T223000Z
 DTEND:20170309T001500Z
 SUMMARY:Godoy Cruz 1-1 Atlético Mineiro
@@ -1317,7 +1306,7 @@ LOCATION:Estadio Malvinas Argentinas\, Mendoza
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20170414-atletico-mineiro-sport-boys@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20170413T223000Z
 DTEND:20170414T001500Z
 SUMMARY:Atlético Mineiro 5-2 Sport Boys
@@ -1326,7 +1315,7 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20170414-atletico-mineiro-sport-boys-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20170414
 DTEND;VALUE=DATE:20170415
 SUMMARY:GALO | Libertadores | Grup 6 | 🏟️ | Sport Boys
@@ -1335,7 +1324,7 @@ DESCRIPTION:Začiatok: 00:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20170420-libertad-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20170420
 DTEND;VALUE=DATE:20170421
 SUMMARY:GALO | Libertadores | Grup 6 | ✈️ | Libertad 🇵🇾
@@ -1344,7 +1333,7 @@ DESCRIPTION:Začiatok: 02:45 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20170420-libertad-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20170420T004500Z
 DTEND:20170420T023000Z
 SUMMARY:Libertad 1-0 Atlético Mineiro
@@ -1353,7 +1342,7 @@ LOCATION:Estadio Dr. Nicolás Léoz\, Asunción
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20170427-atletico-mineiro-libertad@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20170426T223000Z
 DTEND:20170427T001500Z
 SUMMARY:Atlético Mineiro 2-0 Libertad
@@ -1362,7 +1351,7 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20170427-atletico-mineiro-libertad-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20170427
 DTEND;VALUE=DATE:20170428
 SUMMARY:GALO | Libertadores | Grup 6 | 🏟️ | Libertad 🇵🇾
@@ -1371,7 +1360,7 @@ DESCRIPTION:Začiatok: 00:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20170504-sport-boys-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20170503T223000Z
 DTEND:20170504T001500Z
 SUMMARY:Sport Boys 1-5 Atlético Mineiro
@@ -1380,7 +1369,7 @@ LOCATION:Estadio Ramón Tahuichi Aguilera\, Santa Cruz de la Sierra
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20170504-sport-boys-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20170504
 DTEND;VALUE=DATE:20170505
 SUMMARY:GALO | Libertadores | Grup 6 | ✈️ | Sport Boys
@@ -1389,7 +1378,7 @@ DESCRIPTION:Začiatok: 00:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20170517-atletico-mineiro-godoy-cruz-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20170517
 DTEND;VALUE=DATE:20170518
 SUMMARY:GALO | Libertadores | Grup 6 | 🏟️ | Godoy Cruz
@@ -1398,7 +1387,7 @@ DESCRIPTION:Začiatok: 02:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20170517-atletico-mineiro-godoy-cruz@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20170517T000000Z
 DTEND:20170517T014500Z
 SUMMARY:Atlético Mineiro 4-1 Godoy Cruz
@@ -1407,17 +1396,16 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20170525-parana-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20170525
 DTEND;VALUE=DATE:20170526
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Seeding | ✈️ | Paraná 
- 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Seeding | ✈️ | Paraná 🇧🇷
 DESCRIPTION:Začiatok: 02:45 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Estádio Couto Pereira\, Curitiba
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20170525-parana-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20170525T004500Z
 DTEND:20170525T023000Z
 SUMMARY:Paraná 3-2 Atlético Mineiro
@@ -1426,17 +1414,16 @@ LOCATION:Estádio Couto Pereira\, Curitiba
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20170601-atletico-mineiro-parana-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20170601
 DTEND;VALUE=DATE:20170602
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Seeding | 🏟️ | Paraná 
- 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Seeding | 🏟️ | Paraná 🇧🇷
 DESCRIPTION:Začiatok: 02:45 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20170601-atletico-mineiro-parana@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20170601T004500Z
 DTEND:20170601T023000Z
 SUMMARY:Atlético Mineiro 2-0 Paraná
@@ -1445,7 +1432,7 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20170630-atletico-mineiro-botafogo@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20170629T223000Z
 DTEND:20170630T001500Z
 SUMMARY:Atlético Mineiro 1-0 Botafogo
@@ -1454,17 +1441,16 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20170630-atletico-mineiro-botafogo-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20170630
 DTEND;VALUE=DATE:20170701
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Seeding | 🏟️ | Botafogo 
- 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Seeding | 🏟️ | Botafogo 🇧🇷
 DESCRIPTION:Začiatok: 00:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20170706-jorge-wilstermann-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20170706
 DTEND;VALUE=DATE:20170707
 SUMMARY:GALO | Libertadores | Osemfinále | ✈️ | Jorge Wilstermann
@@ -1473,7 +1459,7 @@ DESCRIPTION:Začiatok: 02:45 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20170706-jorge-wilstermann-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20170706T004500Z
 DTEND:20170706T023000Z
 SUMMARY:Jorge Wilstermann 1-0 Atlético Mineiro
@@ -1482,7 +1468,7 @@ LOCATION:Estadio Félix Capriles\, Cochabamba
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20170727-botafogo-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20170726T223000Z
 DTEND:20170727T001500Z
 SUMMARY:Botafogo 3-0 Atlético Mineiro
@@ -1491,17 +1477,16 @@ LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20170727-botafogo-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20170727
 DTEND;VALUE=DATE:20170728
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Seeding | ✈️ | Botafogo 
- 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Seeding | ✈️ | Botafogo 🇧🇷
 DESCRIPTION:Začiatok: 00:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Estádio Olímpico Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20170810-atletico-mineiro-jorge-wilstermann-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20170810
 DTEND;VALUE=DATE:20170811
 SUMMARY:GALO | Libertadores | Osemfinále | 🏟️ | Jorge Wilstermann
@@ -1510,7 +1495,7 @@ DESCRIPTION:Začiatok: 02:45 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20170810-atletico-mineiro-jorge-wilstermann@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20170810T004500Z
 DTEND:20170810T023000Z
 SUMMARY:Atlético Mineiro 0-0 Jorge Wilstermann
@@ -1519,17 +1504,17 @@ LOCATION:Estádio Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20180208-atletico-acreano-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20180208
 DTEND;VALUE=DATE:20180209
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | First Stage | ✈️ | Atléti
- co Acreano 🇧🇷
+SUMMARY:GALO | Copa do Brasil | First Stage | ✈️ | Atlético Acreano 
+ 🇧🇷
 DESCRIPTION:Začiatok: 01:45 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Arena da Floresta\, Rio Branco
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20180208-atletico-acreano-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20180208T004500Z
 DTEND:20180208T023000Z
 SUMMARY:Atlético Acreano 1-1 Atlético Mineiro
@@ -1538,17 +1523,16 @@ LOCATION:Arena da Floresta\, Rio Branco
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20180222-botafogo-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20180222
 DTEND;VALUE=DATE:20180223
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Second Stage | ✈️ | Botafo
- go 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Second Stage | ✈️ | Botafogo 🇧🇷
 DESCRIPTION:Začiatok: 01:45 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Almeidão\, João Pessoa
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20180222-botafogo-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20180222T004500Z
 DTEND:20180222T023000Z
 SUMMARY:Botafogo 0-4 Atlético Mineiro
@@ -1557,17 +1541,16 @@ LOCATION:Almeidão\, João Pessoa
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20180301-figueirense-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20180301
 DTEND;VALUE=DATE:20180302
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Third Stage | ✈️ | Figueir
- ense 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Third Stage | ✈️ | Figueirense 🇧🇷
 DESCRIPTION:Začiatok: 01:45 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Estádio Orlando Scarpelli\, Florianópolis
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20180301-figueirense-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20180301T004500Z
 DTEND:20180301T023000Z
 SUMMARY:Figueirense 0-1 Atlético Mineiro
@@ -1576,17 +1559,17 @@ LOCATION:Estádio Orlando Scarpelli\, Florianópolis
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20180315-atletico-mineiro-figueirense-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20180315
 DTEND;VALUE=DATE:20180316
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Third Stage | 🏟️ | Figuei
- rense 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Third Stage | 🏟️ | Figueirense 🇧
+ 🇷
 DESCRIPTION:Začiatok: 01:45 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20180315-atletico-mineiro-figueirense@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20180315T004500Z
 DTEND:20180315T023000Z
 SUMMARY:Atlético Mineiro 1-2 Figueirense
@@ -1595,7 +1578,7 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20180405-atletico-mineiro-ferroviario@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20180404T223000Z
 DTEND:20180405T001500Z
 SUMMARY:Atlético Mineiro 4-0 Ferroviário
@@ -1604,17 +1587,17 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20180405-atletico-mineiro-ferroviario-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20180405
 DTEND;VALUE=DATE:20180406
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Fourth Stage | 🏟️ | Ferro
- viário 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Fourth Stage | 🏟️ | Ferroviário 🇧
+ 🇷
 DESCRIPTION:Začiatok: 00:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20180412-san-lorenzo-atletico-mineiro@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20180411T221500Z
 DTEND:20180412T000000Z
 SUMMARY:San Lorenzo 1-0 Atlético Mineiro
@@ -1623,7 +1606,7 @@ LOCATION:Estadio Pedro Bidegain\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20180412-san-lorenzo-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20180412
 DTEND;VALUE=DATE:20180413
 SUMMARY:GALO | Sudamericana | First stage | ✈️ | San Lorenzo
@@ -1632,17 +1615,17 @@ DESCRIPTION:Začiatok: 00:15 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20180419-ferroviario-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20180419
 DTEND;VALUE=DATE:20180420
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Fourth Stage | ✈️ | Ferrov
- iário 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Fourth Stage | ✈️ | Ferroviário 🇧
+ 🇷
 DESCRIPTION:Začiatok: 02:45 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Castelão\, Fortaleza
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20180419-ferroviario-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20180419T004500Z
 DTEND:20180419T023000Z
 SUMMARY:Ferroviário 2-2 Atlético Mineiro
@@ -1651,7 +1634,7 @@ LOCATION:Castelão\, Fortaleza
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20180503-atletico-mineiro-chapecoense@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20180502T223000Z
 DTEND:20180503T001500Z
 SUMMARY:Atlético Mineiro 0-0 Chapecoense
@@ -1660,17 +1643,17 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20180503-atletico-mineiro-chapecoense-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20180503
 DTEND;VALUE=DATE:20180504
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Osemfinále | 🏟️ | Chapec
- oense 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Osemfinále | 🏟️ | Chapecoense 🇧
+ 🇷
 DESCRIPTION:Začiatok: 00:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20180509-atletico-mineiro-san-lorenzo-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20180509
 DTEND;VALUE=DATE:20180510
 SUMMARY:GALO | Sudamericana | First stage | 🏟️ | San Lorenzo
@@ -1679,7 +1662,7 @@ DESCRIPTION:Začiatok: 02:45 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20180509-atletico-mineiro-san-lorenzo@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20180509T004500Z
 DTEND:20180509T023000Z
 SUMMARY:Atlético Mineiro 0-0 San Lorenzo
@@ -1688,7 +1671,7 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20180517-chapecoense-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20180516T223000Z
 DTEND:20180517T001500Z
 SUMMARY:Chapecoense 0-0 Atlético Mineiro
@@ -1697,17 +1680,16 @@ LOCATION:Arena Condá\, Chapecó
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20180517-chapecoense-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20180517
 DTEND;VALUE=DATE:20180518
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Osemfinále | ✈️ | Chapeco
- ense 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Osemfinále | ✈️ | Chapecoense 🇧🇷
 DESCRIPTION:Začiatok: 00:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Arena Condá\, Chapecó
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20190205-danubio-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190205
 DTEND;VALUE=DATE:20190206
 SUMMARY:GALO | Libertadores | Second stage | ✈️ | Danubio
@@ -1716,7 +1698,7 @@ DESCRIPTION:Začiatok: 22:15 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20190205-danubio-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20190205T211500Z
 DTEND:20190205T230000Z
 SUMMARY:Danubio 2-2 Atlético Mineiro
@@ -1725,7 +1707,7 @@ LOCATION:Estadio Luis Franzini\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20190212-atletico-mineiro-danubio-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190212
 DTEND;VALUE=DATE:20190213
 SUMMARY:GALO | Libertadores | Second stage | 🏟️ | Danubio
@@ -1734,7 +1716,7 @@ DESCRIPTION:Začiatok: 22:15 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20190212-atletico-mineiro-danubio@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20190212T211500Z
 DTEND:20190212T230000Z
 SUMMARY:Atlético Mineiro 3-2 Danubio
@@ -1743,7 +1725,7 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20190221-defensor-sporting-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190221
 DTEND;VALUE=DATE:20190222
 SUMMARY:GALO | Libertadores | Third stage | ✈️ | Defensor Sporting
@@ -1752,7 +1734,7 @@ DESCRIPTION:Začiatok: 01:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20190221-defensor-sporting-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20190221T003000Z
 DTEND:20190221T021500Z
 SUMMARY:Defensor Sporting 0-2 Atlético Mineiro
@@ -1761,7 +1743,7 @@ LOCATION:Estadio Luis Franzini\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20190228-atletico-mineiro-defensor-sporting-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190228
 DTEND;VALUE=DATE:20190301
 SUMMARY:GALO | Libertadores | Third stage | 🏟️ | Defensor Sporting
@@ -1770,7 +1752,7 @@ DESCRIPTION:Začiatok: 01:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20190228-atletico-mineiro-defensor-sporting@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20190228T003000Z
 DTEND:20190228T021500Z
 SUMMARY:Atlético Mineiro 0-0 Defensor Sporting
@@ -1779,7 +1761,7 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20190306-atletico-mineiro-cerro-porteno-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190306
 DTEND;VALUE=DATE:20190307
 SUMMARY:GALO | Libertadores | Skupina E | 🏟️ | Cerro Porteño
@@ -1788,7 +1770,7 @@ DESCRIPTION:Začiatok: 23:15 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20190306-atletico-mineiro-cerro-porteno@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20190306T221500Z
 DTEND:20190307T000000Z
 SUMMARY:Atlético Mineiro 0-1 Cerro Porteño
@@ -1797,7 +1779,7 @@ LOCATION:Estádio Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20190313-nacional-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190313
 DTEND;VALUE=DATE:20190314
 SUMMARY:GALO | Libertadores | Skupina E | ✈️ | Nacional 🇺🇾
@@ -1806,7 +1788,7 @@ DESCRIPTION:Začiatok: 01:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20190313-nacional-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20190313T003000Z
 DTEND:20190313T021500Z
 SUMMARY:Nacional 1-0 Atlético Mineiro
@@ -1815,7 +1797,7 @@ LOCATION:Estadio Gran Parque Central\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20190404-atletico-mineiro-zamora-cf@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20190403T221500Z
 DTEND:20190404T000000Z
 SUMMARY:Atlético Mineiro 3-2 Zamora CF
@@ -1824,7 +1806,7 @@ LOCATION:Estádio Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20190404-atletico-mineiro-zamora-cf-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190404
 DTEND;VALUE=DATE:20190405
 SUMMARY:GALO | Libertadores | Skupina E | 🏟️ | Zamora CF
@@ -1833,7 +1815,7 @@ DESCRIPTION:Začiatok: 00:15 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20190411-cerro-porteno-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20190410T221500Z
 DTEND:20190411T000000Z
 SUMMARY:Cerro Porteño 4-1 Atlético Mineiro
@@ -1842,7 +1824,7 @@ LOCATION:Estadio General Pablo Rojas\, Asunción
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20190411-cerro-porteno-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190411
 DTEND;VALUE=DATE:20190412
 SUMMARY:GALO | Libertadores | Skupina E | ✈️ | Cerro Porteño
@@ -1851,7 +1833,7 @@ DESCRIPTION:Začiatok: 00:15 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20190424-atletico-mineiro-nacional-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190424
 DTEND;VALUE=DATE:20190425
 SUMMARY:GALO | Libertadores | Skupina E | 🏟️ | Nacional 🇺🇾
@@ -1860,7 +1842,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20190424-atletico-mineiro-nacional@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20190424T003000Z
 DTEND:20190424T021500Z
 SUMMARY:Atlético Mineiro 0-1 Nacional
@@ -1869,7 +1851,7 @@ LOCATION:Estádio Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20190508-zamora-cf-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20190507T221500Z
 DTEND:20190508T000000Z
 SUMMARY:Zamora CF 1-2 Atlético Mineiro
@@ -1878,7 +1860,7 @@ LOCATION:Estadio Agustín Tovar\, Barinas
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20190508-zamora-cf-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190508
 DTEND;VALUE=DATE:20190509
 SUMMARY:GALO | Libertadores | Skupina E | ✈️ | Zamora CF
@@ -1887,7 +1869,7 @@ DESCRIPTION:Začiatok: 00:15 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190516-atletico-mineiro-santos@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20190515T221500Z
 DTEND:20190516T000000Z
 SUMMARY:Atlético Mineiro 0-0 Santos
@@ -1896,17 +1878,16 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190516-atletico-mineiro-santos-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190516
 DTEND;VALUE=DATE:20190517
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Osemfinále | 🏟️ | Santos
-  🇧🇷
+SUMMARY:GALO | Copa do Brasil | Osemfinále | 🏟️ | Santos 🇧🇷
 DESCRIPTION:Začiatok: 00:15 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20190522-union-la-calera-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190522
 DTEND;VALUE=DATE:20190523
 SUMMARY:GALO | Sudamericana | Second stage | ✈️ | Unión La Calera
@@ -1915,7 +1896,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20190522-union-la-calera-atletico-mineiro@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20190522T003000Z
 DTEND:20190522T021500Z
 SUMMARY:Unión La Calera 1-0 Atlético Mineiro
@@ -1924,7 +1905,7 @@ LOCATION:Estadio Nicolás Chahuán Nazar\, La Calera
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20190529-atletico-mineiro-union-la-calera-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190529
 DTEND;VALUE=DATE:20190530
 SUMMARY:GALO | Sudamericana | Second stage | 🏟️ | Unión La Calera
@@ -1933,7 +1914,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20190529-atletico-mineiro-union-la-calera@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20190529T003000Z
 DTEND:20190529T021500Z
 SUMMARY:Atlético Mineiro 1-0 Unión La Calera
@@ -1942,7 +1923,7 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190607-santos-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20190606T230000Z
 DTEND:20190607T004500Z
 SUMMARY:Santos 1-2 Atlético Mineiro
@@ -1951,17 +1932,16 @@ LOCATION:Pacaembu\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190607-santos-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190607
 DTEND;VALUE=DATE:20190608
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Osemfinále | ✈️ | Santos 
- 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Osemfinále | ✈️ | Santos 🇧🇷
 DESCRIPTION:Začiatok: 01:00 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Pacaembu\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190712-cruzeiro-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20190711T230000Z
 DTEND:20190712T004500Z
 SUMMARY:Cruzeiro 3-0 Atlético Mineiro
@@ -1970,17 +1950,16 @@ LOCATION:Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190712-cruzeiro-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190712
 DTEND;VALUE=DATE:20190713
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Štvrťfinále | ✈️ | Cruz
- eiro 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Štvrťfinále | ✈️ | Cruzeiro 🇧🇷
 DESCRIPTION:Začiatok: 01:00 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190718-atletico-mineiro-cruzeiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20190717T221500Z
 DTEND:20190718T000000Z
 SUMMARY:Atlético Mineiro 2-0 Cruzeiro
@@ -1989,17 +1968,17 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190718-atletico-mineiro-cruzeiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190718
 DTEND;VALUE=DATE:20190719
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Štvrťfinále | 🏟️ | Cru
- zeiro 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Štvrťfinále | 🏟️ | Cruzeiro 🇧
+ 🇷
 DESCRIPTION:Začiatok: 00:15 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20190725-botafogo-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190725
 DTEND;VALUE=DATE:20190726
 SUMMARY:GALO | Sudamericana | Osemfinále | ✈️ | Botafogo
@@ -2008,7 +1987,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20190725-botafogo-atletico-mineiro@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20190725T003000Z
 DTEND:20190725T021500Z
 SUMMARY:Botafogo 0-1 Atlético Mineiro
@@ -2017,7 +1996,7 @@ LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20190801-atletico-mineiro-botafogo-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190801
 DTEND;VALUE=DATE:20190802
 SUMMARY:GALO | Sudamericana | Osemfinále | 🏟️ | Botafogo
@@ -2026,7 +2005,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20190801-atletico-mineiro-botafogo@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20190801T003000Z
 DTEND:20190801T021500Z
 SUMMARY:Atlético Mineiro 2-0 Botafogo
@@ -2035,7 +2014,7 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20190821-atletico-mineiro-la-equidad-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190821
 DTEND;VALUE=DATE:20190822
 SUMMARY:GALO | Sudamericana | Štvrťfinále | 🏟️ | La Equidad
@@ -2044,7 +2023,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20190821-atletico-mineiro-la-equidad@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20190821T003000Z
 DTEND:20190821T021500Z
 SUMMARY:Atlético Mineiro 2-1 La Equidad
@@ -2053,7 +2032,7 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20190828-la-equidad-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190828
 DTEND;VALUE=DATE:20190829
 SUMMARY:GALO | Sudamericana | Štvrťfinále | ✈️ | La Equidad
@@ -2062,7 +2041,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20190828-la-equidad-atletico-mineiro@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20190828T003000Z
 DTEND:20190828T021500Z
 SUMMARY:La Equidad 1-3 Atlético Mineiro
@@ -2071,7 +2050,7 @@ LOCATION:Estadio El Campín\, Bogotá
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20190920-colon-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190920
 DTEND;VALUE=DATE:20190921
 SUMMARY:GALO | Sudamericana | Semifinále | ✈️ | Colón
@@ -2080,7 +2059,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20190920-colon-atletico-mineiro@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20190920T003000Z
 DTEND:20190920T021500Z
 SUMMARY:Colón 2-1 Atlético Mineiro
@@ -2089,7 +2068,7 @@ LOCATION:Estadio Brigadier General Estanislao López\, Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20190927-atletico-mineiro-colon-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190927
 DTEND;VALUE=DATE:20190928
 SUMMARY:GALO | Sudamericana | Semifinále | 🏟️ | Colón
@@ -2098,7 +2077,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20190927-atletico-mineiro-colon@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20190927T003000Z
 DTEND:20190927T021500Z
 SUMMARY:Atlético Mineiro 2-1 Colón
@@ -2107,7 +2086,7 @@ LOCATION:Estádio Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20200207-union-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20200207
 DTEND;VALUE=DATE:20200208
 SUMMARY:GALO | Sudamericana | First stage | ✈️ | Unión
@@ -2116,7 +2095,7 @@ DESCRIPTION:Začiatok: 01:30 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20200207-union-atletico-mineiro@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20200207T003000Z
 DTEND:20200207T021500Z
 SUMMARY:Unión 3-0 Atlético Mineiro
@@ -2125,17 +2104,16 @@ LOCATION:Estadio 15 de Abril\, Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200213-campinense-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20200213
 DTEND;VALUE=DATE:20200214
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | First Stage | ✈️ | Campine
- nse 🇧🇷
+SUMMARY:GALO | Copa do Brasil | First Stage | ✈️ | Campinense 🇧🇷
 DESCRIPTION:Začiatok: 01:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Amigão\, Campina Grande
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200213-campinense-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20200213T003000Z
 DTEND:20200213T021500Z
 SUMMARY:Campinense 0-0 Atlético Mineiro
@@ -2144,7 +2122,7 @@ LOCATION:Amigão\, Campina Grande
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20200221-atletico-mineiro-union-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20200221
 DTEND;VALUE=DATE:20200222
 SUMMARY:GALO | Sudamericana | First stage | 🏟️ | Unión
@@ -2153,7 +2131,7 @@ DESCRIPTION:Začiatok: 01:30 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20200221-atletico-mineiro-union@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20200221T003000Z
 DTEND:20200221T021500Z
 SUMMARY:Atlético Mineiro 2-0 Unión
@@ -2162,17 +2140,16 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200227-afogados-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20200227
 DTEND;VALUE=DATE:20200228
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Second Stage | ✈️ | Afogad
- os 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Second Stage | ✈️ | Afogados 🇧🇷
 DESCRIPTION:Začiatok: 01:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Estádio Valdemar Viana de Araújo\, Afogados da Ingazeira
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200227-afogados-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20200227T003000Z
 DTEND:20200227T021500Z
 SUMMARY:Afogados 2-2 Atlético Mineiro
@@ -2181,7 +2158,7 @@ LOCATION:Estádio Valdemar Viana de Araújo\, Afogados da Ingazeira
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210422-deportivo-la-guaira-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210421T220000Z
 DTEND:20210421T234500Z
 SUMMARY:Deportivo La Guaira 1-1 Atlético Mineiro
@@ -2190,7 +2167,7 @@ LOCATION:Estadio Olímpico de la UCV\, Caracas
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210422-deportivo-la-guaira-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210422
 DTEND;VALUE=DATE:20210423
 SUMMARY:GALO | Libertadores | Skupina H | ✈️ | Deportivo La Guaira
@@ -2199,7 +2176,7 @@ DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210428-atletico-mineiro-america-de-cali@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210427T221500Z
 DTEND:20210428T000000Z
 SUMMARY:Atlético Mineiro 2-1 América de Cali
@@ -2208,7 +2185,7 @@ LOCATION:Estádio Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210428-atletico-mineiro-america-de-cali-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210428
 DTEND;VALUE=DATE:20210429
 SUMMARY:GALO | Libertadores | Skupina H | 🏟️ | América de Cali
@@ -2217,7 +2194,7 @@ DESCRIPTION:Začiatok: 00:15 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210505-atletico-mineiro-cerro-porteno@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210504T221500Z
 DTEND:20210505T000000Z
 SUMMARY:Atlético Mineiro 4-0 Cerro Porteño
@@ -2226,7 +2203,7 @@ LOCATION:Estádio Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210505-atletico-mineiro-cerro-porteno-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210505
 DTEND;VALUE=DATE:20210506
 SUMMARY:GALO | Libertadores | Skupina H | 🏟️ | Cerro Porteño
@@ -2235,7 +2212,7 @@ DESCRIPTION:Začiatok: 00:15 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210514-america-de-cali-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210514
 DTEND;VALUE=DATE:20210515
 SUMMARY:GALO | Libertadores | Skupina H | ✈️ | América de Cali
@@ -2244,7 +2221,7 @@ DESCRIPTION:Začiatok: 02:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210514-america-de-cali-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210514T000000Z
 DTEND:20210514T014500Z
 SUMMARY:América de Cali 1-3 Atlético Mineiro
@@ -2253,7 +2230,7 @@ LOCATION:Estadio Romelio Martínez\, Barranquilla
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210520-cerro-porteno-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210520
 DTEND;VALUE=DATE:20210521
 SUMMARY:GALO | Libertadores | Skupina H | ✈️ | Cerro Porteño
@@ -2262,7 +2239,7 @@ DESCRIPTION:Začiatok: 02:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210520-cerro-porteno-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210520T000000Z
 DTEND:20210520T014500Z
 SUMMARY:Cerro Porteño 0-1 Atlético Mineiro
@@ -2271,7 +2248,7 @@ LOCATION:Estadio General Pablo Rojas\, Asunción
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210526-atletico-mineiro-deportivo-la-guaira-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210526
 DTEND;VALUE=DATE:20210527
 SUMMARY:GALO | Libertadores | Skupina H | 🏟️ | Deportivo La Guaira
@@ -2280,7 +2257,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210526-atletico-mineiro-deportivo-la-guaira@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210526T003000Z
 DTEND:20210526T021500Z
 SUMMARY:Atlético Mineiro 4-0 Deportivo La Guaira
@@ -2289,7 +2266,7 @@ LOCATION:Estádio Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210603-remo-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210602T220000Z
 DTEND:20210602T234500Z
 SUMMARY:Remo 0-2 Atlético Mineiro
@@ -2298,17 +2275,16 @@ LOCATION:Baenão\, Belém
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210603-remo-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210603
 DTEND;VALUE=DATE:20210604
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Matches | ✈️ | Remo 🇧
- 🇷
+SUMMARY:GALO | Copa do Brasil | Matches | ✈️ | Remo 🇧🇷
 DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Baenão\, Belém
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210611-atletico-mineiro-remo@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210610T220000Z
 DTEND:20210610T234500Z
 SUMMARY:Atlético Mineiro 2-1 Remo
@@ -2317,17 +2293,16 @@ LOCATION:Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210611-atletico-mineiro-remo-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210611
 DTEND;VALUE=DATE:20210612
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Matches | 🏟️ | Remo 🇧
- 🇷
+SUMMARY:GALO | Copa do Brasil | Matches | 🏟️ | Remo 🇧🇷
 DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210714-boca-juniors-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210713T221500Z
 DTEND:20210714T000000Z
 SUMMARY:Boca Juniors 0-0 Atlético Mineiro
@@ -2336,7 +2311,7 @@ LOCATION:Estadio Alberto J. Armando\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210714-boca-juniors-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210714
 DTEND;VALUE=DATE:20210715
 SUMMARY:GALO | Libertadores | Osemfinále | ✈️ | Boca Juniors
@@ -2345,7 +2320,7 @@ DESCRIPTION:Začiatok: 00:15 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210721-atletico-mineiro-boca-juniors@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210720T221500Z
 DTEND:20210721T000000Z
 SUMMARY:Atlético Mineiro 0-0 Boca Juniors
@@ -2354,7 +2329,7 @@ LOCATION:Estádio Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210721-atletico-mineiro-boca-juniors-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210721
 DTEND;VALUE=DATE:20210722
 SUMMARY:GALO | Libertadores | Osemfinále | 🏟️ | Boca Juniors
@@ -2363,17 +2338,16 @@ DESCRIPTION:Začiatok: 00:15 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210729-atletico-mineiro-bahia-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210729
 DTEND;VALUE=DATE:20210730
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Osemfinále | 🏟️ | Bahia 
- 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Osemfinále | 🏟️ | Bahia 🇧🇷
 DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210729-atletico-mineiro-bahia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210729T003000Z
 DTEND:20210729T021500Z
 SUMMARY:Atlético Mineiro 2-0 Bahia
@@ -2382,17 +2356,16 @@ LOCATION:Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210805-bahia-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210805
 DTEND;VALUE=DATE:20210806
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Osemfinále | ✈️ | Bahia 
- 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Osemfinále | ✈️ | Bahia 🇧🇷
 DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Estádio Joia da Princesa\, Feira de Santana
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210805-bahia-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210805T003000Z
 DTEND:20210805T021500Z
 SUMMARY:Bahia 2-1 Atlético Mineiro
@@ -2401,7 +2374,7 @@ LOCATION:Estádio Joia da Princesa\, Feira de Santana
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210812-river-plate-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210812
 DTEND;VALUE=DATE:20210813
 SUMMARY:GALO | Libertadores | Štvrťfinále | ✈️ | River Plate
@@ -2410,7 +2383,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210812-river-plate-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210812T003000Z
 DTEND:20210812T021500Z
 SUMMARY:River Plate 0-1 Atlético Mineiro
@@ -2419,7 +2392,7 @@ LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210819-atletico-mineiro-river-plate-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210819
 DTEND;VALUE=DATE:20210820
 SUMMARY:GALO | Libertadores | Štvrťfinále | 🏟️ | River Plate
@@ -2428,7 +2401,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210819-atletico-mineiro-river-plate@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210819T003000Z
 DTEND:20210819T021500Z
 SUMMARY:Atlético Mineiro 3-0 River Plate
@@ -2437,17 +2410,17 @@ LOCATION:Estádio Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210827-fluminense-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210827
 DTEND;VALUE=DATE:20210828
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Štvrťfinále | ✈️ | Flum
- inense 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Štvrťfinále | ✈️ | Fluminense 🇧
+ 🇷
 DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Estádio Olímpico Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210827-fluminense-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210827T003000Z
 DTEND:20210827T021500Z
 SUMMARY:Fluminense 1-2 Atlético Mineiro
@@ -2456,7 +2429,7 @@ LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210916-atletico-mineiro-fluminense@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210915T220000Z
 DTEND:20210915T234500Z
 SUMMARY:Atlético Mineiro 1-0 Fluminense
@@ -2465,17 +2438,17 @@ LOCATION:Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210916-atletico-mineiro-fluminense-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210916
 DTEND;VALUE=DATE:20210917
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Štvrťfinále | 🏟️ | Flu
- minense 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Štvrťfinále | 🏟️ | Fluminense 🇧
+ 🇷
 DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210922-palmeiras-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210922
 DTEND;VALUE=DATE:20210923
 SUMMARY:GALO | Libertadores | Semifinále | ✈️ | Palmeiras 🇧🇷
@@ -2484,7 +2457,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210922-palmeiras-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210922T003000Z
 DTEND:20210922T021500Z
 SUMMARY:Palmeiras 0-0 Atlético Mineiro
@@ -2493,7 +2466,7 @@ LOCATION:Allianz Parque\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210929-atletico-mineiro-palmeiras-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210929
 DTEND;VALUE=DATE:20210930
 SUMMARY:GALO | Libertadores | Semifinále | 🏟️ | Palmeiras 🇧🇷
@@ -2502,7 +2475,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210929-atletico-mineiro-palmeiras@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210929T003000Z
 DTEND:20210929T021500Z
 SUMMARY:Atlético Mineiro 1-1 Palmeiras
@@ -2511,17 +2484,16 @@ LOCATION:Estádio Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20211021-atletico-mineiro-fortaleza-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20211021
 DTEND;VALUE=DATE:20211022
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Semifinále | 🏟️ | Fortal
- eza 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Semifinále | 🏟️ | Fortaleza 🇧🇷
 DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20211021-atletico-mineiro-fortaleza@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20211021T003000Z
 DTEND:20211021T021500Z
 SUMMARY:Atlético Mineiro 4-0 Fortaleza
@@ -2530,17 +2502,16 @@ LOCATION:Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20211028-fortaleza-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20211028
 DTEND;VALUE=DATE:20211029
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Semifinále | ✈️ | Fortale
- za 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Semifinále | ✈️ | Fortaleza 🇧🇷
 DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Castelão\, Fortaleza
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20211028-fortaleza-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20211028T003000Z
 DTEND:20211028T021500Z
 SUMMARY:Fortaleza 1-2 Atlético Mineiro
@@ -2550,17 +2521,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20211212-atletico-mineiro-athletico-paranaense-dia@sportca
  l
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20211212
 DTEND;VALUE=DATE:20211213
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Finále | 🏟️ | Athletico 
- Paranaense 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Finále | 🏟️ | Athletico Paranaense 
+ 🇧🇷
 DESCRIPTION:Začiatok: 21:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20211212-atletico-mineiro-athletico-paranaense@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20211212T203000Z
 DTEND:20211212T221500Z
 SUMMARY:Atlético Mineiro 4-0 Athletico Paranaense
@@ -2570,17 +2541,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20211216-athletico-paranaense-atletico-mineiro-dia@sportca
  l
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20211216
 DTEND;VALUE=DATE:20211217
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Finále | ✈️ | Athletico P
- aranaense 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Finále | ✈️ | Athletico Paranaense 
+ 🇧🇷
 DESCRIPTION:Začiatok: 01:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Arena da Baixada\, Curitiba
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20211216-athletico-paranaense-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20211216T003000Z
 DTEND:20211216T021500Z
 SUMMARY:Athletico Paranaense 1-2 Atlético Mineiro
@@ -2589,7 +2560,7 @@ LOCATION:Arena da Baixada\, Curitiba
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220407-deportes-tolima-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220407
 DTEND;VALUE=DATE:20220408
 SUMMARY:GALO | Libertadores | Skupina D | ✈️ | Deportes Tolima
@@ -2598,7 +2569,7 @@ DESCRIPTION:Začiatok: 02:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220407-deportes-tolima-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220407T000000Z
 DTEND:20220407T014500Z
 SUMMARY:Deportes Tolima 0-2 Atlético Mineiro
@@ -2607,7 +2578,7 @@ LOCATION:Estadio Manuel Murillo Toro\, Ibagué
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220414-atletico-mineiro-america-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220414
 DTEND;VALUE=DATE:20220415
 SUMMARY:GALO | Libertadores | Skupina D | 🏟️ | América Mineiro
@@ -2616,7 +2587,7 @@ DESCRIPTION:Začiatok: 02:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220414-atletico-mineiro-america-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220414T000000Z
 DTEND:20220414T014500Z
 SUMMARY:Atlético Mineiro 1-1 América Mineiro
@@ -2625,7 +2596,7 @@ LOCATION:Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20220421-atletico-mineiro-brasiliense@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220420T220000Z
 DTEND:20220420T234500Z
 SUMMARY:Atlético Mineiro 3-0 Brasiliense
@@ -2634,18 +2605,17 @@ LOCATION:Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20220421-atletico-mineiro-brasiliense-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220421
 DTEND;VALUE=DATE:20220422
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Matches | 🏟️ | Brasiliens
- e 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Matches | 🏟️ | Brasiliense 🇧🇷
 DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220427-independiente-del-valle-atletico-mineiro-dia@spor
  tcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220427
 DTEND;VALUE=DATE:20220428
 SUMMARY:GALO | Libertadores | Skupina D | ✈️ | Independiente del Valle 
@@ -2655,7 +2625,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220427-independiente-del-valle-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220427T003000Z
 DTEND:20220427T021500Z
 SUMMARY:Independiente del Valle 1-1 Atlético Mineiro
@@ -2664,7 +2634,7 @@ LOCATION:Estadio Banco Guayaquil\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220504-america-mineiro-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220504
 DTEND;VALUE=DATE:20220505
 SUMMARY:GALO | Libertadores | Skupina D | ✈️ | América Mineiro
@@ -2673,7 +2643,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220504-america-mineiro-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220504T003000Z
 DTEND:20220504T021500Z
 SUMMARY:América Mineiro 1-2 Atlético Mineiro
@@ -2682,7 +2652,7 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220520-atletico-mineiro-independiente-del-valle@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220519T220000Z
 DTEND:20220519T234500Z
 SUMMARY:Atlético Mineiro 3-1 Independiente del Valle
@@ -2692,7 +2662,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220520-atletico-mineiro-independiente-del-valle-dia@spor
  tcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220520
 DTEND;VALUE=DATE:20220521
 SUMMARY:GALO | Libertadores | Skupina D | 🏟️ | Independiente del Valle
@@ -2702,7 +2672,7 @@ DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20220523-brasiliense-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220522T220000Z
 DTEND:20220522T234500Z
 SUMMARY:Brasiliense 0-1 Atlético Mineiro
@@ -2711,17 +2681,16 @@ LOCATION:Estádio Kléber Andrade\, Cariacica
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20220523-brasiliense-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220523
 DTEND;VALUE=DATE:20220524
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Matches | ✈️ | Brasiliense
-  🇧🇷
+SUMMARY:GALO | Copa do Brasil | Matches | ✈️ | Brasiliense 🇧🇷
 DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Estádio Kléber Andrade\, Cariacica
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220526-atletico-mineiro-deportes-tolima-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220526
 DTEND;VALUE=DATE:20220527
 SUMMARY:GALO | Libertadores | Skupina D | 🏟️ | Deportes Tolima
@@ -2730,7 +2699,7 @@ DESCRIPTION:Začiatok: 02:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220526-atletico-mineiro-deportes-tolima@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220526T000000Z
 DTEND:20220526T014500Z
 SUMMARY:Atlético Mineiro 1-2 Deportes Tolima
@@ -2739,17 +2708,16 @@ LOCATION:Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20220623-atletico-mineiro-flamengo-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220623
 DTEND;VALUE=DATE:20220624
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Osemfinále | 🏟️ | Flamen
- go 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Osemfinále | 🏟️ | Flamengo 🇧🇷
 DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20220623-atletico-mineiro-flamengo@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220623T003000Z
 DTEND:20220623T021500Z
 SUMMARY:Atlético Mineiro 2-1 Flamengo
@@ -2758,7 +2726,7 @@ LOCATION:Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220629-emelec-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220628T221500Z
 DTEND:20220629T000000Z
 SUMMARY:Emelec 1-1 Atlético Mineiro
@@ -2767,7 +2735,7 @@ LOCATION:Estadio George Capwell\, Guayaquil
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220629-emelec-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220629
 DTEND;VALUE=DATE:20220630
 SUMMARY:GALO | Libertadores | Osemfinále | ✈️ | Emelec
@@ -2776,7 +2744,7 @@ DESCRIPTION:Začiatok: 00:15 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220706-atletico-mineiro-emelec@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220705T221500Z
 DTEND:20220706T000000Z
 SUMMARY:Atlético Mineiro 1-0 Emelec
@@ -2785,7 +2753,7 @@ LOCATION:Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220706-atletico-mineiro-emelec-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220706
 DTEND;VALUE=DATE:20220707
 SUMMARY:GALO | Libertadores | Osemfinále | 🏟️ | Emelec
@@ -2794,17 +2762,16 @@ DESCRIPTION:Začiatok: 00:15 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20220714-flamengo-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220714
 DTEND;VALUE=DATE:20220715
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Osemfinále | ✈️ | Flameng
- o 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Osemfinále | ✈️ | Flamengo 🇧🇷
 DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20220714-flamengo-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220714T003000Z
 DTEND:20220714T021500Z
 SUMMARY:Flamengo 2-0 Atlético Mineiro
@@ -2813,7 +2780,7 @@ LOCATION:Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220804-atletico-mineiro-palmeiras-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220804
 DTEND;VALUE=DATE:20220805
 SUMMARY:GALO | Libertadores | Štvrťfinále | 🏟️ | Palmeiras 🇧🇷
@@ -2822,7 +2789,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220804-atletico-mineiro-palmeiras@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220804T003000Z
 DTEND:20220804T021500Z
 SUMMARY:Atlético Mineiro 2-2 Palmeiras
@@ -2831,7 +2798,7 @@ LOCATION:Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220811-palmeiras-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220811
 DTEND;VALUE=DATE:20220812
 SUMMARY:GALO | Libertadores | Štvrťfinále | ✈️ | Palmeiras 🇧🇷
@@ -2840,7 +2807,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220811-palmeiras-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220811T003000Z
 DTEND:20220811T021500Z
 SUMMARY:Palmeiras 0-0 Atlético Mineiro
@@ -2849,7 +2816,7 @@ LOCATION:Allianz Parque\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20230223-carabobo-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20230223
 DTEND;VALUE=DATE:20230224
 SUMMARY:GALO | Libertadores | Second stage | ✈️ | Carabobo
@@ -2858,7 +2825,7 @@ DESCRIPTION:Začiatok: 01:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20230223-carabobo-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20230223T003000Z
 DTEND:20230223T021500Z
 SUMMARY:Carabobo 0-0 Atlético Mineiro
@@ -2867,7 +2834,7 @@ LOCATION:Estadio Olímpico de la UCV\, Caracas
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20230302-atletico-mineiro-carabobo-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20230302
 DTEND;VALUE=DATE:20230303
 SUMMARY:GALO | Libertadores | Second stage | 🏟️ | Carabobo
@@ -2876,7 +2843,7 @@ DESCRIPTION:Začiatok: 01:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20230302-atletico-mineiro-carabobo@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20230302T003000Z
 DTEND:20230302T021500Z
 SUMMARY:Atlético Mineiro 3-1 Carabobo
@@ -2885,7 +2852,7 @@ LOCATION:Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20230309-millonarios-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20230309
 DTEND;VALUE=DATE:20230310
 SUMMARY:GALO | Libertadores | Third stage | ✈️ | Millonarios
@@ -2894,7 +2861,7 @@ DESCRIPTION:Začiatok: 01:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20230309-millonarios-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20230309T003000Z
 DTEND:20230309T021500Z
 SUMMARY:Millonarios 1-1 Atlético Mineiro
@@ -2903,7 +2870,7 @@ LOCATION:Estadio El Campín\, Bogotá
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20230316-atletico-mineiro-millonarios-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20230316
 DTEND;VALUE=DATE:20230317
 SUMMARY:GALO | Libertadores | Third stage | 🏟️ | Millonarios
@@ -2912,7 +2879,7 @@ DESCRIPTION:Začiatok: 01:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20230316-atletico-mineiro-millonarios@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20230316T003000Z
 DTEND:20230316T021500Z
 SUMMARY:Atlético Mineiro 3-1 Millonarios
@@ -2921,7 +2888,7 @@ LOCATION:Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20230407-atletico-mineiro-libertad@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20230406T220000Z
 DTEND:20230406T234500Z
 SUMMARY:Atlético Mineiro 0-1 Libertad
@@ -2930,7 +2897,7 @@ LOCATION:Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20230407-atletico-mineiro-libertad-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20230407
 DTEND;VALUE=DATE:20230408
 SUMMARY:GALO | Libertadores | Skupina G | 🏟️ | Libertad 🇵🇾
@@ -2940,7 +2907,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20230419-athletico-paranaense-atletico-mineiro-dia@sportca
  l
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20230419
 DTEND;VALUE=DATE:20230420
 SUMMARY:GALO | Libertadores | Skupina G | ✈️ | Athletico Paranaense
@@ -2949,7 +2916,7 @@ DESCRIPTION:Začiatok: 02:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20230419-athletico-paranaense-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20230419T000000Z
 DTEND:20230419T014500Z
 SUMMARY:Athletico Paranaense 2-1 Atlético Mineiro
@@ -2958,7 +2925,7 @@ LOCATION:Arena da Baixada\, Curitiba
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20230504-atletico-mineiro-alianza-lima-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20230504
 DTEND;VALUE=DATE:20230505
 SUMMARY:GALO | Libertadores | Skupina G | 🏟️ | Alianza Lima
@@ -2967,7 +2934,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20230504-atletico-mineiro-alianza-lima@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20230504T003000Z
 DTEND:20230504T021500Z
 SUMMARY:Atlético Mineiro 2-0 Alianza Lima
@@ -2976,7 +2943,7 @@ LOCATION:Arena Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20230524-atletico-mineiro-athletico-paranaense@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20230523T220000Z
 DTEND:20230523T234500Z
 SUMMARY:Atlético Mineiro 2-1 Athletico Paranaense
@@ -2986,7 +2953,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20230524-atletico-mineiro-athletico-paranaense-dia@sportca
  l
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20230524
 DTEND;VALUE=DATE:20230525
 SUMMARY:GALO | Libertadores | Skupina G | 🏟️ | Athletico Paranaense
@@ -2995,7 +2962,7 @@ DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20230607-alianza-lima-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20230607
 DTEND;VALUE=DATE:20230608
 SUMMARY:GALO | Libertadores | Skupina G | ✈️ | Alianza Lima
@@ -3004,7 +2971,7 @@ DESCRIPTION:Začiatok: 02:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20230607-alianza-lima-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20230607T000000Z
 DTEND:20230607T014500Z
 SUMMARY:Alianza Lima 0-1 Atlético Mineiro
@@ -3013,7 +2980,7 @@ LOCATION:Estadio Alejandro Villanueva\, Lima
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20230628-libertad-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20230627T220000Z
 DTEND:20230627T234500Z
 SUMMARY:Libertad 1-1 Atlético Mineiro
@@ -3022,7 +2989,7 @@ LOCATION:Estadio Defensores del Chaco\, Asunción
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20230628-libertad-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20230628
 DTEND;VALUE=DATE:20230629
 SUMMARY:GALO | Libertadores | Skupina G | ✈️ | Libertad 🇵🇾
@@ -3031,7 +2998,7 @@ DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20230803-atletico-mineiro-palmeiras-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20230803
 DTEND;VALUE=DATE:20230804
 SUMMARY:GALO | Libertadores | Osemfinále | 🏟️ | Palmeiras 🇧🇷
@@ -3040,7 +3007,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20230803-atletico-mineiro-palmeiras@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20230803T003000Z
 DTEND:20230803T021500Z
 SUMMARY:Atlético Mineiro 0-1 Palmeiras
@@ -3049,7 +3016,7 @@ LOCATION:Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20230810-palmeiras-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20230810
 DTEND;VALUE=DATE:20230811
 SUMMARY:GALO | Libertadores | Osemfinále | ✈️ | Palmeiras 🇧🇷
@@ -3058,7 +3025,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20230810-palmeiras-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20230810T003000Z
 DTEND:20230810T021500Z
 SUMMARY:Palmeiras 0-0 Atlético Mineiro
@@ -3067,7 +3034,7 @@ LOCATION:Allianz Parque\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20240405-caracas-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20240404T220000Z
 DTEND:20240404T234500Z
 SUMMARY:Caracas 1-4 Atlético Mineiro
@@ -3076,7 +3043,7 @@ LOCATION:Estadio Olímpico de la UCV\, Caracas
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20240405-caracas-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20240405
 DTEND;VALUE=DATE:20240406
 SUMMARY:GALO | Libertadores | Skupina G | ✈️ | Caracas 🇻🇪
@@ -3085,7 +3052,7 @@ DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20240411-atletico-mineiro-rosario-central@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20240410T220000Z
 DTEND:20240410T234500Z
 SUMMARY:Atlético Mineiro 2-1 Rosario Central
@@ -3094,7 +3061,7 @@ LOCATION:Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20240411-atletico-mineiro-rosario-central-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20240411
 DTEND;VALUE=DATE:20240412
 SUMMARY:GALO | Libertadores | Skupina G | 🏟️ | Rosario Central
@@ -3103,7 +3070,7 @@ DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20240424-atletico-mineiro-penarol-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20240424
 DTEND;VALUE=DATE:20240425
 SUMMARY:GALO | Libertadores | Skupina G | 🏟️ | Peñarol
@@ -3112,7 +3079,7 @@ DESCRIPTION:Začiatok: 02:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20240424-atletico-mineiro-penarol@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20240424T000000Z
 DTEND:20240424T014500Z
 SUMMARY:Atlético Mineiro 3-2 Peñarol
@@ -3121,7 +3088,7 @@ LOCATION:Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20240508-rosario-central-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20240507T220000Z
 DTEND:20240507T234500Z
 SUMMARY:Rosario Central 0-1 Atlético Mineiro
@@ -3130,7 +3097,7 @@ LOCATION:Estadio Gigante de Arroyito\, Rosario
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20240508-rosario-central-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20240508
 DTEND;VALUE=DATE:20240509
 SUMMARY:GALO | Libertadores | Skupina G | ✈️ | Rosario Central
@@ -3139,7 +3106,7 @@ DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20240515-penarol-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20240514T220000Z
 DTEND:20240514T234500Z
 SUMMARY:Peñarol 2-0 Atlético Mineiro
@@ -3148,7 +3115,7 @@ LOCATION:Estadio Campeón del Siglo\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20240515-penarol-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20240515
 DTEND;VALUE=DATE:20240516
 SUMMARY:GALO | Libertadores | Skupina G | ✈️ | Peñarol
@@ -3157,7 +3124,7 @@ DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20240529-atletico-mineiro-caracas@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20240528T220000Z
 DTEND:20240528T234500Z
 SUMMARY:Atlético Mineiro 4-0 Caracas
@@ -3166,7 +3133,7 @@ LOCATION:Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20240529-atletico-mineiro-caracas-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20240529
 DTEND;VALUE=DATE:20240530
 SUMMARY:GALO | Libertadores | Skupina G | 🏟️ | Caracas 🇻🇪
@@ -3175,7 +3142,7 @@ DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20240814-san-lorenzo-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20240814
 DTEND;VALUE=DATE:20240815
 SUMMARY:GALO | Libertadores | Osemfinále | ✈️ | San Lorenzo
@@ -3184,7 +3151,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20240814-san-lorenzo-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20240814T003000Z
 DTEND:20240814T021500Z
 SUMMARY:San Lorenzo 1-1 Atlético Mineiro
@@ -3193,7 +3160,7 @@ LOCATION:Estadio Pedro Bidegain\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20240821-atletico-mineiro-san-lorenzo-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20240821
 DTEND;VALUE=DATE:20240822
 SUMMARY:GALO | Libertadores | Osemfinále | 🏟️ | San Lorenzo
@@ -3202,7 +3169,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20240821-atletico-mineiro-san-lorenzo@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20240821T003000Z
 DTEND:20240821T021500Z
 SUMMARY:Atlético Mineiro 1-0 San Lorenzo
@@ -3211,7 +3178,7 @@ LOCATION:Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20240919-fluminense-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20240918T220000Z
 DTEND:20240918T234500Z
 SUMMARY:Fluminense 1-0 Atlético Mineiro
@@ -3220,7 +3187,7 @@ LOCATION:Estádio do Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20240919-fluminense-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20240919
 DTEND;VALUE=DATE:20240920
 SUMMARY:GALO | Libertadores | Štvrťfinále | ✈️ | Fluminense
@@ -3229,7 +3196,7 @@ DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20240926-atletico-mineiro-fluminense@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20240925T220000Z
 DTEND:20240925T234500Z
 SUMMARY:Atlético Mineiro 2-0 Fluminense
@@ -3238,7 +3205,7 @@ LOCATION:Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20240926-atletico-mineiro-fluminense-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20240926
 DTEND;VALUE=DATE:20240927
 SUMMARY:GALO | Libertadores | Štvrťfinále | 🏟️ | Fluminense
@@ -3247,7 +3214,7 @@ DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20241023-atletico-mineiro-river-plate-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20241023
 DTEND;VALUE=DATE:20241024
 SUMMARY:GALO | Libertadores | Semifinále | 🏟️ | River Plate
@@ -3256,7 +3223,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20241023-atletico-mineiro-river-plate@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20241023T003000Z
 DTEND:20241023T021500Z
 SUMMARY:Atlético Mineiro 3-0 River Plate
@@ -3265,7 +3232,7 @@ LOCATION:Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20241030-river-plate-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20241030
 DTEND;VALUE=DATE:20241031
 SUMMARY:GALO | Libertadores | Semifinále | ✈️ | River Plate
@@ -3274,7 +3241,7 @@ DESCRIPTION:Začiatok: 01:30 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20241030-river-plate-atletico-mineiro@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20241030T003000Z
 DTEND:20241030T021500Z
 SUMMARY:River Plate 0-0 Atlético Mineiro
@@ -3283,7 +3250,7 @@ LOCATION:Estadio Monumental\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20241130-atletico-mineiro-botafogo-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20241130
 DTEND;VALUE=DATE:20241201
 SUMMARY:GALO | Libertadores | Finále | 🏟️ | Botafogo
@@ -3292,7 +3259,7 @@ DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Copa Libertadores\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20241130-atletico-mineiro-botafogo@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20241130T200000Z
 DTEND:20241130T214500Z
 SUMMARY:Atlético Mineiro 1-3 Botafogo
@@ -3301,17 +3268,17 @@ LOCATION:Estadio Monumental\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250218-tocantinopolis-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250218
 DTEND;VALUE=DATE:20250219
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Prvé kolo | ✈️ | Tocantin
- ópolis 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Prvé kolo | ✈️ | Tocantinópolis 🇧
+ 🇷
 DESCRIPTION:Začiatok: 22:00 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  João Ribeiro\, Tocantinópolis
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250218-tocantinopolis-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250218T210000Z
 DTEND:20250218T224500Z
 SUMMARY:Tocantinópolis 0-2 Atlético Mineiro
@@ -3320,17 +3287,16 @@ LOCATION:João Ribeiro\, Tocantinópolis
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250305-atletico-mineiro-manaus-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250305
 DTEND;VALUE=DATE:20250306
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Druhé kolo | 🏟️ | Manaus
-  🇧🇷
+SUMMARY:GALO | Copa do Brasil | Druhé kolo | 🏟️ | Manaus 🇧🇷
 DESCRIPTION:Začiatok: 23:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250305-atletico-mineiro-manaus@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250305T223000Z
 DTEND:20250306T001500Z
 SUMMARY:Atlético Mineiro 4-1 Manaus
@@ -3339,7 +3305,7 @@ LOCATION:Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250402-cienciano-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250402
 DTEND;VALUE=DATE:20250403
 SUMMARY:GALO | Sudamericana | Skupina H | ✈️ | Cienciano
@@ -3348,7 +3314,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250402-cienciano-atletico-mineiro@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250402T003000Z
 DTEND:20250402T021500Z
 SUMMARY:Cienciano 0-0 Atlético Mineiro
@@ -3357,7 +3323,7 @@ LOCATION:Estadio Garcilaso\, Cusco
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250411-atletico-mineiro-deportes-iquique-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250411
 DTEND;VALUE=DATE:20250412
 SUMMARY:GALO | Sudamericana | Skupina H | 🏟️ | Deportes Iquique
@@ -3366,7 +3332,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250411-atletico-mineiro-deportes-iquique@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250411T003000Z
 DTEND:20250411T021500Z
 SUMMARY:Atlético Mineiro 4-0 Deportes Iquique
@@ -3375,7 +3341,7 @@ LOCATION:Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250424-caracas-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250424
 DTEND;VALUE=DATE:20250425
 SUMMARY:GALO | Sudamericana | Skupina H | ✈️ | Caracas 🇻🇪
@@ -3384,7 +3350,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250424-caracas-atletico-mineiro@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250424T003000Z
 DTEND:20250424T021500Z
 SUMMARY:Caracas 1-1 Atlético Mineiro
@@ -3393,7 +3359,7 @@ LOCATION:Estadio Olímpico de la UCV\, Caracas
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250430-maringa-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250429T223000Z
 DTEND:20250430T001500Z
 SUMMARY:Maringá 2-2 Atlético Mineiro
@@ -3402,17 +3368,17 @@ LOCATION:Willie Davids\, Maringá
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250430-maringa-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250430
 DTEND;VALUE=DATE:20250501
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Tretie kolo - Prvý zápas | 
- ✈️ | Maringá 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Tretie kolo - Prvý zápas | ✈️ | Marin
+ gá 🇧🇷
 DESCRIPTION:Začiatok: 00:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Willie Davids\, Maringá
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250509-deportes-iquique-atletico-mineiro@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250508T220000Z
 DTEND:20250508T234500Z
 SUMMARY:Deportes Iquique 3-2 Atlético Mineiro
@@ -3421,7 +3387,7 @@ LOCATION:Estadio Tierra de Campeones\, Iquique
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250509-deportes-iquique-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250509
 DTEND;VALUE=DATE:20250510
 SUMMARY:GALO | Sudamericana | Skupina H | ✈️ | Deportes Iquique
@@ -3430,7 +3396,7 @@ DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250516-atletico-mineiro-caracas-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250516
 DTEND;VALUE=DATE:20250517
 SUMMARY:GALO | Sudamericana | Skupina H | 🏟️ | Caracas 🇻🇪
@@ -3439,7 +3405,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250516-atletico-mineiro-caracas@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250516T003000Z
 DTEND:20250516T021500Z
 SUMMARY:Atlético Mineiro 3-1 Caracas
@@ -3448,17 +3414,17 @@ LOCATION:Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250522-atletico-mineiro-maringa-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250522
 DTEND;VALUE=DATE:20250523
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Tretie kolo - Odveta | 🏟️
-  | Maringá 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Tretie kolo - Odveta | 🏟️ | Maringá 
+ 🇧🇷
 DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250522-atletico-mineiro-maringa@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250522T003000Z
 DTEND:20250522T021500Z
 SUMMARY:Atlético Mineiro 4-0 Maringá
@@ -3467,7 +3433,7 @@ LOCATION:Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250530-atletico-mineiro-cienciano-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250530
 DTEND;VALUE=DATE:20250531
 SUMMARY:GALO | Sudamericana | Skupina H | 🏟️ | Cienciano
@@ -3476,7 +3442,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250530-atletico-mineiro-cienciano@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250530T003000Z
 DTEND:20250530T021500Z
 SUMMARY:Atlético Mineiro 1-1 Cienciano
@@ -3486,7 +3452,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250718-atletico-bucaramanga-atletico-mineiro-dia@sportca
  l
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250718
 DTEND;VALUE=DATE:20250719
 SUMMARY:GALO | Sudamericana | Play-off vyraďovacej fázy | ✈️ | Atlét
@@ -3496,7 +3462,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250718-atletico-bucaramanga-atletico-mineiro@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250718T003000Z
 DTEND:20250718T021500Z
 SUMMARY:Atlético Bucaramanga 0-1 Atlético Mineiro
@@ -3506,7 +3472,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250725-atletico-mineiro-atletico-bucaramanga-dia@sportca
  l
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250725
 DTEND;VALUE=DATE:20250726
 SUMMARY:GALO | Sudamericana | Play-off vyraďovacej fázy | 🏟️ | Atlé
@@ -3516,7 +3482,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250725-atletico-mineiro-atletico-bucaramanga@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250725T003000Z
 DTEND:20250725T021500Z
 SUMMARY:Atlético Mineiro 0-1 Atlético Bucaramanga
@@ -3525,17 +3491,17 @@ LOCATION:Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250801-flamengo-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250801
 DTEND;VALUE=DATE:20250802
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Osemfinále - Prvý zápas | 
- ✈️ | Flamengo 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Osemfinále - Prvý zápas | ✈️ | Flame
+ ngo 🇧🇷
 DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250801-flamengo-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250801T003000Z
 DTEND:20250801T021500Z
 SUMMARY:Flamengo 0-1 Atlético Mineiro
@@ -3544,7 +3510,7 @@ LOCATION:Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250807-atletico-mineiro-flamengo@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250806T220000Z
 DTEND:20250806T234500Z
 SUMMARY:Atlético Mineiro 0-1 Flamengo
@@ -3553,17 +3519,17 @@ LOCATION:Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250807-atletico-mineiro-flamengo-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250807
 DTEND;VALUE=DATE:20250808
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Osemfinále - Odveta | 🏟️
-  | Flamengo 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Osemfinále - Odveta | 🏟️ | Flamengo 
+ 🇧🇷
 DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250815-atletico-mineiro-godoy-cruz@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250814T220000Z
 DTEND:20250814T234500Z
 SUMMARY:Atlético Mineiro 2-1 Godoy Cruz
@@ -3572,7 +3538,7 @@ LOCATION:Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250815-atletico-mineiro-godoy-cruz-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250815
 DTEND;VALUE=DATE:20250816
 SUMMARY:GALO | Sudamericana | Osemfinále | 🏟️ | Godoy Cruz
@@ -3581,7 +3547,7 @@ DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250822-godoy-cruz-atletico-mineiro@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250821T220000Z
 DTEND:20250821T234500Z
 SUMMARY:Godoy Cruz 0-1 Atlético Mineiro
@@ -3590,7 +3556,7 @@ LOCATION:Estadio Feliciano Gambarte\, Godoy Cruz
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250822-godoy-cruz-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250822
 DTEND;VALUE=DATE:20250823
 SUMMARY:GALO | Sudamericana | Osemfinále | ✈️ | Godoy Cruz
@@ -3599,7 +3565,7 @@ DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250828-atletico-mineiro-cruzeiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250827T223000Z
 DTEND:20250828T001500Z
 SUMMARY:Atlético Mineiro 0-2 Cruzeiro
@@ -3608,17 +3574,17 @@ LOCATION:Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250828-atletico-mineiro-cruzeiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250828
 DTEND;VALUE=DATE:20250829
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Štvrťfinále - Prvý zápas 
- | 🏟️ | Cruzeiro 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Štvrťfinále - Prvý zápas | 🏟️ | C
+ ruzeiro 🇧🇷
 DESCRIPTION:Začiatok: 00:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250912-cruzeiro-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250911T223000Z
 DTEND:20250912T001500Z
 SUMMARY:Cruzeiro 2-0 Atlético Mineiro
@@ -3627,17 +3593,17 @@ LOCATION:Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250912-cruzeiro-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250912
 DTEND;VALUE=DATE:20250913
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Štvrťfinále - Odveta | ✈
- ️ | Cruzeiro 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Štvrťfinále - Odveta | ✈️ | Cruzeiro
+  🇧🇷
 DESCRIPTION:Začiatok: 00:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250918-bolivar-atletico-mineiro@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250917T220000Z
 DTEND:20250917T234500Z
 SUMMARY:Bolívar 2-2 Atlético Mineiro
@@ -3646,7 +3612,7 @@ LOCATION:Estadio Hernando Siles\, La Paz
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250918-bolivar-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250918
 DTEND;VALUE=DATE:20250919
 SUMMARY:GALO | Sudamericana | Štvrťfinále | ✈️ | Bolívar 🇧🇴
@@ -3655,7 +3621,7 @@ DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250925-atletico-mineiro-bolivar@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250924T220000Z
 DTEND:20250924T234500Z
 SUMMARY:Atlético Mineiro 1-0 Bolívar
@@ -3664,7 +3630,7 @@ LOCATION:Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250925-atletico-mineiro-bolivar-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250925
 DTEND;VALUE=DATE:20250926
 SUMMARY:GALO | Sudamericana | Štvrťfinále | 🏟️ | Bolívar 🇧🇴
@@ -3674,7 +3640,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20251022-independiente-del-valle-atletico-mineiro-dia@spor
  tcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20251022
 DTEND;VALUE=DATE:20251023
 SUMMARY:GALO | Sudamericana | Semifinále | ✈️ | Independiente del Vall
@@ -3684,7 +3650,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20251022-independiente-del-valle-atletico-mineiro@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20251022T003000Z
 DTEND:20251022T021500Z
 SUMMARY:Independiente del Valle 1-1 Atlético Mineiro
@@ -3694,7 +3660,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20251029-atletico-mineiro-independiente-del-valle-dia@spor
  tcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20251029
 DTEND;VALUE=DATE:20251030
 SUMMARY:GALO | Sudamericana | Semifinále | 🏟️ | Independiente del Val
@@ -3704,7 +3670,7 @@ DESCRIPTION:Začiatok: 01:30 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20251029-atletico-mineiro-independiente-del-valle@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20251029T003000Z
 DTEND:20251029T021500Z
 SUMMARY:Atlético Mineiro 3-1 Independiente del Valle
@@ -3713,7 +3679,7 @@ LOCATION:Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20251122-lanus-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20251122
 DTEND;VALUE=DATE:20251123
 SUMMARY:GALO | Sudamericana | Finále | ✈️ | Lanús
@@ -3722,7 +3688,7 @@ DESCRIPTION:Začiatok: 21:00 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20251122-lanus-atletico-mineiro@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20251122T200000Z
 DTEND:20251122T214500Z
 SUMMARY:Lanús 0-0 Atlético Mineiro
@@ -3732,7 +3698,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20260409-academia-puerto-cabello-atletico-mineiro-dia@spor
  tcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260409
 DTEND;VALUE=DATE:20260410
 SUMMARY:GALO | Sudamericana | Skupina B | ✈️ | Academia Puerto Cabello
@@ -3741,7 +3707,7 @@ DESCRIPTION:Začiatok: 04:00 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20260409-academia-puerto-cabello-atletico-mineiro@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20260409T020000Z
 DTEND:20260409T034500Z
 SUMMARY:Academia Puerto Cabello 2-1 Atlético Mineiro
@@ -3750,7 +3716,7 @@ LOCATION:Estadio Misael Delgado\, Valencia
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20260417-atletico-mineiro-juventud@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20260416T220000Z
 DTEND:20260416T234500Z
 SUMMARY:Atlético Mineiro 2-1 Juventud
@@ -3759,7 +3725,7 @@ LOCATION:Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20260417-atletico-mineiro-juventud-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
 SUMMARY:GALO | Sudamericana | Skupina B | 🏟️ | Juventud
@@ -3768,7 +3734,7 @@ DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260424-atletico-mineiro-ceara@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20260423T220000Z
 DTEND:20260423T234500Z
 SUMMARY:Atlético Mineiro 2-1 Ceará
@@ -3777,17 +3743,16 @@ LOCATION:Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260424-atletico-mineiro-ceara-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Piate kolo | 🏟️ | Ceará 
- 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Piate kolo | 🏟️ | Ceará 🇧🇷
 DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20260430-cienciano-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260430
 DTEND;VALUE=DATE:20260501
 SUMMARY:GALO | Sudamericana | Skupina B | ✈️ | Cienciano
@@ -3796,7 +3761,7 @@ DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20260430-cienciano-atletico-mineiro@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20260430T003000Z
 DTEND:20260430T021500Z
 SUMMARY:Cienciano 1-0 Atlético Mineiro
@@ -3805,7 +3770,7 @@ LOCATION:Estadio Garcilaso\, Cusco
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20260506-juventud-atletico-mineiro@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20260505T220000Z
 DTEND:20260505T234500Z
 SUMMARY:Juventud 2-2 Atlético Mineiro
@@ -3814,7 +3779,7 @@ LOCATION:Estadio Centenario\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20260506-juventud-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260506
 DTEND;VALUE=DATE:20260507
 SUMMARY:GALO | Sudamericana | Skupina B | ✈️ | Juventud
@@ -3823,17 +3788,16 @@ DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260514-ceara-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260514
 DTEND;VALUE=DATE:20260515
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Piate kolo | ✈️ | Ceará 
- 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Piate kolo | ✈️ | Ceará 🇧🇷
 DESCRIPTION:Začiatok: 02:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Arena Castelão\, Fortaleza
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260514-ceara-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20260514T003000Z
 DTEND:20260514T021500Z
 SUMMARY:Ceará 2-1 Atlético Mineiro
@@ -3842,7 +3806,7 @@ LOCATION:Arena Castelão\, Fortaleza
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20260522-atletico-mineiro-cienciano@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20260521T220000Z
 DTEND:20260521T234500Z
 SUMMARY:Atlético Mineiro 2-0 Cienciano
@@ -3851,7 +3815,7 @@ LOCATION:Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20260522-atletico-mineiro-cienciano-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 SUMMARY:GALO | Sudamericana | Skupina B | 🏟️ | Cienciano
@@ -3860,7 +3824,7 @@ DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20260528-atletico-mineiro-academia-puerto-cabello@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20260527T220000Z
 DTEND:20260527T234500Z
 SUMMARY:Atlético Mineiro 1-0 Academia Puerto Cabello
@@ -3870,7 +3834,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20260528-atletico-mineiro-academia-puerto-cabello-dia@spor
  tcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260528
 DTEND;VALUE=DATE:20260529
 SUMMARY:GALO | Sudamericana | Skupina B | 🏟️ | Academia Puerto Cabello
@@ -3879,7 +3843,7 @@ DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260802-atletico-mineiro-juventude@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20260801T223000Z
 DTEND:20260802T001500Z
 SUMMARY:Atlético Mineiro 0-0 Juventude
@@ -3888,17 +3852,16 @@ LOCATION:Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260802-atletico-mineiro-juventude-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Osemfinále | 🏟️ | Juvent
- ude 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Osemfinále | 🏟️ | Juventude 🇧🇷
 DESCRIPTION:Začiatok: 00:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260805-juventude-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20260804T223000Z
 DTEND:20260805T001500Z
 SUMMARY:Juventude 0-1 Atlético Mineiro
@@ -3907,17 +3870,16 @@ LOCATION:Alfredo Jaconi\, Caxias do Sul
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260805-juventude-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260805
 DTEND;VALUE=DATE:20260806
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Osemfinále | ✈️ | Juventu
- de 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Osemfinále | ✈️ | Juventude 🇧🇷
 DESCRIPTION:Začiatok: 00:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Alfredo Jaconi\, Caxias do Sul
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20260813-red-bull-bragantino-atletico-mineiro@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20260812T220000Z
 DTEND:20260812T234500Z
 SUMMARY:Red Bull Bragantino 0-1 Atlético Mineiro
@@ -3926,7 +3888,7 @@ LOCATION:Estádio Cícero de Souza Marques\, Bragança Paulista
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20260813-red-bull-bragantino-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260813
 DTEND;VALUE=DATE:20260814
 SUMMARY:GALO | Sudamericana | Osemfinále | ✈️ | Red Bull Bragantino
@@ -3935,7 +3897,7 @@ DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20260820-atletico-mineiro-red-bull-bragantino@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20260819T220000Z
 DTEND:20260819T234500Z
 SUMMARY:Atlético Mineiro 2-2 Red Bull Bragantino
@@ -3944,7 +3906,7 @@ LOCATION:Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20260820-atletico-mineiro-red-bull-bragantino-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260820
 DTEND;VALUE=DATE:20260821
 SUMMARY:GALO | Sudamericana | Osemfinále | 🏟️ | Red Bull Bragantino
@@ -3953,17 +3915,16 @@ DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260826-cruzeiro-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Štvrťfinále | ✈️ | Cruz
- eiro 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Štvrťfinále | ✈️ | Cruzeiro 🇧🇷
 DESCRIPTION:Začiatok: 02:00 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260826-cruzeiro-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20260826T000000Z
 DTEND:20260826T014500Z
 SUMMARY:Cruzeiro 1-1 Atlético Mineiro
@@ -3972,17 +3933,17 @@ LOCATION:Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260902-atletico-mineiro-cruzeiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Štvrťfinále | 🏟️ | Cru
- zeiro 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Štvrťfinále | 🏟️ | Cruzeiro 🇧
+ 🇷
 DESCRIPTION:Začiatok: 02:00 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260902-atletico-mineiro-cruzeiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20260902T000000Z
 DTEND:20260902T014500Z
 SUMMARY:Atlético Mineiro 2-1 Cruzeiro
@@ -3991,7 +3952,7 @@ LOCATION:Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20260910-santos-atletico-mineiro@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20260909T220000Z
 DTEND:20260909T234500Z
 SUMMARY:Santos 2-0 Atlético Mineiro
@@ -4000,7 +3961,7 @@ LOCATION:Estádio Urbano Caldeira\, Santos
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20260910-santos-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20260911
 SUMMARY:GALO | Sudamericana | Štvrťfinále | ✈️ | Santos
@@ -4009,7 +3970,7 @@ DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20260917-atletico-mineiro-santos@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20260916T220000Z
 DTEND:20260916T234500Z
 SUMMARY:Atlético Mineiro 4-2 Santos
@@ -4018,7 +3979,7 @@ LOCATION:Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20260917-atletico-mineiro-santos-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:GALO | Sudamericana | Štvrťfinále | 🏟️ | Santos
@@ -4027,7 +3988,7 @@ DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20261015-atletico-mineiro-montevideo-city-torque@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20261014T220000Z
 DTEND:20261014T234500Z
 SUMMARY:Atlético Mineiro 3-0 Montevideo City Torque
@@ -4037,7 +3998,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20261015-atletico-mineiro-montevideo-city-torque-dia@sport
  cal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:GALO | Sudamericana | Semifinále | 🏟️ | Montevideo City Torqu
@@ -4047,7 +4008,7 @@ DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20261022-montevideo-city-torque-atletico-mineiro@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20261021T220000Z
 DTEND:20261021T234500Z
 SUMMARY:Montevideo City Torque 2-0 Atlético Mineiro
@@ -4057,7 +4018,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20261022-montevideo-city-torque-atletico-mineiro-dia@sport
  cal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:GALO | Sudamericana | Semifinále | ✈️ | Montevideo City Torque
@@ -4066,17 +4027,16 @@ DESCRIPTION:Začiatok: 00:00 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20261101-gremio-atletico-mineiro-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Semifinále | ✈️ | Grêmio
-  🇧🇷
+SUMMARY:GALO | Copa do Brasil | Semifinále | ✈️ | Grêmio 🇧🇷
 DESCRIPTION:Začiatok: 22:30 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Arena do Grêmio\, Porto Alegre
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20261101-gremio-atletico-mineiro@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20261101T213000Z
 DTEND:20261101T231500Z
 SUMMARY:Grêmio 2-0 Atlético Mineiro
@@ -4085,17 +4045,16 @@ LOCATION:Arena do Grêmio\, Porto Alegre
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20261107-atletico-mineiro-gremio-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:ATLÉTICO MINEIRO | Copa do Brasil | Semifinále | 🏟️ | Grêmi
- o 🇧🇷
+SUMMARY:GALO | Copa do Brasil | Semifinále | 🏟️ | Grêmio 🇧🇷
 DESCRIPTION:Začiatok: 22:00 (Europe/Madrid) · Copa do Brasil\nŠtadión: 
  Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20261107-atletico-mineiro-gremio@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20261107T210000Z
 DTEND:20261107T224500Z
 SUMMARY:Atlético Mineiro 1-1 Grêmio
@@ -4104,7 +4063,7 @@ LOCATION:Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20261121-atletico-mineiro-boca-juniors-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:GALO | Sudamericana | Finále | 🏟️ | Boca Juniors
@@ -4113,7 +4072,7 @@ DESCRIPTION:Začiatok: 23:30 (Europe/Madrid) · Copa Sudamericana\nŠtadió
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20261121-atletico-mineiro-boca-juniors@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20261121T223000Z
 DTEND:20261122T001500Z
 SUMMARY:Atlético Mineiro 0-2 Boca Juniors
